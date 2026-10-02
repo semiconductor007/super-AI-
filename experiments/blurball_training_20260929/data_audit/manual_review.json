@@ -1,0 +1,18 @@
+{
+  "scope": "Manual inspection of all 45 public-vs-nearest-training original-image pairs across three sheets, combined with all-frame numerical retrieval and local motion checks.",
+  "confirmed_overlapping_train_public_pairs": [],
+  "clips_or_groups_recommended_for_exclusion_from_this_check": [],
+  "conclusion": "No same-segment/transcoded-content overlap confirmed. The nearest images visibly differ in event, players, uniforms, camera setup or scenery.",
+  "overall_maximum_ncc_against_any_training_frame": 0.74507075548172,
+  "minimum_nearest_candidate_continuity_rmse": 25.970422744750977,
+  "maximum_nearest_candidate_motion_correlation": 0.14222975053065817,
+  "limitations": [
+    "Only public first/middle/last frames were queried, against all training frames. Unsampled short overlap is not excluded.",
+    "Strong crops, overlays, perspective changes, speed transforms or adjacent rallies from one source may evade this method.",
+    "Numeric group IDs are not verified match identities; grouped splitting prevents within-directory leakage, not all possible source leakage."
+  ],
+  "labels_modified": false,
+  "videos_modified": false,
+  "public_event_ground_truth_read": false,
+  "model_or_gpu_used": false
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint_sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+  "public_validation_gt_used_for_training": false,
+  "public_validation_gt_used_for_selection": false,
+  "checkpoint_selection": {
+    "selected_epoch": 8,
+    "rule": "maximize internal grouped holdout hit_rate_10px_at1080p at fixed threshold; tie-break lower masked sigmoid MSE; official evaluation GT is excluded",
+    "fixed_threshold": 0.7,
+    "checkpoint_path": "/mnt/storage/experiments/blurball_training_20260929/train_run/weights/best_trained.pth",
+    "checkpoint_sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+    "internal_validation": {
+      "loss": 1.3416040727502666e-05,
+      "labelled_frames": 3557,
+      "detected_frames": 3199,
+      "detection_coverage": 0.8993533876862525,
+      "hit_rate_10px_at1080p": 0.8909193140286759,
+      "hit_rate_20px_at1080p": 0.8968231655889795,
+      "hit_rate_50px_at1080p": 0.8971043013775654,
+      "mean_error_detected_px_at1080p": 2.5245318063415,
+      "median_error_detected_px_at1080p": 1.3374356231254783,
+      "threshold": 0.7,
+      "seconds": 6.540114374831319,
+      "metric_scope": "positive-labelled training holdout frames only; missing labels masked; not official event score"
+    }
+  },
+  "training_audit_path": "/mnt/storage/experiments/blurball_training_20260929/train_run/training_audit.json"
+}

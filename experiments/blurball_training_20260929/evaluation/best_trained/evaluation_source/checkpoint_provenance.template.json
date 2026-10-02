@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_sha256": "REPLACE_WITH_REAL_EXPORTED_CHECKPOINT_SHA256",
+  "public_validation_gt_used_for_training": false,
+  "public_validation_gt_used_for_selection": false,
+  "checkpoint_selection": {
+    "rule": "REPLACE_WITH_PREDECLARED_SELECTION_RULE_AND_METRIC",
+    "selected_epoch": null,
+    "selection_metric_value": null,
+    "selection_dataset": "REPLACE_WITH_TRAINING_DATA_HELD_OUT_SPLIT_ID"
+  },
+  "training_run": {
+    "run_id": "REPLACE_WITH_REAL_RUN_ID",
+    "config_path": "REPLACE_WITH_SAVED_TRAINING_CONFIG",
+    "config_sha256": "REPLACE_WITH_CONFIG_HASH",
+    "log_path": "REPLACE_WITH_TRAINING_LOG",
+    "seed": null,
+    "epochs_completed": null,
+    "termination_reason": "REPLACE_WITH_COMPLETED_OR_ACTUAL_EARLY_STOP_REASON"
+  },
+  "training_data": {
+    "archive_path": "REPLACE_WITH_ACTUAL_ARCHIVE",
+    "archive_sha256": "REPLACE_WITH_ARCHIVE_HASH",
+    "split_manifest_path": "REPLACE_WITH_SPLIT_MANIFEST",
+    "split_manifest_sha256": "REPLACE_WITH_SPLIT_MANIFEST_HASH",
+    "split_unit": "REPLACE_WITH_VIDEO_OR_MATCH_LEVEL_GROUPING",
+    "train_examples": null,
+    "held_out_examples": null,
+    "audit_path": "REPLACE_WITH_LABEL_AND_LEAKAGE_AUDIT",
+    "public_video_overlap_check": "REPLACE_WITH_CHECK_AND_RESULT"
+  },
+  "initialization": {
+    "source": "Official BlurBall pretrained checkpoint",
+    "checkpoint_sha256": "3545206c7155194ea654899d33579c88c9fd8e82c632cbdbae3b0c0ec3f2985f"
+  },
+  "export": {
+    "format": "dict containing model_state_dict plus optional scalar metadata, loadable with weights_only=True",
+    "architecture_changed": false,
+    "inference_checkpoint_is_distinct_from_optimizer_resume_checkpoint": true
+  }
+}

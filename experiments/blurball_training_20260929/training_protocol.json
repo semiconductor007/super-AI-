@@ -1,0 +1,23 @@
+{
+  "task": "Fine-tune BlurBall on user-provided pp_train_data.zip and rescore frozen public validation pipeline",
+  "training_zip_sha256": "c2cb0443bf1c84d41d455dc569c6be8cc419a1127580db11291d21b45f3ffe17",
+  "max_epochs": 8,
+  "batch_size": 8,
+  "learning_rate": 2e-05,
+  "seed": 20260929,
+  "validation_groups": [
+    "03",
+    "08",
+    "11",
+    "15",
+    "23"
+  ],
+  "supervision": "Real ball-box centers; sigma2.5 Gaussian heatmap MSE; absent labels masked",
+  "blur_angle_length_supervision": false,
+  "event_supervision": false,
+  "checkpoint_selection": "Best trained epoch >=1 by internal held-out group hit_rate_10px_at1080p at threshold 0.7; MSE tie-break",
+  "public_validation_used_for_training": false,
+  "public_validation_used_for_selection": false,
+  "evaluation": "Frozen step=1, threshold=0.7, robust and official-style; complete runs under original framework",
+  "pretraining_provenance_limitation": "Cannot establish whether original pretrained weights already saw this dataset or the current internal holdout; grouping is guaranteed only for this fine-tuning round."
+}

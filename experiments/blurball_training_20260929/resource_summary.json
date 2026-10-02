@@ -1,0 +1,106 @@
+{
+  "training_process": {
+    "exit_code": 0,
+    "status": "complete",
+    "process_wall_seconds": 700.4165246486664,
+    "invocation": {
+      "argv": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "-u",
+        "-m",
+        "training.train",
+        "--cache-dir",
+        "/mnt/storage/experiments/blurball_training_20260929/cache",
+        "--weights",
+        "/mnt/storage/experiments/blurball_20260929/artifacts/blurball_best",
+        "--run-dir",
+        "/mnt/storage/experiments/blurball_training_20260929/train_run",
+        "--runtime-package",
+        "blurball_runtime",
+        "--epochs",
+        "8",
+        "--batch-size",
+        "8",
+        "--learning-rate",
+        "0.00002",
+        "--seed",
+        "20260929",
+        "--validation-groups",
+        "03,08,11,15,23",
+        "--validation-threshold",
+        "0.7",
+        "--patience",
+        "3",
+        "--workers",
+        "4"
+      ],
+      "started_unix_time": 1790678389.0821278,
+      "cwd": "/mnt/storage/experiments/blurball_training_20260929/code",
+      "gpu_device": "cuda:0",
+      "source_hashes": {
+        "training/train.py": "c59709fa40565079771ab12813a5384b1213bd710b1f43763a5cd090ebadb9f5",
+        "training/__init__.py": "2913c69fb5a9429b7144f02366a158f6c1b704d04fb389ccd05798625b0bcc0d",
+        "training/test_supervision.py": "e7b7a3ab1d60bb24c7bbefec60d9125b750d90c53b53a9bb0ac800dd7665602d",
+        "training/prepare.py": "7aaefb918f508a2c9ede5731a10ff0f2eb5a79b2fb3449438ab005496a0551a0"
+      }
+    },
+    "finished_unix_time": 1790679089.5024045
+  },
+  "training_peak_allocated_mib": 4241.646484375,
+  "training_peak_reserved_mib": 5104.0,
+  "best_checkpoint_sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+  "groups": {
+    "train_groups": 20,
+    "validation_groups": 5
+  },
+  "gpu_peaks_mib": {
+    "training": {
+      "0": 5618.0,
+      "1": 4.0
+    },
+    "robust": {
+      "0": 1859.0,
+      "1": 4.0
+    },
+    "official": {
+      "0": 1835.0,
+      "1": 4.0
+    }
+  },
+  "evaluation": {
+    "robust": {
+      "timing": {
+        "prepare_sec": 0.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 26.5,
+        "total_sec": 27.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 26.5,
+        "infer_fps": 79.6,
+        "avg_video_fps": 78.3,
+        "p50_video_fps": 80.9,
+        "p90_video_fps": 88.3
+      },
+      "output_bytes": 1698483
+    },
+    "official": {
+      "timing": {
+        "prepare_sec": 0.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 25.4,
+        "total_sec": 26.3
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 25.4,
+        "infer_fps": 83.1,
+        "avg_video_fps": 81.9,
+        "p50_video_fps": 85.6,
+        "p90_video_fps": 92.3
+      },
+      "output_bytes": 1701289
+    }
+  }
+}

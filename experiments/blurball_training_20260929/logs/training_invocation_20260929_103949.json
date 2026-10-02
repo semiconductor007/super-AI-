@@ -1,0 +1,41 @@
+{
+  "argv": [
+    "/opt/conda/envs/conda_env/bin/python",
+    "-u",
+    "-m",
+    "training.train",
+    "--cache-dir",
+    "/mnt/storage/experiments/blurball_training_20260929/cache",
+    "--weights",
+    "/mnt/storage/experiments/blurball_20260929/artifacts/blurball_best",
+    "--run-dir",
+    "/mnt/storage/experiments/blurball_training_20260929/train_run",
+    "--runtime-package",
+    "blurball_runtime",
+    "--epochs",
+    "8",
+    "--batch-size",
+    "8",
+    "--learning-rate",
+    "0.00002",
+    "--seed",
+    "20260929",
+    "--validation-groups",
+    "03,08,11,15,23",
+    "--validation-threshold",
+    "0.7",
+    "--patience",
+    "3",
+    "--workers",
+    "4"
+  ],
+  "started_unix_time": 1790678389.0821278,
+  "cwd": "/mnt/storage/experiments/blurball_training_20260929/code",
+  "gpu_device": "cuda:0",
+  "source_hashes": {
+    "training/train.py": "c59709fa40565079771ab12813a5384b1213bd710b1f43763a5cd090ebadb9f5",
+    "training/__init__.py": "2913c69fb5a9429b7144f02366a158f6c1b704d04fb389ccd05798625b0bcc0d",
+    "training/test_supervision.py": "e7b7a3ab1d60bb24c7bbefec60d9125b750d90c53b53a9bb0ac800dd7665602d",
+    "training/prepare.py": "7aaefb918f508a2c9ede5731a10ff0f2eb5a79b2fb3449438ab005496a0551a0"
+  }
+}

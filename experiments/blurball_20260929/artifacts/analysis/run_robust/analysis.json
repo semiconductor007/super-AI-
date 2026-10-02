@@ -1,0 +1,4649 @@
+{
+  "purpose": "Post-hoc validation diagnostics only; no training or threshold selection.",
+  "run_dir": "/mnt/storage/experiments/blurball_20260929/run_robust",
+  "score_sha256": "abd74e0d33eeb4b60987b8068b8f0b8fc03838c387cd90880f6d93d3ea8b53fa",
+  "interpretation_limits": [
+    "Detector visibility is not verified ball visibility; no per-frame ball GT is available here.",
+    "A detection within ±1 frame and 50px of a contact supports event-stage investigation but does not prove the track was correct.",
+    "Nearby detection support does not imply visibility on the exact contact frame; a missing contact-frame observation can still prevent a local-turn heuristic from firing.",
+    "No nearby detection suggests missing tracking support; it does not prove whether occlusion, thresholding, or localization caused it.",
+    "Nearest-event temporal/spatial comparisons are not causal attribution and do not change the score matching.",
+    "The ±2..5-frame category is a descriptive window, not a new acceptance threshold.",
+    "False positives remain causally unresolved without inspecting frames or per-frame ball/event-type labels."
+  ],
+  "summary": {
+    "detector_visibility_rate": 0.8330962541488858,
+    "fn_nearby_detector_visibility_rate": 0.9537037037037037,
+    "fn_exact_contact_frame_visible_count": 34,
+    "fn_exact_contact_frame_within_50px_count": 34,
+    "fn_evidence_counts": {
+      "near_contact_ball_observation_exists_but_event_unmatched": 35,
+      "visible_detections_but_none_within_50px_of_contact": 1
+    },
+    "fn_event_offset_counts": {
+      "no_single_near_miss_explains_error": 32,
+      "spatially_close_event_2_to_5_frames_away": 3,
+      "event_within_time_tolerance_but_outside_spatial_tolerance": 1
+    },
+    "fp_event_offset_counts": {
+      "no_single_near_miss_explains_error": 42,
+      "spatially_close_event_2_to_5_frames_away": 3,
+      "event_within_time_tolerance_but_outside_spatial_tolerance": 1
+    },
+    "tp_signed_frame_offset_counts": {
+      "0": 45,
+      "-1": 6,
+      "1": 5
+    },
+    "tp_position_error_mean_px": 10.723556927421651,
+    "tp_position_error_max_px": 40.51957541948357
+  },
+  "per_video": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "frames": 125,
+      "detector_visible_frames": 107,
+      "detector_visibility_rate": 0.856,
+      "tp": 1,
+      "fp": 2,
+      "fn": 5,
+      "fn_nearby_detector_visible_rows": 14,
+      "fn_nearby_track_rows": 15,
+      "fn_nearby_detector_visibility_rate": 0.9333333333333333
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "frames": 116,
+      "detector_visible_frames": 105,
+      "detector_visibility_rate": 0.9051724137931034,
+      "tp": 2,
+      "fp": 5,
+      "fn": 1,
+      "fn_nearby_detector_visible_rows": 3,
+      "fn_nearby_track_rows": 3,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "frames": 178,
+      "detector_visible_frames": 148,
+      "detector_visibility_rate": 0.8314606741573034,
+      "tp": 2,
+      "fp": 3,
+      "fn": 4,
+      "fn_nearby_detector_visible_rows": 12,
+      "fn_nearby_track_rows": 12,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "frames": 101,
+      "detector_visible_frames": 81,
+      "detector_visibility_rate": 0.801980198019802,
+      "tp": 1,
+      "fp": 4,
+      "fn": 1,
+      "fn_nearby_detector_visible_rows": 3,
+      "fn_nearby_track_rows": 3,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "frames": 95,
+      "detector_visible_frames": 83,
+      "detector_visibility_rate": 0.8736842105263158,
+      "tp": 2,
+      "fp": 2,
+      "fn": 2,
+      "fn_nearby_detector_visible_rows": 6,
+      "fn_nearby_track_rows": 6,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "frames": 197,
+      "detector_visible_frames": 152,
+      "detector_visibility_rate": 0.7715736040609137,
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "fn_nearby_detector_visible_rows": 6,
+      "fn_nearby_track_rows": 6,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "frames": 89,
+      "detector_visible_frames": 64,
+      "detector_visibility_rate": 0.7191011235955056,
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "fn_nearby_detector_visible_rows": 0,
+      "fn_nearby_track_rows": 0,
+      "fn_nearby_detector_visibility_rate": null
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "frames": 131,
+      "detector_visible_frames": 128,
+      "detector_visibility_rate": 0.9770992366412213,
+      "tp": 5,
+      "fp": 5,
+      "fn": 2,
+      "fn_nearby_detector_visible_rows": 6,
+      "fn_nearby_track_rows": 6,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "frames": 113,
+      "detector_visible_frames": 91,
+      "detector_visibility_rate": 0.8053097345132744,
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "fn_nearby_detector_visible_rows": 8,
+      "fn_nearby_track_rows": 9,
+      "fn_nearby_detector_visibility_rate": 0.8888888888888888
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "frames": 68,
+      "detector_visible_frames": 67,
+      "detector_visibility_rate": 0.9852941176470589,
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "fn_nearby_detector_visible_rows": 3,
+      "fn_nearby_track_rows": 3,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "frames": 208,
+      "detector_visible_frames": 123,
+      "detector_visibility_rate": 0.5913461538461539,
+      "tp": 4,
+      "fp": 3,
+      "fn": 2,
+      "fn_nearby_detector_visible_rows": 6,
+      "fn_nearby_track_rows": 6,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "frames": 98,
+      "detector_visible_frames": 68,
+      "detector_visibility_rate": 0.6938775510204082,
+      "tp": 1,
+      "fp": 2,
+      "fn": 4,
+      "fn_nearby_detector_visible_rows": 11,
+      "fn_nearby_track_rows": 12,
+      "fn_nearby_detector_visibility_rate": 0.9166666666666666
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "frames": 221,
+      "detector_visible_frames": 216,
+      "detector_visibility_rate": 0.9773755656108597,
+      "tp": 12,
+      "fp": 5,
+      "fn": 3,
+      "fn_nearby_detector_visible_rows": 9,
+      "fn_nearby_track_rows": 9,
+      "fn_nearby_detector_visibility_rate": 1.0
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "frames": 191,
+      "detector_visible_frames": 161,
+      "detector_visibility_rate": 0.8429319371727748,
+      "tp": 8,
+      "fp": 5,
+      "fn": 3,
+      "fn_nearby_detector_visible_rows": 7,
+      "fn_nearby_track_rows": 9,
+      "fn_nearby_detector_visibility_rate": 0.7777777777777778
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "frames": 178,
+      "detector_visible_frames": 163,
+      "detector_visibility_rate": 0.9157303370786517,
+      "tp": 4,
+      "fp": 4,
+      "fn": 3,
+      "fn_nearby_detector_visible_rows": 9,
+      "fn_nearby_track_rows": 9,
+      "fn_nearby_detector_visibility_rate": 1.0
+    }
+  ],
+  "per_angle": [
+    {
+      "angle": "0度",
+      "detector_visibility_rate": 0.8520325203252033,
+      "fn_nearby_detector_visibility_rate": 0.9743589743589743,
+      "fn_evidence_counts": {
+        "near_contact_ball_observation_exists_but_event_unmatched": 13
+      }
+    },
+    {
+      "angle": "45度",
+      "detector_visibility_rate": 0.7665929203539823,
+      "fn_nearby_detector_visibility_rate": 0.9523809523809523,
+      "fn_evidence_counts": {
+        "near_contact_ball_observation_exists_but_event_unmatched": 13,
+        "visible_detections_but_none_within_50px_of_contact": 1
+      }
+    },
+    {
+      "angle": "90度",
+      "detector_visibility_rate": 0.9152542372881356,
+      "fn_nearby_detector_visibility_rate": 0.9259259259259259,
+      "fn_evidence_counts": {
+        "near_contact_ball_observation_exists_but_event_unmatched": 9
+      }
+    }
+  ],
+  "errors": [
+    {
+      "kind": "FN",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 23,
+      "source_line": 1,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 23,
+        "x": 1096.7,
+        "y": 367.69,
+        "valid": true,
+        "_line": 1
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.6712248095480797,
+        "closest_detection_frame_id": 23
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.6712248095480797,
+        "closest_detection_frame_id": 23
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.6712248095480797,
+        "closest_detection_frame_id": 23
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 1,
+        "frame_id": 18,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 53.09615783251536
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 45,
+      "source_line": 3,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 45,
+        "x": 1005.83,
+        "y": 354.7,
+        "valid": true,
+        "_line": 3
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.828888808702725,
+        "closest_detection_frame_id": 45
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.828888808702725,
+        "closest_detection_frame_id": 45
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.828888808702725,
+        "closest_detection_frame_id": 45
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 2,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": 13,
+        "position_error_px": 175.84277672288465
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 66,
+      "source_line": 5,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 66,
+        "x": 927.95,
+        "y": 354.8,
+        "valid": true,
+        "_line": 5
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.283607127812071,
+        "closest_detection_frame_id": 66
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.283607127812071,
+        "closest_detection_frame_id": 66
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.283607127812071,
+        "closest_detection_frame_id": 66
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 2,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": -8,
+        "position_error_px": 222.25218910346828
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 76,
+      "source_line": 6,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 76,
+        "x": 957.97,
+        "y": 460.37,
+        "valid": true,
+        "_line": 6
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.434922624674397,
+        "closest_detection_frame_id": 76
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.434922624674397,
+        "closest_detection_frame_id": 76
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.434922624674397,
+        "closest_detection_frame_id": 76
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 3,
+        "frame_id": 90,
+        "signed_frame_offset_other_minus_reference": 14,
+        "position_error_px": 230.89708593320051
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 87,
+      "source_line": 7,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 87,
+        "x": 1103.54,
+        "y": 345.93,
+        "valid": true,
+        "_line": 7
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 9.73724640417067,
+        "closest_detection_frame_id": 87
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 2,
+        "detector_visibility_rate": 0.6666666666666666,
+        "min_distance_to_gt_contact_px": 9.73724640417067,
+        "closest_detection_frame_id": 87
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 3,
+        "detector_visibility_rate": 0.6,
+        "min_distance_to_gt_contact_px": 9.73724640417067,
+        "closest_detection_frame_id": 87
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 3,
+        "frame_id": 90,
+        "signed_frame_offset_other_minus_reference": 3,
+        "position_error_px": 67.09832428212128
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 18,
+      "source_line": 1,
+      "prediction": {
+        "video_id": "v000001",
+        "frame_id": 18,
+        "x": 1121.2500462133378,
+        "y": 320.61031003183683,
+        "_line": 1
+      },
+      "nearest_valid_gt": {
+        "event_line": 1,
+        "frame_id": 23,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 53.09615783251536
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 90,
+      "source_line": 3,
+      "prediction": {
+        "video_id": "v000001",
+        "frame_id": 90,
+        "x": 1168.0197236464883,
+        "y": 364.49206777116177,
+        "_line": 3
+      },
+      "nearest_valid_gt": {
+        "event_line": 7,
+        "frame_id": 87,
+        "signed_frame_offset_other_minus_reference": -3,
+        "position_error_px": 67.09832428212128
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 25,
+      "source_line": 8,
+      "gt": {
+        "video_id": "v000010",
+        "frame_id": 25,
+        "x": 1066.33,
+        "y": 443.53,
+        "valid": true,
+        "_line": 8
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.559565716599115,
+        "closest_detection_frame_id": 25
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.559565716599115,
+        "closest_detection_frame_id": 25
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.559565716599115,
+        "closest_detection_frame_id": 25
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 4,
+        "frame_id": 21,
+        "signed_frame_offset_other_minus_reference": -4,
+        "position_error_px": 77.77995694355413
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 21,
+      "source_line": 4,
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 21,
+        "x": 1143.2192936172842,
+        "y": 455.26704516376185,
+        "_line": 4
+      },
+      "nearest_valid_gt": {
+        "event_line": 8,
+        "frame_id": 25,
+        "signed_frame_offset_other_minus_reference": 4,
+        "position_error_px": 77.77995694355413
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 50,
+      "source_line": 6,
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 50,
+        "x": 1005.0,
+        "y": 446.25,
+        "_line": 6
+      },
+      "nearest_valid_gt": {
+        "event_line": 9,
+        "frame_id": 35,
+        "signed_frame_offset_other_minus_reference": -15,
+        "position_error_px": 113.9166335527872
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 77,
+      "source_line": 8,
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 77,
+        "x": 960.0749330263614,
+        "y": 361.97117387744424,
+        "_line": 8
+      },
+      "nearest_valid_gt": {
+        "event_line": 11,
+        "frame_id": 66,
+        "signed_frame_offset_other_minus_reference": -11,
+        "position_error_px": 19.942675603003472
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 96,
+      "source_line": 9,
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 96,
+        "x": 1279.3593530932817,
+        "y": 457.9408215152007,
+        "_line": 9
+      },
+      "nearest_valid_gt": {
+        "event_line": 11,
+        "frame_id": 66,
+        "signed_frame_offset_other_minus_reference": -30,
+        "position_error_px": 319.2806535096914
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 107,
+      "source_line": 10,
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 107,
+        "x": 1434.3346937829808,
+        "y": 461.23047093165866,
+        "_line": 10
+      },
+      "nearest_valid_gt": {
+        "event_line": 11,
+        "frame_id": 66,
+        "signed_frame_offset_other_minus_reference": -41,
+        "position_error_px": 471.5926435427737
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 54,
+      "source_line": 15,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 54,
+        "x": 874.69,
+        "y": 481.17,
+        "valid": true,
+        "_line": 15
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 20.043316642204417,
+        "closest_detection_frame_id": 54
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.5572726449452534,
+        "closest_detection_frame_id": 53
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.047386364162667,
+        "closest_detection_frame_id": 52
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 12,
+        "frame_id": 52,
+        "signed_frame_offset_other_minus_reference": -2,
+        "position_error_px": 2.047386364162667
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 67,
+      "source_line": 16,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 67,
+        "x": 1090.35,
+        "y": 603.29,
+        "valid": true,
+        "_line": 16
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 20.774327835190416,
+        "closest_detection_frame_id": 67
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 19.149804980620367,
+        "closest_detection_frame_id": 66
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 19.149804980620367,
+        "closest_detection_frame_id": 66
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 13,
+        "frame_id": 73,
+        "signed_frame_offset_other_minus_reference": 6,
+        "position_error_px": 97.52338300666435
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 77,
+      "source_line": 17,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 77,
+        "x": 968.82,
+        "y": 469.96,
+        "valid": true,
+        "_line": 17
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 31.862845768740804,
+        "closest_detection_frame_id": 77
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 11.772909570017166,
+        "closest_detection_frame_id": 76
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 11.772909570017166,
+        "closest_detection_frame_id": 76
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 13,
+        "frame_id": 73,
+        "signed_frame_offset_other_minus_reference": -4,
+        "position_error_px": 111.10078977666753
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 90,
+      "source_line": 18,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 90,
+        "x": 860.71,
+        "y": 586.02,
+        "valid": true,
+        "_line": 18
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.904165614975466,
+        "closest_detection_frame_id": 90
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.904165614975466,
+        "closest_detection_frame_id": 90
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.904165614975466,
+        "closest_detection_frame_id": 90
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 14,
+        "frame_id": 99,
+        "signed_frame_offset_other_minus_reference": 9,
+        "position_error_px": 104.89538327003855
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 52,
+      "source_line": 12,
+      "prediction": {
+        "video_id": "v000019",
+        "frame_id": 52,
+        "x": 876.196728155333,
+        "y": 482.5562038775326,
+        "_line": 12
+      },
+      "nearest_valid_gt": {
+        "event_line": 15,
+        "frame_id": 54,
+        "signed_frame_offset_other_minus_reference": 2,
+        "position_error_px": 2.047386364162667
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 73,
+      "source_line": 13,
+      "prediction": {
+        "video_id": "v000019",
+        "frame_id": 73,
+        "x": 1073.4805532288447,
+        "y": 507.2367231235721,
+        "_line": 13
+      },
+      "nearest_valid_gt": {
+        "event_line": 17,
+        "frame_id": 77,
+        "signed_frame_offset_other_minus_reference": 4,
+        "position_error_px": 111.10078977666753
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 99,
+      "source_line": 14,
+      "prediction": {
+        "video_id": "v000019",
+        "frame_id": 99,
+        "x": 792.2381731421759,
+        "y": 665.4847743224659,
+        "_line": 14
+      },
+      "nearest_valid_gt": {
+        "event_line": 18,
+        "frame_id": 90,
+        "signed_frame_offset_other_minus_reference": -9,
+        "position_error_px": 104.89538327003855
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 35,
+      "source_line": 21,
+      "gt": {
+        "video_id": "v000028",
+        "frame_id": 35,
+        "x": 893.61,
+        "y": 600.73,
+        "valid": true,
+        "_line": 21
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.902250024789474,
+        "closest_detection_frame_id": 35
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 1.0795318526413524,
+        "closest_detection_frame_id": 34
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 4,
+        "detector_visibility_rate": 0.8,
+        "min_distance_to_gt_contact_px": 1.0795318526413524,
+        "closest_detection_frame_id": 34
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 17,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": 23,
+        "position_error_px": 32.298930953298445
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 7,
+      "source_line": 16,
+      "prediction": {
+        "video_id": "v000028",
+        "frame_id": 7,
+        "x": 1026.4453813039327,
+        "y": 616.0614458476516,
+        "_line": 16
+      },
+      "nearest_valid_gt": {
+        "event_line": 21,
+        "frame_id": 35,
+        "signed_frame_offset_other_minus_reference": 28,
+        "position_error_px": 133.71720815938633
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 66,
+      "source_line": 18,
+      "prediction": {
+        "video_id": "v000028",
+        "frame_id": 66,
+        "x": 1024.1962049556228,
+        "y": 590.901966130761,
+        "_line": 18
+      },
+      "nearest_valid_gt": {
+        "event_line": 22,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": -8,
+        "position_error_px": 110.22536570120596
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 84,
+      "source_line": 19,
+      "prediction": {
+        "video_id": "v000028",
+        "frame_id": 84,
+        "x": 1339.1846774158405,
+        "y": 811.4625992737169,
+        "_line": 19
+      },
+      "nearest_valid_gt": {
+        "event_line": 22,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": -26,
+        "position_error_px": 482.64914861472295
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 96,
+      "source_line": 20,
+      "prediction": {
+        "video_id": "v000028",
+        "frame_id": 96,
+        "x": 1569.4733393408665,
+        "y": 866.4034838371597,
+        "_line": 20
+      },
+      "nearest_valid_gt": {
+        "event_line": 22,
+        "frame_id": 58,
+        "signed_frame_offset_other_minus_reference": -38,
+        "position_error_px": 714.0413437227371
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 45,
+      "source_line": 25,
+      "gt": {
+        "video_id": "v000037",
+        "frame_id": 45,
+        "x": 957.38,
+        "y": 401.94,
+        "valid": true,
+        "_line": 25
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 10.297773150762284,
+        "closest_detection_frame_id": 45
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 6.148630316265803,
+        "closest_detection_frame_id": 44
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 6.148630316265803,
+        "closest_detection_frame_id": 44
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 22,
+        "frame_id": 35,
+        "signed_frame_offset_other_minus_reference": -10,
+        "position_error_px": 94.86226517424392
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 64,
+      "source_line": 26,
+      "gt": {
+        "video_id": "v000037",
+        "frame_id": 64,
+        "x": 1104.7,
+        "y": 392.26,
+        "valid": true,
+        "_line": 26
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.501887665924714,
+        "closest_detection_frame_id": 64
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.501887665924714,
+        "closest_detection_frame_id": 64
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.501887665924714,
+        "closest_detection_frame_id": 64
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 23,
+        "frame_id": 78,
+        "signed_frame_offset_other_minus_reference": 14,
+        "position_error_px": 282.29012696137147
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 78,
+      "source_line": 23,
+      "prediction": {
+        "video_id": "v000037",
+        "frame_id": 78,
+        "x": 1379.4356866638848,
+        "y": 327.3907603467485,
+        "_line": 23
+      },
+      "nearest_valid_gt": {
+        "event_line": 26,
+        "frame_id": 64,
+        "signed_frame_offset_other_minus_reference": -14,
+        "position_error_px": 282.29012696137147
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 90,
+      "source_line": 24,
+      "prediction": {
+        "video_id": "v000037",
+        "frame_id": 90,
+        "x": 1537.4969589412037,
+        "y": 206.1909588016163,
+        "_line": 24
+      },
+      "nearest_valid_gt": {
+        "event_line": 26,
+        "frame_id": 64,
+        "signed_frame_offset_other_minus_reference": -26,
+        "position_error_px": 471.0996664838978
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 112,
+      "source_line": 30,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 112,
+        "x": 908.91,
+        "y": 607.1,
+        "valid": true,
+        "_line": 30
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 25.779816687340602,
+        "closest_detection_frame_id": 112
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 25.779816687340602,
+        "closest_detection_frame_id": 112
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 25.779816687340602,
+        "closest_detection_frame_id": 112
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 28,
+        "frame_id": 115,
+        "signed_frame_offset_other_minus_reference": 3,
+        "position_error_px": 92.42451061823287
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 142,
+      "source_line": 32,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 142,
+        "x": 574.36,
+        "y": 588.37,
+        "valid": true,
+        "_line": 32
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 11.494292158702017,
+        "closest_detection_frame_id": 142
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 11.494292158702017,
+        "closest_detection_frame_id": 142
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 11.494292158702017,
+        "closest_detection_frame_id": 142
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 29,
+        "frame_id": 129,
+        "signed_frame_offset_other_minus_reference": -13,
+        "position_error_px": 445.1373501032254
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 115,
+      "source_line": 28,
+      "prediction": {
+        "video_id": "v000038",
+        "frame_id": 115,
+        "x": 836.0333454348491,
+        "y": 663.944378635108,
+        "_line": 28
+      },
+      "nearest_valid_gt": {
+        "event_line": 30,
+        "frame_id": 112,
+        "signed_frame_offset_other_minus_reference": -3,
+        "position_error_px": 92.42451061823287
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000047",
+      "angle": "45度",
+      "anchor_frame": 29,
+      "source_line": 32,
+      "prediction": {
+        "video_id": "v000047",
+        "frame_id": 29,
+        "x": 1165.8179667409652,
+        "y": 520.923604805839,
+        "_line": 32
+      },
+      "nearest_valid_gt": {
+        "event_line": 35,
+        "frame_id": 36,
+        "signed_frame_offset_other_minus_reference": 7,
+        "position_error_px": 47.93610553941244
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000047",
+      "angle": "45度",
+      "anchor_frame": 42,
+      "source_line": 34,
+      "prediction": {
+        "video_id": "v000047",
+        "frame_id": 42,
+        "x": 1235.6101021236873,
+        "y": 521.5761989517861,
+        "_line": 34
+      },
+      "nearest_valid_gt": {
+        "event_line": 35,
+        "frame_id": 36,
+        "signed_frame_offset_other_minus_reference": -6,
+        "position_error_px": 35.782385943226146
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 10,
+      "source_line": 38,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 10,
+        "x": 880.61,
+        "y": 565.97,
+        "valid": true,
+        "_line": 38
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.012908188846684,
+        "closest_detection_frame_id": 10
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.012908188846684,
+        "closest_detection_frame_id": 10
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.012908188846684,
+        "closest_detection_frame_id": 10
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 36,
+        "frame_id": 6,
+        "signed_frame_offset_other_minus_reference": -4,
+        "position_error_px": 126.70903771131482
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 64,
+      "source_line": 42,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 64,
+        "x": 1143.28,
+        "y": 600.27,
+        "valid": true,
+        "_line": 42
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 5.021976678071105,
+        "closest_detection_frame_id": 64
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 5.021976678071105,
+        "closest_detection_frame_id": 64
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 5.021976678071105,
+        "closest_detection_frame_id": 64
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 41,
+        "frame_id": 67,
+        "signed_frame_offset_other_minus_reference": 3,
+        "position_error_px": 188.85611561122377
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 6,
+      "source_line": 36,
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 6,
+        "x": 753.9022523586318,
+        "y": 565.3982261122145,
+        "_line": 36
+      },
+      "nearest_valid_gt": {
+        "event_line": 38,
+        "frame_id": 10,
+        "signed_frame_offset_other_minus_reference": 4,
+        "position_error_px": 126.70903771131482
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 39,
+      "source_line": 39,
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 39,
+        "x": 955.2888688185483,
+        "y": 542.7856291156859,
+        "_line": 39
+      },
+      "nearest_valid_gt": {
+        "event_line": 40,
+        "frame_id": 33,
+        "signed_frame_offset_other_minus_reference": -6,
+        "position_error_px": 42.05006428679482
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 67,
+      "source_line": 41,
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 67,
+        "x": 957.2412135554408,
+        "y": 632.7692667916621,
+        "_line": 41
+      },
+      "nearest_valid_gt": {
+        "event_line": 42,
+        "frame_id": 64,
+        "signed_frame_offset_other_minus_reference": -3,
+        "position_error_px": 188.85611561122377
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 97,
+      "source_line": 43,
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 97,
+        "x": 1075.4077476552334,
+        "y": 414.82592655852693,
+        "_line": 43
+      },
+      "nearest_valid_gt": {
+        "event_line": 44,
+        "frame_id": 107,
+        "signed_frame_offset_other_minus_reference": 10,
+        "position_error_px": 266.12604273591216
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 114,
+      "source_line": 45,
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 114,
+        "x": 642.9597967756262,
+        "y": 616.434846059133,
+        "_line": 45
+      },
+      "nearest_valid_gt": {
+        "event_line": 44,
+        "frame_id": 107,
+        "signed_frame_offset_other_minus_reference": -7,
+        "position_error_px": 223.13921086639007
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 2,
+      "source_line": 45,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 2,
+        "x": 1033.51,
+        "y": 570.87,
+        "valid": true,
+        "_line": 45
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.956915073363123,
+        "closest_detection_frame_id": 2
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 2,
+        "detector_visibility_rate": 0.6666666666666666,
+        "min_distance_to_gt_contact_px": 4.956915073363123,
+        "closest_detection_frame_id": 2
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 3,
+        "detector_visibility_rate": 0.6,
+        "min_distance_to_gt_contact_px": 4.956915073363123,
+        "closest_detection_frame_id": 2
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 46,
+        "frame_id": 13,
+        "signed_frame_offset_other_minus_reference": 11,
+        "position_error_px": 96.13144467934421
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 50,
+      "source_line": 49,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 50,
+        "x": 810.05,
+        "y": 571.85,
+        "valid": true,
+        "_line": 49
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.714043338154188,
+        "closest_detection_frame_id": 50
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.714043338154188,
+        "closest_detection_frame_id": 50
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.714043338154188,
+        "closest_detection_frame_id": 50
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 48,
+        "frame_id": 54,
+        "signed_frame_offset_other_minus_reference": 4,
+        "position_error_px": 285.1468654639598
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 83,
+      "source_line": 52,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 83,
+        "x": 1174.64,
+        "y": 473.85,
+        "valid": true,
+        "_line": 52
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 9.175105381458813,
+        "closest_detection_frame_id": 83
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 9.175105381458813,
+        "closest_detection_frame_id": 83
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 9.175105381458813,
+        "closest_detection_frame_id": 83
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 51,
+        "frame_id": 89,
+        "signed_frame_offset_other_minus_reference": 6,
+        "position_error_px": 59.26306199006297
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 54,
+      "source_line": 48,
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 54,
+        "x": 525.000021737341,
+        "y": 564.4173170134069,
+        "_line": 48
+      },
+      "nearest_valid_gt": {
+        "event_line": 49,
+        "frame_id": 50,
+        "signed_frame_offset_other_minus_reference": -4,
+        "position_error_px": 285.1468654639598
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 89,
+      "source_line": 51,
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 89,
+        "x": 1122.667585798486,
+        "y": 502.32768737984713,
+        "_line": 51
+      },
+      "nearest_valid_gt": {
+        "event_line": 52,
+        "frame_id": 83,
+        "signed_frame_offset_other_minus_reference": -6,
+        "position_error_px": 59.26306199006297
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000075",
+      "angle": "45度",
+      "anchor_frame": 18,
+      "source_line": 54,
+      "gt": {
+        "video_id": "v000075",
+        "frame_id": 18,
+        "x": 1143.28,
+        "y": 548.33,
+        "valid": true,
+        "_line": 54
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 0.9000872799627014,
+        "closest_detection_frame_id": 18
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 0.9000872799627014,
+        "closest_detection_frame_id": 18
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 0.9000872799627014,
+        "closest_detection_frame_id": 18
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 53,
+        "frame_id": 23,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 9.03064186273031
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000075",
+      "angle": "45度",
+      "anchor_frame": 23,
+      "source_line": 53,
+      "prediction": {
+        "video_id": "v000075",
+        "frame_id": 23,
+        "x": 1151.7230557037265,
+        "y": 545.1257367716324,
+        "_line": 53
+      },
+      "nearest_valid_gt": {
+        "event_line": 54,
+        "frame_id": 18,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 9.03064186273031
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 7,
+      "source_line": 57,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 7,
+        "x": 1081.53,
+        "y": 422.89,
+        "valid": true,
+        "_line": 57
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.230030884653535,
+        "closest_detection_frame_id": 7
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.230030884653535,
+        "closest_detection_frame_id": 7
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 3.230030884653535,
+        "closest_detection_frame_id": 7
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 56,
+        "frame_id": 21,
+        "signed_frame_offset_other_minus_reference": 14,
+        "position_error_px": 191.63740741596888
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 16,
+      "source_line": 58,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 16,
+        "x": 1029.59,
+        "y": 568.91,
+        "valid": true,
+        "_line": 58
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.8018257318087945,
+        "closest_detection_frame_id": 16
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.8018257318087945,
+        "closest_detection_frame_id": 16
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 2.8018257318087945,
+        "closest_detection_frame_id": 16
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 56,
+        "frame_id": 21,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 45.96938085921849
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 21,
+      "source_line": 56,
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 21,
+        "x": 1047.1080292157271,
+        "y": 611.4106191599229,
+        "_line": 56
+      },
+      "nearest_valid_gt": {
+        "event_line": 58,
+        "frame_id": 16,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 45.96938085921849
+      },
+      "event_offset_evidence": "spatially_close_event_2_to_5_frames_away",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 154,
+      "source_line": 61,
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 154,
+        "x": 1307.0031932318284,
+        "y": 417.68534247956023,
+        "_line": 61
+      },
+      "nearest_valid_gt": {
+        "event_line": 62,
+        "frame_id": 128,
+        "signed_frame_offset_other_minus_reference": -26,
+        "position_error_px": 447.02091691227645
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 202,
+      "source_line": 62,
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 202,
+        "x": 705.8893559973018,
+        "y": 428.89925759595155,
+        "_line": 62
+      },
+      "nearest_valid_gt": {
+        "event_line": 62,
+        "frame_id": 128,
+        "signed_frame_offset_other_minus_reference": -74,
+        "position_error_px": 177.42082351668353
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 43,
+      "source_line": 63,
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 43,
+        "x": 1120.74,
+        "y": 560.09,
+        "valid": true,
+        "_line": 63
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 5.557238914455409,
+        "closest_detection_frame_id": 43
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 5.557238914455409,
+        "closest_detection_frame_id": 43
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 4,
+        "detector_visibility_rate": 0.8,
+        "min_distance_to_gt_contact_px": 5.557238914455409,
+        "closest_detection_frame_id": 43
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 63,
+        "frame_id": 52,
+        "signed_frame_offset_other_minus_reference": 9,
+        "position_error_px": 235.626553303938
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 67,
+      "source_line": 65,
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 67,
+        "x": 1191.3,
+        "y": 564.01,
+        "valid": true,
+        "_line": 65
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.764854673483883,
+        "closest_detection_frame_id": 67
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.764854673483883,
+        "closest_detection_frame_id": 67
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.764854673483883,
+        "closest_detection_frame_id": 67
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 64,
+        "frame_id": 70,
+        "signed_frame_offset_other_minus_reference": 3,
+        "position_error_px": 142.04665323546845
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 79,
+      "source_line": 66,
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 79,
+        "x": 787.5,
+        "y": 442.49,
+        "valid": true,
+        "_line": 66
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 0,
+        "detector_visibility_rate": 0.0,
+        "min_distance_to_gt_contact_px": null,
+        "closest_detection_frame_id": null
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 2,
+        "detector_visibility_rate": 0.6666666666666666,
+        "min_distance_to_gt_contact_px": 50.77896875003214,
+        "closest_detection_frame_id": 78
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 4,
+        "detector_visibility_rate": 0.8,
+        "min_distance_to_gt_contact_px": 21.310306124691714,
+        "closest_detection_frame_id": 81
+      },
+      "evidence_category": "visible_detections_but_none_within_50px_of_contact",
+      "nearest_prediction": {
+        "event_line": 64,
+        "frame_id": 70,
+        "signed_frame_offset_other_minus_reference": -9,
+        "position_error_px": 556.6981250346665
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 87,
+      "source_line": 67,
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 87,
+        "x": 1004.1,
+        "y": 577.73,
+        "valid": true,
+        "_line": 67
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.054403354805314,
+        "closest_detection_frame_id": 87
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.054403354805314,
+        "closest_detection_frame_id": 87
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 7.054403354805314,
+        "closest_detection_frame_id": 87
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 65,
+        "frame_id": 92,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 186.11771023426638
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 70,
+      "source_line": 64,
+      "prediction": {
+        "video_id": "v000094",
+        "frame_id": 70,
+        "x": 1303.7627791058871,
+        "y": 650.7819713454629,
+        "_line": 64
+      },
+      "nearest_valid_gt": {
+        "event_line": 65,
+        "frame_id": 67,
+        "signed_frame_offset_other_minus_reference": -3,
+        "position_error_px": 142.04665323546845
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 92,
+      "source_line": 65,
+      "prediction": {
+        "video_id": "v000094",
+        "frame_id": 92,
+        "x": 1172.079043272284,
+        "y": 657.8726421087706,
+        "_line": 65
+      },
+      "nearest_valid_gt": {
+        "event_line": 67,
+        "frame_id": 87,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 186.11771023426638
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 95,
+      "source_line": 75,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 95,
+        "x": 803.12,
+        "y": 688.75,
+        "valid": true,
+        "_line": 75
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 23.655146641145933,
+        "closest_detection_frame_id": 95
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 23.655146641145933,
+        "closest_detection_frame_id": 95
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 23.655146641145933,
+        "closest_detection_frame_id": 95
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 73,
+        "frame_id": 100,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 322.53763815607897
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 107,
+      "source_line": 76,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 107,
+        "x": 1100.02,
+        "y": 672.78,
+        "valid": true,
+        "_line": 76
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 19.43446125644388,
+        "closest_detection_frame_id": 107
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 19.43446125644388,
+        "closest_detection_frame_id": 107
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 19.43446125644388,
+        "closest_detection_frame_id": 107
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 74,
+        "frame_id": 106,
+        "signed_frame_offset_other_minus_reference": -1,
+        "position_error_px": 62.51074661606981
+      },
+      "event_offset_evidence": "event_within_time_tolerance_but_outside_spatial_tolerance"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 131,
+      "source_line": 78,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 131,
+        "x": 1107.99,
+        "y": 698.28,
+        "valid": true,
+        "_line": 78
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.342598661070362,
+        "closest_detection_frame_id": 131
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.342598661070362,
+        "closest_detection_frame_id": 131
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 8.342598661070362,
+        "closest_detection_frame_id": 131
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 76,
+        "frame_id": 135,
+        "signed_frame_offset_other_minus_reference": 4,
+        "position_error_px": 229.62928320953512
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 100,
+      "source_line": 73,
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 100,
+        "x": 481.5644041347809,
+        "y": 713.900085388833,
+        "_line": 73
+      },
+      "nearest_valid_gt": {
+        "event_line": 75,
+        "frame_id": 95,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 322.53763815607897
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 106,
+      "source_line": 74,
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 106,
+        "x": 1037.871357236989,
+        "y": 666.0613955902929,
+        "_line": 74
+      },
+      "nearest_valid_gt": {
+        "event_line": 76,
+        "frame_id": 107,
+        "signed_frame_offset_other_minus_reference": 1,
+        "position_error_px": 62.51074661606981
+      },
+      "event_offset_evidence": "event_within_time_tolerance_but_outside_spatial_tolerance",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 135,
+      "source_line": 76,
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 135,
+        "x": 1337.498466331872,
+        "y": 690.8320748314104,
+        "_line": 76
+      },
+      "nearest_valid_gt": {
+        "event_line": 78,
+        "frame_id": 131,
+        "signed_frame_offset_other_minus_reference": -4,
+        "position_error_px": 229.62928320953512
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 190,
+      "source_line": 81,
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 190,
+        "x": 624.3515163320518,
+        "y": 673.0963089230094,
+        "_line": 81
+      },
+      "nearest_valid_gt": {
+        "event_line": 82,
+        "frame_id": 178,
+        "signed_frame_offset_other_minus_reference": -12,
+        "position_error_px": 486.9485921798798
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 210,
+      "source_line": 82,
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 210,
+        "x": 962.2170221377781,
+        "y": 885.1798634615784,
+        "_line": 82
+      },
+      "nearest_valid_gt": {
+        "event_line": 82,
+        "frame_id": 178,
+        "signed_frame_offset_other_minus_reference": -32,
+        "position_error_px": 290.75770827553947
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 7,
+      "source_line": 85,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 7,
+        "x": 1139.24,
+        "y": 486.59,
+        "valid": true,
+        "_line": 85
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 0,
+        "detector_visibility_rate": 0.0,
+        "min_distance_to_gt_contact_px": null,
+        "closest_detection_frame_id": null
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 1,
+        "detector_visibility_rate": 0.3333333333333333,
+        "min_distance_to_gt_contact_px": 14.570788539297158,
+        "closest_detection_frame_id": 8
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 2,
+        "detector_visibility_rate": 0.4,
+        "min_distance_to_gt_contact_px": 14.570788539297158,
+        "closest_detection_frame_id": 8
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 83,
+        "frame_id": 18,
+        "signed_frame_offset_other_minus_reference": 11,
+        "position_error_px": 225.76956958927207
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 134,
+      "source_line": 93,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 134,
+        "x": 1159.75,
+        "y": 485.01,
+        "valid": true,
+        "_line": 93
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 16.23642699943024,
+        "closest_detection_frame_id": 134
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 16.23642699943024,
+        "closest_detection_frame_id": 134
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 16.23642699943024,
+        "closest_detection_frame_id": 134
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 92,
+        "frame_id": 128,
+        "signed_frame_offset_other_minus_reference": -6,
+        "position_error_px": 623.8499345076898
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 158,
+      "source_line": 95,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 158,
+        "x": 1156.02,
+        "y": 450.65,
+        "valid": true,
+        "_line": 95
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 18.596797546611885,
+        "closest_detection_frame_id": 158
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 18.596797546611885,
+        "closest_detection_frame_id": 158
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 18.596797546611885,
+        "closest_detection_frame_id": 158
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 94,
+        "frame_id": 164,
+        "signed_frame_offset_other_minus_reference": 6,
+        "position_error_px": 214.99670163726918
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 51,
+      "source_line": 86,
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 51,
+        "x": 1446.871400043935,
+        "y": 626.377247229268,
+        "_line": 86
+      },
+      "nearest_valid_gt": {
+        "event_line": 88,
+        "frame_id": 44,
+        "signed_frame_offset_other_minus_reference": -7,
+        "position_error_px": 614.3898469535432
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 68,
+      "source_line": 88,
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 68,
+        "x": 1151.25,
+        "y": 517.5,
+        "_line": 88
+      },
+      "nearest_valid_gt": {
+        "event_line": 89,
+        "frame_id": 60,
+        "signed_frame_offset_other_minus_reference": -8,
+        "position_error_px": 55.843081039641746
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 128,
+      "source_line": 92,
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 128,
+        "x": 536.4319025093309,
+        "y": 510.764419540374,
+        "_line": 92
+      },
+      "nearest_valid_gt": {
+        "event_line": 93,
+        "frame_id": 134,
+        "signed_frame_offset_other_minus_reference": 6,
+        "position_error_px": 623.8499345076898
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 164,
+      "source_line": 94,
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 164,
+        "x": 1341.8404407762819,
+        "y": 558.7903971909353,
+        "_line": 94
+      },
+      "nearest_valid_gt": {
+        "event_line": 95,
+        "frame_id": 158,
+        "signed_frame_offset_other_minus_reference": -6,
+        "position_error_px": 214.99670163726918
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 173,
+      "source_line": 95,
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 173,
+        "x": 1600.1465089723213,
+        "y": 547.1303931239509,
+        "_line": 95
+      },
+      "nearest_valid_gt": {
+        "event_line": 95,
+        "frame_id": 158,
+        "signed_frame_offset_other_minus_reference": -15,
+        "position_error_px": 454.48522773495455
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 38,
+      "source_line": 97,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 38,
+        "x": 851.39,
+        "y": 624.47,
+        "valid": true,
+        "_line": 97
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.8094343715267645,
+        "closest_detection_frame_id": 38
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.8094343715267645,
+        "closest_detection_frame_id": 38
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 4.8094343715267645,
+        "closest_detection_frame_id": 38
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 97,
+        "frame_id": 43,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 100.18963671736233
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 89,
+      "source_line": 100,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 89,
+        "x": 1152.19,
+        "y": 551.03,
+        "valid": true,
+        "_line": 100
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.758141060325666,
+        "closest_detection_frame_id": 89
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.758141060325666,
+        "closest_detection_frame_id": 89
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 21.758141060325666,
+        "closest_detection_frame_id": 89
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 100,
+        "frame_id": 77,
+        "signed_frame_offset_other_minus_reference": -12,
+        "position_error_px": 333.1298405479361
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FN",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 111,
+      "source_line": 101,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 111,
+        "x": 757.05,
+        "y": 622.14,
+        "valid": true,
+        "_line": 101
+      },
+      "at_contact_track": {
+        "window_radius_frames": 0,
+        "available_rows": 1,
+        "visible_rows": 1,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 12.047100142261792,
+        "closest_detection_frame_id": 111
+      },
+      "nearby_track_1": {
+        "window_radius_frames": 1,
+        "available_rows": 3,
+        "visible_rows": 3,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 12.047100142261792,
+        "closest_detection_frame_id": 111
+      },
+      "nearby_track_2": {
+        "window_radius_frames": 2,
+        "available_rows": 5,
+        "visible_rows": 5,
+        "detector_visibility_rate": 1.0,
+        "min_distance_to_gt_contact_px": 12.047100142261792,
+        "closest_detection_frame_id": 111
+      },
+      "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+      "nearest_prediction": {
+        "event_line": 102,
+        "frame_id": 116,
+        "signed_frame_offset_other_minus_reference": 5,
+        "position_error_px": 137.03585761184914
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error"
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 43,
+      "source_line": 97,
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 43,
+        "x": 751.9805333386706,
+        "y": 611.9911681769853,
+        "_line": 97
+      },
+      "nearest_valid_gt": {
+        "event_line": 97,
+        "frame_id": 38,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 100.18963671736233
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 65,
+      "source_line": 99,
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 65,
+        "x": 1314.4721826883003,
+        "y": 591.2288616929377,
+        "_line": 99
+      },
+      "nearest_valid_gt": {
+        "event_line": 98,
+        "frame_id": 57,
+        "signed_frame_offset_other_minus_reference": -8,
+        "position_error_px": 135.20815607191076
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 103,
+      "source_line": 101,
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 103,
+        "x": 923.3782887485884,
+        "y": 547.5571150198642,
+        "_line": 101
+      },
+      "nearest_valid_gt": {
+        "event_line": 101,
+        "frame_id": 111,
+        "signed_frame_offset_other_minus_reference": 8,
+        "position_error_px": 182.2846849573325
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    },
+    {
+      "kind": "FP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 116,
+      "source_line": 102,
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 116,
+        "x": 621.3367163516982,
+        "y": 603.1470825618973,
+        "_line": 102
+      },
+      "nearest_valid_gt": {
+        "event_line": 101,
+        "frame_id": 111,
+        "signed_frame_offset_other_minus_reference": -5,
+        "position_error_px": 137.03585761184914
+      },
+      "event_offset_evidence": "no_single_near_miss_explains_error",
+      "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame."
+    }
+  ],
+  "true_positives": [
+    {
+      "kind": "TP",
+      "video_id": "v000001",
+      "angle": "0度",
+      "anchor_frame": 58,
+      "source_line": 4,
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 58,
+        "x": 1082.14,
+        "y": 497.1,
+        "valid": true,
+        "_line": 4
+      },
+      "prediction": {
+        "video_id": "v000001",
+        "frame_id": 58,
+        "x": 1085.7053205236955,
+        "y": 511.35444550618786,
+        "_line": 2
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 14.693560736784061
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 35,
+      "source_line": 9,
+      "gt": {
+        "video_id": "v000010",
+        "frame_id": 35,
+        "x": 921.37,
+        "y": 368.9,
+        "valid": true,
+        "_line": 9
+      },
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 35,
+        "x": 926.855307389484,
+        "y": 366.7174261287118,
+        "_line": 5
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 5.903577378230714
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000010",
+      "angle": "0度",
+      "anchor_frame": 66,
+      "source_line": 11,
+      "gt": {
+        "video_id": "v000010",
+        "frame_id": 66,
+        "x": 969.91,
+        "y": 379.32,
+        "valid": true,
+        "_line": 11
+      },
+      "prediction": {
+        "video_id": "v000010",
+        "frame_id": 66,
+        "x": 971.2031733200105,
+        "y": 377.3005080445762,
+        "_line": 7
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 2.398050248349367
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 25,
+      "source_line": 13,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 25,
+        "x": 1041.24,
+        "y": 485.83,
+        "valid": true,
+        "_line": 13
+      },
+      "prediction": {
+        "video_id": "v000019",
+        "frame_id": 24,
+        "x": 1039.1451039314125,
+        "y": 483.5798169860874,
+        "_line": 11
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 3.0743963853550764
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000019",
+      "angle": "0度",
+      "anchor_frame": 115,
+      "source_line": 19,
+      "gt": {
+        "video_id": "v000019",
+        "frame_id": 115,
+        "x": 967.05,
+        "y": 467.84,
+        "valid": true,
+        "_line": 19
+      },
+      "prediction": {
+        "video_id": "v000019",
+        "frame_id": 114,
+        "x": 961.9835529351244,
+        "y": 467.36890725866346,
+        "_line": 15
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 5.088301704117593
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000028",
+      "angle": "0度",
+      "anchor_frame": 58,
+      "source_line": 22,
+      "gt": {
+        "video_id": "v000028",
+        "frame_id": 58,
+        "x": 914.29,
+        "y": 582.52,
+        "valid": true,
+        "_line": 22
+      },
+      "prediction": {
+        "video_id": "v000028",
+        "frame_id": 58,
+        "x": 917.3464011295456,
+        "y": 578.8255666098562,
+        "_line": 17
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.794833254545682
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 25,
+      "source_line": 23,
+      "gt": {
+        "video_id": "v000037",
+        "frame_id": 25,
+        "x": 904.07,
+        "y": 414.81,
+        "valid": true,
+        "_line": 23
+      },
+      "prediction": {
+        "video_id": "v000037",
+        "frame_id": 25,
+        "x": 906.3206962237556,
+        "y": 409.34203081883305,
+        "_line": 21
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 5.913063542514913
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000037",
+      "angle": "0度",
+      "anchor_frame": 34,
+      "source_line": 24,
+      "gt": {
+        "video_id": "v000037",
+        "frame_id": 34,
+        "x": 1001.64,
+        "y": 486.99,
+        "valid": true,
+        "_line": 24
+      },
+      "prediction": {
+        "video_id": "v000037",
+        "frame_id": 35,
+        "x": 1004.785605866511,
+        "y": 484.1078640735999,
+        "_line": 22
+      },
+      "signed_frame_offset": 1,
+      "position_error_px": 4.2663267298314915
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 60,
+      "source_line": 27,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 60,
+        "x": 843.49,
+        "y": 457.05,
+        "valid": true,
+        "_line": 27
+      },
+      "prediction": {
+        "video_id": "v000038",
+        "frame_id": 59,
+        "x": 844.6023522809803,
+        "y": 448.46325247465995,
+        "_line": 25
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 8.658496443432641
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 77,
+      "source_line": 28,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 77,
+        "x": 781.13,
+        "y": 616.38,
+        "valid": true,
+        "_line": 28
+      },
+      "prediction": {
+        "video_id": "v000038",
+        "frame_id": 77,
+        "x": 780.7229838868938,
+        "y": 615.3572181645492,
+        "_line": 26
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 1.1007928048712194
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 92,
+      "source_line": 29,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 92,
+        "x": 911.72,
+        "y": 466.45,
+        "valid": true,
+        "_line": 29
+      },
+      "prediction": {
+        "video_id": "v000038",
+        "frame_id": 92,
+        "x": 914.1933963342466,
+        "y": 464.2081175166696,
+        "_line": 27
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 3.338222056024443
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000038",
+      "angle": "45度",
+      "anchor_frame": 129,
+      "source_line": 31,
+      "gt": {
+        "video_id": "v000038",
+        "frame_id": 129,
+        "x": 999.72,
+        "y": 466.49,
+        "valid": true,
+        "_line": 31
+      },
+      "prediction": {
+        "video_id": "v000038",
+        "frame_id": 129,
+        "x": 1001.1229953480236,
+        "y": 461.79746641350545,
+        "_line": 29
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.897781886421155
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000047",
+      "angle": "45度",
+      "anchor_frame": 10,
+      "source_line": 33,
+      "gt": {
+        "video_id": "v000047",
+        "frame_id": 10,
+        "x": 1168.19,
+        "y": 530.1,
+        "valid": true,
+        "_line": 33
+      },
+      "prediction": {
+        "video_id": "v000047",
+        "frame_id": 10,
+        "x": 1168.6565980667087,
+        "y": 524.0085504289062,
+        "_line": 30
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 6.109293873520491
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000047",
+      "angle": "45度",
+      "anchor_frame": 36,
+      "source_line": 35,
+      "gt": {
+        "video_id": "v000047",
+        "frame_id": 36,
+        "x": 1207.79,
+        "y": 544.08,
+        "valid": true,
+        "_line": 35
+      },
+      "prediction": {
+        "video_id": "v000047",
+        "frame_id": 36,
+        "x": 1208.501754927068,
+        "y": 543.1357816296,
+        "_line": 33
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 1.1824311426914285
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000047",
+      "angle": "45度",
+      "anchor_frame": 63,
+      "source_line": 37,
+      "gt": {
+        "video_id": "v000047",
+        "frame_id": 63,
+        "x": 1137.07,
+        "y": 515.62,
+        "valid": true,
+        "_line": 37
+      },
+      "prediction": {
+        "video_id": "v000047",
+        "frame_id": 63,
+        "x": 1142.104350031257,
+        "y": 511.17498342971373,
+        "_line": 35
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 6.715865733271959
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 20,
+      "source_line": 39,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 20,
+        "x": 1091.33,
+        "y": 490.51,
+        "valid": true,
+        "_line": 39
+      },
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 20,
+        "x": 1088.5432780407823,
+        "y": 490.77195916895215,
+        "_line": 37
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 2.7990073033459293
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 33,
+      "source_line": 40,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 33,
+        "x": 996.26,
+        "y": 552.25,
+        "valid": true,
+        "_line": 40
+      },
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 33,
+        "x": 995.646258111342,
+        "y": 550.3846388830361,
+        "_line": 38
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 1.9637339948613517
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 50,
+      "source_line": 41,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 50,
+        "x": 1319.69,
+        "y": 496.39,
+        "valid": true,
+        "_line": 41
+      },
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 50,
+        "x": 1317.2771633741977,
+        "y": 494.07266904755056,
+        "_line": 40
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 3.3454152695881354
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 86,
+      "source_line": 43,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 86,
+        "x": 1116.81,
+        "y": 474.83,
+        "valid": true,
+        "_line": 43
+      },
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 86,
+        "x": 1113.8013649550683,
+        "y": 471.20596110962873,
+        "_line": 42
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.710153151704767
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000057",
+      "angle": "45度",
+      "anchor_frame": 107,
+      "source_line": 44,
+      "gt": {
+        "video_id": "v000057",
+        "frame_id": 107,
+        "x": 861.99,
+        "y": 573.81,
+        "valid": true,
+        "_line": 44
+      },
+      "prediction": {
+        "video_id": "v000057",
+        "frame_id": 108,
+        "x": 832.5374103620697,
+        "y": 577.419654257335,
+        "_line": 44
+      },
+      "signed_frame_offset": 1,
+      "position_error_px": 29.672961433564627
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 13,
+      "source_line": 46,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 13,
+        "x": 1097.21,
+        "y": 500.31,
+        "valid": true,
+        "_line": 46
+      },
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 13,
+        "x": 1096.5603827252307,
+        "y": 498.30345196070203,
+        "_line": 46
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 2.1090845496777053
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 38,
+      "source_line": 48,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 38,
+        "x": 1154.74,
+        "y": 519.09,
+        "valid": true,
+        "_line": 48
+      },
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 38,
+        "x": 1162.2220941754779,
+        "y": 505.2047116129405,
+        "_line": 47
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 15.772855380131073
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 64,
+      "source_line": 50,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 64,
+        "x": 1347.14,
+        "y": 497.37,
+        "valid": true,
+        "_line": 50
+      },
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 64,
+        "x": 1361.191126567983,
+        "y": 490.23927827540143,
+        "_line": 49
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 15.756946091903009
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000066",
+      "angle": "45度",
+      "anchor_frame": 74,
+      "source_line": 51,
+      "gt": {
+        "video_id": "v000066",
+        "frame_id": 74,
+        "x": 1090.35,
+        "y": 613.99,
+        "valid": true,
+        "_line": 51
+      },
+      "prediction": {
+        "video_id": "v000066",
+        "frame_id": 74,
+        "x": 1093.2499305919882,
+        "y": 605.2928202263602,
+        "_line": 50
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 9.16790780131213
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000075",
+      "angle": "45度",
+      "anchor_frame": 7,
+      "source_line": 53,
+      "gt": {
+        "video_id": "v000075",
+        "frame_id": 7,
+        "x": 1156.02,
+        "y": 463.07,
+        "valid": true,
+        "_line": 53
+      },
+      "prediction": {
+        "video_id": "v000075",
+        "frame_id": 7,
+        "x": 1155.0007077574007,
+        "y": 461.1023657864944,
+        "_line": 52
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 2.215974068887288
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000075",
+      "angle": "45度",
+      "anchor_frame": 32,
+      "source_line": 55,
+      "gt": {
+        "video_id": "v000075",
+        "frame_id": 32,
+        "x": 1306.95,
+        "y": 479.73,
+        "valid": true,
+        "_line": 55
+      },
+      "prediction": {
+        "video_id": "v000075",
+        "frame_id": 32,
+        "x": 1307.2644604449513,
+        "y": 477.14008205929247,
+        "_line": 54
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 2.6089385410618187
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000075",
+      "angle": "45度",
+      "anchor_frame": 49,
+      "source_line": 56,
+      "gt": {
+        "video_id": "v000075",
+        "frame_id": 49,
+        "x": 1034.49,
+        "y": 554.21,
+        "valid": true,
+        "_line": 56
+      },
+      "prediction": {
+        "video_id": "v000075",
+        "frame_id": 50,
+        "x": 999.0253322466153,
+        "y": 558.2036660443796,
+        "_line": 55
+      },
+      "signed_frame_offset": 1,
+      "position_error_px": 35.68882216229604
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 52,
+      "source_line": 59,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 52,
+        "x": 1142.3,
+        "y": 447.39,
+        "valid": true,
+        "_line": 59
+      },
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 52,
+        "x": 1141.857550188798,
+        "y": 438.8194656800116,
+        "_line": 57
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 8.581947352759238
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 65,
+      "source_line": 60,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 65,
+        "x": 911.98,
+        "y": 511.09,
+        "valid": true,
+        "_line": 60
+      },
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 65,
+        "x": 884.338368537012,
+        "y": 498.5098877099758,
+        "_line": 58
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 30.36970554953185
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 113,
+      "source_line": 61,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 113,
+        "x": 1315.77,
+        "y": 465.03,
+        "valid": true,
+        "_line": 61
+      },
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 113,
+        "x": 1312.1742749955486,
+        "y": 459.7045506003209,
+        "_line": 59
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 6.425702266381437
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000085",
+      "angle": "45度",
+      "anchor_frame": 128,
+      "source_line": 62,
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 128,
+        "x": 867.87,
+        "y": 501.29,
+        "valid": true,
+        "_line": 62
+      },
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 128,
+        "x": 885.8468597658358,
+        "y": 483.4185987711618,
+        "_line": 60
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 25.348658128639606
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000094",
+      "angle": "45度",
+      "anchor_frame": 52,
+      "source_line": 64,
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 52,
+        "x": 901.19,
+        "y": 486.59,
+        "valid": true,
+        "_line": 64
+      },
+      "prediction": {
+        "video_id": "v000094",
+        "frame_id": 52,
+        "x": 898.173525916739,
+        "y": 482.7334408984045,
+        "_line": 63
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.896137661369872
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 6,
+      "source_line": 68,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 6,
+        "x": 1083.78,
+        "y": 694.44,
+        "valid": true,
+        "_line": 68
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 6,
+        "x": 1082.9412503373023,
+        "y": 691.2737646441167,
+        "_line": 66
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 3.2754461261820977
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 16,
+      "source_line": 69,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 16,
+        "x": 874.03,
+        "y": 690.68,
+        "valid": true,
+        "_line": 69
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 16,
+        "x": 868.6220272469864,
+        "y": 685.6494723328051,
+        "_line": 67
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 7.385958157730828
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 32,
+      "source_line": 70,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 32,
+        "x": 1048.37,
+        "y": 674.57,
+        "valid": true,
+        "_line": 70
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 32,
+        "x": 1041.2314455734381,
+        "y": 669.3085091424151,
+        "_line": 68
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 8.868046309387115
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 50,
+      "source_line": 71,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 50,
+        "x": 756.01,
+        "y": 636.45,
+        "valid": true,
+        "_line": 71
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 49,
+        "x": 770.1143502937799,
+        "y": 633.3421790666798,
+        "_line": 69
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 14.442688398052262
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 63,
+      "source_line": 72,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 63,
+        "x": 1128.23,
+        "y": 682.76,
+        "valid": true,
+        "_line": 72
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 64,
+        "x": 1168.186467361415,
+        "y": 676.0282314232145,
+        "_line": 70
+      },
+      "signed_frame_offset": 1,
+      "position_error_px": 40.51957541948357
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 74,
+      "source_line": 73,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 74,
+        "x": 793.99,
+        "y": 673.43,
+        "valid": true,
+        "_line": 73
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 74,
+        "x": 783.6484121421796,
+        "y": 666.8533328857329,
+        "_line": 71
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 12.255651339398478
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 84,
+      "source_line": 74,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 84,
+        "x": 1129.23,
+        "y": 627.77,
+        "valid": true,
+        "_line": 74
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 84,
+        "x": 1109.5292873620713,
+        "y": 622.5961873728802,
+        "_line": 72
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 20.368760775825063
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 118,
+      "source_line": 77,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 118,
+        "x": 846.52,
+        "y": 638.1,
+        "valid": true,
+        "_line": 77
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 118,
+        "x": 864.8020030334584,
+        "y": 632.9201133417314,
+        "_line": 75
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 19.00165415714884
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 142,
+      "source_line": 79,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 142,
+        "x": 829.79,
+        "y": 681.24,
+        "valid": true,
+        "_line": 79
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 141,
+        "x": 867.0261882163999,
+        "y": 674.8373152326643,
+        "_line": 77
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 37.7826426433757
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 155,
+      "source_line": 80,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 155,
+        "x": 1074.75,
+        "y": 651.54,
+        "valid": true,
+        "_line": 80
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 155,
+        "x": 1094.7754340726478,
+        "y": 645.4352887416541,
+        "_line": 78
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 20.935269507358637
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 170,
+      "source_line": 81,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 170,
+        "x": 756.15,
+        "y": 642.2,
+        "valid": true,
+        "_line": 81
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 170,
+        "x": 741.8272117840563,
+        "y": 637.8394894055585,
+        "_line": 79
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 14.9718507514272
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000095",
+      "angle": "90度",
+      "anchor_frame": 178,
+      "source_line": 82,
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 178,
+        "x": 1109.78,
+        "y": 634.65,
+        "valid": true,
+        "_line": 82
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 178,
+        "x": 1130.5030893916578,
+        "y": 629.4175517557452,
+        "_line": 80
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 21.37346365387337
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 18,
+      "source_line": 86,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 18,
+        "x": 906.39,
+        "y": 527.57,
+        "valid": true,
+        "_line": 86
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 18,
+        "x": 916.5720020103627,
+        "y": 523.8842518870136,
+        "_line": 83
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 10.828568884733222
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 30,
+      "source_line": 87,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 30,
+        "x": 1053.09,
+        "y": 494.68,
+        "valid": true,
+        "_line": 87
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 30,
+        "x": 1052.9335143712112,
+        "y": 490.8807278227464,
+        "_line": 84
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 3.802493501489621
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 44,
+      "source_line": 88,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 44,
+        "x": 856.25,
+        "y": 457.14,
+        "valid": true,
+        "_line": 88
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 44,
+        "x": 859.5348305448622,
+        "y": 453.70537287484296,
+        "_line": 85
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.752554596985079
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 60,
+      "source_line": 89,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 60,
+        "x": 1095.96,
+        "y": 509.66,
+        "valid": true,
+        "_line": 89
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 61,
+        "x": 1102.2668345492666,
+        "y": 511.17773378842264,
+        "_line": 87
+      },
+      "signed_frame_offset": 1,
+      "position_error_px": 6.486885067915271
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 80,
+      "source_line": 90,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 80,
+        "x": 842.24,
+        "y": 544.17,
+        "valid": true,
+        "_line": 90
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 80,
+        "x": 849.3134213453508,
+        "y": 541.8618955181141,
+        "_line": 89
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 7.440472822890043
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 97,
+      "source_line": 91,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 97,
+        "x": 1115.23,
+        "y": 556.98,
+        "valid": true,
+        "_line": 91
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 97,
+        "x": 1106.8230069008698,
+        "y": 552.5895598867296,
+        "_line": 90
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 9.484381759347144
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 120,
+      "source_line": 92,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 120,
+        "x": 816.08,
+        "y": 541.1,
+        "valid": true,
+        "_line": 92
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 120,
+        "x": 806.851083135824,
+        "y": 536.9200624024139,
+        "_line": 91
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 10.13137625427008
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000106",
+      "angle": "90度",
+      "anchor_frame": 145,
+      "source_line": 94,
+      "gt": {
+        "video_id": "v000106",
+        "frame_id": 145,
+        "x": 776.55,
+        "y": 521.37,
+        "valid": true,
+        "_line": 94
+      },
+      "prediction": {
+        "video_id": "v000106",
+        "frame_id": 145,
+        "x": 785.1195663105331,
+        "y": 515.2556390603689,
+        "_line": 93
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 10.527244485177976
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 28,
+      "source_line": 96,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 28,
+        "x": 1133.25,
+        "y": 613.98,
+        "valid": true,
+        "_line": 96
+      },
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 28,
+        "x": 1148.1032301323382,
+        "y": 609.1609679284761,
+        "_line": 96
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 15.615425561622605
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 57,
+      "source_line": 98,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 57,
+        "x": 1184.38,
+        "y": 628.07,
+        "valid": true,
+        "_line": 98
+      },
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 57,
+        "x": 1186.7367358359143,
+        "y": 623.9789448709804,
+        "_line": 98
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 4.721327765465978
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 78,
+      "source_line": 99,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 78,
+        "x": 821.45,
+        "y": 627.14,
+        "valid": true,
+        "_line": 99
+      },
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 77,
+        "x": 827.9012730592349,
+        "y": 627.268522038607,
+        "_line": 100
+      },
+      "signed_frame_offset": -1,
+      "position_error_px": 6.452553138038996
+    },
+    {
+      "kind": "TP",
+      "video_id": "v000117",
+      "angle": "90度",
+      "anchor_frame": 122,
+      "source_line": 102,
+      "gt": {
+        "video_id": "v000117",
+        "frame_id": 122,
+        "x": 1048.23,
+        "y": 565.05,
+        "valid": true,
+        "_line": 102
+      },
+      "prediction": {
+        "video_id": "v000117",
+        "frame_id": 122,
+        "x": 1056.1307237037643,
+        "y": 559.728127127341,
+        "_line": 103
+      },
+      "signed_frame_offset": 0,
+      "position_error_px": 9.525952231455125
+    }
+  ],
+  "selection_rule": "For each angle and TP/FP/FN, sort by video_id, anchor frame, source line; take the first. TP/FN anchor=GT frame; FP anchor=prediction frame.",
+  "selected_examples": [
+    {
+      "angle": "0度",
+      "kind": "TP",
+      "example": {
+        "kind": "TP",
+        "video_id": "v000001",
+        "angle": "0度",
+        "anchor_frame": 58,
+        "source_line": 4,
+        "gt": {
+          "video_id": "v000001",
+          "frame_id": 58,
+          "x": 1082.14,
+          "y": 497.1,
+          "valid": true,
+          "_line": 4
+        },
+        "prediction": {
+          "video_id": "v000001",
+          "frame_id": 58,
+          "x": 1085.7053205236955,
+          "y": 511.35444550618786,
+          "_line": 2
+        },
+        "signed_frame_offset": 0,
+        "position_error_px": 14.693560736784061,
+        "description": "pred-GT=+0f, xy=14.7px"
+      }
+    },
+    {
+      "angle": "0度",
+      "kind": "FP",
+      "example": {
+        "kind": "FP",
+        "video_id": "v000001",
+        "angle": "0度",
+        "anchor_frame": 18,
+        "source_line": 1,
+        "prediction": {
+          "video_id": "v000001",
+          "frame_id": 18,
+          "x": 1121.2500462133378,
+          "y": 320.61031003183683,
+          "_line": 1
+        },
+        "nearest_valid_gt": {
+          "event_line": 1,
+          "frame_id": 23,
+          "signed_frame_offset_other_minus_reference": 5,
+          "position_error_px": 53.09615783251536
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame.",
+        "description": "no single near miss explains error"
+      }
+    },
+    {
+      "angle": "0度",
+      "kind": "FN",
+      "example": {
+        "kind": "FN",
+        "video_id": "v000001",
+        "angle": "0度",
+        "anchor_frame": 23,
+        "source_line": 1,
+        "gt": {
+          "video_id": "v000001",
+          "frame_id": 23,
+          "x": 1096.7,
+          "y": 367.69,
+          "valid": true,
+          "_line": 1
+        },
+        "at_contact_track": {
+          "window_radius_frames": 0,
+          "available_rows": 1,
+          "visible_rows": 1,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 3.6712248095480797,
+          "closest_detection_frame_id": 23
+        },
+        "nearby_track_1": {
+          "window_radius_frames": 1,
+          "available_rows": 3,
+          "visible_rows": 3,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 3.6712248095480797,
+          "closest_detection_frame_id": 23
+        },
+        "nearby_track_2": {
+          "window_radius_frames": 2,
+          "available_rows": 5,
+          "visible_rows": 5,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 3.6712248095480797,
+          "closest_detection_frame_id": 23
+        },
+        "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+        "nearest_prediction": {
+          "event_line": 1,
+          "frame_id": 18,
+          "signed_frame_offset_other_minus_reference": -5,
+          "position_error_px": 53.09615783251536
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "description": "near contact ball observation exists but event unmatched"
+      }
+    },
+    {
+      "angle": "45度",
+      "kind": "TP",
+      "example": {
+        "kind": "TP",
+        "video_id": "v000038",
+        "angle": "45度",
+        "anchor_frame": 60,
+        "source_line": 27,
+        "gt": {
+          "video_id": "v000038",
+          "frame_id": 60,
+          "x": 843.49,
+          "y": 457.05,
+          "valid": true,
+          "_line": 27
+        },
+        "prediction": {
+          "video_id": "v000038",
+          "frame_id": 59,
+          "x": 844.6023522809803,
+          "y": 448.46325247465995,
+          "_line": 25
+        },
+        "signed_frame_offset": -1,
+        "position_error_px": 8.658496443432641,
+        "description": "pred-GT=-1f, xy=8.7px"
+      }
+    },
+    {
+      "angle": "45度",
+      "kind": "FP",
+      "example": {
+        "kind": "FP",
+        "video_id": "v000038",
+        "angle": "45度",
+        "anchor_frame": 115,
+        "source_line": 28,
+        "prediction": {
+          "video_id": "v000038",
+          "frame_id": 115,
+          "x": 836.0333454348491,
+          "y": 663.944378635108,
+          "_line": 28
+        },
+        "nearest_valid_gt": {
+          "event_line": 30,
+          "frame_id": 112,
+          "signed_frame_offset_other_minus_reference": -3,
+          "position_error_px": 92.42451061823287
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame.",
+        "description": "no single near miss explains error"
+      }
+    },
+    {
+      "angle": "45度",
+      "kind": "FN",
+      "example": {
+        "kind": "FN",
+        "video_id": "v000038",
+        "angle": "45度",
+        "anchor_frame": 112,
+        "source_line": 30,
+        "gt": {
+          "video_id": "v000038",
+          "frame_id": 112,
+          "x": 908.91,
+          "y": 607.1,
+          "valid": true,
+          "_line": 30
+        },
+        "at_contact_track": {
+          "window_radius_frames": 0,
+          "available_rows": 1,
+          "visible_rows": 1,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 25.779816687340602,
+          "closest_detection_frame_id": 112
+        },
+        "nearby_track_1": {
+          "window_radius_frames": 1,
+          "available_rows": 3,
+          "visible_rows": 3,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 25.779816687340602,
+          "closest_detection_frame_id": 112
+        },
+        "nearby_track_2": {
+          "window_radius_frames": 2,
+          "available_rows": 5,
+          "visible_rows": 5,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 25.779816687340602,
+          "closest_detection_frame_id": 112
+        },
+        "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+        "nearest_prediction": {
+          "event_line": 28,
+          "frame_id": 115,
+          "signed_frame_offset_other_minus_reference": 3,
+          "position_error_px": 92.42451061823287
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "description": "near contact ball observation exists but event unmatched"
+      }
+    },
+    {
+      "angle": "90度",
+      "kind": "TP",
+      "example": {
+        "kind": "TP",
+        "video_id": "v000095",
+        "angle": "90度",
+        "anchor_frame": 6,
+        "source_line": 68,
+        "gt": {
+          "video_id": "v000095",
+          "frame_id": 6,
+          "x": 1083.78,
+          "y": 694.44,
+          "valid": true,
+          "_line": 68
+        },
+        "prediction": {
+          "video_id": "v000095",
+          "frame_id": 6,
+          "x": 1082.9412503373023,
+          "y": 691.2737646441167,
+          "_line": 66
+        },
+        "signed_frame_offset": 0,
+        "position_error_px": 3.2754461261820977,
+        "description": "pred-GT=+0f, xy=3.3px"
+      }
+    },
+    {
+      "angle": "90度",
+      "kind": "FP",
+      "example": {
+        "kind": "FP",
+        "video_id": "v000095",
+        "angle": "90度",
+        "anchor_frame": 100,
+        "source_line": 73,
+        "prediction": {
+          "video_id": "v000095",
+          "frame_id": 100,
+          "x": 481.5644041347809,
+          "y": 713.900085388833,
+          "_line": 73
+        },
+        "nearest_valid_gt": {
+          "event_line": 75,
+          "frame_id": 95,
+          "signed_frame_offset_other_minus_reference": -5,
+          "position_error_px": 322.53763815607897
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "cause": "Unresolved: event-only GT cannot verify whether the detector followed the ball at this frame.",
+        "description": "no single near miss explains error"
+      }
+    },
+    {
+      "angle": "90度",
+      "kind": "FN",
+      "example": {
+        "kind": "FN",
+        "video_id": "v000095",
+        "angle": "90度",
+        "anchor_frame": 95,
+        "source_line": 75,
+        "gt": {
+          "video_id": "v000095",
+          "frame_id": 95,
+          "x": 803.12,
+          "y": 688.75,
+          "valid": true,
+          "_line": 75
+        },
+        "at_contact_track": {
+          "window_radius_frames": 0,
+          "available_rows": 1,
+          "visible_rows": 1,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 23.655146641145933,
+          "closest_detection_frame_id": 95
+        },
+        "nearby_track_1": {
+          "window_radius_frames": 1,
+          "available_rows": 3,
+          "visible_rows": 3,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 23.655146641145933,
+          "closest_detection_frame_id": 95
+        },
+        "nearby_track_2": {
+          "window_radius_frames": 2,
+          "available_rows": 5,
+          "visible_rows": 5,
+          "detector_visibility_rate": 1.0,
+          "min_distance_to_gt_contact_px": 23.655146641145933,
+          "closest_detection_frame_id": 95
+        },
+        "evidence_category": "near_contact_ball_observation_exists_but_event_unmatched",
+        "nearest_prediction": {
+          "event_line": 73,
+          "frame_id": 100,
+          "signed_frame_offset_other_minus_reference": 5,
+          "position_error_px": 322.53763815607897
+        },
+        "event_offset_evidence": "no_single_near_miss_explains_error",
+        "description": "near contact ball observation exists but event unmatched"
+      }
+    }
+  ],
+  "contact_sheets": [
+    "/mnt/storage/experiments/blurball_20260929/artifacts/analysis/run_robust/examples_angle_0.png",
+    "/mnt/storage/experiments/blurball_20260929/artifacts/analysis/run_robust/examples_angle_45.png",
+    "/mnt/storage/experiments/blurball_20260929/artifacts/analysis/run_robust/examples_angle_90.png"
+  ]
+}
