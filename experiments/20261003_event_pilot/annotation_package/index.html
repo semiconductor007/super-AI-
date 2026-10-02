@@ -4,9 +4,9 @@
 <style>
 *{box-sizing:border-box}body{font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;background:#f1f4f8;color:#1e293b;margin:0;padding:22px}main{max-width:1260px;margin:auto}h1{font-size:23px;margin:0 0 6px}p{margin:6px 0 14px}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0}button,input,select{font:inherit;padding:7px 10px;border:1px solid #cbd5e1;border-radius:7px;background:#fff}button{cursor:pointer}button.primary{background:#2563eb;color:white;border-color:#2563eb}.panel{background:white;border:1px solid #e2e8f0;border-radius:10px;padding:16px;margin:12px 0}.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}#picture{width:100%;display:block;background:#111;cursor:crosshair}#zoom{width:100%;background:#111;image-rendering:auto}#range{width:100%;padding:0}#frameInfo{font-variant-numeric:tabular-nums;font-weight:600}.hint{color:#64748b;font-size:13px}#eventList{max-height:340px;overflow:auto}.event{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e8f0;padding:8px 0}.event button{padding:3px 7px}.notice{background:#fff8e6;border:1px solid #facc15;padding:10px;border-radius:8px}#message{min-height:24px;color:#b45309}@media(max-width:850px){.layout{grid-template-columns:1fr}}
 </style></head><body><main>
-<h1>确认球在哪一帧触台、在哪一帧被击打</h1>
-<p>先完整看一段，再在接触前后逐帧核对。触台是球碰到桌面；击球是球拍碰到球。拿不准的地方记为“不确定”。</p>
-<div class="notice">这 6 段是首批标注样例，目前没有事件标签。原有球框只辅助找球，不代表发生了触台。完整复核后导出的文件才可进入后续审核。</div>
+<h1>标出这段视频里每一次触台和击球</h1>
+<p>每次接触只记一个时刻；球在飞行的帧留空。前面来回打的过程也要标，谁得分不影响标注。</p>
+<div class="notice"><strong>怎么选：</strong>球拍碰球 → 击球；球碰桌面 → 触台；看不清发生了什么或哪一帧发生 → 不确定。清楚看见碰网、落地或单纯挥拍，都不用标这三类。<br><strong>例子：</strong>A击球 → 球触台 → B没接到：记A击球、球触台；A击球 → 球碰网且没触台：只记A击球。两种情况都要补齐前面已经发生的触台和击球。<br>首批6段只是试用样例，先完成一段即可。原有球框只辅助找球，不代表事件答案。</div>
 <div class="bar"><label>视频 <select id="clip"></select></label><label>复核人 <input id="reviewer" placeholder="姓名或队内昵称" maxlength="80"></label><button id="export" class="primary">导出标注 JSON</button><label>导入 <input id="import" type="file" accept=".json" style="width:210px"></label></div>
 <div class="layout"><section class="panel"><div class="bar"><button id="prev">上一帧 ←</button><button id="play">播放</button><button id="next">下一帧 →</button><span id="frameInfo"></span></div>
 <canvas id="picture"></canvas><input id="range" type="range" min="0" value="0" step="1"><div class="bar"><label>跳到帧 <input id="goto" type="number" min="0" style="width:95px"></label><button id="jump">跳转</button><label><input id="overlay" type="checkbox">显示已有球框中心</label></div>
@@ -14,7 +14,7 @@
 <aside class="panel"><canvas id="zoom" width="300" height="240"></canvas><div class="hint">球附近的放大图；鼠标指向画面可看其它位置。</div><div id="position" class="hint"></div>
 <div class="bar"><button id="bounce" class="primary">记为触台 B</button><button id="racket">记为击球 R</button><button id="uncertain">记为不确定 U</button></div>
 <label>不确定区间结束帧 <input id="uncertainEnd" type="number" min="0" style="width:90px"></label>
-<div class="bar"><label><input id="complete" type="checkbox">我已核对这段视频的全部帧，包括未标事件的部分</label></div><div id="message" role="status"></div><div id="eventList"></div></aside></div>
+<div class="bar"><label><input id="complete" type="checkbox">我已核对整段，已标出前后所有清楚的触台／击球，疑点已记为不确定</label></div><div id="message" role="status"></div><div id="eventList"></div></aside></div>
 <details id="exportPanel" hidden open class="panel"><summary>导出的标注内容</summary><p class="hint">浏览器通常会下载 JSON 文件。若没有下载，请用 Chrome / Edge 打开此页面，或复制下面的内容保存为 .json 文件。</p><textarea id="exportText" readonly aria-label="导出的标注 JSON" style="width:100%;height:180px;font:12px/1.4 monospace"></textarea><button id="copyExport">复制标注内容</button></details>
 <p class="hint">浏览器会自动保留草稿。导出后把 JSON 交给负责训练的队友；其中未完成复核的片段不会当作负样本。换电脑协作时可导入草稿。快捷键在输入框外有效。</p>
 </main><script src="data.js"></script><script>
