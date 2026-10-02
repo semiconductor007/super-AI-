@@ -104,6 +104,38 @@ class LabelTests(unittest.TestCase):
         self.labels['clips'][0]['events'].append(dict(frame_id=0,timestamp=0,event_type='uncertain',end_frame_id=2,review_status='primary_review_complete'))
         with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
 
+    def test_known_between_frames_can_keep_type_without_position(self):
+        event=self.labels['clips'][0]['events'][0]
+        event.update(end_frame_id=2,timestamp_end=.08,timing_status='between_frames',
+                     x=None,y=None,position_status='unknown')
+        result=validate(self.labels,self.inv,'b'*64)
+        self.assertEqual(result['known_events'],1)
+        self.assertEqual(result['between_frame_events'],1)
+        self.assertEqual(result['bounce_positions_unknown'],1)
+
+    def test_between_frame_requires_adjacent_endpoint_and_original_pts(self):
+        event=self.labels['clips'][0]['events'][0]
+        event.update(timing_status='between_frames',end_frame_id=2,timestamp_end=.04)
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+        event.update(timestamp_end=.08,end_frame_id=1)
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+        event.update(end_frame_id=3,timestamp_end=.12)
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+
+    def test_null_coordinate_requires_explicit_unknown_evidence(self):
+        event=self.labels['clips'][0]['events'][0]
+        event['x']=None
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+        event.update(position_status='unknown',x=100,y=100)
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+
+    def test_uncertain_interval_conflicts_with_known_interval_endpoint(self):
+        event=self.labels['clips'][0]['events'][0]
+        event.update(timing_status='between_frames',end_frame_id=2,timestamp_end=.08)
+        self.labels['clips'][0]['events'].append(dict(frame_id=2,timestamp=.08,event_type='uncertain',
+                                                    end_frame_id=2,review_status='primary_review_complete'))
+        with self.assertRaises(ValueError):validate(self.labels,self.inv,'b'*64)
+
 
 if __name__=='__main__':
     if torch is not None:torch.set_num_threads(2)
