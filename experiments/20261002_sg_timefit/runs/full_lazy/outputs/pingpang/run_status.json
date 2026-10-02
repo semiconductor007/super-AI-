@@ -1,0 +1,274 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-02T14:54:58",
+ "videos": [
+  {
+   "video_id": "v000001",
+   "status": "ok",
+   "frames": 125,
+   "predictions": 6,
+   "sec": 3.37,
+   "fps": 37.1,
+   "decode_sec": 0.52,
+   "solution_sec": 2.76,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000010",
+   "status": "ok",
+   "frames": 116,
+   "predictions": 3,
+   "sec": 2.16,
+   "fps": 53.7,
+   "decode_sec": 0.52,
+   "solution_sec": 1.55,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000019",
+   "status": "ok",
+   "frames": 178,
+   "predictions": 6,
+   "sec": 3.19,
+   "fps": 55.8,
+   "decode_sec": 0.57,
+   "solution_sec": 2.51,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000028",
+   "status": "ok",
+   "frames": 101,
+   "predictions": 3,
+   "sec": 1.67,
+   "fps": 60.5,
+   "decode_sec": 0.4,
+   "solution_sec": 1.19,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000037",
+   "status": "ok",
+   "frames": 95,
+   "predictions": 4,
+   "sec": 1.83,
+   "fps": 51.9,
+   "decode_sec": 0.38,
+   "solution_sec": 1.37,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000038",
+   "status": "ok",
+   "frames": 197,
+   "predictions": 7,
+   "sec": 3.25,
+   "fps": 60.6,
+   "decode_sec": 0.56,
+   "solution_sec": 2.6,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000047",
+   "status": "ok",
+   "frames": 89,
+   "predictions": 5,
+   "sec": 1.73,
+   "fps": 51.4,
+   "decode_sec": 0.41,
+   "solution_sec": 1.24,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000057",
+   "status": "ok",
+   "frames": 131,
+   "predictions": 9,
+   "sec": 2.28,
+   "fps": 57.5,
+   "decode_sec": 0.48,
+   "solution_sec": 1.72,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000066",
+   "status": "ok",
+   "frames": 113,
+   "predictions": 6,
+   "sec": 1.86,
+   "fps": 60.8,
+   "decode_sec": 0.47,
+   "solution_sec": 1.31,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000075",
+   "status": "ok",
+   "frames": 68,
+   "predictions": 5,
+   "sec": 1.37,
+   "fps": 49.6,
+   "decode_sec": 0.35,
+   "solution_sec": 0.94,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000085",
+   "status": "ok",
+   "frames": 208,
+   "predictions": 8,
+   "sec": 2.78,
+   "fps": 74.8,
+   "decode_sec": 0.6,
+   "solution_sec": 2.1,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000094",
+   "status": "ok",
+   "frames": 98,
+   "predictions": 4,
+   "sec": 1.52,
+   "fps": 64.5,
+   "decode_sec": 0.37,
+   "solution_sec": 1.08,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000095",
+   "status": "ok",
+   "frames": 221,
+   "predictions": 16,
+   "sec": 3.23,
+   "fps": 68.4,
+   "decode_sec": 0.6,
+   "solution_sec": 2.55,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000106",
+   "status": "ok",
+   "frames": 191,
+   "predictions": 10,
+   "sec": 2.85,
+   "fps": 67.0,
+   "decode_sec": 0.56,
+   "solution_sec": 2.21,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000117",
+   "status": "ok",
+   "frames": 178,
+   "predictions": 11,
+   "sec": 2.47,
+   "fps": 72.1,
+   "decode_sec": 0.5,
+   "solution_sec": 1.89,
+   "write_sec": 0.0
+  }
+ ],
+ "totals": {
+  "videos": 15,
+  "ok": 15,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 2109,
+  "predictions": 103
+ },
+ "finished_at": "2026-10-02T14:55:38",
+ "solution_info": {
+  "backend": "blurball_trained_fp16_table_roi",
+  "event_mode": "independent_wrists",
+  "config": {
+   "event_mode": "independent_wrists",
+   "ball": {
+    "path": "weights/table_contact/ball_epoch8.pth",
+    "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+    "selected_epoch": 8,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "table": {
+    "path": "weights/table_contact/table_epoch4.pth",
+    "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "selected_epoch": 4,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "ball_threshold": 0.7,
+   "batch_size": 4,
+   "step": 1,
+   "amp": true,
+   "table_sample_frames": [
+    0,
+    12,
+    24
+   ],
+   "table_confidence": 0.5,
+   "table_agreement_iou": 0.5,
+   "table_padding_at_1080": 20,
+   "independent_side_points": 3,
+   "independent_min_original_points": 2,
+   "independent_thresholds": "unchanged BounceConfig impulse=2.5, turn=8 degrees",
+   "event_development_public_gt_used": true,
+   "public_parameter_sweep": false,
+   "pose": {
+    "path": "weights/table_contact/keypoints_coco.pth",
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "batch_size": 4,
+    "person_confidence": 0.9,
+    "joint_score_relative_to_median": 0.5,
+    "minimum_forearm_pixels_at_480": 8.0,
+    "wrist_distance_over_forearm": 0.5
+   }
+  },
+  "ball_checkpoint": {
+   "epoch": 8,
+   "train_loss": 1.0001904876598767e-05,
+   "validation_loss": 1.3416040727502666e-05,
+   "validation_hit_rate_10": 0.8909193140286759,
+   "validation_hit_rate_50": 0.8971043013775654
+  },
+  "runtime_code_root": "/mnt/storage/participant/pingpang/participant",
+  "runtime_external_experiment_paths": false,
+  "event_development_public_gt_used": true,
+  "pose_scheduling": "lazy_score_order_nms",
+  "lazy_config": {
+   "frozen_v2_config_sha256": "e19943d47bbd02852a7a2d2f724107e131d74317615c84f6745c2cbd789502df",
+   "batch_size": 4,
+   "event_mode": "independent_wrists",
+   "change": "Skip wrist-model queries for candidates suppressed by earlier accepted events; preserve scores, thresholds and output coordinates",
+   "training": false,
+   "sg_enabled": false,
+   "quadratic_ranking_enabled": false
+  },
+  "postprocessing_scores_unchanged": true,
+  "pose_batch_numeric_equivalence": "Must verify full run; cached pose decisions are exactly equivalent."
+ },
+ "timing": {
+  "prepare_sec": 2.8,
+  "engine_build_sec": 0.0,
+  "infer_sec": 35.6,
+  "total_sec": 38.4
+ },
+ "performance": {
+  "total_frames": 2109,
+  "infer_sec": 35.6,
+  "infer_fps": 59.3,
+  "avg_video_fps": 59.0,
+  "p50_video_fps": 60.5,
+  "p90_video_fps": 72.1
+ },
+ "validation": {
+  "n_lines": 103,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "near_dup_examples": [],
+  "videos_with_predictions": 15
+ },
+ "output_size_gb": 0.004
+}

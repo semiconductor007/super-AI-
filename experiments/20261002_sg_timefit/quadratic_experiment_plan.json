@@ -1,0 +1,16 @@
+{
+  "hypothesis": "SG smeared contact impulses; local continuous piecewise quadratic evidence may select better contact times without smoothing.",
+  "post_mode": "quad_rank",
+  "change": "Ranking only, unchanged candidates/thresholds/raw outputs/weights/wrist veto/NMS gap",
+  "window_radius_original_frames": 4,
+  "minimum_original_samples_per_side": 3,
+  "fit_models": "single quadratic xy:6 coefficients; continuous piecewise quadratic xy:10 coefficients",
+  "penalty": "BIC-style n_obs*ln(SSE/n_obs)+k*ln(n_obs), n_obs=2N",
+  "score": ".45 confidence+.55 sigmoid((BIC_smooth-BIC_corner)/n_obs); not calibrated probability",
+  "insufficient_support": "keep original score",
+  "sg_applied": false,
+  "parameter_grid": false,
+  "training": false,
+  "public_gt_use": "Development structural selection, not held-out",
+  "selection_rule": "Overall improvement and no >.01 absolute angle F1 loss"
+}

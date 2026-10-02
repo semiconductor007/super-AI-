@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-先阅读 experiments/20261002_contact_geometry/实验记录.md。当前显式入口是participant.table_contact_v2.solution:Solution，运行代码位于各任务内层participant/table_contact_v2/；乒乓球配置位于participant/pingpang/participant/configs/table_contact_v2.json，三个权重位于同层weights/table_contact/，来源和SHA256见该实验analysis/packaged_weights.json。篮球同名入口转接原官方参考Solution。
+先阅读 experiments/20261002_sg_timefit/实验记录.md。当前显式入口为participant.contact_lazy_v3.solution:Solution，按需姿态查询继承内层table_contact_v2模块与三个原有权重，不需要experiments/作为运行依赖。新配置为participant/pingpang/participant/configs/contact_lazy_v3.json，冻结v2配置哈希；三个权重位于同层weights/table_contact/，来源和SHA256见上一轮20261002_contact_geometry/analysis/packaged_weights.json。本轮没有训练或更换模型。篮球同名入口转接原官方参考Solution。
 
 环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
 

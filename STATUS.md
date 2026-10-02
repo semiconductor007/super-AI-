@@ -3,15 +3,16 @@
 更新：2026-10-02（Asia/Shanghai）。这里只维护当前方案与下一步，详细指标见实验记录。
 
 - 默认入口：原官方 participant.solution:Solution；9月28日历史输出保留在 /participant/output/。
-- 候选：BlurBall epoch8＋球台epoch4＋独立轨迹支持/手腕过滤；公开集完整推理本地复算56.27/75、81.27/100、54.1FPS（非官方榜单）。显式入口participant.table_contact_v2.solution:Solution，运行依赖已放内层参赛者目录；默认未切换、未提交。
-- 当前任务：本轮优化与两任务官方联合自测完成；记录在experiments/20261002_contact_geometry/实验记录.md。
+- 候选：BlurBall epoch8＋球台epoch4＋独立轨迹支持/手腕过滤；最新仅优化姿态查询。完整公开集本地复算81.27/100（非榜单），本次53.6→59.3FPS，精度不变。显式入口participant.contact_lazy_v3.solution:Solution；默认未切换、未提交。
+- 当前任务：20261002_sg_timefit 已完成；SG与二次拟合精度下降，保留为否决实验，采用按需姿态查询。
 - 下一步：建立人工触台内部留出集，验证近手腕/遮挡/球台定位回退与速度；按平台方式一验证实际候选入口及部署格式，避免继续在15段公开集扫参数。
 - 环境：本轮双4090、CUDA及两任务官方环境/完整性检查正常；新GPU任务前仍需检查。
 - 同步：本轮Git同步范围为代码、配置、实验记录和小型指标；原始结果另打包到本地，大权重和数据留在服务器。远程同步以main提交哈希核验为准。
 
 ## 实验入口
 
-- 最新：[独立轨迹与手腕过滤](experiments/20261002_contact_geometry/实验记录.md)，原始结果runs/full_candidate/outputs/；同次开机对照提升与限制见记录。
+- 最新：[轨迹拟合与按需姿态查询](experiments/20261002_sg_timefit/实验记录.md)，本次结果runs/full_lazy/outputs/；源码哈希、失败对照和完整精度/速度证据见记录。
+- 前轮：[独立轨迹与手腕过滤](experiments/20261002_contact_geometry/实验记录.md)，原始结果runs/full_candidate/outputs/。
 
 - 本轮：[球台定位与台外误报过滤](experiments/20261002_table_roi/实验记录.md)，原始预测在同目录 runs/full_roi/outputs/。同次开机对照72.06/100→候选79.65/100，细节见记录。
 

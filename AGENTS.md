@@ -34,7 +34,7 @@
 - core/、run.py、run.sh、run_all.sh、validate.py、integrity.py、.integrity.json 等框架及完整性清单不得改动，不能改校验清单来消除报错。
 - 不升级或替换固定 torch / numpy / onnxruntime / TensorRT；环境修复先查实际失败项和官方要求。
 - 未获明确授权时不替换默认 solution.py，不覆盖队友的候选代码、权重和历史结果。
-- 候选方案使用显式模块入口进行单任务测试。run_all.sh 的 SOLUTION 环境变量同时作用于两任务，只有乒乓球实现的模块不能直接用于篮球。table_contact_v2在篮球内层同名包转接原参考Solution，可用相同显式入口跑联合自测。
+- 候选方案使用显式模块入口进行单任务测试。run_all.sh 的 SOLUTION 环境变量同时作用于两任务，只有乒乓球实现的模块不能直接用于篮球。table_contact_v2和contact_lazy_v3在篮球内层同名包转接原参考Solution，可用相同显式入口跑联合自测。
 - 同一修改应保留可追踪的代码版本：有 Git 时记录 commit 及未提交改动，无 Git 时记录相关源码哈希或实际运行源码副本。
 
 ## 以后每次实验怎么保存

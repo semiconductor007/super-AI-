@@ -1,0 +1,15 @@
+{
+  "hypothesis": "Fixed five-frame degree2 y smoothing may reduce false impulses; retain actual times and original output xy/fid.",
+  "baseline": "v2 independent_wrists, 81.26605718861566 local public-development total",
+  "window_frames": 5,
+  "polynomial_degree": 2,
+  "min_original_support": 4,
+  "insufficient_support": "raw",
+  "parameters_swept": false,
+  "weights_changed": false,
+  "training": false,
+  "public_gt_use": "Development structural selection, not held-out",
+  "source_document": "算法改进路线与团队协同方案.md",
+  "modules": "participant.trajectory_fit_v3.events",
+  "selection_rule": "Require overall improvement and no >0.01 absolute F1 loss in any angle; otherwise reject and retain v2."
+}
