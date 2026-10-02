@@ -1,0 +1,63 @@
+{
+  "self_cgroup": "13:devices:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n12:freezer:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n11:blkio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n10:cpuset:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n9:hugetlb:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n8:files:/\n7:pids:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n6:rdma:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n5:cpu,cpuacct:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n4:memory:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n3:perf_event:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n2:net_cls,net_prio:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n1:name=systemd:/kubepods.slice/kubepods-burstable.slice/kubepods-burstable-pod2bf402db_f390_4ab2_8b39_1aee529beb8b.slice/cri-containerd-8627b69b61927f33aa7f7386c318b2d8f79bac6c3b7e284839b41ef346f6cc35.scope\n0::/\n",
+  "devices": [
+    {
+      "path": "/dev/nvidiactl",
+      "exists": true,
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidiactl'"
+    },
+    {
+      "path": "/dev/nvidia0",
+      "exists": false,
+      "open": "[Errno 2] No such file or directory: '/dev/nvidia0'"
+    },
+    {
+      "path": "/dev/nvidia1",
+      "exists": false,
+      "open": "[Errno 2] No such file or directory: '/dev/nvidia1'"
+    },
+    {
+      "path": "/dev/nvidia-uvm",
+      "exists": true,
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidia-uvm'"
+    }
+  ],
+  "actual_nodes": [
+    {
+      "path": "/dev/nvidia5",
+      "major": 195,
+      "minor": 5,
+      "mode": "0o666",
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidia5'"
+    },
+    {
+      "path": "/dev/nvidia7",
+      "major": 195,
+      "minor": 7,
+      "mode": "0o666",
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidia7'"
+    },
+    {
+      "path": "/dev/nvidia-uvm-tools",
+      "major": 507,
+      "minor": 1,
+      "mode": "0o666",
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidia-uvm-tools'"
+    },
+    {
+      "path": "/dev/nvidia-uvm",
+      "major": 507,
+      "minor": 0,
+      "mode": "0o666",
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidia-uvm'"
+    },
+    {
+      "path": "/dev/nvidiactl",
+      "major": 195,
+      "minor": 255,
+      "mode": "0o666",
+      "open": "[Errno 1] Operation not permitted: '/dev/nvidiactl'"
+    }
+  ],
+  "device_permissions": "b *:* m\nc *:* m\nc 1:3 rwm\nc 1:5 rwm\nc 1:7 rwm\nc 1:8 rwm\nc 1:9 rwm\nc 5:0 rwm\nc 5:2 rwm\nc 136:* rwm\nc 226:6 rwm\nc 226:8 rwm\nc 226:133 rwm\nc 226:135 rwm\n"
+}
