@@ -1,0 +1,61 @@
+{
+  "reviewed_at": "2026-10-02T23:48:10.515505+08:00",
+  "reviewer": "Codex",
+  "method": "Visually inspected all 10 CPU-decoded contact sheets: 20 FN and 29 FP, three sampled frames per case. No new human-reviewed training labels.",
+  "limitations": "Three sampled frames and scaled crops cannot determine every physical cause or adjudicate GT. Magenta is a fixed reference coordinate, yellow is the detector output at the displayed frame.",
+  "observations": [
+    {
+      "cases": [
+        "FN01",
+        "FN05",
+        "FN08",
+        "FN12",
+        "FN13",
+        "FN16"
+      ],
+      "finding": "All six window failures have missing neighboring ball observations in the cache; images show fast motion, player proximity or partial occlusion in some cases. Occlusion is not independently established for all six."
+    },
+    {
+      "cases": [
+        "FN02",
+        "FP02"
+      ],
+      "finding": "True candidate around frame25 loses to accepted frame21; sampled images place the latter near a racket/player. Suspected racket-versus-bounce confusion, not an adjudicated new label."
+    },
+    {
+      "cases": [
+        "FN06",
+        "FP10",
+        "FN07",
+        "FP12",
+        "FN09",
+        "FP14",
+        "FN15",
+        "FP22"
+      ],
+      "finding": "Paired misses/false events show why deleting a false event after NMS does not restore a previously suppressed bounce."
+    },
+    {
+      "cases": [
+        "FN19",
+        "FP27"
+      ],
+      "finding": "Prediction at146 is temporally within one frame of GT145 but has >50px position error. Raw145 could match and was suppressed. Event time and coordinate must be chosen jointly."
+    },
+    {
+      "cases": [
+        "FP03",
+        "FP04",
+        "FP08",
+        "FP09"
+      ],
+      "finding": "Their videos v000019 and v000047 have no confident agreeing table bounds. This is a recorded fallback, not proof that all four would be safely removed by a stronger table model."
+    },
+    {
+      "cases": [
+        "FN14"
+      ],
+      "finding": "At GT79 the detector is absent; selected point78 is50.89px away, while an alternative at78 is within50px. The all-candidates92/92 diagnostic includes this marginal boundary case; it is not evidence of a perfect detector."
+    }
+  ]
+}

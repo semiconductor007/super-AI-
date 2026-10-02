@@ -1,0 +1,56 @@
+{
+  "status": "DESIGN ONLY; no training or production inference executed in this review",
+  "decision": "Retain detector/official scaffold; compare a learned temporal event module to frozen current rule module. Allow uncertain/gapped frames, avoid upstream hard gates that cap recall.",
+  "data": {
+    "source": "Existing official154-video training pool; events must be annotated. Original15 public videos remain development diagnostics.",
+    "split": "Audit source-match identity first; freeze event train/development/confirmation groups before labeling-driven selection; preserve existing detector split history. Existing directory IDs alone do not establish independent matches.",
+    "labels": [
+      "video_id",
+      "original_frame_id",
+      "timestamp",
+      "event_type=bounce/racket/other/uncertain",
+      "bounce_x",
+      "bounce_y",
+      "visibility",
+      "review_status",
+      "source_match_id"
+    ],
+    "truth": "Manual review/adjudication; current predictions may propose review locations but cannot be used as truth. Uncertain annotations are masked for training and reported separately; do not silently drop hard validation events.",
+    "fps": "Training clips have mixed frame rates. Use timestamps or explicitly resample derived copies to25fps with recorded frame mapping; preserve raw videos/annotations. No unconditional fid-1."
+  },
+  "candidates": [
+    {
+      "id": "A0",
+      "name": "Frozen current baseline",
+      "training": false
+    },
+    {
+      "id": "A1",
+      "name": "Small temporal network over ball/geometry features",
+      "input": "Normalized xy, actual time deltas, confidence, observation masks, velocity features, table-relative position/reliability; dense original frames, not only old impulse candidates.",
+      "starting_architecture": "Small1D temporal convolution, a single preregistered context around0.5s; width/depth fixed before validation. Missing frames represented by masks, not compressed out. Future context allowed by finish_video contract.",
+      "output": "Per-frame bounce/racket/other score; associate event frame with coordinate evidence. Calibrate selection only on event development split."
+    },
+    {
+      "id": "A2",
+      "name": "A1 plus local image context",
+      "condition": "Only if A1 fails on reliable-trajectory racket/bounce ambiguity.",
+      "input": "Small ball/table-neighborhood crops or reused detector features; measure whether visual information adds accuracy per compute cost. No wholesale TTNet transplant."
+    }
+  ],
+  "model_pair": "For a shortlisted event head, compare initial BlurBall and epoch8 under identical event code, table/pose settings, videos and full-run timing. Do not select checkpoint using public score repeatedly.",
+  "gates": {
+    "before_training": "Approved-source labels, fixed split manifest, annotation sample adjudication, config and seed saved; no dependency upgrades.",
+    "pilot": "Verify label/frame alignment and that dense event head can score cases excluded by old windows/impulse gates. No production adoption from training loss.",
+    "adoption": "Whole-video event matching:25*sum(angleF1), precision/recall/FN/FP, paired case regressions, and measured total score. Fixed validation before public check. Use paired source-group bootstrap as uncertainty description; small number of groups limits precision.",
+    "runtime": "Official full flow; >50fps target and<24GiB per card,<1GiB outputs,<7200s total. Current rough additive headroom3.1ms/frame is not a guarantee.",
+    "stop": "If neither A1 nor A2 improves independent event validation within the agreed data/compute budget, retain A0; examine data/annotation or detector gaps instead of adding public-set rules.",
+    "checkpoint": "Keep frozen baseline and explicit alternate entry; switch official default only with user authorization."
+  },
+  "unresolved": [
+    "How many independently sourced events can be annotated reliably",
+    "True source-match identities of numeric training groups",
+    "Accuracy and speed of A1/A2 are unmeasured",
+    "Pretrained-data overlap remains unknown"
+  ]
+}

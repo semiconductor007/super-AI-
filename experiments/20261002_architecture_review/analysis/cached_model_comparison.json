@@ -1,0 +1,1863 @@
+{
+  "runtime_sha256": "75702ec17847f6e1175f3284390d558a8aecbd865596f802c05d045d7939ebd1",
+  "scope": "CPU historical-cache audit, same table bounds and rules; no wrist model in either side. Not a full common-session paired detector run or adoption decision.",
+  "parameters": "step1 threshold0.7 batch4 fp16 in both original full runs",
+  "results": {
+    "initial": {
+      "window_eligible": {
+        "tp": 88,
+        "fp": 1454,
+        "fn": 4,
+        "accuracy": 7.971920673306961,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 20,
+            "fp": 421,
+            "fn": 1,
+            "precision": 0.045351473922902494,
+            "recall": 0.9523809523809523,
+            "f1": 0.08658008658008658
+          },
+          {
+            "angle": "45度",
+            "tp": 36,
+            "fp": 554,
+            "fn": 2,
+            "precision": 0.061016949152542375,
+            "recall": 0.9473684210526315,
+            "f1": 0.11464968152866242
+          },
+          {
+            "angle": "90度",
+            "tp": 32,
+            "fp": 479,
+            "fn": 1,
+            "precision": 0.06262230919765166,
+            "recall": 0.9696969696969697,
+            "f1": 0.11764705882352941
+          }
+        ]
+      },
+      "baseline_candidates": {
+        "tp": 85,
+        "fp": 216,
+        "fn": 7,
+        "accuracy": 32.48308200825363,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 19,
+            "fp": 52,
+            "fn": 2,
+            "precision": 0.2676056338028169,
+            "recall": 0.9047619047619048,
+            "f1": 0.41304347826086957
+          },
+          {
+            "angle": "45度",
+            "tp": 35,
+            "fp": 98,
+            "fn": 3,
+            "precision": 0.2631578947368421,
+            "recall": 0.9210526315789473,
+            "f1": 0.4093567251461988
+          },
+          {
+            "angle": "90度",
+            "tp": 31,
+            "fp": 66,
+            "fn": 2,
+            "precision": 0.31958762886597936,
+            "recall": 0.9393939393939394,
+            "f1": 0.47692307692307695
+          }
+        ]
+      },
+      "baseline_nms_no_wrist": {
+        "tp": 72,
+        "fp": 43,
+        "fn": 20,
+        "accuracy": 52.50107457554266,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 16,
+            "fp": 10,
+            "fn": 5,
+            "precision": 0.6153846153846154,
+            "recall": 0.7619047619047619,
+            "f1": 0.6808510638297872
+          },
+          {
+            "angle": "45度",
+            "tp": 27,
+            "fp": 23,
+            "fn": 11,
+            "precision": 0.54,
+            "recall": 0.7105263157894737,
+            "f1": 0.6136363636363636
+          },
+          {
+            "angle": "90度",
+            "tp": 29,
+            "fp": 10,
+            "fn": 4,
+            "precision": 0.7435897435897436,
+            "recall": 0.8787878787878788,
+            "f1": 0.8055555555555556
+          }
+        ]
+      },
+      "independent_sides_candidates": {
+        "tp": 84,
+        "fp": 200,
+        "fn": 8,
+        "accuracy": 33.48214285714286,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 19,
+            "fp": 50,
+            "fn": 2,
+            "precision": 0.2753623188405797,
+            "recall": 0.9047619047619048,
+            "f1": 0.4222222222222222
+          },
+          {
+            "angle": "45度",
+            "tp": 34,
+            "fp": 88,
+            "fn": 4,
+            "precision": 0.2786885245901639,
+            "recall": 0.8947368421052632,
+            "f1": 0.425
+          },
+          {
+            "angle": "90度",
+            "tp": 31,
+            "fp": 62,
+            "fn": 2,
+            "precision": 0.3333333333333333,
+            "recall": 0.9393939393939394,
+            "f1": 0.49206349206349204
+          }
+        ]
+      },
+      "independent_sides_nms_no_wrist": {
+        "tp": 71,
+        "fp": 40,
+        "fn": 21,
+        "accuracy": 52.93011862886113,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 16,
+            "fp": 9,
+            "fn": 5,
+            "precision": 0.64,
+            "recall": 0.7619047619047619,
+            "f1": 0.6956521739130435
+          },
+          {
+            "angle": "45度",
+            "tp": 26,
+            "fp": 22,
+            "fn": 12,
+            "precision": 0.5416666666666666,
+            "recall": 0.6842105263157895,
+            "f1": 0.6046511627906976
+          },
+          {
+            "angle": "90度",
+            "tp": 29,
+            "fp": 9,
+            "fn": 4,
+            "precision": 0.7631578947368421,
+            "recall": 0.8787878787878788,
+            "f1": 0.8169014084507042
+          }
+        ]
+      }
+    },
+    "finetuned": {
+      "window_eligible": {
+        "tp": 85,
+        "fp": 1372,
+        "fn": 7,
+        "accuracy": 8.115318025302493,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 19,
+            "fp": 403,
+            "fn": 2,
+            "precision": 0.045023696682464455,
+            "recall": 0.9047619047619048,
+            "f1": 0.08577878103837472
+          },
+          {
+            "angle": "45度",
+            "tp": 34,
+            "fp": 505,
+            "fn": 4,
+            "precision": 0.06307977736549165,
+            "recall": 0.8947368421052632,
+            "f1": 0.11785095320623917
+          },
+          {
+            "angle": "90度",
+            "tp": 32,
+            "fp": 464,
+            "fn": 1,
+            "precision": 0.06451612903225806,
+            "recall": 0.9696969696969697,
+            "f1": 0.12098298676748583
+          }
+        ]
+      },
+      "baseline_candidates": {
+        "tp": 81,
+        "fp": 187,
+        "fn": 11,
+        "accuracy": 33.475046845602236,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 17,
+            "fp": 45,
+            "fn": 4,
+            "precision": 0.27419354838709675,
+            "recall": 0.8095238095238095,
+            "f1": 0.40963855421686746
+          },
+          {
+            "angle": "45度",
+            "tp": 34,
+            "fp": 82,
+            "fn": 4,
+            "precision": 0.29310344827586204,
+            "recall": 0.8947368421052632,
+            "f1": 0.44155844155844154
+          },
+          {
+            "angle": "90度",
+            "tp": 30,
+            "fp": 60,
+            "fn": 3,
+            "precision": 0.3333333333333333,
+            "recall": 0.9090909090909091,
+            "f1": 0.4878048780487805
+          }
+        ]
+      },
+      "baseline_nms_no_wrist": {
+        "tp": 72,
+        "fp": 34,
+        "fn": 20,
+        "accuracy": 54.645247657295855,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 16,
+            "fp": 8,
+            "fn": 5,
+            "precision": 0.6666666666666666,
+            "recall": 0.7619047619047619,
+            "f1": 0.7111111111111111
+          },
+          {
+            "angle": "45度",
+            "tp": 28,
+            "fp": 17,
+            "fn": 10,
+            "precision": 0.6222222222222222,
+            "recall": 0.7368421052631579,
+            "f1": 0.6746987951807228
+          },
+          {
+            "angle": "90度",
+            "tp": 28,
+            "fp": 9,
+            "fn": 5,
+            "precision": 0.7567567567567568,
+            "recall": 0.8484848484848485,
+            "f1": 0.8
+          }
+        ]
+      },
+      "independent_sides_candidates": {
+        "tp": 80,
+        "fp": 182,
+        "fn": 12,
+        "accuracy": 33.63765807029772,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 17,
+            "fp": 45,
+            "fn": 4,
+            "precision": 0.27419354838709675,
+            "recall": 0.8095238095238095,
+            "f1": 0.40963855421686746
+          },
+          {
+            "angle": "45度",
+            "tp": 33,
+            "fp": 79,
+            "fn": 5,
+            "precision": 0.29464285714285715,
+            "recall": 0.868421052631579,
+            "f1": 0.44
+          },
+          {
+            "angle": "90度",
+            "tp": 30,
+            "fp": 58,
+            "fn": 3,
+            "precision": 0.3409090909090909,
+            "recall": 0.9090909090909091,
+            "f1": 0.49586776859504134
+          }
+        ]
+      },
+      "independent_sides_nms_no_wrist": {
+        "tp": 72,
+        "fp": 32,
+        "fn": 20,
+        "accuracy": 55.14080358194886,
+        "per_angle": [
+          {
+            "angle": "0度",
+            "tp": 16,
+            "fp": 8,
+            "fn": 5,
+            "precision": 0.6666666666666666,
+            "recall": 0.7619047619047619,
+            "f1": 0.7111111111111111
+          },
+          {
+            "angle": "45度",
+            "tp": 28,
+            "fp": 16,
+            "fn": 10,
+            "precision": 0.6363636363636364,
+            "recall": 0.7368421052631579,
+            "f1": 0.6829268292682927
+          },
+          {
+            "angle": "90度",
+            "tp": 28,
+            "fp": 8,
+            "fn": 5,
+            "precision": 0.7777777777777778,
+            "recall": 0.8484848484848485,
+            "f1": 0.8115942028985508
+          }
+        ]
+      }
+    }
+  },
+  "per_video": [
+    {
+      "model": "initial",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 5,
+      "fp": 80,
+      "fn": 1,
+      "predictions": 85
+    },
+    {
+      "model": "initial",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 5,
+      "fp": 11,
+      "fn": 1,
+      "predictions": 16
+    },
+    {
+      "model": "initial",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 5,
+      "fp": 10,
+      "fn": 1,
+      "predictions": 15
+    },
+    {
+      "model": "initial",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 1,
+      "fn": 1,
+      "predictions": 6
+    },
+    {
+      "model": "initial",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 3,
+      "fp": 92,
+      "fn": 0,
+      "predictions": 97
+    },
+    {
+      "model": "initial",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 12,
+      "fn": 0,
+      "predictions": 17
+    },
+    {
+      "model": "initial",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 2,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 6
+    },
+    {
+      "model": "initial",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 12,
+      "fn": 0,
+      "predictions": 17
+    },
+    {
+      "model": "initial",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 2,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 6
+    },
+    {
+      "model": "initial",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 120,
+      "fn": 0,
+      "predictions": 126
+    },
+    {
+      "model": "initial",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 13,
+      "fn": 0,
+      "predictions": 19
+    },
+    {
+      "model": "initial",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 4,
+      "fp": 3,
+      "fn": 2,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 6,
+      "fp": 12,
+      "fn": 0,
+      "predictions": 18
+    },
+    {
+      "model": "initial",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 3,
+      "fn": 2,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 2,
+      "fp": 62,
+      "fn": 0,
+      "predictions": 64
+    },
+    {
+      "model": "initial",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 1,
+      "fp": 7,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "initial",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 1,
+      "fp": 7,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "initial",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 4,
+      "fp": 67,
+      "fn": 0,
+      "predictions": 71
+    },
+    {
+      "model": "initial",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 4,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 13
+    },
+    {
+      "model": "initial",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "predictions": 4
+    },
+    {
+      "model": "initial",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 4,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 13
+    },
+    {
+      "model": "initial",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "predictions": 4
+    },
+    {
+      "model": "initial",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 115,
+      "fn": 0,
+      "predictions": 121
+    },
+    {
+      "model": "initial",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 14,
+      "fn": 0,
+      "predictions": 20
+    },
+    {
+      "model": "initial",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 6,
+      "fp": 14,
+      "fn": 0,
+      "predictions": 20
+    },
+    {
+      "model": "initial",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 3,
+      "fp": 46,
+      "fn": 0,
+      "predictions": 50
+    },
+    {
+      "model": "initial",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 14,
+      "fn": 0,
+      "predictions": 18
+    },
+    {
+      "model": "initial",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 3,
+      "fp": 4,
+      "fn": 0,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 10,
+      "fn": 0,
+      "predictions": 14
+    },
+    {
+      "model": "initial",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 3,
+      "fp": 4,
+      "fn": 0,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 7,
+      "fp": 117,
+      "fn": 0,
+      "predictions": 124
+    },
+    {
+      "model": "initial",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 7,
+      "fp": 21,
+      "fn": 0,
+      "predictions": 28
+    },
+    {
+      "model": "initial",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 5,
+      "fn": 2,
+      "predictions": 10
+    },
+    {
+      "model": "initial",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 7,
+      "fp": 20,
+      "fn": 0,
+      "predictions": 27
+    },
+    {
+      "model": "initial",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 5,
+      "fn": 2,
+      "predictions": 10
+    },
+    {
+      "model": "initial",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 70,
+      "fn": 1,
+      "predictions": 76
+    },
+    {
+      "model": "initial",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 14,
+      "fn": 1,
+      "predictions": 20
+    },
+    {
+      "model": "initial",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 2,
+      "fn": 2,
+      "predictions": 7
+    },
+    {
+      "model": "initial",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 5,
+      "fp": 13,
+      "fn": 2,
+      "predictions": 18
+    },
+    {
+      "model": "initial",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 6
+    },
+    {
+      "model": "initial",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 4,
+      "fp": 59,
+      "fn": 0,
+      "predictions": 63
+    },
+    {
+      "model": "initial",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 4,
+      "fp": 11,
+      "fn": 0,
+      "predictions": 15
+    },
+    {
+      "model": "initial",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 2,
+      "fp": 3,
+      "fn": 2,
+      "predictions": 5
+    },
+    {
+      "model": "initial",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 4,
+      "fp": 10,
+      "fn": 0,
+      "predictions": 14
+    },
+    {
+      "model": "initial",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 3,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 6
+    },
+    {
+      "model": "initial",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 92,
+      "fn": 0,
+      "predictions": 98
+    },
+    {
+      "model": "initial",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 13,
+      "fn": 0,
+      "predictions": 19
+    },
+    {
+      "model": "initial",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 6,
+      "fp": 2,
+      "fn": 0,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 6,
+      "fp": 13,
+      "fn": 0,
+      "predictions": 19
+    },
+    {
+      "model": "initial",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 6,
+      "fp": 2,
+      "fn": 0,
+      "predictions": 8
+    },
+    {
+      "model": "initial",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 4,
+      "fp": 55,
+      "fn": 1,
+      "predictions": 59
+    },
+    {
+      "model": "initial",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 11,
+      "fn": 2,
+      "predictions": 14
+    },
+    {
+      "model": "initial",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 1,
+      "fp": 4,
+      "fn": 4,
+      "predictions": 5
+    },
+    {
+      "model": "initial",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 8,
+      "fn": 2,
+      "predictions": 11
+    },
+    {
+      "model": "initial",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 0,
+      "fp": 3,
+      "fn": 5,
+      "predictions": 3
+    },
+    {
+      "model": "initial",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 15,
+      "fp": 194,
+      "fn": 0,
+      "predictions": 212
+    },
+    {
+      "model": "initial",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 15,
+      "fp": 28,
+      "fn": 0,
+      "predictions": 45
+    },
+    {
+      "model": "initial",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 14,
+      "fp": 4,
+      "fn": 1,
+      "predictions": 19
+    },
+    {
+      "model": "initial",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 15,
+      "fp": 26,
+      "fn": 0,
+      "predictions": 43
+    },
+    {
+      "model": "initial",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 14,
+      "fp": 4,
+      "fn": 1,
+      "predictions": 19
+    },
+    {
+      "model": "initial",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 10,
+      "fp": 143,
+      "fn": 1,
+      "predictions": 153
+    },
+    {
+      "model": "initial",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 9,
+      "fp": 19,
+      "fn": 2,
+      "predictions": 28
+    },
+    {
+      "model": "initial",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 9,
+      "fp": 2,
+      "fn": 2,
+      "predictions": 11
+    },
+    {
+      "model": "initial",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 9,
+      "fp": 18,
+      "fn": 2,
+      "predictions": 27
+    },
+    {
+      "model": "initial",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 9,
+      "fp": 2,
+      "fn": 2,
+      "predictions": 11
+    },
+    {
+      "model": "initial",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 7,
+      "fp": 142,
+      "fn": 0,
+      "predictions": 155
+    },
+    {
+      "model": "initial",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 7,
+      "fp": 19,
+      "fn": 0,
+      "predictions": 32
+    },
+    {
+      "model": "initial",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 6,
+      "fp": 4,
+      "fn": 1,
+      "predictions": 12
+    },
+    {
+      "model": "initial",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 7,
+      "fp": 18,
+      "fn": 0,
+      "predictions": 31
+    },
+    {
+      "model": "initial",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 6,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 5,
+      "fp": 85,
+      "fn": 1,
+      "predictions": 90
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 5,
+      "fp": 13,
+      "fn": 1,
+      "predictions": 18
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 5,
+      "fp": 13,
+      "fn": 1,
+      "predictions": 18
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000001",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 3,
+      "fp": 83,
+      "fn": 0,
+      "predictions": 86
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 12
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 2,
+      "fp": 1,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 12
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000010",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 2,
+      "fp": 1,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 112,
+      "fn": 0,
+      "predictions": 118
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 4,
+      "fp": 10,
+      "fn": 2,
+      "predictions": 14
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 4,
+      "fp": 3,
+      "fn": 2,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 4,
+      "fp": 10,
+      "fn": 2,
+      "predictions": 14
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000019",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 3,
+      "fn": 2,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 1,
+      "fp": 57,
+      "fn": 1,
+      "predictions": 58
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 1,
+      "fp": 6,
+      "fn": 1,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 1,
+      "fp": 6,
+      "fn": 1,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000028",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 1,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 3
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "window_eligible",
+      "tp": 4,
+      "fp": 66,
+      "fn": 0,
+      "predictions": 70
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "baseline_candidates",
+      "tp": 4,
+      "fp": 7,
+      "fn": 0,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "predictions": 4
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "independent_sides_candidates",
+      "tp": 4,
+      "fp": 7,
+      "fn": 0,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000037",
+      "angle": "0度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "predictions": 4
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 104,
+      "fn": 0,
+      "predictions": 110
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 15
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 6,
+      "fp": 9,
+      "fn": 0,
+      "predictions": 15
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000038",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "predictions": 7
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 3,
+      "fp": 36,
+      "fn": 0,
+      "predictions": 39
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 8,
+      "fn": 0,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 3,
+      "fp": 3,
+      "fn": 0,
+      "predictions": 6
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 7,
+      "fn": 0,
+      "predictions": 10
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000047",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "predictions": 5
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 7,
+      "fp": 116,
+      "fn": 0,
+      "predictions": 123
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 7,
+      "fp": 20,
+      "fn": 0,
+      "predictions": 27
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 4,
+      "fn": 2,
+      "predictions": 9
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 7,
+      "fp": 19,
+      "fn": 0,
+      "predictions": 26
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000057",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 4,
+      "fn": 2,
+      "predictions": 9
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 6,
+      "fp": 61,
+      "fn": 1,
+      "predictions": 67
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 6,
+      "fp": 14,
+      "fn": 1,
+      "predictions": 20
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 6
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 5,
+      "fp": 13,
+      "fn": 2,
+      "predictions": 18
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000066",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 4,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 6
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 4,
+      "fp": 58,
+      "fn": 0,
+      "predictions": 62
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 4,
+      "fp": 12,
+      "fn": 0,
+      "predictions": 16
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 3,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 5
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 4,
+      "fp": 12,
+      "fn": 0,
+      "predictions": 16
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000075",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 3,
+      "fp": 2,
+      "fn": 1,
+      "predictions": 5
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 5,
+      "fp": 92,
+      "fn": 1,
+      "predictions": 97
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 5,
+      "fp": 12,
+      "fn": 1,
+      "predictions": 17
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 5,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 5,
+      "fp": 12,
+      "fn": 1,
+      "predictions": 17
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000085",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 5,
+      "fp": 3,
+      "fn": 1,
+      "predictions": 8
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "window_eligible",
+      "tp": 3,
+      "fp": 38,
+      "fn": 2,
+      "predictions": 41
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "baseline_candidates",
+      "tp": 3,
+      "fp": 7,
+      "fn": 2,
+      "predictions": 10
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 2,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 4
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "independent_sides_candidates",
+      "tp": 3,
+      "fp": 7,
+      "fn": 2,
+      "predictions": 10
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000094",
+      "angle": "45度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 2,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 4
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 14,
+      "fp": 183,
+      "fn": 1,
+      "predictions": 200
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 14,
+      "fp": 24,
+      "fn": 1,
+      "predictions": 40
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 13,
+      "fp": 4,
+      "fn": 2,
+      "predictions": 17
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 14,
+      "fp": 24,
+      "fn": 1,
+      "predictions": 40
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000095",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 13,
+      "fp": 4,
+      "fn": 2,
+      "predictions": 17
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 11,
+      "fp": 142,
+      "fn": 0,
+      "predictions": 153
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 9,
+      "fp": 19,
+      "fn": 2,
+      "predictions": 28
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 8,
+      "fp": 3,
+      "fn": 3,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 9,
+      "fp": 17,
+      "fn": 2,
+      "predictions": 26
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000106",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 8,
+      "fp": 2,
+      "fn": 3,
+      "predictions": 10
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "window_eligible",
+      "tp": 7,
+      "fp": 139,
+      "fn": 0,
+      "predictions": 152
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "baseline_candidates",
+      "tp": 7,
+      "fp": 17,
+      "fn": 0,
+      "predictions": 30
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "baseline_nms_no_wrist",
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "predictions": 11
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "independent_sides_candidates",
+      "tp": 7,
+      "fp": 17,
+      "fn": 0,
+      "predictions": 30
+    },
+    {
+      "model": "finetuned",
+      "video_id": "v000117",
+      "angle": "90度",
+      "stage": "independent_sides_nms_no_wrist",
+      "tp": 7,
+      "fp": 2,
+      "fn": 0,
+      "predictions": 11
+    }
+  ]
+}
