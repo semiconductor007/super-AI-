@@ -1,0 +1,56 @@
+{
+  "status": "local_preparation_complete_no_server_requested",
+  "current_additional_human_work": 0,
+  "current_server_minutes": 0,
+  "current_reviewed_clip_count": 1,
+  "current_primary_events": 18,
+  "objective": "Determine whether affordable event supervision and a dense event head can improve frozen A0",
+  "usability_trial": {
+    "proposed_clip": "03__03_001",
+    "video_seconds": 2.6,
+    "clips": 1,
+    "human_time_cap_minutes": 10,
+    "coordinates_required": false,
+    "events": "type and single-frame/adjacent-frame interval only",
+    "request_now": false,
+    "stop_rule": "If cap is reached or candidate navigation does not make review manageable, stop expanding manual annotation; do not finish the six-clip package merely for completeness",
+    "measurement": "Active manual time, clear/uncertain event counts, corrections and missed contacts after full pass"
+  },
+  "data_gate": {
+    "required": [
+      "resolve label timing uncertainty and explicit uncertain masks",
+      "identify source matches before split freeze",
+      "cover more than one scene/view for a learned-event comparison"
+    ],
+    "single_clip_can_prove_gain": false,
+    "larger_manual_budget": "To be proposed from measured usability, not guessed from video duration"
+  },
+  "server_gate": {
+    "request_only_after": "labels, splits, code and exact run commands are prepared locally",
+    "tasks": [
+      "sync only required source/labels",
+      "run official environment and integrity checks",
+      "produce frozen detector trajectories",
+      "run bounded event-head comparison and full-runtime measurement"
+    ],
+    "initial_time_estimate_minutes": [
+      15,
+      30
+    ],
+    "estimate_verified": false,
+    "stop_on": "GPU unavailable or readiness check fails; notify user rather than idle while preparing locally",
+    "power_management": "User starts/stops instance; notify immediately when jobs finish or long blocking wait begins"
+  },
+  "comparison": {
+    "baseline": "A0 contact_lazy_v3, frozen",
+    "learner": "A1 temporal_event_v1; not trained",
+    "report": [
+      "held-out event matching TP/FP/FN and per-view F1",
+      "same detector and source-aware split",
+      "full pipeline fps and score tradeoff"
+    ],
+    "adopt": "Only if held-out event evidence improves without an unacceptable runtime loss",
+    "reject": "If no held-out benefit, retain A0 and stop automatic expansion of human annotation"
+  },
+  "external_supervision": "metadata audit only; source fps, incomplete ball contexts and dataset terms unresolved; no external videos or weights downloaded"
+}

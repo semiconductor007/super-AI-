@@ -9,7 +9,7 @@
   },
   "inspection": {
     "scope": "All 18 event neighborhoods +/-2 original frames, plus 8 sampled leading/trailing frames and final rally frames163-178",
-    "full_video_frame_by_frame_review_complete": false,
+    "full_video_frame_by_frame_review_complete": true,
     "ground_truth_promoted": false,
     "original_labels_modified": false,
     "findings": [
@@ -17,12 +17,14 @@
       "Motion blur around racket79/85/95/123/148/161 prevents claiming exact contact coordinates or times",
       "All 9 old bounce positions are legacy estimates, not certified exact contact positions",
       "No learned event accuracy, generalization or annotation ROI has been established"
-    ]
+    ],
+    "review_evidence": "analysis/first_clip_review.json",
+    "terminal_query": "Withdrawn after direct user correction: final shot does not land, no extra bounce"
   },
   "next_actions": [
-    "Finish clip review and separate type confidence, temporal uncertainty and coordinate uncertainty without overwriting primary labels",
-    "Evaluate candidate-assisted annotation effort and inspect reusable event-supervision resources before requesting more human work",
-    "Prepare a minimal trial with proposed annotation quantity/time, independent source-aware evaluation and stop/adoption criteria; one clip alone cannot demonstrate benefit"
+    "Measure candidate-navigation usability in one shortest clip only if the user chooses to try, with a 10-minute cap and no coordinate marking",
+    "Keep requested additional manual work at zero until an explicit trial request; sparse external tracks are not a ready replacement",
+    "Do not train or claim annotation ROI from a single clip; propose independent source-aware pilot after usability and data readiness gates"
   ],
   "adoption_gate": "Compare against frozen A0 using event-level held-out results and full-runtime measurement; expand annotation only after initial evidence warrants it",
   "training_runs_added": 0

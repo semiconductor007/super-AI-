@@ -15,12 +15,14 @@
 <div class="bar"><label><input id="between" type="checkbox">接触发生在当前帧与下一帧之间</label></div>
 <div class="bar"><label><input id="positionUnknown" type="checkbox" checked>触台位置看不清，留待复核</label></div>
 <div class="hint">两帧之间：停在较早的那帧，只记一条。触台坐标可空着；清楚时点击画面估计位置。击球不需要坐标。</div>
+<div class="bar"><button id="proposalPrev">上一个候选时段</button><button id="proposalNext">下一个候选时段</button></div>
+<div id="proposalInfo" class="hint">候选仅帮助跳转，可能有误报和漏报；一个时段可有多次接触，仍需通看整段。</div>
 <div class="bar"><button id="bounce" class="primary">记为触台 B</button><button id="racket">记为击球 R</button><button id="uncertain">记为不确定 U</button><button id="cancelEdit" hidden>取消修改</button></div>
 <label>不确定区间结束帧 <input id="uncertainEnd" type="number" min="0" style="width:90px"></label>
 <div class="bar"><label><input id="complete" type="checkbox">我已核对整段，已标出前后所有清楚的触台／击球，疑点已记为不确定</label></div><div id="message" role="status"></div><div id="eventList"></div></aside></div>
 <details id="exportPanel" hidden open class="panel"><summary>导出的标注内容</summary><p class="hint">浏览器通常会下载 JSON 文件。若没有下载，请用 Chrome / Edge 打开此页面，或复制下面的内容保存为 .json 文件。</p><textarea id="exportText" readonly aria-label="导出的标注 JSON" style="width:100%;height:180px;font:12px/1.4 monospace"></textarea><button id="copyExport">复制标注内容</button></details>
 <p class="hint">浏览器会自动保留草稿。导出后把 JSON 交给负责训练的队友；其中未完成复核的片段不会当作负样本。换电脑协作时可导入草稿。快捷键在输入框外有效。</p>
-</main><script src="data.js"></script><script>
+</main><script src="data.js"></script><script src="proposals.js"></script><script>
 'use strict';
 const data=window.PILOT_DATA;
 if(!data){document.body.textContent='缺少 data.js，请解压整个样例包后打开 index.html。';throw new Error('Missing package data');}
@@ -28,6 +30,10 @@ const $=id=>document.getElementById(id),storageKey='event-pilot:'+data.package_i
 let state={schema_version:1,package_id:data.package_id,inventory_sha256:data.inventory_sha256,reviewer:'',clips:data.clips.map(c=>({clip_id:c.clip_id,video_sha256:c.video_sha256,source_match_id:null,event_split:'UNASSIGNED',full_video_reviewed:false,events:[]}))};
 try{let saved=JSON.parse(localStorage.getItem(storageKey));if(saved&&saved.inventory_sha256===data.inventory_sha256)state=saved;}catch(e){}
 let clipIndex=0,fid=0,point=null,pointStatus='unknown',editing=null,timer=null,renderToken=0;
+let reviewIndex=-1;
+const proposals=window.REVIEW_PROPOSALS;
+const proposalsValid=proposals&&proposals.package_id===data.package_id&&proposals.inventory_sha256===data.inventory_sha256;
+function jumpProposal(step){pause();const windows=proposalsValid?(proposals.clips.find(c=>c.clip_id===clip().clip_id)?.windows||[]):[];if(!windows.length){tell('此片段没有可用候选提示，请正常查看完整视频。');return;}reviewIndex=reviewIndex<0?(step>0?0:windows.length-1):(reviewIndex+step+windows.length)%windows.length;const w=windows[reviewIndex];render(w.start_frame_id);$('proposalInfo').textContent=`候选 ${reviewIndex+1}/${windows.length}：${w.start_frame_id}–${w.end_frame_id} 帧；仅提示，请自己确认类型与时刻。`;tell('已跳转，没有添加或修改标注。候选可能遗漏事件，仍需通看整段。');}
 const canvas=$('picture'),ctx=canvas.getContext('2d'),zoom=$('zoom').getContext('2d');let sourceImage=null;
 const clip=()=>data.clips[clipIndex],label=()=>state.clips.find(c=>c.clip_id===clip().clip_id);
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch(e){$('message').textContent='浏览器无法保存草稿，请及时导出 JSON。';}}
@@ -40,12 +46,14 @@ function render(frame){fid=Math.max(0,Math.min(clip().frames.length-1,Number(fra
 function add(type){pause();const hasPosition=type==='bounce'&&!$('positionUnknown').checked;if(hasPosition&&!point){tell('点击画面估计位置，或勾选“触台位置看不清”。');return;}const between=type!=='uncertain'&&$('between').checked;let end=type==='uncertain'?Number($('uncertainEnd').value):fid+Number(between);if(!Number.isInteger(end)||end<fid||end>=clip().frames.length){tell(between?'末帧没有下一帧，不能记录两帧之间。':'不确定区间结束帧须在当前帧至片段末帧之间。');return;}if(label().events.some((e,i)=>i!==editing&&e.frame_id===fid)){tell('这一帧已有记录，请点击该记录修改。');return;}const event={frame_id:fid,timestamp:clip().frames[fid].timestamp,event_type:type,end_frame_id:end,timestamp_end:clip().frames[end].timestamp,timing_status:type==='uncertain'?'uncertain_interval':between?'between_frames':'frame_estimate',x:hasPosition?point[0]:null,y:hasPosition?point[1]:null,position_status:type!=='bounce'?'not_required':hasPosition?pointStatus:'unknown',visibility:type==='uncertain'?'uncertain':'reviewer_checked',review_status:'draft'};if(editing===null)label().events.push(event);else label().events[editing]=event;label().events.sort((a,b)=>a.frame_id-b.frame_id);label().full_video_reviewed=false;$('complete').checked=false;editing=null;$('cancelEdit').hidden=true;save();renderList();tell('已保存。完成整段复核后，请勾选整段复核并导出 JSON。');}
 function tick(){if(fid>=clip().frames.length-1){pause();return;}const delta=(clip().frames[fid+1].timestamp-clip().frames[fid].timestamp)*1000;timer=setTimeout(()=>{render(fid+1);tick();},Math.max(20,delta));}
 data.clips.forEach((c,i)=>{let option=document.createElement('option');option.value=i;option.textContent=c.clip_id+' · '+c.frames.length+'帧';$('clip').append(option);});
-$('clip').onchange=()=>{pause();clipIndex=Number($('clip').value);render(0);};$('reviewer').value=state.reviewer;$('reviewer').oninput=()=>{state.reviewer=$('reviewer').value.trim();save();};
+$('clip').onchange=()=>{pause();clipIndex=Number($('clip').value);reviewIndex=-1;$('proposalInfo').textContent='候选仅帮助跳转，可能有误报和漏报；一个时段可有多次接触，仍需通看整段。';render(0);};$('reviewer').value=state.reviewer;$('reviewer').oninput=()=>{state.reviewer=$('reviewer').value.trim();save();};
 $('prev').onclick=()=>{pause();render(fid-1);};$('next').onclick=()=>{pause();render(fid+1);};$('play').onclick=()=>{if(timer!==null){pause();return;}$('play').textContent='暂停';tick();};$('range').oninput=()=>{pause();render($('range').value);};$('jump').onclick=()=>{pause();let n=Number($('goto').value);if(Number.isInteger(n))render(n);};$('overlay').onchange=draw;
 canvas.onclick=e=>{if(!sourceImage)return;const r=canvas.getBoundingClientRect();point=[Math.min(clip().width-1,Math.max(0,(e.clientX-r.left)/r.width*clip().width)),Math.min(clip().height-1,Math.max(0,(e.clientY-r.top)/r.height*clip().height))];pointStatus='manual_estimate';$('positionUnknown').checked=false;$('position').textContent=`人工估计位置：(${point[0].toFixed(1)}, ${point[1].toFixed(1)})`;draw();};
 canvas.onmousemove=e=>{if(!sourceImage)return;const r=canvas.getBoundingClientRect();showZoom((e.clientX-r.left)/r.width*clip().width,(e.clientY-r.top)/r.height*clip().height);};
 for(let type of ['bounce','racket','uncertain'])$(type).onclick=()=>add(type);
 $('cancelEdit').onclick=()=>{render(fid);tell('已取消修改，原记录保留。');};
+$('proposalPrev').onclick=()=>jumpProposal(-1);$('proposalNext').onclick=()=>jumpProposal(1);
+if(!proposalsValid){$('proposalPrev').disabled=true;$('proposalNext').disabled=true;$('proposalInfo').textContent='候选提示未加载或版本不匹配；普通标注仍可使用。';}
 $('complete').onchange=()=>{if($('complete').checked&&!state.reviewer){$('complete').checked=false;tell('请先填写复核人。');return;}label().full_video_reviewed=$('complete').checked;save();};
 document.onkeydown=e=>{if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='ArrowLeft'){e.preventDefault();pause();render(fid-1);}if(e.key==='ArrowRight'){e.preventDefault();pause();render(fid+1);}if(e.code==='Space'){e.preventDefault();$('play').click();}if(['b','r','u'].includes(e.key.toLowerCase()))add({b:'bounce',r:'racket',u:'uncertain'}[e.key.toLowerCase()]);};
 $('export').onclick=()=>{pause();const result=JSON.parse(JSON.stringify(state));result.exported_at=new Date().toISOString();for(const c of result.clips){c.review_status=c.full_video_reviewed&&result.reviewer?'primary_review_complete':'draft';for(const e of c.events)e.review_status=c.review_status;}const text=JSON.stringify(result,null,2);$('exportText').value=text;$('exportPanel').hidden=false;const blob=new Blob([text],{type:'application/json'}),url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='event-labels-20261003-'+Date.now()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);tell('标注已生成；请确认文件已下载，或复制下方的导出内容。');};

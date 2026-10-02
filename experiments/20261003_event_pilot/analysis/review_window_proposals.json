@@ -1,0 +1,990 @@
+{
+  "package_id": "20261003_event_pilot_v1",
+  "inventory_sha256": "6495a10d1c527d6f39b19e514293a1c606f879264cd4deeca490c15024859e84",
+  "source": "Official ball annotation centers, not runtime detector predictions",
+  "config": {
+    "context_seconds": 0.12,
+    "min_side_observations": 2,
+    "minimum_speed": 0.12,
+    "minimum_impulse": 0.1,
+    "impulse_quantile": 0.65,
+    "peak_radius": 2,
+    "review_radius": 3
+  },
+  "generates_training_labels": false,
+  "full_video_review_still_required": true,
+  "clips": [
+    {
+      "clip_id": "00__00_001",
+      "total_frames": 193,
+      "windows": [
+        {
+          "start_frame_id": 40,
+          "end_frame_id": 49,
+          "anchor_frame_id": 43,
+          "start_timestamp": 1.6,
+          "end_timestamp": 1.96,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.8254045697819437,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 53,
+          "end_frame_id": 87,
+          "anchor_frame_id": 56,
+          "start_timestamp": 2.12,
+          "end_timestamp": 3.48,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 93,
+          "end_frame_id": 109,
+          "anchor_frame_id": 96,
+          "start_timestamp": 3.72,
+          "end_timestamp": 4.36,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 0.758894272526541,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 111,
+          "end_frame_id": 117,
+          "anchor_frame_id": 114,
+          "start_timestamp": 4.44,
+          "end_timestamp": 4.68,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.9535129535926512,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 120,
+          "end_frame_id": 126,
+          "anchor_frame_id": 123,
+          "start_timestamp": 4.8,
+          "end_timestamp": 5.04,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.2730894510173483,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 130,
+          "end_frame_id": 151,
+          "anchor_frame_id": 133,
+          "start_timestamp": 5.2,
+          "end_timestamp": 6.04,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.9321117542521457,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 157,
+          "end_frame_id": 174,
+          "anchor_frame_id": 160,
+          "start_timestamp": 6.28,
+          "end_timestamp": 6.96,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.784055625189045,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 179,
+          "end_frame_id": 187,
+          "anchor_frame_id": 182,
+          "start_timestamp": 7.16,
+          "end_timestamp": 7.48,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 125
+    },
+    {
+      "clip_id": "03__03_001",
+      "total_frames": 66,
+      "windows": [
+        {
+          "start_frame_id": 0,
+          "end_frame_id": 23,
+          "anchor_frame_id": 1,
+          "start_timestamp": 0.0,
+          "end_timestamp": 0.92,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 0.5778941614484286,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 26,
+          "end_frame_id": 32,
+          "anchor_frame_id": 29,
+          "start_timestamp": 1.04,
+          "end_timestamp": 1.28,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.6172397487407254,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 34,
+          "end_frame_id": 45,
+          "anchor_frame_id": 37,
+          "start_timestamp": 1.36,
+          "end_timestamp": 1.8,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 0.5517524330046131,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 48,
+          "end_frame_id": 55,
+          "anchor_frame_id": 51,
+          "start_timestamp": 1.92,
+          "end_timestamp": 2.2,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 0.778470785383431,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 51
+    },
+    {
+      "clip_id": "11__11_001",
+      "total_frames": 151,
+      "windows": [
+        {
+          "start_frame_id": 25,
+          "end_frame_id": 31,
+          "anchor_frame_id": 28,
+          "start_timestamp": 0.8341666666666666,
+          "end_timestamp": 1.0343666666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.6111043697718614,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 36,
+          "end_frame_id": 42,
+          "anchor_frame_id": 39,
+          "start_timestamp": 1.2012,
+          "end_timestamp": 1.4014,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.6950727849862858,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 43,
+          "end_frame_id": 55,
+          "anchor_frame_id": 46,
+          "start_timestamp": 1.4347666666666667,
+          "end_timestamp": 1.8351666666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.1565096268176807,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 62,
+          "end_frame_id": 73,
+          "anchor_frame_id": 65,
+          "start_timestamp": 2.0687333333333333,
+          "end_timestamp": 2.435766666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.7879993438568137,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 75,
+          "end_frame_id": 81,
+          "anchor_frame_id": 78,
+          "start_timestamp": 2.5025,
+          "end_timestamp": 2.7027,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.3755737070387237,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 85,
+          "end_frame_id": 91,
+          "anchor_frame_id": 88,
+          "start_timestamp": 2.8361666666666667,
+          "end_timestamp": 3.036366666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.7284460036989976,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 92,
+          "end_frame_id": 98,
+          "anchor_frame_id": 95,
+          "start_timestamp": 3.069733333333333,
+          "end_timestamp": 3.2699333333333334,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.5719992252834623,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 101,
+          "end_frame_id": 107,
+          "anchor_frame_id": 104,
+          "start_timestamp": 3.370033333333333,
+          "end_timestamp": 3.5702333333333334,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 3.8591743580134827,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 109,
+          "end_frame_id": 115,
+          "anchor_frame_id": 112,
+          "start_timestamp": 3.6369666666666665,
+          "end_timestamp": 3.8371666666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.5899271620912718,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 119,
+          "end_frame_id": 133,
+          "anchor_frame_id": 122,
+          "start_timestamp": 3.9706333333333332,
+          "end_timestamp": 4.437766666666667,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.0824286228182047,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 89
+    },
+    {
+      "clip_id": "13__13_001",
+      "total_frames": 136,
+      "windows": [
+        {
+          "start_frame_id": 54,
+          "end_frame_id": 60,
+          "anchor_frame_id": 57,
+          "start_timestamp": 1.8018,
+          "end_timestamp": 2.002,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.7929460076362214,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 75,
+          "end_frame_id": 98,
+          "anchor_frame_id": 78,
+          "start_timestamp": 2.5025,
+          "end_timestamp": 3.2699333333333334,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.0699123939394224,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 100,
+          "end_frame_id": 106,
+          "anchor_frame_id": 103,
+          "start_timestamp": 3.3366666666666664,
+          "end_timestamp": 3.5368666666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.4276844789017553,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 108,
+          "end_frame_id": 121,
+          "anchor_frame_id": 111,
+          "start_timestamp": 3.6036,
+          "end_timestamp": 4.037366666666666,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 122,
+          "end_frame_id": 128,
+          "anchor_frame_id": 125,
+          "start_timestamp": 4.070733333333333,
+          "end_timestamp": 4.270933333333334,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.5647000110787914,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 59
+    },
+    {
+      "clip_id": "17__17_001",
+      "total_frames": 693,
+      "windows": [
+        {
+          "start_frame_id": 10,
+          "end_frame_id": 23,
+          "anchor_frame_id": 13,
+          "start_timestamp": 0.16683333333333333,
+          "end_timestamp": 0.38371666666666665,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 4.325471699963451,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 30,
+          "end_frame_id": 36,
+          "anchor_frame_id": 33,
+          "start_timestamp": 0.5005,
+          "end_timestamp": 0.6006,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.3916635778606898,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 47,
+          "end_frame_id": 53,
+          "anchor_frame_id": 50,
+          "start_timestamp": 0.7841166666666667,
+          "end_timestamp": 0.8842166666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.2552427599539526,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 62,
+          "end_frame_id": 68,
+          "anchor_frame_id": 65,
+          "start_timestamp": 1.0343666666666667,
+          "end_timestamp": 1.1344666666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 4.733135587689813,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 69,
+          "end_frame_id": 75,
+          "anchor_frame_id": 72,
+          "start_timestamp": 1.15115,
+          "end_timestamp": 1.25125,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.0542016814618167,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 77,
+          "end_frame_id": 89,
+          "anchor_frame_id": 80,
+          "start_timestamp": 1.2846166666666667,
+          "end_timestamp": 1.4848166666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.1349285830432831,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 115,
+          "end_frame_id": 121,
+          "anchor_frame_id": 118,
+          "start_timestamp": 1.9185833333333333,
+          "end_timestamp": 2.018683333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 5.1118983437693934,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 122,
+          "end_frame_id": 128,
+          "anchor_frame_id": 125,
+          "start_timestamp": 2.0353666666666665,
+          "end_timestamp": 2.135466666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.5519073871067146,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 133,
+          "end_frame_id": 139,
+          "anchor_frame_id": 136,
+          "start_timestamp": 2.2188833333333333,
+          "end_timestamp": 2.318983333333333,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 154,
+          "end_frame_id": 160,
+          "anchor_frame_id": 157,
+          "start_timestamp": 2.5692333333333335,
+          "end_timestamp": 2.6693333333333333,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 186,
+          "end_frame_id": 192,
+          "anchor_frame_id": 189,
+          "start_timestamp": 3.1031,
+          "end_timestamp": 3.2032,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.667901015936232,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 233,
+          "end_frame_id": 239,
+          "anchor_frame_id": 236,
+          "start_timestamp": 3.8872166666666668,
+          "end_timestamp": 3.9873166666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.2809660901004865,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 242,
+          "end_frame_id": 254,
+          "anchor_frame_id": 245,
+          "start_timestamp": 4.037366666666666,
+          "end_timestamp": 4.237566666666667,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 255,
+          "end_frame_id": 261,
+          "anchor_frame_id": 258,
+          "start_timestamp": 4.25425,
+          "end_timestamp": 4.35435,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.87706740888159,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 269,
+          "end_frame_id": 275,
+          "anchor_frame_id": 272,
+          "start_timestamp": 4.487816666666666,
+          "end_timestamp": 4.587916666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.1433783314652768,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 278,
+          "end_frame_id": 287,
+          "anchor_frame_id": 281,
+          "start_timestamp": 4.637966666666666,
+          "end_timestamp": 4.788116666666666,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 291,
+          "end_frame_id": 297,
+          "anchor_frame_id": 294,
+          "start_timestamp": 4.85485,
+          "end_timestamp": 4.95495,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.6604948950675325,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 301,
+          "end_frame_id": 307,
+          "anchor_frame_id": 304,
+          "start_timestamp": 5.021683333333334,
+          "end_timestamp": 5.121783333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 4.46344338835524,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 308,
+          "end_frame_id": 314,
+          "anchor_frame_id": 311,
+          "start_timestamp": 5.138466666666667,
+          "end_timestamp": 5.238566666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.1335095074928145,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 315,
+          "end_frame_id": 321,
+          "anchor_frame_id": 318,
+          "start_timestamp": 5.25525,
+          "end_timestamp": 5.35535,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.1610323718005013,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 322,
+          "end_frame_id": 334,
+          "anchor_frame_id": 325,
+          "start_timestamp": 5.372033333333333,
+          "end_timestamp": 5.572233333333333,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.2444037489538402,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 341,
+          "end_frame_id": 347,
+          "anchor_frame_id": 344,
+          "start_timestamp": 5.689016666666666,
+          "end_timestamp": 5.789116666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.277534181603374,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 351,
+          "end_frame_id": 368,
+          "anchor_frame_id": 354,
+          "start_timestamp": 5.85585,
+          "end_timestamp": 6.139466666666666,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 385,
+          "end_frame_id": 393,
+          "anchor_frame_id": 388,
+          "start_timestamp": 6.4230833333333335,
+          "end_timestamp": 6.55655,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 397,
+          "end_frame_id": 403,
+          "anchor_frame_id": 400,
+          "start_timestamp": 6.623283333333333,
+          "end_timestamp": 6.7233833333333335,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.342419473612809,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 412,
+          "end_frame_id": 418,
+          "anchor_frame_id": 415,
+          "start_timestamp": 6.8735333333333335,
+          "end_timestamp": 6.973633333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 4.355815142074311,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 419,
+          "end_frame_id": 425,
+          "anchor_frame_id": 422,
+          "start_timestamp": 6.990316666666667,
+          "end_timestamp": 7.090416666666667,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.9588838250392304,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 426,
+          "end_frame_id": 438,
+          "anchor_frame_id": 429,
+          "start_timestamp": 7.1071,
+          "end_timestamp": 7.3073,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.2992781991296487,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 440,
+          "end_frame_id": 449,
+          "anchor_frame_id": 443,
+          "start_timestamp": 7.3406666666666665,
+          "end_timestamp": 7.4908166666666665,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 452,
+          "end_frame_id": 458,
+          "anchor_frame_id": 455,
+          "start_timestamp": 7.540866666666667,
+          "end_timestamp": 7.6409666666666665,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.3644978627290136,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 465,
+          "end_frame_id": 485,
+          "anchor_frame_id": 468,
+          "start_timestamp": 7.75775,
+          "end_timestamp": 8.091416666666667,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 4.01836492294396,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 486,
+          "end_frame_id": 492,
+          "anchor_frame_id": 489,
+          "start_timestamp": 8.1081,
+          "end_timestamp": 8.2082,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.1599779007816264,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 494,
+          "end_frame_id": 504,
+          "anchor_frame_id": 497,
+          "start_timestamp": 8.241566666666667,
+          "end_timestamp": 8.4084,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 507,
+          "end_frame_id": 513,
+          "anchor_frame_id": 510,
+          "start_timestamp": 8.45845,
+          "end_timestamp": 8.55855,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.4364596883703524,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 520,
+          "end_frame_id": 528,
+          "anchor_frame_id": 523,
+          "start_timestamp": 8.675333333333333,
+          "end_timestamp": 8.8088,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 3.594148913040605,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 529,
+          "end_frame_id": 535,
+          "anchor_frame_id": 532,
+          "start_timestamp": 8.825483333333333,
+          "end_timestamp": 8.925583333333334,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 536,
+          "end_frame_id": 542,
+          "anchor_frame_id": 539,
+          "start_timestamp": 8.942266666666667,
+          "end_timestamp": 9.042366666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.292429407497493,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 558,
+          "end_frame_id": 564,
+          "anchor_frame_id": 561,
+          "start_timestamp": 9.3093,
+          "end_timestamp": 9.4094,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.154853496313239,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 574,
+          "end_frame_id": 580,
+          "anchor_frame_id": 577,
+          "start_timestamp": 9.576233333333333,
+          "end_timestamp": 9.676333333333334,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 4.554620737407025,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 581,
+          "end_frame_id": 587,
+          "anchor_frame_id": 584,
+          "start_timestamp": 9.693016666666667,
+          "end_timestamp": 9.793116666666666,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.12886953165947,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 616,
+          "end_frame_id": 622,
+          "anchor_frame_id": 619,
+          "start_timestamp": 10.276933333333334,
+          "end_timestamp": 10.377033333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 1.3358660793246444,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 631,
+          "end_frame_id": 637,
+          "anchor_frame_id": 634,
+          "start_timestamp": 10.527183333333333,
+          "end_timestamp": 10.627283333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 4.374250483186858,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 638,
+          "end_frame_id": 655,
+          "anchor_frame_id": 641,
+          "start_timestamp": 10.643966666666667,
+          "end_timestamp": 10.927583333333333,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 2.1515241297136223,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 661,
+          "end_frame_id": 671,
+          "anchor_frame_id": 664,
+          "start_timestamp": 11.027683333333334,
+          "end_timestamp": 11.194516666666667,
+          "reasons": [
+            "ball_box_gap"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 681,
+          "end_frame_id": 692,
+          "anchor_frame_id": 684,
+          "start_timestamp": 11.36135,
+          "end_timestamp": 11.544866666666667,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": null,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 405
+    },
+    {
+      "clip_id": "23__23_001",
+      "total_frames": 69,
+      "windows": [
+        {
+          "start_frame_id": 23,
+          "end_frame_id": 29,
+          "anchor_frame_id": 26,
+          "start_timestamp": 0.92,
+          "end_timestamp": 1.16,
+          "reasons": [
+            "motion_change"
+          ],
+          "impulse_score": 0.71171242743081,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 30,
+          "end_frame_id": 45,
+          "anchor_frame_id": 33,
+          "start_timestamp": 1.2,
+          "end_timestamp": 1.8,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.372240045168336,
+          "review_status": "proposal_only"
+        },
+        {
+          "start_frame_id": 46,
+          "end_frame_id": 68,
+          "anchor_frame_id": 49,
+          "start_timestamp": 1.84,
+          "end_timestamp": 2.72,
+          "reasons": [
+            "ball_box_gap",
+            "motion_change"
+          ],
+          "impulse_score": 1.1338974699316318,
+          "review_status": "proposal_only"
+        }
+      ],
+      "review_window_frames": 46
+    }
+  ],
+  "pilot_diagnostics": [
+    {
+      "clip_id": "00__00_001",
+      "primary_events": 18,
+      "covered": 17,
+      "missing_frames": [
+        92
+      ],
+      "interpretation": "Same pilot primary labels; review-window coverage only, not event accuracy, time saved or independent validation"
+    }
+  ]
+}
