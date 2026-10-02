@@ -27,12 +27,11 @@
 
 保留的公开manifest/GT用于描述数据和本地复算，视频本身未纳入Git。公开集开发评分与官方隐藏榜单成绩应区分。
 
-## 重现本轮候选
+## 重现当前候选
 
-环境已就绪的原服务器上，阅读 experiments/20261002_event_diagnosis/实验记录.md。
-完整候选入口位于该目录 code/impulse_solution.py；run_full.sh使用原官方单任务框架、显式候选入口和已有epoch8权重。指定新输出目录重跑，避免覆盖历史结果。脚本路径以原服务器为准，迁移后需调整工作区路径及恢复外部数据和模型。
+先阅读 experiments/20261002_contact_geometry/实验记录.md。当前显式入口是participant.table_contact_v2.solution:Solution，运行代码位于各任务内层participant/table_contact_v2/；乒乓球配置位于participant/pingpang/participant/configs/table_contact_v2.json，三个权重位于同层weights/table_contact/，来源和SHA256见该实验analysis/packaged_weights.json。篮球同名入口转接原官方参考Solution。
 
-官方默认入口仍为 participant.solution:Solution；未因Git上传而切换默认方案。
+环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
 
 ## Git使用
 

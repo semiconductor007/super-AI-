@@ -1,0 +1,262 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-02T11:02:40",
+ "videos": [
+  {
+   "video_id": "v000001",
+   "status": "ok",
+   "frames": 125,
+   "predictions": 7,
+   "sec": 2.36,
+   "fps": 53.0,
+   "decode_sec": 0.45,
+   "solution_sec": 1.83,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000010",
+   "status": "ok",
+   "frames": 116,
+   "predictions": 3,
+   "sec": 1.93,
+   "fps": 60.1,
+   "decode_sec": 0.52,
+   "solution_sec": 1.32,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000019",
+   "status": "ok",
+   "frames": 178,
+   "predictions": 7,
+   "sec": 2.23,
+   "fps": 79.8,
+   "decode_sec": 0.59,
+   "solution_sec": 1.54,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000028",
+   "status": "ok",
+   "frames": 101,
+   "predictions": 3,
+   "sec": 1.33,
+   "fps": 75.9,
+   "decode_sec": 0.41,
+   "solution_sec": 0.83,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000037",
+   "status": "ok",
+   "frames": 95,
+   "predictions": 4,
+   "sec": 1.57,
+   "fps": 60.5,
+   "decode_sec": 0.41,
+   "solution_sec": 1.08,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000038",
+   "status": "ok",
+   "frames": 197,
+   "predictions": 7,
+   "sec": 2.31,
+   "fps": 85.3,
+   "decode_sec": 0.68,
+   "solution_sec": 1.54,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000047",
+   "status": "ok",
+   "frames": 89,
+   "predictions": 6,
+   "sec": 1.18,
+   "fps": 75.4,
+   "decode_sec": 0.41,
+   "solution_sec": 0.68,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000057",
+   "status": "ok",
+   "frames": 131,
+   "predictions": 9,
+   "sec": 1.68,
+   "fps": 78.0,
+   "decode_sec": 0.49,
+   "solution_sec": 1.1,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000066",
+   "status": "ok",
+   "frames": 113,
+   "predictions": 6,
+   "sec": 1.42,
+   "fps": 79.6,
+   "decode_sec": 0.44,
+   "solution_sec": 0.89,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000075",
+   "status": "ok",
+   "frames": 68,
+   "predictions": 5,
+   "sec": 1.05,
+   "fps": 64.8,
+   "decode_sec": 0.37,
+   "solution_sec": 0.59,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000085",
+   "status": "ok",
+   "frames": 208,
+   "predictions": 8,
+   "sec": 2.28,
+   "fps": 91.2,
+   "decode_sec": 0.66,
+   "solution_sec": 1.53,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000094",
+   "status": "ok",
+   "frames": 98,
+   "predictions": 4,
+   "sec": 1.26,
+   "fps": 77.8,
+   "decode_sec": 0.44,
+   "solution_sec": 0.75,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000095",
+   "status": "ok",
+   "frames": 221,
+   "predictions": 17,
+   "sec": 2.53,
+   "fps": 87.4,
+   "decode_sec": 0.66,
+   "solution_sec": 1.78,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000106",
+   "status": "ok",
+   "frames": 191,
+   "predictions": 11,
+   "sec": 2.22,
+   "fps": 86.0,
+   "decode_sec": 0.6,
+   "solution_sec": 1.52,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "v000117",
+   "status": "ok",
+   "frames": 178,
+   "predictions": 11,
+   "sec": 2.2,
+   "fps": 80.9,
+   "decode_sec": 0.65,
+   "solution_sec": 1.43,
+   "write_sec": 0.0
+  }
+ ],
+ "totals": {
+  "videos": 15,
+  "ok": 15,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 2109,
+  "predictions": 108
+ },
+ "finished_at": "2026-10-02T11:03:10",
+ "solution_info": {
+  "backend": "blurball_trained_fp16_table_roi",
+  "event_mode": "baseline",
+  "config": {
+   "event_mode": "independent_sides",
+   "ball": {
+    "path": "weights/table_contact/ball_epoch8.pth",
+    "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+    "selected_epoch": 8,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "table": {
+    "path": "weights/table_contact/table_epoch4.pth",
+    "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "selected_epoch": 4,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "ball_threshold": 0.7,
+   "batch_size": 4,
+   "step": 1,
+   "amp": true,
+   "table_sample_frames": [
+    0,
+    12,
+    24
+   ],
+   "table_confidence": 0.5,
+   "table_agreement_iou": 0.5,
+   "table_padding_at_1080": 20,
+   "independent_side_points": 3,
+   "independent_min_original_points": 2,
+   "independent_thresholds": "unchanged BounceConfig impulse=2.5, turn=8 degrees",
+   "event_development_public_gt_used": true,
+   "public_parameter_sweep": false,
+   "pose": {
+    "path": "weights/table_contact/keypoints_coco.pth",
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "batch_size": 4,
+    "person_confidence": 0.9,
+    "joint_score_relative_to_median": 0.5,
+    "minimum_forearm_pixels_at_480": 8.0,
+    "wrist_distance_over_forearm": 0.5
+   }
+  },
+  "ball_checkpoint": {
+   "epoch": 8,
+   "train_loss": 1.0001904876598767e-05,
+   "validation_loss": 1.3416040727502666e-05,
+   "validation_hit_rate_10": 0.8909193140286759,
+   "validation_hit_rate_50": 0.8971043013775654
+  },
+  "runtime_code_root": "/mnt/storage/participant/pingpang/participant",
+  "runtime_external_experiment_paths": false,
+  "event_development_public_gt_used": true
+ },
+ "timing": {
+  "prepare_sec": 1.2,
+  "engine_build_sec": 0.0,
+  "infer_sec": 27.6,
+  "total_sec": 28.8
+ },
+ "performance": {
+  "total_frames": 2109,
+  "infer_sec": 27.6,
+  "infer_fps": 76.5,
+  "avg_video_fps": 75.7,
+  "p50_video_fps": 78.0,
+  "p90_video_fps": 87.4
+ },
+ "validation": {
+  "n_lines": 108,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "near_dup_examples": [],
+  "videos_with_predictions": 15
+ },
+ "output_size_gb": 0.002
+}

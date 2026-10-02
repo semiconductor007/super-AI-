@@ -1,0 +1,44 @@
+{
+  "event_mode": "independent_wrists",
+  "ball": {
+    "path": "weights/table_contact/ball_epoch8.pth",
+    "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+    "selected_epoch": 8,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+  },
+  "table": {
+    "path": "weights/table_contact/table_epoch4.pth",
+    "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "selected_epoch": 4,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+  },
+  "ball_threshold": 0.7,
+  "batch_size": 4,
+  "step": 1,
+  "amp": true,
+  "table_sample_frames": [
+    0,
+    12,
+    24
+  ],
+  "table_confidence": 0.5,
+  "table_agreement_iou": 0.5,
+  "table_padding_at_1080": 20,
+  "independent_side_points": 3,
+  "independent_min_original_points": 2,
+  "independent_thresholds": "unchanged BounceConfig impulse=2.5, turn=8 degrees",
+  "event_development_public_gt_used": true,
+  "public_parameter_sweep": false,
+  "pose": {
+    "path": "weights/table_contact/keypoints_coco.pth",
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "batch_size": 4,
+    "person_confidence": 0.9,
+    "joint_score_relative_to_median": 0.5,
+    "minimum_forearm_pixels_at_480": 8.0,
+    "wrist_distance_over_forearm": 0.5
+  }
+}

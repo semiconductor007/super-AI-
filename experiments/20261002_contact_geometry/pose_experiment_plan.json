@@ -1,0 +1,20 @@
+{
+  "recorded_before_pose_evaluation": true,
+  "hypothesis": "Visual inspection shows racket hits among residual false events; reject only reliable pose wrist proximity before NMS.",
+  "structural_ablation": 2,
+  "baseline": "independent_sides",
+  "parameters": {
+    "path": "weights/table_contact/keypoints_coco.pth",
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "batch_size": 4,
+    "person_confidence": 0.9,
+    "joint_score_relative_to_median": 0.5,
+    "minimum_forearm_pixels_at_480": 8.0,
+    "wrist_distance_over_forearm": 0.5
+  },
+  "public_gt_use": "Development diagnosis and candidate selection; not held-out test.",
+  "parameter_grid_search": false,
+  "uncertain_pose": "Retain candidate",
+  "training": false
+}

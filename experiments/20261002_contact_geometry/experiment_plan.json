@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-02T18:58:01.259360+08:00",
+  "hypothesis": "The contact sample shared by both velocity fits can create a false impulse from localization noise.",
+  "candidate": "Reject existing impulse candidates lacking 3-point independent pre/post support excluding the contact sample.",
+  "thresholds": "Reuse original impulse>=2.5 and turn>=8; no threshold grid search.",
+  "insufficient_support": "Keep baseline decision, require two original observations per side.",
+  "detector_training": false,
+  "table_training": false,
+  "detector_checkpoints_unchanged": true,
+  "public_gt_use": "Residual diagnosis and development evaluation, not independent held-out test.",
+  "selection": "One preregistered structural ablation; retain baseline if no public development gain.",
+  "runtime_entry": "participant.table_contact_v2.solution:Solution",
+  "runtime_external_experiment_dependency": false,
+  "weight_packaging": [
+    {
+      "source": "/mnt/storage/experiments/blurball_training_20260929/evaluation/best_trained/checkpoint_5124f9442498.pth",
+      "destination": "/mnt/storage/participant/pingpang/participant/weights/table_contact/ball_epoch8.pth",
+      "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20"
+    },
+    {
+      "source": "/mnt/storage/experiments/20261002_table_roi/weights/table_best.pth",
+      "destination": "/mnt/storage/participant/pingpang/participant/weights/table_contact/table_epoch4.pth",
+      "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f"
+    }
+  ]
+}

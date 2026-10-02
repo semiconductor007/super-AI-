@@ -1,0 +1,65 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-02T11:03:55",
+ "videos": [
+  {
+   "video_id": "魔术vs凯尔特人_seg1_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 7605,
+   "sec": 13.38,
+   "fps": 56.1,
+   "decode_sec": 1.99,
+   "solution_sec": 11.23,
+   "write_sec": 0.08
+  },
+  {
+   "video_id": "魔术vs凯尔特人_seg2_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5671,
+   "sec": 12.97,
+   "fps": 57.8,
+   "decode_sec": 1.86,
+   "solution_sec": 10.98,
+   "write_sec": 0.06
+  }
+ ],
+ "totals": {
+  "videos": 2,
+  "ok": 2,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 1500,
+  "predictions": 13276
+ },
+ "finished_at": "2026-10-02T11:10:37",
+ "solution_info": {
+  "backend": "tensorrt_built"
+ },
+ "timing": {
+  "prepare_sec": 375.0,
+  "engine_build_sec": 373.1,
+  "infer_sec": 26.4,
+  "total_sec": 401.4
+ },
+ "performance": {
+  "total_frames": 1500,
+  "infer_sec": 26.4,
+  "infer_fps": 56.9,
+  "avg_video_fps": 56.9,
+  "p50_video_fps": 57.8,
+  "p90_video_fps": 57.8
+ },
+ "validation": {
+  "n_lines": 13276,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "cap_exceeded_frames": 0,
+  "cap_examples": [],
+  "videos_with_predictions": 2
+ },
+ "output_size_gb": 0.01
+}
