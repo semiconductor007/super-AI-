@@ -52,3 +52,9 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 重建需要上述原始训练ZIP、上一实验dataset_inventory.json及收到的首段JSON，Python、PyAV和Pillow；从工作区根目录运行本实验code/build_packages.py --archive <原始训练ZIP> --output <新的交付目录>，再运行code/verify_and_zip.py <交付目录>。输出目录／ZIP已存在时拒绝覆盖。默认路径按本地项目布局，服务器同步后先核对数据路径再复现，不能为分包而让租用服务器闲置。
 
 收到现成包的队友无需安装依赖：完整解压后用Chrome/Edge打开“开始标注.html”，按使用说明导出JSON。分工不等于模型训练／验证划分，事件候选提示不是真值。
+
+## A 份 agent 初标与本地诊断
+
+见 experiments/20261003_A_agent_annotation/实验记录.md。本轮保留前6段，新增余下25段的schema3区间弱标签和只读查看页；不兼容旧schema1工具。页面需要原团队A包放在团队标注_20261003/A_标注包，逐帧图片与视频仍不入Git。
+
+本地CPU诊断需要NumPy/Pillow、原A包data.js和媒体、已有full_lazy公开轨迹及其预测、官方公开manifest/GT、仓库内独立评分器。源数据和SHA在本轮provenance及记录中。checkpoint只存本机runs/，不会随克隆下载；可在新实验副本按记录复现。本轮小模型真实公开轨迹成绩下降，不能作为正式A1或当前候选权重使用。

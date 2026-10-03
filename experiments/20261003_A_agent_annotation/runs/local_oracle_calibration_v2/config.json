@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-10-03T19:06:23.845969+08:00",
+  "source_run": "local_oracle_v1",
+  "new_training_runs": 0,
+  "reason": "Development true-class peaks mostly below original minimum 0.3; expand probability thresholds while freezing weights, architecture, loss, NMS and data.",
+  "threshold_grid": [
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275,
+    0.3
+  ],
+  "selection": "maximum development annotated-region event micro F1, higher threshold wins ties",
+  "label_sha256": "0324d274c42192bb97796daea91af8106ac3472717c01be836b556358f8880ce",
+  "public_not_used_for_selection": true,
+  "evaluation_quality": "agent weak confirmation labels; public GT independent of agent but previously developed on by A0"
+}

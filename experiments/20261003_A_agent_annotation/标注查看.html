@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A份 agent 初标</title>
+<style>body{margin:24px auto;max-width:1280px;padding:0 18px;background:#f4f6fa;color:#192b43;font:16px system-ui}h1{font-size:26px}button,select,input{font:inherit;padding:7px;margin:3px}button{cursor:pointer;background:white;border:1px solid #c3d1df;border-radius:6px}.layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:20px}img{width:100%;background:#192b43}#list{height:610px;overflow:auto}#list button{display:block;text-align:left;width:97%}.bounce{border-left:5px solid #1764c4}.racket{border-left:5px solid #bb3245}.unknown{border-left:5px solid #c58c16}.hint{background:#fff3cf;padding:12px;border-radius:6px}#slider{width:96%}small{color:#53677d}#reason{min-height:60px} @media(max-width:800px){.layout{grid-template-columns:1fr}#list{height:300px}}</style>
+<h1>A 份剩余 25 段 · agent 区间初标</h1>
+<p class="hint">这是弱标签，尚未逐条人工认证。区间表示一次接触可能发生的范围，不是每一帧都发生接触。黄色范围不参与训练；没有标记的画面也没有自动算作背景。前 6 段未改动。</p>
+<p><select id="clips" aria-label="视频"></select><a href="A_agent_labels.json" download>下载全部 JSON</a> <span id="status">读取中…</span></p>
+<div id="offline" hidden>离线打开时，请选择同目录的 A_agent_labels.json：<input id="file" type="file" accept=".json"></div>
+<div class="layout"><section><img id="frame" alt="原始视频逐帧画面"><p id="caption"></p><input id="slider" type="range" min="0" value="0" aria-label="原始帧"><p><button id="prev">上一帧 ←</button><button id="next">下一帧 →</button><button id="play">播放</button><button id="start">区间起点</button><button id="end">区间终点</button></p><p id="reason"></p><small>左右键逐帧。画面引用原 A 包，没有改动原视频、人工草稿或第 6 段。</small></section><aside><h2>事件与不确定范围</h2><div id="list"></div></aside></div>
+<script src="../../团队标注_20261003/A_标注包/data.js"></script>
+<script>
+let labels,clip,row,fid=0,selected,timer;const $=id=>document.getElementById(id);
+// Read the original package constant; do not access or modify its draft storage.
+const source=window.PILOT_DATA;
+function show(){const f=clip.frames[fid];$('frame').src='../../团队标注_20261003/A_标注包/'+f.image;$('slider').value=fid;$('caption').textContent=`${clip.clip_id} ｜ 原始帧 ${fid}/${clip.frames.length-1} ｜ ${f.timestamp.toFixed(3)} 秒`}
+function loadClip(){clearInterval(timer);timer=null;$('play').textContent='播放';row=labels.clips[Number($('clips').value)];clip=source.clips.find(c=>c.clip_id===row.clip_id);fid=0;selected=null;$('slider').max=clip.frames.length-1;$('reason').textContent=row.note;$('list').replaceChildren();const entries=[...row.events,...row.uncertain_intervals.map(e=>({...e,event_type:'unknown'}))].sort((a,b)=>a.start_frame_id-b.start_frame_id);for(const e of entries){const b=document.createElement('button');b.className=e.event_type;b.textContent=`${e.event_type==='bounce'?'触台':e.event_type==='racket'?'击球':'不确定'} ｜ ${e.start_frame_id}～${e.end_frame_id} 帧`;b.onclick=()=>{selected=e;fid=e.start_frame_id;$('reason').textContent=e.reason;show()};$('list').append(b)}show()}
+function init(x){if(x.schema_version!==3||x.clips.length!==25)throw Error('请选择本轮 schema 3 汇总');labels=x;$('clips').replaceChildren();labels.clips.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${c.clip_id} · ${c.events.length} 条事件`;$('clips').append(o)});$('status').textContent='25/25 段完成 · 230 条事件 · 位置未标';loadClip()}
+$('clips').onchange=loadClip;$('slider').oninput=()=>{fid=Number($('slider').value);show()};$('prev').onclick=()=>{fid=Math.max(0,fid-1);show()};$('next').onclick=()=>{fid=Math.min(clip.frames.length-1,fid+1);show()};$('start').onclick=()=>{if(selected){fid=selected.start_frame_id;show()}};$('end').onclick=()=>{if(selected){fid=selected.end_frame_id;show()}};
+$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='播放'}else{$('play').textContent='暂停';timer=setInterval(()=>{if(fid>=clip.frames.length-1){$('play').click();return}fid++;show()},120)}};
+document.onkeydown=e=>{if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return;if(e.key==='ArrowLeft'){$('prev').click();e.preventDefault()}if(e.key==='ArrowRight'){$('next').click();e.preventDefault()}};
+$('file').onchange=async()=>{try{init(JSON.parse(await $('file').files[0].text()))}catch(e){$('status').textContent=e.message}};
+fetch('A_agent_labels.json').then(r=>{if(!r.ok)throw Error('读取失败');return r.json()}).then(init).catch(e=>{$('offline').hidden=false;$('status').textContent='请选择标注 JSON'});
+</script></html>

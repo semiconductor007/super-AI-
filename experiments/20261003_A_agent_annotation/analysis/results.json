@@ -1,0 +1,526 @@
+{
+  "finished_at": "2026-10-03T19:13:55.981536+08:00",
+  "annotation_clips": 25,
+  "annotation_frames": 3995,
+  "events_by_type": {
+    "racket": 117,
+    "bounce": 113
+  },
+  "uncertain_intervals": 41,
+  "production_adoption": false,
+  "reason": "Public cached-track accuracy decreases; oracle weak-label agreement is not competition accuracy",
+  "training_runs": 6,
+  "epochs_each": 180,
+  "total_epochs": 1080,
+  "selected_checkpoint_epoch": 10,
+  "new_calibration_training_runs": 0,
+  "official_full_runs": 0,
+  "server_power_on_requests": 0,
+  "additional_human_work_requests": 0,
+  "results": [
+    {
+      "seed": 20261003,
+      "shuffled_contact_types": false,
+      "checkpoint_sha256": "1cda9bd43ca1820fb1cc1d4c4f5f5bbcd428ed2e27c888ba37477a4ecbac13d7",
+      "threshold": 0.15,
+      "train": {
+        "tp": 50,
+        "fp": 12,
+        "fn": 58,
+        "f1": 0.5882352941176471,
+        "interval_class_accuracy": 0.8796296296296297,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 9,
+        "fp": 11,
+        "fn": 14,
+        "f1": 0.4186046511627907,
+        "interval_class_accuracy": 0.6521739130434783,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 55,
+        "fp": 14,
+        "fn": 36,
+        "f1": 0.6875,
+        "interval_class_accuracy": 0.7912087912087912,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 8,
+        "fp": 10,
+        "fn": 83,
+        "f1": 0.14678899082568808,
+        "interval_class_accuracy": 0.6153846153846154,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "public": {
+        "candidate": {
+          "accuracy_out_of_75": 29.11573551773189,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 11,
+              "fp": 42,
+              "fn": 10,
+              "precision": 0.20754716981132076,
+              "recall": 0.5238095238095238,
+              "f1": 0.2972972972972973
+            },
+            {
+              "angle": "45度",
+              "tp": 21,
+              "fp": 57,
+              "fn": 17,
+              "precision": 0.2692307692307692,
+              "recall": 0.5526315789473685,
+              "f1": 0.3620689655172414
+            },
+            {
+              "angle": "90度",
+              "tp": 24,
+              "fp": 38,
+              "fn": 9,
+              "precision": 0.3870967741935484,
+              "recall": 0.7272727272727273,
+              "f1": 0.5052631578947369
+            }
+          ],
+          "totals": {
+            "tp": 56,
+            "fp": 137,
+            "fn": 36
+          }
+        },
+        "frozen_A0": {
+          "accuracy_out_of_75": 56.26605718861566,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 16,
+              "fp": 6,
+              "fn": 5,
+              "precision": 0.7272727272727273,
+              "recall": 0.7619047619047619,
+              "f1": 0.7441860465116279
+            },
+            {
+              "angle": "45度",
+              "tp": 28,
+              "fp": 16,
+              "fn": 10,
+              "precision": 0.6363636363636364,
+              "recall": 0.7368421052631579,
+              "f1": 0.6829268292682927
+            },
+            {
+              "angle": "90度",
+              "tp": 28,
+              "fp": 7,
+              "fn": 5,
+              "precision": 0.8,
+              "recall": 0.8484848484848485,
+              "f1": 0.8235294117647058
+            }
+          ],
+          "totals": {
+            "tp": 72,
+            "fp": 29,
+            "fn": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261003,
+      "shuffled_contact_types": true,
+      "checkpoint_sha256": "3192cf3e6eb5ee87ad2f48dcb6af1c93525f62f97d65722e73782d3650d00de4",
+      "threshold": 0.075,
+      "train": {
+        "tp": 26,
+        "fp": 44,
+        "fn": 82,
+        "f1": 0.29213483146067415,
+        "interval_class_accuracy": 0.49074074074074076,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 11,
+        "fp": 7,
+        "fn": 12,
+        "f1": 0.5365853658536586,
+        "interval_class_accuracy": 0.5217391304347826,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 36,
+        "fp": 39,
+        "fn": 55,
+        "f1": 0.43373493975903615,
+        "interval_class_accuracy": 0.5164835164835165,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 29,
+        "fp": 36,
+        "fn": 62,
+        "f1": 0.3717948717948718,
+        "interval_class_accuracy": 0.6153846153846154,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      }
+    },
+    {
+      "seed": 20261004,
+      "shuffled_contact_types": false,
+      "checkpoint_sha256": "5ef3d0f7d92c97f857d59c2c8ddff6b75b6af7741e4b635cb10777655d7edf99",
+      "threshold": 0.15,
+      "train": {
+        "tp": 59,
+        "fp": 22,
+        "fn": 49,
+        "f1": 0.6243386243386243,
+        "interval_class_accuracy": 0.8425925925925926,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 9,
+        "fp": 9,
+        "fn": 14,
+        "f1": 0.43902439024390244,
+        "interval_class_accuracy": 0.6086956521739131,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 51,
+        "fp": 22,
+        "fn": 40,
+        "f1": 0.6219512195121951,
+        "interval_class_accuracy": 0.7142857142857143,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 8,
+        "fp": 14,
+        "fn": 83,
+        "f1": 0.1415929203539823,
+        "interval_class_accuracy": 0.42857142857142855,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "public": {
+        "candidate": {
+          "accuracy_out_of_75": 26.12790803758781,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 12,
+              "fp": 42,
+              "fn": 9,
+              "precision": 0.2222222222222222,
+              "recall": 0.5714285714285714,
+              "f1": 0.32
+            },
+            {
+              "angle": "45度",
+              "tp": 20,
+              "fp": 55,
+              "fn": 18,
+              "precision": 0.26666666666666666,
+              "recall": 0.5263157894736842,
+              "f1": 0.35398230088495575
+            },
+            {
+              "angle": "90度",
+              "tp": 18,
+              "fp": 46,
+              "fn": 15,
+              "precision": 0.28125,
+              "recall": 0.5454545454545454,
+              "f1": 0.3711340206185567
+            }
+          ],
+          "totals": {
+            "tp": 50,
+            "fp": 143,
+            "fn": 42
+          }
+        },
+        "frozen_A0": {
+          "accuracy_out_of_75": 56.26605718861566,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 16,
+              "fp": 6,
+              "fn": 5,
+              "precision": 0.7272727272727273,
+              "recall": 0.7619047619047619,
+              "f1": 0.7441860465116279
+            },
+            {
+              "angle": "45度",
+              "tp": 28,
+              "fp": 16,
+              "fn": 10,
+              "precision": 0.6363636363636364,
+              "recall": 0.7368421052631579,
+              "f1": 0.6829268292682927
+            },
+            {
+              "angle": "90度",
+              "tp": 28,
+              "fp": 7,
+              "fn": 5,
+              "precision": 0.8,
+              "recall": 0.8484848484848485,
+              "f1": 0.8235294117647058
+            }
+          ],
+          "totals": {
+            "tp": 72,
+            "fp": 29,
+            "fn": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261004,
+      "shuffled_contact_types": true,
+      "checkpoint_sha256": "4f6b7e1bc19058050ca22d2c7554ad66d59a463379c03357b53cfd5c41da6240",
+      "threshold": 0.15,
+      "train": {
+        "tp": 28,
+        "fp": 37,
+        "fn": 80,
+        "f1": 0.3236994219653179,
+        "interval_class_accuracy": 0.48148148148148145,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 7,
+        "fp": 9,
+        "fn": 16,
+        "f1": 0.358974358974359,
+        "interval_class_accuracy": 0.5217391304347826,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 25,
+        "fp": 48,
+        "fn": 66,
+        "f1": 0.3048780487804878,
+        "interval_class_accuracy": 0.4175824175824176,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 8,
+        "fp": 14,
+        "fn": 83,
+        "f1": 0.1415929203539823,
+        "interval_class_accuracy": 0.42857142857142855,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      }
+    },
+    {
+      "seed": 20261005,
+      "shuffled_contact_types": false,
+      "checkpoint_sha256": "c03fa50e8435a965fb92b29e967f39110b4794e415cd9f80661f2c865c4a0071",
+      "threshold": 0.125,
+      "train": {
+        "tp": 55,
+        "fp": 24,
+        "fn": 53,
+        "f1": 0.5882352941176471,
+        "interval_class_accuracy": 0.8333333333333334,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 5,
+        "fp": 11,
+        "fn": 18,
+        "f1": 0.2564102564102564,
+        "interval_class_accuracy": 0.5652173913043478,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 54,
+        "fp": 31,
+        "fn": 37,
+        "f1": 0.6136363636363636,
+        "interval_class_accuracy": 0.7032967032967034,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 9,
+        "fp": 26,
+        "fn": 82,
+        "f1": 0.14285714285714285,
+        "interval_class_accuracy": 0.5164835164835165,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "public": {
+        "candidate": {
+          "accuracy_out_of_75": 18.250963780386748,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 8,
+              "fp": 30,
+              "fn": 13,
+              "precision": 0.21052631578947367,
+              "recall": 0.38095238095238093,
+              "f1": 0.2711864406779661
+            },
+            {
+              "angle": "45度",
+              "tp": 12,
+              "fp": 39,
+              "fn": 26,
+              "precision": 0.23529411764705882,
+              "recall": 0.3157894736842105,
+              "f1": 0.2696629213483146
+            },
+            {
+              "angle": "90度",
+              "tp": 7,
+              "fp": 34,
+              "fn": 26,
+              "precision": 0.17073170731707318,
+              "recall": 0.21212121212121213,
+              "f1": 0.1891891891891892
+            }
+          ],
+          "totals": {
+            "tp": 27,
+            "fp": 103,
+            "fn": 65
+          }
+        },
+        "frozen_A0": {
+          "accuracy_out_of_75": 56.26605718861566,
+          "per_angle": [
+            {
+              "angle": "0度",
+              "tp": 16,
+              "fp": 6,
+              "fn": 5,
+              "precision": 0.7272727272727273,
+              "recall": 0.7619047619047619,
+              "f1": 0.7441860465116279
+            },
+            {
+              "angle": "45度",
+              "tp": 28,
+              "fp": 16,
+              "fn": 10,
+              "precision": 0.6363636363636364,
+              "recall": 0.7368421052631579,
+              "f1": 0.6829268292682927
+            },
+            {
+              "angle": "90度",
+              "tp": 28,
+              "fp": 7,
+              "fn": 5,
+              "precision": 0.8,
+              "recall": 0.8484848484848485,
+              "f1": 0.8235294117647058
+            }
+          ],
+          "totals": {
+            "tp": 72,
+            "fp": 29,
+            "fn": 20
+          }
+        }
+      }
+    },
+    {
+      "seed": 20261005,
+      "shuffled_contact_types": true,
+      "checkpoint_sha256": "75cc408121546b9663ffcca853357e5d8ae893baf484cb8b952646561bf7d682",
+      "threshold": 0.225,
+      "train": {
+        "tp": 4,
+        "fp": 16,
+        "fn": 104,
+        "f1": 0.0625,
+        "interval_class_accuracy": 0.3888888888888889,
+        "flight_frame_accuracy": 1.0,
+        "events": 108,
+        "flight_frames": 156
+      },
+      "development_proxy": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 19,
+        "f1": 0.2962962962962963,
+        "interval_class_accuracy": 0.34782608695652173,
+        "flight_frame_accuracy": 1.0,
+        "events": 23,
+        "flight_frames": 37
+      },
+      "confirmation_proxy": {
+        "tp": 3,
+        "fp": 7,
+        "fn": 88,
+        "f1": 0.0594059405940594,
+        "interval_class_accuracy": 0.4065934065934066,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      },
+      "confirmation_untrained": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 90,
+        "f1": 0.021052631578947368,
+        "interval_class_accuracy": 0.5164835164835165,
+        "flight_frame_accuracy": 1.0,
+        "events": 91,
+        "flight_frames": 77
+      }
+    }
+  ]
+}
