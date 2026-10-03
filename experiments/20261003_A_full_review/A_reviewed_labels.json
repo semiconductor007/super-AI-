@@ -1,0 +1,610 @@
+{
+  "schema_version": 4,
+  "kind": "agent_full_video_visual_review",
+  "label_quality": "agent_review_not_independent_human_ground_truth",
+  "source_package_id": "20261003_team_A_v1",
+  "requested_clip_ids": [
+    "00__00_001",
+    "00__00_007",
+    "02__02_006",
+    "03__03_002",
+    "04__04_001",
+    "04__04_004",
+    "06__06_007",
+    "07__07_001",
+    "07__07_002",
+    "07__07_006",
+    "09__09_002",
+    "09__09_004",
+    "10__10_006",
+    "11__11_004",
+    "12__12_001",
+    "13__13_006",
+    "13__13_007",
+    "14__14_002",
+    "14__14_005",
+    "16__16_003",
+    "18__18_007",
+    "19__19_004",
+    "19__19_005",
+    "19__19_006",
+    "20__20_003",
+    "21__21_004",
+    "23__23_001",
+    "23__23_003",
+    "23__23_004",
+    "23__23_005",
+    "24__24_003"
+  ],
+  "original_annotations_modified": false,
+  "clips": [
+    {
+      "clip_id": "09__09_002",
+      "source_group": "09",
+      "source_match_id": null,
+      "video_sha256": "f660ce06d09ad371d839c19c2582975a7505e91a4825072b4919c17cd609e396",
+      "decoded_frames": 135,
+      "inspected_ranges": [
+        [
+          0,
+          134
+        ]
+      ],
+      "events": [
+        {
+          "event_id": "E001",
+          "event_type": "bounce",
+          "start_frame_id": 64,
+          "end_frame_id": 66,
+          "timestamp_start": 2.64796875,
+          "timestamp_end": 2.72796875,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "对侧台面落点与回弹"
+        },
+        {
+          "event_id": "E002",
+          "event_type": "racket",
+          "start_frame_id": 86,
+          "end_frame_id": 88,
+          "timestamp_start": 3.52796875,
+          "timestamp_end": 3.60796875,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "放大图显示87附近球拍接触，89以后已为离拍飞行，修正旧89-91"
+        },
+        {
+          "event_id": "E003",
+          "event_type": "bounce",
+          "start_frame_id": 93,
+          "end_frame_id": 94,
+          "timestamp_start": 3.80796875,
+          "timestamp_end": 3.84796875,
+          "timing_quality": "narrow_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端台面接触后反弹"
+        },
+        {
+          "event_id": "E004",
+          "event_type": "racket",
+          "start_frame_id": 96,
+          "end_frame_id": 98,
+          "timestamp_start": 3.92796875,
+          "timestamp_end": 4.00796875,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端红衣回击后出球"
+        }
+      ],
+      "uncertain_intervals": [
+        {
+          "start_frame_id": 49,
+          "end_frame_id": 61,
+          "timestamp_start": 2.04796875,
+          "timestamp_end": 2.52796875,
+          "reason": "发球击球与本方触台遮挡，不能拆分"
+        },
+        {
+          "start_frame_id": 67,
+          "end_frame_id": 75,
+          "timestamp_start": 2.76796875,
+          "timestamp_end": 3.08796875,
+          "reason": "接发拍球区域过小，时间不确定"
+        },
+        {
+          "start_frame_id": 76,
+          "end_frame_id": 85,
+          "timestamp_start": 3.12796875,
+          "timestamp_end": 3.48796875,
+          "reason": "近端身体遮挡，可能触台不可定位"
+        },
+        {
+          "start_frame_id": 109,
+          "end_frame_id": 119,
+          "timestamp_start": 4.44796875,
+          "timestamp_end": 4.84796875,
+          "reason": "末段近端球被身体遮挡，不能定位接触"
+        }
+      ],
+      "verified_background_intervals": [
+        {
+          "start_frame_id": 0,
+          "end_frame_id": 48,
+          "timestamp_start": 0.08796875,
+          "timestamp_end": 2.00796875
+        },
+        {
+          "start_frame_id": 62,
+          "end_frame_id": 63,
+          "timestamp_start": 2.56796875,
+          "timestamp_end": 2.60796875
+        },
+        {
+          "start_frame_id": 89,
+          "end_frame_id": 92,
+          "timestamp_start": 3.64796875,
+          "timestamp_end": 3.76796875
+        },
+        {
+          "start_frame_id": 95,
+          "end_frame_id": 95,
+          "timestamp_start": 3.88796875,
+          "timestamp_end": 3.88796875
+        },
+        {
+          "start_frame_id": 99,
+          "end_frame_id": 108,
+          "timestamp_start": 4.04796875,
+          "timestamp_end": 4.40796875
+        },
+        {
+          "start_frame_id": 120,
+          "end_frame_id": 134,
+          "timestamp_start": 4.88796875,
+          "timestamp_end": 5.44796875
+        }
+      ],
+      "note": "完整0-134帧复核；重点放大83-96；未参考模型输出挑标签。",
+      "reviewer": "current agent, full visual pass; not independent human",
+      "completed_at": "2026-10-03T21:51:40.208191+08:00"
+    },
+    {
+      "clip_id": "12__12_001",
+      "source_group": "12",
+      "source_match_id": null,
+      "video_sha256": "16a667cdf4628ec79186be25438412677cf2402c0fb8337721988130d8ec4d76",
+      "decoded_frames": 86,
+      "inspected_ranges": [
+        [
+          0,
+          85
+        ]
+      ],
+      "events": [
+        {
+          "event_id": "E001",
+          "event_type": "bounce",
+          "start_frame_id": 7,
+          "end_frame_id": 9,
+          "timestamp_start": 0.28,
+          "timestamp_end": 0.36,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端台面接触"
+        },
+        {
+          "event_id": "E002",
+          "event_type": "racket",
+          "start_frame_id": 10,
+          "end_frame_id": 12,
+          "timestamp_start": 0.4,
+          "timestamp_end": 0.48,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端左侧球员回击"
+        },
+        {
+          "event_id": "E003",
+          "event_type": "bounce",
+          "start_frame_id": 20,
+          "end_frame_id": 22,
+          "timestamp_start": 0.8,
+          "timestamp_end": 0.88,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "近端台面反弹"
+        },
+        {
+          "event_id": "E004",
+          "event_type": "racket",
+          "start_frame_id": 24,
+          "end_frame_id": 26,
+          "timestamp_start": 0.96,
+          "timestamp_end": 1.04,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "近端左侧球员回击"
+        },
+        {
+          "event_id": "E005",
+          "event_type": "bounce",
+          "start_frame_id": 35,
+          "end_frame_id": 37,
+          "timestamp_start": 1.4,
+          "timestamp_end": 1.48,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端台面落球反弹"
+        },
+        {
+          "event_id": "E006",
+          "event_type": "racket",
+          "start_frame_id": 43,
+          "end_frame_id": 45,
+          "timestamp_start": 1.72,
+          "timestamp_end": 1.8,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "远端右侧挥拍回击"
+        },
+        {
+          "event_id": "E007",
+          "event_type": "bounce",
+          "start_frame_id": 51,
+          "end_frame_id": 52,
+          "timestamp_start": 2.04,
+          "timestamp_end": 2.08,
+          "timing_quality": "narrow_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "近端球高度低点后反弹"
+        },
+        {
+          "event_id": "E008",
+          "event_type": "racket",
+          "start_frame_id": 53,
+          "end_frame_id": 55,
+          "timestamp_start": 2.12,
+          "timestamp_end": 2.2,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "近端右侧球拍附近回击"
+        },
+        {
+          "event_id": "E009",
+          "event_type": "racket",
+          "start_frame_id": 60,
+          "end_frame_id": 62,
+          "timestamp_start": 2.4,
+          "timestamp_end": 2.48,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "放大50-64帧，远端左側接球后出球"
+        }
+      ],
+      "uncertain_intervals": [
+        {
+          "start_frame_id": 56,
+          "end_frame_id": 59,
+          "timestamp_start": 2.24,
+          "timestamp_end": 2.36,
+          "reason": "远端可能触台，但镜头方向变化不能确定定位"
+        },
+        {
+          "start_frame_id": 64,
+          "end_frame_id": 79,
+          "timestamp_start": 2.56,
+          "timestamp_end": 3.16,
+          "reason": "台侧与出台扑救，不能区分桌边接触、出界及是否击中"
+        }
+      ],
+      "verified_background_intervals": [
+        {
+          "start_frame_id": 0,
+          "end_frame_id": 6,
+          "timestamp_start": 0.0,
+          "timestamp_end": 0.24
+        },
+        {
+          "start_frame_id": 13,
+          "end_frame_id": 19,
+          "timestamp_start": 0.52,
+          "timestamp_end": 0.76
+        },
+        {
+          "start_frame_id": 23,
+          "end_frame_id": 23,
+          "timestamp_start": 0.92,
+          "timestamp_end": 0.92
+        },
+        {
+          "start_frame_id": 27,
+          "end_frame_id": 34,
+          "timestamp_start": 1.08,
+          "timestamp_end": 1.36
+        },
+        {
+          "start_frame_id": 38,
+          "end_frame_id": 42,
+          "timestamp_start": 1.52,
+          "timestamp_end": 1.68
+        },
+        {
+          "start_frame_id": 46,
+          "end_frame_id": 50,
+          "timestamp_start": 1.84,
+          "timestamp_end": 2.0
+        },
+        {
+          "start_frame_id": 63,
+          "end_frame_id": 63,
+          "timestamp_start": 2.52,
+          "timestamp_end": 2.52
+        },
+        {
+          "start_frame_id": 80,
+          "end_frame_id": 85,
+          "timestamp_start": 3.2,
+          "timestamp_end": 3.4
+        }
+      ],
+      "note": "完整0-85帧，并放大50-64；末段扑救不凭动作补击球。",
+      "reviewer": "current agent, full visual pass; not independent human",
+      "completed_at": "2026-10-03T21:54:35.377662+08:00"
+    },
+    {
+      "clip_id": "19__19_006",
+      "source_group": "19",
+      "source_match_id": null,
+      "video_sha256": "b2dca24072e23c622e49077895bc4175d49b332a428ba1388ef7a81043c5f688",
+      "decoded_frames": 142,
+      "inspected_ranges": [
+        [
+          0,
+          141
+        ]
+      ],
+      "events": [
+        {
+          "event_id": "E001",
+          "event_type": "racket",
+          "start_frame_id": 1,
+          "end_frame_id": 3,
+          "timestamp_start": 0.03336666666666667,
+          "timestamp_end": 0.1001,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "左侧发球接触"
+        },
+        {
+          "event_id": "E002",
+          "event_type": "bounce",
+          "start_frame_id": 13,
+          "end_frame_id": 15,
+          "timestamp_start": 0.4337666666666667,
+          "timestamp_end": 0.5005,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "左侧台面反弹"
+        },
+        {
+          "event_id": "E003",
+          "event_type": "racket",
+          "start_frame_id": 20,
+          "end_frame_id": 22,
+          "timestamp_start": 0.6673333333333333,
+          "timestamp_end": 0.7340666666666666,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "右侧回击"
+        },
+        {
+          "event_id": "E004",
+          "event_type": "bounce",
+          "start_frame_id": 27,
+          "end_frame_id": 29,
+          "timestamp_start": 0.9009,
+          "timestamp_end": 0.9676333333333333,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "右侧台面低点"
+        },
+        {
+          "event_id": "E005",
+          "event_type": "racket",
+          "start_frame_id": 38,
+          "end_frame_id": 40,
+          "timestamp_start": 1.2679333333333334,
+          "timestamp_end": 1.3346666666666667,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "左侧挥拍回击"
+        },
+        {
+          "event_id": "E006",
+          "event_type": "bounce",
+          "start_frame_id": 69,
+          "end_frame_id": 71,
+          "timestamp_start": 2.3023,
+          "timestamp_end": 2.3690333333333333,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "放大64-75，左侧台面明显转为反弹飞行"
+        },
+        {
+          "event_id": "E007",
+          "event_type": "racket",
+          "start_frame_id": 79,
+          "end_frame_id": 81,
+          "timestamp_start": 2.6359666666666666,
+          "timestamp_end": 2.7027,
+          "timing_quality": "coarse_interval",
+          "exact_frame_id": null,
+          "x": null,
+          "y": null,
+          "independent_human_verified": false,
+          "evidence": "visual_sequence",
+          "reason": "放大76-89，左侧接触后重新飞向右侧"
+        }
+      ],
+      "uncertain_intervals": [
+        {
+          "start_frame_id": 44,
+          "end_frame_id": 49,
+          "timestamp_start": 1.4681333333333333,
+          "timestamp_end": 1.6349666666666667,
+          "reason": "右侧来球方向变化，但拍球接触图像无法可靠定位；旧标签未覆盖这一疑点"
+        },
+        {
+          "start_frame_id": 102,
+          "end_frame_id": 114,
+          "timestamp_start": 3.4034,
+          "timestamp_end": 3.8038,
+          "reason": "右侧已在画外，回球来自画外，不推造时刻"
+        }
+      ],
+      "verified_background_intervals": [
+        {
+          "start_frame_id": 0,
+          "end_frame_id": 0,
+          "timestamp_start": 0.0,
+          "timestamp_end": 0.0
+        },
+        {
+          "start_frame_id": 4,
+          "end_frame_id": 12,
+          "timestamp_start": 0.13346666666666668,
+          "timestamp_end": 0.4004
+        },
+        {
+          "start_frame_id": 16,
+          "end_frame_id": 19,
+          "timestamp_start": 0.5338666666666667,
+          "timestamp_end": 0.6339666666666667
+        },
+        {
+          "start_frame_id": 23,
+          "end_frame_id": 26,
+          "timestamp_start": 0.7674333333333333,
+          "timestamp_end": 0.8675333333333334
+        },
+        {
+          "start_frame_id": 30,
+          "end_frame_id": 37,
+          "timestamp_start": 1.001,
+          "timestamp_end": 1.2345666666666666
+        },
+        {
+          "start_frame_id": 41,
+          "end_frame_id": 43,
+          "timestamp_start": 1.3680333333333334,
+          "timestamp_end": 1.4347666666666667
+        },
+        {
+          "start_frame_id": 50,
+          "end_frame_id": 68,
+          "timestamp_start": 1.6683333333333332,
+          "timestamp_end": 2.2689333333333335
+        },
+        {
+          "start_frame_id": 72,
+          "end_frame_id": 78,
+          "timestamp_start": 2.4024,
+          "timestamp_end": 2.6026
+        },
+        {
+          "start_frame_id": 82,
+          "end_frame_id": 101,
+          "timestamp_start": 2.736066666666667,
+          "timestamp_end": 3.370033333333333
+        },
+        {
+          "start_frame_id": 115,
+          "end_frame_id": 141,
+          "timestamp_start": 3.8371666666666666,
+          "timestamp_end": 4.7047
+        }
+      ],
+      "note": "完整0-141帧。额外放大44-63、76-89、114-128。末段回球从画外飞过，没有可见触台转折，不能补触台；不把画外接触段当背景。",
+      "reviewer": "current agent, full visual pass; not independent human",
+      "completed_at": "2026-10-03T21:54:35.384985+08:00"
+    }
+  ],
+  "completed_clips": 3,
+  "batch_complete": false
+}
