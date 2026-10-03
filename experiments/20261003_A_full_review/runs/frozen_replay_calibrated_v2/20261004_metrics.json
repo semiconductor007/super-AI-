@@ -1,0 +1,757 @@
+{
+  "seed": 20261004,
+  "threshold": 0.15,
+  "checkpoint_path": "experiments\\20261003_A_agent_annotation\\runs\\local_oracle_v1\\20261004_labelled.npz",
+  "checkpoint_sha256": "5ef3d0f7d92c97f857d59c2c8ddff6b75b6af7741e4b635cb10777655d7edf99",
+  "frozen_metrics_path": "experiments\\20261003_A_agent_annotation\\runs\\local_oracle_calibration_v2\\20261004_labelled_metrics.json",
+  "frozen_metrics_sha256": "a12f7012e8cb5f4eb7a8730fae38e2e9d579b2b86cdcda542bad81c76381e88e",
+  "original_reported_weak_f1": {
+    "train": 0.6243386243386243,
+    "development_proxy": 0.43902439024390244,
+    "confirmation_proxy": 0.6219512195121951
+  },
+  "summary": {
+    "train": {
+      "original_decoder": {
+        "tp": 60,
+        "fp": 136,
+        "fn": 50,
+        "unknown_predictions": 57,
+        "predictions": 253,
+        "unknown_frames": 650,
+        "frames": 2430,
+        "f1": 0.39215686274509803
+      },
+      "revised_decoder": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 109,
+        "unknown_predictions": 0,
+        "predictions": 2,
+        "unknown_frames": 650,
+        "frames": 2430,
+        "f1": 0.017857142857142856
+      }
+    },
+    "development_proxy": {
+      "original_decoder": {
+        "tp": 9,
+        "fp": 50,
+        "fn": 15,
+        "unknown_predictions": 14,
+        "predictions": 73,
+        "unknown_frames": 101,
+        "frames": 533,
+        "f1": 0.21686746987951808
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 101,
+        "frames": 533,
+        "f1": 0.0
+      }
+    },
+    "confirmation_proxy": {
+      "original_decoder": {
+        "tp": 54,
+        "fp": 92,
+        "fn": 42,
+        "unknown_predictions": 12,
+        "predictions": 158,
+        "unknown_frames": 81,
+        "frames": 1032,
+        "f1": 0.4462809917355372
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 96,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 81,
+        "frames": 1032,
+        "f1": 0.0
+      }
+    },
+    "all_common_25": {
+      "original_decoder": {
+        "tp": 123,
+        "fp": 278,
+        "fn": 107,
+        "unknown_predictions": 83,
+        "predictions": 484,
+        "unknown_frames": 832,
+        "frames": 3995,
+        "f1": 0.3898573692551506
+      },
+      "revised_decoder": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 229,
+        "unknown_predictions": 0,
+        "predictions": 2,
+        "unknown_frames": 832,
+        "frames": 3995,
+        "f1": 0.008620689655172414
+      }
+    }
+  },
+  "per_clip": [
+    {
+      "clip_id": "06__06_007",
+      "split": "train",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 0,
+        "f1": 0.3333333333333333,
+        "unknown_predictions": 4,
+        "predictions": 9,
+        "unknown_frames": 24,
+        "frames": 62,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 24,
+        "frames": 62,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "07__07_001",
+      "split": "train",
+      "original_decoder": {
+        "tp": 5,
+        "fp": 26,
+        "fn": 3,
+        "f1": 0.2564102564102564,
+        "unknown_predictions": 3,
+        "predictions": 34,
+        "unknown_frames": 13,
+        "frames": 249,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 13,
+        "frames": 249,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "07__07_002",
+      "split": "train",
+      "original_decoder": {
+        "tp": 3,
+        "fp": 6,
+        "fn": 1,
+        "f1": 0.46153846153846156,
+        "unknown_predictions": 4,
+        "predictions": 13,
+        "unknown_frames": 80,
+        "frames": 127,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 80,
+        "frames": 127,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "07__07_006",
+      "split": "train",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 17,
+        "fn": 4,
+        "f1": 0.08695652173913043,
+        "unknown_predictions": 2,
+        "predictions": 20,
+        "unknown_frames": 6,
+        "frames": 147,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 6,
+        "frames": 147,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "09__09_002",
+      "split": "train",
+      "original_decoder": {
+        "tp": 3,
+        "fp": 15,
+        "fn": 1,
+        "f1": 0.2727272727272727,
+        "unknown_predictions": 6,
+        "predictions": 24,
+        "unknown_frames": 43,
+        "frames": 135,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 43,
+        "frames": 135,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "09__09_004",
+      "split": "train",
+      "original_decoder": {
+        "tp": 4,
+        "fp": 6,
+        "fn": 0,
+        "f1": 0.5714285714285714,
+        "unknown_predictions": 4,
+        "predictions": 14,
+        "unknown_frames": 26,
+        "frames": 78,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 26,
+        "frames": 78,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "10__10_006",
+      "split": "train",
+      "original_decoder": {
+        "tp": 5,
+        "fp": 8,
+        "fn": 2,
+        "f1": 0.5,
+        "unknown_predictions": 2,
+        "predictions": 15,
+        "unknown_frames": 16,
+        "frames": 107,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 7,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 1,
+        "unknown_frames": 16,
+        "frames": 107,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "11__11_004",
+      "split": "train",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 3,
+        "f1": 0.16666666666666666,
+        "unknown_predictions": 3,
+        "predictions": 11,
+        "unknown_frames": 29,
+        "frames": 98,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 29,
+        "frames": 98,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "12__12_001",
+      "split": "train",
+      "original_decoder": {
+        "tp": 4,
+        "fp": 7,
+        "fn": 5,
+        "f1": 0.4,
+        "unknown_predictions": 5,
+        "predictions": 16,
+        "unknown_frames": 20,
+        "frames": 86,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 20,
+        "frames": 86,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "13__13_006",
+      "split": "train",
+      "original_decoder": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1,
+        "f1": 0.6666666666666666,
+        "unknown_predictions": 5,
+        "predictions": 8,
+        "unknown_frames": 30,
+        "frames": 77,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 30,
+        "frames": 77,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "13__13_007",
+      "split": "train",
+      "original_decoder": {
+        "tp": 7,
+        "fp": 8,
+        "fn": 8,
+        "f1": 0.4666666666666667,
+        "unknown_predictions": 4,
+        "predictions": 19,
+        "unknown_frames": 34,
+        "frames": 173,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 34,
+        "frames": 173,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "14__14_002",
+      "split": "development_proxy",
+      "original_decoder": {
+        "tp": 2,
+        "fp": 11,
+        "fn": 6,
+        "f1": 0.19047619047619047,
+        "unknown_predictions": 4,
+        "predictions": 17,
+        "unknown_frames": 23,
+        "frames": 119,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 23,
+        "frames": 119,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "14__14_005",
+      "split": "development_proxy",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 12,
+        "fn": 5,
+        "f1": 0.10526315789473684,
+        "unknown_predictions": 2,
+        "predictions": 15,
+        "unknown_frames": 20,
+        "frames": 109,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 20,
+        "frames": 109,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "16__16_003",
+      "split": "train",
+      "original_decoder": {
+        "tp": 6,
+        "fp": 17,
+        "fn": 3,
+        "f1": 0.375,
+        "unknown_predictions": 9,
+        "predictions": 32,
+        "unknown_frames": 36,
+        "frames": 154,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 8,
+        "f1": 0.2,
+        "unknown_predictions": 0,
+        "predictions": 1,
+        "unknown_frames": 36,
+        "frames": 154,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "18__18_007",
+      "split": "train",
+      "original_decoder": {
+        "tp": 6,
+        "fp": 10,
+        "fn": 11,
+        "f1": 0.36363636363636365,
+        "unknown_predictions": 4,
+        "predictions": 20,
+        "unknown_frames": 99,
+        "frames": 469,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 17,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 99,
+        "frames": 469,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "19__19_004",
+      "split": "development_proxy",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 6,
+        "fn": 0,
+        "f1": 0.25,
+        "unknown_predictions": 4,
+        "predictions": 11,
+        "unknown_frames": 24,
+        "frames": 72,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 24,
+        "frames": 72,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "19__19_005",
+      "split": "development_proxy",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 11,
+        "fn": 1,
+        "f1": 0.14285714285714285,
+        "unknown_predictions": 2,
+        "predictions": 14,
+        "unknown_frames": 15,
+        "frames": 91,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 15,
+        "frames": 91,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "19__19_006",
+      "split": "development_proxy",
+      "original_decoder": {
+        "tp": 4,
+        "fp": 10,
+        "fn": 3,
+        "f1": 0.38095238095238093,
+        "unknown_predictions": 2,
+        "predictions": 16,
+        "unknown_frames": 19,
+        "frames": 142,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 7,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 19,
+        "frames": 142,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "20__20_003",
+      "split": "train",
+      "original_decoder": {
+        "tp": 12,
+        "fp": 4,
+        "fn": 8,
+        "f1": 0.6666666666666666,
+        "unknown_predictions": 0,
+        "predictions": 16,
+        "unknown_frames": 12,
+        "frames": 286,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 20,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 12,
+        "frames": 286,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "21__21_004",
+      "split": "train",
+      "original_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0.0,
+        "unknown_predictions": 2,
+        "predictions": 2,
+        "unknown_frames": 182,
+        "frames": 182,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 182,
+        "frames": 182,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "23__23_001",
+      "split": "confirmation_proxy",
+      "original_decoder": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 5,
+        "f1": 0.14285714285714285,
+        "unknown_predictions": 3,
+        "predictions": 11,
+        "unknown_frames": 16,
+        "frames": 69,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 16,
+        "frames": 69,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "23__23_003",
+      "split": "confirmation_proxy",
+      "original_decoder": {
+        "tp": 10,
+        "fp": 15,
+        "fn": 5,
+        "f1": 0.5,
+        "unknown_predictions": 4,
+        "predictions": 29,
+        "unknown_frames": 25,
+        "frames": 160,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 25,
+        "frames": 160,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "23__23_004",
+      "split": "confirmation_proxy",
+      "original_decoder": {
+        "tp": 6,
+        "fp": 11,
+        "fn": 4,
+        "f1": 0.4444444444444444,
+        "unknown_predictions": 0,
+        "predictions": 17,
+        "unknown_frames": 9,
+        "frames": 99,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 9,
+        "frames": 99,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "23__23_005",
+      "split": "confirmation_proxy",
+      "original_decoder": {
+        "tp": 25,
+        "fp": 43,
+        "fn": 21,
+        "f1": 0.43859649122807015,
+        "unknown_predictions": 4,
+        "predictions": 72,
+        "unknown_frames": 20,
+        "frames": 469,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 46,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 20,
+        "frames": 469,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    },
+    {
+      "clip_id": "24__24_003",
+      "split": "confirmation_proxy",
+      "original_decoder": {
+        "tp": 12,
+        "fp": 16,
+        "fn": 7,
+        "f1": 0.5106382978723404,
+        "unknown_predictions": 1,
+        "predictions": 29,
+        "unknown_frames": 11,
+        "frames": 235,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      },
+      "revised_decoder": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 19,
+        "f1": 0.0,
+        "unknown_predictions": 0,
+        "predictions": 0,
+        "unknown_frames": 11,
+        "frames": 235,
+        "scope": "coarse interval matching against agent review, not official frame/coordinate score"
+      }
+    }
+  ],
+  "git_artifact_note": "Compact metrics only. Full prediction ledgers retained in Windows local file at the same relative path; media/checkpoints not versioned.",
+  "local_full_result_sha256": "5ee7f3b18ebcb99d546680bdd72fc054c4b617640125720b02071902586f071a"
+}
