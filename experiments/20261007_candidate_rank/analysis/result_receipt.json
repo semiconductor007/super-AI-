@@ -1,0 +1,519 @@
+{
+  "baseline": {
+    "per_angle": [
+      {
+        "angle": "0度",
+        "tp": 16,
+        "fp": 6,
+        "fn": 5,
+        "precision": 0.7272727272727273,
+        "recall": 0.7619047619047619,
+        "f1": 0.7441860465116279
+      },
+      {
+        "angle": "45度",
+        "tp": 28,
+        "fp": 16,
+        "fn": 10,
+        "precision": 0.6363636363636364,
+        "recall": 0.7368421052631579,
+        "f1": 0.6829268292682927
+      },
+      {
+        "angle": "90度",
+        "tp": 28,
+        "fp": 7,
+        "fn": 5,
+        "precision": 0.8,
+        "recall": 0.8484848484848485,
+        "f1": 0.8235294117647058
+      }
+    ],
+    "accuracy_out_of_75": 56.26605718861566,
+    "tp": 72,
+    "fp": 29,
+    "fn": 20
+  },
+  "candidate": {
+    "per_angle": [
+      {
+        "angle": "0度",
+        "tp": 17,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.7391304347826086,
+        "recall": 0.8095238095238095,
+        "f1": 0.7727272727272727
+      },
+      {
+        "angle": "45度",
+        "tp": 32,
+        "fp": 12,
+        "fn": 6,
+        "precision": 0.7272727272727273,
+        "recall": 0.8421052631578947,
+        "f1": 0.7804878048780488
+      },
+      {
+        "angle": "90度",
+        "tp": 29,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.8787878787878788,
+        "recall": 0.8787878787878788,
+        "f1": 0.8787878787878788
+      }
+    ],
+    "accuracy_out_of_75": 60.800073909830004,
+    "tp": 78,
+    "fp": 22,
+    "fn": 14
+  },
+  "eight_case_audit": [
+    {
+      "case": "FN02",
+      "video_id": "v000010",
+      "gt_frame": 25,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 24,
+          "nearest_wrist_distance_over_forearm": 2.608540428774753,
+          "rejected": false,
+          "original_score": 0.585377301248512,
+          "clearance_factor": 0.7228796462896937,
+          "rank_score": 0.4231573364725398
+        },
+        {
+          "frame_id": 25,
+          "nearest_wrist_distance_over_forearm": 2.729163691246087,
+          "rejected": false,
+          "original_score": 0.8910687777657855,
+          "clearance_factor": 0.7318433614626733,
+          "rank_score": 0.6521227696145483
+        },
+        {
+          "frame_id": 26,
+          "nearest_wrist_distance_over_forearm": 3.4754876157791523,
+          "rejected": false,
+          "original_score": 0.8150198202060759,
+          "clearance_factor": 0.7765606597872561,
+          "rank_score": 0.6329123293189212
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 21,
+          "nearest_wrist_distance_over_forearm": 0.8614608445396791,
+          "rejected": false,
+          "original_score": 0.9447492837905884,
+          "clearance_factor": 0.4627875182368984,
+          "rank_score": 0.43721817640153365
+        }
+      ]
+    },
+    {
+      "case": "FN06",
+      "video_id": "v000057",
+      "gt_frame": 10,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 9,
+          "nearest_wrist_distance_over_forearm": 0.896433716646377,
+          "rejected": false,
+          "original_score": 0.6573406926485309,
+          "clearance_factor": 0.4726944626525709,
+          "rank_score": 0.3107213054911661
+        },
+        {
+          "frame_id": 10,
+          "nearest_wrist_distance_over_forearm": 0.8888225346631526,
+          "rejected": false,
+          "original_score": 0.9120484548453638,
+          "clearance_factor": 0.47056963708962884,
+          "rank_score": 0.4291823104047396
+        },
+        {
+          "frame_id": 11,
+          "nearest_wrist_distance_over_forearm": 0.9470633818317352,
+          "rejected": false,
+          "original_score": 0.8164374246740675,
+          "clearance_factor": 0.4864060362230059,
+          "rank_score": 0.39712009155983213
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 6,
+          "nearest_wrist_distance_over_forearm": 0.6790118890601144,
+          "rejected": false,
+          "original_score": 0.9573729020357131,
+          "clearance_factor": 0.40441160273154175,
+          "rank_score": 0.3871727097240101
+        }
+      ]
+    },
+    {
+      "case": "FN07",
+      "video_id": "v000057",
+      "gt_frame": 64,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 63,
+          "nearest_wrist_distance_over_forearm": 4.836627384135386,
+          "rejected": false,
+          "original_score": 0.7766158211684289,
+          "clearance_factor": 0.8286681786954375,
+          "rank_score": 0.6435568180737036
+        },
+        {
+          "frame_id": 64,
+          "nearest_wrist_distance_over_forearm": 4.0753227770307525,
+          "rejected": false,
+          "original_score": 0.8509610960054168,
+          "clearance_factor": 0.8029681965202938,
+          "rank_score": 0.6832946965684021
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 67,
+          "nearest_wrist_distance_over_forearm": 2.247430181690656,
+          "rejected": false,
+          "original_score": 0.936561516225338,
+          "clearance_factor": 0.6920642033697592,
+          "rank_score": 0.6481606996332623
+        }
+      ]
+    },
+    {
+      "case": "FN09",
+      "video_id": "v000066",
+      "gt_frame": 74,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 73,
+          "nearest_wrist_distance_over_forearm": 3.005943368202573,
+          "rejected": false,
+          "original_score": 0.7601678429567187,
+          "clearance_factor": 0.7503709093998776,
+          "rank_score": 0.5704078356159763
+        },
+        {
+          "frame_id": 74,
+          "nearest_wrist_distance_over_forearm": 3.5406113818628397,
+          "rejected": false,
+          "original_score": 0.907513791204593,
+          "clearance_factor": 0.779765340853782,
+          "rank_score": 0.7076478007281574
+        },
+        {
+          "frame_id": 75,
+          "nearest_wrist_distance_over_forearm": 4.006744626821941,
+          "rejected": false,
+          "original_score": 0.8139685393219804,
+          "clearance_factor": 0.8002694216431895,
+          "rank_score": 0.651394132198953
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 78,
+          "nearest_wrist_distance_over_forearm": 2.2648130604674805,
+          "rejected": false,
+          "original_score": 0.9596281355619432,
+          "clearance_factor": 0.6937037491951186,
+          "rank_score": 0.6656976354724414
+        }
+      ]
+    },
+    {
+      "case": "FN11",
+      "video_id": "v000075",
+      "gt_frame": 18,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 17,
+          "nearest_wrist_distance_over_forearm": 2.093161784781193,
+          "rejected": false,
+          "original_score": 0.9008183060812018,
+          "clearance_factor": 0.676706208863647,
+          "rank_score": 0.6095893407831824
+        },
+        {
+          "frame_id": 18,
+          "nearest_wrist_distance_over_forearm": 1.8813866000570258,
+          "rejected": false,
+          "original_score": 0.969031005501747,
+          "clearance_factor": 0.6529448703689367,
+          "rank_score": 0.6327238242708185
+        },
+        {
+          "frame_id": 19,
+          "nearest_wrist_distance_over_forearm": 1.669153042876562,
+          "rejected": false,
+          "original_score": 0.758183987914486,
+          "clearance_factor": 0.6253493209507784,
+          "rank_score": 0.47412984199807706
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 22,
+          "nearest_wrist_distance_over_forearm": 1.0880010922640968,
+          "rejected": false,
+          "original_score": 0.9744054710865022,
+          "clearance_factor": 0.5210730474687333,
+          "rank_score": 0.5077364282892504
+        }
+      ]
+    },
+    {
+      "case": "FN15",
+      "video_id": "v000094",
+      "gt_frame": 87,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 86,
+          "nearest_wrist_distance_over_forearm": 5.542797584421087,
+          "rejected": false,
+          "original_score": 0.7704994472925777,
+          "clearance_factor": 0.8471601807793843,
+          "rank_score": 0.6527364510587957
+        },
+        {
+          "frame_id": 87,
+          "nearest_wrist_distance_over_forearm": 6.366040009531989,
+          "rejected": false,
+          "original_score": 0.8143193554315249,
+          "clearance_factor": 0.8642418451833068,
+          "rank_score": 0.7037688623066222
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 91,
+          "nearest_wrist_distance_over_forearm": 2.2042716135284386,
+          "rejected": false,
+          "original_score": 0.9039761340618133,
+          "clearance_factor": 0.6879165936564182,
+          "rank_score": 0.6218601828905003
+        }
+      ]
+    },
+    {
+      "case": "FN17",
+      "video_id": "v000095",
+      "gt_frame": 63,
+      "recovered": true,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 63,
+          "nearest_wrist_distance_over_forearm": 4.263150760750737,
+          "rejected": false,
+          "original_score": 0.8101425232067321,
+          "clearance_factor": 0.8099997424627525,
+          "rank_score": 0.6562152351555774
+        },
+        {
+          "frame_id": 64,
+          "nearest_wrist_distance_over_forearm": 3.0030203914630906,
+          "rejected": false,
+          "original_score": 0.8823538430308635,
+          "clearance_factor": 0.7501886320307993,
+          "rank_score": 0.6619318224704421
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 65,
+          "nearest_wrist_distance_over_forearm": 2.1168514394383253,
+          "rejected": false,
+          "original_score": 0.9465661383808981,
+          "clearance_factor": 0.6791634059465452,
+          "rank_score": 0.6428730824964396
+        }
+      ]
+    },
+    {
+      "case": "FN19",
+      "video_id": "v000106",
+      "gt_frame": 145,
+      "recovered": false,
+      "nearby_candidate_evidence": [
+        {
+          "frame_id": 144,
+          "nearest_wrist_distance_over_forearm": 5.346274760110007,
+          "rejected": false,
+          "original_score": 0.7224679778455998,
+          "clearance_factor": 0.8424272446750058,
+          "rank_score": 0.6086267079423918
+        },
+        {
+          "frame_id": 145,
+          "nearest_wrist_distance_over_forearm": 2.842322721844683,
+          "rejected": false,
+          "original_score": 0.7874665995603969,
+          "clearance_factor": 0.7397407577675037,
+          "rank_score": 0.5825211390754074
+        },
+        {
+          "frame_id": 146,
+          "nearest_wrist_distance_over_forearm": 3.942784615582431,
+          "rejected": false,
+          "original_score": 0.8141707895399317,
+          "clearance_factor": 0.797684892672151,
+          "rank_score": 0.6494517388709609
+        }
+      ],
+      "old_blockers": [
+        {
+          "frame_id": 146,
+          "nearest_wrist_distance_over_forearm": 3.942784615582431,
+          "rejected": false,
+          "original_score": 0.8141707895399317,
+          "clearance_factor": 0.797684892672151,
+          "rank_score": 0.6494517388709609
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "video_id": "v000001",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 18,
+      "candidates": 18
+    },
+    {
+      "video_id": "v000010",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 12,
+      "candidates": 12
+    },
+    {
+      "video_id": "v000019",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 14,
+      "candidates": 14
+    },
+    {
+      "video_id": "v000028",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 7,
+      "candidates": 7
+    },
+    {
+      "video_id": "v000037",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 11,
+      "candidates": 11
+    },
+    {
+      "video_id": "v000038",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 15,
+      "candidates": 15
+    },
+    {
+      "video_id": "v000047",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 10,
+      "candidates": 10
+    },
+    {
+      "video_id": "v000057",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 26,
+      "candidates": 26
+    },
+    {
+      "video_id": "v000066",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 18,
+      "candidates": 18
+    },
+    {
+      "video_id": "v000075",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 16,
+      "candidates": 16
+    },
+    {
+      "video_id": "v000085",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 17,
+      "candidates": 17
+    },
+    {
+      "video_id": "v000094",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 10,
+      "candidates": 10
+    },
+    {
+      "video_id": "v000095",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 40,
+      "candidates": 40
+    },
+    {
+      "video_id": "v000106",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 26,
+      "candidates": 26
+    },
+    {
+      "video_id": "v000117",
+      "baseline_exact": true,
+      "candidate_coordinates_preserved": true,
+      "pose_frames": 30,
+      "candidates": 30
+    }
+  ],
+  "run_status": {
+    "status": "ok",
+    "exit_code": 0,
+    "started_at": "2026-10-07T21:47:18.227788+08:00",
+    "finished_at": "2026-10-07T21:47:18.808767+08:00",
+    "elapsed_seconds": 0.6310056000365876,
+    "videos": 15,
+    "frames": 2109,
+    "gpu_inference": false,
+    "full_fps_measured": false,
+    "comparison_sha256": "6661d05f6d49a91e667b1f1d4a58e44d37b96d10b35985e69d9352d6e1f7bbec"
+  },
+  "protocol_sha256": "8c3baadaffde71baebdf8d6e11f05103424affbe9d9f8ef662715b51ad6794df",
+  "source_hashes": {
+    "ranking": "b4955ecdde9795f32c8f0ca4acd31a9af041e5998b8827bb173e6c6be3ab8345",
+    "solution": "88424cf8b9747f6269401bbd4f8ae4457a7aec385975aa1090b59a763deaf42d",
+    "config": "362896f87684aed805ab23208b4bcace89c841c6e12b3b545898048dac49e111",
+    "events": "569b4b5329ced5b9547de5c757ec4be4fe1b2e422c7a277c35e6e867e85c2ee9",
+    "bounce": "08c1449a498ed9579d744cd7cdb9d4d1cd8c8675afdbe0b56315ce221defdbc2",
+    "wrists": "615d3f79941d88b744091e5996dacd5a1e1a6ad3cfbae08347144c7124ba35ca",
+    "scorer": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "lazy": "74c4fe4a099506e40b08f4ab3a3e0cf5ca1b9afb6b01ff10be7d17fa9f025863",
+    "frozen_config": "e19943d47bbd02852a7a2d2f724107e131d74317615c84f6745c2cbd789502df",
+    "replay": "a20394d296e90cbdaf1b26c1fa1e625f2a4356811edd4d816464f6ae33df40ce"
+  },
+  "prediction_sha256": "85e4dcc31082bea3c849b3eb2e4b7b0cf22e8fdb44b344fc1c5a5ad8e2022a16"
+}

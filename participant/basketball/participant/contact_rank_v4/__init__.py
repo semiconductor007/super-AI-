@@ -1,0 +1,1 @@
+"""Joint official-flow adapter."""
