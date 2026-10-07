@@ -321,5 +321,16 @@
     "bytes": 2137296,
     "files": 111
   },
-  "decision": "Qualified explicit candidate; original default and A0 preserved; public benefit with one development-proxy regression; no hidden-test generalization claim"
+  "decision": "Public-development diagnostic only; generalization unverified; do not select final solution based on these scores",
+  "review_addendum": {
+    "date": "2026-10-07",
+    "trigger": "User challenge on validation-set-driven rule design",
+    "original_diagnostic_gates_sufficient_for_final_selection": false,
+    "independent_generalization_evidence": false,
+    "reason": "15 public clips informed rule design; 9 proxy clips already used in diagnosis; repeated full execution verifies runtime and development scores, not hidden-test generalization",
+    "next_required": "Audit detector/event training, selection, rule development and source overlap before freezing an eligible held-out comparison",
+    "raw_results_modified": false,
+    "algorithm_modified": false,
+    "server_document_sync": "Pending next authorized server session"
+  }
 }
