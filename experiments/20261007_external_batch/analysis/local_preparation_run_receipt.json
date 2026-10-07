@@ -1,0 +1,100 @@
+{
+  "updated_at": "2026-10-08T00:24:30.785295+08:00",
+  "run_statuses": {
+    "markup_v1": {
+      "status": "ok",
+      "exit_code": 0,
+      "started_at": "2026-10-07T23:33:12.073903+08:00",
+      "finished_at": "2026-10-07T23:33:26.500406+08:00",
+      "elapsed_seconds": 14.426480400026776,
+      "mode": "markup",
+      "results": {
+        "videos": 6,
+        "bounces": 212,
+        "invalid_bounce_coordinates": 2,
+        "raw_video_bytes": 5672865466
+      },
+      "GPU_runs": 0,
+      "training_runs": 0,
+      "server_connected": false
+    },
+    "prepare_v1": {
+      "status": "stopped",
+      "exit_code": null,
+      "finished_at": "2026-10-08T00:06:11.8302790+08:00",
+      "reason": "Completed test_1 preserved; stop slow SLICE preparation before remaining clips and resume with checked AUTO decoding and two independent CPU workers",
+      "completed_tests": [
+        1
+      ],
+      "GPU_runs": 0,
+      "training_runs": 0
+    },
+    "prepare_v2": {
+      "status": "ok",
+      "exit_code": 0,
+      "started_at": "2026-10-08T00:06:47.906838+08:00",
+      "finished_at": "2026-10-08T00:20:13.552723+08:00",
+      "elapsed_seconds": 805.6463980000117,
+      "frames": 20525,
+      "all_bounces": 212,
+      "valid_spatial_bounces": 210
+    },
+    "prepare_v2_syntax_failure": {
+      "status": "failed",
+      "exit_code": 1,
+      "error": "IndentationError: unexpected indent at prepare.py line43",
+      "stage": "Python parse before any conversion",
+      "GPU_runs": 0,
+      "training_runs": 0
+    },
+    "source_overview_v1": {
+      "status": "stopped",
+      "reason": "Full sequential decoding for sparse source overview is unnecessarily slow; replace with exact-PTS seek",
+      "pid": 216704,
+      "started_utc": "2026-10-07T15:44:28.1971468Z",
+      "finished_utc": "2026-10-07T15:47:03.0592255Z"
+    },
+    "videos_v1": {
+      "status": "ok",
+      "exit_code": 0,
+      "started_at": "2026-10-07T23:34:37.924189+08:00",
+      "finished_at": "2026-10-07T23:51:15.016297+08:00",
+      "elapsed_seconds": 997.0921007999568,
+      "mode": "videos",
+      "results": {
+        "videos": 6,
+        "raw_video_bytes": 5672865466
+      },
+      "GPU_runs": 0,
+      "training_runs": 0,
+      "server_connected": false
+    }
+  },
+  "code_hashes": {
+    "acquire.py": "8abaf3c5ecb2daaabb712d6271b9ceea0b20aebbb7408896eb767fc4176cd66b",
+    "audit_overlap.py": "e7173c8a76a108ed3e3f63c996fe2a613e4acaf442ba8349a790ec718f2a2024",
+    "check_decode_threads.py": "48fb924003cae975b57c5c748735ccbeb90ab28a49f2aaa33f7d619000bd4ba0",
+    "freeze_plan.py": "314e8e9bac9fa26c012e63c4b697dd9afc9c6d75ee34df3909aea01b29ff3b96",
+    "label_statistics.py": "812f73928c66b0f8de712f864ae4487829dc1a33150d88896b7791364bd91517",
+    "launch.py": "5c2f4fde7ed62344538aeea8e3434d3bb8bcab57fc2e2695e796e1e4fd60015a",
+    "materialize.py": "c3b4fdeec24e7d4a82ff954cb9c0cd52302421e293847054a63d8688dbbc27fd",
+    "metrics.py": "39854c0dd3396f67f56ece3d26fbdbbb2021ee8f8a52d10f019a1807a981cc42",
+    "pipeline.py": "79809d7a6f456c5c5780e8d60de4d23ec13305949778c10a3c88fbf92f74fba0",
+    "prepare.py": "a1b99c2d78e7bbcfafdcc977e9190d4424816766432b4183444283b3f933b0eb",
+    "review_sources.py": "d017adfa271b0c3a15ca29f366f58a09a1ed4709a20b54b529aadefb5d3ac39d",
+    "verify_metrics.py": "c9e063f26821cfde1b7d1335b3237c424c6acbba35e6ac0a1ffbd3758a6e4eed"
+  },
+  "local_conversion_source": {
+    "run": "prepare_v1",
+    "actual_source_snapshot": "experiments/20261007_external_batch/runs/prepare_v1/prepare_source.py",
+    "sha256": "595617b43380685af640fc0703524b1d1e26f266b7f11100d227067abdaff6ed",
+    "decode_threading": "SLICE",
+    "note": "Local in-flight run keeps original loaded code. Canonical helper gains explicit AUTO threading for later server execution after first120-frame packed pixels and PTS agree."
+  },
+  "all_source_videos_verified": true,
+  "whole_clip_conversion_complete": true,
+  "protocol_frozen": true,
+  "training_runs": 0,
+  "GPU_runs": 0,
+  "server_connected": false
+}
