@@ -1,0 +1,126 @@
+{
+  "created_at": "2026-10-07T17:07:09.900664+08:00",
+  "label_source": "experiments/20261007_team_event_pilot/labels/normalized_v2.json",
+  "label_sha256": "fbf51d11bdd6a172e683be25843b6be2562ebc1fc30d00e78b17601582790e1b",
+  "selection_policy": "One shortest C/E primary clip per entire held-out directory group, tie clip_id; chosen before this model training/results",
+  "review_targets": [
+    {
+      "clip_id": "03__03_005",
+      "assignment": "C",
+      "group": "03",
+      "split": "development_proxy",
+      "frames": 96
+    },
+    {
+      "clip_id": "08__08_003",
+      "assignment": "E",
+      "group": "08",
+      "split": "development_proxy",
+      "frames": 67
+    },
+    {
+      "clip_id": "11__11_002",
+      "assignment": "E",
+      "group": "11",
+      "split": "development_proxy",
+      "frames": 116
+    },
+    {
+      "clip_id": "15__15_006",
+      "assignment": "C",
+      "group": "15",
+      "split": "development_proxy",
+      "frames": 56
+    },
+    {
+      "clip_id": "20__20_002",
+      "assignment": "C",
+      "group": "20",
+      "split": "confirmation_proxy",
+      "frames": 328
+    },
+    {
+      "clip_id": "21__21_001",
+      "assignment": "C",
+      "group": "21",
+      "split": "confirmation_proxy",
+      "frames": 143
+    },
+    {
+      "clip_id": "22__22_003",
+      "assignment": "C",
+      "group": "22",
+      "split": "confirmation_proxy",
+      "frames": 272
+    },
+    {
+      "clip_id": "23__23_006",
+      "assignment": "C",
+      "group": "23",
+      "split": "confirmation_proxy",
+      "frames": 108
+    },
+    {
+      "clip_id": "24__24_004",
+      "assignment": "C",
+      "group": "24",
+      "split": "confirmation_proxy",
+      "frames": 75
+    }
+  ],
+  "independence": "Directory proxy only; match independence unverified; detector selection overlap disclosed in prior experiment",
+  "holdout_scope": "Agent-adjudicated proxy comparison, not independent human GT or official contest accuracy",
+  "development_groups": [
+    3,
+    8,
+    11,
+    15
+  ],
+  "confirmation_groups": [
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "baseline": "Frozen participant.contact_lazy_v3.solution:Solution, same frozen ball/table/pose and same full clips",
+  "train_arms": [
+    "primary_CE_only",
+    "primary_CE_plus_weak_ABD"
+  ],
+  "seeds": [
+    20261007,
+    20261008,
+    20261009
+  ],
+  "epochs": 120,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "weak_weight": 0.25,
+  "architecture": "Existing temporal_event_v1 13x16 width32 symmetric TCN; table channels use the same frozen table detections as A0",
+  "checkpoint": "Minimum development full-background + joint interval NLL, evaluate every 5 epochs, earlier tie",
+  "decoder_thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "threshold_selection": "Development bounce coarse interval F1; higher threshold tie",
+  "training_allowed": true,
+  "production_ready": false,
+  "public_policy": "No public-based checkpoint/threshold selection; public diagnostic only after internal comparison",
+  "reviewed_holdout_sha256": "402e348bf630a0385b276308d7f31ea18b381e7d21fdb6b60491c4f80071775d",
+  "training_manifest_sha256": "9ebba71391f3fcdb98380e83a25eb8c0568dff53dccff52a1f320e7274685175",
+  "inventory_sha256": "6495a10d1c527d6f39b19e514293a1c606f879264cd4deeca490c15024859e84",
+  "training_gate": "Server official integrity/environment + Torch gradient smoke + actual A0 full detector extraction must pass first",
+  "loss": "Per clip: mean exact joint interval component NLL + mean supervised-background CE, omit absent term; clip weight CE=1, ABD=0.25; unknown excluded; B has no background supervision",
+  "training_labels_quality": "Primary CE tentative, not strong GT; three prior reviewed CE training clips overlay; all independent human verification absent",
+  "source_lock_sha256": "edb5ec7daa5eb686f61a8c17cf9d0508adf2e64feb6ac426f488535abbe9e1e8",
+  "required_input_clips": 108,
+  "extraction_scope": "99 training + 9 fixed proxy holdout; other 46 clips excluded, original media unchanged",
+  "prepared_at": "2026-10-07T17:21:56.222733+08:00"
+}

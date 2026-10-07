@@ -1,0 +1,22 @@
+{
+  "checks_passed": [
+    "All experiment Python parses; frozen labels and native inventory SHA match",
+    "All raw source labels unchanged",
+    "Whole directory holdout exclusion; shortest-per-group fixed selection verified, not independent match verification",
+    "Dense PTS and media identity; nine full partitions; all train bags representable; B has no invented background; unknown excluded",
+    "Real-time 60fps/gap and missing-ball/table masks retain every original frame",
+    "Real frozen holdout scoring counts duplicates/wrong class; review gaps reject",
+    "Portable media fallback uses exact hash; wrong original rejects before fallback",
+    "Detached parent owns lock before spawn; duplicate blocked; worker preserves nonzero exit",
+    "First server gate failure halts extraction and all training, retaining stage logs and exit code"
+  ],
+  "checks_failed": [],
+  "reviewed_holdout_clips": 9,
+  "train_clips": 99,
+  "gpu_runs": 0,
+  "training_runs": 0,
+  "torch_gradient_tested": false,
+  "server_official_checks_tested": false,
+  "live_linux_detach_tested": false,
+  "qualification": "Local mechanical tests only; label truth and trained-model improvement unverified"
+}
