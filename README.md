@@ -58,3 +58,8 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 见 experiments/20261003_A_agent_annotation/实验记录.md。本轮保留前6段，新增余下25段的schema3区间弱标签和只读查看页；不兼容旧schema1工具。页面需要原团队A包放在团队标注_20261003/A_标注包，逐帧图片与视频仍不入Git。
 
 本地CPU诊断需要NumPy/Pillow、原A包data.js和媒体、已有full_lazy公开轨迹及其预测、官方公开manifest/GT、仓库内独立评分器。源数据和SHA在本轮provenance及记录中。checkpoint只存本机runs/，不会随克隆下载；可在新实验副本按记录复现。本轮小模型真实公开轨迹成绩下降，不能作为正式A1或当前候选权重使用。
+
+
+## 外部对照数据（本地研究）
+
+数据使用审计与OpenTTGames外部试测入口见 experiments/20261007_data_usage_audit/实验记录.md。作者页面 https://lab.osai.ai/ ，原test_2视频和标注URL、CC BY-NC-SA 4.0许可、SHA及完整复现命令见记录。原媒体和prepared25_v1不随Git克隆，需要按记录下载并转换，或从已核验的本地传输包同步。转换复用Python/PyAV，官方环境和代码不变。本轮没有用外部数据训练，也未纳入提交资产；单段外部对照不等于官方隐藏成绩或完全排除预训练覆盖。

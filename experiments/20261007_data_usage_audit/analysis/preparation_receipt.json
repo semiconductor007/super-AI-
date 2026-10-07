@@ -1,0 +1,25 @@
+{
+  "source_video_sha256": "91df783ab4d26bf350faffaefabe9fb6c172584dfd053a866729b11cc3261c43",
+  "source_markup_sha256": "c692014ca9074d331700385e4c0b5e0bd32968123bf001fe8b1c9b2e64ac142d",
+  "original_frames": 3600,
+  "prepared_frames_verified": 750,
+  "annotated_bounces": 28,
+  "prepared_hashes": {
+    "datasets/openttgames/test_2/prepared25_v1/frame_map.json": "2156cb30426c6ffe4f85d84a4467d6206d309b6e6ec63f7aa951eecf4afd5fa6",
+    "datasets/openttgames/test_2/prepared25_v1/gt_lineage.json": "85f686eed766745145cb1466bb49fdd37fd558ae274b4530a8dfde8f1b98c753",
+    "datasets/openttgames/test_2/prepared25_v1/landings.jsonl": "70ab271b6ee0a852cc7ae5ca190b03bcb0be3a21736a1cfb2e1a6dab27222b4e",
+    "datasets/openttgames/test_2/prepared25_v1/manifest.json": "7ca209f64f17d1c7983f6ab07e94e0cee64055a6e35c84931df102627fdc21b0",
+    "datasets/openttgames/test_2/prepared25_v1/videos/opentt_test2_25fps.mp4": "2b8882404d87c2cbda123489412a67210b876606ab69ed792dfc67c9dbc3883d"
+  },
+  "source_frame_sampling": "Nearest native timestamp on full 25 FPS grid; ties later, independent of labels/predictions",
+  "encoder": "libx264 yuv420p CRF16 preset fast; no audio; pixels re-encoded, not byte-identical",
+  "max_sample_offset_seconds": 0.0033333333333333335,
+  "max_gt_quantization_seconds": 0.018333333333333333,
+  "evaluation_scope": "External paired comparison against supplied annotations, not official score or proven clean pretraining holdout",
+  "annotation_completeness_assumption": "Use publisher events as supplied; unmarked bounces remain a possible GT error; ball coordinates are aided annotations.",
+  "angle_is_not_official_category": true,
+  "label_interpolation": false,
+  "model_predictions_seen": false,
+  "GPU_runs": 0,
+  "training_runs": 0
+}

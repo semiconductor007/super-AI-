@@ -1,0 +1,155 @@
+{
+  "summary": {
+    "training_archive_clips": 154,
+    "public_development_clips": 15,
+    "ball_roles": {
+      "gradient_training": 121,
+      "checkpoint_selection": 33
+    },
+    "table_roles": {
+      "gradient_training": 120,
+      "explicitly_excluded": 1,
+      "checkpoint_selection": 33
+    },
+    "event_tcn_roles": {
+      "weak_gradient_training": 63,
+      "primary_gradient_training": 36,
+      "not_in_current_tcn_fit_manifest": 55
+    },
+    "known_prior_agent_visual_review": 43,
+    "repeated_nine_clip_evaluation": 9,
+    "clean_end_to_end_test_clips": 0,
+    "lower_exposure_postprocessing_regression_clips": 22,
+    "primary_annotation_regression_clips": 9,
+    "regression_clip_ids": [
+      "03__03_001",
+      "03__03_003",
+      "03__03_004",
+      "03__03_006",
+      "03__03_007",
+      "08__08_001",
+      "08__08_002",
+      "08__08_004",
+      "08__08_005",
+      "08__08_006",
+      "08__08_007",
+      "11__11_001",
+      "11__11_003",
+      "11__11_005",
+      "15__15_001",
+      "15__15_002",
+      "15__15_003",
+      "15__15_004",
+      "15__15_005",
+      "15__15_007",
+      "23__23_002",
+      "23__23_007"
+    ],
+    "primary_regression_clip_ids": [
+      "08__08_001",
+      "08__08_004",
+      "08__08_006",
+      "08__08_007",
+      "11__11_001",
+      "15__15_001",
+      "15__15_005",
+      "23__23_002",
+      "23__23_007"
+    ],
+    "public_gt_informed_rule_design": true,
+    "clean_generalization_proven": false,
+    "conclusion": "No untouched end-to-end test within the 154-clip archive. Residual clips can support disclosed component regression, not a blind system test.",
+    "limitations": [
+      "Directory group independence has not been established.",
+      "Upstream pretrained data overlap and unrecorded teammate use remain UNKNOWN.",
+      "Current event labels are tentative/weak; no independent adjudicated spatial contact GT.",
+      "The old nine-clip confirmation group includes detector training/selection data."
+    ]
+  },
+  "run_status": {
+    "status": "ok",
+    "exit_code": 0,
+    "started_at": "2026-10-07T22:42:21.812397+08:00",
+    "finished_at": "2026-10-07T22:42:24.847208+08:00",
+    "elapsed_seconds": 3.0349529999657534,
+    "clips": 154,
+    "verified_archive_video_and_annotation_pairs": 154,
+    "ledger_sha256": "a95be13d27bc15ed3f8a3f55bd1e6b1c829f470203e819619a976de72c0616e3",
+    "training_runs": 0,
+    "gpu_runs": 0,
+    "server_connected": false
+  },
+  "source_archive_sha256": "c2cb0443bf1c84d41d455dc569c6be8cc419a1127580db11291d21b45f3ffe17",
+  "sources": {
+    "audit_source": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_data_usage_audit\\code\\audit.py",
+      "sha256": "e482df6ce542d9979d1f3a825a57c925b69e96574250452c0417966e4591b21f"
+    },
+    "experiments/blurball_training_20260929/train_run/split.json": {
+      "actual_path": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003\\experiments\\blurball_training_20260929\\train_run\\split.json",
+      "sha256": "8e2fd9b8183c22874c93a64d53fddb7c90fadd0601ee85ced0fab5f6e0a74217",
+      "training_content_sha256": "2499175eb2788280081e82cb59cdbbb4cab19cb5b21eea4a9b1ccc7401460185",
+      "training_hash_definition": "sha256(json.dumps(split, sort_keys=True).encode()); original train.py line 347"
+    },
+    "experiments/blurball_training_20260929/train_run/config.json": {
+      "actual_path": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003\\experiments\\blurball_training_20260929\\train_run\\config.json",
+      "sha256": "ad45e27607f37287c52cf3f4f4b63c4544e6e153da71d7f298fc0950ba523763"
+    },
+    "experiments/blurball_training_20260929/train_run/cache_manifest.json": {
+      "actual_path": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003\\experiments\\blurball_training_20260929\\train_run\\cache_manifest.json",
+      "sha256": "360b471fb7a809f7e43e0f7c21eb5b1d7a9ee55541cc7b1e2da5ff20abaea560"
+    },
+    "experiments/20261002_table_roi/training_samples.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261002_table_roi\\training_samples.json",
+      "sha256": "9e44b4baebc71c89dc2d0df22aa5866b55111a73470b80834d7813169ef23050"
+    },
+    "experiments/20261002_table_roi/model_provenance.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261002_table_roi\\model_provenance.json",
+      "sha256": "dd8296ca59a96322318ac5c4bb307138b5f90a6a166d5a27a44a48ce8d922c07"
+    },
+    "experiments/20261002_table_roi/data_exclusions.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261002_table_roi\\data_exclusions.json",
+      "sha256": "b3749252bf5e5556ee0db130937f898c9b3325e0b1e691af1201431013c64a95"
+    },
+    "experiments/20261007_team_event_pilot/labels/normalized_v2.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_team_event_pilot\\labels\\normalized_v2.json",
+      "sha256": "fbf51d11bdd6a172e683be25843b6be2562ebc1fc30d00e78b17601582790e1b"
+    },
+    "experiments/20261003_event_pilot/analysis/dataset_inventory.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261003_event_pilot\\analysis\\dataset_inventory.json",
+      "sha256": "6495a10d1c527d6f39b19e514293a1c606f879264cd4deeca490c15024859e84"
+    },
+    "experiments/20261007_tcn_controlled_trial/labels/training_manifest.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_tcn_controlled_trial\\labels\\training_manifest.json",
+      "sha256": "9ebba71391f3fcdb98380e83a25eb8c0568dff53dccff52a1f320e7274685175"
+    },
+    "experiments/20261007_tcn_controlled_trial/labels/reviewed_holdout.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_tcn_controlled_trial\\labels\\reviewed_holdout.json",
+      "sha256": "402e348bf630a0385b276308d7f31ea18b381e7d21fdb6b60491c4f80071775d"
+    },
+    "experiments/20261003_A_full_review/A_reviewed_labels.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261003_A_full_review\\A_reviewed_labels.json",
+      "sha256": "1018460a4233280e2419138d84b5c4660b3d48c93cb12bc02028a4ce985bd802"
+    },
+    "experiments/20261007_team_event_pilot/labels/reviewed_subset.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_team_event_pilot\\labels\\reviewed_subset.json",
+      "sha256": "944893bdf3ad535010ff9d83e3b12f4e7731d05a6df00b32848fe13c59f079ef"
+    },
+    "experiments/20261007_candidate_rank/protocol.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_candidate_rank\\protocol.json",
+      "sha256": "8c3baadaffde71baebdf8d6e11f05103424affbe9d9f8ef662715b51ad6794df"
+    },
+    "experiments/20261007_candidate_rank/runs/full_v1/comparison.json": {
+      "actual_path": "D:\\mCloudDownload\\experiments\\20261007_candidate_rank\\runs\\full_v1\\comparison.json",
+      "sha256": "0bd4448a5fab11220303b0d0e0cf59ae63f077375486b211adf1fb6145ca6068"
+    },
+    "participant/pingpang/public_data/manifest.json": {
+      "actual_path": "D:\\mCloudDownload\\participant\\pingpang\\public_data\\manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    "ball_training_hash_definition_source": {
+      "actual_path": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003\\experiments\\blurball_training_20260929\\code\\training\\train.py",
+      "sha256": "c59709fa40565079771ab12813a5384b1213bd710b1f43763a5cd090ebadb9f5"
+    }
+  }
+}
