@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-07T18:46:18.962774+08:00",
+  "scope": "Exploratory integration after proxy error inspection; confirmation reused, not independent validation",
+  "base_experiment": "experiments/20261007_tcn_controlled_trial",
+  "base_protocol_sha256": "20704ab26abcbb90bc0056a303ed6f9c3940a4bf4606586b59c9d2059d3fb004",
+  "arms": [
+    "primary_CE_only",
+    "primary_CE_plus_weak_ABD"
+  ],
+  "seeds": [
+    20261007,
+    20261008,
+    20261009
+  ],
+  "ensemble": "equal mean of all three fixed seeds, no best-seed selection",
+  "candidate_thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    1.01
+  ],
+  "off_threshold": 1.01,
+  "merge_radius_seconds": 0.12,
+  "minimum_candidate_probability": 0.1,
+  "pose_policy": "Frozen A0 wrist confidence/forearm configuration; reliable pose required for additional event",
+  "table_policy": "Additional event requires known original table bounds and visible original ball center inside; A0 events preserved exactly",
+  "selection": "Development bounce interval F1; tie highest threshold (off preferred on ties); do not choose by confirmation",
+  "input_policy": "Actual detector track and trained probabilities; no annotation coordinates or GT-driven pose sampling",
+  "production_ready": false
+}

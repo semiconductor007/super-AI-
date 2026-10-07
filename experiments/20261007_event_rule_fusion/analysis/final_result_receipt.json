@@ -1,0 +1,189 @@
+{
+  "protocol_sha256": "fbbc6d1782ebbe3952021046c9c69187c70cec0a744e24e822240486c92f6608",
+  "source_sha256": "c0b63234b48c3041a2f673eab3a89afc4e0b85b95ba6e6ae00dc90057d4793b4",
+  "results": [
+    {
+      "run": "primary_ensemble_v2",
+      "status": {
+        "status": "ok",
+        "pid": 236007,
+        "started_at": "2026-10-07T18:51:50.684685+08:00",
+        "arm": "primary_CE_only",
+        "exit_code": 0,
+        "finished_at": "2026-10-07T18:52:02.865507+08:00",
+        "metrics_sha256": "6e02a81946349b1d75018233f878780de387b7c094f384fa5edc9e6aa73d239b"
+      },
+      "metrics_sha256": "6e02a81946349b1d75018233f878780de387b7c094f384fa5edc9e6aa73d239b",
+      "threshold": 0.15,
+      "development": {
+        "tp": 16,
+        "fp": 3,
+        "fn": 1,
+        "f1": 0.8888888888888888
+      },
+      "confirmation": {
+        "tp": 24,
+        "fp": 7,
+        "fn": 3,
+        "f1": 0.8275862068965517
+      },
+      "baseline_confirmation": {
+        "tp": 24,
+        "fp": 4,
+        "fn": 3,
+        "f1": 0.8727272727272727
+      },
+      "identity_path": "experiments/20261007_event_rule_fusion/runs/primary_ensemble_v2/identity.json",
+      "identity": {
+        "protocol_sha256": "fbbc6d1782ebbe3952021046c9c69187c70cec0a744e24e822240486c92f6608",
+        "probe_source_sha256": "c0b63234b48c3041a2f673eab3a89afc4e0b85b95ba6e6ae00dc90057d4793b4",
+        "base_protocol_sha256": "20704ab26abcbb90bc0056a303ed6f9c3940a4bf4606586b59c9d2059d3fb004",
+        "base_source_lock_sha256": "edb5ec7daa5eb686f61a8c17cf9d0508adf2e64feb6ac426f488535abbe9e1e8",
+        "holdout_sha256": "402e348bf630a0385b276308d7f31ea18b381e7d21fdb6b60491c4f80071775d",
+        "a0_cache_index_sha256": "2e532fa9b7d64471e171accae4c90527bd80d79ed6c3e4db35d94cb83435f9b7",
+        "ensemble": [
+          {
+            "seed": 20261007,
+            "metrics_sha256": "e1da56e1aff1febf0fec307bf8416d75410741b21e962accd01bf5a197b647ea",
+            "checkpoint_sha256": "0675ae1b2fe29dbe8f0eed5be57d5521585e12e3b87340a9c6e67658058ab103",
+            "probabilities_sha256": "76942c6d28f5610fb2c6b66bd8335d871ef86127dafdd24f181a224dca432df6"
+          },
+          {
+            "seed": 20261008,
+            "metrics_sha256": "76b1c81af3fb1718f566f9ce924276b886ad2b8f49481caf9fc3095b6ccef521",
+            "checkpoint_sha256": "ec7bb937e0510b85b4edadfbf95196590d0479cfdbc69fd367244efec6f10873",
+            "probabilities_sha256": "4716bd506d4122809b21f28761f45ce910feba67c69b691c7727f39b082b9184"
+          },
+          {
+            "seed": 20261009,
+            "metrics_sha256": "9d0bc487dddf7d1cf9a59a653572e1b6af772d776d4101137ec0b020128575d4",
+            "checkpoint_sha256": "c1cad24de8d0a26cb9f5c742a9e31a1f4638c32b306c50985a39bd5fcf953221",
+            "probabilities_sha256": "3200e54424cec57c1b0a40d8447ae80a47bfa0d6d70c91be6e34ba6db9495bc1"
+          }
+        ],
+        "pose_config": {
+          "path": "weights/table_contact/keypoints_coco.pth",
+          "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+          "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+          "batch_size": 4,
+          "person_confidence": 0.9,
+          "joint_score_relative_to_median": 0.5,
+          "minimum_forearm_pixels_at_480": 8.0,
+          "wrist_distance_over_forearm": 0.5
+        },
+        "confirmation_independent": false,
+        "production_ready": false
+      },
+      "identity_sha256": "701a85922da4493be4d7039b2881e7915e9f13c8b3d59f2ed23780a7cdd34003"
+    },
+    {
+      "run": "mixed_ensemble_v1",
+      "status": {
+        "status": "ok",
+        "pid": 237786,
+        "started_at": "2026-10-07T19:00:48.627246+08:00",
+        "arm": "primary_CE_plus_weak_ABD",
+        "exit_code": 0,
+        "finished_at": "2026-10-07T19:01:00.529738+08:00",
+        "metrics_sha256": "52e0f7a980b532f7e58ad70c24fa910dbb9e3883851711913046ae8ddc336c7f"
+      },
+      "metrics_sha256": "52e0f7a980b532f7e58ad70c24fa910dbb9e3883851711913046ae8ddc336c7f",
+      "threshold": 0.2,
+      "development": {
+        "tp": 16,
+        "fp": 2,
+        "fn": 1,
+        "f1": 0.9142857142857143
+      },
+      "confirmation": {
+        "tp": 24,
+        "fp": 5,
+        "fn": 3,
+        "f1": 0.8571428571428571
+      },
+      "baseline_confirmation": {
+        "tp": 24,
+        "fp": 4,
+        "fn": 3,
+        "f1": 0.8727272727272727
+      },
+      "identity_path": "experiments/20261007_event_rule_fusion/runs/mixed_ensemble_v1/identity.json",
+      "identity": {
+        "protocol_sha256": "fbbc6d1782ebbe3952021046c9c69187c70cec0a744e24e822240486c92f6608",
+        "probe_source_sha256": "c0b63234b48c3041a2f673eab3a89afc4e0b85b95ba6e6ae00dc90057d4793b4",
+        "base_protocol_sha256": "20704ab26abcbb90bc0056a303ed6f9c3940a4bf4606586b59c9d2059d3fb004",
+        "base_source_lock_sha256": "edb5ec7daa5eb686f61a8c17cf9d0508adf2e64feb6ac426f488535abbe9e1e8",
+        "holdout_sha256": "402e348bf630a0385b276308d7f31ea18b381e7d21fdb6b60491c4f80071775d",
+        "a0_cache_index_sha256": "2e532fa9b7d64471e171accae4c90527bd80d79ed6c3e4db35d94cb83435f9b7",
+        "ensemble": [
+          {
+            "seed": 20261007,
+            "metrics_sha256": "cffc6f431f40f51228e72ad2c6d94a94f950ecca147c84665de9b0206033946e",
+            "checkpoint_sha256": "9e04191b049c93e10d447f2a9e0fc2d5fb80653f5ccddfabb9698aa5f6f5f8a5",
+            "probabilities_sha256": "b0760723e33b6d04f931887296f9b0f990b16683e99a6d145eb2d0bb51107c1c"
+          },
+          {
+            "seed": 20261008,
+            "metrics_sha256": "a36f7626835e5edbedac8480da01e8bb71804b820a70e4f24cdbfcd60ebe2720",
+            "checkpoint_sha256": "dbe43afbcd1f4318db34ca560226855100169f071236700a1765fb67f42195c2",
+            "probabilities_sha256": "26379c0993add776774e9ce43c6c5e6d788b91fcc1a26c9122b3da02dcd9b121"
+          },
+          {
+            "seed": 20261009,
+            "metrics_sha256": "c5651e44a0f23079ae5533430353ddb62bf998bcab4bf58c7661734a5283e170",
+            "checkpoint_sha256": "c371df38814144fbbad49331b8aaa6862c858bdb1930dde56db23435ca4a2ddf",
+            "probabilities_sha256": "8e194526f024cdf3afb0d633113b170ae57c065859c334686189fa3c7325ab5e"
+          }
+        ],
+        "pose_config": {
+          "path": "weights/table_contact/keypoints_coco.pth",
+          "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+          "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+          "batch_size": 4,
+          "person_confidence": 0.9,
+          "joint_score_relative_to_median": 0.5,
+          "minimum_forearm_pixels_at_480": 8.0,
+          "wrist_distance_over_forearm": 0.5
+        },
+        "confirmation_independent": false,
+        "production_ready": false
+      },
+      "identity_sha256": "037fdf1d75a65d39f758e8dbffcf432c3d931ee668e79683803f93f80184b1b9"
+    }
+  ],
+  "decision": "retain A0; no confirmation improvement",
+  "official_evaluation_run": false,
+  "failed_run": {
+    "status": {
+      "status": "failed",
+      "pid": 235524,
+      "started_at": "2026-10-07T18:50:09.818648+08:00",
+      "arm": "primary_CE_only",
+      "exit_code": 1,
+      "finished_at": "2026-10-07T18:50:14.857464+08:00",
+      "error": "KeyError('width')"
+    },
+    "source_snapshot_sha256": "a833ade6e31c50b70e38889fbb8be43f9cb0ea8a34945a0a19f3fef2a774dfd2",
+    "source_diff": "analysis/fusion_v1_source_diff.patch"
+  },
+  "prediction_preservation_check": {
+    "primary_ensemble_v2": {
+      "clips": 9,
+      "all_baseline_events_preserved": true
+    },
+    "mixed_ensemble_v1": {
+      "clips": 9,
+      "all_baseline_events_preserved": true
+    }
+  },
+  "pose_candidate_counts": {
+    "primary_ensemble_v2": {
+      "before": 59,
+      "after": 59
+    },
+    "mixed_ensemble_v1": {
+      "before": 48,
+      "after": 48
+    }
+  }
+}

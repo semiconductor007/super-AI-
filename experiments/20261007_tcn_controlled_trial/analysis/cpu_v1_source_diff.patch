@@ -1,0 +1,15 @@
+--- code/train.py@d451129
++++ runs/cpu_v1_train/training_entry_snapshot.py
+@@ -1 +1 @@
+-"""Fixed TCN comparison with real frozen detector inputs and interval losses.
++"""CPU execution of the same fixed TCN comparison, using the frozen A0 cache.
+@@ -6,0 +7 @@
++from pathlib import Path
+@@ -92,0 +94 @@
++        dump(out/'runtime_identity.json',dict(training_device='cpu',training_entry=__file__,training_entry_sha256=sha(Path(__file__)),protocol_sha256=sha(EXP/'protocol.json'),reuse_frozen_gpu_detector_cache=True,architecture_loss_split_optimizer_seeds_unchanged=True))
+@@ -100 +102 @@
+-        device='cuda:0';torch.set_num_threads(4);torch.backends.cudnn.benchmark=False;torch.backends.cudnn.deterministic=True
++        device='cpu';torch.set_num_threads(4);torch.backends.cudnn.benchmark=False;torch.backends.cudnn.deterministic=True
+@@ -106 +108 @@
+-        provenance=dict(status='weak_proxy_training_complete',label_sha256=p['training_manifest_sha256'],split_sha256=sha(EXP/'protocol.json'),source_inventory_sha256=p['inventory_sha256'],reviewed_holdout_sha256=p['reviewed_holdout_sha256'],cache_index_sha256=sha(cache/'index.json'),source_lock_sha256=p['source_lock_sha256'],independent_human_verified=False,production_ready=False)
++        provenance=dict(status='weak_proxy_training_complete',label_sha256=p['training_manifest_sha256'],split_sha256=sha(EXP/'protocol.json'),source_inventory_sha256=p['inventory_sha256'],reviewed_holdout_sha256=p['reviewed_holdout_sha256'],cache_index_sha256=sha(cache/'index.json'),source_lock_sha256=p['source_lock_sha256'],independent_human_verified=False,production_ready=False,training_device='cpu',training_entry_sha256=sha(Path(__file__)))

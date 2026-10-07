@@ -1,0 +1,194 @@
+{
+  "status": "diagnostic_only",
+  "model_checkpoint_sha256": "9cd51ba9dd584ad358682ba22ba8f7cea05e0712338d18c8ee7ffab66e5dbb49",
+  "scope": "First fixed seed; agent interval proxy, not independent truth; diagnostic does not change decoder or choose seeds",
+  "baseline_confirmation_bounce": {
+    "tp": 24,
+    "fp": 4,
+    "fn": 3,
+    "f1": 0.8727272727272727
+  },
+  "candidate_confirmation_bounce": {
+    "tp": 21,
+    "fp": 16,
+    "fn": 6,
+    "f1": 0.65625
+  },
+  "fp_location_summary": {
+    "total_bounce_fp": 16,
+    "inside_other_class_interval": 10,
+    "coordinate_unknown": 0,
+    "outside_table": 5,
+    "inside_table": 11,
+    "table_unknown": 0
+  },
+  "per_clip": [
+    {
+      "clip_id": "20__20_002",
+      "counts": {
+        "tp": 10,
+        "fp": 5,
+        "fn": 0,
+        "f1": 0.8
+      },
+      "false_positive_bounces": [
+        {
+          "frame": 59,
+          "at_racket_proxy": false,
+          "position": "inside_table",
+          "confidence": 0.766643226146698,
+          "nearest_bounce_interval_distance": 1
+        },
+        {
+          "frame": 178,
+          "at_racket_proxy": false,
+          "position": "inside_table",
+          "confidence": 0.7287483215332031,
+          "nearest_bounce_interval_distance": 0
+        },
+        {
+          "frame": 182,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.8017807006835938,
+          "nearest_bounce_interval_distance": 3
+        },
+        {
+          "frame": 222,
+          "at_racket_proxy": true,
+          "position": "outside_table",
+          "confidence": 0.8369547128677368,
+          "nearest_bounce_interval_distance": 15
+        },
+        {
+          "frame": 240,
+          "at_racket_proxy": false,
+          "position": "inside_table",
+          "confidence": 0.845432698726654,
+          "nearest_bounce_interval_distance": 0
+        }
+      ]
+    },
+    {
+      "clip_id": "21__21_001",
+      "counts": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1,
+        "f1": 0.8
+      },
+      "false_positive_bounces": []
+    },
+    {
+      "clip_id": "22__22_003",
+      "counts": {
+        "tp": 6,
+        "fp": 3,
+        "fn": 1,
+        "f1": 0.75
+      },
+      "false_positive_bounces": [
+        {
+          "frame": 107,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.8669230937957764,
+          "nearest_bounce_interval_distance": 18
+        },
+        {
+          "frame": 162,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.9392480850219727,
+          "nearest_bounce_interval_distance": 1
+        },
+        {
+          "frame": 201,
+          "at_racket_proxy": true,
+          "position": "outside_table",
+          "confidence": 0.8826303482055664,
+          "nearest_bounce_interval_distance": 14
+        }
+      ]
+    },
+    {
+      "clip_id": "23__23_006",
+      "counts": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 2,
+        "f1": 0.5
+      },
+      "false_positive_bounces": [
+        {
+          "frame": 14,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.8389438390731812,
+          "nearest_bounce_interval_distance": 2
+        },
+        {
+          "frame": 49,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.9223425984382629,
+          "nearest_bounce_interval_distance": 5
+        },
+        {
+          "frame": 51,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.9214990139007568,
+          "nearest_bounce_interval_distance": 3
+        },
+        {
+          "frame": 57,
+          "at_racket_proxy": false,
+          "position": "inside_table",
+          "confidence": 0.8978744745254517,
+          "nearest_bounce_interval_distance": 1
+        }
+      ]
+    },
+    {
+      "clip_id": "24__24_004",
+      "counts": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 2,
+        "f1": 0.0
+      },
+      "false_positive_bounces": [
+        {
+          "frame": 17,
+          "at_racket_proxy": false,
+          "position": "outside_table",
+          "confidence": 0.8914335370063782,
+          "nearest_bounce_interval_distance": 4
+        },
+        {
+          "frame": 40,
+          "at_racket_proxy": true,
+          "position": "outside_table",
+          "confidence": 0.7918210625648499,
+          "nearest_bounce_interval_distance": 6
+        },
+        {
+          "frame": 42,
+          "at_racket_proxy": true,
+          "position": "inside_table",
+          "confidence": 0.7959754467010498,
+          "nearest_bounce_interval_distance": 8
+        },
+        {
+          "frame": 55,
+          "at_racket_proxy": false,
+          "position": "outside_table",
+          "confidence": 0.9362850189208984,
+          "nearest_bounce_interval_distance": 21
+        }
+      ]
+    }
+  ],
+  "causal_conclusion": "Error counts verified; raw TCN lacks full A0 filters. Relative contributions of annotation noise and model capacity remain unverified."
+}

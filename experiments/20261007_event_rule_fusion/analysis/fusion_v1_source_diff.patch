@@ -1,0 +1,5 @@
+--- code/fusion_probe.py@fixed
++++ runs/primary_ensemble_v1/fusion_probe_snapshot.py
+@@ -88 +88 @@
+-            _,diagnostic=wrists.filter_with_poses([dict(frame_id=c['frame'],x=c['x'],y=c['y']) for c in cand],poses,(v['width'],v['height']))
++            _,diagnostic=wrists.filter_with_poses([dict(frame_id=c['frame'],x=c['x'],y=c['y']) for c in cand],poses,(row['width'],row['height']))
