@@ -1,0 +1,100 @@
+{
+  "status": "completed",
+  "checked_at": "2026-10-08T12:42:00.880700+08:00",
+  "GPU_runs": 0,
+  "inference_runs": 0,
+  "training_runs": 0,
+  "server_connected": false,
+  "known_label_diagnostics": [
+    {
+      "arm": "official_native",
+      "command": [
+        "C:\\Users\\user\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\code\\coverage_gate.py",
+        "--contract",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\partial_label_contract.json",
+        "--predictions",
+        "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_native_external\\predictions.jsonl",
+        "--mirror",
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003",
+        "--output",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\runs\\local_v1\\official_native_known_recall.json"
+      ],
+      "exit_code": 0,
+      "aggregate": {
+        "known_events": 210,
+        "matched_known_events": 159,
+        "recall": 0.7571428571428571,
+        "whole_video_precision": null,
+        "whole_video_f1": null
+      }
+    },
+    {
+      "arm": "trained_with_ours",
+      "command": [
+        "C:\\Users\\user\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\code\\coverage_gate.py",
+        "--contract",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\partial_label_contract.json",
+        "--predictions",
+        "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\trained_with_ours_external\\predictions.jsonl",
+        "--mirror",
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003",
+        "--output",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\runs\\local_v1\\trained_with_ours_known_recall.json"
+      ],
+      "exit_code": 0,
+      "aggregate": {
+        "known_events": 210,
+        "matched_known_events": 153,
+        "recall": 0.7285714285714285,
+        "whole_video_precision": null,
+        "whole_video_f1": null
+      }
+    },
+    {
+      "arm": "official_with_ours",
+      "command": [
+        "C:\\Users\\user\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\code\\coverage_gate.py",
+        "--contract",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\partial_label_contract.json",
+        "--predictions",
+        "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_external\\predictions.jsonl",
+        "--mirror",
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003",
+        "--output",
+        "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\runs\\local_v1\\official_with_ours_known_recall.json"
+      ],
+      "exit_code": 0,
+      "aggregate": {
+        "known_events": 210,
+        "matched_known_events": 152,
+        "recall": 0.7238095238095238,
+        "whole_video_precision": null,
+        "whole_video_f1": null
+      }
+    }
+  ],
+  "old_full_video_F1_request": {
+    "command": [
+      "C:\\Users\\user\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\code\\coverage_gate.py",
+      "--contract",
+      "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\partial_label_contract.json",
+      "--predictions",
+      "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_external\\predictions.jsonl",
+      "--mirror",
+      "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003",
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261008_evaluation_recovery\\runs\\local_v1\\forbidden_full_video_f1.json",
+      "--mode",
+      "event_f1"
+    ],
+    "exit_code": 1,
+    "rejected": true,
+    "no_score_file_created": true
+  },
+  "ready_for_server": false,
+  "remaining_local_gate": "Complete reviewed evaluation GT and interval boundaries not yet available"
+}
