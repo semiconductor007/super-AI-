@@ -29,7 +29,11 @@ def main():
     gt=[dict(json.loads(s),_line=i+1) for i,s in enumerate((a.root/plan['prepared_input']/'landings.jsonl').read_text().splitlines())]
     findings={};wins=ties=losses=0
     for name in ['control','candidate']:
-        pred=[dict(json.loads(s),_line=i+1) for i,s in enumerate((run/name/'predictions.jsonl').read_text().splitlines())]
+        base=a.root/comparison['control_reference_directory'] if name=='control' and 'control_reference_directory' in comparison else run/name
+        assert base.resolve().is_relative_to(EXP.resolve())
+        if name=='control' and 'control_reference_directory' in comparison:
+            for rel,want in read(run/'control_reference.json')['evidence_hashes'].items():assert sha(a.root/rel)==want
+        pred=[dict(json.loads(s),_line=i+1) for i,s in enumerate((base/'predictions.jsonl').read_text().splitlines())]
         rows=[]
         for expected in comparison['results'][name]['by_video']:
             vid=expected['video_id'];got=score_video([p for p in pred if p['video_id']==vid],[g for g in gt if g['video_id']==vid],scorer)
