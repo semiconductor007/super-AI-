@@ -1,0 +1,30 @@
+{
+  "all152_raw_sha256_match": true,
+  "three_arm_external_and_public_counts_and_gate_exact_match": true,
+  "derived_metrics_match_with_float_tolerance": true,
+  "tolerated_float_roundoff_differences": [
+    {
+      "path": "official_native.external.aggregate.unmasked_sensitivity.macro_f1",
+      "server": 0.47317612799629455,
+      "local": 0.4731761279962945,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "trained_with_ours.external.aggregate.unmasked_sensitivity.macro_f1",
+      "server": 0.4387384327600068,
+      "local": 0.43873843276000674,
+      "absolute_difference": 5.551115123125783e-17
+    },
+    {
+      "path": "official_with_ours_minus_trained_with_ours.unmasked_sensitivity.macro_f1",
+      "server": 0.02051532674453821,
+      "local": 0.020515326744538265,
+      "absolute_difference": 5.551115123125783e-17
+    }
+  ],
+  "limitation": "Integer counts, match identities and decision must match exactly. Derived float metrics allow1e-12 absolute tolerance; diagnostic position distances allow1e-10px. All tolerated differences are listed.",
+  "no_raw_result_overwritten": true,
+  "raw_comparison_sha256": "5f33ae2df5c96a87d5d06a9c7b85a4050b8eaa92407ce61c410be4c0d7dd01c0",
+  "protocol_v2_sha256": "f5a36c08d8518bcaaa67bccea8e7cf4a98f2c99dd9dfb3745c30957fc1889901",
+  "verifier_sha256": "78361b50ff603fede237bb04ff109a4e387350a202ff6deee041967bb15a697f"
+}

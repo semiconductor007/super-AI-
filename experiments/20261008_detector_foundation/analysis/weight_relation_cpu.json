@@ -1,0 +1,1877 @@
+{
+  "onnx_sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+  "float_initializers": 154,
+  "nodes": 624,
+  "results": {
+    "pretrained": {
+      "checkpoint_sha256": "3545206c7155194ea654899d33579c88c9fd8e82c632cbdbae3b0c0ec3f2985f",
+      "compared_tensors": 154,
+      "agreeing_tensors": 154,
+      "unmapped_nodes": [],
+      "unaccounted_float_initializers": [],
+      "details": [
+        {
+          "tensor": "onnx::Conv_1242",
+          "node": "/model/conv1/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1243",
+          "node": "/model/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1245",
+          "node": "/model/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1246",
+          "node": "/model/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1248",
+          "node": "/model/layer1/layer1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1249",
+          "node": "/model/layer1/layer1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1251",
+          "node": "/model/layer1/layer1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1252",
+          "node": "/model/layer1/layer1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1254",
+          "node": "/model/layer1/layer1.0/conv3/Conv",
+          "max_absolute_difference": 1.1920928955078125e-07,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1255",
+          "node": "/model/layer1/layer1.0/conv3/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1257",
+          "node": "/model/layer1/layer1.0/downsample/downsample.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1258",
+          "node": "/model/layer1/layer1.0/downsample/downsample.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1260",
+          "node": "/model/transition1.0/transition1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1261",
+          "node": "/model/transition1.0/transition1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1263",
+          "node": "/model/transition1.1/transition1.1.0/transition1.1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1264",
+          "node": "/model/transition1.1/transition1.1.0/transition1.1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1266",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1267",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1269",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1270",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1415",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1416",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1272",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1273",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1275",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1276",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1419",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1420",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1278",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1279",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1281",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1282",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1423",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1424",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1284",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1285",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1287",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1288",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1427",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1428",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1290",
+          "node": "/model/stage2/stage2.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1291",
+          "node": "/model/stage2/stage2.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1293",
+          "node": "/model/stage2/stage2.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1294",
+          "node": "/model/stage2/stage2.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1296",
+          "node": "/model/transition2.2/transition2.2.0/transition2.2.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1297",
+          "node": "/model/transition2.2/transition2.2.0/transition2.2.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1299",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1300",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1302",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 1.4901161193847656e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1303",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1432",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1433",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1305",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1306",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1308",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1309",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1436",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1437",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1311",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1312",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1314",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1315",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1440",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1441",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1317",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1318",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1320",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1321",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1444",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1445",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1323",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1324",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 1.1920928955078125e-07,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1326",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1327",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1448",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1449",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1329",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1330",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1332",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1333",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1452",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1453",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1335",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1336",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1338",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1339",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1341",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 1.4901161193847656e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1342",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1344",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.2/fuse_layers.1.2.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1345",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.2/fuse_layers.1.2.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1347",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.0/fuse_layers.2.0.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1348",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.0/fuse_layers.2.0.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1350",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.1/fuse_layers.2.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1351",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.1/fuse_layers.2.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1353",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.1/fuse_layers.2.1.0/fuse_layers.2.1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1354",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.1/fuse_layers.2.1.0/fuse_layers.2.1.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1356",
+          "node": "/model/transition3.3/transition3.3.0/transition3.3.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1357",
+          "node": "/model/transition3.3/transition3.3.0/transition3.3.0.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1359",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1360",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1362",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1363",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1459",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1460",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1365",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1366",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1368",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1369",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1463",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1464",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1371",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 1.4901161193847656e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1372",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 5.960464477539063e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1374",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1375",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1467",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1468",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1377",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1378",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1380",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1381",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1471",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1472",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1383",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1384",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1386",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 2.9802322387695312e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1387",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1475",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1476",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1389",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1390",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1392",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 5.960464477539063e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1393",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 5.960464477539063e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1479",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1480",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1395",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv1/Conv",
+          "max_absolute_difference": 1.4901161193847656e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1396",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv1/Conv",
+          "max_absolute_difference": 5.960464477539063e-08,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1398",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1399",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1483",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1484",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1401",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1402",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv1/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1404",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1405",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv2/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1487",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1488",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1407",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1408",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1410",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1411",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1413",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.3/fuse_layers.0.3.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1414",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.3/fuse_layers.0.3.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "model.final_layers.0.weight",
+          "node": "/model/final_layers.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "model.final_layers.0.bias",
+          "node": "/model/final_layers.0/Conv",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        }
+      ],
+      "all_accounted_learned_float_initializers_agree": true
+    },
+    "trained": {
+      "checkpoint_sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+      "compared_tensors": 154,
+      "agreeing_tensors": 2,
+      "unmapped_nodes": [],
+      "unaccounted_float_initializers": [],
+      "details": [
+        {
+          "tensor": "onnx::Conv_1242",
+          "node": "/model/conv1/Conv",
+          "max_absolute_difference": 0.019870758056640625,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1243",
+          "node": "/model/conv1/Conv",
+          "max_absolute_difference": 0.005916118621826172,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1245",
+          "node": "/model/conv2/Conv",
+          "max_absolute_difference": 0.004819318652153015,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1246",
+          "node": "/model/conv2/Conv",
+          "max_absolute_difference": 0.010822534561157227,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1248",
+          "node": "/model/layer1/layer1.0/conv1/Conv",
+          "max_absolute_difference": 0.034218400716781616,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1249",
+          "node": "/model/layer1/layer1.0/conv1/Conv",
+          "max_absolute_difference": 0.012752920389175415,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1251",
+          "node": "/model/layer1/layer1.0/conv2/Conv",
+          "max_absolute_difference": 0.008632980287075043,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1252",
+          "node": "/model/layer1/layer1.0/conv2/Conv",
+          "max_absolute_difference": 0.010083198547363281,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1254",
+          "node": "/model/layer1/layer1.0/conv3/Conv",
+          "max_absolute_difference": 0.034560441970825195,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1255",
+          "node": "/model/layer1/layer1.0/conv3/Conv",
+          "max_absolute_difference": 0.013778328895568848,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1257",
+          "node": "/model/layer1/layer1.0/downsample/downsample.0/Conv",
+          "max_absolute_difference": 0.024806037545204163,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1258",
+          "node": "/model/layer1/layer1.0/downsample/downsample.0/Conv",
+          "max_absolute_difference": 0.010244280099868774,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1260",
+          "node": "/model/transition1.0/transition1.0.0/Conv",
+          "max_absolute_difference": 0.0038749603554606438,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1261",
+          "node": "/model/transition1.0/transition1.0.0/Conv",
+          "max_absolute_difference": 0.016539931297302246,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1263",
+          "node": "/model/transition1.1/transition1.1.0/transition1.1.0.0/Conv",
+          "max_absolute_difference": 0.002574669662863016,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1264",
+          "node": "/model/transition1.1/transition1.1.0/transition1.1.0.0/Conv",
+          "max_absolute_difference": 0.006274044513702393,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1266",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.024632669985294342,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1267",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.0032663494348526,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1269",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0139026939868927,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1270",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.006935238838195801,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1415",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.005776405334472656,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1416",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.007719218730926514,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1272",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.017007790505886078,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1273",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.011097431182861328,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1275",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.01433468610048294,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1276",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.006979942321777344,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1419",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.012220218777656555,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1420",
+          "node": "/model/stage2/stage2.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.011417567729949951,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1278",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.011622503399848938,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1279",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.008939146995544434,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1281",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.021596219390630722,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1282",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.014744102954864502,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1423",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.010096520185470581,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1424",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0113038569688797,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1284",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.01973811537027359,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1285",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.013281822204589844,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1287",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.01902191713452339,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1288",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.009106934070587158,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1427",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.006120234727859497,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1428",
+          "node": "/model/stage2/stage2.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.015191793441772461,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1290",
+          "node": "/model/stage2/stage2.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.026730574667453766,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1291",
+          "node": "/model/stage2/stage2.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.009443551301956177,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1293",
+          "node": "/model/stage2/stage2.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.005132324993610382,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1294",
+          "node": "/model/stage2/stage2.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.008151531219482422,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1296",
+          "node": "/model/transition2.2/transition2.2.0/transition2.2.0.0/Conv",
+          "max_absolute_difference": 0.004072807263582945,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1297",
+          "node": "/model/transition2.2/transition2.2.0/transition2.2.0.0/Conv",
+          "max_absolute_difference": 0.01476895809173584,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1299",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.018183976411819458,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1300",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.014019966125488281,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1302",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.018734902143478394,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1303",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.0127754807472229,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1432",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.005709826946258545,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1433",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.009658515453338623,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1305",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.044327512383461,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1306",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.024527788162231445,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1308",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.025155559182167053,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1309",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.025744497776031494,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1436",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.01176433265209198,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1437",
+          "node": "/model/stage3/stage3.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.01506805419921875,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1311",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0241311676800251,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1312",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.015438556671142578,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1314",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.026493756100535393,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1315",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.015404224395751953,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1440",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.013500884175300598,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1441",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.014243066310882568,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1317",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.018293488770723343,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1318",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.02669525146484375,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1320",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.03697999566793442,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1321",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.0258866548538208,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1444",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.009420111775398254,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1445",
+          "node": "/model/stage3/stage3.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0074544623494148254,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1323",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.010931897908449173,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1324",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.008753180503845215,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1326",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.016618724912405014,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1327",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.009733378887176514,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1448",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.010162875056266785,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1449",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.009699460119009018,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1329",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.015209339559078217,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1330",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.013737201690673828,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1332",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.022180922329425812,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1333",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.018332242965698242,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1452",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.010517492890357971,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1453",
+          "node": "/model/stage3/stage3.0/branches.2/branches.2.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.010257050395011902,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1335",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.04897575080394745,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1336",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.046758294105529785,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1338",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.04188806191086769,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1339",
+          "node": "/model/stage3/stage3.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.022264182567596436,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1341",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.02092040330171585,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1342",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.0/fuse_layers.1.0.0/fuse_layers.1.0.0.0/Conv",
+          "max_absolute_difference": 0.06777095794677734,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1344",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.2/fuse_layers.1.2.0/Conv",
+          "max_absolute_difference": 0.05493864417076111,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1345",
+          "node": "/model/stage3/stage3.0/fuse_layers.1.2/fuse_layers.1.2.0/Conv",
+          "max_absolute_difference": 0.062412142753601074,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1347",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.0/fuse_layers.2.0.0.0/Conv",
+          "max_absolute_difference": 0.006032194942235947,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1348",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.0/fuse_layers.2.0.0.0/Conv",
+          "max_absolute_difference": 0.007039308547973633,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1350",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.1/fuse_layers.2.0.1.0/Conv",
+          "max_absolute_difference": 0.005850106477737427,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1351",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.0/fuse_layers.2.0.1/fuse_layers.2.0.1.0/Conv",
+          "max_absolute_difference": 0.009507238864898682,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1353",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.1/fuse_layers.2.1.0/fuse_layers.2.1.0.0/Conv",
+          "max_absolute_difference": 0.0038781617768108845,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1354",
+          "node": "/model/stage3/stage3.0/fuse_layers.2.1/fuse_layers.2.1.0/fuse_layers.2.1.0.0/Conv",
+          "max_absolute_difference": 0.013532698154449463,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1356",
+          "node": "/model/transition3.3/transition3.3.0/transition3.3.0.0/Conv",
+          "max_absolute_difference": 0.005244337487965822,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1357",
+          "node": "/model/transition3.3/transition3.3.0/transition3.3.0.0/Conv",
+          "max_absolute_difference": 0.010312885046005249,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1359",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.02058793604373932,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1360",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv1/Conv",
+          "max_absolute_difference": 0.04105114936828613,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1362",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.05393499135971069,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1363",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/conv2/Conv",
+          "max_absolute_difference": 0.05144548416137695,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1459",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.018671348690986633,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1460",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.05066433548927307,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1365",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.030797362327575684,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1366",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv1/Conv",
+          "max_absolute_difference": 0.07618093490600586,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1368",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.05697876214981079,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1369",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/conv2/Conv",
+          "max_absolute_difference": 0.03139132261276245,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1463",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::MatMul_1464",
+          "node": "/model/stage4/stage4.0/branches.0/branches.0.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.0,
+          "agreement_at_1e6": true
+        },
+        {
+          "tensor": "onnx::Conv_1371",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.01653989963233471,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1372",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv1/Conv",
+          "max_absolute_difference": 0.0409090518951416,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1374",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.04767967388033867,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1375",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/conv2/Conv",
+          "max_absolute_difference": 0.01694655418395996,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1467",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.007050573825836182,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1468",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.017401695251464844,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1377",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.01255318894982338,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1378",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv1/Conv",
+          "max_absolute_difference": 0.05440568923950195,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1380",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.051970720291137695,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1381",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/conv2/Conv",
+          "max_absolute_difference": 0.04929852485656738,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1471",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.007234305143356323,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1472",
+          "node": "/model/stage4/stage4.0/branches.1/branches.1.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.030747443437576294,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1383",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.008421629667282104,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1384",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv1/Conv",
+          "max_absolute_difference": 0.010838508605957031,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1386",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.022597122937440872,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1387",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/conv2/Conv",
+          "max_absolute_difference": 0.0174485445022583,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1475",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.009366869926452637,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1476",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.018690988421440125,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1389",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.009945806115865707,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1390",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv1/Conv",
+          "max_absolute_difference": 0.024457335472106934,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1392",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.04426339268684387,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1393",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/conv2/Conv",
+          "max_absolute_difference": 0.01600956916809082,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1479",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.007962554693222046,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1480",
+          "node": "/model/stage4/stage4.0/branches.2/branches.2.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.01755787432193756,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1395",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv1/Conv",
+          "max_absolute_difference": 0.005438655614852905,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1396",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv1/Conv",
+          "max_absolute_difference": 0.011950969696044922,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1398",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv2/Conv",
+          "max_absolute_difference": 0.0071817245334386826,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1399",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/conv2/Conv",
+          "max_absolute_difference": 0.012400388717651367,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1483",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.008929848670959473,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1484",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.0/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.01363605260848999,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1401",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv1/Conv",
+          "max_absolute_difference": 0.007506031543016434,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1402",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv1/Conv",
+          "max_absolute_difference": 0.02903270721435547,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1404",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv2/Conv",
+          "max_absolute_difference": 0.014717638492584229,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1405",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/conv2/Conv",
+          "max_absolute_difference": 0.024289727210998535,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1487",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/se/fc/fc.0/MatMul",
+          "max_absolute_difference": 0.011607350781559944,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::MatMul_1488",
+          "node": "/model/stage4/stage4.0/branches.3/branches.3.1/se/fc/fc.2/MatMul",
+          "max_absolute_difference": 0.02193230390548706,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1407",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.013793759047985077,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1408",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.1/fuse_layers.0.1.0/Conv",
+          "max_absolute_difference": 0.023215293884277344,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1410",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.013605445623397827,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1411",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.2/fuse_layers.0.2.0/Conv",
+          "max_absolute_difference": 0.013173669576644897,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1413",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.3/fuse_layers.0.3.0/Conv",
+          "max_absolute_difference": 0.039421528577804565,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "onnx::Conv_1414",
+          "node": "/model/stage4/stage4.0/fuse_layers.0.3/fuse_layers.0.3.0/Conv",
+          "max_absolute_difference": 0.025874614715576172,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "model.final_layers.0.weight",
+          "node": "/model/final_layers.0/Conv",
+          "max_absolute_difference": 0.024200439453125,
+          "agreement_at_1e6": false
+        },
+        {
+          "tensor": "model.final_layers.0.bias",
+          "node": "/model/final_layers.0/Conv",
+          "max_absolute_difference": 0.0012224167585372925,
+          "agreement_at_1e6": false
+        }
+      ],
+      "all_accounted_learned_float_initializers_agree": false
+    }
+  },
+  "inspection_device": "CPU only",
+  "limitation": "Agreement of exported learned tensors is not proof of identical preprocessing, decoder, FP16 runtime, or final predictions."
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "stage": "gpu_inventory",
+    "argv": [
+      "nvidia-smi",
+      "-L"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "gpu_identity",
+    "argv": [
+      "nvidia-smi",
+      "--query-gpu=uuid,name,memory.total",
+      "--format=csv,noheader"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "pingpang_integrity",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/integrity.py",
+      "--verify"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "pingpang_environment",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/scripts/check_env.py"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "basketball_integrity",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "basketball/integrity.py",
+      "--verify"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "basketball_environment",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "basketball/scripts/check_env.py"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "official_native_external",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/datasets/openttgames/remaining6_prepared25_batch_v1",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/official_native_external",
+      "--solution",
+      "participant.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "trained_with_ours_external",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/datasets/openttgames/remaining6_prepared25_batch_v1",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/trained_with_ours_external",
+      "--solution",
+      "participant.contact_lazy_v3.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "official_with_ours_external",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/datasets/openttgames/remaining6_prepared25_batch_v1",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_external",
+      "--solution",
+      "participant.official_contact_v1.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "official_native_public",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/participant/pingpang/public_data",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/official_native_public",
+      "--solution",
+      "participant.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "trained_with_ours_public",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/participant/pingpang/public_data",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/trained_with_ours_public",
+      "--solution",
+      "participant.contact_lazy_v3.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  },
+  {
+    "stage": "official_with_ours_public",
+    "argv": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "pingpang/run.py",
+      "--input",
+      "/mnt/storage/participant/pingpang/public_data",
+      "--output",
+      "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public",
+      "--solution",
+      "participant.official_contact_v1.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "7200"
+    ],
+    "cwd": "/mnt/storage/participant",
+    "exit_code": 0
+  }
+]

@@ -65,3 +65,11 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 数据使用审计与OpenTTGames外部试测入口见 experiments/20261007_data_usage_audit/实验记录.md。作者页面 https://lab.osai.ai/ ，原test_2视频和标注URL、CC BY-NC-SA 4.0许可、SHA及完整复现命令见记录。原媒体和prepared25_v1不随Git克隆，需要按记录下载并转换，或从已核验的本地传输包同步。转换复用Python/PyAV，官方环境和代码不变。本轮没有用外部数据训练，也未纳入提交资产；单段外部对照不等于官方隐藏成绩或完全排除预训练覆盖。
 
 剩余6段作者测试视频的完整对照见 experiments/20261007_external_batch/实验记录.md。protocol.json 固定数据来源、源码、原有权重、25帧转换和评价规则；212次触台中2次缺少坐标，分别报告空间可评分的210次和全部212次时间匹配。原视频、转换媒体与运行输出不入Git；复现由该实验的 materialize.py 从作者源下载并校验，再用 prepare.py 转换。launch.py 在官方检查通过后运行原方案与候选各一次完整推理；默认入口保持原官方方案。该批次不训练，也不等同官方隐藏评分。
+
+## 官方检测器基础对照（2026-10-08）
+
+完成结果与完整复现命令见 experiments/20261008_detector_foundation/实验记录.md。新显式入口 participant.official_contact_v1.solution:Solution 将原官方球检测器接入同一contact_lazy_v3后处理；运行模块仅依赖内层participant，默认官方入口未切换。只实现乒乓球，不用于联合run_all.sh的两题共同SOLUTION。
+
+沿用官方ball.onnx和既有球台/姿态权重；OFFICIAL_FOUNDATION_CACHE可指定本次新输出下的TensorRT缓存，未指定时在context.output_dir/trt_cache构建。仍需原官方GPU环境、外部视频与原权重，Git不会下载这些资产。protocol_v2.json固定源码、模型与输入哈希；pipeline.py先运行两题官方检查，然后三组各跑外部和公开一次，保存独立输出，launch.py持久化PID/日志/退出码。复现前确认资源未被占用并取得服务器开机窗口，不重复覆盖full_v2。
+
+本轮外部6段已经评估过，公开15段参与多轮开发，均不称盲测或官方隐藏成绩。混合组外部F1提高2.17个百分点，公开精度略降；保留候选，尚未采用。原官方导出参数与原始BlurBall预训练在数值容差内一致；对比仍涉及整个检测器包，不能只归因于权重。

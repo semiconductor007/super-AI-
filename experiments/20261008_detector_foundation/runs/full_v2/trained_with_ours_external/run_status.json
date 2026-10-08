@@ -1,0 +1,175 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-08T02:44:59",
+ "videos": [
+  {
+   "video_id": "opentt_test1_25fps",
+   "status": "ok",
+   "frames": 3500,
+   "predictions": 50,
+   "sec": 66.11,
+   "fps": 52.9,
+   "decode_sec": 31.62,
+   "solution_sec": 34.38,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "opentt_test3_25fps",
+   "status": "ok",
+   "frames": 1625,
+   "predictions": 70,
+   "sec": 30.92,
+   "fps": 52.6,
+   "decode_sec": 14.93,
+   "solution_sec": 15.89,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "opentt_test4_25fps",
+   "status": "ok",
+   "frames": 7500,
+   "predictions": 181,
+   "sec": 135.08,
+   "fps": 55.5,
+   "decode_sec": 67.11,
+   "solution_sec": 67.84,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "opentt_test5_25fps",
+   "status": "ok",
+   "frames": 2400,
+   "predictions": 55,
+   "sec": 42.01,
+   "fps": 57.1,
+   "decode_sec": 21.93,
+   "solution_sec": 19.96,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "opentt_test6_25fps",
+   "status": "ok",
+   "frames": 2250,
+   "predictions": 67,
+   "sec": 39.96,
+   "fps": 56.3,
+   "decode_sec": 20.42,
+   "solution_sec": 19.43,
+   "write_sec": 0.0
+  },
+  {
+   "video_id": "opentt_test7_25fps",
+   "status": "ok",
+   "frames": 3250,
+   "predictions": 85,
+   "sec": 57.52,
+   "fps": 56.5,
+   "decode_sec": 29.35,
+   "solution_sec": 28.08,
+   "write_sec": 0.0
+  }
+ ],
+ "totals": {
+  "videos": 6,
+  "ok": 6,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 20525,
+  "predictions": 508
+ },
+ "finished_at": "2026-10-08T02:51:15",
+ "solution_info": {
+  "backend": "blurball_trained_fp16_table_roi",
+  "event_mode": "independent_wrists",
+  "config": {
+   "event_mode": "independent_wrists",
+   "ball": {
+    "path": "weights/table_contact/ball_epoch8.pth",
+    "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+    "selected_epoch": 8,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "table": {
+    "path": "weights/table_contact/table_epoch4.pth",
+    "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "selected_epoch": 4,
+    "public_gt_used_for_training": false,
+    "public_gt_used_for_selection": false
+   },
+   "ball_threshold": 0.7,
+   "batch_size": 4,
+   "step": 1,
+   "amp": true,
+   "table_sample_frames": [
+    0,
+    12,
+    24
+   ],
+   "table_confidence": 0.5,
+   "table_agreement_iou": 0.5,
+   "table_padding_at_1080": 20,
+   "independent_side_points": 3,
+   "independent_min_original_points": 2,
+   "independent_thresholds": "unchanged BounceConfig impulse=2.5, turn=8 degrees",
+   "event_development_public_gt_used": true,
+   "public_parameter_sweep": false,
+   "pose": {
+    "path": "weights/table_contact/keypoints_coco.pth",
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "batch_size": 4,
+    "person_confidence": 0.9,
+    "joint_score_relative_to_median": 0.5,
+    "minimum_forearm_pixels_at_480": 8.0,
+    "wrist_distance_over_forearm": 0.5
+   }
+  },
+  "ball_checkpoint": {
+   "epoch": 8,
+   "train_loss": 1.0001904876598767e-05,
+   "validation_loss": 1.3416040727502666e-05,
+   "validation_hit_rate_10": 0.8909193140286759,
+   "validation_hit_rate_50": 0.8971043013775654
+  },
+  "runtime_code_root": "/mnt/storage/participant/pingpang/participant",
+  "runtime_external_experiment_paths": false,
+  "event_development_public_gt_used": true,
+  "pose_scheduling": "lazy_score_order_nms",
+  "lazy_config": {
+   "frozen_v2_config_sha256": "e19943d47bbd02852a7a2d2f724107e131d74317615c84f6745c2cbd789502df",
+   "batch_size": 4,
+   "event_mode": "independent_wrists",
+   "change": "Skip wrist-model queries for candidates suppressed by earlier accepted events; preserve scores, thresholds and output coordinates",
+   "training": false,
+   "sg_enabled": false,
+   "quadratic_ranking_enabled": false
+  },
+  "postprocessing_scores_unchanged": true,
+  "pose_batch_numeric_equivalence": "Must verify full run; cached pose decisions are exactly equivalent."
+ },
+ "timing": {
+  "prepare_sec": 2.7,
+  "engine_build_sec": 0.0,
+  "infer_sec": 371.7,
+  "total_sec": 374.4
+ },
+ "performance": {
+  "total_frames": 20525,
+  "infer_sec": 371.7,
+  "infer_fps": 55.2,
+  "avg_video_fps": 55.2,
+  "p50_video_fps": 56.3,
+  "p90_video_fps": 57.1
+ },
+ "validation": {
+  "n_lines": 508,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "near_dup_examples": [],
+  "videos_with_predictions": 6
+ },
+ "output_size_gb": 0.013
+}
