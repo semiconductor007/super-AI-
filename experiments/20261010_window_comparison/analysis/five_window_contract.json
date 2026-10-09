@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "metric": "covered_window_f1",
+  "scope": "Five completed fixed20sec windows,100sec total, development only; incomplete test3 entirely excluded.",
+  "manifest": {
+    "path": "experiments/20261010_window_comparison/analysis/five_window_manifest.json",
+    "sha256": "6db89db657fab0da49652ac6c466a62ff7daf0e9fcf8b2770764ee480aa49d78"
+  },
+  "ground_truth": {
+    "path": "experiments/20261010_window_comparison/analysis/five_window_GT.jsonl",
+    "sha256": "61654b9f1449d5eedc44823bed2ddadb4d3e30226eae63ae8df5b608c9169287"
+  },
+  "review_plan": {
+    "path": "experiments/20261010_window_comparison/analysis/five_window_plan.json",
+    "sha256": "20d5403a80105e18ccd649e3358a1f53e7ace921c74396ed7223b19f28e595db"
+  },
+  "parent_plan": {
+    "path": "experiments/20261008_evaluation_recovery/review_plan.json",
+    "sha256": "59097fd93c173709f2992f5f23b2fe3380f29936d15f6ab9e63a1bdbb396df5f"
+  },
+  "source_manifest": {
+    "path": "datasets/openttgames/remaining6_prepared25_batch_v1/manifest.json",
+    "sha256": "63b0d20a5f0732c74154ff2a764aa2bfe18cbba0a4c7978a056c4980855546b8"
+  },
+  "evidence": {
+    "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+    "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+  },
+  "excluded_windows": [
+    {
+      "video_id": "opentt_test3_25fps",
+      "unresolved_events": 1,
+      "reason": "Unresolved edge classification; user explicitly deferred human review2026-10-09. Entire original20sec window excluded before prediction access."
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "opentt_test1_25fps",
+      "frame_range": [
+        1500,
+        2000
+      ],
+      "reviewed_frame_range": [
+        1499,
+        2001
+      ],
+      "annotation_completeness": "complete",
+      "unresolved_events": 0,
+      "target_definition": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+      "reviews": [
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 1,
+          "method": "Every contiguous25FPS frame including idle time, followed by native120FPS event magnification.",
+          "frame_range": [
+            1499,
+            2001
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        },
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 2,
+          "method": "Re-read all21 full readable sheets in chronological order; native follow-up included terminal misses and casual feed",
+          "frame_range": [
+            1499,
+            2001
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "opentt_test4_25fps",
+      "frame_range": [
+        3500,
+        4000
+      ],
+      "reviewed_frame_range": [
+        3499,
+        4001
+      ],
+      "annotation_completeness": "complete",
+      "unresolved_events": 0,
+      "target_definition": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+      "reviews": [
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 1,
+          "method": "Every contiguous25FPS frame including idle time, followed by native120FPS event magnification.",
+          "frame_range": [
+            3499,
+            4001
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        },
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 2,
+          "method": "All21 readable full25FPS sheets viewed in reverse sheet order after native refinement; waiting, feed, formal rally and retrieval included",
+          "frame_range": [
+            3499,
+            4001
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "opentt_test5_25fps",
+      "frame_range": [
+        950,
+        1450
+      ],
+      "reviewed_frame_range": [
+        949,
+        1451
+      ],
+      "annotation_completeness": "complete",
+      "unresolved_events": 0,
+      "target_definition": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+      "reviews": [
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 1,
+          "method": "Every contiguous25FPS frame including idle time, followed by native120FPS event magnification.",
+          "frame_range": [
+            949,
+            1451
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        },
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 2,
+          "method": "All21 readable sheets viewed in reverse order after native refinement; second pass found an additional ignored repeat bounce",
+          "frame_range": [
+            949,
+            1451
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "opentt_test6_25fps",
+      "frame_range": [
+        875,
+        1375
+      ],
+      "reviewed_frame_range": [
+        874,
+        1376
+      ],
+      "annotation_completeness": "complete",
+      "unresolved_events": 0,
+      "target_definition": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+      "reviews": [
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 1,
+          "method": "Every contiguous25FPS frame including idle time, followed by native120FPS event magnification.",
+          "frame_range": [
+            874,
+            1376
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        },
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 2,
+          "method": "Re-read all21 readable sheets in reverse sheet order after native magnification; reviewed idle intervals, full rallies and casual feeds",
+          "frame_range": [
+            874,
+            1376
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "opentt_test7_25fps",
+      "frame_range": [
+        1375,
+        1875
+      ],
+      "reviewed_frame_range": [
+        1374,
+        1876
+      ],
+      "annotation_completeness": "complete",
+      "unresolved_events": 0,
+      "target_definition": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+      "reviews": [
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 1,
+          "method": "Every contiguous25FPS frame including idle time, followed by native120FPS event magnification.",
+          "frame_range": [
+            1374,
+            1876
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        },
+        {
+          "status": "completed",
+          "model_outputs_hidden": true,
+          "reviewer": "Same Codex task",
+          "pass_number": 2,
+          "method": "Re-read all21 readable sheets in chronological order after native magnification; complete continuous context including idle65.5-75.04 sec.",
+          "frame_range": [
+            1374,
+            1876
+          ],
+          "evidence": {
+            "path": "experiments/20261010_window_comparison/analysis/frozen_review_evidence.json",
+            "sha256": "830cbcbcac24303f20c2f18c619bde4164d82dd4bdaf4a4a193bee8c9542e545"
+          }
+        }
+      ]
+    }
+  ],
+  "full_six_window_result": null,
+  "official_score": false,
+  "unseen_test": false
+}

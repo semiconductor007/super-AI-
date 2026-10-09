@@ -1,0 +1,1265 @@
+{
+  "date": "2026-10-10",
+  "reviewer": "Same Codex task; two passes are NOT independent human adjudication",
+  "ledger": {
+    "status": "six_windows_double_reviewed_five_complete_one_unresolved_not_full_frozen_GT",
+    "candidate_model_outputs_read": false,
+    "publisher_event_labels_read": false,
+    "video_reviews": {
+      "opentt_test3_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          549,
+          1051
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "Re-read all21 readable sheets in reverse sheet order after native magnification; checked idle intervals and entire rallies, not only event proposals",
+        "annotation_completeness": "partial",
+        "unresolved_events": 1,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 3291,
+            "native_bracket": [
+              3291,
+              3292
+            ],
+            "x": 1275.1,
+            "y": 550.2,
+            "valid": true,
+            "evidence": "t3_p01_serve_01.jpg",
+            "reason": "Own-side serve bounce; descending3290/3291, ascending3292/3293"
+          },
+          {
+            "native_frame": 3328,
+            "native_bracket": [
+              3328,
+              3329
+            ],
+            "x": 598.9,
+            "y": 571.1,
+            "valid": true,
+            "evidence": "t3_p02_left_00.jpg",
+            "reason": "Descending3325-3328 then ascending3329-3331"
+          },
+          {
+            "native_frame": 3381,
+            "native_bracket": [
+              3381,
+              3382
+            ],
+            "x": 1227.1,
+            "y": 567.7,
+            "valid": true,
+            "evidence": "t3_p03_right_00.jpg",
+            "reason": "Right return bounce; clear trajectory reversal3381/3382"
+          },
+          {
+            "native_frame": 3445,
+            "native_bracket": [
+              3445,
+              3446
+            ],
+            "x": 692.4,
+            "y": 583.3,
+            "valid": true,
+            "evidence": "t3_p04_left_00.jpg",
+            "reason": "Left return, ball and shadow approach, then upward3446 onward"
+          },
+          {
+            "native_frame": 4684,
+            "native_bracket": [
+              4684,
+              4685
+            ],
+            "x": 1281.6,
+            "y": 543.3,
+            "valid": true,
+            "evidence": "t3_p06_serve_00.jpg",
+            "reason": "Second own-side serve bounce"
+          },
+          {
+            "native_frame": 4734,
+            "native_bracket": [
+              4734,
+              4735
+            ],
+            "x": 684.5,
+            "y": 579.7,
+            "valid": true,
+            "evidence": "t3_p07_left_00.jpg",
+            "reason": "Second serve landing on left side, clear down/up reversal"
+          },
+          {
+            "native_frame": 4794,
+            "native_bracket": [
+              4794,
+              4795
+            ],
+            "x": 1234,
+            "y": 531,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t3_p22_merged_background_00.jpg",
+            "reason": "Magnified ball descends onto right tabletop back stripe, then rises; background logo corrupts unsegregated pixel centroid"
+          },
+          {
+            "native_frame": 4891,
+            "native_bracket": [
+              4891,
+              4892
+            ],
+            "x": 1212.3,
+            "y": 533.8,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t3_p18_right_mid_00.jpg",
+            "reason": "Descends4888-4891 and rises4892 onward; stripe merges with centroid"
+          },
+          {
+            "native_frame": 4971,
+            "native_bracket": [
+              4971,
+              4972
+            ],
+            "x": 623.5,
+            "y": 537.3,
+            "valid": true,
+            "evidence": "t3_p24_left_final_00.jpg",
+            "reason": "Left far-side tabletop bounce, low at4971 then rises"
+          },
+          {
+            "native_frame": 5021,
+            "native_bracket": [
+              5021,
+              5022
+            ],
+            "x": 1318.4,
+            "y": 548.6,
+            "valid": true,
+            "evidence": "t3_p21_right_last_00.jpg",
+            "reason": "Right tabletop bounce before42s boundary, rises5022 onward; no additional contact seen within context"
+          }
+        ],
+        "unresolved": [
+          {
+            "native_bracket": [
+              4848,
+              4850
+            ],
+            "time_sec": [
+              40.4,
+              40.4167
+            ],
+            "approx_x": 530,
+            "approx_y": 536,
+            "evidence": "t3_p23_left_diagonal_00.jpg",
+            "occurrence": "physical table contact visible",
+            "missing_decision": "valid tabletop vs ignored table-edge reflection; visible ball merges with diagonal edge, do not assign valid flag just to unblock F1"
+          }
+        ],
+        "rejected_contact_proposals": [
+          {
+            "native_frame_range": [
+              3476,
+              3495
+            ],
+            "evidence": "t3_p15_wide_terminal_00.jpg",
+            "reason": "Ball continues descending across near table edge and below table without an upward reflection; the apparent right-table landing in coarse thumbnails is not confirmed"
+          },
+          {
+            "native_frame_range": [
+              4910,
+              4940
+            ],
+            "evidence": "t3_p11_left_00.jpg and _01.jpg",
+            "reason": "No proposed left contact here; actual later left contact confirmed at4971"
+          },
+          {
+            "native_frame_range": [
+              5028,
+              5045
+            ],
+            "evidence": "t3_p14_boundary_00.jpg",
+            "reason": "No additional boundary contact; preceding right bounce is5021"
+          }
+        ],
+        "negative_intervals_sec": [
+          [
+            21.96,
+            27.3
+          ],
+          [
+            29.3,
+            38.9
+          ]
+        ],
+        "limitations": "Same-agent two passes, not independent adjudication. One edge category remains unresolved. Full-window F1 is blocked. Centroids are rulers checked visually, not model labels.",
+        "human_review_status": "User2026-10-09 explicitly deferred independent review; preserve unresolved classification."
+      },
+      "opentt_test4_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          3499,
+          4001
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "All21 readable full25FPS sheets viewed in reverse sheet order after native refinement; waiting, feed, formal rally and retrieval included",
+        "annotation_completeness": "complete_same_agent_review",
+        "unresolved_events": 0,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 17299,
+            "native_bracket": [
+              17299,
+              17300
+            ],
+            "x": 1024.59,
+            "y": 676.11,
+            "valid": true,
+            "evidence": "t4_p01_feed_right_01.jpg",
+            "reason": "Casual feed right tabletop bounce, descending17298 then rising17300"
+          },
+          {
+            "native_frame": 17369,
+            "native_bracket": [
+              17369,
+              17370
+            ],
+            "x": 727.04,
+            "y": 664.22,
+            "valid": true,
+            "evidence": "t4_p02_feed_left_00.jpg",
+            "reason": "Casual feed left landing, descending17368 then rising17370"
+          },
+          {
+            "native_frame": 17431,
+            "native_bracket": [
+              17431,
+              17432
+            ],
+            "x": 522.56,
+            "y": 654.11,
+            "valid": false,
+            "evidence": "t4_p03_unhit_left_00.jpg",
+            "reason": "Same-side unhit second bounce after17369; ignored by frozen target policy"
+          },
+          {
+            "native_frame": 17467,
+            "native_bracket": [
+              17467,
+              17468
+            ],
+            "x": 565.38,
+            "y": 641.98,
+            "valid": true,
+            "evidence": "t4_p03_unhit_left_02.jpg",
+            "reason": "New tabletop contact after visible paddle touch17451, evidence t4_p10_feed_paddle_00.jpg; not an unhit third bounce"
+          },
+          {
+            "native_frame": 18253,
+            "native_bracket": [
+              18253,
+              18254
+            ],
+            "x": 604.69,
+            "y": 639.22,
+            "valid": true,
+            "evidence": "t4_p11_serve_close_00.jpg",
+            "reason": "Own-side serve bounce, ball below back stripe; descending18252 then rising18254"
+          },
+          {
+            "native_frame": 18302,
+            "native_bracket": [
+              18302,
+              18303
+            ],
+            "x": 1081.04,
+            "y": 684.09,
+            "valid": true,
+            "evidence": "t4_p05_right_00.jpg",
+            "reason": "Serve right landing, downward18301 and upward18303"
+          },
+          {
+            "native_frame": 18371,
+            "native_bracket": [
+              18371,
+              18372
+            ],
+            "x": 572.02,
+            "y": 639.91,
+            "valid": true,
+            "evidence": "t4_p09_left_actual_00.jpg",
+            "reason": "Left return bounce, downward18370 and upward18372; broad first proposal was late"
+          },
+          {
+            "native_frame": 18448,
+            "native_bracket": [
+              18448,
+              18449
+            ],
+            "x": 1301.29,
+            "y": 699.61,
+            "valid": true,
+            "evidence": "t4_p12_right_close_00.jpg",
+            "reason": "Right return tabletop bounce, distinct ball/shadow separation before, close at18448, then upward18449"
+          }
+        ],
+        "unresolved": [],
+        "rejected_contact_proposals": [
+          {
+            "native_frame_range": [
+              18512,
+              18561
+            ],
+            "evidence": "t4_p08_terminal_00.jpg and _01.jpg",
+            "reason": "Terminal ball passes outside left diagonal table boundary and continues downward without tabletop reflection; no contact"
+          }
+        ],
+        "negative_intervals_sec": [
+          [
+            139.96,
+            143.6
+          ],
+          [
+            145.75,
+            151.6
+          ],
+          [
+            154.5,
+            160.04
+          ]
+        ],
+        "limitations": "Same-agent two output-hidden passes, not independent human ground truth. Native fine-crop measurements visually verified."
+      },
+      "opentt_test5_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          949,
+          1451
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "All21 readable sheets viewed in reverse order after native refinement; second pass found an additional ignored repeat bounce",
+        "annotation_completeness": "complete_same_agent_review",
+        "unresolved_events": 0,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 4877,
+            "native_bracket": [
+              4877,
+              4878
+            ],
+            "x": 726.11,
+            "y": 662.31,
+            "valid": true,
+            "evidence": "t5_p01_feed_left_01.jpg",
+            "reason": "Casual feed arriving from right; down4876 and up4878"
+          },
+          {
+            "native_frame": 4956,
+            "native_bracket": [
+              4956,
+              4957
+            ],
+            "x": 509.5,
+            "y": 690.97,
+            "valid": false,
+            "evidence": "t5_p20_left_repeat_01.jpg",
+            "reason": "Unhit second same-side bounce, visible after body occlusion; down4955 then up4957"
+          },
+          {
+            "native_frame": 5343,
+            "native_bracket": [
+              5343,
+              5344
+            ],
+            "x": 546.66,
+            "y": 723.94,
+            "valid": true,
+            "evidence": "t5_p14_serve_left_close_00.jpg",
+            "reason": "Own-side serve down5342 then up5344"
+          },
+          {
+            "native_frame": 5394,
+            "native_bracket": [
+              5394,
+              5395
+            ],
+            "x": 1136.27,
+            "y": 679.22,
+            "valid": true,
+            "evidence": "t5_p15_serve_right_close_00.jpg",
+            "reason": "Serve right landing down5393 then up5395"
+          },
+          {
+            "native_frame": 5460,
+            "native_bracket": [
+              5460,
+              5461
+            ],
+            "x": 477.79,
+            "y": 692.69,
+            "valid": true,
+            "evidence": "t5_p16_left_close_00.jpg",
+            "reason": "Left return contact before diagonal end line; down5459 then up5461"
+          },
+          {
+            "native_frame": 5494,
+            "native_bracket": [
+              5494,
+              5495
+            ],
+            "x": 1195.17,
+            "y": 650.43,
+            "valid": true,
+            "evidence": "t5_p05_right_00.jpg",
+            "reason": "Right return down5493 then up5495"
+          },
+          {
+            "native_frame": 6451,
+            "native_bracket": [
+              6451,
+              6452
+            ],
+            "x": 670.89,
+            "y": 686.51,
+            "valid": true,
+            "evidence": "t5_p07_feed_left_00.jpg",
+            "reason": "Casual feed from left own-side bounce, continuing right throughout; not a return from right"
+          },
+          {
+            "native_frame": 6504,
+            "native_bracket": [
+              6504,
+              6505
+            ],
+            "x": 1078.43,
+            "y": 649.85,
+            "valid": true,
+            "evidence": "t5_p17_feed_right_close_00.jpg",
+            "reason": "Casual feed right landing down6503 then up6505; right player collects afterward"
+          },
+          {
+            "native_frame": 6785,
+            "native_bracket": [
+              6785,
+              6786
+            ],
+            "x": 1143.19,
+            "y": 630.19,
+            "valid": true,
+            "evidence": "t5_p18_right_serve_close_00.jpg",
+            "reason": "Right own-side serve bounce, down6784 then up6786"
+          },
+          {
+            "native_frame": 6830,
+            "native_bracket": [
+              6830,
+              6831
+            ],
+            "x": 634.73,
+            "y": 688.2,
+            "valid": true,
+            "evidence": "t5_p19_left_serve_close_00.jpg",
+            "reason": "Left serve landing down6829 then up6831"
+          },
+          {
+            "native_frame": 6892,
+            "native_bracket": [
+              6892,
+              6893
+            ],
+            "x": 1123.77,
+            "y": 653.78,
+            "valid": true,
+            "evidence": "t5_p11_right_00.jpg",
+            "reason": "Right return down6891 then up6893"
+          },
+          {
+            "native_frame": 6956,
+            "native_bracket": [
+              6956,
+              6957
+            ],
+            "x": 573.28,
+            "y": 674.13,
+            "valid": true,
+            "evidence": "t5_p12_left_00.jpg",
+            "reason": "Left return before58s boundary; down6955 then up6957"
+          }
+        ],
+        "unresolved": [],
+        "rejected_contact_proposals": [
+          {
+            "native_frame_range": [
+              5512,
+              5585
+            ],
+            "evidence": "t5_p13_terminal_wide_00.jpg through _03.jpg",
+            "reason": "Right stroke sends ball upward beyond far/back table boundary and out of frame; no further tabletop landing during terminal/retrieval sequence"
+          }
+        ],
+        "negative_intervals_sec": [
+          [
+            37.96,
+            40.4
+          ],
+          [
+            41.5,
+            44.4
+          ],
+          [
+            46.1,
+            53.5
+          ],
+          [
+            54.5,
+            56.3
+          ]
+        ],
+        "limitations": "Same-agent two passes; not independently adjudicated or hidden-test truth. Ball pixel measurements visually checked. All11 valid plus1 ignored contacts recorded."
+      },
+      "opentt_test6_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          874,
+          1376
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "Re-read all21 readable sheets in reverse sheet order after native magnification; reviewed idle intervals, full rallies and casual feeds",
+        "annotation_completeness": "complete_within_fixed_window_same_agent",
+        "unresolved_events": 0,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 5480,
+            "native_bracket": [
+              5480,
+              5481
+            ],
+            "x": 706.12,
+            "y": 619.24,
+            "valid": true,
+            "evidence": "t6_p01_serve_left_01.jpg",
+            "reason": "Own-side serve"
+          },
+          {
+            "native_frame": 5529,
+            "native_bracket": [
+              5529,
+              5530
+            ],
+            "x": 1168.53,
+            "y": 663.5,
+            "valid": true,
+            "evidence": "t6_p02_right_01.jpg",
+            "reason": "Opposite side serve"
+          },
+          {
+            "native_frame": 5588,
+            "native_bracket": [
+              5588,
+              5589
+            ],
+            "x": 773.75,
+            "y": 620.27,
+            "valid": true,
+            "evidence": "t6_p10_left_close_00.jpg",
+            "reason": "Return bounce;5587/5588 lowest followed by upward5589"
+          },
+          {
+            "native_frame": 6324,
+            "native_bracket": [
+              6324,
+              6325
+            ],
+            "x": 1269.05,
+            "y": 715.1,
+            "valid": true,
+            "evidence": "t6_p12_right_serve_close_00.jpg",
+            "reason": "Own-side right serve;descending6321-6324 then ascending6325"
+          },
+          {
+            "native_frame": 6372,
+            "native_bracket": [
+              6372,
+              6373
+            ],
+            "x": 723.67,
+            "y": 655.78,
+            "valid": true,
+            "evidence": "t6_p06_left_00.jpg",
+            "reason": "Opposite side serve"
+          },
+          {
+            "native_frame": 6415,
+            "native_bracket": [
+              6415,
+              6416
+            ],
+            "x": 986.67,
+            "y": 691.9,
+            "valid": true,
+            "evidence": "t6_p13_net_left_close_00.jpg",
+            "reason": "After left paddle around6387, net reverses horizontal direction6410/6411; ball lands back on LEFT tabletop6415, rises6416"
+          },
+          {
+            "native_frame": 6467,
+            "native_bracket": [
+              6467,
+              6468
+            ],
+            "x": 739.46,
+            "y": 694.84,
+            "valid": false,
+            "evidence": "t6_p14_repeat_close_00.jpg",
+            "reason": "Unhit second same-side bounce after6415;descending6465-6467 upward6468"
+          },
+          {
+            "native_frame": 6572,
+            "native_bracket": [
+              6572,
+              6573
+            ],
+            "x": 1399.15,
+            "y": 702.93,
+            "valid": true,
+            "evidence": "t6_p16_feed_close_00.jpg",
+            "reason": "Left casual paddle around6509 sends ball to right; landing before core end"
+          }
+        ],
+        "rejected_proposals": [
+          {
+            "native_range": [
+              5650,
+              5663
+            ],
+            "reason": "Continuous downward ball passes outside right diagonal boundary; no table contact",
+            "evidence": "t6_p11_terminal_edge_00.jpg"
+          }
+        ],
+        "negative_intervals_seconds": [
+          [
+            34.96,
+            45.4
+          ],
+          [
+            47.4,
+            52.5
+          ]
+        ],
+        "limitations": "Two passes by same agent, not independent human confirmation; coordinates ball centers in native1920x1080"
+      },
+      "opentt_test1_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          1499,
+          2001
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "Re-read all21 full readable sheets in chronological order; native follow-up included terminal misses and casual feed",
+        "annotation_completeness": "complete_agent_review",
+        "unresolved_events": 0,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 7240,
+            "native_bracket": [
+              7239,
+              7240
+            ],
+            "x": 1218.53,
+            "y": 640.42,
+            "valid": true,
+            "evidence": "t1_q01_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7280,
+            "native_bracket": [
+              7280,
+              7281
+            ],
+            "x": 681.24,
+            "y": 563.76,
+            "valid": true,
+            "evidence": "t1_q02_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7323,
+            "native_bracket": [
+              7323,
+              7324
+            ],
+            "x": 1199.05,
+            "y": 633.81,
+            "valid": true,
+            "evidence": "t1_q03_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7368,
+            "native_bracket": [
+              7368,
+              7369
+            ],
+            "x": 622,
+            "y": 555,
+            "valid": true,
+            "evidence": "t1_q04_00.jpg",
+            "coordinate_uncertainty_px": 15,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7418,
+            "native_bracket": [
+              7418,
+              7419
+            ],
+            "x": 1332,
+            "y": 654,
+            "valid": true,
+            "evidence": "t1_q05_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7463,
+            "native_bracket": [
+              7463,
+              7464
+            ],
+            "x": 578,
+            "y": 555,
+            "valid": true,
+            "evidence": "t1_r06_left_00.jpg",
+            "coordinate_uncertainty_px": 15,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7510,
+            "native_bracket": [
+              7509,
+              7510
+            ],
+            "x": 1223.71,
+            "y": 653.4,
+            "valid": true,
+            "evidence": "t1_r07_right_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7555,
+            "native_bracket": [
+              7555,
+              7556
+            ],
+            "x": 604.6,
+            "y": 549.72,
+            "valid": true,
+            "evidence": "t1_q08_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7601,
+            "native_bracket": [
+              7601,
+              7602
+            ],
+            "x": 1303.74,
+            "y": 656.35,
+            "valid": true,
+            "evidence": "t1_q09_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7652,
+            "native_bracket": [
+              7652,
+              7653
+            ],
+            "x": 584.33,
+            "y": 549,
+            "valid": true,
+            "evidence": "t1_q10_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7701,
+            "native_bracket": [
+              7701,
+              7702
+            ],
+            "x": 1297.9,
+            "y": 655.96,
+            "valid": true,
+            "evidence": "t1_r11_right_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7743,
+            "native_bracket": [
+              7743,
+              7744
+            ],
+            "x": 616,
+            "y": 552,
+            "valid": true,
+            "evidence": "t1_q12_00.jpg",
+            "coordinate_uncertainty_px": 15,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7791,
+            "native_bracket": [
+              7791,
+              7792
+            ],
+            "x": 1232.85,
+            "y": 640.5,
+            "valid": true,
+            "evidence": "t1_q13_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7838,
+            "native_bracket": [
+              7838,
+              7839
+            ],
+            "x": 578,
+            "y": 554,
+            "valid": true,
+            "evidence": "t1_q14_00.jpg",
+            "coordinate_uncertainty_px": 15,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7881,
+            "native_bracket": [
+              7881,
+              7882
+            ],
+            "x": 1197.41,
+            "y": 645.2,
+            "valid": true,
+            "evidence": "t1_q15_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7919,
+            "native_bracket": [
+              7919,
+              7920
+            ],
+            "x": 661.31,
+            "y": 572.24,
+            "valid": true,
+            "evidence": "t1_q16_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Rally contact with visible downward to upward reversal; native bracket retained"
+          },
+          {
+            "native_frame": 7976,
+            "native_bracket": [
+              7975,
+              7976
+            ],
+            "x": 1351,
+            "y": 673,
+            "valid": true,
+            "evidence": "t1_r17_edge_00.jpg",
+            "coordinate_uncertainty_px": 15,
+            "reason": "Right-end tabletop contact; downward7975/7976 then rises7977 before subsequent paddle"
+          },
+          {
+            "native_frame": 8135,
+            "native_bracket": [
+              8135,
+              8136
+            ],
+            "x": 1141.1,
+            "y": 617.39,
+            "valid": true,
+            "evidence": "t1_q17_00.jpg",
+            "coordinate_uncertainty_px": 10,
+            "reason": "Casual feed, visible descent then ascent8135/8136"
+          }
+        ],
+        "rejected_proposals": [
+          {
+            "native_range": [
+              7998,
+              8050
+            ],
+            "reason": "Terminal ball passes above and beyond left end; no tabletop reversal, follow-up t1_q19_terminal_left_00/01/02"
+          }
+        ],
+        "negative_interval_notes": [
+          "68.0-80.04: retrieval and waiting, no further tabletop contact"
+        ],
+        "reviewer": "same Codex agent; two passes are not independent human adjudication"
+      },
+      "opentt_test7_25fps": {
+        "reviewed_target_frame_range_half_open": [
+          1374,
+          1876
+        ],
+        "completed_full25FPS_visual_passes": 2,
+        "second_pass_method": "Re-read all21 readable sheets in chronological order after native magnification; complete continuous context including idle65.5-75.04 sec.",
+        "annotation_completeness": "complete_agent_review_not_independent_human",
+        "unresolved_events": 0,
+        "confirmed_tabletop_contacts": [
+          {
+            "native_frame": 6640,
+            "native_bracket": [
+              6639,
+              6640
+            ],
+            "x": 660,
+            "y": 476,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t7_s01_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 6685,
+            "native_bracket": [
+              6685,
+              6686
+            ],
+            "x": 1101,
+            "y": 535.79,
+            "valid": true,
+            "evidence": "t7_s02_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 6767,
+            "native_bracket": [
+              6767,
+              6768
+            ],
+            "x": 722.71,
+            "y": 550.5,
+            "valid": true,
+            "evidence": "t7_s03_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 6838,
+            "native_bracket": [
+              6838,
+              6839
+            ],
+            "x": 1121.61,
+            "y": 519.26,
+            "valid": true,
+            "evidence": "t7_u04_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 6894,
+            "native_bracket": [
+              6893,
+              6894
+            ],
+            "x": 642,
+            "y": 566,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t7_s05_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 6955,
+            "native_bracket": [
+              6955,
+              6956
+            ],
+            "x": 1185.37,
+            "y": 567.95,
+            "valid": true,
+            "evidence": "t7_s06_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7015,
+            "native_bracket": [
+              7015,
+              7016
+            ],
+            "x": 632.1,
+            "y": 617.42,
+            "valid": true,
+            "evidence": "t7_s07_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7066,
+            "native_bracket": [
+              7066,
+              7067
+            ],
+            "x": 1296.96,
+            "y": 597.69,
+            "valid": true,
+            "evidence": "t7_s08_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7149,
+            "native_bracket": [
+              7149,
+              7150
+            ],
+            "x": 541.64,
+            "y": 560.42,
+            "valid": true,
+            "evidence": "t7_s09_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7213,
+            "native_bracket": [
+              7213,
+              7214
+            ],
+            "x": 1120.71,
+            "y": 521.32,
+            "valid": true,
+            "evidence": "t7_u10_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7314,
+            "native_bracket": [
+              7314,
+              7315
+            ],
+            "x": 600.49,
+            "y": 590.68,
+            "valid": true,
+            "evidence": "t7_s11_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7368,
+            "native_bracket": [
+              7368,
+              7369
+            ],
+            "x": 1169.85,
+            "y": 618.03,
+            "valid": true,
+            "evidence": "t7_s12_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7487,
+            "native_bracket": [
+              7487,
+              7488
+            ],
+            "x": 561,
+            "y": 548,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t7_s13_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7548,
+            "native_bracket": [
+              7547,
+              7548
+            ],
+            "x": 1150.59,
+            "y": 502.9,
+            "valid": true,
+            "evidence": "t7_u14_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7622,
+            "native_bracket": [
+              7622,
+              7623
+            ],
+            "x": 536.69,
+            "y": 525.08,
+            "valid": true,
+            "evidence": "t7_s15_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7669,
+            "native_bracket": [
+              7669,
+              7670
+            ],
+            "x": 1104.59,
+            "y": 497.18,
+            "valid": true,
+            "evidence": "t7_u16_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          },
+          {
+            "native_frame": 7712,
+            "native_bracket": [
+              7711,
+              7712
+            ],
+            "x": 644,
+            "y": 473,
+            "valid": true,
+            "position_uncertainty_pixels": 15,
+            "evidence": "t7_s17_00.jpg",
+            "reason": "Visible descending then ascending tabletop trajectory; no intervening paddle at contact. Native visual inspection, coordinate ruler only after visual localization."
+          }
+        ],
+        "rejected_contact_proposals": [
+          {
+            "native_frame_range": [
+              7756,
+              7845
+            ],
+            "reason": "Left return hits net around7770; ball drifts and descends along left net, passes front table edge7819-7824 and falls below tabletop. No downward/upward tabletop reversal. All90native frames inspected.",
+            "evidence": "t7_q18_net_descend_00.jpg through03.jpg"
+          }
+        ],
+        "negative_intervals_seconds": [
+          [
+            65.5,
+            75.04
+          ]
+        ],
+        "coverage_note": "Ball on airborne or net trajectory is not a tabletop contact; practice rally counts under frozen target definition."
+      }
+    }
+  },
+  "ledger_identity": {
+    "path": "experiments/20261009_continuous_review/analysis/event_adjudication.json",
+    "sha256": "1ee4b9ae781c210d57ed144939309349f569355352f5f06360f67994822d0f0c"
+  },
+  "target_policy": {
+    "scope": "Fixed120sec external development diagnosis, not official test or unseen confirmation",
+    "candidate_outputs_and_publisher_labels_hidden": true,
+    "target": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+    "ignore": "Consecutive unhit second bounces and clearly identified table-edge contacts receive localized valid=false points. No invented exact position for hidden contact.",
+    "unresolved": "Unclear contact occurrence, broad timing or unknown position stays unresolved and blocks full spatial F1; no label fabricated from model predictions.",
+    "negative_time": "Waiting, retrieval and airborne ball without tabletop contact remain in the fixed window. Do not remove idle time to improve precision.",
+    "native_fps": 120,
+    "target_fps": 25,
+    "mapping": "Nearest target frame via floor(native_frame*25/120+0.5); keep native bracket and localization uncertainty in evidence.",
+    "coordinates": "Original1920x1080 picture pixels; ball center as visible contact position, not normalized table coordinates",
+    "boundary": "Core interval[a,b), reviewed context[a-1,b+1). One-to-one matching prioritizes core valid GT; context positive GT only neutralizes unmatched core predictions. Only core unmatched predictions can count FP; outside-core predictions may match core GT but never count FP.",
+    "annotation_aid": "Mechanical moving-light pixels are visual aids only; no learned model or candidate prediction is read. Every contiguous25FPS source frame still visually inspected, with native120FPS context and another prediction-hidden pass.",
+    "limitations": "Same-agent double review is not independent human adjudication. Dataset includes practice exchanges and source independence is UNKNOWN. This cannot certify hidden contest improvement."
+  },
+  "parent_plan": {
+    "path": "experiments/20261008_evaluation_recovery/review_plan.json",
+    "sha256": "59097fd93c173709f2992f5f23b2fe3380f29936d15f6ab9e63a1bdbb396df5f"
+  },
+  "source_manifest": {
+    "path": "datasets/openttgames/remaining6_prepared25_batch_v1/manifest.json",
+    "sha256": "63b0d20a5f0732c74154ff2a764aa2bfe18cbba0a4c7978a056c4980855546b8"
+  },
+  "verified_extraction_receipts": [
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/test1_full_readable_extraction.json",
+      "sha256": "8197488207e9455e217f06cf8e82b9377adf864ca8717e6a8fb52b9e04f05441"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test1_native_proposals_test1_v1_receipt.json",
+      "sha256": "3314c6ff544da31c62cb299c556228398c7bb37d588985b1d79d38a86bd16a88"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test1_native_proposals_test1_v2_receipt.json",
+      "sha256": "6162f282a0effe1f0eea2a6dd2466650320e1ddc9a0dafcddcfb873123f24b4d"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test1_native_proposals_test1_v3_receipt.json",
+      "sha256": "d4f5ff62c3e1696a7abf93d66e175cfa39c0f24d754e7430afee256614e10038"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/test4_full_readable_extraction.json",
+      "sha256": "75ceb2a8bdc5ddb9dc99f2d9b8550a8ed58372993f8534da2fc3876d77fe93e8"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test4_native_proposals_test4_v1_receipt.json",
+      "sha256": "54e12ccf72e8a847723d7fa4849fe76e211cd40640ab3b4516318e82b660f702"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test4_native_proposals_test4_v2_receipt.json",
+      "sha256": "92aa25a6668fb8b39ac9aef427198e9d31b08cb7a7fcd4d5432e844804966306"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/test5_full_readable_extraction.json",
+      "sha256": "bc973889092e5dcb2beb963715149662f0f9067239e2636529f0900b7631a8bf"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test5_native_proposals_test5_v1_receipt.json",
+      "sha256": "82e8b1b9219389cc341fc48bfa4e07e4241a0caede5bea91fe957be62fa2cc3d"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test5_native_proposals_test5_v2_receipt.json",
+      "sha256": "a2f942c00c22bd66b3110578c6bb7d41b333dcf4698383fd8adc729d6a65d6cc"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test5_native_proposals_test5_v3_receipt.json",
+      "sha256": "feddcb04dd77a5b710777cd198da7e435b813d24c613629c7a1fcf29196222bd"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/test6_full_readable_extraction.json",
+      "sha256": "0084dd60b2968d0490dbf1e36e64d847bd9965bb80fafc885b64d3217de015c4"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test6_native_proposals_test6_v1_receipt.json",
+      "sha256": "eac78cd101f2baa980f8209c1ffad33ecf0282fc3f4ace552d0a4d043d2350f5"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test6_native_proposals_test6_v2_receipt.json",
+      "sha256": "69c41a48550f5090085e8f848bca52bccc60dcfef6ae7ea05dcf854bed586efb"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/test7_full_readable_extraction.json",
+      "sha256": "1290e0d4554a9d6273e4e576b748c2d7875a727b5951541ac6274eaf7a7d72c3"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test7_native_proposals_test7_v1_receipt.json",
+      "sha256": "f91a63cf930de2ea1475faf48bfcb7f4448d0c1719dee86dd3add4da4b75c1b4"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test7_native_proposals_test7_v2_receipt.json",
+      "sha256": "abf91e1edae5612d6a60cbdd0dbbedd43203ff6d3ccde14f7ebafd3b1716477b"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test7_native_proposals_test7_v3_receipt.json",
+      "sha256": "612eef52b38f41e97493cbb7d3882502fcd791763e3f5703d5c47305db721fa8"
+    },
+    {
+      "path": "experiments/20261009_continuous_review/runs/review_v1/native_batch/test7_native_proposals_test7_v4_receipt.json",
+      "sha256": "6114e6baa28bd561c5964758caabfadfd5c088dab35237b8cffeebac41244648"
+    }
+  ],
+  "selected_ids": [
+    "opentt_test1_25fps",
+    "opentt_test4_25fps",
+    "opentt_test5_25fps",
+    "opentt_test6_25fps",
+    "opentt_test7_25fps"
+  ],
+  "excluded_windows": [
+    {
+      "video_id": "opentt_test3_25fps",
+      "unresolved_events": 1,
+      "reason": "Unresolved edge classification; user explicitly deferred human review2026-10-09. Entire original20sec window excluded before prediction access."
+    }
+  ],
+  "candidate_predictions_read_before_freeze": false
+}

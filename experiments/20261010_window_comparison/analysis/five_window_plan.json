@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "windows": [
+    {
+      "video_id": "opentt_test1_25fps",
+      "start_sec": 60,
+      "end_sec": 80,
+      "target_frame_range": [
+        1500,
+        2000
+      ],
+      "native_frame_range": [
+        7200,
+        9600
+      ],
+      "annotation_completeness": "unknown",
+      "ground_truth_path": null,
+      "model_outputs_hidden_for_review": true,
+      "prepared_media": "datasets/openttgames/test_1/prepared25_batch_v1/videos/opentt_test1_25fps.mp4",
+      "excluded_uncertain_events_not_yet_adjudicated": true
+    },
+    {
+      "video_id": "opentt_test4_25fps",
+      "start_sec": 140,
+      "end_sec": 160,
+      "target_frame_range": [
+        3500,
+        4000
+      ],
+      "native_frame_range": [
+        16800,
+        19200
+      ],
+      "annotation_completeness": "unknown",
+      "ground_truth_path": null,
+      "model_outputs_hidden_for_review": true,
+      "prepared_media": "datasets/openttgames/test_4/prepared25_batch_v1/videos/opentt_test4_25fps.mp4",
+      "excluded_uncertain_events_not_yet_adjudicated": true
+    },
+    {
+      "video_id": "opentt_test5_25fps",
+      "start_sec": 38,
+      "end_sec": 58,
+      "target_frame_range": [
+        950,
+        1450
+      ],
+      "native_frame_range": [
+        4560,
+        6960
+      ],
+      "annotation_completeness": "unknown",
+      "ground_truth_path": null,
+      "model_outputs_hidden_for_review": true,
+      "prepared_media": "datasets/openttgames/test_5/prepared25_batch_v1/videos/opentt_test5_25fps.mp4",
+      "excluded_uncertain_events_not_yet_adjudicated": true
+    },
+    {
+      "video_id": "opentt_test6_25fps",
+      "start_sec": 35,
+      "end_sec": 55,
+      "target_frame_range": [
+        875,
+        1375
+      ],
+      "native_frame_range": [
+        4200,
+        6600
+      ],
+      "annotation_completeness": "unknown",
+      "ground_truth_path": null,
+      "model_outputs_hidden_for_review": true,
+      "prepared_media": "datasets/openttgames/test_6/prepared25_batch_v1/videos/opentt_test6_25fps.mp4",
+      "excluded_uncertain_events_not_yet_adjudicated": true
+    },
+    {
+      "video_id": "opentt_test7_25fps",
+      "start_sec": 55,
+      "end_sec": 75,
+      "target_frame_range": [
+        1375,
+        1875
+      ],
+      "native_frame_range": [
+        6600,
+        9000
+      ],
+      "annotation_completeness": "unknown",
+      "ground_truth_path": null,
+      "model_outputs_hidden_for_review": true,
+      "prepared_media": "datasets/openttgames/test_7/prepared25_batch_v1/videos/opentt_test7_25fps.mp4",
+      "excluded_uncertain_events_not_yet_adjudicated": true
+    }
+  ],
+  "parent_plan": {
+    "path": "experiments/20261008_evaluation_recovery/review_plan.json",
+    "sha256": "59097fd93c173709f2992f5f23b2fe3380f29936d15f6ab9e63a1bdbb396df5f"
+  },
+  "excluded_windows": [
+    {
+      "video_id": "opentt_test3_25fps",
+      "unresolved_events": 1,
+      "reason": "Unresolved edge classification; user explicitly deferred human review2026-10-09. Entire original20sec window excluded before prediction access."
+    }
+  ],
+  "selection_rule": "All five reviewed windows with zero unresolved events, selected before prediction access; original fixed time ranges unchanged.",
+  "total_seconds": 100,
+  "unseen_test": false
+}
