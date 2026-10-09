@@ -1,0 +1,542 @@
+{
+  "raw_outputs_not_versioned": {
+    "same_track_guard_ablation.json": {
+      "sha256": "ec544500c4d8e4c9e9836cb7fec612eedb0ef03423aa551f397edd2455686bf7",
+      "by_arm": {
+        "trained_guard": {
+          "baseline_replay_complete": false,
+          "pooled": null,
+          "by_video": {
+            "opentt_test1_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 4,
+                  "fp": 14,
+                  "fn": 14,
+                  "precision": 0.2222222222222222,
+                  "recall": 0.2222222222222222,
+                  "f1": 0.2222222222222222,
+                  "valid_core_gt": 18
+                }
+              },
+              "unguarded": {
+                "status": "missing_pose",
+                "missing_frames": [
+                  3467
+                ],
+                "metrics": null
+              }
+            },
+            "opentt_test4_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test5_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              }
+            },
+            "opentt_test6_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 6,
+                  "fn": 1,
+                  "precision": 0.5,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.631578947368421,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 6,
+                  "fn": 1,
+                  "precision": 0.5,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.631578947368421,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test7_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 15,
+                  "fp": 4,
+                  "fn": 2,
+                  "precision": 0.7894736842105263,
+                  "recall": 0.8823529411764706,
+                  "f1": 0.8333333333333334,
+                  "valid_core_gt": 17
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 15,
+                  "fp": 4,
+                  "fn": 2,
+                  "precision": 0.7894736842105263,
+                  "recall": 0.8823529411764706,
+                  "f1": 0.8333333333333334,
+                  "valid_core_gt": 17
+                }
+              }
+            }
+          }
+        },
+        "official_guard": {
+          "baseline_replay_complete": false,
+          "pooled": null,
+          "by_video": {
+            "opentt_test1_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 4,
+                  "fp": 17,
+                  "fn": 14,
+                  "precision": 0.19047619047619047,
+                  "recall": 0.2222222222222222,
+                  "f1": 0.20512820512820512,
+                  "valid_core_gt": 18
+                }
+              },
+              "unguarded": {
+                "status": "missing_pose",
+                "missing_frames": [
+                  1624,
+                  3369
+                ],
+                "metrics": null
+              }
+            },
+            "opentt_test4_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test5_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              }
+            },
+            "opentt_test6_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 7,
+                  "fp": 5,
+                  "fn": 0,
+                  "precision": 0.5833333333333334,
+                  "recall": 1.0,
+                  "f1": 0.7368421052631579,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 7,
+                  "fp": 5,
+                  "fn": 0,
+                  "precision": 0.5833333333333334,
+                  "recall": 1.0,
+                  "f1": 0.7368421052631579,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test7_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 16,
+                  "fp": 1,
+                  "fn": 1,
+                  "precision": 0.9411764705882353,
+                  "recall": 0.9411764705882353,
+                  "f1": 0.9411764705882353,
+                  "valid_core_gt": 17
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 16,
+                  "fp": 1,
+                  "fn": 1,
+                  "precision": 0.9411764705882353,
+                  "recall": 0.9411764705882353,
+                  "f1": 0.9411764705882353,
+                  "valid_core_gt": 17
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "same_track_window_guard_ablation.json": {
+      "sha256": "dbcd70a8b16ea2022b71d778a1dbf5ae924103bcfd70090eb877e2ddc5cd1980",
+      "by_arm": {
+        "trained_guard": {
+          "baseline_replay_complete": false,
+          "pooled": null,
+          "by_video": {
+            "opentt_test1_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 4,
+                  "fp": 14,
+                  "fn": 14,
+                  "precision": 0.2222222222222222,
+                  "recall": 0.2222222222222222,
+                  "f1": 0.2222222222222222,
+                  "valid_core_gt": 18
+                }
+              },
+              "unguarded": {
+                "status": "missing_pose",
+                "missing_frames": [
+                  1584,
+                  1695
+                ],
+                "metrics": null
+              }
+            },
+            "opentt_test4_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test5_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              }
+            },
+            "opentt_test6_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 6,
+                  "fn": 1,
+                  "precision": 0.5,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.631578947368421,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 6,
+                  "fn": 1,
+                  "precision": 0.5,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.631578947368421,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test7_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 15,
+                  "fp": 4,
+                  "fn": 2,
+                  "precision": 0.7894736842105263,
+                  "recall": 0.8823529411764706,
+                  "f1": 0.8333333333333334,
+                  "valid_core_gt": 17
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 15,
+                  "fp": 4,
+                  "fn": 2,
+                  "precision": 0.7894736842105263,
+                  "recall": 0.8823529411764706,
+                  "f1": 0.8333333333333334,
+                  "valid_core_gt": 17
+                }
+              }
+            }
+          }
+        },
+        "official_guard": {
+          "baseline_replay_complete": false,
+          "pooled": null,
+          "by_video": {
+            "opentt_test1_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 4,
+                  "fp": 17,
+                  "fn": 14,
+                  "precision": 0.19047619047619047,
+                  "recall": 0.2222222222222222,
+                  "f1": 0.20512820512820512,
+                  "valid_core_gt": 18
+                }
+              },
+              "unguarded": {
+                "status": "missing_pose",
+                "missing_frames": [
+                  1624
+                ],
+                "metrics": null
+              }
+            },
+            "opentt_test4_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 1,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.8571428571428571,
+                  "f1": 0.6666666666666666,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test5_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 6,
+                  "fp": 5,
+                  "fn": 5,
+                  "precision": 0.5454545454545454,
+                  "recall": 0.5454545454545454,
+                  "f1": 0.5454545454545454,
+                  "valid_core_gt": 11
+                }
+              }
+            },
+            "opentt_test6_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 7,
+                  "fp": 5,
+                  "fn": 0,
+                  "precision": 0.5833333333333334,
+                  "recall": 1.0,
+                  "f1": 0.7368421052631579,
+                  "valid_core_gt": 7
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 7,
+                  "fp": 5,
+                  "fn": 0,
+                  "precision": 0.5833333333333334,
+                  "recall": 1.0,
+                  "f1": 0.7368421052631579,
+                  "valid_core_gt": 7
+                }
+              }
+            },
+            "opentt_test7_25fps": {
+              "guarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 16,
+                  "fp": 1,
+                  "fn": 1,
+                  "precision": 0.9411764705882353,
+                  "recall": 0.9411764705882353,
+                  "f1": 0.9411764705882353,
+                  "valid_core_gt": 17
+                }
+              },
+              "unguarded": {
+                "status": "complete",
+                "metrics": {
+                  "tp": 16,
+                  "fp": 1,
+                  "fn": 1,
+                  "precision": 0.9411764705882353,
+                  "recall": 0.9411764705882353,
+                  "f1": 0.9411764705882353,
+                  "valid_core_gt": 17
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "GPU_runs": 0,
+  "candidate_selection": "No adoption; incomplete same-track baseline must remain null"
+}
