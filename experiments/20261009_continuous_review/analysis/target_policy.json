@@ -1,0 +1,15 @@
+{
+  "scope": "Fixed120sec external development diagnosis, not official test or unseen confirmation",
+  "candidate_outputs_and_publisher_labels_hidden": true,
+  "target": "Each tabletop contact, including serve and practice exchange, localized at visible ball center at contact. Physical contacts and official-valid/ignore categories are separately recorded.",
+  "ignore": "Consecutive unhit second bounces and clearly identified table-edge contacts receive localized valid=false points. No invented exact position for hidden contact.",
+  "unresolved": "Unclear contact occurrence, broad timing or unknown position stays unresolved and blocks full spatial F1; no label fabricated from model predictions.",
+  "negative_time": "Waiting, retrieval and airborne ball without tabletop contact remain in the fixed window. Do not remove idle time to improve precision.",
+  "native_fps": 120,
+  "target_fps": 25,
+  "mapping": "Nearest target frame via floor(native_frame*25/120+0.5); keep native bracket and localization uncertainty in evidence.",
+  "coordinates": "Original1920x1080 picture pixels; ball center as visible contact position, not normalized table coordinates",
+  "boundary": "Core interval[a,b), reviewed context[a-1,b+1). One-to-one matching prioritizes core valid GT; context positive GT only neutralizes unmatched core predictions. Only core unmatched predictions can count FP; outside-core predictions may match core GT but never count FP.",
+  "annotation_aid": "Mechanical moving-light pixels are visual aids only; no learned model or candidate prediction is read. Every contiguous25FPS source frame still visually inspected, with native120FPS context and another prediction-hidden pass.",
+  "limitations": "Same-agent double review is not independent human adjudication. Dataset includes practice exchanges and source independence is UNKNOWN. This cannot certify hidden contest improvement."
+}
