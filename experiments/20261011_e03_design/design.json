@@ -1,0 +1,47 @@
+{
+  "status": "design_complete_production_implementation_not_started",
+  "date": "2026-10-11",
+  "base_commit": "801b413",
+  "branch": "e03-design-20261011",
+  "parent": "A0 contact_lazy_v3 event pipeline on a declared detector cache",
+  "E04_actual_parent_and_cache": "UNKNOWN: documents available, actual run not inspected",
+  "completed": ["source audit", "read primary TT3D paper", "30 video-arm candidate replay checks", "fixed-threshold candidate opportunity probe"],
+  "stages": [
+    {
+      "id": "E03-G",
+      "status": "not_implemented",
+      "changes": ["both signed Y impulse checks become vector delta norm", "ranking impulse term uses same vector norm"],
+      "frozen": ["detector", "trajectory handling", "window", "angle gate", "table", "wrist", "NMS", "output coordinate"],
+      "threshold": 2.5,
+      "threshold_units": "pixels/frame, current 25fps 1080p parent",
+      "angle_min_degrees": 8,
+      "parameter_search": false,
+      "score": "0.45*confidence + 0.25*min(turn/60,1) + 0.30*min(norm(delta_v)/10,1)",
+      "final_scores": null
+    },
+    {
+      "id": "E03-Q",
+      "status": "conditional_design_unvalidated",
+      "prerequisite": "G errors show a repairable velocity/noise problem",
+      "changes": ["center-excluding three-observation side estimates", "noise-normalized vector change candidate score"],
+      "side_observations": 3,
+      "side_max_seconds": 0.16,
+      "adjacent_max_seconds": 0.08,
+      "interpolated_points_count_as_observations": false,
+      "angle_min_degrees": 8,
+      "noise_floor_px_initial_at_1080p": 3.75,
+      "noise_floor_is_measured_uncertainty": false,
+      "Z_threshold_candidates": [1.5, 3, 5],
+      "selection_data": "Pending verified internal development split; public diagnostics cannot establish generalization",
+      "score": "Z/(1+Z), not a calibrated probability",
+      "final_scores": null
+    }
+  ],
+  "unchanged_external_uncertainty": "13 spatial cases not fully adjudicated; test3 edge remains unresolved",
+  "candidate_counts_are_final_TP_FP": false,
+  "server_access": false,
+  "new_training_runs": 0,
+  "new_GPU_inference_runs": 0,
+  "official_default_changed": false,
+  "need_server_now": false
+}
