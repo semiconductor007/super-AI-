@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "passed": [
+    "constant_velocity_no_event",
+    "both_axes_monotone_turn_raw_coordinate",
+    "rotation_invariant_vector_score",
+    "between_frame_equal_peak_uses_earlier_frame",
+    "two_frame_gap_accepted_with_true_elapsed_time",
+    "three_frame_gap_marks_missing_support",
+    "original_confidence_gate_preserved",
+    "timestamp_origin_does_not_change_event",
+    "invalid_order_and_time_rejected",
+    "chronological_ten_frame_gap_preserved",
+    "known_limitation_isolated_spike_selected",
+    "known_limitation_constant_curvature_boundary_selected",
+    "empty_and_insufficient_observations",
+    "real_lifecycle_lag_clock_reset_no_tail_double_finish",
+    "mixed_clock_source_rejected"
+  ],
+  "n_checks": 15,
+  "new_inference": false,
+  "prepare_tested": false,
+  "opencv_import_stub_used": true,
+  "known_limitations": [
+    "single-point spike creates event",
+    "constant curvature can create boundary event"
+  ]
+}

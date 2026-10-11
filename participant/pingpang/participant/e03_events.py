@@ -1,4 +1,4 @@
-"""E03-S event generator on unchanged official detector observations.
+"""E03-S/R event generators on unchanged official detector observations.
 
 No labels, image-angle hints, interpolated points, scene/pose model, or cache
 paths are used here. Frame IDs and timestamps belong to observed ball positions.
@@ -18,13 +18,15 @@ class EventConfig:
     max_neighbor_gap_sec: float = 0.08
     min_event_gap_frames: int = 10
     peak_relative_tolerance: float = 1e-9
+    extra_side_points: int = 2
+    max_side_span_sec: float = 0.16
 
     def __post_init__(self):
-        if self.variant != 'S':
-            raise ValueError('Only the implemented S variant is accepted')
+        if self.variant not in ('S','R'):
+            raise ValueError('Only the implemented S/R variants are accepted')
         numbers = (self.confidence_threshold, self.velocity_reference_fps,
                    self.change_threshold, self.max_neighbor_gap_sec,
-                   self.peak_relative_tolerance)
+                   self.peak_relative_tolerance,self.max_side_span_sec)
         if any(not math.isfinite(x) for x in numbers):
             raise ValueError('Configuration must be finite')
         if not 0 <= self.confidence_threshold <= 1:
@@ -34,6 +36,8 @@ class EventConfig:
             raise ValueError('Invalid score/time configuration')
         if not isinstance(self.min_event_gap_frames, int) or self.min_event_gap_frames < 1:
             raise ValueError('Event gap must be a positive integer')
+        if self.extra_side_points != 2 or self.max_side_span_sec <= 0:
+            raise ValueError('R design fixes two real observations per side')
 
     def to_dict(self):
         return asdict(self)
@@ -78,10 +82,29 @@ def generate_events(observations, config=None):
         score = math.hypot(*delta)
         if not math.isfinite(score):
             raise ValueError('Velocity change is not finite')
+        raw_score = score
+        extra_support = None
+        attenuation = None
+        extra_delta = None
+        if cfg.variant == 'R':
+            extra_support = False
+            if j >= 2 and j+2 < len(points):
+                seq = points[j-2:j+3]
+                span = max(p['timestamp_sec']-seq[0]['timestamp_sec'],seq[-1]['timestamp_sec']-p['timestamp_sec'])
+                gaps = [v['timestamp_sec']-u['timestamp_sec'] for u,v in zip(seq,seq[1:])]
+                if span <= cfg.max_side_span_sec+TIME_EPS and max(gaps) <= cfg.max_neighbor_gap_sec+TIME_EPS:
+                    # Independent two-point side slopes: the center is absent.
+                    before = [(seq[1][k]-seq[0][k])/((seq[1]['timestamp_sec']-seq[0]['timestamp_sec'])*cfg.velocity_reference_fps) for k in ('x','y')]
+                    after = [(seq[4][k]-seq[3][k])/((seq[4]['timestamp_sec']-seq[3]['timestamp_sec'])*cfg.velocity_reference_fps) for k in ('x','y')]
+                    extra_delta = [v-u for u,v in zip(before,after)]
+                    attenuation = max(0.0,min(1.0,sum(u*v for u,v in zip(delta,extra_delta))/(raw_score*raw_score))) if raw_score else 0.0
+                    score = raw_score*attenuation
+                    extra_support = True
         centers[j] = dict(frame_id=p['frame_id'], timestamp_sec=p['timestamp_sec'],
             x=p['x'], y=p['y'], confidence=p['confidence'], score=score,
             support_frame_ids=[a['frame_id'],p['frame_id'],b['frame_id']],
-            incoming=incoming,outgoing=outgoing,delta=delta,**support)
+            incoming=incoming,outgoing=outgoing,delta=delta,raw_score=raw_score,
+            extra_support=extra_support,extra_delta=extra_delta,attenuation=attenuation,**support)
     candidates = []
     rejected_peak = 0
     for j, center in enumerate(centers):

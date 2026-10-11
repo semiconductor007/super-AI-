@@ -91,6 +91,7 @@ def main():
         from core.types import VideoMeta
         cfg_path=args.config or code/'participant/pingpang/participant/configs/e03_s.json'
         cfg=EventConfig(**read(cfg_path))
+        arm='E03_'+cfg.variant
         scorer_path=code/'experiments/blurball_20260929/code/scoring/score.py'
         spec=importlib.util.spec_from_file_location('frozen_public_scorer',scorer_path)
         scorer=importlib.util.module_from_spec(spec);spec.loader.exec_module(scorer)
@@ -99,6 +100,8 @@ def main():
         for p in (cfg_path,scorer_path,code/'participant/pingpang/participant/e03_events.py',
                   code/'participant/pingpang/participant/solution_e03.py',Path(__file__)):
             provenance[str(p)]=sha(p)
+        if cfg.variant=='R':
+            p=code/'participant/pingpang/participant/solution_e03_r.py';provenance[str(p)]=sha(p)
         manifest_path=root/'participant/pingpang/public_data/manifest.json'
         gt_path=root/'participant/pingpang/public_data/gt_public.jsonl'
         manifest=read(manifest_path)['videos']
@@ -122,7 +125,7 @@ def main():
             timestamp_source='original observed frame_id / manifest 25fps; framework PTS is None',
             detector_inference_reexecuted=False,full_inference_fps=None,total_score=None))
         reports={}
-        for name,preds in [('B0',baseline),('E03_S',candidate)]:
+        for name,preds in [('B0',baseline),(arm,candidate)]:
             folder=run/name;folder.mkdir()
             pred_path=folder/'predictions.jsonl'
             pred_path.write_text(''.join(json.dumps(p,ensure_ascii=False)+'\n' for p in preds),encoding='utf8')
@@ -145,14 +148,14 @@ def main():
             vid=m['video_id']
             rows={n:next(r for r in result['per_video'] if r['video_id']==vid) for n,result in reports.items()}
             matched={n:{x['gt_line'] for x in r['matches']} for n,r in rows.items()}
-            gained=sorted(matched['E03_S']-matched['B0']);lost=sorted(matched['B0']-matched['E03_S'])
+            gained=sorted(matched[arm]-matched['B0']);lost=sorted(matched['B0']-matched[arm])
             diff.append(dict(video_id=vid,angle=m['angle'],gained_gt=[gt[i-1] for i in gained],lost_gt=[gt[i-1] for i in lost],
-                base={k:rows['B0'][k] for k in ('tp','fp','fn')},candidate={k:rows['E03_S'][k] for k in ('tp','fp','fn')},
+                base={k:rows['B0'][k] for k in ('tp','fp','fn')},candidate={k:rows[arm][k] for k in ('tp','fp','fn')},
                 candidate_count=len(diagnostics[vid]['candidates']),
                 suppressed_gap=len(diagnostics[vid]['suppressed_gap']),
                 peak_context_incomplete_selected=diagnostics[vid]['incomplete_context_selected']))
         false_rows=[]
-        for r in reports['E03_S']['per_video']:
+        for r in reports[arm]['per_video']:
             vid=r['video_id'];selected={p['frame_id']:p for p in diagnostics[vid]['selected']}
             for lineno in r['fp_prediction_lines']:
                 p=candidate[lineno-1];detail=selected[p['frame_id']]
@@ -166,7 +169,7 @@ def main():
             reports={n:dict(aggregate=r['aggregate_event_metrics'],per_angle=r['per_angle'],
                            accuracy_out_of_75=r['scores']['accuracy_out_of_75'],
                            full_inference_fps=None,total_out_of_100=None) for n,r in reports.items()},
-            accuracy_delta=reports['E03_S']['scores']['accuracy_out_of_75']-reports['B0']['scores']['accuracy_out_of_75'],
+            accuracy_delta=reports[arm]['scores']['accuracy_out_of_75']-reports['B0']['scores']['accuracy_out_of_75'],
             gained_gt=sum(len(r['gained_gt']) for r in diff),lost_gt=sum(len(r['lost_gt']) for r in diff),
             parameter_search=False,new_training_runs=0,new_GPU_inference_runs=0,server_access=False)
         dump(run/'comparison.json',comparison)
