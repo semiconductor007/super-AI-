@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "experiment_id": "20261011_followup_plan",
+  "prepared_date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "source_commit": "d9d64e60f42d79ddfab5164704bf1da5112b93ee",
+  "status": "plan_prepared_not_executed",
+  "default_entrypoint": "participant.solution:Solution",
+  "default_changed": false,
+  "historical_comparison_entrypoints": [
+    "participant.solution:Solution",
+    "participant.contact_lazy_v3.solution:Solution",
+    "participant.official_contact_v1.solution:Solution"
+  ],
+  "prerequisites": [
+    {
+      "id": "D00",
+      "status": "pending",
+      "requirement": "Review all 13 spatial mismatch cases; clarify temporal/spatial label uncertainty before affected algorithm trials."
+    },
+    {
+      "id": "B00",
+      "status": "pending",
+      "requirement": "Verify code, effective configuration, assets, frame mapping and original run receipts."
+    },
+    {
+      "id": "D01",
+      "status": "pending",
+      "requirement": "Cache representative raw heatmaps, all candidates, component identity and window/coordinate mapping when required."
+    }
+  ],
+  "recommended_order": [
+    "D00",
+    "B00",
+    "D01",
+    "E01",
+    "E01b",
+    "E02",
+    "E05",
+    "E03",
+    "E06",
+    "E04",
+    "C01"
+  ],
+  "execution_policy": "Run sequentially when the targeted error mode and measurement prerequisites are established; preserve failed runs.",
+  "main_trials": [
+    {
+      "id": "E01",
+      "name": "official_connected_component_decode",
+      "comparison": "official_native",
+      "unique_change": "Separate thresholded regions and select highest peak; keep detector package and original event rule fixed.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E01b",
+      "name": "selected_region_center_estimation",
+      "comparison": "same_selected_component",
+      "unique_change": "Compare region centroid with peak-neighborhood centroid; candidate identity/confidence fixed.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E02",
+      "name": "short_track_candidate_association",
+      "comparison": "trained_BlurBall_candidates",
+      "unique_change": "Replace highest-mass per-frame choice with association; no simultaneous smoothing or interpolation.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E03",
+      "name": "replace_residual_y_impulse_gate",
+      "comparison": "same_A0_track",
+      "unique_change": "Replace only image-Y impulse gate; prior 2D event experiments already exist.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E04",
+      "name": "joint_xy_segmentation_event_generation",
+      "comparison": "same_detection_cache",
+      "unique_change": "Generate candidates using joint segmentation; distinct from rejected SG/ranking-only fits.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E05",
+      "name": "spatiotemporal_event_merge",
+      "comparison": "fixed_A0_candidates_and_pose_evidence",
+      "unique_change": "Compare existing 6-frame temporal NMS with local spatial/segment merging.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    },
+    {
+      "id": "E06",
+      "name": "table_region_soft_prior",
+      "comparison": "fixed_table_observations",
+      "unique_change": "Compare hard rejection with soft score; previous guard remains non-adopted.",
+      "status": "planned",
+      "scores": null,
+      "full_runtime_fps": null,
+      "adopted": false
+    }
+  ],
+  "later_options": [
+    {
+      "id": "L01",
+      "name": "event_model_with_new_discriminative_inputs",
+      "status": "conditional_restart",
+      "prior_TCN_and_fusion_not_adopted": true
+    },
+    {
+      "id": "L02",
+      "name": "pretrained_vs_epoch8_weight_only_control",
+      "status": "planned",
+      "detector_runtime_and_A0_fixed": true
+    },
+    {
+      "id": "L03",
+      "name": "calibrated_3d_trajectory",
+      "status": "long_term_option"
+    }
+  ],
+  "evaluation": {
+    "frame_tolerance": 1,
+    "pixel_tolerance": 50,
+    "matching": "maximum_cardinality_one_to_one",
+    "public_accuracy_points": "25*(F1_0+F1_45+F1_90)",
+    "ignore_policy": "Reuse frozen local scorer; hidden official implementation is unconfirmed.",
+    "incomplete_external_labels": "Known-label subset matching/recall only; no whole-video FP/precision/F1.",
+    "five_reviewed_windows": "Conditional development diagnostic, not independent holdout.",
+    "holdout_status": "Credible unseen confirmation material not prepared by this plan.",
+    "cache_replay_fps_is_submission_fps": false
+  },
+  "new_training_runs": 0,
+  "new_gpu_inference_runs": 0,
+  "new_scoring_runs": 0,
+  "server_connected": false,
+  "platform_submitted": false,
+  "results": null
+}
