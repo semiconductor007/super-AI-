@@ -1,0 +1,3426 @@
+{
+  "status": "completed",
+  "scope": "official-native baseline replay and observation support, not an E03 score",
+  "started_at": "2026-10-11T17:04:07.980503+08:00",
+  "ended_at": "2026-10-11T17:04:08.870953+08:00",
+  "code_sha256": "4e870ca4a79cced0fe94cb6d0fbe141eb953eb5f58a5823164ca8b4431f2e1c6",
+  "inputs": {
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\analysis\\result_receipt_full_v2.json": "51172fb83eaf4932122066d4a5a31907595a320979dce3b3dbc5bd9388c67cfe",
+    "participant.zip": "93fa695d27596f085131756073669a5c255486a935e2c7b94ef7719270126052",
+    "participant/pingpang/participant/solution.py": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350",
+    "participant/pingpang/participant/ball_detector.py": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b",
+    "participant/pingpang/public_data/manifest.json": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "participant/pingpang/public_data/gt_public.jsonl": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_native_public/predictions.jsonl": "5d0d48f7c9d922999832fa08d58a2005691926bee1dea6d8d489f84a8001c7ef",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000001_track.jsonl": "9aa50545318d34a43d0505276fafa48267283f665547681fcd5c2e9fcc7ef666",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000010_track.jsonl": "f748b2be474a8ab1161370184faf6b46ec30e42f75636ae5d3aa1829f15b6409",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000019_track.jsonl": "4cff5f469b32701de394d718da3c3ebd1a413bc8f5cc4e1da6ff97125e64bb18",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000028_track.jsonl": "57f1738980e918d416f60f39f02593597030df27e51601164977221d29e15b22",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000037_track.jsonl": "ede8f5c3b6f1ca2bfe442a2fe0da9dfa8c1740c0b58cf7dc5bac0943067d074f",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000038_track.jsonl": "3a0264d789fba85045cb053913afd3230139ff404a5155a519e35adefd7ee483",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000047_track.jsonl": "97bef0c26e43d1b6e7f8ee0e71bd144bdb9b9afde524d822359ea44a383836b0",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000057_track.jsonl": "2b25215de517e6dae884df49de03f3e8d8a86e9d40514093664799be464930be",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000066_track.jsonl": "7f10b60547d3433a3994e49afa41cbc0df8350d7f4d19558a99afeb61e85f26a",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000075_track.jsonl": "43b23b1a1a6574022932bbc87ec14d70ba4f1692bbd356f115b0657fd6dc1d43",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000085_track.jsonl": "f9c68947bca181af08a493d1c7cec2262d7beb7fea497757c35a87f1c80d202f",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000094_track.jsonl": "c82bd0ab71ea0155270772659edadf6feea5b7b7f3b14d8b70141599e8680de0",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000095_track.jsonl": "482bbae25d30a50c16f7c27c5776b556b1019ec285a9631641a176259c37dfc0",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000106_track.jsonl": "25e25695f69cb02955da50bd515405d3be319ace39ae060df45d46e7dcf67ebc",
+    "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000117_track.jsonl": "046107ef1a9d730dd99b9a03d1768c3bae4d5007128d6a553ffb4618575bd16c"
+  },
+  "summary": {
+    "valid_gt": 92,
+    "official_predictions": 110,
+    "official_observations": 1655,
+    "matchable_gt": {
+      "any_official_point": 92,
+      "1_each_side": 89,
+      "2_each_side": 82,
+      "3_each_side": 79,
+      "native_y_before_gap": 63,
+      "native_final": 61
+    }
+  },
+  "per_angle": {
+    "0度": {
+      "valid_gt": 21,
+      "official_predictions": 28,
+      "official_observations": 472,
+      "matchable_gt": {
+        "any_official_point": 21,
+        "1_each_side": 21,
+        "2_each_side": 19,
+        "3_each_side": 17,
+        "native_y_before_gap": 10,
+        "native_final": 10
+      }
+    },
+    "45度": {
+      "valid_gt": 38,
+      "official_predictions": 49,
+      "official_observations": 672,
+      "matchable_gt": {
+        "any_official_point": 38,
+        "1_each_side": 36,
+        "2_each_side": 31,
+        "3_each_side": 31,
+        "native_y_before_gap": 29,
+        "native_final": 28
+      }
+    },
+    "90度": {
+      "valid_gt": 33,
+      "official_predictions": 33,
+      "official_observations": 511,
+      "matchable_gt": {
+        "any_official_point": 33,
+        "1_each_side": 32,
+        "2_each_side": 32,
+        "3_each_side": 31,
+        "native_y_before_gap": 24,
+        "native_final": 23
+      }
+    }
+  },
+  "by_video": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "n_frames": 125,
+      "valid_gt": 6,
+      "official_replay_exact": true,
+      "official_predictions": 5,
+      "official_observations": 97,
+      "pool_sizes": {
+        "any_official_point": 97,
+        "1_each_side": 85,
+        "2_each_side": 73,
+        "3_each_side": 63,
+        "native_y_before_gap": 6,
+        "native_final": 5
+      },
+      "matchable_gt": {
+        "any_official_point": 6,
+        "1_each_side": 6,
+        "2_each_side": 5,
+        "3_each_side": 4,
+        "native_y_before_gap": 2,
+        "native_final": 2
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 23,
+            "x": 1096.7,
+            "y": 367.69,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              22,
+              23,
+              24
+            ],
+            "1_each_side": [
+              22,
+              23,
+              24
+            ],
+            "2_each_side": [
+              23,
+              24
+            ],
+            "3_each_side": [
+              24
+            ],
+            "native_y_before_gap": [
+              23
+            ],
+            "native_final": [
+              23
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 45,
+            "x": 1005.83,
+            "y": 354.7,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              44,
+              46
+            ],
+            "1_each_side": [
+              44,
+              46
+            ],
+            "2_each_side": [
+              44,
+              46
+            ],
+            "3_each_side": [
+              46
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 58,
+            "x": 1082.14,
+            "y": 497.1,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              57,
+              58
+            ],
+            "1_each_side": [
+              57,
+              58
+            ],
+            "2_each_side": [
+              57,
+              58
+            ],
+            "3_each_side": [
+              57,
+              58
+            ],
+            "native_y_before_gap": [
+              58
+            ],
+            "native_final": [
+              58
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 66,
+            "x": 927.95,
+            "y": 354.8,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              65,
+              66,
+              67
+            ],
+            "1_each_side": [
+              65,
+              66,
+              67
+            ],
+            "2_each_side": [
+              65,
+              66,
+              67
+            ],
+            "3_each_side": [
+              65,
+              66,
+              67
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 76,
+            "x": 957.97,
+            "y": 460.37,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              76,
+              77
+            ],
+            "1_each_side": [
+              76,
+              77
+            ],
+            "2_each_side": [
+              76
+            ],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000001",
+            "frame_id": 87,
+            "x": 1103.54,
+            "y": 345.93,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              87,
+              88
+            ],
+            "1_each_side": [
+              88
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "n_frames": 116,
+      "valid_gt": 3,
+      "official_replay_exact": true,
+      "official_predictions": 7,
+      "official_observations": 96,
+      "pool_sizes": {
+        "any_official_point": 96,
+        "1_each_side": 87,
+        "2_each_side": 79,
+        "3_each_side": 71,
+        "native_y_before_gap": 7,
+        "native_final": 7
+      },
+      "matchable_gt": {
+        "any_official_point": 3,
+        "1_each_side": 3,
+        "2_each_side": 3,
+        "3_each_side": 3,
+        "native_y_before_gap": 2,
+        "native_final": 2
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000010",
+            "frame_id": 25,
+            "x": 1066.33,
+            "y": 443.53,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              24,
+              25,
+              26
+            ],
+            "1_each_side": [
+              24,
+              25,
+              26
+            ],
+            "2_each_side": [
+              24,
+              25,
+              26
+            ],
+            "3_each_side": [
+              24,
+              25,
+              26
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000010",
+            "frame_id": 35,
+            "x": 921.37,
+            "y": 368.9,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              34,
+              35,
+              36
+            ],
+            "1_each_side": [
+              34,
+              35,
+              36
+            ],
+            "2_each_side": [
+              34,
+              35,
+              36
+            ],
+            "3_each_side": [
+              34,
+              35,
+              36
+            ],
+            "native_y_before_gap": [
+              35
+            ],
+            "native_final": [
+              35
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000010",
+            "frame_id": 66,
+            "x": 969.91,
+            "y": 379.32,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              65,
+              66,
+              67
+            ],
+            "1_each_side": [
+              65,
+              66,
+              67
+            ],
+            "2_each_side": [
+              65,
+              66,
+              67
+            ],
+            "3_each_side": [
+              65,
+              66,
+              67
+            ],
+            "native_y_before_gap": [
+              66
+            ],
+            "native_final": [
+              66
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "n_frames": 178,
+      "valid_gt": 6,
+      "official_replay_exact": true,
+      "official_predictions": 6,
+      "official_observations": 134,
+      "pool_sizes": {
+        "any_official_point": 134,
+        "1_each_side": 120,
+        "2_each_side": 110,
+        "3_each_side": 98,
+        "native_y_before_gap": 8,
+        "native_final": 6
+      },
+      "matchable_gt": {
+        "any_official_point": 6,
+        "1_each_side": 6,
+        "2_each_side": 6,
+        "3_each_side": 5,
+        "native_y_before_gap": 3,
+        "native_final": 3
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 25,
+            "x": 1041.24,
+            "y": 485.83,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              24,
+              25,
+              26
+            ],
+            "1_each_side": [
+              25,
+              26
+            ],
+            "2_each_side": [
+              26
+            ],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              24
+            ],
+            "native_final": [
+              24
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 54,
+            "x": 874.69,
+            "y": 481.17,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              53,
+              54,
+              55
+            ],
+            "1_each_side": [
+              53,
+              54,
+              55
+            ],
+            "2_each_side": [
+              54,
+              55
+            ],
+            "3_each_side": [
+              55
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 67,
+            "x": 1090.35,
+            "y": 603.29,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              66,
+              67,
+              68
+            ],
+            "1_each_side": [
+              66,
+              67,
+              68
+            ],
+            "2_each_side": [
+              66,
+              67
+            ],
+            "3_each_side": [
+              66
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 77,
+            "x": 968.82,
+            "y": 469.96,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              76,
+              77
+            ],
+            "1_each_side": [
+              76,
+              77
+            ],
+            "2_each_side": [
+              76,
+              77
+            ],
+            "3_each_side": [
+              76,
+              77
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 90,
+            "x": 860.71,
+            "y": 586.02,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              89,
+              90,
+              91
+            ],
+            "1_each_side": [
+              89,
+              90,
+              91
+            ],
+            "2_each_side": [
+              89,
+              90,
+              91
+            ],
+            "3_each_side": [
+              89,
+              90,
+              91
+            ],
+            "native_y_before_gap": [
+              90
+            ],
+            "native_final": [
+              90
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000019",
+            "frame_id": 115,
+            "x": 967.05,
+            "y": 467.84,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              114,
+              115,
+              116
+            ],
+            "1_each_side": [
+              114,
+              115,
+              116
+            ],
+            "2_each_side": [
+              114,
+              115,
+              116
+            ],
+            "3_each_side": [
+              114,
+              115,
+              116
+            ],
+            "native_y_before_gap": [
+              114
+            ],
+            "native_final": [
+              114
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "n_frames": 101,
+      "valid_gt": 2,
+      "official_replay_exact": true,
+      "official_predictions": 5,
+      "official_observations": 66,
+      "pool_sizes": {
+        "any_official_point": 66,
+        "1_each_side": 54,
+        "2_each_side": 48,
+        "3_each_side": 43,
+        "native_y_before_gap": 7,
+        "native_final": 5
+      },
+      "matchable_gt": {
+        "any_official_point": 2,
+        "1_each_side": 2,
+        "2_each_side": 1,
+        "3_each_side": 1,
+        "native_y_before_gap": 1,
+        "native_final": 1
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000028",
+            "frame_id": 35,
+            "x": 893.61,
+            "y": 600.73,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              35,
+              36
+            ],
+            "1_each_side": [
+              36
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000028",
+            "frame_id": 58,
+            "x": 914.29,
+            "y": 582.52,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              57,
+              58,
+              59
+            ],
+            "1_each_side": [
+              57,
+              58,
+              59
+            ],
+            "2_each_side": [
+              57,
+              58,
+              59
+            ],
+            "3_each_side": [
+              57,
+              58,
+              59
+            ],
+            "native_y_before_gap": [
+              58
+            ],
+            "native_final": [
+              58
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "n_frames": 95,
+      "valid_gt": 4,
+      "official_replay_exact": true,
+      "official_predictions": 5,
+      "official_observations": 79,
+      "pool_sizes": {
+        "any_official_point": 79,
+        "1_each_side": 73,
+        "2_each_side": 67,
+        "3_each_side": 61,
+        "native_y_before_gap": 5,
+        "native_final": 5
+      },
+      "matchable_gt": {
+        "any_official_point": 4,
+        "1_each_side": 4,
+        "2_each_side": 4,
+        "3_each_side": 4,
+        "native_y_before_gap": 2,
+        "native_final": 2
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000037",
+            "frame_id": 25,
+            "x": 904.07,
+            "y": 414.81,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              24,
+              25,
+              26
+            ],
+            "1_each_side": [
+              24,
+              25,
+              26
+            ],
+            "2_each_side": [
+              24,
+              25,
+              26
+            ],
+            "3_each_side": [
+              25,
+              26
+            ],
+            "native_y_before_gap": [
+              25
+            ],
+            "native_final": [
+              25
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000037",
+            "frame_id": 34,
+            "x": 1001.64,
+            "y": 486.99,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              33,
+              34,
+              35
+            ],
+            "1_each_side": [
+              33,
+              34,
+              35
+            ],
+            "2_each_side": [
+              33,
+              34,
+              35
+            ],
+            "3_each_side": [
+              33,
+              34,
+              35
+            ],
+            "native_y_before_gap": [
+              35
+            ],
+            "native_final": [
+              35
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000037",
+            "frame_id": 45,
+            "x": 957.38,
+            "y": 401.94,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              44,
+              45,
+              46
+            ],
+            "1_each_side": [
+              44,
+              45,
+              46
+            ],
+            "2_each_side": [
+              44,
+              45,
+              46
+            ],
+            "3_each_side": [
+              44,
+              45,
+              46
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000037",
+            "frame_id": 64,
+            "x": 1104.7,
+            "y": 392.26,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              63,
+              64,
+              65
+            ],
+            "1_each_side": [
+              63,
+              64,
+              65
+            ],
+            "2_each_side": [
+              63,
+              64,
+              65
+            ],
+            "3_each_side": [
+              64,
+              65
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "n_frames": 197,
+      "valid_gt": 6,
+      "official_replay_exact": true,
+      "official_predictions": 9,
+      "official_observations": 134,
+      "pool_sizes": {
+        "any_official_point": 134,
+        "1_each_side": 117,
+        "2_each_side": 101,
+        "3_each_side": 87,
+        "native_y_before_gap": 10,
+        "native_final": 9
+      },
+      "matchable_gt": {
+        "any_official_point": 6,
+        "1_each_side": 6,
+        "2_each_side": 5,
+        "3_each_side": 5,
+        "native_y_before_gap": 4,
+        "native_final": 4
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 60,
+            "x": 843.49,
+            "y": 457.05,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              59,
+              60
+            ],
+            "1_each_side": [
+              59,
+              60
+            ],
+            "2_each_side": [
+              59,
+              60
+            ],
+            "3_each_side": [
+              59,
+              60
+            ],
+            "native_y_before_gap": [
+              59
+            ],
+            "native_final": [
+              59
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 77,
+            "x": 781.13,
+            "y": 616.38,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              76,
+              77
+            ],
+            "1_each_side": [
+              76
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              77
+            ],
+            "native_final": [
+              77
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 92,
+            "x": 911.72,
+            "y": 466.45,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              91,
+              92,
+              93
+            ],
+            "1_each_side": [
+              91,
+              92,
+              93
+            ],
+            "2_each_side": [
+              91,
+              92,
+              93
+            ],
+            "3_each_side": [
+              91,
+              92,
+              93
+            ],
+            "native_y_before_gap": [
+              92
+            ],
+            "native_final": [
+              92
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 112,
+            "x": 908.91,
+            "y": 607.1,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              112,
+              113
+            ],
+            "1_each_side": [
+              112,
+              113
+            ],
+            "2_each_side": [
+              112,
+              113
+            ],
+            "3_each_side": [
+              112
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 129,
+            "x": 999.72,
+            "y": 466.49,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              128,
+              129
+            ],
+            "1_each_side": [
+              128,
+              129
+            ],
+            "2_each_side": [
+              128,
+              129
+            ],
+            "3_each_side": [
+              128,
+              129
+            ],
+            "native_y_before_gap": [
+              129
+            ],
+            "native_final": [
+              129
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000038",
+            "frame_id": 142,
+            "x": 574.36,
+            "y": 588.37,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              142
+            ],
+            "1_each_side": [
+              142
+            ],
+            "2_each_side": [
+              142
+            ],
+            "3_each_side": [
+              142
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "n_frames": 89,
+      "valid_gt": 3,
+      "official_replay_exact": true,
+      "official_predictions": 5,
+      "official_observations": 48,
+      "pool_sizes": {
+        "any_official_point": 48,
+        "1_each_side": 34,
+        "2_each_side": 24,
+        "3_each_side": 18,
+        "native_y_before_gap": 8,
+        "native_final": 5
+      },
+      "matchable_gt": {
+        "any_official_point": 3,
+        "1_each_side": 3,
+        "2_each_side": 1,
+        "3_each_side": 1,
+        "native_y_before_gap": 3,
+        "native_final": 3
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000047",
+            "frame_id": 10,
+            "x": 1168.19,
+            "y": 530.1,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              9,
+              10,
+              11
+            ],
+            "1_each_side": [
+              9,
+              10,
+              11
+            ],
+            "2_each_side": [
+              10,
+              11
+            ],
+            "3_each_side": [
+              11
+            ],
+            "native_y_before_gap": [
+              10
+            ],
+            "native_final": [
+              10
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000047",
+            "frame_id": 36,
+            "x": 1207.79,
+            "y": 544.08,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              35,
+              36
+            ],
+            "1_each_side": [
+              35
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              36
+            ],
+            "native_final": [
+              36
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000047",
+            "frame_id": 63,
+            "x": 1137.07,
+            "y": 515.62,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              62,
+              63
+            ],
+            "1_each_side": [
+              62
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              63
+            ],
+            "native_final": [
+              63
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "n_frames": 131,
+      "valid_gt": 7,
+      "official_replay_exact": true,
+      "official_predictions": 8,
+      "official_observations": 123,
+      "pool_sizes": {
+        "any_official_point": 123,
+        "1_each_side": 121,
+        "2_each_side": 119,
+        "3_each_side": 117,
+        "native_y_before_gap": 12,
+        "native_final": 8
+      },
+      "matchable_gt": {
+        "any_official_point": 7,
+        "1_each_side": 7,
+        "2_each_side": 7,
+        "3_each_side": 7,
+        "native_y_before_gap": 6,
+        "native_final": 5
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 10,
+            "x": 880.61,
+            "y": 565.97,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              9,
+              10,
+              11
+            ],
+            "1_each_side": [
+              9,
+              10,
+              11
+            ],
+            "2_each_side": [
+              9,
+              10,
+              11
+            ],
+            "3_each_side": [
+              9,
+              10,
+              11
+            ],
+            "native_y_before_gap": [
+              10
+            ],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 20,
+            "x": 1091.33,
+            "y": 490.51,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              19,
+              20,
+              21
+            ],
+            "1_each_side": [
+              19,
+              20,
+              21
+            ],
+            "2_each_side": [
+              19,
+              20,
+              21
+            ],
+            "3_each_side": [
+              19,
+              20,
+              21
+            ],
+            "native_y_before_gap": [
+              20
+            ],
+            "native_final": [
+              20
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 33,
+            "x": 996.26,
+            "y": 552.25,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              32,
+              33,
+              34
+            ],
+            "1_each_side": [
+              32,
+              33,
+              34
+            ],
+            "2_each_side": [
+              32,
+              33,
+              34
+            ],
+            "3_each_side": [
+              32,
+              33,
+              34
+            ],
+            "native_y_before_gap": [
+              33
+            ],
+            "native_final": [
+              33
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 50,
+            "x": 1319.69,
+            "y": 496.39,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              49,
+              50,
+              51
+            ],
+            "1_each_side": [
+              49,
+              50,
+              51
+            ],
+            "2_each_side": [
+              49,
+              50,
+              51
+            ],
+            "3_each_side": [
+              49,
+              50,
+              51
+            ],
+            "native_y_before_gap": [
+              50
+            ],
+            "native_final": [
+              50
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 64,
+            "x": 1143.28,
+            "y": 600.27,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              64
+            ],
+            "1_each_side": [
+              64
+            ],
+            "2_each_side": [
+              64
+            ],
+            "3_each_side": [
+              64
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 86,
+            "x": 1116.81,
+            "y": 474.83,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              85,
+              86,
+              87
+            ],
+            "1_each_side": [
+              85,
+              86,
+              87
+            ],
+            "2_each_side": [
+              85,
+              86,
+              87
+            ],
+            "3_each_side": [
+              85,
+              86,
+              87
+            ],
+            "native_y_before_gap": [
+              86
+            ],
+            "native_final": [
+              86
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000057",
+            "frame_id": 107,
+            "x": 861.99,
+            "y": 573.81,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              107,
+              108
+            ],
+            "1_each_side": [
+              107,
+              108
+            ],
+            "2_each_side": [
+              107,
+              108
+            ],
+            "3_each_side": [
+              107,
+              108
+            ],
+            "native_y_before_gap": [
+              108
+            ],
+            "native_final": [
+              108
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "n_frames": 113,
+      "valid_gt": 7,
+      "official_replay_exact": true,
+      "official_predictions": 7,
+      "official_observations": 80,
+      "pool_sizes": {
+        "any_official_point": 80,
+        "1_each_side": 70,
+        "2_each_side": 64,
+        "3_each_side": 58,
+        "native_y_before_gap": 8,
+        "native_final": 7
+      },
+      "matchable_gt": {
+        "any_official_point": 7,
+        "1_each_side": 6,
+        "2_each_side": 6,
+        "3_each_side": 6,
+        "native_y_before_gap": 5,
+        "native_final": 5
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 2,
+            "x": 1033.51,
+            "y": 570.87,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              3
+            ],
+            "1_each_side": [],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 13,
+            "x": 1097.21,
+            "y": 500.31,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              12,
+              13,
+              14
+            ],
+            "1_each_side": [
+              12,
+              13,
+              14
+            ],
+            "2_each_side": [
+              13,
+              14
+            ],
+            "3_each_side": [
+              14
+            ],
+            "native_y_before_gap": [
+              13
+            ],
+            "native_final": [
+              13
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 38,
+            "x": 1154.74,
+            "y": 519.09,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              37,
+              38,
+              39
+            ],
+            "1_each_side": [
+              37,
+              38,
+              39
+            ],
+            "2_each_side": [
+              37,
+              38
+            ],
+            "3_each_side": [
+              37
+            ],
+            "native_y_before_gap": [
+              37
+            ],
+            "native_final": [
+              37
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 50,
+            "x": 810.05,
+            "y": 571.85,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              50
+            ],
+            "1_each_side": [
+              50
+            ],
+            "2_each_side": [
+              50
+            ],
+            "3_each_side": [
+              50
+            ],
+            "native_y_before_gap": [
+              50
+            ],
+            "native_final": [
+              50
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 64,
+            "x": 1347.14,
+            "y": 497.37,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              64
+            ],
+            "1_each_side": [
+              64
+            ],
+            "2_each_side": [
+              64
+            ],
+            "3_each_side": [
+              64
+            ],
+            "native_y_before_gap": [
+              64
+            ],
+            "native_final": [
+              64
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 74,
+            "x": 1090.35,
+            "y": 613.99,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              74
+            ],
+            "1_each_side": [
+              74
+            ],
+            "2_each_side": [
+              74
+            ],
+            "3_each_side": [
+              74
+            ],
+            "native_y_before_gap": [
+              74
+            ],
+            "native_final": [
+              74
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000066",
+            "frame_id": 83,
+            "x": 1174.64,
+            "y": 473.85,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              82,
+              84
+            ],
+            "1_each_side": [
+              82,
+              84
+            ],
+            "2_each_side": [
+              82,
+              84
+            ],
+            "3_each_side": [
+              82,
+              84
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "n_frames": 68,
+      "valid_gt": 4,
+      "official_replay_exact": true,
+      "official_predictions": 4,
+      "official_observations": 64,
+      "pool_sizes": {
+        "any_official_point": 64,
+        "1_each_side": 62,
+        "2_each_side": 60,
+        "3_each_side": 58,
+        "native_y_before_gap": 6,
+        "native_final": 4
+      },
+      "matchable_gt": {
+        "any_official_point": 4,
+        "1_each_side": 4,
+        "2_each_side": 4,
+        "3_each_side": 4,
+        "native_y_before_gap": 4,
+        "native_final": 4
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000075",
+            "frame_id": 7,
+            "x": 1156.02,
+            "y": 463.07,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              6,
+              7,
+              8
+            ],
+            "1_each_side": [
+              6,
+              7,
+              8
+            ],
+            "2_each_side": [
+              6,
+              7,
+              8
+            ],
+            "3_each_side": [
+              6,
+              7,
+              8
+            ],
+            "native_y_before_gap": [
+              7
+            ],
+            "native_final": [
+              7
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000075",
+            "frame_id": 18,
+            "x": 1143.28,
+            "y": 548.33,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              17,
+              18,
+              19
+            ],
+            "1_each_side": [
+              17,
+              18,
+              19
+            ],
+            "2_each_side": [
+              17,
+              18,
+              19
+            ],
+            "3_each_side": [
+              17,
+              18,
+              19
+            ],
+            "native_y_before_gap": [
+              18
+            ],
+            "native_final": [
+              18
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000075",
+            "frame_id": 32,
+            "x": 1306.95,
+            "y": 479.73,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              31,
+              32,
+              33
+            ],
+            "1_each_side": [
+              31,
+              32,
+              33
+            ],
+            "2_each_side": [
+              31,
+              32,
+              33
+            ],
+            "3_each_side": [
+              31,
+              32,
+              33
+            ],
+            "native_y_before_gap": [
+              32
+            ],
+            "native_final": [
+              32
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000075",
+            "frame_id": 49,
+            "x": 1034.49,
+            "y": 554.21,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              49,
+              50
+            ],
+            "1_each_side": [
+              49,
+              50
+            ],
+            "2_each_side": [
+              49,
+              50
+            ],
+            "3_each_side": [
+              49,
+              50
+            ],
+            "native_y_before_gap": [
+              50
+            ],
+            "native_final": [
+              50
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "n_frames": 208,
+      "valid_gt": 6,
+      "official_replay_exact": true,
+      "official_predictions": 11,
+      "official_observations": 159,
+      "pool_sizes": {
+        "any_official_point": 159,
+        "1_each_side": 141,
+        "2_each_side": 129,
+        "3_each_side": 117,
+        "native_y_before_gap": 14,
+        "native_final": 11
+      },
+      "matchable_gt": {
+        "any_official_point": 6,
+        "1_each_side": 6,
+        "2_each_side": 5,
+        "3_each_side": 5,
+        "native_y_before_gap": 4,
+        "native_final": 4
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 7,
+            "x": 1081.53,
+            "y": 422.89,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              6,
+              7,
+              8
+            ],
+            "1_each_side": [
+              6,
+              7,
+              8
+            ],
+            "2_each_side": [
+              6,
+              7,
+              8
+            ],
+            "3_each_side": [
+              6,
+              7,
+              8
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 16,
+            "x": 1029.59,
+            "y": 568.91,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              15,
+              16,
+              17
+            ],
+            "1_each_side": [
+              15,
+              16,
+              17
+            ],
+            "2_each_side": [
+              15,
+              16,
+              17
+            ],
+            "3_each_side": [
+              15,
+              16,
+              17
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 52,
+            "x": 1142.3,
+            "y": 447.39,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              51,
+              52,
+              53
+            ],
+            "1_each_side": [
+              51,
+              52,
+              53
+            ],
+            "2_each_side": [
+              51,
+              52,
+              53
+            ],
+            "3_each_side": [
+              51,
+              52,
+              53
+            ],
+            "native_y_before_gap": [
+              52
+            ],
+            "native_final": [
+              52
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 65,
+            "x": 911.98,
+            "y": 511.09,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              65
+            ],
+            "1_each_side": [
+              65
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              65
+            ],
+            "native_final": [
+              65
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 113,
+            "x": 1315.77,
+            "y": 465.03,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              113,
+              114
+            ],
+            "1_each_side": [
+              113,
+              114
+            ],
+            "2_each_side": [
+              113,
+              114
+            ],
+            "3_each_side": [
+              113,
+              114
+            ],
+            "native_y_before_gap": [
+              113
+            ],
+            "native_final": [
+              113
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000085",
+            "frame_id": 128,
+            "x": 867.87,
+            "y": 501.29,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              128
+            ],
+            "1_each_side": [
+              128
+            ],
+            "2_each_side": [
+              128
+            ],
+            "3_each_side": [
+              128
+            ],
+            "native_y_before_gap": [
+              128
+            ],
+            "native_final": [
+              128
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "n_frames": 98,
+      "valid_gt": 5,
+      "official_replay_exact": true,
+      "official_predictions": 5,
+      "official_observations": 64,
+      "pool_sizes": {
+        "any_official_point": 64,
+        "1_each_side": 54,
+        "2_each_side": 44,
+        "3_each_side": 36,
+        "native_y_before_gap": 6,
+        "native_final": 5
+      },
+      "matchable_gt": {
+        "any_official_point": 5,
+        "1_each_side": 4,
+        "2_each_side": 3,
+        "3_each_side": 3,
+        "native_y_before_gap": 3,
+        "native_final": 3
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000094",
+            "frame_id": 43,
+            "x": 1120.74,
+            "y": 560.09,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              43,
+              44
+            ],
+            "1_each_side": [
+              44
+            ],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000094",
+            "frame_id": 52,
+            "x": 901.19,
+            "y": 486.59,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              51,
+              52,
+              53
+            ],
+            "1_each_side": [
+              51,
+              52,
+              53
+            ],
+            "2_each_side": [
+              51,
+              52,
+              53
+            ],
+            "3_each_side": [
+              51,
+              52,
+              53
+            ],
+            "native_y_before_gap": [
+              52
+            ],
+            "native_final": [
+              52
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000094",
+            "frame_id": 67,
+            "x": 1191.3,
+            "y": 564.01,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              66,
+              67,
+              68
+            ],
+            "1_each_side": [
+              66,
+              67,
+              68
+            ],
+            "2_each_side": [
+              66,
+              67,
+              68
+            ],
+            "3_each_side": [
+              66,
+              67,
+              68
+            ],
+            "native_y_before_gap": [
+              67
+            ],
+            "native_final": [
+              67
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000094",
+            "frame_id": 79,
+            "x": 787.5,
+            "y": 442.49,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              78
+            ],
+            "1_each_side": [],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              78
+            ],
+            "native_final": [
+              78
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000094",
+            "frame_id": 87,
+            "x": 1004.1,
+            "y": 577.73,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              86,
+              87,
+              88
+            ],
+            "1_each_side": [
+              86,
+              87,
+              88
+            ],
+            "2_each_side": [
+              86,
+              87,
+              88
+            ],
+            "3_each_side": [
+              86,
+              87,
+              88
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "n_frames": 221,
+      "valid_gt": 15,
+      "official_replay_exact": true,
+      "official_predictions": 14,
+      "official_observations": 210,
+      "pool_sizes": {
+        "any_official_point": 210,
+        "1_each_side": 204,
+        "2_each_side": 198,
+        "3_each_side": 192,
+        "native_y_before_gap": 16,
+        "native_final": 14
+      },
+      "matchable_gt": {
+        "any_official_point": 15,
+        "1_each_side": 15,
+        "2_each_side": 15,
+        "3_each_side": 14,
+        "native_y_before_gap": 12,
+        "native_final": 12
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 6,
+            "x": 1083.78,
+            "y": 694.44,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              5,
+              6,
+              7
+            ],
+            "1_each_side": [
+              5,
+              6,
+              7
+            ],
+            "2_each_side": [
+              5,
+              6,
+              7
+            ],
+            "3_each_side": [
+              5,
+              6,
+              7
+            ],
+            "native_y_before_gap": [
+              6
+            ],
+            "native_final": [
+              6
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 16,
+            "x": 874.03,
+            "y": 690.68,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              15,
+              16,
+              17
+            ],
+            "1_each_side": [
+              15,
+              16,
+              17
+            ],
+            "2_each_side": [
+              15,
+              16,
+              17
+            ],
+            "3_each_side": [
+              15,
+              16,
+              17
+            ],
+            "native_y_before_gap": [
+              16
+            ],
+            "native_final": [
+              16
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 32,
+            "x": 1048.37,
+            "y": 674.57,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              31,
+              32,
+              33
+            ],
+            "1_each_side": [
+              31,
+              32,
+              33
+            ],
+            "2_each_side": [
+              31,
+              32,
+              33
+            ],
+            "3_each_side": [
+              31,
+              32,
+              33
+            ],
+            "native_y_before_gap": [
+              32
+            ],
+            "native_final": [
+              32
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 50,
+            "x": 756.01,
+            "y": 636.45,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              49,
+              50,
+              51
+            ],
+            "1_each_side": [
+              49,
+              50
+            ],
+            "2_each_side": [
+              49
+            ],
+            "3_each_side": [],
+            "native_y_before_gap": [
+              49
+            ],
+            "native_final": [
+              49
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 63,
+            "x": 1128.23,
+            "y": 682.76,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              63,
+              64
+            ],
+            "1_each_side": [
+              63,
+              64
+            ],
+            "2_each_side": [
+              63,
+              64
+            ],
+            "3_each_side": [
+              63,
+              64
+            ],
+            "native_y_before_gap": [
+              64
+            ],
+            "native_final": [
+              64
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 74,
+            "x": 793.99,
+            "y": 673.43,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              73,
+              74
+            ],
+            "1_each_side": [
+              73,
+              74
+            ],
+            "2_each_side": [
+              73,
+              74
+            ],
+            "3_each_side": [
+              73,
+              74
+            ],
+            "native_y_before_gap": [
+              74
+            ],
+            "native_final": [
+              74
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 84,
+            "x": 1129.23,
+            "y": 627.77,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              84,
+              85
+            ],
+            "1_each_side": [
+              84,
+              85
+            ],
+            "2_each_side": [
+              84,
+              85
+            ],
+            "3_each_side": [
+              84,
+              85
+            ],
+            "native_y_before_gap": [
+              84
+            ],
+            "native_final": [
+              84
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 95,
+            "x": 803.12,
+            "y": 688.75,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              95,
+              96
+            ],
+            "1_each_side": [
+              95,
+              96
+            ],
+            "2_each_side": [
+              95,
+              96
+            ],
+            "3_each_side": [
+              95,
+              96
+            ],
+            "native_y_before_gap": [
+              96
+            ],
+            "native_final": [
+              96
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 107,
+            "x": 1100.02,
+            "y": 672.78,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              107
+            ],
+            "1_each_side": [
+              107
+            ],
+            "2_each_side": [
+              107
+            ],
+            "3_each_side": [
+              107
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 118,
+            "x": 846.52,
+            "y": 638.1,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              118,
+              119
+            ],
+            "1_each_side": [
+              118,
+              119
+            ],
+            "2_each_side": [
+              118,
+              119
+            ],
+            "3_each_side": [
+              118,
+              119
+            ],
+            "native_y_before_gap": [
+              118
+            ],
+            "native_final": [
+              118
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 131,
+            "x": 1107.99,
+            "y": 698.28,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              131
+            ],
+            "1_each_side": [
+              131
+            ],
+            "2_each_side": [
+              131
+            ],
+            "3_each_side": [
+              131
+            ],
+            "native_y_before_gap": [
+              131
+            ],
+            "native_final": [
+              131
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 142,
+            "x": 829.79,
+            "y": 681.24,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              141,
+              142
+            ],
+            "1_each_side": [
+              141,
+              142
+            ],
+            "2_each_side": [
+              141,
+              142
+            ],
+            "3_each_side": [
+              141,
+              142
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 155,
+            "x": 1074.75,
+            "y": 651.54,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              155
+            ],
+            "1_each_side": [
+              155
+            ],
+            "2_each_side": [
+              155
+            ],
+            "3_each_side": [
+              155
+            ],
+            "native_y_before_gap": [
+              155
+            ],
+            "native_final": [
+              155
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 170,
+            "x": 756.15,
+            "y": 642.2,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              169,
+              170
+            ],
+            "1_each_side": [
+              169,
+              170
+            ],
+            "2_each_side": [
+              169,
+              170
+            ],
+            "3_each_side": [
+              169,
+              170
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000095",
+            "frame_id": 178,
+            "x": 1109.78,
+            "y": 634.65,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              178
+            ],
+            "1_each_side": [
+              178
+            ],
+            "2_each_side": [
+              178
+            ],
+            "3_each_side": [
+              178
+            ],
+            "native_y_before_gap": [
+              178
+            ],
+            "native_final": [
+              178
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "n_frames": 191,
+      "valid_gt": 11,
+      "official_replay_exact": true,
+      "official_predictions": 9,
+      "official_observations": 141,
+      "pool_sizes": {
+        "any_official_point": 141,
+        "1_each_side": 127,
+        "2_each_side": 113,
+        "3_each_side": 95,
+        "native_y_before_gap": 12,
+        "native_final": 9
+      },
+      "matchable_gt": {
+        "any_official_point": 11,
+        "1_each_side": 10,
+        "2_each_side": 10,
+        "3_each_side": 10,
+        "native_y_before_gap": 7,
+        "native_final": 7
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 7,
+            "x": 1139.24,
+            "y": 486.59,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              8
+            ],
+            "1_each_side": [],
+            "2_each_side": [],
+            "3_each_side": [],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 18,
+            "x": 906.39,
+            "y": 527.57,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              17,
+              18,
+              19
+            ],
+            "1_each_side": [
+              17,
+              18,
+              19
+            ],
+            "2_each_side": [
+              17,
+              18,
+              19
+            ],
+            "3_each_side": [
+              17,
+              18,
+              19
+            ],
+            "native_y_before_gap": [
+              18
+            ],
+            "native_final": [
+              18
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 30,
+            "x": 1053.09,
+            "y": 494.68,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              29,
+              30,
+              31
+            ],
+            "1_each_side": [
+              29,
+              30,
+              31
+            ],
+            "2_each_side": [
+              29,
+              30,
+              31
+            ],
+            "3_each_side": [
+              29,
+              30
+            ],
+            "native_y_before_gap": [
+              30
+            ],
+            "native_final": [
+              30
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 44,
+            "x": 856.25,
+            "y": 457.14,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              43,
+              44,
+              45
+            ],
+            "1_each_side": [
+              43,
+              44,
+              45
+            ],
+            "2_each_side": [
+              43,
+              44
+            ],
+            "3_each_side": [
+              43
+            ],
+            "native_y_before_gap": [
+              44
+            ],
+            "native_final": [
+              44
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 60,
+            "x": 1095.96,
+            "y": 509.66,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              59,
+              60,
+              61
+            ],
+            "1_each_side": [
+              59,
+              60,
+              61
+            ],
+            "2_each_side": [
+              59,
+              60,
+              61
+            ],
+            "3_each_side": [
+              59,
+              60,
+              61
+            ],
+            "native_y_before_gap": [
+              61
+            ],
+            "native_final": [
+              61
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 80,
+            "x": 842.24,
+            "y": 544.17,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              79,
+              80,
+              81
+            ],
+            "1_each_side": [
+              79,
+              80,
+              81
+            ],
+            "2_each_side": [
+              79,
+              80,
+              81
+            ],
+            "3_each_side": [
+              79,
+              80,
+              81
+            ],
+            "native_y_before_gap": [
+              80
+            ],
+            "native_final": [
+              80
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 97,
+            "x": 1115.23,
+            "y": 556.98,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              96,
+              97,
+              98
+            ],
+            "1_each_side": [
+              96,
+              97,
+              98
+            ],
+            "2_each_side": [
+              96,
+              97,
+              98
+            ],
+            "3_each_side": [
+              96,
+              97,
+              98
+            ],
+            "native_y_before_gap": [
+              97
+            ],
+            "native_final": [
+              97
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 120,
+            "x": 816.08,
+            "y": 541.1,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              119,
+              120
+            ],
+            "1_each_side": [
+              119,
+              120
+            ],
+            "2_each_side": [
+              119,
+              120
+            ],
+            "3_each_side": [
+              119,
+              120
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 134,
+            "x": 1159.75,
+            "y": 485.01,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              134
+            ],
+            "1_each_side": [
+              134
+            ],
+            "2_each_side": [
+              134
+            ],
+            "3_each_side": [
+              134
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 145,
+            "x": 776.55,
+            "y": 521.37,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              145
+            ],
+            "1_each_side": [
+              145
+            ],
+            "2_each_side": [
+              145
+            ],
+            "3_each_side": [
+              145
+            ],
+            "native_y_before_gap": [
+              145
+            ],
+            "native_final": [
+              145
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000106",
+            "frame_id": 158,
+            "x": 1156.02,
+            "y": 450.65,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              159
+            ],
+            "1_each_side": [
+              159
+            ],
+            "2_each_side": [
+              159
+            ],
+            "3_each_side": [
+              159
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "n_frames": 178,
+      "valid_gt": 7,
+      "official_replay_exact": true,
+      "official_predictions": 10,
+      "official_observations": 160,
+      "pool_sizes": {
+        "any_official_point": 160,
+        "1_each_side": 156,
+        "2_each_side": 152,
+        "3_each_side": 150,
+        "native_y_before_gap": 13,
+        "native_final": 10
+      },
+      "matchable_gt": {
+        "any_official_point": 7,
+        "1_each_side": 7,
+        "2_each_side": 7,
+        "3_each_side": 7,
+        "native_y_before_gap": 5,
+        "native_final": 4
+      },
+      "gt_diagnostics": [
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 28,
+            "x": 1133.25,
+            "y": 613.98,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              28,
+              29
+            ],
+            "1_each_side": [
+              28,
+              29
+            ],
+            "2_each_side": [
+              28,
+              29
+            ],
+            "3_each_side": [
+              28,
+              29
+            ],
+            "native_y_before_gap": [
+              28
+            ],
+            "native_final": [
+              28
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 38,
+            "x": 851.39,
+            "y": 624.47,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              37,
+              38,
+              39
+            ],
+            "1_each_side": [
+              37,
+              38,
+              39
+            ],
+            "2_each_side": [
+              37,
+              38,
+              39
+            ],
+            "3_each_side": [
+              37,
+              38,
+              39
+            ],
+            "native_y_before_gap": [
+              38
+            ],
+            "native_final": [
+              38
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 57,
+            "x": 1184.38,
+            "y": 628.07,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              56,
+              57,
+              58
+            ],
+            "1_each_side": [
+              56,
+              57,
+              58
+            ],
+            "2_each_side": [
+              56,
+              57,
+              58
+            ],
+            "3_each_side": [
+              56,
+              57,
+              58
+            ],
+            "native_y_before_gap": [
+              57
+            ],
+            "native_final": [
+              57
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 78,
+            "x": 821.45,
+            "y": 627.14,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              77,
+              78
+            ],
+            "1_each_side": [
+              77,
+              78
+            ],
+            "2_each_side": [
+              77,
+              78
+            ],
+            "3_each_side": [
+              77,
+              78
+            ],
+            "native_y_before_gap": [
+              77
+            ],
+            "native_final": [
+              77
+            ]
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 89,
+            "x": 1152.19,
+            "y": 551.03,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              89
+            ],
+            "1_each_side": [
+              89
+            ],
+            "2_each_side": [
+              89
+            ],
+            "3_each_side": [
+              89
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 111,
+            "x": 757.05,
+            "y": 622.14,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              110,
+              111,
+              112
+            ],
+            "1_each_side": [
+              110,
+              111,
+              112
+            ],
+            "2_each_side": [
+              110,
+              111,
+              112
+            ],
+            "3_each_side": [
+              110,
+              111,
+              112
+            ],
+            "native_y_before_gap": [
+              111
+            ],
+            "native_final": []
+          }
+        },
+        {
+          "gt": {
+            "video_id": "v000117",
+            "frame_id": 122,
+            "x": 1048.23,
+            "y": 565.05,
+            "valid": true
+          },
+          "matchable_frames": {
+            "any_official_point": [
+              122
+            ],
+            "1_each_side": [
+              122
+            ],
+            "2_each_side": [
+              122
+            ],
+            "3_each_side": [
+              122
+            ],
+            "native_y_before_gap": [],
+            "native_final": []
+          }
+        }
+      ]
+    }
+  ],
+  "support_contract": {
+    "confidence": 0.75,
+    "side_max_span_frames": 4,
+    "adjacent_gap_max_frames": 2,
+    "center_in_side_fit": false,
+    "fps": 25,
+    "matching": "one-to-one, frame tolerance1 and distance50px"
+  },
+  "limitations": [
+    "public development set, not independent generalization evidence",
+    "GT-assisted observation opportunity counts, not candidate algorithm TP/FP",
+    "official cache extracted in hybrid historical run; native replay exactly verified on all15 videos",
+    "discarded padding detection not cached; equality proves these15 output equivalences only"
+  ],
+  "new_training_runs": 0,
+  "new_gpu_inference_runs": 0,
+  "server_access": false,
+  "final_E03_scores": null
+}
