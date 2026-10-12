@@ -1,0 +1,64 @@
+[
+  {
+    "name": "gpu_idle",
+    "command": [
+      "nvidia-smi",
+      "--query-compute-apps=pid,process_name,used_memory",
+      "--format=csv,noheader"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "name": "pingpang_integrity",
+    "command": [
+      "python",
+      "-B",
+      "participant/pingpang/integrity.py",
+      "--verify"
+    ],
+    "exit_code": 0,
+    "stdout": "完整性校验通过\n",
+    "stderr": ""
+  },
+  {
+    "name": "basketball_integrity",
+    "command": [
+      "python",
+      "-B",
+      "participant/basketball/integrity.py",
+      "--verify"
+    ],
+    "exit_code": 0,
+    "stdout": "完整性校验通过\n",
+    "stderr": ""
+  },
+  {
+    "name": "pingpang_environment",
+    "command": [
+      "python",
+      "-B",
+      "participant/pingpang/scripts/check_env.py"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS torch 契约: torch 2.1.2+cu118, cuda 可用=True\nPASS numpy 契约: numpy 1.26.4\nPASS TensorRT: TensorRT 8.6.1（import 成功即 LD_LIBRARY_PATH 契约生效）\nPASS ORT CUDA EP: onnxruntime-gpu 1.18.1, CUDA EP 可用\nPASS av/opencv: av 17.1.0, opencv 4.11.0\nPASS ffmpeg GPU 解码: /usr/bin/ffmpeg, cuda hwaccel 可用\nPASS GPU 资源: 2 卡: NVIDIA GeForce RTX 4090 23GB, NVIDIA GeForce RTX 4090 23GB\nPASS 磁盘额度: / 可用 82.7GB（评测输出限 1GB）\n\nENV CHECK ALL PASSED ✅\n",
+    "stderr": ""
+  },
+  {
+    "name": "basketball_environment",
+    "command": [
+      "python",
+      "-B",
+      "participant/basketball/scripts/check_env.py"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS torch 契约: torch 2.1.2+cu118, cuda 可用=True\nPASS numpy 契约: numpy 1.26.4\nPASS TensorRT: TensorRT 8.6.1（import 成功即 LD_LIBRARY_PATH 契约生效）\nPASS ORT CUDA EP: onnxruntime-gpu 1.18.1, CUDA EP 可用\nPASS av/opencv: av 17.1.0, opencv 4.11.0\nPASS ffmpeg GPU 解码: /usr/bin/ffmpeg, cuda hwaccel 可用\nPASS GPU 资源: 2 卡: NVIDIA GeForce RTX 4090 23GB, NVIDIA GeForce RTX 4090 23GB\nPASS 磁盘额度: / 可用 82.7GB（评测输出限 1GB）\n\nENV CHECK ALL PASSED ✅\n",
+    "stderr": ""
+  },
+  {
+    "name": "actual_cuda_tensor_compute",
+    "devices": 2,
+    "status": "passed"
+  }
+]

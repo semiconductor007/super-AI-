@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-12",
+  "timezone": "Asia/Shanghai",
+  "execution_location": "server /mnt/storage",
+  "phase": "after_completed_trial_and_evidence_transfer_before_ssh_exit",
+  "command": ["nvidia-smi", "--query-compute-apps=pid,process_name,used_memory", "--format=csv,noheader"],
+  "exit_code": 255,
+  "output": "Failed to initialize NVML: Unknown Error",
+  "captured_from_authenticated_ssh_tool_output": true,
+  "trial_status": "complete",
+  "invalidates_completed_outputs": false,
+  "current_gpu_health": "unavailable_to_verify",
+  "new_trial_started": false,
+  "repair_or_reboot_performed": false,
+  "exact_postcheck_timestamp": null,
+  "next_action": "Verify GPU recovery and official environment before E01b."
+}
