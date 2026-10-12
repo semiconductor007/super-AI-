@@ -1,0 +1,36 @@
+{
+  "experiment": "E05 official conservative release v001",
+  "frozen_before_scoring": true,
+  "parent_commit": "8f435fd18cc95501de2f29d69ef8a9e4654195ad",
+  "algorithm_parent": "original participant.solution:Solution",
+  "version": "v001",
+  "entry": "participant.e05_v001.solution:Solution",
+  "scope": "25fps 1920x1080 official Y candidates; retain every B0 output",
+  "configurations_to_score": 1,
+  "parameter_search": false,
+  "config": {
+    "reference_fps": 25,
+    "reference_width": 1920,
+    "reference_height": 1080,
+    "time_radius_sec": 0.4,
+    "separation_heat_cells": 4.0,
+    "support_each_side": 2,
+    "max_support_gap_sec": 0.08,
+    "max_step_ratio": 3.0,
+    "jump_floor_heat_cells_per_reference_frame": 1.0,
+    "valley_drop_reference_px": 2.0
+  },
+  "parameter_basis": "One declared heuristic configuration: original 10-frame radius, original 2px Y amplitude; spatial/jump limits expressed at the official 512x288 heatmap scale. Four cells, two-sided support, ratio three are engineering hypotheses, not learned or GT-calibrated values.",
+  "data": {
+    "development": "public15 reused development input and historical detector tracks",
+    "independent_confirmation": null,
+    "scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "frame_tolerance": 1,
+    "pixel_tolerance": 50
+  },
+  "stop_condition": "No net public-development gain: retain failed v001; no threshold sweep. Full GPU confirmation only for a justified candidate; no default replacement without independent evidence.",
+  "training_runs": 0,
+  "planned_detector_inference_runs": 0,
+  "full_inference_fps": null,
+  "combination_guidance": "E05 resolves candidate conflicts; improving event-class discrimination or upstream localization is usually necessary before opening more candidates. Fixed B0 Y candidates can recover only two additional GT hits on this cached development input. This is not a bound on E03/E04 combinations or hidden data."
+}
