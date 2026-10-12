@@ -1,0 +1,88 @@
+{
+  "checked_at": "2026-10-12T20:24:46.291022+08:00",
+  "status": "gpu_unavailable",
+  "checks": [
+    {
+      "command": [
+        "nvidia-smi",
+        "-L"
+      ],
+      "exit_code": 255,
+      "stdout": "Failed to initialize NVML: Unknown Error\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,process_name,used_memory",
+        "--format=csv,noheader"
+      ],
+      "exit_code": 255,
+      "stdout": "Failed to initialize NVML: Unknown Error\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "participant/pingpang/integrity.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "完整性校验通过\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "participant/basketball/integrity.py",
+        "--verify"
+      ],
+      "exit_code": 0,
+      "stdout": "完整性校验通过\n",
+      "stderr": ""
+    }
+  ],
+  "full_inference_started": false,
+  "next_experiment_started": false,
+  "server_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+  "server_git_status_before": [
+    " D AGENTS.md",
+    " M STATUS.md",
+    " D experiments/20261002_event_diagnosis/实验记录.md",
+    " D experiments/20261002_sg_timefit/实验记录.md",
+    " D experiments/20261007_candidate_rank/实验记录.md",
+    " D experiments/20261007_external_batch/实验记录.md",
+    " D experiments/20261007_tcn_controlled_trial/实验记录.md",
+    "?? experiments/20261007_candidate_rank/logs/",
+    "?? experiments/20261007_candidate_rank/runs/",
+    "?? experiments/20261007_event_rule_fusion/logs/",
+    "?? experiments/20261007_event_rule_fusion/runs/",
+    "?? experiments/20261007_external_batch/analysis/result_receipt_full_v2.json",
+    "?? experiments/20261007_external_batch/analysis/reuse_verification_full_v2.json",
+    "?? experiments/20261007_external_batch/code/launch_resume.py",
+    "?? experiments/20261007_external_batch/code/pause_after_control.py",
+    "?? experiments/20261007_external_batch/code/resume_candidate.py",
+    "?? experiments/20261007_tcn_controlled_trial/logs/",
+    "?? experiments/20261007_tcn_controlled_trial/runs/",
+    "?? experiments/20261008_detector_foundation/",
+    "?? experiments/20261008_evaluation_recovery/",
+    "?? experiments/20261009_continuous_review/",
+    "?? experiments/20261010_isolated_foundation/",
+    "?? experiments/20261010_roi_improvement/",
+    "?? experiments/20261010_window_comparison/",
+    "?? experiments/20261011_accuracy/",
+    "?? experiments/20261011_e04_segmented/",
+    "?? experiments/20261012_e01_components/",
+    "?? participant/pingpang/participant/ball_detector_e01.py",
+    "?? participant/pingpang/participant/codex_accuracy_20261011/",
+    "?? participant/pingpang/participant/codex_accuracy_fallback_20261011/",
+    "?? participant/pingpang/participant/codex_e04_20261011/",
+    "?? participant/pingpang/participant/codex_native_rules_20261010/",
+    "?? participant/pingpang/participant/codex_roi_20261010/",
+    "?? participant/pingpang/participant/official_contact_v1/",
+    "?? participant/pingpang/participant/solution_e01.py",
+    "?? participant/pingpang/participant/table_guard_v1/",
+    ""
+  ],
+  "preexisting_experiment_processes": []
+}
