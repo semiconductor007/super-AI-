@@ -1,0 +1,83 @@
+{
+  "source": "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_external\\diagnostics\\opentt_test1_25fps_events.json",
+  "source_sha256": "866afb5af85a0377406df96803c7c936f42608a7a293fb9d5a8d285308091d7a",
+  "receipt_verified": true,
+  "original_bounds": [
+    754.103271484375,
+    542.7416219711304,
+    1389.2287292480469,
+    712.1654253005981
+  ],
+  "table": {
+    "reason": "confident agreeing table detections",
+    "raw_box": [
+      774.103271484375,
+      562.7416219711304,
+      1369.2287292480469,
+      692.1654253005981
+    ],
+    "padding_pixels": 20.0,
+    "observations": [
+      {
+        "box": [
+          773.480712890625,
+          561.9623737335205,
+          1369.6300048828125,
+          692.054780960083
+        ],
+        "score": 0.9306575059890747
+      },
+      {
+        "box": [
+          307.4887161254883,
+          557.6335201263428,
+          969.7740783691406,
+          672.3233699798584
+        ],
+        "score": 0.9277374744415283
+      },
+      {
+        "box": [
+          774.725830078125,
+          563.5208702087402,
+          1368.8274536132812,
+          692.2760696411133
+        ],
+        "score": 0.9400948286056519
+      }
+    ]
+  },
+  "guarded_bounds": null,
+  "guard": {
+    "policy": "all_confident_observations_pairwise_agree",
+    "agreement_iou": 0.5,
+    "original_bounds": [
+      754.103271484375,
+      542.7416219711304,
+      1389.2287292480469,
+      712.1654253005981
+    ],
+    "observation_count": 3,
+    "disabled": true,
+    "proves_whole_table": false,
+    "pairs": [
+      {
+        "i": 0,
+        "j": 1,
+        "iou": 0.16430286561422727
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "iou": 0.9829601218260723
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "iou": 0.16171487424895795
+      }
+    ],
+    "reason": "confident_observations_disagree"
+  },
+  "scope": "historical counterexample, no new external scoring"
+}
