@@ -1,0 +1,2750 @@
+{
+  "status": "ok",
+  "started_at": "2026-10-12T23:17:55.045108+08:00",
+  "finished_at": "2026-10-12T23:17:55.665596+08:00",
+  "exit_code": 0,
+  "scope": "public15 reused development cache, read-only audit diagnostic",
+  "baseline": {
+    "tp": 61,
+    "fp": 44,
+    "fn": 31,
+    "predictions": 110,
+    "ignored_predictions": 5,
+    "per_angle": [
+      {
+        "angle": "0度",
+        "tp": 10,
+        "fp": 16,
+        "fn": 11,
+        "precision": 0.38461538461538464,
+        "recall": 0.47619047619047616,
+        "f1": 0.425531914893617
+      },
+      {
+        "angle": "45度",
+        "tp": 28,
+        "fp": 20,
+        "fn": 10,
+        "precision": 0.5833333333333334,
+        "recall": 0.7368421052631579,
+        "f1": 0.6511627906976745
+      },
+      {
+        "angle": "90度",
+        "tp": 23,
+        "fp": 8,
+        "fn": 10,
+        "precision": 0.7419354838709677,
+        "recall": 0.696969696969697,
+        "f1": 0.71875
+      }
+    ],
+    "accuracy_out_of_75": 44.886117639782285
+  },
+  "all_Y_candidates_diagnostic": {
+    "tp": 63,
+    "fp": 69,
+    "fn": 29,
+    "predictions": 138,
+    "ignored_predictions": 6,
+    "per_angle": [
+      {
+        "angle": "0度",
+        "tp": 10,
+        "fp": 21,
+        "fn": 11,
+        "precision": 0.3225806451612903,
+        "recall": 0.47619047619047616,
+        "f1": 0.38461538461538464
+      },
+      {
+        "angle": "45度",
+        "tp": 29,
+        "fp": 34,
+        "fn": 9,
+        "precision": 0.4603174603174603,
+        "recall": 0.7631578947368421,
+        "f1": 0.5742574257425742
+      },
+      {
+        "angle": "90度",
+        "tp": 24,
+        "fp": 14,
+        "fn": 9,
+        "precision": 0.631578947368421,
+        "recall": 0.7272727272727273,
+        "f1": 0.676056338028169
+      }
+    ],
+    "accuracy_out_of_75": 40.8732287096532
+  },
+  "videos": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "baseline": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.36363636363636365,
+        "predictions": 5,
+        "valid_gt": 6,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 1,
+            "prediction_frame": 23,
+            "gt_frame": 23,
+            "frame_error": 0,
+            "position_error_px": 5.370970617808219
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 4,
+            "prediction_frame": 58,
+            "gt_frame": 58,
+            "frame_error": 0,
+            "position_error_px": 12.872770849167983
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          4,
+          5
+        ],
+        "fn_gt_lines": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 2,
+        "fp": 4,
+        "fn": 4,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "predictions": 6,
+        "valid_gt": 6,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 1,
+            "prediction_frame": 23,
+            "gt_frame": 23,
+            "frame_error": 0,
+            "position_error_px": 5.370970617808219
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 4,
+            "prediction_frame": 58,
+            "gt_frame": 58,
+            "frame_error": 0,
+            "position_error_px": 12.872770849167983
+          }
+        ],
+        "fp_prediction_lines": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "fn_gt_lines": [
+          3,
+          5,
+          6,
+          7
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 31,
+            "x": 1036.9139487959778,
+            "y": 424.5995551071712,
+            "conf": 0.87841796875,
+            "fall": 16.376807183233325,
+            "rise": 62.714830766356215,
+            "prev_frame": 30,
+            "next_frame": 42
+          },
+          "blocker": {
+            "frame_id": 23,
+            "x": 1096.5138841711957,
+            "y": 362.32225501019025
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 8,
+          "distance_px": 86.2010116187715,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "baseline": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "predictions": 7,
+        "valid_gt": 3,
+        "ignored_gt": 2,
+        "ignored_predictions": 2,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 9,
+            "prediction_frame": 35,
+            "gt_frame": 35,
+            "frame_error": 0,
+            "position_error_px": 5.903518891679926
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 11,
+            "prediction_frame": 66,
+            "gt_frame": 66,
+            "frame_error": 0,
+            "position_error_px": 5.631618285932676
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          6,
+          7
+        ],
+        "fn_gt_lines": [
+          8
+        ],
+        "ignored_prediction_lines": [
+          3,
+          5
+        ]
+      },
+      "all_Y_candidates": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "predictions": 7,
+        "valid_gt": 3,
+        "ignored_gt": 2,
+        "ignored_predictions": 2,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 9,
+            "prediction_frame": 35,
+            "gt_frame": 35,
+            "frame_error": 0,
+            "position_error_px": 5.903518891679926
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 11,
+            "prediction_frame": 66,
+            "gt_frame": 66,
+            "frame_error": 0,
+            "position_error_px": 5.631618285932676
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          6,
+          7
+        ],
+        "fn_gt_lines": [
+          8
+        ],
+        "ignored_prediction_lines": [
+          3,
+          5
+        ]
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "baseline": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "predictions": 6,
+        "valid_gt": 6,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 13,
+            "prediction_frame": 24,
+            "gt_frame": 25,
+            "frame_error": 1,
+            "position_error_px": 5.935230265619147
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 18,
+            "prediction_frame": 90,
+            "gt_frame": 90,
+            "frame_error": 0,
+            "position_error_px": 6.237331098802972
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 19,
+            "prediction_frame": 114,
+            "gt_frame": 115,
+            "frame_error": 1,
+            "position_error_px": 5.519901114673195
+          }
+        ],
+        "fp_prediction_lines": [
+          2,
+          3,
+          6
+        ],
+        "fn_gt_lines": [
+          15,
+          16,
+          17
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 3,
+        "precision": 0.375,
+        "recall": 0.5,
+        "f1": 0.42857142857142855,
+        "predictions": 8,
+        "valid_gt": 6,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 13,
+            "prediction_frame": 24,
+            "gt_frame": 25,
+            "frame_error": 1,
+            "position_error_px": 5.935230265619147
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 18,
+            "prediction_frame": 90,
+            "gt_frame": 90,
+            "frame_error": 0,
+            "position_error_px": 6.237331098802972
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 19,
+            "prediction_frame": 114,
+            "gt_frame": 115,
+            "frame_error": 1,
+            "position_error_px": 5.519901114673195
+          }
+        ],
+        "fp_prediction_lines": [
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "fn_gt_lines": [
+          15,
+          16,
+          17
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 46,
+            "x": 961.8780329990295,
+            "y": 541.8337512131997,
+            "conf": 0.787109375,
+            "fall": 5.63229416497586,
+            "rise": 66.92720758903857,
+            "prev_frame": 42,
+            "next_frame": 51
+          },
+          "blocker": {
+            "frame_id": 41,
+            "x": 843.36991992541,
+            "y": 558.0041339878243
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 5,
+          "distance_px": 119.60624625556835,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 99,
+            "x": 790.2097248846821,
+            "y": 664.3802978793506,
+            "conf": 0.953125,
+            "fall": 12.171326715235296,
+            "rise": 30.77406755048628,
+            "prev_frame": 97,
+            "next_frame": 100
+          },
+          "blocker": {
+            "frame_id": 90,
+            "x": 854.521952234693,
+            "y": 585.2374630421677
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 9,
+          "distance_px": 101.97867861854792,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "baseline": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.2857142857142857,
+        "predictions": 5,
+        "valid_gt": 2,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 3,
+            "gt_line": 22,
+            "prediction_frame": 58,
+            "gt_frame": 58,
+            "frame_error": 0,
+            "position_error_px": 4.807221569193273
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "fn_gt_lines": [
+          21
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 1,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.14285714285714285,
+        "recall": 0.5,
+        "f1": 0.2222222222222222,
+        "predictions": 7,
+        "valid_gt": 2,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 4,
+            "gt_line": 22,
+            "prediction_frame": 58,
+            "gt_frame": 58,
+            "frame_error": 0,
+            "position_error_px": 4.807221569193273
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "fn_gt_lines": [
+          21
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 52,
+            "x": 964.2777729005719,
+            "y": 613.2530162034714,
+            "conf": 0.89453125,
+            "fall": 71.26943483821742,
+            "rise": 24.359826024670838,
+            "prev_frame": 47,
+            "next_frame": 53
+          },
+          "blocker": {
+            "frame_id": 43,
+            "x": 915.0,
+            "y": 595.1054486462295
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 9,
+          "distance_px": 52.513170826803005,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 66,
+            "x": 1024.06187941854,
+            "y": 589.0118357296052,
+            "conf": 0.91943359375,
+            "fall": 10.245276964664868,
+            "rise": 17.847290574332533,
+            "prev_frame": 65,
+            "next_frame": 67
+          },
+          "blocker": {
+            "frame_id": 58,
+            "x": 918.2938040466795,
+            "y": 579.8593736881874
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 8,
+          "distance_px": 106.1633332619467,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "baseline": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444444,
+        "predictions": 5,
+        "valid_gt": 4,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 23,
+            "prediction_frame": 25,
+            "gt_frame": 25,
+            "frame_error": 0,
+            "position_error_px": 6.618269472186916
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 24,
+            "prediction_frame": 35,
+            "gt_frame": 34,
+            "frame_error": 1,
+            "position_error_px": 3.5174887616706827
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          4,
+          5
+        ],
+        "fn_gt_lines": [
+          25,
+          26
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444444,
+        "predictions": 5,
+        "valid_gt": 4,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 23,
+            "prediction_frame": 25,
+            "gt_frame": 25,
+            "frame_error": 0,
+            "position_error_px": 6.618269472186916
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 24,
+            "prediction_frame": 35,
+            "gt_frame": 34,
+            "frame_error": 1,
+            "position_error_px": 3.5174887616706827
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          4,
+          5
+        ],
+        "fn_gt_lines": [
+          25,
+          26
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "baseline": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.4444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.5333333333333333,
+        "predictions": 9,
+        "valid_gt": 6,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 3,
+            "gt_line": 27,
+            "prediction_frame": 59,
+            "gt_frame": 60,
+            "frame_error": 1,
+            "position_error_px": 9.760157795916909
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 28,
+            "prediction_frame": 77,
+            "gt_frame": 77,
+            "frame_error": 0,
+            "position_error_px": 2.576997450994287
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 29,
+            "prediction_frame": 92,
+            "gt_frame": 92,
+            "frame_error": 0,
+            "position_error_px": 2.4786756279630944
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 31,
+            "prediction_frame": 129,
+            "gt_frame": 129,
+            "frame_error": 0,
+            "position_error_px": 4.377298393176013
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          2,
+          6,
+          8,
+          9
+        ],
+        "fn_gt_lines": [
+          30,
+          32
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 4,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.4,
+        "recall": 0.6666666666666666,
+        "f1": 0.5,
+        "predictions": 10,
+        "valid_gt": 6,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 4,
+            "gt_line": 27,
+            "prediction_frame": 59,
+            "gt_frame": 60,
+            "frame_error": 1,
+            "position_error_px": 9.760157795916909
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 28,
+            "prediction_frame": 77,
+            "gt_frame": 77,
+            "frame_error": 0,
+            "position_error_px": 2.576997450994287
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 29,
+            "prediction_frame": 92,
+            "gt_frame": 92,
+            "frame_error": 0,
+            "position_error_px": 2.4786756279630944
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 31,
+            "prediction_frame": 129,
+            "gt_frame": 129,
+            "frame_error": 0,
+            "position_error_px": 4.377298393176013
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          2,
+          3,
+          7,
+          9,
+          10
+        ],
+        "fn_gt_lines": [
+          30,
+          32
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 53,
+            "x": 880.669467752346,
+            "y": 545.552666203267,
+            "conf": 0.806640625,
+            "fall": 2.7477060416689483,
+            "rise": 40.66695229223052,
+            "prev_frame": 52,
+            "next_frame": 54
+          },
+          "blocker": {
+            "frame_id": 46,
+            "x": 902.6250345081439,
+            "y": 585.111461304868
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 7,
+          "distance_px": 45.24317828644175,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "baseline": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571,
+        "predictions": 5,
+        "valid_gt": 3,
+        "ignored_gt": 2,
+        "ignored_predictions": 1,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 33,
+            "prediction_frame": 10,
+            "gt_frame": 10,
+            "frame_error": 0,
+            "position_error_px": 8.340945495008631
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 35,
+            "prediction_frame": 36,
+            "gt_frame": 36,
+            "frame_error": 0,
+            "position_error_px": 2.129305974201322
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 37,
+            "prediction_frame": 63,
+            "gt_frame": 63,
+            "frame_error": 0,
+            "position_error_px": 6.467576078910814
+          }
+        ],
+        "fp_prediction_lines": [
+          4
+        ],
+        "fn_gt_lines": [],
+        "ignored_prediction_lines": [
+          2
+        ]
+      },
+      "all_Y_candidates": {
+        "tp": 3,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.42857142857142855,
+        "recall": 1.0,
+        "f1": 0.6,
+        "predictions": 8,
+        "valid_gt": 3,
+        "ignored_gt": 2,
+        "ignored_predictions": 1,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 33,
+            "prediction_frame": 10,
+            "gt_frame": 10,
+            "frame_error": 0,
+            "position_error_px": 8.340945495008631
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 35,
+            "prediction_frame": 36,
+            "gt_frame": 36,
+            "frame_error": 0,
+            "position_error_px": 2.129305974201322
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 37,
+            "prediction_frame": 63,
+            "gt_frame": 63,
+            "frame_error": 0,
+            "position_error_px": 6.467576078910814
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          4,
+          6,
+          7
+        ],
+        "fn_gt_lines": [],
+        "ignored_prediction_lines": [
+          2
+        ]
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 25,
+            "x": 1106.6695188970307,
+            "y": 526.1540686463554,
+            "conf": 0.9111328125,
+            "fall": 193.93218297612742,
+            "rise": 9.62800502044513,
+            "prev_frame": 21,
+            "next_frame": 27
+          },
+          "blocker": {
+            "frame_id": 20,
+            "x": 1093.1563868898625,
+            "y": 554.9825465425532
+          },
+          "blocker_kind": "ignored",
+          "frame_gap": 5,
+          "distance_px": 31.838433919631147,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 29,
+            "x": 1163.9198120799967,
+            "y": 519.7840127157862,
+            "conf": 0.86376953125,
+            "fall": 2.996328032786323,
+            "rise": 1.1819238156633673,
+            "prev_frame": 28,
+            "next_frame": 30
+          },
+          "blocker": {
+            "frame_id": 20,
+            "x": 1093.1563868898625,
+            "y": 554.9825465425532
+          },
+          "blocker_kind": "ignored",
+          "frame_gap": 9,
+          "distance_px": 79.0341643100868,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 41,
+            "x": 1230.3875477398392,
+            "y": 516.1776777062076,
+            "conf": 0.822265625,
+            "fall": 2.3825164158851067,
+            "rise": 3.5847267640201608,
+            "prev_frame": 40,
+            "next_frame": 43
+          },
+          "blocker": {
+            "frame_id": 36,
+            "x": 1205.8063250617233,
+            "y": 543.3060635226179
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 5,
+          "distance_px": 36.60854852838512,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "baseline": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666,
+        "predictions": 8,
+        "valid_gt": 7,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 39,
+            "prediction_frame": 20,
+            "gt_frame": 20,
+            "frame_error": 0,
+            "position_error_px": 4.048097560599293
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 40,
+            "prediction_frame": 33,
+            "gt_frame": 33,
+            "frame_error": 0,
+            "position_error_px": 3.603764834724009
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 41,
+            "prediction_frame": 50,
+            "gt_frame": 50,
+            "frame_error": 0,
+            "position_error_px": 4.128382053269579
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 43,
+            "prediction_frame": 86,
+            "gt_frame": 86,
+            "frame_error": 0,
+            "position_error_px": 6.49777392706337
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 44,
+            "prediction_frame": 108,
+            "gt_frame": 107,
+            "frame_error": 1,
+            "position_error_px": 29.989469272817452
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          5,
+          7
+        ],
+        "fn_gt_lines": [
+          38,
+          42
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 6,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.5,
+        "recall": 0.8571428571428571,
+        "f1": 0.631578947368421,
+        "predictions": 12,
+        "valid_gt": 7,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 38,
+            "prediction_frame": 10,
+            "gt_frame": 10,
+            "frame_error": 0,
+            "position_error_px": 7.091009271660804
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 39,
+            "prediction_frame": 20,
+            "gt_frame": 20,
+            "frame_error": 0,
+            "position_error_px": 4.048097560599293
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 40,
+            "prediction_frame": 33,
+            "gt_frame": 33,
+            "frame_error": 0,
+            "position_error_px": 3.603764834724009
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 41,
+            "prediction_frame": 50,
+            "gt_frame": 50,
+            "frame_error": 0,
+            "position_error_px": 4.128382053269579
+          },
+          {
+            "prediction_line": 9,
+            "gt_line": 43,
+            "prediction_frame": 86,
+            "gt_frame": 86,
+            "frame_error": 0,
+            "position_error_px": 6.49777392706337
+          },
+          {
+            "prediction_line": 11,
+            "gt_line": 44,
+            "prediction_frame": 108,
+            "gt_frame": 107,
+            "frame_error": 1,
+            "position_error_px": 29.989469272817452
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          5,
+          7,
+          8,
+          10,
+          12
+        ],
+        "fn_gt_lines": [
+          42
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [
+        38
+      ],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 10,
+            "x": 874.4015863311668,
+            "y": 562.5439217452861,
+            "conf": 0.80419921875,
+            "fall": 5.704804128652199,
+            "rise": 18.55881800216241,
+            "prev_frame": 9,
+            "next_frame": 11
+          },
+          "blocker": {
+            "frame_id": 6,
+            "x": 753.709083806234,
+            "y": 562.5100748416811
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 4,
+          "distance_px": 120.69250727093116,
+          "matches_gt": [
+            38
+          ],
+          "matches_previously_missed_gt": [
+            38
+          ]
+        },
+        {
+          "candidate": {
+            "frame_id": 39,
+            "x": 954.4536778015469,
+            "y": 541.9043113378311,
+            "conf": 0.7724609375,
+            "fall": 9.442926375608408,
+            "rise": 20.64196439685975,
+            "prev_frame": 38,
+            "next_frame": 40
+          },
+          "blocker": {
+            "frame_id": 33,
+            "x": 994.6517379226235,
+            "y": 549.0250016938817
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 6,
+          "distance_px": 40.82386885933821,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 76,
+            "x": 1128.5822347568849,
+            "y": 511.8608251355857,
+            "conf": 0.92236328125,
+            "fall": 31.700646564157125,
+            "rise": 70.38221873110882,
+            "prev_frame": 75,
+            "next_frame": 77
+          },
+          "blocker": {
+            "frame_id": 67,
+            "x": 954.72243075673,
+            "y": 631.8796368261146
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 9,
+          "distance_px": 211.26226971842115,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 113,
+            "x": 665.4372602435093,
+            "y": 608.892255517874,
+            "conf": 0.85595703125,
+            "fall": 17.205078630451,
+            "rise": 78.54172671499373,
+            "prev_frame": 112,
+            "next_frame": 115
+          },
+          "blocker": {
+            "frame_id": 108,
+            "x": 832.0791683481824,
+            "y": 575.9803495483189
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 5,
+          "distance_px": 169.86088158053093,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "baseline": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.7142857142857143,
+        "recall": 0.7142857142857143,
+        "f1": 0.7142857142857143,
+        "predictions": 7,
+        "valid_gt": 7,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 46,
+            "prediction_frame": 13,
+            "gt_frame": 13,
+            "frame_error": 0,
+            "position_error_px": 4.077025430384299
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 48,
+            "prediction_frame": 37,
+            "gt_frame": 38,
+            "frame_error": 1,
+            "position_error_px": 22.211016192202074
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 49,
+            "prediction_frame": 50,
+            "gt_frame": 50,
+            "frame_error": 0,
+            "position_error_px": 22.364019316175625
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 50,
+            "prediction_frame": 64,
+            "gt_frame": 64,
+            "frame_error": 0,
+            "position_error_px": 16.751248039781466
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 51,
+            "prediction_frame": 74,
+            "gt_frame": 74,
+            "frame_error": 0,
+            "position_error_px": 10.034052513053505
+          }
+        ],
+        "fp_prediction_lines": [
+          2,
+          7
+        ],
+        "fn_gt_lines": [
+          45,
+          52
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666,
+        "predictions": 8,
+        "valid_gt": 7,
+        "ignored_gt": 1,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 46,
+            "prediction_frame": 13,
+            "gt_frame": 13,
+            "frame_error": 0,
+            "position_error_px": 4.077025430384299
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 48,
+            "prediction_frame": 37,
+            "gt_frame": 38,
+            "frame_error": 1,
+            "position_error_px": 22.211016192202074
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 49,
+            "prediction_frame": 50,
+            "gt_frame": 50,
+            "frame_error": 0,
+            "position_error_px": 22.364019316175625
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 50,
+            "prediction_frame": 64,
+            "gt_frame": 64,
+            "frame_error": 0,
+            "position_error_px": 16.751248039781466
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 51,
+            "prediction_frame": 74,
+            "gt_frame": 74,
+            "frame_error": 0,
+            "position_error_px": 10.034052513053505
+          }
+        ],
+        "fp_prediction_lines": [
+          2,
+          5,
+          8
+        ],
+        "fn_gt_lines": [
+          45,
+          52
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 54,
+            "x": 519.5593617694774,
+            "y": 564.5322824753689,
+            "conf": 0.9326171875,
+            "fall": 7.627267893385692,
+            "rise": 39.01092495060095,
+            "prev_frame": 53,
+            "next_frame": 56
+          },
+          "blocker": {
+            "frame_id": 50,
+            "x": 787.8221427546285,
+            "y": 569.3859135052385
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 4,
+          "distance_px": 268.3066853361304,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "baseline": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predictions": 4,
+        "valid_gt": 4,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 53,
+            "prediction_frame": 7,
+            "gt_frame": 7,
+            "frame_error": 0,
+            "position_error_px": 3.8670628470069612
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 54,
+            "prediction_frame": 18,
+            "gt_frame": 18,
+            "frame_error": 0,
+            "position_error_px": 3.0011451562398856
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 55,
+            "prediction_frame": 32,
+            "gt_frame": 32,
+            "frame_error": 0,
+            "position_error_px": 3.1274892453697154
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 56,
+            "prediction_frame": 50,
+            "gt_frame": 49,
+            "frame_error": 1,
+            "position_error_px": 37.83907276550321
+          }
+        ],
+        "fp_prediction_lines": [],
+        "fn_gt_lines": [],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "predictions": 6,
+        "valid_gt": 4,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 53,
+            "prediction_frame": 7,
+            "gt_frame": 7,
+            "frame_error": 0,
+            "position_error_px": 3.8670628470069612
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 54,
+            "prediction_frame": 18,
+            "gt_frame": 18,
+            "frame_error": 0,
+            "position_error_px": 3.0011451562398856
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 55,
+            "prediction_frame": 32,
+            "gt_frame": 32,
+            "frame_error": 0,
+            "position_error_px": 3.1274892453697154
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 56,
+            "prediction_frame": 50,
+            "gt_frame": 49,
+            "frame_error": 1,
+            "position_error_px": 37.83907276550321
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          5
+        ],
+        "fn_gt_lines": [],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 23,
+            "x": 1148.5785717481767,
+            "y": 545.6143451608573,
+            "conf": 0.83642578125,
+            "fall": 6.020576885374794,
+            "rise": 24.945881962431372,
+            "prev_frame": 22,
+            "next_frame": 24
+          },
+          "blocker": {
+            "frame_id": 18,
+            "x": 1140.656642728905,
+            "y": 546.8723070017954
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 5,
+          "distance_px": 8.021186157896949,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 39,
+            "x": 1383.1863256784968,
+            "y": 414.75987440231665,
+            "conf": 0.91748046875,
+            "fall": 2.0799424640802044,
+            "rise": 6.62645003441952,
+            "prev_frame": 38,
+            "next_frame": 40
+          },
+          "blocker": {
+            "frame_id": 32,
+            "x": 1305.6749568717653,
+            "y": 476.8742244484126
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 7,
+          "distance_px": 99.32877113878983,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "baseline": {
+        "tp": 4,
+        "fp": 7,
+        "fn": 2,
+        "precision": 0.36363636363636365,
+        "recall": 0.6666666666666666,
+        "f1": 0.47058823529411764,
+        "predictions": 11,
+        "valid_gt": 6,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 59,
+            "prediction_frame": 52,
+            "gt_frame": 52,
+            "frame_error": 0,
+            "position_error_px": 8.82066547754541
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 60,
+            "prediction_frame": 65,
+            "gt_frame": 65,
+            "frame_error": 0,
+            "position_error_px": 32.645353798436794
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 61,
+            "prediction_frame": 113,
+            "gt_frame": 113,
+            "frame_error": 0,
+            "position_error_px": 8.418066098417263
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 62,
+            "prediction_frame": 128,
+            "gt_frame": 128,
+            "frame_error": 0,
+            "position_error_px": 23.09134525037208
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "fn_gt_lines": [
+          57,
+          58
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 4,
+        "fp": 10,
+        "fn": 2,
+        "precision": 0.2857142857142857,
+        "recall": 0.6666666666666666,
+        "f1": 0.4,
+        "predictions": 14,
+        "valid_gt": 6,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 59,
+            "prediction_frame": 52,
+            "gt_frame": 52,
+            "frame_error": 0,
+            "position_error_px": 8.82066547754541
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 60,
+            "prediction_frame": 65,
+            "gt_frame": 65,
+            "frame_error": 0,
+            "position_error_px": 32.645353798436794
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 61,
+            "prediction_frame": 113,
+            "gt_frame": 113,
+            "frame_error": 0,
+            "position_error_px": 8.418066098417263
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 62,
+            "prediction_frame": 128,
+            "gt_frame": 128,
+            "frame_error": 0,
+            "position_error_px": 23.09134525037208
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "fn_gt_lines": [
+          57,
+          58
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 79,
+            "x": 1033.446924063423,
+            "y": 593.9216248251205,
+            "conf": 0.89990234375,
+            "fall": 54.23820638261827,
+            "rise": 15.328719854736732,
+            "prev_frame": 78,
+            "next_frame": 82
+          },
+          "blocker": {
+            "frame_id": 77,
+            "x": 1284.640853092566,
+            "y": 1067.6429204286558
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 2,
+          "distance_px": 536.1998283190607,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 116,
+            "x": 875.7435086077082,
+            "y": 578.1167331406942,
+            "conf": 0.88525390625,
+            "fall": 195.09787597177774,
+            "rise": 30.974480003760277,
+            "prev_frame": 115,
+            "next_frame": 117
+          },
+          "blocker": {
+            "frame_id": 113,
+            "x": 1311.4397425011355,
+            "y": 457.81108686637316
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 3,
+          "distance_px": 452.00072649764417,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 156,
+            "x": 876.4394971804511,
+            "y": 577.545817669173,
+            "conf": 0.7783203125,
+            "fall": 92.21889459224985,
+            "rise": 128.3023957064139,
+            "prev_frame": 155,
+            "next_frame": 158
+          },
+          "blocker": {
+            "frame_id": 154,
+            "x": 961.2296883961001,
+            "y": 547.6093242209903
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 2,
+          "distance_px": 89.9197985226802,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "baseline": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "predictions": 5,
+        "valid_gt": 5,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 64,
+            "prediction_frame": 52,
+            "gt_frame": 52,
+            "frame_error": 0,
+            "position_error_px": 5.746253131216523
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 65,
+            "prediction_frame": 67,
+            "gt_frame": 67,
+            "frame_error": 0,
+            "position_error_px": 8.532462293464782
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 66,
+            "prediction_frame": 78,
+            "gt_frame": 79,
+            "frame_error": 1,
+            "position_error_px": 47.378774835506356
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          5
+        ],
+        "fn_gt_lines": [
+          63,
+          67
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 2,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454,
+        "predictions": 6,
+        "valid_gt": 5,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 2,
+            "gt_line": 64,
+            "prediction_frame": 52,
+            "gt_frame": 52,
+            "frame_error": 0,
+            "position_error_px": 5.746253131216523
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 65,
+            "prediction_frame": 67,
+            "gt_frame": 67,
+            "frame_error": 0,
+            "position_error_px": 8.532462293464782
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 66,
+            "prediction_frame": 78,
+            "gt_frame": 79,
+            "frame_error": 1,
+            "position_error_px": 47.378774835506356
+          }
+        ],
+        "fp_prediction_lines": [
+          1,
+          4,
+          6
+        ],
+        "fn_gt_lines": [
+          63,
+          67
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 70,
+            "x": 1302.0145968489342,
+            "y": 654.8399642526149,
+            "conf": 0.7568359375,
+            "fall": 101.52816635166039,
+            "rise": 126.03343862019938,
+            "prev_frame": 69,
+            "next_frame": 72
+          },
+          "blocker": {
+            "frame_id": 67,
+            "x": 1184.3923075420848,
+            "y": 559.0013377338594
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 3,
+          "distance_px": 151.7235818018599,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "baseline": {
+        "tp": 12,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.8571428571428571,
+        "recall": 0.8,
+        "f1": 0.8275862068965517,
+        "predictions": 14,
+        "valid_gt": 15,
+        "ignored_gt": 2,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 68,
+            "prediction_frame": 6,
+            "gt_frame": 6,
+            "frame_error": 0,
+            "position_error_px": 5.039230457903193
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 69,
+            "prediction_frame": 16,
+            "gt_frame": 16,
+            "frame_error": 0,
+            "position_error_px": 9.448907912919614
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 70,
+            "prediction_frame": 32,
+            "gt_frame": 32,
+            "frame_error": 0,
+            "position_error_px": 10.987687597688028
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 71,
+            "prediction_frame": 49,
+            "gt_frame": 50,
+            "frame_error": 1,
+            "position_error_px": 12.797992504292704
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 72,
+            "prediction_frame": 64,
+            "gt_frame": 63,
+            "frame_error": 1,
+            "position_error_px": 38.27695302590599
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 73,
+            "prediction_frame": 74,
+            "gt_frame": 74,
+            "frame_error": 0,
+            "position_error_px": 13.072353215650972
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 74,
+            "prediction_frame": 84,
+            "gt_frame": 84,
+            "frame_error": 0,
+            "position_error_px": 21.84713686430703
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 75,
+            "prediction_frame": 96,
+            "gt_frame": 95,
+            "frame_error": 1,
+            "position_error_px": 49.473928537437736
+          },
+          {
+            "prediction_line": 9,
+            "gt_line": 77,
+            "prediction_frame": 118,
+            "gt_frame": 118,
+            "frame_error": 0,
+            "position_error_px": 17.734588476079814
+          },
+          {
+            "prediction_line": 10,
+            "gt_line": 78,
+            "prediction_frame": 131,
+            "gt_frame": 131,
+            "frame_error": 0,
+            "position_error_px": 10.303170944867455
+          },
+          {
+            "prediction_line": 11,
+            "gt_line": 80,
+            "prediction_frame": 155,
+            "gt_frame": 155,
+            "frame_error": 0,
+            "position_error_px": 18.06888907695518
+          },
+          {
+            "prediction_line": 12,
+            "gt_line": 82,
+            "prediction_frame": 178,
+            "gt_frame": 178,
+            "frame_error": 0,
+            "position_error_px": 21.97203050807603
+          }
+        ],
+        "fp_prediction_lines": [
+          13,
+          14
+        ],
+        "fn_gt_lines": [
+          76,
+          79,
+          81
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 12,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "predictions": 16,
+        "valid_gt": 15,
+        "ignored_gt": 2,
+        "ignored_predictions": 1,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 68,
+            "prediction_frame": 6,
+            "gt_frame": 6,
+            "frame_error": 0,
+            "position_error_px": 5.039230457903193
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 69,
+            "prediction_frame": 16,
+            "gt_frame": 16,
+            "frame_error": 0,
+            "position_error_px": 9.448907912919614
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 70,
+            "prediction_frame": 32,
+            "gt_frame": 32,
+            "frame_error": 0,
+            "position_error_px": 10.987687597688028
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 71,
+            "prediction_frame": 49,
+            "gt_frame": 50,
+            "frame_error": 1,
+            "position_error_px": 12.797992504292704
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 72,
+            "prediction_frame": 64,
+            "gt_frame": 63,
+            "frame_error": 1,
+            "position_error_px": 38.27695302590599
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 73,
+            "prediction_frame": 74,
+            "gt_frame": 74,
+            "frame_error": 0,
+            "position_error_px": 13.072353215650972
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 74,
+            "prediction_frame": 84,
+            "gt_frame": 84,
+            "frame_error": 0,
+            "position_error_px": 21.84713686430703
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 75,
+            "prediction_frame": 96,
+            "gt_frame": 95,
+            "frame_error": 1,
+            "position_error_px": 49.473928537437736
+          },
+          {
+            "prediction_line": 10,
+            "gt_line": 77,
+            "prediction_frame": 118,
+            "gt_frame": 118,
+            "frame_error": 0,
+            "position_error_px": 17.734588476079814
+          },
+          {
+            "prediction_line": 11,
+            "gt_line": 78,
+            "prediction_frame": 131,
+            "gt_frame": 131,
+            "frame_error": 0,
+            "position_error_px": 10.303170944867455
+          },
+          {
+            "prediction_line": 12,
+            "gt_line": 80,
+            "prediction_frame": 155,
+            "gt_frame": 155,
+            "frame_error": 0,
+            "position_error_px": 18.06888907695518
+          },
+          {
+            "prediction_line": 13,
+            "gt_line": 82,
+            "prediction_frame": 178,
+            "gt_frame": 178,
+            "frame_error": 0,
+            "position_error_px": 21.97203050807603
+          }
+        ],
+        "fp_prediction_lines": [
+          9,
+          14,
+          16
+        ],
+        "fn_gt_lines": [
+          76,
+          79,
+          81
+        ],
+        "ignored_prediction_lines": [
+          15
+        ]
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 100,
+            "x": 478.952914737862,
+            "y": 712.8126682097104,
+            "conf": 0.98583984375,
+            "fall": 13.188486187148328,
+            "rise": 9.592733996877882,
+            "prev_frame": 99,
+            "next_frame": 101
+          },
+          "blocker": {
+            "frame_id": 96,
+            "x": 753.6658843476708,
+            "y": 687.3499821524183
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 4,
+          "distance_px": 275.89049286463637,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 197,
+            "x": 974.5818263442764,
+            "y": 712.0575459052051,
+            "conf": 0.96484375,
+            "fall": 4.341621478754291,
+            "rise": 6.4817112074047145,
+            "prev_frame": 196,
+            "next_frame": 198
+          },
+          "blocker": {
+            "frame_id": 188,
+            "x": 954.4602463982766,
+            "y": 662.9626699878821
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 9,
+          "distance_px": 53.05831528479393,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "baseline": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.7777777777777778,
+        "recall": 0.6363636363636364,
+        "f1": 0.7,
+        "predictions": 9,
+        "valid_gt": 11,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 86,
+            "prediction_frame": 18,
+            "gt_frame": 18,
+            "frame_error": 0,
+            "position_error_px": 9.287177763907385
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 87,
+            "prediction_frame": 30,
+            "gt_frame": 30,
+            "frame_error": 0,
+            "position_error_px": 4.62188177736599
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 88,
+            "prediction_frame": 44,
+            "gt_frame": 44,
+            "frame_error": 0,
+            "position_error_px": 6.198191453017627
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 89,
+            "prediction_frame": 61,
+            "gt_frame": 60,
+            "frame_error": 1,
+            "position_error_px": 4.882152166458263
+          },
+          {
+            "prediction_line": 5,
+            "gt_line": 90,
+            "prediction_frame": 80,
+            "gt_frame": 80,
+            "frame_error": 0,
+            "position_error_px": 5.8530299975802995
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 91,
+            "prediction_frame": 97,
+            "gt_frame": 97,
+            "frame_error": 0,
+            "position_error_px": 10.477570057545112
+          },
+          {
+            "prediction_line": 8,
+            "gt_line": 94,
+            "prediction_frame": 145,
+            "gt_frame": 145,
+            "frame_error": 0,
+            "position_error_px": 8.91353317669217
+          }
+        ],
+        "fp_prediction_lines": [
+          7,
+          9
+        ],
+        "fn_gt_lines": [
+          85,
+          92,
+          93,
+          95
+        ],
+        "ignored_prediction_lines": []
+      },
+      "all_Y_candidates": {
+        "tp": 7,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.5833333333333334,
+        "recall": 0.6363636363636364,
+        "f1": 0.6086956521739131,
+        "predictions": 12,
+        "valid_gt": 11,
+        "ignored_gt": 0,
+        "ignored_predictions": 0,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 86,
+            "prediction_frame": 18,
+            "gt_frame": 18,
+            "frame_error": 0,
+            "position_error_px": 9.287177763907385
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 87,
+            "prediction_frame": 30,
+            "gt_frame": 30,
+            "frame_error": 0,
+            "position_error_px": 4.62188177736599
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 88,
+            "prediction_frame": 44,
+            "gt_frame": 44,
+            "frame_error": 0,
+            "position_error_px": 6.198191453017627
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 89,
+            "prediction_frame": 61,
+            "gt_frame": 60,
+            "frame_error": 1,
+            "position_error_px": 4.882152166458263
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 90,
+            "prediction_frame": 80,
+            "gt_frame": 80,
+            "frame_error": 0,
+            "position_error_px": 5.8530299975802995
+          },
+          {
+            "prediction_line": 7,
+            "gt_line": 91,
+            "prediction_frame": 97,
+            "gt_frame": 97,
+            "frame_error": 0,
+            "position_error_px": 10.477570057545112
+          },
+          {
+            "prediction_line": 10,
+            "gt_line": 94,
+            "prediction_frame": 145,
+            "gt_frame": 145,
+            "frame_error": 0,
+            "position_error_px": 8.91353317669217
+          }
+        ],
+        "fp_prediction_lines": [
+          5,
+          8,
+          9,
+          11,
+          12
+        ],
+        "fn_gt_lines": [
+          85,
+          92,
+          93,
+          95
+        ],
+        "ignored_prediction_lines": []
+      },
+      "gained_gt_lines": [],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 70,
+            "x": 1121.0425817471937,
+            "y": 506.6002470717423,
+            "conf": 0.93408203125,
+            "fall": 5.99991013141954,
+            "rise": 5.709906399617296,
+            "prev_frame": 66,
+            "next_frame": 71
+          },
+          "blocker": {
+            "frame_id": 61,
+            "x": 1100.751595214357,
+            "y": 510.5959621136591
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 9,
+          "distance_px": 20.680664234302615,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 133,
+            "x": 1093.6878251431565,
+            "y": 485.90995639806886,
+            "conf": 0.94482421875,
+            "fall": 11.35144826556865,
+            "rise": 5.545375543501393,
+            "prev_frame": 132,
+            "next_frame": 134
+          },
+          "blocker": {
+            "frame_id": 128,
+            "x": 529.6735201391531,
+            "y": 510.07793390226664
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 5,
+          "distance_px": 564.5318656956332,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 173,
+            "x": 1599.4528156024521,
+            "y": 545.6223552867141,
+            "conf": 0.87646484375,
+            "fall": 3.4667916888187165,
+            "rise": 3.4505688593393415,
+            "prev_frame": 172,
+            "next_frame": 174
+          },
+          "blocker": {
+            "frame_id": 164,
+            "x": 1340.563854254933,
+            "y": 556.9418653915991
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 9,
+          "distance_px": 259.1363070212506,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "baseline": {
+        "tp": 4,
+        "fp": 4,
+        "fn": 3,
+        "precision": 0.5,
+        "recall": 0.5714285714285714,
+        "f1": 0.5333333333333333,
+        "predictions": 10,
+        "valid_gt": 7,
+        "ignored_gt": 2,
+        "ignored_predictions": 2,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 96,
+            "prediction_frame": 28,
+            "gt_frame": 28,
+            "frame_error": 0,
+            "position_error_px": 13.3890081414019
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 97,
+            "prediction_frame": 38,
+            "gt_frame": 38,
+            "frame_error": 0,
+            "position_error_px": 6.4032225395631945
+          },
+          {
+            "prediction_line": 3,
+            "gt_line": 98,
+            "prediction_frame": 57,
+            "gt_frame": 57,
+            "frame_error": 0,
+            "position_error_px": 5.746192671386619
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 99,
+            "prediction_frame": 77,
+            "gt_frame": 78,
+            "frame_error": 1,
+            "position_error_px": 4.258105159584077
+          }
+        ],
+        "fp_prediction_lines": [
+          5,
+          6,
+          7,
+          10
+        ],
+        "fn_gt_lines": [
+          100,
+          101,
+          102
+        ],
+        "ignored_prediction_lines": [
+          8,
+          9
+        ]
+      },
+      "all_Y_candidates": {
+        "tp": 5,
+        "fp": 6,
+        "fn": 2,
+        "precision": 0.45454545454545453,
+        "recall": 0.7142857142857143,
+        "f1": 0.5555555555555556,
+        "predictions": 13,
+        "valid_gt": 7,
+        "ignored_gt": 2,
+        "ignored_predictions": 2,
+        "matches": [
+          {
+            "prediction_line": 1,
+            "gt_line": 96,
+            "prediction_frame": 28,
+            "gt_frame": 28,
+            "frame_error": 0,
+            "position_error_px": 13.3890081414019
+          },
+          {
+            "prediction_line": 2,
+            "gt_line": 97,
+            "prediction_frame": 38,
+            "gt_frame": 38,
+            "frame_error": 0,
+            "position_error_px": 6.4032225395631945
+          },
+          {
+            "prediction_line": 4,
+            "gt_line": 98,
+            "prediction_frame": 57,
+            "gt_frame": 57,
+            "frame_error": 0,
+            "position_error_px": 5.746192671386619
+          },
+          {
+            "prediction_line": 6,
+            "gt_line": 99,
+            "prediction_frame": 77,
+            "gt_frame": 78,
+            "frame_error": 1,
+            "position_error_px": 4.258105159584077
+          },
+          {
+            "prediction_line": 9,
+            "gt_line": 101,
+            "prediction_frame": 111,
+            "gt_frame": 111,
+            "frame_error": 0,
+            "position_error_px": 15.175889182214796
+          }
+        ],
+        "fp_prediction_lines": [
+          3,
+          5,
+          7,
+          8,
+          10,
+          13
+        ],
+        "fn_gt_lines": [
+          100,
+          102
+        ],
+        "ignored_prediction_lines": [
+          11,
+          12
+        ]
+      },
+      "gained_gt_lines": [
+        101
+      ],
+      "lost_gt_lines": [],
+      "blocked": [
+        {
+          "candidate": {
+            "frame_id": 43,
+            "x": 751.5050485912981,
+            "y": 610.9491741708275,
+            "conf": 0.9453125,
+            "fall": 3.359932861830657,
+            "rise": 8.060439696754656,
+            "prev_frame": 42,
+            "next_frame": 44
+          },
+          "blocker": {
+            "frame_id": 38,
+            "x": 845.5657104147031,
+            "y": 621.8093779453346
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 5,
+          "distance_px": 94.68554339856098,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 65,
+            "x": 1314.8419149174156,
+            "y": 589.699209574587,
+            "conf": 0.8828125,
+            "fall": 4.078211688622446,
+            "rise": 10.417909394546996,
+            "prev_frame": 64,
+            "next_frame": 67
+          },
+          "blocker": {
+            "frame_id": 57,
+            "x": 1185.4397515088647,
+            "y": 622.4223759901923
+          },
+          "blocker_kind": "TP",
+          "frame_gap": 8,
+          "distance_px": 133.47556149002224,
+          "matches_gt": [],
+          "matches_previously_missed_gt": []
+        },
+        {
+          "candidate": {
+            "frame_id": 111,
+            "x": 743.6683803956365,
+            "y": 614.9817970666528,
+            "conf": 0.9619140625,
+            "fall": 7.76010231232101,
+            "rise": 7.464141020838383,
+            "prev_frame": 110,
+            "next_frame": 112
+          },
+          "blocker": {
+            "frame_id": 102,
+            "x": 924.0639218822614,
+            "y": 616.1355942049348
+          },
+          "blocker_kind": "FP",
+          "frame_gap": 9,
+          "distance_px": 180.3992312513801,
+          "matches_gt": [
+            101
+          ],
+          "matches_previously_missed_gt": [
+            101
+          ]
+        }
+      ],
+      "baseline_duplicate_FP_within_scoring_tolerance": []
+    }
+  ],
+  "close_valid_GT_pairs": [
+    {
+      "video_id": "v000001",
+      "frames": [
+        58,
+        66
+      ],
+      "gap": 8,
+      "distance_px": 209.8186028454103,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        4,
+        5
+      ]
+    },
+    {
+      "video_id": "v000037",
+      "frames": [
+        25,
+        34
+      ],
+      "gap": 9,
+      "distance_px": 121.366623500862,
+      "both_available_in_Y_candidates": true,
+      "gt_lines": [
+        23,
+        24
+      ]
+    },
+    {
+      "video_id": "v000066",
+      "frames": [
+        74,
+        83
+      ],
+      "gap": 9,
+      "distance_px": 163.53600123520212,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        51,
+        52
+      ]
+    },
+    {
+      "video_id": "v000085",
+      "frames": [
+        7,
+        16
+      ],
+      "gap": 9,
+      "distance_px": 154.98259257090777,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        57,
+        58
+      ]
+    },
+    {
+      "video_id": "v000094",
+      "frames": [
+        43,
+        52
+      ],
+      "gap": 9,
+      "distance_px": 231.52635379152844,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        63,
+        64
+      ]
+    },
+    {
+      "video_id": "v000094",
+      "frames": [
+        79,
+        87
+      ],
+      "gap": 8,
+      "distance_px": 255.3535149552479,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        66,
+        67
+      ]
+    },
+    {
+      "video_id": "v000095",
+      "frames": [
+        170,
+        178
+      ],
+      "gap": 8,
+      "distance_px": 353.7105870623609,
+      "both_available_in_Y_candidates": false,
+      "gt_lines": [
+        81,
+        82
+      ]
+    }
+  ],
+  "no_training": true,
+  "no_GPU_inference": true,
+  "no_server_connection": true,
+  "no_new_runtime_candidate": true,
+  "full_inference_fps": null,
+  "unknown": "Hidden-test benefit, physical error classes, current server state",
+  "provenance": {
+    "solution": {
+      "path": "D:\\mCloudDownload\\participant\\pingpang\\participant\\solution.py",
+      "sha256": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350"
+    },
+    "manifest": {
+      "path": "D:\\mCloudDownload\\participant\\pingpang\\public_data\\manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    "gt": {
+      "path": "D:\\mCloudDownload\\participant\\pingpang\\public_data\\gt_public.jsonl",
+      "sha256": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98"
+    },
+    "receipt": {
+      "path": "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\analysis\\result_receipt_full_v2.json",
+      "sha256": "51172fb83eaf4932122066d4a5a31907595a320979dce3b3dbc5bd9388c67cfe"
+    },
+    "predictions": {
+      "path": "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_native_public\\predictions.jsonl",
+      "sha256": "5d0d48f7c9d922999832fa08d58a2005691926bee1dea6d8d489f84a8001c7ef"
+    },
+    "replay": {
+      "path": "D:\\mCloudDownload\\experiments\\20261011_e03_official_trial\\code\\replay.py",
+      "sha256": "dcea67aeace1206cb131ad7c926b191df6b38ee4e600a67a8c0dc50d15ff840d"
+    },
+    "scorer": {
+      "path": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\annotation-interval-20261003\\experiments\\blurball_20260929\\code\\scoring\\score.py",
+      "sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+    },
+    "script": {
+      "path": "D:\\mCloudDownload\\experiments\\20261012_e05_official_audit\\code\\audit_gate.py",
+      "sha256": "9cb47cdd42f59099017dd58015941d999598e476aa9a7413c8bed0b6fe89da2d"
+    }
+  },
+  "track_hashes": {
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000001_track.jsonl": "9aa50545318d34a43d0505276fafa48267283f665547681fcd5c2e9fcc7ef666",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000010_track.jsonl": "f748b2be474a8ab1161370184faf6b46ec30e42f75636ae5d3aa1829f15b6409",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000019_track.jsonl": "4cff5f469b32701de394d718da3c3ebd1a413bc8f5cc4e1da6ff97125e64bb18",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000028_track.jsonl": "57f1738980e918d416f60f39f02593597030df27e51601164977221d29e15b22",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000037_track.jsonl": "ede8f5c3b6f1ca2bfe442a2fe0da9dfa8c1740c0b58cf7dc5bac0943067d074f",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000038_track.jsonl": "3a0264d789fba85045cb053913afd3230139ff404a5155a519e35adefd7ee483",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000047_track.jsonl": "97bef0c26e43d1b6e7f8ee0e71bd144bdb9b9afde524d822359ea44a383836b0",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000057_track.jsonl": "2b25215de517e6dae884df49de03f3e8d8a86e9d40514093664799be464930be",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000066_track.jsonl": "7f10b60547d3433a3994e49afa41cbc0df8350d7f4d19558a99afeb61e85f26a",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000075_track.jsonl": "43b23b1a1a6574022932bbc87ec14d70ba4f1692bbd356f115b0657fd6dc1d43",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000085_track.jsonl": "f9c68947bca181af08a493d1c7cec2262d7beb7fea497757c35a87f1c80d202f",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000094_track.jsonl": "c82bd0ab71ea0155270772659edadf6feea5b7b7f3b14d8b70141599e8680de0",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000095_track.jsonl": "482bbae25d30a50c16f7c27c5776b556b1019ec285a9631641a176259c37dfc0",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000106_track.jsonl": "25e25695f69cb02955da50bd515405d3be319ace39ae060df45d46e7dcf67ebc",
+    "D:\\mCloudDownload\\experiments\\20261008_detector_foundation\\runs\\full_v2\\official_with_ours_public\\diagnostics\\v000117_track.jsonl": "046107ef1a9d730dd99b9a03d1768c3bae4d5007128d6a553ffb4618575bd16c"
+  },
+  "archive_sha256": "93fa695d27596f085131756073669a5c255486a935e2c7b94ef7719270126052"
+}
