@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-13",
+  "status": "waiting_user_restart_again",
+  "initial_probe_observation": {
+    "source": "remote stdout observed in this turn; no original time stamp",
+    "gpu_visible": 2,
+    "torch_cuda_available": true,
+    "torch_device_count": 2,
+    "torch_cuda_operation": 1.0,
+    "single_frame_ffmpeg_return_code": 0,
+    "single_frame_stderr": "cuvidGetDecoderCaps CUDA_ERROR_NO_DEVICE; not proof of hardware decoding"
+  },
+  "official_full_video_probe": {
+    "status": "failed",
+    "frames": 0,
+    "error": "ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5649f1fc0480] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5649f1fe4880] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+    "existing_engine_cache": [
+      {
+        "path": "/mnt/storage/experiments/20261013_e06_official_trial/runs/full_v002/B0/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 7152892,
+        "sha256": "309e487eac030de0ff78ad8196f9c89414a8481c4345667d140f908c1b52cf66"
+      }
+    ]
+  },
+  "later_library_probe": {
+    "gpu": {
+      "rc": 255,
+      "stdout": "Failed to initialize NVML: Unknown Error\n",
+      "stderr": ""
+    },
+    "cuda_libraries": {
+      "rc": 0,
+      "stdout": "\tlibnvidia-ml.so.1 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libnvidia-ml.so.1\n\tlibnvcuvid.so.1 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libnvcuvid.so.1\n\tlibcuda.so.1 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcuda.so.1\n\tlibcuda.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcuda.so\n",
+      "stderr": ""
+    },
+    "gpu_devices": {
+      "rc": 0,
+      "stdout": "crw-rw-rw- 1 root root 195,   2 Sep  9 15:20 /dev/nvidia2\ncrw-rw-rw- 1 root root 195,   4 Sep  9 15:20 /dev/nvidia4\ncrw-rw-rw- 1 root root 195, 255 Sep  9 15:20 /dev/nvidiactl\ncrw-rw-rw- 1 root root 508,   0 Sep  9 15:20 /dev/nvidia-uvm\ncrw-rw-rw- 1 root root 508,   1 Sep  9 15:20 /dev/nvidia-uvm-tools\n",
+      "stderr": ""
+    },
+    "library_environment": {
+      "LD_LIBRARY_PATH": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/torch/lib",
+      "LD_PRELOAD": null,
+      "CUDA_VISIBLE_DEVICES": null
+    },
+    "direct_cuda_init": 100,
+    "direct_count_rc": 3,
+    "direct_device_count": 0,
+    "torch": {
+      "available": false,
+      "count": 0
+    }
+  },
+  "prior_failure_verified": {
+    "status": "partial_failed",
+    "videos": 15,
+    "failed": 15,
+    "processed_frames": 0,
+    "predictions": 0,
+    "candidate_started": false,
+    "raw_files_SHA_verified": 17
+  },
+  "this_restart_full_inference_runs_started": 0,
+  "new_training_runs": 0,
+  "root_cause": "unknown; CUDA device access lost across processes",
+  "next": "Wait for user power-on confirmation; validate nvidia-smi, Torch and unchanged official decoder before a fresh paired run"
+}

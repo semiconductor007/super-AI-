@@ -1,0 +1,192 @@
+{
+ "status": "partial_failed",
+ "started_at": "2026-10-13T02:30:43",
+ "videos": [
+  {
+   "video_id": "v000001",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.12,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x56008d3cf480] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x56008d3f3880] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x56008d3cf480] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x56008d3f3880] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000010",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x563c819dc340] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x563c819b9ec0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x563c819dc340] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x563c819b9ec0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000019",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5591a95e6400] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5591a95e1640] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5591a95e6400] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5591a95e1640] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000028",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.14,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5573af3bf200] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5573af399e40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5573af3bf200] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5573af399e40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000037",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55eb36a9d2c0] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55eb36a9b200] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55eb36a9d2c0] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55eb36a9b200] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000038",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55e8e3b90e40] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55e8e3b6de80] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55e8e3b90e40] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55e8e3b6de80] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000047",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55bf34c16940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55bf34c3b8c0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55bf34c16940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55bf34c3b8c0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000057",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55c7c8e3f300] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55c7c8e17980] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55c7c8e3f300] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55c7c8e17980] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000066",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55a06324c780] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55a06326fe80] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55a06324c780] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55a06326fe80] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000075",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x557db6eee400] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x557db6eca5c0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x557db6eee400] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x557db6eca5c0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000085",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.06,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x557dc47f35c0] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x557dc481afc0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x557dc47f35c0] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x557dc481afc0] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000094",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x562202fc8940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x562202fa1580] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x562202fc8940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x562202fa1580] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000095",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55ea53db0240] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55ea53d8ac40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x55ea53db0240] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x55ea53d8ac40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000106",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5587143d2940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5587143d5c40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5587143d2940] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5587143d5c40] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  },
+  {
+   "video_id": "v000117",
+   "status": "failed",
+   "failure_stage": "decode",
+   "frames": 0,
+   "predictions": 0,
+   "sec": 0.05,
+   "error": "DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5574db56a000] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5574db590840] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred",
+   "traceback": "Traceback (most recent call last):\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 115, in _run_one\n    frames, preds, timing = self._infer(meta, writer, self.decoder)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/runner.py\", line 163, in _infer\n    fid, img = next(gen)\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 82, in decode_video\n    for img in gen:\n  File \"/mnt/storage/experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/core/decoder.py\", line 66, in iter_frames_gpu\n    raise DecoderError(f\"ffmpeg 退出码 {rc}: {err[-500:]}\")\ncore.decoder.DecoderError: ffmpeg 退出码 1: [AVHWDeviceContext @ 0x5574db56a000] cu->cuInit(0) failed -> CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\nDevice creation failed: -1313558101.\n[h264 @ 0x5574db590840] No device available for decoder: device type cuda needed for codec h264.\nDevice setup failed for decoder on input stream #0:0 : Unknown error occurred\n"
+  }
+ ],
+ "totals": {
+  "videos": 15,
+  "ok": 0,
+  "failed": 15,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 0,
+  "predictions": 0
+ },
+ "finished_at": "2026-10-13T02:34:13",
+ "solution_info": {
+  "backend": "tensorrt_built"
+ },
+ "timing": {
+  "prepare_sec": 208.9,
+  "engine_build_sec": 207.0,
+  "infer_sec": 1.0,
+  "total_sec": 209.9
+ },
+ "performance": {
+  "total_frames": 0,
+  "infer_sec": 1.0,
+  "infer_fps": 0.0,
+  "avg_video_fps": 0.0,
+  "p50_video_fps": 0.0,
+  "p90_video_fps": 0.0
+ },
+ "validation": {
+  "n_lines": 0,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "near_dup_examples": [],
+  "videos_with_predictions": 0
+ },
+ "output_size_gb": 0.007
+}
