@@ -1,0 +1,32 @@
+{
+  "status": "paused_by_user_waiting_restart_queue",
+  "date": "2026-10-13",
+  "source": "observed remote stdout; full_v002 raw logs not downloaded yet",
+  "full_v001": {
+    "result": "pre-inference hydration failed",
+    "cause": "CRLF/LF receipt rewrite; JSON equal",
+    "raw_failure_log_downloaded": true
+  },
+  "full_v002": {
+    "started_at": "2026-10-13T10:30:37.545508+08:00",
+    "finished_at": "2026-10-13T10:34:13.798206+08:00",
+    "pid": 741,
+    "batch_status": "failed",
+    "baseline_runner_exit_code": 2,
+    "baseline_status": "partial_failed",
+    "baseline_validation_lines": 0,
+    "candidate_started": false
+  },
+  "gpu_probe": {
+    "checked_at": "2026-10-13T10:37:01.927257+08:00",
+    "nvidia_smi": "NVML Unknown Error",
+    "torch_cuda_available": false,
+    "torch_device_count": 0,
+    "ffmpeg_single_frame_decode_exit_code": 1
+  },
+  "collection_attempt": "SSH banner timeout during restart/queue; no new probe after user pause",
+  "new_training_runs": 0,
+  "candidate_GPU_inference_runs": 0,
+  "next": "After user confirms power-on, check resources; retrieve full_v002 raw evidence; retain fresh output IDs for resumed run",
+  "root_cause": "GPU access lost after initially passing checks; platform/driver cause unconfirmed"
+}

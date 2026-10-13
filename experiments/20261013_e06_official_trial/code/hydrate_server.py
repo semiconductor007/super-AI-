@@ -20,7 +20,7 @@ def main():
         raise ValueError('Experiment must be inside named workspace/experiments')
     a.output.mkdir(parents=True,exist_ok=False)
     version=exp/'versions/v001';archive=workspace/'participant.zip'
-    subprocess.run([sys.executable,str(exp/'code/materialize_official.py'),'--archive',str(archive),
+    subprocess.run([sys.executable,str(exp/'code/materialize_official_v2.py'),'--archive',str(archive),
                     '--version',str(version)],check=True)
     lock=json.loads((version/'source_manifest.json').read_text(encoding='utf8'))
     for rel,h in lock['version_sources'].items():
