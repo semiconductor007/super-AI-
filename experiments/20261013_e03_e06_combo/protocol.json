@@ -1,0 +1,22 @@
+{
+  "algorithm_parent": "official_B0",
+  "git_parent": "a748acc17c6360c2af71da062294d6a26ef683bd",
+  "arms": ["B0", "B0_R12_supplement", "E06_v001", "B0_R12_supplement_E06_v001"],
+  "selection": "Preserve every B0 output. Examine existing R/12 pre-gap peaks in time order; add only when >=10 frames from every original B0 output and previously added peak. Apply unchanged E06 v001 afterwards to all events.",
+  "filter_before_supplement": false,
+  "reinsert_after_filter": false,
+  "event_coordinates": "original detected coordinates; ch1 offset applied once",
+  "r_config_source": "experiments/20261011_e03_official_trial/configs/r_fixed12.json",
+  "e06_source": "experiments/20261013_e06_official_trial/versions/v001/participant/pingpang/participant/e06_v001",
+  "ball_cache_batch": "20261008_detector_foundation/full_v2",
+  "table_cache_batch": "20261008_detector_foundation/full_v2, identical recorded inputs used by E06 fixed_v001",
+  "historical_B0_counts": [61, 44, 31],
+  "historical_supplement_counts": [67, 53, 25],
+  "historical_E06_counts": [61, 34, 31],
+  "new_threshold_search": false,
+  "GT_used_for_selection": false,
+  "qualification": "reused public15 development-cache comparison; not full_v003, independent validation, or measured full inference speed",
+  "training_runs": 0,
+  "model_forwards": 0,
+  "server_access": false
+}
