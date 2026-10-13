@@ -1,0 +1,759 @@
+{
+  "summary": {
+    "original_geometry_reproduced": 13,
+    "reasons": {
+      "not_supported_quadrilateral": 6,
+      "missing_interior_net_evidence": 5,
+      "missing_outer_mask_support": 1,
+      "mask_perimeter_and_internal_crossline": 1
+    },
+    "temporal_pairs": [
+      {
+        "frames": [
+          0,
+          12
+        ],
+        "mask_iou": 0.9800045966444495,
+        "quad_iou": 0.9721071863580999
+      },
+      {
+        "frames": [
+          0,
+          24
+        ],
+        "mask_iou": 0.9954012416647505,
+        "quad_iou": 0.9507846294911471
+      },
+      {
+        "frames": [
+          12,
+          24
+        ],
+        "mask_iou": 0.9827308312226571,
+        "quad_iou": 0.9251877435576522
+      }
+    ],
+    "synthetic_preservation": {
+      "observations": "three copies of actual right-half observation0; deliberately constructed",
+      "hypothetical_events": true,
+      "not_contact_GT": true,
+      "prior": {
+        "usable": true,
+        "reason": "three_consistent_short_clip_observations",
+        "bounds": [
+          753.480712890625,
+          541.9623737335205,
+          1389.6300048828125,
+          712.054780960083
+        ],
+        "reliability": 1.0,
+        "distance_scale": 40.0,
+        "proves_whole_table": false,
+        "observations": [
+          {
+            "box": [
+              773.480712890625,
+              561.9623737335205,
+              1369.6300048828125,
+              692.054780960083
+            ],
+            "score": 0.9306575059890747
+          },
+          {
+            "box": [
+              773.480712890625,
+              561.9623737335205,
+              1369.6300048828125,
+              692.054780960083
+            ],
+            "score": 0.9306575059890747
+          },
+          {
+            "box": [
+              773.480712890625,
+              561.9623737335205,
+              1369.6300048828125,
+              692.054780960083
+            ],
+            "score": 0.9306575059890747
+          }
+        ],
+        "raw_box": [
+          773.480712890625,
+          561.9623737335205,
+          1369.6300048828125,
+          692.054780960083
+        ],
+        "coordinate_dispersion": 0.0,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "iou": 1.0
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "iou": 1.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "iou": 1.0
+          }
+        ],
+        "reliability_meaning": "minimum pairwise box IoU, not a calibrated probability"
+      },
+      "decisions": [
+        {
+          "event": {
+            "frame_id": 12,
+            "x": 519.0,
+            "y": 637.875
+          },
+          "old_kept": false,
+          "mask_positive": true,
+          "new_kept": true
+        },
+        {
+          "event": {
+            "frame_id": 24,
+            "x": 1100.0,
+            "y": 620.0
+          },
+          "old_kept": true,
+          "mask_positive": false,
+          "new_kept": true
+        },
+        {
+          "event": {
+            "frame_id": 36,
+            "x": 50.0,
+            "y": 1000.0
+          },
+          "old_kept": false,
+          "mask_positive": false,
+          "new_kept": false
+        }
+      ],
+      "binary_set_cases": 64,
+      "limitation": "If table and segmentation both miss the same half, this protection cannot recover it; not a whole-table certificate"
+    },
+    "contact_GT_used": false,
+    "public_scores": null,
+    "no_new_runtime_candidate": true,
+    "uncertainty_bounds_calibrated": false
+  },
+  "geometry": [
+    {
+      "image_id": "00_001",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 15,
+      "simplified_vertices": 5,
+      "epsilon_model_px": 8.566646319627763,
+      "mask_height_model_px": 62,
+      "minimum_rectangle_thickness_model_px": 60.99999237060547,
+      "epsilon_to_thickness": 0.14043684247665314,
+      "net": null
+    },
+    {
+      "image_id": "01_001",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 17,
+      "simplified_vertices": 5,
+      "epsilon_model_px": 6.753371930122376,
+      "mask_height_model_px": 51,
+      "minimum_rectangle_thickness_model_px": 50.0,
+      "epsilon_to_thickness": 0.13506743860244752,
+      "net": null
+    },
+    {
+      "image_id": "02_007",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 14,
+      "simplified_vertices": 2,
+      "epsilon_model_px": 10.442772096395494,
+      "mask_height_model_px": 11,
+      "minimum_rectangle_thickness_model_px": 10.0,
+      "epsilon_to_thickness": 1.0442772096395494,
+      "net": null
+    },
+    {
+      "image_id": "05_001",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 18,
+      "simplified_vertices": 2,
+      "epsilon_model_px": 19.417815551161766,
+      "mask_height_model_px": 38,
+      "minimum_rectangle_thickness_model_px": 23.415348052978516,
+      "epsilon_to_thickness": 0.8292772546975551,
+      "net": null
+    },
+    {
+      "image_id": "06_001",
+      "state": "uncertain",
+      "reason": "missing_interior_net_evidence",
+      "hull_vertices": 13,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 10.260218736529351,
+      "mask_height_model_px": 59,
+      "minimum_rectangle_thickness_model_px": 58.0,
+      "epsilon_to_thickness": 0.1769003230436095,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 592,
+          "parallel": 86,
+          "outside_middle_side_parameters": 492,
+          "passed_geometry": 1,
+          "photometry_rejected": 1,
+          "insufficient_segment_span": 13
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              231.0,
+              144.0,
+              408.0,
+              144.0
+            ],
+            "dark_fraction": 0.14285714285714285,
+            "color_distance": 19.474342094150447,
+            "accepted": false,
+            "side_parameters": [
+              0.26785714285714285,
+              0.7454545454545455
+            ]
+          }
+        ],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "07_001",
+      "state": "uncertain",
+      "reason": "missing_interior_net_evidence",
+      "hull_vertices": 12,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 11.234014573693276,
+      "mask_height_model_px": 64,
+      "minimum_rectangle_thickness_model_px": 62.41300582885742,
+      "epsilon_to_thickness": 0.1799947691110735,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 562,
+          "parallel": 97,
+          "outside_middle_side_parameters": 452,
+          "passed_geometry": 2,
+          "photometry_rejected": 2,
+          "insufficient_segment_span": 11
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              224.0,
+              155.0,
+              375.0,
+              155.0
+            ],
+            "dark_fraction": 0.30357142857142855,
+            "color_distance": 25.019992006393608,
+            "accepted": false,
+            "side_parameters": [
+              0.532258064516129,
+              0.45901639344262296
+            ]
+          },
+          {
+            "segment": [
+              319.0,
+              174.0,
+              325.0,
+              85.0
+            ],
+            "dark_fraction": 0.10714285714285714,
+            "color_distance": 1.4142135623730951,
+            "accepted": false,
+            "side_parameters": [
+              0.5096513972918467,
+              0.5067455306705656
+            ]
+          }
+        ],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "09_001",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 21,
+      "simplified_vertices": 3,
+      "epsilon_model_px": 8.827949550747872,
+      "mask_height_model_px": 21,
+      "minimum_rectangle_thickness_model_px": 20.0,
+      "epsilon_to_thickness": 0.4413974775373936,
+      "net": null
+    },
+    {
+      "image_id": "10_001",
+      "state": "uncertain",
+      "reason": "missing_interior_net_evidence",
+      "hull_vertices": 19,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 10.006272011995316,
+      "mask_height_model_px": 29,
+      "minimum_rectangle_thickness_model_px": 22.503854751586914,
+      "epsilon_to_thickness": 0.4446470225857505,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 1372,
+          "outside_middle_side_parameters": 1359,
+          "insufficient_segment_span": 11,
+          "parallel": 2
+        },
+        "geometric_candidates": [],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "12_001",
+      "state": "uncertain",
+      "reason": "missing_interior_net_evidence",
+      "hull_vertices": 11,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 9.042323371767997,
+      "mask_height_model_px": 69,
+      "minimum_rectangle_thickness_model_px": 67.99998474121094,
+      "epsilon_to_thickness": 0.13297537354134079,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 740,
+          "outside_middle_side_parameters": 640,
+          "parallel": 62,
+          "insufficient_segment_span": 38
+        },
+        "geometric_candidates": [],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "13_001",
+      "state": "uncertain",
+      "reason": "missing_outer_mask_support",
+      "hull_vertices": 17,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 12.367813628911973,
+      "mask_height_model_px": 34,
+      "minimum_rectangle_thickness_model_px": 28.110689163208008,
+      "epsilon_to_thickness": 0.43996835357203856,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 1178,
+          "outside_middle_side_parameters": 1169,
+          "insufficient_segment_span": 8,
+          "side_strips_not_inside": 1
+        },
+        "geometric_candidates": [],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "14_001",
+      "state": "uncertain",
+      "reason": "missing_interior_net_evidence",
+      "hull_vertices": 13,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 9.598644948005676,
+      "mask_height_model_px": 67,
+      "minimum_rectangle_thickness_model_px": 65.5813980102539,
+      "epsilon_to_thickness": 0.14636231064340668,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 614,
+          "outside_middle_side_parameters": 597,
+          "passed_geometry": 4,
+          "photometry_rejected": 4,
+          "insufficient_segment_span": 12,
+          "parallel": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              241.0,
+              149.0,
+              412.0,
+              149.0
+            ],
+            "dark_fraction": 0.21428571428571427,
+            "color_distance": 16.710774967068403,
+            "accepted": false,
+            "side_parameters": [
+              0.5,
+              0.532258064516129
+            ]
+          },
+          {
+            "segment": [
+              335.0,
+              117.0,
+              337.0,
+              172.0
+            ],
+            "dark_fraction": 0.08928571428571429,
+            "color_distance": 2.5,
+            "accepted": false,
+            "side_parameters": [
+              0.5004541326067211,
+              0.49373906018580854
+            ]
+          },
+          {
+            "segment": [
+              256.0,
+              136.0,
+              407.0,
+              136.0
+            ],
+            "dark_fraction": 0.0,
+            "color_distance": 9.17877987534291,
+            "accepted": false,
+            "side_parameters": [
+              0.296875,
+              0.7419354838709677
+            ]
+          },
+          {
+            "segment": [
+              256.0,
+              138.0,
+              412.0,
+              138.0
+            ],
+            "dark_fraction": 0.0,
+            "color_distance": 18.439088914585774,
+            "accepted": false,
+            "side_parameters": [
+              0.328125,
+              0.7096774193548387
+            ]
+          }
+        ],
+        "original_result": null
+      }
+    },
+    {
+      "image_id": "16_001",
+      "state": "usable",
+      "reason": "mask_perimeter_and_internal_crossline",
+      "hull_vertices": 12,
+      "simplified_vertices": 4,
+      "epsilon_model_px": 8.643836215138435,
+      "mask_height_model_px": 31,
+      "minimum_rectangle_thickness_model_px": 29.999996185302734,
+      "epsilon_to_thickness": 0.2881279104753062,
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 896,
+          "parallel": 147,
+          "outside_middle_side_parameters": 741,
+          "insufficient_segment_span": 7,
+          "passed_geometry": 1,
+          "accepted": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              325.0,
+              143.0,
+              326.0,
+              181.0
+            ],
+            "dark_fraction": 0.7678571428571429,
+            "color_distance": 6.082762530298219,
+            "accepted": true,
+            "side_parameters": [
+              0.5017942583732058,
+              0.5033101045296168
+            ]
+          }
+        ],
+        "original_result": {
+          "line": [
+            [
+              325.2368421052632,
+              152.0
+            ],
+            [
+              326.00017421602786,
+              181.00662020905924
+            ]
+          ],
+          "detected_segment": [
+            325.0,
+            143.0,
+            326.0,
+            181.0
+          ],
+          "side_parameters": [
+            0.5017942583732058,
+            0.5033101045296168
+          ],
+          "dark_fraction": 0.7678571428571429,
+          "side_coverage": 1.0,
+          "surface_color_distance": 6.082762530298219
+        }
+      }
+    },
+    {
+      "image_id": "external_half_scene_f12",
+      "state": "uncertain",
+      "reason": "not_supported_quadrilateral",
+      "hull_vertices": 16,
+      "simplified_vertices": 3,
+      "epsilon_model_px": 18.510641151666643,
+      "mask_height_model_px": 31,
+      "minimum_rectangle_thickness_model_px": 26.389904022216797,
+      "epsilon_to_thickness": 0.7014288925068898,
+      "net": null
+    }
+  ],
+  "temporal_net": [
+    {
+      "frame_id": 0,
+      "state": "usable",
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 896,
+          "parallel": 147,
+          "outside_middle_side_parameters": 741,
+          "insufficient_segment_span": 7,
+          "passed_geometry": 1,
+          "accepted": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              325.0,
+              143.0,
+              326.0,
+              181.0
+            ],
+            "dark_fraction": 0.7678571428571429,
+            "color_distance": 6.082762530298219,
+            "accepted": true,
+            "side_parameters": [
+              0.5017942583732058,
+              0.5033101045296168
+            ]
+          }
+        ],
+        "original_result": {
+          "line": [
+            [
+              325.2368421052632,
+              152.0
+            ],
+            [
+              326.00017421602786,
+              181.00662020905924
+            ]
+          ],
+          "detected_segment": [
+            325.0,
+            143.0,
+            326.0,
+            181.0
+          ],
+          "side_parameters": [
+            0.5017942583732058,
+            0.5033101045296168
+          ],
+          "dark_fraction": 0.7678571428571429,
+          "side_coverage": 1.0,
+          "surface_color_distance": 6.082762530298219
+        }
+      },
+      "previous_frame0_line_replay": {
+        "counts": {
+          "input_line_side_pairs": 2,
+          "passed_geometry": 1,
+          "accepted": 1,
+          "outside_middle_side_parameters": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              325.0,
+              143.0,
+              326.0,
+              181.0
+            ],
+            "dark_fraction": 0.7678571428571429,
+            "color_distance": 6.082762530298219,
+            "accepted": true,
+            "side_parameters": [
+              0.5017942583732058,
+              0.5033101045296168
+            ]
+          }
+        ],
+        "original_result": {
+          "line": [
+            [
+              325.2368421052632,
+              152.0
+            ],
+            [
+              326.00017421602786,
+              181.00662020905924
+            ]
+          ],
+          "detected_segment": [
+            325.0,
+            143.0,
+            326.0,
+            181.0
+          ],
+          "side_parameters": [
+            0.5017942583732058,
+            0.5033101045296168
+          ],
+          "dark_fraction": 0.7678571428571429,
+          "side_coverage": 1.0,
+          "surface_color_distance": 6.082762530298219
+        }
+      }
+    },
+    {
+      "frame_id": 12,
+      "state": "uncertain",
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 938,
+          "outside_middle_side_parameters": 925,
+          "insufficient_segment_span": 13
+        },
+        "geometric_candidates": [],
+        "original_result": null
+      },
+      "previous_frame0_line_replay": {
+        "counts": {
+          "input_line_side_pairs": 2,
+          "passed_geometry": 1,
+          "accepted": 1,
+          "outside_middle_side_parameters": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              325.0,
+              143.0,
+              326.0,
+              181.0
+            ],
+            "dark_fraction": 0.7678571428571429,
+            "color_distance": 5.5901699437494745,
+            "accepted": true,
+            "side_parameters": [
+              0.4980616200775352,
+              0.5033101045296168
+            ]
+          }
+        ],
+        "original_result": {
+          "line": [
+            [
+              325.24994899000205,
+              152.49806162007752
+            ],
+            [
+              326.00017421602786,
+              181.00662020905924
+            ]
+          ],
+          "detected_segment": [
+            325.0,
+            143.0,
+            326.0,
+            181.0
+          ],
+          "side_parameters": [
+            0.4980616200775352,
+            0.5033101045296168
+          ],
+          "dark_fraction": 0.7678571428571429,
+          "side_coverage": 1.0,
+          "surface_color_distance": 5.5901699437494745
+        }
+      }
+    },
+    {
+      "frame_id": 24,
+      "state": "uncertain",
+      "net": {
+        "counts": {
+          "input_line_side_pairs": 910,
+          "parallel": 150,
+          "outside_middle_side_parameters": 755,
+          "insufficient_segment_span": 5
+        },
+        "geometric_candidates": [],
+        "original_result": null
+      },
+      "previous_frame0_line_replay": {
+        "counts": {
+          "input_line_side_pairs": 2,
+          "passed_geometry": 1,
+          "accepted": 1,
+          "outside_middle_side_parameters": 1
+        },
+        "geometric_candidates": [
+          {
+            "segment": [
+              325.0,
+              143.0,
+              326.0,
+              181.0
+            ],
+            "dark_fraction": 0.8035714285714286,
+            "color_distance": 6.164414002968976,
+            "accepted": true,
+            "side_parameters": [
+              0.5017942583732058,
+              0.5034867503486751
+            ]
+          }
+        ],
+        "original_result": {
+          "line": [
+            [
+              325.2368421052632,
+              152.0
+            ],
+            [
+              325.97350069735006,
+              179.99302649930266
+            ]
+          ],
+          "detected_segment": [
+            325.0,
+            143.0,
+            326.0,
+            181.0
+          ],
+          "side_parameters": [
+            0.5017942583732058,
+            0.5034867503486751
+          ],
+          "dark_fraction": 0.8035714285714286,
+          "side_coverage": 1.0,
+          "surface_color_distance": 6.164414002968976
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "audit_complete_implementation_not_started",
+  "algorithm_parent": "official_B0",
+  "comparison": "E06_v001_same_ball_predictions",
+  "next_model_by_user_convention": "GPT-6.1 Sol high after human switches",
+  "next_local_deliverable": "fixed geometric-opportunity analysis of residual false positives, with image-defined certain/uncertain regions and per-event evidence",
+  "first_stage": {
+    "runtime_candidate": false,
+    "data": "one hash-verified paired B0/v001 public batch; no cross-batch mixing",
+    "region_definition": "image-only table extent and uncertainty, before overlaying events or consulting event GT",
+    "point_labels": ["certainly_inside", "certainly_outside", "unknown"],
+    "nominal_rule": "retain v001 distance/penalty parameters; do not hard-delete every outside point",
+    "reference_cases": ["synthetic persistent half table", "real historical left/right table disagreement", "low angle", "occlusion", "camera change"],
+    "gate_to_implementation": {
+      "certain_residual_false_positives": 3,
+      "distinct_public_clips": 2,
+      "local_accuracy_potential_minimum_out_of_75": 0.5,
+      "existing_matched_events_lost": 0,
+      "interpretation": "engineering effort gate, not statistical or hidden-test guarantee; source independence is not inferred from clip count"
+    },
+    "failure_action": "finish E06 scope at existing v001; stop adding geometry rules and model calls",
+    "not_an_upper_bound_on_hidden_score": true
+  },
+  "conditional_v004": {
+    "representation": "conservative possible-table envelope with boundary uncertainty and explicit temporal validity",
+    "geometry": "multi-frame visible mask support, outer boundary segments and competing completions; no exact-four-vertex or mandatory per-frame net prerequisite",
+    "temporal": "only reuse or pool observations after scene and alignment checks; conflict or expired evidence gives B0 fallback",
+    "exclusion": "outside every retained plausible completion and its uncertainty band; incomplete candidate coverage remains unknown",
+    "coarse_boxes": "proposal/context only; consistency alone is not whole-table proof",
+    "training": false,
+    "fixed_ball_coordinates_and_gate": true,
+    "independent_full_small_code_snapshot": true
+  },
+  "protection_only_control": {
+    "set_constraint": "E06_v001 outputs subset of protected outputs subset of B0 outputs, same order and coordinates",
+    "purpose": "isolate veto-of-deletion safety effect",
+    "cannot_add_public_accuracy_here": "v001 and B0 already have equal matched TP counts in the paired public batch",
+    "not_a_standalone_GPU_milestone": true
+  },
+  "geometry_validation": {
+    "development": "existing12 training-source scenes; a few frames per scene, boundaries and unknown areas, no bounce-by-bounce relabeling",
+    "confirmation": "choose previously uninspected source groups and freeze before inference/parameter choices; if source independence cannot be verified do not call it held-out",
+    "annotation": "agent draft with explicit uncertainty; self-reviewed annotations are engineering references, not independent ground truth",
+    "calibration": "image boundary coverage and overcoverage, not usable count; numerical line-fit tolerance is not a calibrated error bound"
+  },
+  "GPU_request_only_after": ["geometric-opportunity gate", "geometry and state checks", "same-cache event comparison", "source and licence readiness for intended use", "frozen complete run list"],
+  "server_access_this_audit": false,
+  "model_inference_this_audit": 0,
+  "teammate_branch_observed": "chk-event-plan-20261013 at f893a68afd0564eb663fb7e7cf3988eec361e3c8",
+  "teammate_status_from_document_only": "event experiment plan; new event models not implemented or run in that plan commit"
+}
