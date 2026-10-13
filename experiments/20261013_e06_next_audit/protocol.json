@@ -1,0 +1,15 @@
+{
+  "scope": "Read-only design audit with fixed cached diagnostics; no runtime implementation",
+  "baseline": "Official B0 original ball/Y generator",
+  "input_batch": "20261008_detector_foundation/full_v2 only; never mix with full_v003",
+  "arms": ["B0", "E06_post", "E06_pre_greedy", "E06_anchor_fill", "E05", "E05_then_E06"],
+  "config_source": "Unchanged E05 v001 and E06 v001; no threshold search",
+  "pre_greedy": "Filter all original Y candidates with fixed E06 then apply original chronological 10-processing-frame gap",
+  "anchor_fill": "Retain every E06_post output as an anchor; add surviving Y candidates in chronological order only if at least 10 processing frames from all anchors and accepted additions",
+  "combination": "Unchanged E05 selection on B0 anchors, then fixed E06 spatial filtering",
+  "diagnostics": ["GT identities gained/lost vs E06_post", "gate chains", "two known recoverable Y candidates and blockers", "E05 added false positives remaining after E06"],
+  "labels": "Scoring and post-hoc explanation only; never selection inputs",
+  "policy": "One fixed diagnostic batch; report all arms including failure; not independent validation, no FPS or total score",
+  "server_access": false,
+  "training_runs": 0
+}
