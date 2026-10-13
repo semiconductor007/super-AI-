@@ -1,0 +1,17 @@
+{
+  "algorithm_parent": "Immutable official B0",
+  "question": "Can image geometry provide useful whole-table negative evidence while rejecting incomplete, stale or ambiguous regions?",
+  "version": "v002",
+  "training_geometry_images": "First frame of first training video from each of first 12 distinct groups in original table training manifest; selection stored before implementation",
+  "event_labels_used_for_geometry": false,
+  "configuration_search": false,
+  "candidate_selection": "Unchanged B0 Y and 10-frame gate, followed by spatial negative evidence",
+  "acceptance": {
+    "engineering": "Disabled and uncertain modes exactly retain B0; scene segments isolated; long videos fallback; complete original source bytes preserved",
+    "geometry": "Actual whole-table proposals with outer-edge and dark internal cross-line evidence; no falsely trusted half-table in fixed image challenges",
+    "stop": "If whole-table evidence fails on fixed samples or most low-angle views fallback, record limitation and do not request GPU or tune on public event GT"
+  },
+  "server_access": false,
+  "training_runs": 0,
+  "full_inference_fps": null
+}
