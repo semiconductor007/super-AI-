@@ -1,0 +1,15 @@
+{
+  "algorithm_parent": "official_B0",
+  "stage": "geometry feasibility before runtime integration or event scoring",
+  "motivation": "frozen opportunity analysis shows stable complete table observations can address five residual outside FP in four public clips; public data reused development only",
+  "geometry": "positive mask plus seeded RGB color continuation; retain mask and completed hull as competing possible regions, pool across temporally valid samples; no exact-four-corner or mandatory net gate",
+  "RGB_completion": "existing LAB surface color distance30, morphological5px closing, connected components seeded by positive mask; retains unconfirmed possibilities rather than clipping them away",
+  "boundary": "all substantial hull edges require original RGB edge and exterior color contrast support; failure leaves geometry uncertain; this remains a heuristic, not a completeness proof",
+  "parameters": "mask and RGB thresholds reused from v003; boundary band20 at1080 predeclared by opportunity protocol, not fitted to event GT",
+  "counterexamples": "fixed13 image inputs plus empty, x-half, y-half, interior occlusion; accepted completed possibilities must cover original positive mask within margin, else geometry gate fails",
+  "temporal_validity": "same-shot aligned local bracket,3 samples within25frames, conflict or stale gives B0 fallback; pool possible regions rather than median corners",
+  "public_event_scoring_before_geometry_pass": false,
+  "training_runs": 0,
+  "server_access": false,
+  "licence": "TT3D competition/redistribution unresolved; local research only"
+}

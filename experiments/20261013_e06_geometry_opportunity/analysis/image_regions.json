@@ -1,0 +1,26 @@
+{
+  "annotation_type": "agent image-only engineering reference; not independent geometry GT",
+  "coordinate_system": "640x360 image coordinates; multiply x,y by3 for 1920x1080; excludes sheet labels",
+  "events_seen": false,
+  "event_GT_seen": false,
+  "boundary_uncertainty_at_1080": 20,
+  "temporal_representation": "convex hull of all sampled plausible tabletop polygons, including occluded corner completions; intersection for certain-inside classification; camera movement enlarges possible region",
+  "temporal_limitation": "five sampled frames do not certify every unsampled frame; point evidence must be visually reviewed at event frame; reference is not deployable",
+  "videos": {
+    "v000001": {"polygons": [[[277,114],[373,114],[376,170],[272,170]]], "note": "stable table; front player obscures portions, corners exposed across frames"},
+    "v000010": {"polygons": [[[280,110],[370,110],[374,163],[277,163]]], "note": "stable table; doubles players occlude near edge"},
+    "v000019": {"polygons": [[[275,158],[359,158],[365,199],[272,199]],[[274,158],[362,158],[366,200],[272,200]],[[273,157],[363,157],[367,200],[270,200]],[[267,154],[369,154],[375,202],[263,202]],[[288,151],[376,151],[384,207],[281,207]]], "note": "camera zoom/pan; use whole sampled envelope rather than first frame"},
+    "v000028": {"polygons": [[[264,193],[361,193],[368,230],[256,230]]], "note": "stable table; near player occlusion, completion supported by final frame"},
+    "v000037": {"polygons": [[[270,126],[378,126],[382,184],[262,184]]], "note": "stable table; near player occlusion"},
+    "v000038": {"polygons": [[[131,211],[274,142],[436,151],[342,231]],[[132,212],[274,142],[437,151],[343,231]],[[133,212],[274,142],[437,151],[343,231]],[[140,211],[275,143],[428,152],[341,226]],[[162,208],[281,148],[417,156],[344,222]]], "note": "camera pan and near corner occlusion; union is deliberately enlarged"},
+    "v000047": {"polygons": [[[299,196],[384,171],[457,179],[367,206]],[[298,196],[384,171],[457,179],[368,206]],[[298,195],[384,171],[457,179],[368,206]],[[299,204],[366,176],[431,184],[362,214]],[[287,198],[364,173],[431,184],[359,214]]], "note": "camera changes size/position; table partly occluded by doubles player"},
+    "v000057": {"polygons": [[[254,200],[383,154],[484,166],[389,222]]], "note": "stable side table; near player occlusion"},
+    "v000066": {"polygons": [[[240,194],[368,155],[473,167],[373,221]],[[239,195],[368,155],[473,167],[373,224]]], "note": "mostly stable doubles scene, near corner often occluded"},
+    "v000075": {"polygons": [[[254,185],[378,144],[481,162],[370,210]],[[251,192],[380,149],[481,171],[370,219]],[[258,185],[379,144],[482,163],[372,211]]], "note": "slight camera changes; near left corner completed from visible edges"},
+    "v000085": {"polygons": [[[232,184],[356,140],[458,154],[354,206]]], "note": "stable side table; lower-right overlay is not tabletop; near players obscure edge"},
+    "v000094": {"polygons": [[[248,146],[354,134],[414,178],[320,208]],[[248,146],[355,135],[412,179],[321,208]],[[252,149],[367,141],[431,197],[338,215]]], "note": "camera motion; near corner occluded, union covers sampled completions"},
+    "v000095": {"polygons": [[[247,206],[387,206],[399,244],[236,244]]], "note": "stable side-on complete table"},
+    "v000106": {"polygons": [[[250,149],[392,149],[405,191],[239,191]],[[255,150],[389,150],[399,189],[244,189]]], "note": "slight camera zoom; doubles player occlusion"},
+    "v000117": {"polygons": [[[243,179],[397,179],[406,222],[232,222]],[[222,178],[376,178],[388,221],[211,221]]], "note": "horizontal camera pan; union includes both sampled positions"}
+  }
+}

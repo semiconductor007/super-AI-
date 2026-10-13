@@ -1,0 +1,18 @@
+{
+  "purpose": "supplementary opportunity attribution: replace failed/jittery old box observations as well as shape",
+  "reason_added_after_shape_only_result": "shape-only analysis inherits old unusable flags and old coordinate dispersion, so it cannot measure improving table observation reliability; this extension is disclosed, not substituted for the original frozen result",
+  "geometry_regions_unchanged": true,
+  "sample_frames": [0,12,24],
+  "sample_polygon_indices": {"v000019":[0,1,2],"v000038":[0,1,2],"v000047":[0,1,2]},
+  "other_videos": "same image-only polygon index0 at all three visually reviewed sample frames; idealized annotation stability, not measured model output",
+  "reliability": "minimum pairwise bounding-box IoU of reference polygons, same .5 gate as v001; descriptive consistency, not completeness confidence",
+  "distance_scale": "max(40*height/1080,2*maximum_coordinate_range_of_three_reference_boxes), same v001 formula",
+  "boundary_uncertainty_at_1080": 20,
+  "padding_at_1080": 20,
+  "penalty_strength": 0.8,
+  "minimum_spatial_score": 0.5,
+  "max_video_seconds": 10,
+  "threshold_search": false,
+  "interpretation": "conditional benefit if an automatic geometry method supplies observations as reliable and complete as this reference; not a realized score or independent validation",
+  "gate_unchanged": true
+}

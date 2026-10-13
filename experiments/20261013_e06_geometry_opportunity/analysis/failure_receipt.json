@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-10-13T21:00:40.874156+08:00",
+  "source": "tool-returned stderr, summarized; original full console logs not redirected",
+  "failures": [
+    {
+      "action": "prepare_images.py under bundled Python3.12",
+      "error": "ModuleNotFoundError: No module named 'av'",
+      "created_run": false,
+      "model_forwards": 0
+    },
+    {
+      "action": "prepare_images.py under isolated Python3.10",
+      "error": "ModuleNotFoundError: No module named 'av'",
+      "created_run": false,
+      "model_forwards": 0
+    },
+    {
+      "action": "FP review collage auxiliary",
+      "error": "TypeError: unsupported format string passed to NoneType.__format__",
+      "changes_to_geometry_or_scores": false
+    }
+  ],
+  "fixes": [
+    "Use existing OpenCV for MP4 decoding",
+    "Format unavailable distance_scale as text"
+  ],
+  "separate_failure_times_unknown": true
+}

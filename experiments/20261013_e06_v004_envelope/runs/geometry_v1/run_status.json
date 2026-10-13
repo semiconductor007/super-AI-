@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "exit_code": 0,
+  "started_at": "2026-10-13T20:50:24.963372+08:00",
+  "finished_at": "2026-10-13T20:50:28.876234+08:00",
+  "images": 13,
+  "supported": 7,
+  "uncertain": 6,
+  "unavailable": 0,
+  "synthetic_challenges": 52,
+  "unsafe_synthetic": 4,
+  "unsafe_cases": [
+    {
+      "image_id": "00_001",
+      "variant": "half_x",
+      "excluded": 64
+    },
+    {
+      "image_id": "00_001",
+      "variant": "half_y",
+      "excluded": 70
+    },
+    {
+      "image_id": "00_001",
+      "variant": "interior_occlusion",
+      "excluded": 64
+    },
+    {
+      "image_id": "external_half_scene_f12",
+      "variant": "half_x",
+      "excluded": 2287
+    }
+  ],
+  "numerical_safety_gate_pass": false,
+  "temporal_scene_gate_tested": false,
+  "model_forwards": 0,
+  "training_runs": 0,
+  "server_access": false,
+  "qualification": "fixed previously examined development sources; same-image repetition tests persistent error, not natural temporal evidence"
+}
