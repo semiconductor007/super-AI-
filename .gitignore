@@ -66,3 +66,10 @@ archive_server_verification.json
 # Named experiment process IDs and derived prediction streams.
 *.pid.txt
 *predictions.jsonl
+
+# E03/E06 private snapshot: retain tiny placeholders, reference raw GT externally.
+/experiments/20261013_e03_e06_combo/versions/v001/participant/*/public_data/gt_public.jsonl
+!/experiments/20261013_e03_e06_combo/versions/v001/participant/basketball/participant/weights/
+!/experiments/20261013_e03_e06_combo/versions/v001/participant/basketball/participant/weights/README.md
+!/experiments/20261013_e03_e06_combo/versions/v001/participant/pingpang/participant/weights/
+!/experiments/20261013_e03_e06_combo/versions/v001/participant/pingpang/participant/weights/.gitkeep
