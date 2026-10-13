@@ -1,0 +1,12 @@
+{
+  "scope": "Research-only mask-to-surface prototype, immutable official B0 parent",
+  "model": "TT3D pinned checkpoint exported to ONNX; permission for competition integration unresolved",
+  "onnx_sha256": "88133719f685952f5a577a95b9d955b39d4fdbdc7cee184ce89329c8304ed940",
+  "geometry_development": "Same12 training source images and external half-table frames0/12/24; no contact GT",
+  "primary_rules": "Full-image segmentation, major components, convex quadrilateral, perimeter mask support and internal RGB net-like dark crossline; uncertain fallback, never mask holes as negative table evidence",
+  "checks": "Whole/single-half/zero-mask/occlusion/low-angle/competing regions/temporal cuts; distinguish synthetic mask probes from actual model outputs",
+  "selection": "Spatial negative evidence after unchanged B0 10-frame selection; no coordinate motion, E03/E05 or ball retraining",
+  "freeze": "Freeze after fixed training-image feasibility before any public event scoring; no public threshold sweep",
+  "server_access": false,
+  "training_runs": 0
+}

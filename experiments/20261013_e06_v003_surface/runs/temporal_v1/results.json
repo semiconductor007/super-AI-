@@ -1,0 +1,323 @@
+{
+  "status": "ok",
+  "exit_code": 0,
+  "started_at": "2026-10-13T16:58:37.209896+08:00",
+  "finished_at": "2026-10-13T16:58:40.765403+08:00",
+  "onnx_sha256": "88133719f685952f5a577a95b9d955b39d4fdbdc7cee184ce89329c8304ed940",
+  "actual_onnx_forwards": 6,
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "checks": [
+    "train_16_001/0: exact stored model input and restored geometry",
+    "train_16_001/12: exact stored model input and restored geometry",
+    "train_16_001/24: exact stored model input and restored geometry",
+    "external_half_scene/0: exact stored model input and restored geometry",
+    "external_half_scene/12: exact stored model input and restored geometry",
+    "external_half_scene/24: exact stored model input and restored geometry"
+  ],
+  "rows": [
+    {
+      "source": "train_16_001",
+      "samples": [
+        {
+          "frame_id": 0,
+          "state": "usable",
+          "reason": "mask_perimeter_and_internal_crossline",
+          "region": [
+            [
+              518.0,
+              342.0
+            ],
+            [
+              782.0,
+              342.0
+            ],
+            [
+              804.0,
+              405.0
+            ],
+            [
+              502.0,
+              409.5
+            ]
+          ],
+          "uncertainty_px": 9.0,
+          "coverage_evidence": {
+            "perimeter_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "rgb_edge_support": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "outside_color_contrast": [
+              53.749418601506754,
+              46.89616188986045,
+              125.90869707847826,
+              50.24937810560445
+            ],
+            "missing_fraction": 0.0018709073900841909,
+            "net": {
+              "line": [
+                [
+                  325.2368421052632,
+                  152.0
+                ],
+                [
+                  326.00017421602786,
+                  181.00662020905924
+                ]
+              ],
+              "detected_segment": [
+                325.0,
+                143.0,
+                326.0,
+                181.0
+              ],
+              "side_parameters": [
+                0.5017942583732058,
+                0.5033101045296168
+              ],
+              "dark_fraction": 0.7678571428571429,
+              "side_coverage": 1.0,
+              "surface_color_distance": 6.082762530298219
+            },
+            "components": 1,
+            "whole_table": "heuristic supported perimeter and interior crossline; no formal proof"
+          },
+          "event_probability": false,
+          "mask_pixels": 4341,
+          "major_component_pixels": 4341,
+          "component_count": 1,
+          "proposal": [
+            [
+              518.0,
+              342.0
+            ],
+            [
+              782.0,
+              342.0
+            ],
+            [
+              804.0,
+              405.0
+            ],
+            [
+              502.0,
+              409.5
+            ]
+          ]
+        },
+        {
+          "frame_id": 12,
+          "state": "uncertain",
+          "reason": "missing_interior_net_evidence",
+          "region": null,
+          "uncertainty_px": null,
+          "coverage_evidence": null,
+          "event_probability": false,
+          "mask_pixels": 4274,
+          "major_component_pixels": 4274,
+          "component_count": 1,
+          "proposal": [
+            [
+              522.0,
+              342.0
+            ],
+            [
+              780.0,
+              344.25
+            ],
+            [
+              804.0,
+              405.0
+            ],
+            [
+              502.0,
+              409.5
+            ]
+          ],
+          "perimeter_support": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_fraction": 0.009615384615384616
+        },
+        {
+          "frame_id": 24,
+          "state": "uncertain",
+          "reason": "missing_interior_net_evidence",
+          "region": null,
+          "uncertainty_px": null,
+          "coverage_evidence": null,
+          "event_probability": false,
+          "mask_pixels": 4337,
+          "major_component_pixels": 4337,
+          "component_count": 1,
+          "proposal": [
+            [
+              518.0,
+              342.0
+            ],
+            [
+              782.0,
+              342.0
+            ],
+            [
+              804.0,
+              407.25
+            ],
+            [
+              502.0,
+              402.75
+            ]
+          ],
+          "perimeter_support": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "missing_fraction": 0.0014524328249818446
+        }
+      ],
+      "event_frame18_prior": {
+        "state": "uncertain",
+        "reason": "local_geometry_uncertain",
+        "region": null,
+        "sample_frame_ids": [
+          0,
+          12,
+          24
+        ],
+        "valid_frame_range": null,
+        "coverage_evidence": [
+          {
+            "frame_id": 0,
+            "state": "usable",
+            "reason": "mask_perimeter_and_internal_crossline"
+          },
+          {
+            "frame_id": 12,
+            "state": "uncertain",
+            "reason": "missing_interior_net_evidence"
+          },
+          {
+            "frame_id": 24,
+            "state": "uncertain",
+            "reason": "missing_interior_net_evidence"
+          }
+        ],
+        "uncertainty_px": null,
+        "reliability": 0.0
+      },
+      "consecutive_mask_outputs": true,
+      "contact_GT_used": false
+    },
+    {
+      "source": "external_half_scene",
+      "samples": [
+        {
+          "frame_id": 0,
+          "state": "uncertain",
+          "reason": "not_supported_quadrilateral",
+          "region": null,
+          "uncertainty_px": null,
+          "coverage_evidence": null,
+          "event_probability": false,
+          "mask_pixels": 5796,
+          "major_component_pixels": 5796,
+          "component_count": 1,
+          "proposal": null
+        },
+        {
+          "frame_id": 12,
+          "state": "uncertain",
+          "reason": "not_supported_quadrilateral",
+          "region": null,
+          "uncertainty_px": null,
+          "coverage_evidence": null,
+          "event_probability": false,
+          "mask_pixels": 5016,
+          "major_component_pixels": 5016,
+          "component_count": 2,
+          "proposal": null
+        },
+        {
+          "frame_id": 24,
+          "state": "uncertain",
+          "reason": "not_supported_quadrilateral",
+          "region": null,
+          "uncertainty_px": null,
+          "coverage_evidence": null,
+          "event_probability": false,
+          "mask_pixels": 5076,
+          "major_component_pixels": 4967,
+          "component_count": 1,
+          "proposal": null
+        }
+      ],
+      "event_frame18_prior": {
+        "state": "uncertain",
+        "reason": "local_geometry_uncertain",
+        "region": null,
+        "sample_frame_ids": [
+          0,
+          12,
+          24
+        ],
+        "valid_frame_range": null,
+        "coverage_evidence": [
+          {
+            "frame_id": 0,
+            "state": "uncertain",
+            "reason": "not_supported_quadrilateral"
+          },
+          {
+            "frame_id": 12,
+            "state": "uncertain",
+            "reason": "not_supported_quadrilateral"
+          },
+          {
+            "frame_id": 24,
+            "state": "uncertain",
+            "reason": "not_supported_quadrilateral"
+          }
+        ],
+        "uncertainty_px": null,
+        "reliability": 0.0
+      },
+      "consecutive_mask_outputs": true,
+      "contact_GT_used": false
+    }
+  ],
+  "comparisons": [
+    {
+      "image_id": "16_001_frame0",
+      "max_abs_previous_torch_difference": 5.543231964111328e-06,
+      "mask_flips": 0
+    }
+  ],
+  "scene_changes": {
+    "external_first25_frames": []
+  },
+  "inputs": {
+    "D:\\mCloudDownload\\\u56e2\u961f\u6807\u6ce8_20261003\\B_\u6807\u6ce8\u5305\\frames\\16__16_001\\000000.jpg": "25fdc4af3e9d1672aa1ed41bd5fe5ba74745759298c6498d91b660105aba353c",
+    "D:\\mCloudDownload\\\u56e2\u961f\u6807\u6ce8_20261003\\B_\u6807\u6ce8\u5305\\frames\\16__16_001\\000012.jpg": "3c93f017a903e091a425f53e868957e3b77950be331307d1f6457daf72d80061",
+    "D:\\mCloudDownload\\\u56e2\u961f\u6807\u6ce8_20261003\\B_\u6807\u6ce8\u5305\\frames\\16__16_001\\000024.jpg": "1b7dae85618e4dca4b66f1a0f380f05cf784cb7523fbecedbd1ee362d18292a8",
+    "D:\\mCloudDownload\\datasets\\openttgames\\test_1\\prepared25_batch_v1\\videos\\opentt_test1_25fps.mp4": "9486d63af25e67d95c3cf9169392a494751180553a53e4fbd3f08c7cce7b287b"
+  },
+  "contact_GT_used": false,
+  "training_runs": 0,
+  "server_access": false,
+  "fps_claim": false,
+  "full_video_ball_inference": false
+}
