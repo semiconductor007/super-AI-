@@ -1,0 +1,14 @@
+{
+  "task": "full three-arm GPU inference, no training",
+  "arms": ["B0", "E06_v001", "Combo_v001"],
+  "algorithm_changes_from_fixed_v001": false,
+  "runtime_version": "versions/v001/source_manifest.json",
+  "public_input": "/mnt/storage/participant/pingpang/public_data",
+  "decoder": "gpu",
+  "comparison": "paired within this new full batch, not mixed with past cache scores",
+  "seed_engine": "same verified existing official TensorRT engine copied per arm if present, otherwise original build",
+  "performance": "official runner reported inference FPS; end-to-end preparation timing reported separately",
+  "independent_validation": false,
+  "new_training_runs": 0,
+  "server_access_authorized": "user stated power on and execute"
+}
