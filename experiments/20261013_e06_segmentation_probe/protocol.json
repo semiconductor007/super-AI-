@@ -1,0 +1,17 @@
+{
+  "scope": "Local CPU source/weight compatibility and fixed image segmentation feasibility; no participant runtime",
+  "upstream_commit": "a2ef524ea0400262d6808db6cacf4a0b90bd0ad7",
+  "checkpoint_sha256": "0ed344f09c5fe9079a22a51fa10f0c529d836e318895a1d4321ca75db0a93605",
+  "architecture_from_checkpoint": "unetplusplus / timm-regnety_002 / 3 input / 1 output",
+  "load": "weights_only=True, strict state dictionary match; inference topology only, not Lightning training callbacks",
+  "data": "Same 12 training source JPEGs as E06 v002 plus actual external half-table frame12; no event GT",
+  "preprocessing_arms": {
+    "author_uint8": "Resize RGB to 640x320, CHW uint8 values, normalize with checkpoint mean/std exactly as current upstream preprocess and forward",
+    "unit_range_diagnostic": "Explicit alternate interpretation: float RGB divided by255 before checkpoint normalization; diagnose input-contract ambiguity, not silently substitute"
+  },
+  "output": "Sigmoid threshold0.8 as upstream; retain each mask, overlay and metadata; no event precision, score or FPS",
+  "selection": "No threshold sweep or selection by public contact GT; report both preprocessing arms",
+  "licence": "No licence file in checked upstream tree; competition integration/redistribution permission unresolved",
+  "server_access": false,
+  "training_runs": 0
+}
