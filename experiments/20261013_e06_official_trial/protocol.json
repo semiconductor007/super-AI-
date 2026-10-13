@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-10-13",
+  "algorithm_parent": "original participant.solution:Solution",
+  "git_parent": "9e154003448d9c146d17d15e9a2ba102d2313c37",
+  "module": "participant.e06_v001.solution:Solution",
+  "version": "v001",
+  "config": {
+    "enabled": true,
+    "minimum_observations": 3,
+    "confidence_threshold": 0.5,
+    "agreement_iou": 0.5,
+    "padding_at_1080": 20.0,
+    "distance_scale_at_1080": 40.0,
+    "dispersion_multiplier": 2.0,
+    "penalty_strength": 0.8,
+    "minimum_spatial_score": 0.5,
+    "max_video_seconds": 10.0
+  },
+  "table_sample_frames": [
+    0,
+    12,
+    24
+  ],
+  "table_locator_original_source": "D:\\mCloudDownload\\participant\\pingpang\\participant\\table_contact_v2\\table.py",
+  "table_locator_sha256": "d7061155eaecdd4c516a3213ade7dcd48082c3f416ee863cc4d2bbca12c97fb2",
+  "arms": [
+    "B0",
+    "E06_disabled",
+    "E06_v001"
+  ],
+  "config_search": false,
+  "new_training": false,
+  "data": {
+    "public_videos": 15,
+    "processing_frames": 2109,
+    "qualification": "reused public development set; not independent validation",
+    "cache_root": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics",
+    "receipt": "experiments/20261008_detector_foundation/analysis/result_receipt_full_v2.json",
+    "scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+  },
+  "weights": {
+    "ball": {
+      "path": "participant/pingpang/participant/weights/ball.onnx",
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+    },
+    "table": {
+      "path": "participant/pingpang/participant/weights/e06/table_epoch4.pth",
+      "existing_source": "/mnt/storage/participant/pingpang/participant/weights/table_contact/table_epoch4.pth",
+      "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "local_file_present": false
+    }
+  },
+  "selection": {
+    "stage": "after original gate",
+    "coordinate_change": false,
+    "prior": "1 - .8 * min_pair_IoU * min(1,distance/scale)",
+    "scale": "max(40*height/1080,2*max_coordinate_range)",
+    "retain": "spatial_score >= .5",
+    "short_clips_only": "n_frames/fps <= 10",
+    "fallback": "unchanged official output"
+  },
+  "decisions_after_results": "No threshold tuning in this run. Improvements require full GPU and speed checks before deployment.",
+  "full_inference_fps": null
+}
