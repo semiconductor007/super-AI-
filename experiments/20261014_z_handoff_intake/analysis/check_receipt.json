@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "name": "package",
+      "exit_code": 1,
+      "started_at": "2026-10-14T20:59:41.450748+08:00",
+      "finished_at": "2026-10-14T20:59:41.824974+08:00",
+      "script": "tools/verify_package.py",
+      "script_sha256": "5cca0c3ed74baaa5630379a86d56a1f7d2d629fc6f2aa334da3719e2c31400e9",
+      "log": "runs\\verify_v001\\package.log",
+      "log_sha256": "7e096da2da145f556b099691ee9a30d29a985bb5f1ab59a7a362f1392dc83dd9"
+    },
+    {
+      "name": "height_scores",
+      "exit_code": 0,
+      "started_at": "2026-10-14T20:59:41.825637+08:00",
+      "finished_at": "2026-10-14T20:59:42.014289+08:00",
+      "script": "reproduce/height/recompute.py",
+      "script_sha256": "524c10ea72c4b897816b9e1f8581684b92aba6662e9a6cddd66b844ddcf19571",
+      "log": "runs\\verify_v001\\height_scores.log",
+      "log_sha256": "9db5fa6e03b2220de22600507be936a65ca539c644a8e500e60c7bb4616d7e66"
+    },
+    {
+      "name": "saved_scores",
+      "exit_code": 0,
+      "started_at": "2026-10-14T20:59:42.014943+08:00",
+      "finished_at": "2026-10-14T20:59:42.259833+08:00",
+      "script": "reproduce/compare_saved.py",
+      "script_sha256": "538b3235e3e51c12c5c7ce84e440306048cdfce855c02350de88ff64b9f8b1dd",
+      "log": "runs\\verify_v001\\saved_scores.log",
+      "log_sha256": "eed2fc154f78c183eebfc5e3e1fe1fb37a1d2ae6c130cb41e17df42de31912c5"
+    },
+    {
+      "name": "height_selection",
+      "exit_code": 0,
+      "started_at": "2026-10-14T20:59:42.260455+08:00",
+      "finished_at": "2026-10-14T20:59:42.488833+08:00",
+      "script": "reproduce/replay_height_candidates.py",
+      "script_sha256": "3d84d89333619ec534438686e270afb22d4118457e888bc33d1645d88829ee8c",
+      "log": "runs\\verify_v001\\height_selection.log",
+      "log_sha256": "24deddf885396af2d01152f2905016137211acef69212a41a80256a4152ef021"
+    }
+  ],
+  "all_passed": false,
+  "scope": "delivered files and saved results replay only",
+  "model_forward_runs": 0,
+  "training_runs": 0,
+  "full_inference_runs": 0,
+  "ssh_connections": 0,
+  "training_154_labels_read": false
+}
