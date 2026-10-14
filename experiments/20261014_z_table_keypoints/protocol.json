@@ -1,0 +1,17 @@
+{
+  "scope": "Fixed local CPU keypoint feasibility; no event scoring or training",
+  "checkpoint_sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+  "model": "segformerpp_b2",
+  "input_size_from_checkpoint": [1600,896],
+  "source_commits": {"UpliftingTableTennis":"1a64bf6488f3a142f733e73e8de00bfecf044b23","SegformerPlusPlus":"7fb879716c1eef6a8c8114ef519385db872b3e2f"},
+  "input": "RGB as author training/evaluation dataset; cv2 resize and author ImageNet normalization; no sigmoid added",
+  "decoder": "Exact upstream Gaussian function; record raw visibility and independently apply intended raw peak >=0.1 visibility mask because upstream unconditionally overwrites it",
+  "sample_sets": ["Existing 12 fixed training-source JPEGs and original external half-table frame12", "Then at most 5 fixed reference frames per official public video"],
+  "reference_order": ["n//2","n//4","3*n//4",0,"n-1"],
+  "geometry_QC": {"four_corner_ids":[0,1,4,5],"quadrilateral_order":[0,1,5,4],"require_all_four_visible_in_image":true,"require_convex_non_degenerate":true,"independent_planar_point_ids":[2,3,6,7,8,11,12],"minimum_extra_planar_points":3,"max_extra_planar_residual_px_at_1080":10.0},
+  "QC_limit": "Correlated model points and reprojection residual do not prove physical calibration or entire-table visibility. Overlays checked before advancing; no GT score used to loosen QC.",
+  "unknown": "Retain unknown and do not fill table points from manual references or coarse bbox",
+  "public_reference_advance_gate": "Fixed stress set first inspected for systematic semantic errors and false qualification; systematic failure stops public batch",
+  "torch": "2.1.2+cpu, isolated helper dependencies; no fixed stack upgrades",
+  "training154_read":false,"server":false,"event_GT_read":false,"full_inference_FPS":null
+}
