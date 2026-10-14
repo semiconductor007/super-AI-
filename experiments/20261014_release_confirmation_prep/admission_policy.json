@@ -1,0 +1,28 @@
+{
+  "scope": "local source qualification and two-clip label feasibility before any model comparison",
+  "frozen_algorithm_commit": "dcde1f111e55d960657900c0eb71bb050640c618",
+  "parent_plan": "../20261014_release_evidence_audit/confirmation_plan.json",
+  "inference_allowed": false,
+  "historic_failures_must_be_checked": [
+    "OpenTTGames sparse events were incorrectly treated as complete background truth",
+    "120fps true contact coordinates and 25fps sampled-frame ball centers may differ even with correct timestamp conversion",
+    "long external clips disable E06 v001 spatial prior; do not mistake this for a valid short-clip confirmation",
+    "same-agent second viewing and metadata hashes do not guarantee correct spatial labels"
+  ],
+  "before_media_selection": [
+    "primary dataset licence/access and file identity",
+    "source/match identity and known development overlap",
+    "camera angle qualification, 1080p native resolution and real-frame rate; no motion-interpolated events",
+    "fixed order/time-grid sampling, independent of candidate outputs"
+  ],
+  "two_clip_feasibility": [
+    "all frames and negative time reviewed, not only existing positive-label neighborhoods",
+    "each event valid/ignore/unknown with evidence, contact interval and spatial uncertainty",
+    "record native timestamp, sampled source frame and target frame mapping; label true contact rather than substitute sampled ball center",
+    "boundary and interference policy frozen; unknown coverage not treated as no event",
+    "do not calculate full precision/F1 if coverage or ranking-sensitive contact coordinates remain unresolved",
+    "independent reviewer needed for reliable confirmation; no silent same-agent replacement"
+  ],
+  "poor_result_policy": "After material eligibility is verified, poor scores may be genuine algorithm failure; never change labels or tolerances to rescue ranking.",
+  "stop": "Unqualified material stops model comparison; preserve reason and evidence, no server power-on."
+}

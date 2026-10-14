@@ -1,0 +1,169 @@
+{
+  "official_reference": {
+    "scope": "public only; rounded reference, no external guarantee",
+    "aggregate_f1": 0.604,
+    "per_angle_f1": {
+      "0度": 0.408,
+      "45度": 0.644,
+      "90度": 0.697
+    },
+    "document": {
+      "path": "赛题详情.md",
+      "sha256": "88b140f00812b08e1747472fed710303ff4e644eec7851e4c9f1d6939a5e5050"
+    }
+  },
+  "saved_runs": [
+    {
+      "label": "B0_full_v001",
+      "prediction_sha256": "2bb346316aaff95267f38fc8a17665612e4e7cd110fc3c708a0c4186d8e2c63f",
+      "prediction_path": "experiments\\20261013_e03_e06_combo\\runs\\full_v001\\B0\\predictions.jsonl",
+      "exact_current_source_identity": "parent experiment evidence",
+      "policies": {
+        "existing_local_ignore": {
+          "per_angle": {
+            "0度": {
+              "tp": 10,
+              "fp": 16,
+              "fn": 11,
+              "ignored": 2,
+              "f1": 0.425531914893617
+            },
+            "45度": {
+              "tp": 28,
+              "fp": 18,
+              "fn": 10,
+              "ignored": 1,
+              "f1": 0.6666666666666666
+            },
+            "90度": {
+              "tp": 23,
+              "fp": 9,
+              "fn": 10,
+              "ignored": 2,
+              "f1": 0.7076923076923077
+            }
+          },
+          "accuracy_out_of_75": 44.99727223131478,
+          "counts": {
+            "tp": 61,
+            "fp": 43,
+            "fn": 31,
+            "ignored": 5
+          },
+          "aggregate_f1": 0.6224489795918368
+        },
+        "no_ignore_sensitivity": {
+          "per_angle": {
+            "0度": {
+              "tp": 10,
+              "fp": 18,
+              "fn": 11,
+              "ignored": 0,
+              "f1": 0.40816326530612246
+            },
+            "45度": {
+              "tp": 28,
+              "fp": 19,
+              "fn": 10,
+              "ignored": 0,
+              "f1": 0.6588235294117647
+            },
+            "90度": {
+              "tp": 23,
+              "fp": 11,
+              "fn": 10,
+              "ignored": 0,
+              "f1": 0.6865671641791045
+            }
+          },
+          "accuracy_out_of_75": 43.838848972424785,
+          "counts": {
+            "tp": 61,
+            "fp": 48,
+            "fn": 31,
+            "ignored": 0
+          },
+          "aggregate_f1": 0.6069651741293532
+        }
+      }
+    },
+    {
+      "label": "historical_after_restart",
+      "prediction_sha256": "0fbd8bdad697a9545d8b151801bbdf6133b4b8512ae1428519a2fa1089f993c8",
+      "prediction_path": "official_results_after_restart\\pingpang\\predictions.jsonl",
+      "exact_current_source_identity": "UNKNOWN; historical context only",
+      "policies": {
+        "existing_local_ignore": {
+          "per_angle": {
+            "0度": {
+              "tp": 10,
+              "fp": 16,
+              "fn": 11,
+              "ignored": 2,
+              "f1": 0.425531914893617
+            },
+            "45度": {
+              "tp": 28,
+              "fp": 18,
+              "fn": 10,
+              "ignored": 1,
+              "f1": 0.6666666666666666
+            },
+            "90度": {
+              "tp": 23,
+              "fp": 9,
+              "fn": 10,
+              "ignored": 2,
+              "f1": 0.7076923076923077
+            }
+          },
+          "accuracy_out_of_75": 44.99727223131478,
+          "counts": {
+            "tp": 61,
+            "fp": 43,
+            "fn": 31,
+            "ignored": 5
+          },
+          "aggregate_f1": 0.6224489795918368
+        },
+        "no_ignore_sensitivity": {
+          "per_angle": {
+            "0度": {
+              "tp": 10,
+              "fp": 18,
+              "fn": 11,
+              "ignored": 0,
+              "f1": 0.40816326530612246
+            },
+            "45度": {
+              "tp": 28,
+              "fp": 19,
+              "fn": 10,
+              "ignored": 0,
+              "f1": 0.6588235294117647
+            },
+            "90度": {
+              "tp": 23,
+              "fp": 11,
+              "fn": 10,
+              "ignored": 0,
+              "f1": 0.6865671641791045
+            }
+          },
+          "accuracy_out_of_75": 43.838848972424785,
+          "counts": {
+            "tp": 61,
+            "fp": 48,
+            "fn": 31,
+            "ignored": 0
+          },
+          "aggregate_f1": 0.6069651741293532
+        }
+      }
+    }
+  ],
+  "conclusion": "Neither a high nor a low B0 external score alone proves label completeness. Public reference discrepancy not fully attributed; do not alter scoring to force equality.",
+  "models_run": 0,
+  "ssh_connections": 0,
+  "scorer_changed": false
+}
