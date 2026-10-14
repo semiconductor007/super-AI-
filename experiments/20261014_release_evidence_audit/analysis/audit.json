@@ -1,0 +1,1047 @@
+{
+  "started_at": "2026-10-14T13:05:57.308539+08:00",
+  "finished_at": "2026-10-14T13:05:57.715123+08:00",
+  "purpose": "post-hoc audit, not new selection/independent validation",
+  "sha256": {
+    "script": "08eea1f500934f944e107eda8c236f9cc2c3a6e4ebc623d0fd9351a80cf9c118",
+    "manifest": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "gt": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98",
+    "release": "5d6d67380eeb21495528c3f6b04958587376121b3a82e9299a6d47563c93488b",
+    "raw_receipt": "fb0e1dfb9d99407fe4ec5e8cb4c4d54a30de036795c4479b4e73d7280a6e87d8"
+  },
+  "verified_raw_files": 43,
+  "verified_frozen_sources": 64,
+  "independent_recount_exact": true,
+  "per_arm": {
+    "combo": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 11,
+          "fn": 8,
+          "ignored": 2,
+          "f1": 0.5777777777777777
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 21,
+          "fn": 9,
+          "ignored": 1,
+          "f1": 0.6590909090909091
+        },
+        "90度": {
+          "tp": 25,
+          "fp": 6,
+          "fn": 8,
+          "ignored": 2,
+          "f1": 0.78125
+        }
+      },
+      "accuracy_out_of_75": 50.45296717171717,
+      "counts": {
+        "tp": 67,
+        "fp": 38,
+        "fn": 25,
+        "ignored": 5
+      },
+      "delta_vs_combo": 0.0
+    },
+    "full": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 12,
+          "fn": 8,
+          "ignored": 2,
+          "f1": 0.5652173913043478
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 21,
+          "fn": 9,
+          "ignored": 1,
+          "f1": 0.6590909090909091
+        },
+        "90度": {
+          "tp": 28,
+          "fp": 6,
+          "fn": 5,
+          "ignored": 2,
+          "f1": 0.835820895522388
+        }
+      },
+      "accuracy_out_of_75": 51.503229897941125,
+      "counts": {
+        "tp": 70,
+        "fp": 39,
+        "fn": 22,
+        "ignored": 5
+      },
+      "delta_vs_combo": 1.0502627262239557
+    },
+    "gap_only": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 11,
+          "fn": 8,
+          "ignored": 2,
+          "f1": 0.5777777777777777
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 21,
+          "fn": 9,
+          "ignored": 1,
+          "f1": 0.6590909090909091
+        },
+        "90度": {
+          "tp": 27,
+          "fp": 6,
+          "fn": 6,
+          "ignored": 2,
+          "f1": 0.8181818181818182
+        }
+      },
+      "accuracy_out_of_75": 51.37626262626263,
+      "counts": {
+        "tp": 69,
+        "fp": 38,
+        "fn": 23,
+        "ignored": 5
+      },
+      "delta_vs_combo": 0.9232954545454604
+    },
+    "turn_only": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 12,
+          "fn": 8,
+          "ignored": 2,
+          "f1": 0.5652173913043478
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 21,
+          "fn": 9,
+          "ignored": 1,
+          "f1": 0.6590909090909091
+        },
+        "90度": {
+          "tp": 26,
+          "fp": 6,
+          "fn": 7,
+          "ignored": 2,
+          "f1": 0.8
+        }
+      },
+      "accuracy_out_of_75": 50.60770750988142,
+      "counts": {
+        "tp": 68,
+        "fp": 39,
+        "fn": 24,
+        "ignored": 5
+      },
+      "delta_vs_combo": 0.15474033816425248
+    }
+  },
+  "per_video": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 2
+        },
+        "full": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 2
+        },
+        "gap_only": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 2
+        },
+        "turn_only": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 2
+        }
+      }
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "table_usable": false,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 4,
+          "fp": 3,
+          "fn": 2,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "table_usable": false,
+      "additions": {
+        "full": [
+          {
+            "frame_id": 66,
+            "x": 1024.0531129439937,
+            "y": 589.0043235333245
+          }
+        ],
+        "gap_only": [],
+        "turn_only": [
+          {
+            "frame_id": 66,
+            "x": 1024.0531129439937,
+            "y": 589.0043235333245
+          }
+        ]
+      },
+      "accepted_reasons": {
+        "full": {
+          "intervening_turn_exception": 1
+        },
+        "gap_only": {},
+        "turn_only": {
+          "intervening_turn_exception": 1
+        }
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 1,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 1,
+          "fp": 5,
+          "fn": 1,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 1,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 1,
+          "fp": 5,
+          "fn": 1,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 1,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 4,
+          "fp": 5,
+          "fn": 2,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "table_usable": false,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 1
+        },
+        "full": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 1
+        },
+        "gap_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 1
+        },
+        "turn_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 1
+        }
+      }
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 2,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 5,
+          "fp": 4,
+          "fn": 2,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 5,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 1,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 1,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 1,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 5,
+          "fp": 6,
+          "fn": 1,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 3,
+          "fp": 2,
+          "fn": 2,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "table_usable": false,
+      "additions": {
+        "full": [
+          {
+            "frame_id": 169,
+            "x": 787.6733647657536,
+            "y": 636.6364690914534
+          }
+        ],
+        "gap_only": [],
+        "turn_only": [
+          {
+            "frame_id": 169,
+            "x": 787.6733647657536,
+            "y": 636.6364690914534
+          }
+        ]
+      },
+      "accepted_reasons": {
+        "full": {
+          "intervening_turn_exception": 1
+        },
+        "gap_only": {},
+        "turn_only": {
+          "intervening_turn_exception": 1
+        }
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 14,
+          "fp": 2,
+          "fn": 1,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 14,
+          "fp": 2,
+          "fn": 1,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 0,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "table_usable": true,
+      "additions": {
+        "full": [
+          {
+            "frame_id": 120,
+            "x": 805.2484559236384,
+            "y": 535.5090305072057
+          },
+          {
+            "frame_id": 134,
+            "x": 1176.8124301358444,
+            "y": 480.3450105151475
+          }
+        ],
+        "gap_only": [
+          {
+            "frame_id": 120,
+            "x": 805.2484559236384,
+            "y": 535.5090305072057
+          },
+          {
+            "frame_id": 134,
+            "x": 1176.8124301358444,
+            "y": 480.3450105151475
+          }
+        ],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {
+          "spatially_freed_gap": 2
+        },
+        "gap_only": {
+          "spatially_freed_gap": 2
+        },
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "ignored": 0
+        },
+        "full": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "ignored": 0
+        },
+        "gap_only": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "ignored": 0
+        },
+        "turn_only": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "ignored": 0
+        }
+      }
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "table_usable": true,
+      "additions": {
+        "full": [],
+        "gap_only": [],
+        "turn_only": []
+      },
+      "accepted_reasons": {
+        "full": {},
+        "gap_only": {},
+        "turn_only": {}
+      },
+      "per_arm_counts": {
+        "combo": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 3,
+          "ignored": 2
+        },
+        "full": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 3,
+          "ignored": 2
+        },
+        "gap_only": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 3,
+          "ignored": 2
+        },
+        "turn_only": {
+          "tp": 4,
+          "fp": 4,
+          "fn": 3,
+          "ignored": 2
+        }
+      }
+    }
+  ],
+  "leave_one_video_out_diagnostic": [
+    {
+      "excluded": "v000001",
+      "delta": 0.9441043208328068
+    },
+    {
+      "excluded": "v000010",
+      "delta": 1.011708285495601
+    },
+    {
+      "excluded": "v000019",
+      "delta": 0.9381360244233363
+    },
+    {
+      "excluded": "v000028",
+      "delta": 1.364272388059696
+    },
+    {
+      "excluded": "v000037",
+      "delta": 1.00865361138829
+    },
+    {
+      "excluded": "v000038",
+      "delta": 1.0502627262239557
+    },
+    {
+      "excluded": "v000047",
+      "delta": 1.0502627262239486
+    },
+    {
+      "excluded": "v000057",
+      "delta": 1.0502627262239557
+    },
+    {
+      "excluded": "v000066",
+      "delta": 1.0502627262239557
+    },
+    {
+      "excluded": "v000075",
+      "delta": 1.0502627262239486
+    },
+    {
+      "excluded": "v000085",
+      "delta": 1.0502627262239486
+    },
+    {
+      "excluded": "v000094",
+      "delta": 1.0502627262239557
+    },
+    {
+      "excluded": "v000095",
+      "delta": 1.5907522429261576
+    },
+    {
+      "excluded": "v000106",
+      "delta": 0.33353890430670674
+    },
+    {
+      "excluded": "v000117",
+      "delta": 1.3343419865159092
+    }
+  ],
+  "no_ignore_sensitivity": {
+    "combo": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 13,
+          "fn": 8,
+          "ignored": 0,
+          "f1": 0.5531914893617021
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 22,
+          "fn": 9,
+          "ignored": 0,
+          "f1": 0.651685393258427
+        },
+        "90度": {
+          "tp": 25,
+          "fp": 8,
+          "fn": 8,
+          "ignored": 0,
+          "f1": 0.7575757575757576
+        }
+      },
+      "accuracy_out_of_75": 49.061316004897165,
+      "counts": {
+        "tp": 67,
+        "fp": 43,
+        "fn": 25,
+        "ignored": 0
+      },
+      "delta_vs_combo": 0.0
+    },
+    "full": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 14,
+          "fn": 8,
+          "ignored": 0,
+          "f1": 0.5416666666666666
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 22,
+          "fn": 9,
+          "ignored": 0,
+          "f1": 0.651685393258427
+        },
+        "90度": {
+          "tp": 28,
+          "fp": 8,
+          "fn": 5,
+          "ignored": 0,
+          "f1": 0.8115942028985508
+        }
+      },
+      "accuracy_out_of_75": 50.12365657059111,
+      "counts": {
+        "tp": 70,
+        "fp": 44,
+        "fn": 22,
+        "ignored": 0
+      },
+      "delta_vs_combo": 1.062340565693944
+    },
+    "gap_only": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 13,
+          "fn": 8,
+          "ignored": 0,
+          "f1": 0.5531914893617021
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 22,
+          "fn": 9,
+          "ignored": 0,
+          "f1": 0.651685393258427
+        },
+        "90度": {
+          "tp": 27,
+          "fp": 8,
+          "fn": 6,
+          "ignored": 0,
+          "f1": 0.7941176470588235
+        }
+      },
+      "accuracy_out_of_75": 49.974863241973814,
+      "counts": {
+        "tp": 69,
+        "fp": 43,
+        "fn": 23,
+        "ignored": 0
+      },
+      "delta_vs_combo": 0.9135472370766493
+    },
+    "turn_only": {
+      "per_angle": {
+        "0度": {
+          "tp": 13,
+          "fp": 14,
+          "fn": 8,
+          "ignored": 0,
+          "f1": 0.5416666666666666
+        },
+        "45度": {
+          "tp": 29,
+          "fp": 22,
+          "fn": 9,
+          "ignored": 0,
+          "f1": 0.651685393258427
+        },
+        "90度": {
+          "tp": 26,
+          "fp": 8,
+          "fn": 7,
+          "ignored": 0,
+          "f1": 0.7761194029850746
+        }
+      },
+      "accuracy_out_of_75": 49.236786572754205,
+      "counts": {
+        "tp": 68,
+        "fp": 44,
+        "fn": 24,
+        "ignored": 0
+      },
+      "delta_vs_combo": 0.1754705678570403
+    }
+  },
+  "tiny_turn_counterexample": {
+    "passed": true,
+    "frame_id": 3,
+    "support_frame_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "horizontal_velocities": [
+      1e-06,
+      1.0000000000000002e-06,
+      -9.999999999999997e-07,
+      -9.999999999999997e-07
+    ]
+  },
+  "ablation_implementation": "Original release source in memory; only acceptance branch disabled, additions re-run chronologically. Not filter-only subtraction; not a deployed version.",
+  "limits": [
+    "Public15 repeatedly used for design/selection; diagnostics are post-hoc",
+    "Leave-one-video-out is sensitivity, not cross-validation",
+    "No-ignore case is sensitivity, not an alternative official scorer",
+    "No source independence/p-value inferred"
+  ],
+  "training_runs": 0,
+  "model_forward_runs": 0,
+  "ssh_connections": 0
+}
