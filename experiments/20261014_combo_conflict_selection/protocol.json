@@ -1,0 +1,22 @@
+{
+  "scope": "one fixed local-release cache diagnostic on reused public15",
+  "baseline": "unchanged original-centroid E03+E06 v001",
+  "preserve_all_baseline_outputs": true,
+  "coordinate_changes": false,
+  "endpoint_changes": false,
+  "r_threshold": 12,
+  "confidence": 0.75,
+  "max_adjacent_gap_seconds": 0.08,
+  "max_side_span_seconds": 0.16,
+  "upward_impulse_required": "local and independent side delta_y < 0, abs(delta_y) >= abs(delta_x)",
+  "horizontal_continuity_required": "local and independent side x velocities same nonzero sign",
+  "one_frame_duplicate_guard": true,
+  "existing_ten_frame_gate": "exception only when all close retained events have a supported intervening horizontal turn",
+  "turn_evidence": "five real observations strictly between competing frames, two x edges per side with consistent opposite signs",
+  "e06": "unchanged v001 filtering applied to candidate",
+  "candidate_selection_uses_GT": false,
+  "parameter_search": false,
+  "acceptance": "positive full15 accuracy, no old GT match loss, no 45-degree decline; else stop v001",
+  "speed": "not measurable from cached postprocessing; no complete inference run",
+  "independent_validation": "none"
+}
