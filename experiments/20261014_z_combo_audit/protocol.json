@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-10-14T21:13:00+08:00",
+  "scope": "Architecture audit using existing public-development predictions; no trained or deployed candidate",
+  "frozen_before_new_diagnostic_scores": true,
+  "arms": ["ours", "z", "z_then_ours_gap10", "ours_then_z_gap10", "z_with_existing_e06"],
+  "fusion_rule": "Preserve all primary outputs. Visit secondary chronologically; append only when at least 10 frames from every retained output. Keep source coordinates. No parameter search.",
+  "e06_rule": "Apply unchanged e06_v001.select/config and saved real table observations to teammate z primary output, as diagnostic only.",
+  "overlap": "Compare GT identities hit by each existing arm; enumerate unique errors. GT only in scoring, never used to build fusion outputs.",
+  "limits": ["Mixed historical detector streams, manual z geometry", "Public data already used for development", "Not hidden-set evidence or complete inference", "No scores selected as final baseline solely by this diagnostic"],
+  "training154_read": false,
+  "server": false
+}
