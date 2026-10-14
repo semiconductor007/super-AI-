@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-10-14T12:29:44.561177+08:00",
+  "stage": "read-only admission before upload or GPU run",
+  "server_branch": "main",
+  "server_HEAD": "f61797c3e06963cac841f69062f830edd01ac0bb",
+  "old_dirty_state_preserved": true,
+  "nvidia_smi_L_exit_code": 255,
+  "nvidia_smi_error": "Failed to initialize NVML: Unknown Error",
+  "torch_version": "2.1.2+cu118",
+  "cuda_available": false,
+  "device_count": 0,
+  "torch_warning": "Cannot initialize NVML",
+  "observed_process_names": [
+    "start_services.",
+    "sshd",
+    "script",
+    "tensorboard",
+    "tail",
+    "jupyter-lab",
+    "server"
+  ],
+  "competing_GPU_tasks": "unknown because NVML unavailable; no Python training or inference observed in ps snapshot",
+  "candidate_uploaded": false,
+  "candidate_inference_started": false,
+  "current_round_inference_processes": 0,
+  "training_runs": 0,
+  "full_inference_runs": 0,
+  "action": "user asked to shut down and restart; no driver/environment changes"
+}
