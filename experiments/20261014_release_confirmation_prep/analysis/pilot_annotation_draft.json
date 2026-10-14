@@ -1,0 +1,61 @@
+{
+  "purpose": "two source-preview clips, annotation feasibility only",
+  "status": "partial case annotations, not complete scoring GT",
+  "model_outputs_used": false,
+  "author_ball_annotations_used": false,
+  "native_frame_review_complete": true,
+  "complete_event_gt": false,
+  "independent_reviewer": null,
+  "confirmation_protocol_8_seconds_changed": false,
+  "score_allowed": false,
+  "cases": [
+    {
+      "id": "m3_first_bounce",
+      "clip": "match3",
+      "classification": "table_contact_candidate",
+      "native_frame_interval_inclusive": [2, 4],
+      "native_fps": 30,
+      "target_25fps_possible_frames": [2, 3],
+      "contact_xy": null,
+      "observed_ball_region_native_frame_3": [755, 455, 800, 492],
+      "observation_is_contact_coordinate": false,
+      "notes": "The visible ball descends near the table and rises in the next observation. Need independently reviewed physical contact point and temporal bracket; source-frame ball region is not automatically precise contact GT.",
+      "evidence": ["details/m3_first_000.jpg", "details/first_bounce_zoom.jpg"]
+    },
+    {
+      "id": "m3_far_bounce",
+      "clip": "match3",
+      "classification": "table_contact_candidate",
+      "native_frame_interval_inclusive": [14, 16],
+      "native_fps": 30,
+      "target_25fps_possible_frames": [12, 13],
+      "contact_xy": null,
+      "notes": "Incoming ball low on far half around14/15, then rises toward racket. Coordinate must be measured at contact, not at later racket frame. This is a case proposal, not completed full-clip GT.",
+      "evidence": ["details/m3_first_012.jpg"]
+    },
+    {
+      "id": "m4_serve_near_half",
+      "clip": "match4",
+      "classification": "table_contact_candidate",
+      "native_frame_interval_inclusive": [27, 31],
+      "native_fps": 50,
+      "target_25fps_possible_frames": [14, 15, 16],
+      "contact_xy": null,
+      "notes": "Near-half serve bounce around the player's arm. Motion/arm overlaps the visible ball; exact contact requires tighter native-frame review. Do not substitute a guessed center.",
+      "evidence": ["details/m4_serve_000.jpg", "details/m4_serve_012.jpg"]
+    },
+    {
+      "id": "m4_occluded_exchange",
+      "clip": "match4",
+      "classification": "unknown_event_and_coordinate",
+      "native_frame_interval_inclusive": [143, 167],
+      "native_fps": 50,
+      "target_25fps_possible_frames": [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84],
+      "contact_xy": null,
+      "event_count": null,
+      "notes": "Ball path passes behind near player's body; physical contact moment/location cannot be certified from these views. Preserve unknown region, never treat it as negative background or create a precise point by inference.",
+      "evidence": ["details/m4_occluded_000.jpg", "details/m4_occluded_012.jpg", "details/m4_occluded_024.jpg"]
+    }
+  ],
+  "conclusion": "A narrow visible contact example exists, but these two previews currently do not meet the complete spatiotemporal-GT gate. Independent review and source qualification remain necessary before expanding/scoring."
+}
