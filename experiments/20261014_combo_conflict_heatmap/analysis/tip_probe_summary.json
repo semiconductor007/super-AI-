@@ -1,0 +1,998 @@
+{
+  "scope": "one fixed four-video public development cache probe; not full15",
+  "config": {
+    "min_principal_ratio": 0.9,
+    "min_span_heat_pixels": 6.0,
+    "min_direction_cosine": 0.8,
+    "max_neighbor_gap_frames": 2,
+    "confidence_threshold": 0.75,
+    "single_component_only": true
+  },
+  "labels_used_for_endpoint_selection": false,
+  "GT_used_for_metrics_only": true,
+  "arm_results": {
+    "C0_fresh": {
+      "counts": {
+        "tp": 19,
+        "fp": 13,
+        "fn": 11
+      },
+      "targeted_angle_sum": 44.19191919191919,
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454
+        },
+        {
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556
+        },
+        {
+          "angle": "90度",
+          "tp": 11,
+          "fp": 4,
+          "fn": 7,
+          "precision": 0.7333333333333333,
+          "recall": 0.6111111111111112,
+          "f1": 0.6666666666666666
+        }
+      ],
+      "per_video": [
+        {
+          "video_id": "v000001",
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "predictions": 5,
+          "valid_gt": 6,
+          "ignored_gt": 1,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 1,
+              "prediction_frame": 23,
+              "gt_frame": 23,
+              "frame_error": 0,
+              "position_error_px": 5.37012675836017
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 3,
+              "prediction_frame": 46,
+              "gt_frame": 45,
+              "frame_error": 1,
+              "position_error_px": 26.700858418625756
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 4,
+              "prediction_frame": 58,
+              "gt_frame": 58,
+              "frame_error": 0,
+              "position_error_px": 12.8722966054153
+            }
+          ],
+          "fp_prediction_lines": [
+            4,
+            5
+          ],
+          "fn_gt_lines": [
+            5,
+            6,
+            7
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000085",
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556,
+          "predictions": 12,
+          "valid_gt": 6,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 57,
+              "prediction_frame": 6,
+              "gt_frame": 7,
+              "frame_error": 1,
+              "position_error_px": 12.007637598820066
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 59,
+              "prediction_frame": 52,
+              "gt_frame": 52,
+              "frame_error": 0,
+              "position_error_px": 8.8208991302602
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 60,
+              "prediction_frame": 65,
+              "gt_frame": 65,
+              "frame_error": 0,
+              "position_error_px": 32.644675822070326
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 61,
+              "prediction_frame": 113,
+              "gt_frame": 113,
+              "frame_error": 0,
+              "position_error_px": 8.418810404264871
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 62,
+              "prediction_frame": 128,
+              "gt_frame": 128,
+              "frame_error": 0,
+              "position_error_px": 23.095154116895586
+            }
+          ],
+          "fp_prediction_lines": [
+            2,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "fn_gt_lines": [
+            58
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000106",
+          "angle": "90度",
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "predictions": 7,
+          "valid_gt": 11,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 86,
+              "prediction_frame": 18,
+              "gt_frame": 18,
+              "frame_error": 0,
+              "position_error_px": 9.287294272791032
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 87,
+              "prediction_frame": 30,
+              "gt_frame": 30,
+              "frame_error": 0,
+              "position_error_px": 4.622433065552544
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 88,
+              "prediction_frame": 44,
+              "gt_frame": 44,
+              "frame_error": 0,
+              "position_error_px": 6.198561706918818
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 89,
+              "prediction_frame": 61,
+              "gt_frame": 60,
+              "frame_error": 1,
+              "position_error_px": 4.882196759497976
+            },
+            {
+              "prediction_line": 5,
+              "gt_line": 90,
+              "prediction_frame": 80,
+              "gt_frame": 80,
+              "frame_error": 0,
+              "position_error_px": 5.853043943959036
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 91,
+              "prediction_frame": 97,
+              "gt_frame": 97,
+              "frame_error": 0,
+              "position_error_px": 10.477594109136865
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 94,
+              "prediction_frame": 145,
+              "gt_frame": 145,
+              "frame_error": 0,
+              "position_error_px": 8.91495562562277
+            }
+          ],
+          "fp_prediction_lines": [],
+          "fn_gt_lines": [
+            85,
+            92,
+            93,
+            95
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000117",
+          "angle": "90度",
+          "tp": 4,
+          "fp": 4,
+          "fn": 3,
+          "precision": 0.5,
+          "recall": 0.5714285714285714,
+          "f1": 0.5333333333333333,
+          "predictions": 10,
+          "valid_gt": 7,
+          "ignored_gt": 2,
+          "ignored_predictions": 2,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 96,
+              "prediction_frame": 28,
+              "gt_frame": 28,
+              "frame_error": 0,
+              "position_error_px": 13.389498623275301
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 97,
+              "prediction_frame": 38,
+              "gt_frame": 38,
+              "frame_error": 0,
+              "position_error_px": 6.403314665548386
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 98,
+              "prediction_frame": 57,
+              "gt_frame": 57,
+              "frame_error": 0,
+              "position_error_px": 5.746534890601769
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 99,
+              "prediction_frame": 77,
+              "gt_frame": 78,
+              "frame_error": 1,
+              "position_error_px": 4.258400861500944
+            }
+          ],
+          "fp_prediction_lines": [
+            5,
+            6,
+            7,
+            10
+          ],
+          "fn_gt_lines": [
+            100,
+            101,
+            102
+          ],
+          "ignored_prediction_lines": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "C1_output_only": {
+      "counts": {
+        "tp": 20,
+        "fp": 12,
+        "fn": 10
+      },
+      "targeted_angle_sum": 45.70707070707071,
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454
+        },
+        {
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556
+        },
+        {
+          "angle": "90度",
+          "tp": 12,
+          "fp": 3,
+          "fn": 6,
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        }
+      ],
+      "per_video": [
+        {
+          "video_id": "v000001",
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "predictions": 5,
+          "valid_gt": 6,
+          "ignored_gt": 1,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 1,
+              "prediction_frame": 23,
+              "gt_frame": 23,
+              "frame_error": 0,
+              "position_error_px": 5.37012675836017
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 3,
+              "prediction_frame": 46,
+              "gt_frame": 45,
+              "frame_error": 1,
+              "position_error_px": 26.700858418625756
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 4,
+              "prediction_frame": 58,
+              "gt_frame": 58,
+              "frame_error": 0,
+              "position_error_px": 12.8722966054153
+            }
+          ],
+          "fp_prediction_lines": [
+            4,
+            5
+          ],
+          "fn_gt_lines": [
+            5,
+            6,
+            7
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000085",
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556,
+          "predictions": 12,
+          "valid_gt": 6,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 57,
+              "prediction_frame": 6,
+              "gt_frame": 7,
+              "frame_error": 1,
+              "position_error_px": 12.007637598820066
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 59,
+              "prediction_frame": 52,
+              "gt_frame": 52,
+              "frame_error": 0,
+              "position_error_px": 8.8208991302602
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 60,
+              "prediction_frame": 65,
+              "gt_frame": 65,
+              "frame_error": 0,
+              "position_error_px": 32.644675822070326
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 61,
+              "prediction_frame": 113,
+              "gt_frame": 113,
+              "frame_error": 0,
+              "position_error_px": 8.418810404264871
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 62,
+              "prediction_frame": 128,
+              "gt_frame": 128,
+              "frame_error": 0,
+              "position_error_px": 6.532873107915614
+            }
+          ],
+          "fp_prediction_lines": [
+            2,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "fn_gt_lines": [
+            58
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000106",
+          "angle": "90度",
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "predictions": 7,
+          "valid_gt": 11,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 86,
+              "prediction_frame": 18,
+              "gt_frame": 18,
+              "frame_error": 0,
+              "position_error_px": 9.287294272791032
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 87,
+              "prediction_frame": 30,
+              "gt_frame": 30,
+              "frame_error": 0,
+              "position_error_px": 4.622433065552544
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 88,
+              "prediction_frame": 44,
+              "gt_frame": 44,
+              "frame_error": 0,
+              "position_error_px": 6.198561706918818
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 89,
+              "prediction_frame": 61,
+              "gt_frame": 60,
+              "frame_error": 1,
+              "position_error_px": 4.882196759497976
+            },
+            {
+              "prediction_line": 5,
+              "gt_line": 90,
+              "prediction_frame": 80,
+              "gt_frame": 80,
+              "frame_error": 0,
+              "position_error_px": 5.853043943959036
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 91,
+              "prediction_frame": 97,
+              "gt_frame": 97,
+              "frame_error": 0,
+              "position_error_px": 10.477594109136865
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 94,
+              "prediction_frame": 145,
+              "gt_frame": 145,
+              "frame_error": 0,
+              "position_error_px": 26.669994204068175
+            }
+          ],
+          "fp_prediction_lines": [],
+          "fn_gt_lines": [
+            85,
+            92,
+            93,
+            95
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000117",
+          "angle": "90度",
+          "tp": 5,
+          "fp": 3,
+          "fn": 2,
+          "precision": 0.625,
+          "recall": 0.7142857142857143,
+          "f1": 0.6666666666666666,
+          "predictions": 10,
+          "valid_gt": 7,
+          "ignored_gt": 2,
+          "ignored_predictions": 2,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 96,
+              "prediction_frame": 28,
+              "gt_frame": 28,
+              "frame_error": 0,
+              "position_error_px": 13.389498623275301
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 97,
+              "prediction_frame": 38,
+              "gt_frame": 38,
+              "frame_error": 0,
+              "position_error_px": 6.403314665548386
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 98,
+              "prediction_frame": 57,
+              "gt_frame": 57,
+              "frame_error": 0,
+              "position_error_px": 5.746534890601769
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 99,
+              "prediction_frame": 77,
+              "gt_frame": 78,
+              "frame_error": 1,
+              "position_error_px": 4.258400861500944
+            },
+            {
+              "prediction_line": 5,
+              "gt_line": 100,
+              "prediction_frame": 88,
+              "gt_frame": 89,
+              "frame_error": 1,
+              "position_error_px": 20.545507951734468
+            }
+          ],
+          "fp_prediction_lines": [
+            6,
+            7,
+            10
+          ],
+          "fn_gt_lines": [
+            101,
+            102
+          ],
+          "ignored_prediction_lines": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "C2_trajectory": {
+      "counts": {
+        "tp": 21,
+        "fp": 11,
+        "fn": 9
+      },
+      "targeted_angle_sum": 47.22222222222222,
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454
+        },
+        {
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556
+        },
+        {
+          "angle": "90度",
+          "tp": 13,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.8666666666666667,
+          "recall": 0.7222222222222222,
+          "f1": 0.7878787878787878
+        }
+      ],
+      "per_video": [
+        {
+          "video_id": "v000001",
+          "angle": "0度",
+          "tp": 3,
+          "fp": 2,
+          "fn": 3,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454,
+          "predictions": 5,
+          "valid_gt": 6,
+          "ignored_gt": 1,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 1,
+              "prediction_frame": 23,
+              "gt_frame": 23,
+              "frame_error": 0,
+              "position_error_px": 5.37012675836017
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 3,
+              "prediction_frame": 46,
+              "gt_frame": 45,
+              "frame_error": 1,
+              "position_error_px": 26.700858418625756
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 4,
+              "prediction_frame": 58,
+              "gt_frame": 58,
+              "frame_error": 0,
+              "position_error_px": 12.8722966054153
+            }
+          ],
+          "fp_prediction_lines": [
+            4,
+            5
+          ],
+          "fn_gt_lines": [
+            5,
+            6,
+            7
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000085",
+          "angle": "45度",
+          "tp": 5,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.4166666666666667,
+          "recall": 0.8333333333333334,
+          "f1": 0.5555555555555556,
+          "predictions": 12,
+          "valid_gt": 6,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 57,
+              "prediction_frame": 6,
+              "gt_frame": 7,
+              "frame_error": 1,
+              "position_error_px": 12.007637598820066
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 59,
+              "prediction_frame": 52,
+              "gt_frame": 52,
+              "frame_error": 0,
+              "position_error_px": 8.8208991302602
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 60,
+              "prediction_frame": 65,
+              "gt_frame": 65,
+              "frame_error": 0,
+              "position_error_px": 32.644675822070326
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 61,
+              "prediction_frame": 113,
+              "gt_frame": 113,
+              "frame_error": 0,
+              "position_error_px": 8.418810404264871
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 62,
+              "prediction_frame": 128,
+              "gt_frame": 128,
+              "frame_error": 0,
+              "position_error_px": 6.532873107915614
+            }
+          ],
+          "fp_prediction_lines": [
+            2,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "fn_gt_lines": [
+            58
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000106",
+          "angle": "90度",
+          "tp": 7,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.6363636363636364,
+          "f1": 0.7777777777777778,
+          "predictions": 7,
+          "valid_gt": 11,
+          "ignored_gt": 0,
+          "ignored_predictions": 0,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 86,
+              "prediction_frame": 18,
+              "gt_frame": 18,
+              "frame_error": 0,
+              "position_error_px": 9.287294272791032
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 87,
+              "prediction_frame": 30,
+              "gt_frame": 30,
+              "frame_error": 0,
+              "position_error_px": 4.622433065552544
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 88,
+              "prediction_frame": 44,
+              "gt_frame": 44,
+              "frame_error": 0,
+              "position_error_px": 6.198561706918818
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 89,
+              "prediction_frame": 61,
+              "gt_frame": 60,
+              "frame_error": 1,
+              "position_error_px": 4.882196759497976
+            },
+            {
+              "prediction_line": 5,
+              "gt_line": 90,
+              "prediction_frame": 80,
+              "gt_frame": 80,
+              "frame_error": 0,
+              "position_error_px": 5.853043943959036
+            },
+            {
+              "prediction_line": 6,
+              "gt_line": 91,
+              "prediction_frame": 97,
+              "gt_frame": 97,
+              "frame_error": 0,
+              "position_error_px": 10.477594109136865
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 94,
+              "prediction_frame": 145,
+              "gt_frame": 145,
+              "frame_error": 0,
+              "position_error_px": 26.669994204068175
+            }
+          ],
+          "fp_prediction_lines": [],
+          "fn_gt_lines": [
+            85,
+            92,
+            93,
+            95
+          ],
+          "ignored_prediction_lines": []
+        },
+        {
+          "video_id": "v000117",
+          "angle": "90度",
+          "tp": 6,
+          "fp": 2,
+          "fn": 1,
+          "precision": 0.75,
+          "recall": 0.8571428571428571,
+          "f1": 0.8,
+          "predictions": 10,
+          "valid_gt": 7,
+          "ignored_gt": 2,
+          "ignored_predictions": 2,
+          "matches": [
+            {
+              "prediction_line": 1,
+              "gt_line": 96,
+              "prediction_frame": 28,
+              "gt_frame": 28,
+              "frame_error": 0,
+              "position_error_px": 13.389498623275301
+            },
+            {
+              "prediction_line": 2,
+              "gt_line": 97,
+              "prediction_frame": 38,
+              "gt_frame": 38,
+              "frame_error": 0,
+              "position_error_px": 6.403314665548386
+            },
+            {
+              "prediction_line": 3,
+              "gt_line": 98,
+              "prediction_frame": 57,
+              "gt_frame": 57,
+              "frame_error": 0,
+              "position_error_px": 5.746534890601769
+            },
+            {
+              "prediction_line": 4,
+              "gt_line": 99,
+              "prediction_frame": 77,
+              "gt_frame": 78,
+              "frame_error": 1,
+              "position_error_px": 4.258400861500944
+            },
+            {
+              "prediction_line": 5,
+              "gt_line": 100,
+              "prediction_frame": 88,
+              "gt_frame": 89,
+              "frame_error": 1,
+              "position_error_px": 20.545507951734468
+            },
+            {
+              "prediction_line": 7,
+              "gt_line": 102,
+              "prediction_frame": 121,
+              "gt_frame": 122,
+              "frame_error": 1,
+              "position_error_px": 35.92859103728936
+            }
+          ],
+          "fp_prediction_lines": [
+            6,
+            10
+          ],
+          "fn_gt_lines": [
+            101
+          ],
+          "ignored_prediction_lines": [
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  "candidate_module_implemented": false,
+  "FPS": null,
+  "training_runs": 0,
+  "model_forwards": 0,
+  "table_observations_reused": true,
+  "gains_losses": {
+    "C1_output_only": [
+      {
+        "video_id": "v000001",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000085",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000106",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000117",
+        "gained": [
+          100
+        ],
+        "lost": []
+      }
+    ],
+    "C2_trajectory": [
+      {
+        "video_id": "v000001",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000085",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000106",
+        "gained": [],
+        "lost": []
+      },
+      {
+        "video_id": "v000117",
+        "gained": [
+          100,
+          102
+        ],
+        "lost": []
+      }
+    ]
+  },
+  "modified_frames": {
+    "v000001": 1,
+    "v000085": 17,
+    "v000106": 22,
+    "v000117": 20
+  }
+}
