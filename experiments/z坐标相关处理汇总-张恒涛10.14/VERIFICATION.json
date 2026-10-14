@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-14",
+  "python_version": "3.9.6",
+  "result": "passed",
+  "checks": [
+    {
+      "entrypoint": "reproduce/height/recompute.py",
+      "exit_code": 0,
+      "isolated_python": true,
+      "cwd": "/",
+      "scope": "saved_data_replay",
+      "stdout_sha256": "f07d1b33da111602804291ac439cf89e6bd0c45ac0a2134cb043ecbbcd213cdf"
+    },
+    {
+      "entrypoint": "reproduce/compare_saved.py",
+      "exit_code": 0,
+      "isolated_python": true,
+      "cwd": "/",
+      "scope": "saved_data_replay",
+      "stdout_sha256": "036245071bc056c92f6c40b1edbcd106c4cb753d56e7592ea750112c9f3406f8"
+    },
+    {
+      "entrypoint": "reproduce/replay_height_candidates.py",
+      "exit_code": 0,
+      "isolated_python": true,
+      "cwd": "/",
+      "scope": "saved_data_replay",
+      "stdout_sha256": "f621ad5a18c642af135c4054020f705456e26c74ad8e9466f03ae11a3cc0bf93"
+    }
+  ],
+  "saved_score_groups": 17,
+  "height_candidate_videos": 15,
+  "height_candidates": 115,
+  "height_candidate_decisions": 460,
+  "original_files_checked": 1383,
+  "original_files_changed": 0,
+  "complete_model_inference_rerun": false,
+  "github_pushed": false,
+  "note": "Replays run from an isolated copy outside the original workspace; no GPU, video or third-party packages required. Package file/link checks and ZIP CRC are performed after this record is saved."
+}

@@ -1,0 +1,2029 @@
+{
+  "name": "public15_manual_table_inputs_v1",
+  "scope": "人工桌面几何辅助的探索评分输入；不是完整自动系统",
+  "annotation_operator": "AI image visual inspection",
+  "no_event_gt_or_new_predictions_read": true,
+  "native_resolution": [
+    1920,
+    1080
+  ],
+  "known_prior_exposure": "调查前读过不含事件时空标签的video manifest，含各片接触数量但未用于筛选；本次未读GT事件文件或本轮模型/评分。",
+  "point_order": "upstream helper.py exactly, 13 slots",
+  "static_supported_count": 10,
+  "unsupported_stay_in_full15_denominator": true,
+  "videos": [
+    {
+      "video_id": "v000001",
+      "source_video_sha256": "ed5278e0de96c9f113f013693ae4a442ebcd8d2e624047fee287b29a74252bc8",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        62,
+        124
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          817.999996552778,
+          505.9999986606922
+        ],
+        [
+          1129.0000032589094,
+          506.9999988813166
+        ],
+        [
+          827.391904885879,
+          421.47282221684
+        ],
+        [
+          1124.82479322136,
+          421.9301021377459
+        ],
+        [
+          835.9999960803457,
+          344.000000141365
+        ],
+        [
+          1121.000002592908,
+          344.00000020228083
+        ],
+        [
+          797.8404845784768,
+          421.4273892076779
+        ],
+        [
+          1154.761310378112,
+          421.9761272033473
+        ],
+        [
+          975.6707444538063,
+          421.70078939427316
+        ],
+        [
+          797.0,
+          395.0
+        ],
+        [
+          1154.0,
+          396.0
+        ],
+        [
+          973.0215382791882,
+          506.49846030887613
+        ],
+        [
+          978.0982334209071,
+          344.0000001717371
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          818,
+          506
+        ],
+        "1": [
+          1129,
+          507
+        ],
+        "4": [
+          836,
+          344
+        ],
+        "5": [
+          1121,
+          344
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          797,
+          395
+        ],
+        "10": [
+          1154,
+          396
+        ]
+      },
+      "source_frame_id": 62,
+      "per_corner_source_frame_id": {
+        "0": 62,
+        "1": 62,
+        "4": 62,
+        "5": 62
+      },
+      "source_frame_sha256": "168176df72d3fdf4ffb7e4e24d1a9d1bf3dfc9df4c3e756a88c32fdacca22512",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "四角均由中帧可见台面外沿读取；近端中部遮挡不影响角点。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          32.952184980529154,
+          -191.27108581166013,
+          975.6707444538063
+        ],
+        [
+          -45.74970381108306,
+          1.327521204076564,
+          421.70078939427316
+        ],
+        [
+          0.03187849048092845,
+          0.003859073386926891,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "62": "168176df72d3fdf4ffb7e4e24d1a9d1bf3dfc9df4c3e756a88c32fdacca22512"
+      }
+    },
+    {
+      "video_id": "v000010",
+      "source_video_sha256": "7fb76ebd89b9a68b36cb5af147b2347132be7748e08d61fbb8290a98246aeb67",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        58,
+        115
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          833.9999991838667,
+          484.99999941733034
+        ],
+        [
+          1124.0000022548527,
+          484.99999941733034
+        ],
+        [
+          838.1577051181144,
+          406.00358377767446
+        ],
+        [
+          1116.7240157275091,
+          406.00358377767446
+        ],
+        [
+          841.9999988625343,
+          332.99999996391017
+        ],
+        [
+          1110.0000006190296,
+          332.99999996391017
+        ],
+        [
+          810.3010740571749,
+          406.00358377767446
+        ],
+        [
+          1144.5806467884486,
+          406.00358377767446
+        ],
+        [
+          977.4408604228117,
+          406.00358377767446
+        ],
+        [
+          812.0,
+          381.0
+        ],
+        [
+          1142.0,
+          380.0
+        ],
+        [
+          979.0000007193597,
+          484.99999941733034
+        ],
+        [
+          975.9999997407821,
+          332.99999996391017
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          834,
+          485
+        ],
+        "1": [
+          1124,
+          485
+        ],
+        "4": [
+          842,
+          333
+        ],
+        "5": [
+          1110,
+          333
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          812,
+          381
+        ],
+        "10": [
+          1142,
+          380
+        ]
+      },
+      "source_frame_id": 115,
+      "per_corner_source_frame_id": {
+        "0": 115,
+        "1": 115,
+        "4": 115,
+        "5": 115
+      },
+      "source_frame_sha256": "f0136c563a60c66f589010f186c1cb158d0bdc7f9138d371afad9afb09b7d999",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "中帧近右角遮挡，改用固定末帧，两侧角均可见。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          27.036078841148527,
+          -182.66643318648826,
+          977.4408604228117
+        ],
+        [
+          -43.70405174179068,
+          -0.0,
+          406.00358377767446
+        ],
+        [
+          0.02877848562928027,
+          -0.0,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "115": "f0136c563a60c66f589010f186c1cb158d0bdc7f9138d371afad9afb09b7d999"
+      }
+    },
+    {
+      "video_id": "v000019",
+      "source_video_sha256": "204dbc4ed26807e7e9423025dafe5b977e6cd76a5e9ba4bd9f207216d1d599f4",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        89,
+        177
+      ],
+      "status": "unsupported",
+      "reason": "固定首中末帧显示明显镜头缩放，静态中帧桌点不能代表全片。",
+      "table_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "visibility": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "manual_corners": {},
+      "source_frame_id": null,
+      "notes": "本分支不给静态几何；该视频仍需保留在全15评分分母，不回退旧预测。",
+      "confidence": "unsupported"
+    },
+    {
+      "video_id": "v000028",
+      "source_video_sha256": "7f5d67250a3e6ba66a56571a2e4813e7873c379ba193e1e879c71835e762b13e",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        50,
+        100
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          771.9999970735176,
+          682.999998961445
+        ],
+        [
+          1102.0000030973388,
+          682.9999987415694
+        ],
+        [
+          782.648462561712,
+          627.0955618875987
+        ],
+        [
+          1091.3581096943672,
+          627.6621607395268
+        ],
+        [
+          791.9999994205627,
+          577.9999992970093
+        ],
+        [
+          1082.000000395802,
+          578.9999991523055
+        ],
+        [
+          751.4294480035289,
+          627.0382631994258
+        ],
+        [
+          1121.8852533157196,
+          627.7181895830993
+        ],
+        [
+          937.7894737308361,
+          627.3803042648838
+        ],
+        [
+          754.0,
+          599.0
+        ],
+        [
+          1120.0,
+          599.0
+        ],
+        [
+          937.8983667681775,
+          682.9999988509087
+        ],
+        [
+          937.6937798509615,
+          578.5023915689334
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          772,
+          683
+        ],
+        "1": [
+          1102,
+          683
+        ],
+        "4": [
+          792,
+          578
+        ],
+        "5": [
+          1082,
+          579
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          754,
+          599
+        ],
+        "10": [
+          1120,
+          599
+        ]
+      },
+      "source_frame_id": 50,
+      "per_corner_source_frame_id": {
+        "0": 50,
+        "1": 50,
+        "4": 50,
+        "5": 50
+      },
+      "source_frame_sha256": "21f87cfc2ec72de696ff537909a4b3e9cc6fd4b8231bcdd7dfd2ab7864603d89",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "中帧台角可见，端线中部有球员遮挡。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          44.0880919482167,
+          -208.69158864419643,
+          937.7894737308361
+        ],
+        [
+          -8.434433186125252,
+          -4.562331391334638,
+          627.3803042648838
+        ],
+        [
+          0.0470920704012656,
+          -0.006679841191632851,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "50": "21f87cfc2ec72de696ff537909a4b3e9cc6fd4b8231bcdd7dfd2ab7864603d89"
+      }
+    },
+    {
+      "video_id": "v000037",
+      "source_video_sha256": "cff626fe8bac5c1dbdcb8a90a03ac240880fc7615be27104ceb8df2d847bbd27",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        47,
+        94
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          783.9999991062931,
+          544.9999988283622
+        ],
+        [
+          1144.0000018558417,
+          544.9999988283622
+        ],
+        [
+          796.6131360589983,
+          459.33576679388585
+        ],
+        [
+          1138.2189795197064,
+          459.33576679388585
+        ],
+        [
+          807.9999958990219,
+          382.00000114435596
+        ],
+        [
+          1133.0000009800735,
+          382.00000114435596
+        ],
+        [
+          762.4525517129274,
+          459.33576679388585
+        ],
+        [
+          1172.379563865777,
+          459.33576679388585
+        ],
+        [
+          967.4160577893523,
+          459.33576679388585
+        ],
+        [
+          769.0,
+          427.0
+        ],
+        [
+          1170.0,
+          427.0
+        ],
+        [
+          964.0000004810673,
+          544.9999988283622
+        ],
+        [
+          970.4999984395478,
+          382.00000114435596
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          784,
+          545
+        ],
+        "1": [
+          1144,
+          545
+        ],
+        "4": [
+          808,
+          382
+        ],
+        "5": [
+          1133,
+          382
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          769,
+          427
+        ],
+        "10": [
+          1170,
+          427
+        ]
+      },
+      "source_frame_id": 47,
+      "per_corner_source_frame_id": {
+        "0": 47,
+        "1": 47,
+        "4": 47,
+        "5": 47
+      },
+      "source_frame_sha256": "25e4e59df903fe90e447202a5327d5691a24000d0f059e9d3433c57ddfcce52a",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "重新从中帧读取四角，并非复制先前相机投影或事件标签。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          38.44637076002308,
+          -224.0038317775135,
+          967.4160577893523
+        ],
+        [
+          -42.20256856875624,
+          -0.0,
+          459.33576679388585
+        ],
+        [
+          0.037295537608176506,
+          -0.0,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "47": "25e4e59df903fe90e447202a5327d5691a24000d0f059e9d3433c57ddfcce52a"
+      }
+    },
+    {
+      "video_id": "v000038",
+      "source_video_sha256": "a0e8f4f41257ed2d8137385e3ad45bacc7ea441fdb27c7089e06bb2d50b53d2a",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        98,
+        196
+      ],
+      "status": "unsupported",
+      "reason": "固定首中末帧显示明显缩放及平移，静态桌点不能代表全片。",
+      "table_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "visibility": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "manual_corners": {},
+      "source_frame_id": null,
+      "notes": "本分支不给静态几何；该视频仍需保留在全15评分分母，不回退旧预测。",
+      "confidence": "unsupported"
+    },
+    {
+      "video_id": "v000047",
+      "source_video_sha256": "dc07d604aba8b348e494876ac9a67d12325a7e3bf17bc6796a9882e419e1f5d4",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        44,
+        88
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          818.9999969662641,
+          575.0000003363142
+        ],
+        [
+          1104.000004570767,
+          605.0000012631913
+        ],
+        [
+          969.6412025758818,
+          542.8346181227579
+        ],
+        [
+          1249.3484759632236,
+          566.636649929708
+        ],
+        [
+          1099.9999982372672,
+          514.9999996305676
+        ],
+        [
+          1373.0000027166302,
+          534.0000014784553
+        ],
+        [
+          944.8710088178798,
+          540.726768253313
+        ],
+        [
+          1280.976231304829,
+          569.3280523716489
+        ],
+        [
+          1101.7366873997494,
+          554.0754446241773
+        ],
+        [
+          968.0,
+          509.0
+        ],
+        [
+          1283.0,
+          536.0
+        ],
+        [
+          952.9431562582462,
+          589.0992803211925
+        ],
+        [
+          1229.4639188194512,
+          524.0103098501128
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          819,
+          575
+        ],
+        "1": [
+          1104,
+          605
+        ],
+        "4": [
+          1100,
+          515
+        ],
+        "5": [
+          1373,
+          534
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          968,
+          509
+        ],
+        "10": [
+          1283,
+          536
+        ]
+      },
+      "source_frame_id": 66,
+      "per_corner_source_frame_id": {
+        "0": 22,
+        "1": 66,
+        "4": 66,
+        "5": 66
+      },
+      "source_frame_sha256": "9b2936418cde20f3df7c28c48b2c1dc735a637532db09db34050d5327ab441fe",
+      "confidence": "medium",
+      "estimated_manual_point_uncertainty_px": 5,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "固定0/中/末帧有遮挡，补看固定1/4和3/4帧；近左角采用22帧，其余66帧。原图较模糊约5px人工不确定性。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          161.6000057493555,
+          -102.69668751769346,
+          1101.7366873997494
+        ],
+        [
+          7.193990626886808,
+          24.75021185557034,
+          554.0754446241773
+        ],
+        [
+          0.05560834191392911,
+          0.0727519544258036,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "22": "c5184247ec66ae52fb0ecc680ae83922cf6454aca3e99b3c8a7925d977010016",
+        "66": "9b2936418cde20f3df7c28c48b2c1dc735a637532db09db34050d5327ab441fe"
+      }
+    },
+    {
+      "video_id": "v000057",
+      "source_video_sha256": "d5c6bd0b87d839f323e21b6aca3684330617c0327e521a9a7a96c1cb4fa4e150",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        65,
+        130
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          763.9999922627029,
+          597.9999994604947
+        ],
+        [
+          1154.0000071579113,
+          655.0000029690199
+        ],
+        [
+          971.4382528907962,
+          520.9191166641016
+        ],
+        [
+          1325.5449022992732,
+          561.482212587868
+        ],
+        [
+          1129.9999953710217,
+          461.99999995388913
+        ],
+        [
+          1453.0000007659905,
+          491.99999819963233
+        ],
+        [
+          939.6689820480109,
+          517.2799306087799
+        ],
+        [
+          1365.0570756823004,
+          566.0083520483089
+        ],
+        [
+          1139.7238949821906,
+          540.1963221448481
+        ],
+        [
+          941.0,
+          486.0
+        ],
+        [
+          1365.0,
+          530.0
+        ],
+        [
+          947.7695951020567,
+          624.8586343490548
+        ],
+        [
+          1284.4856193277933,
+          476.3485088402233
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          764,
+          598
+        ],
+        "1": [
+          1154,
+          655
+        ],
+        "4": [
+          1130,
+          462
+        ],
+        "5": [
+          1453,
+          492
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          941,
+          486
+        ],
+        "10": [
+          1365,
+          530
+        ]
+      },
+      "source_frame_id": 65,
+      "per_corner_source_frame_id": {
+        "0": 65,
+        "1": 65,
+        "4": 65,
+        "5": 65
+      },
+      "source_frame_sha256": "6aad66b760dddd2d68fcdfc1747fb3120007dfb6bc59b35da5822197bab505a1",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "中帧四角及网柱可见。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          237.0725144588875,
+          -157.61312653153513,
+          1139.7238949821906
+        ],
+        [
+          2.1277457286337587,
+          8.549134403649786,
+          540.1963221448481
+        ],
+        [
+          0.10230322571037315,
+          0.0649442769131862,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "65": "6aad66b760dddd2d68fcdfc1747fb3120007dfb6bc59b35da5822197bab505a1"
+      }
+    },
+    {
+      "video_id": "v000066",
+      "source_video_sha256": "f387aad7f132ff98ab68b3177712546b5615c4420eacc147b0a042957f9ee229",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        56,
+        112
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          721.9999949657265,
+          584.9999988822573
+        ],
+        [
+          1088.9999983293137,
+          649.000000421682
+        ],
+        [
+          934.7074841044013,
+          517.0907481933776
+        ],
+        [
+          1276.5960616474458,
+          564.2975376831182
+        ],
+        [
+          1100.9999979903575,
+          463.9999987378989
+        ],
+        [
+          1419.0000081300045,
+          499.99999989146306
+        ],
+        [
+          904.4531768773712,
+          512.9133383404717
+        ],
+        [
+          1315.2843505961462,
+          569.6394824922852
+        ],
+        [
+          1096.1106957717598,
+          539.3767440897739
+        ],
+        [
+          909.0,
+          480.0
+        ],
+        [
+          1314.0,
+          533.0
+        ],
+        [
+          893.7371754951643,
+          614.9487174586206
+        ],
+        [
+          1252.1416827180972,
+          481.11037814373867
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          722,
+          585
+        ],
+        "1": [
+          1089,
+          649
+        ],
+        "4": [
+          1101,
+          464
+        ],
+        "5": [
+          1419,
+          500
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          909,
+          480
+        ],
+        "10": [
+          1314,
+          533
+        ]
+      },
+      "source_frame_id": 112,
+      "per_corner_source_frame_id": {
+        "0": 56,
+        "1": 112,
+        "4": 112,
+        "5": 112
+      },
+      "source_frame_sha256": "3857aaa8f5fbd717e59bc6250d34151f73eeb1874cb821c67fbc48d759ca8cd9",
+      "confidence": "medium",
+      "estimated_manual_point_uncertainty_px": 5,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "末帧近左角局部被头部遮挡，采用固定中帧可见角；近右角末帧可见。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          232.06993296649574,
+          -143.25703445565952,
+          1096.1106957717598
+        ],
+        [
+          2.8776064568817112,
+          8.622799541284918,
+          539.3767440897739
+        ],
+        [
+          0.09438125353535616,
+          0.07319863152717043,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "56": "58bd89dac49d43b10339e20fe3bff8dbfb2a70292ee330e640079d5aaf1bd76f",
+        "112": "3857aaa8f5fbd717e59bc6250d34151f73eeb1874cb821c67fbc48d759ca8cd9"
+      }
+    },
+    {
+      "video_id": "v000075",
+      "source_video_sha256": "2cd479f353c50f0f0861073db5fd71dfb77d2486e5b251a10717928694ebf11e",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        34,
+        67
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          763.9999940642955,
+          545.9999972244583
+        ],
+        [
+          1100.0000033631857,
+          618.9999982013087
+        ],
+        [
+          978.4914981841648,
+          483.69269918122325
+        ],
+        [
+          1293.200716159567,
+          544.0514477255396
+        ],
+        [
+          1152.9999954810414,
+          433.000001599705
+        ],
+        [
+          1448.0000024920607,
+          484.00000196544283
+        ],
+        [
+          949.3776174252715,
+          478.10888622785563
+        ],
+        [
+          1327.2383946998182,
+          550.5796063008117
+        ],
+        [
+          1130.2610327237537,
+          512.8009001767181
+        ],
+        [
+          956.0,
+          445.0
+        ],
+        [
+          1330.0,
+          515.0
+        ],
+        [
+          925.3268422673676,
+          581.0501750532937
+        ],
+        [
+          1295.7683044232292,
+          457.6819800241847
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          764,
+          546
+        ],
+        "1": [
+          1100,
+          619
+        ],
+        "4": [
+          1153,
+          433
+        ],
+        "5": [
+          1448,
+          484
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          956,
+          445
+        ],
+        "10": [
+          1330,
+          515
+        ]
+      },
+      "source_frame_id": 67,
+      "per_corner_source_frame_id": {
+        "0": 67,
+        "1": 67,
+        "4": 67,
+        "5": 67
+      },
+      "source_frame_sha256": "2ae8eb659e41a94f0e895cc3d35f112b0ab81c3b779fec981a9c2ce8641dda8a",
+      "confidence": "medium",
+      "estimated_manual_point_uncertainty_px": 5,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "近左角在中帧受遮，末帧角点尖端可见；较糊约5px人工不确定性。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          221.4735834885342,
+          -153.49428571699704,
+          1130.2610327237537
+        ],
+        [
+          -4.676493928911986,
+          -15.65931493378488,
+          512.8009001767181
+        ],
+        [
+          0.07768777460217074,
+          0.04654892441933766,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "67": "2ae8eb659e41a94f0e895cc3d35f112b0ab81c3b779fec981a9c2ce8641dda8a"
+      }
+    },
+    {
+      "video_id": "v000085",
+      "source_video_sha256": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        104,
+        207
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          698.9999978656465,
+          547.9999993210001
+        ],
+        [
+          1060.0000086956572,
+          611.0000004421162
+        ],
+        [
+          905.0125938454058,
+          475.9793371880469
+        ],
+        [
+          1238.0057677308844,
+          524.8136667904791
+        ],
+        [
+          1067.9999989291136,
+          419.0000016399731
+        ],
+        [
+          1376.0000028478478,
+          458.0000015795721
+        ],
+        [
+          874.588986082706,
+          471.5176346496946
+        ],
+        [
+          1274.4798943928681,
+          530.1626939269477
+        ],
+        [
+          1064.6503929568673,
+          499.3906426146773
+        ],
+        [
+          875.0,
+          440.0
+        ],
+        [
+          1274.0,
+          493.0
+        ],
+        [
+          871.0369047342932,
+          578.0230602640694
+        ],
+        [
+          1216.3428058093539,
+          437.7836684768598
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          699,
+          548
+        ],
+        "1": [
+          1060,
+          611
+        ],
+        "4": [
+          1068,
+          419
+        ],
+        "5": [
+          1376,
+          458
+        ]
+      },
+      "manual_net_top": {
+        "9": [
+          875,
+          440
+        ],
+        "10": [
+          1274,
+          493
+        ]
+      },
+      "source_frame_id": 104,
+      "per_corner_source_frame_id": {
+        "0": 104,
+        "1": 104,
+        "4": 104,
+        "5": 104
+      },
+      "source_frame_sha256": "ba41167c49553b018db1b370bfd1cdc2e06f1b237a76678a337c85833c2e59a2",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "中帧四角及网顶清晰，未用旧矩形框；旧框未覆盖全台。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          218.51075696410646,
+          -160.46690841438266,
+          1064.6503929568673
+        ],
+        [
+          -6.1743403892268836,
+          -4.9881289416618095,
+          499.3906426146773
+        ],
+        [
+          0.08861512355389359,
+          0.05402592177518446,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "104": "ba41167c49553b018db1b370bfd1cdc2e06f1b237a76678a337c85833c2e59a2"
+      }
+    },
+    {
+      "video_id": "v000094",
+      "source_video_sha256": "ac0a2618e9bc4145c9ddc9733480420f680a7e04f48b6fc2994df09ced4c9547",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        49,
+        97
+      ],
+      "status": "unsupported",
+      "reason": "固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。",
+      "table_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "visibility": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "manual_corners": {},
+      "source_frame_id": null,
+      "notes": "本分支不给静态几何；该视频仍需保留在全15评分分母，不回退旧预测。",
+      "confidence": "unsupported"
+    },
+    {
+      "video_id": "v000095",
+      "source_video_sha256": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        110,
+        220
+      ],
+      "status": "supported",
+      "reason": "人工桌面输入支持本轮探索试跑；不是自动桌面定位",
+      "table_xy_px": [
+        [
+          741.9999982987173,
+          619.9999999766904
+        ],
+        [
+          708.0000023270499,
+          730.0000000198703
+        ],
+        [
+          950.8620663705451,
+          619.5003293689688
+        ],
+        [
+          952.3112329400077,
+          729.500386746868
+        ],
+        [
+          1160.0000003680111,
+          618.9999987941407
+        ],
+        [
+          1197.0000019724455,
+          729.0000014127331
+        ],
+        [
+          950.7399630162366,
+          610.2319841952643
+        ],
+        [
+          952.4836930743397,
+          742.5911004520123
+        ],
+        [
+          951.5299309513509,
+          670.1950830000485
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          726.3297745394204,
+          670.6977887539507
+        ],
+        [
+          1177.0508326213806,
+          669.6916612586916
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "manual_corners": {
+        "0": [
+          742,
+          620
+        ],
+        "1": [
+          708,
+          730
+        ],
+        "4": [
+          1160,
+          619
+        ],
+        "5": [
+          1197,
+          729
+        ]
+      },
+      "manual_net_top": {},
+      "source_frame_id": 110,
+      "per_corner_source_frame_id": {
+        "0": 110,
+        "1": 110,
+        "4": 110,
+        "5": 110
+      },
+      "source_frame_sha256": "3f6bf612bebe0659e5065d0c42605a83f23d966a77517eecf3cc3fdc057ce603",
+      "confidence": "high",
+      "estimated_manual_point_uncertainty_px": 3,
+      "point_provenance": [
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "manual_image_point",
+        "manual_image_point",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners",
+        "unavailable",
+        "unavailable",
+        "homography_from_four_manual_corners",
+        "homography_from_four_manual_corners"
+      ],
+      "notes": "侧视：0/1为画面左端的远相机/近相机角，4/5为画面右端对应角；网顶身份在侧视中不够可靠，9/10缺失。 11个共面点由4个角的单应性派生；visibility=1表示提供几何估计，不等于13点均独立直接可见；未作物理内外参标定，不能做3px重投影质量验证。",
+      "H_table_xy_to_image": [
+        [
+          164.00239456914773,
+          96.73891029556083,
+          951.5299309513509
+        ],
+        [
+          -0.7153229087326155,
+          -2.887475995224596,
+          670.1950830000485
+        ],
+        [
+          -0.0005194357400252444,
+          0.10265926228710044,
+          1.0
+        ]
+      ],
+      "source_frame_hashes": {
+        "110": "3f6bf612bebe0659e5065d0c42605a83f23d966a77517eecf3cc3fdc057ce603"
+      }
+    },
+    {
+      "video_id": "v000106",
+      "source_video_sha256": "28f81809e76397116aa61535e24f53dbd30e10ecbd66c80f5b186e272fbab233",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        95,
+        190
+      ],
+      "status": "unsupported",
+      "reason": "末帧明显缩小，静态桌点不能代表全片。",
+      "table_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "visibility": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "manual_corners": {},
+      "source_frame_id": null,
+      "notes": "本分支不给静态几何；该视频仍需保留在全15评分分母，不回退旧预测。",
+      "confidence": "unsupported"
+    },
+    {
+      "video_id": "v000117",
+      "source_video_sha256": "0a6be22c6bc0947062e393c1ed2e73c32329c2aed43fa6297cda42f969b6e1a8",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fixed_review_frames": [
+        0,
+        89,
+        177
+      ],
+      "status": "unsupported",
+      "reason": "末帧明显横向平移，静态桌点不能代表全片。",
+      "table_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "visibility": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "manual_corners": {},
+      "source_frame_id": null,
+      "notes": "本分支不给静态几何；该视频仍需保留在全15评分分母，不回退旧预测。",
+      "confidence": "unsupported"
+    }
+  ]
+}

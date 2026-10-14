@@ -1,0 +1,46 @@
+{
+  "version": "camera-compensation-fixed-v2",
+  "created_at": "2026-10-14T12:50:55.653202+08:00",
+  "videos": [
+    "v000019",
+    "v000038",
+    "v000094",
+    "v000106",
+    "v000117"
+  ],
+  "purpose": "extend previous 5 unsupported moving-camera scenes; no physical-z accuracy claim",
+  "reference_frame": "first image-readable four-corner frame in fixed order [n//2,n//4,3*n//4,0,n-1]; manual input from that reference; v1 middle-only amendment after image occlusion review before new inference/scoring",
+  "transform": "source native image -> reference native image, 4DOF similarity via RANSAC; directly match each frame to reference, no sequential drift",
+  "image_features": "SIFT at half resolution, maximum2500 features, contrast .02, edge10, sigma1.6; mutual-best Lowe ratio.75",
+  "feature_roi": "reference table corner bounding box expanded250px horizontally,180vertically, clipped image, excluding top100px and bottom100px; same ROI in all frames; no player/ball labels",
+  "training_split": "sorted feature matches; every fourth held out, other3/4 used to fit; heldout never refit",
+  "ransac_px": 3.0,
+  "ransac_confidence": 0.995,
+  "ransac_max_iters": 3000,
+  "quality": {
+    "min_matches": 32,
+    "min_train_inliers": 20,
+    "min_inlier_ratio": 0.5,
+    "min_holdout": 8,
+    "holdout_median_max_px": 2.5,
+    "holdout_p75_max_px": 5.0,
+    "inlier_span_min_x_px": 160.0,
+    "inlier_span_min_y_px": 80.0,
+    "scale_range": [
+      0.7,
+      1.4
+    ],
+    "rotation_abs_max_degrees": 10.0,
+    "table_centroid_displacement_max_px": 384.0
+  },
+  "quality_note": "registration QC only, not confidence interval or proof of no parallax/accurate physical height",
+  "reference_identity": "exact reference frame uses identity; other frames require QC",
+  "failed_registration": "unknown; omit corresponding trajectory observations, do not interpolate; apply same >=5points/two each side model support",
+  "model_inputs": "stabilize official original observed ball points with image-only transforms, retain real timestamps and fixed reference table points",
+  "model_outputs": "same frozen zvalley/5cm/XY gates; report original unmodified ball xy at event frame",
+  "manual_qc": "independent first/last visible table corners checked after transforms; no fit/tuning from these checks",
+  "no_event_gt_read": true,
+  "no_ball_track_read_for_registration": true,
+  "seed": 20261014,
+  "code_sha256": "eed9e9095eaeb92ed340829eaf8652ef32b5cec625d6c72988df312a9fd6f470"
+}

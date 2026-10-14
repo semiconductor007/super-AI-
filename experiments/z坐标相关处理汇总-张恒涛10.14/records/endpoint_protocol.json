@@ -1,0 +1,698 @@
+{
+  "created_at": "2026-10-14T13:56:50.039058+08:00",
+  "version": "streak-coordinate-v1",
+  "parameters": {
+    "roi_size": 192,
+    "background_offsets": [
+      -4,
+      -2,
+      2,
+      4
+    ],
+    "minimum_background_frames": 3,
+    "require_background_before_and_after": true,
+    "positive_luminance_delta": 12,
+    "stability_deltas": [
+      8,
+      12,
+      16
+    ],
+    "maximum_saturation": 0.55,
+    "minimum_component_pixels": 6,
+    "maximum_anchor_to_component_px": 12,
+    "maximum_anchor_to_centroid_px": 24,
+    "ambiguity_distance_px": 3,
+    "minimum_width_px": 2,
+    "maximum_width_px": 18,
+    "minimum_axis_ratio": 2.5,
+    "minimum_centerline_length_px": 12,
+    "minimum_longitudinal_occupancy": 0.75,
+    "maximum_angle_deviation_degrees": 45,
+    "minimum_each_side_direction_points": 2,
+    "maximum_each_side_direction_points": 3,
+    "direction_time_radius_s": 0.16,
+    "minimum_each_side_join_points": 3,
+    "minimum_velocity_change_px_per_frame": 3,
+    "maximum_join_time_frames": 1,
+    "minimum_endpoint_improvement_over_anchor_px": 2,
+    "minimum_endpoint_preference_px": 2
+  },
+  "streams": [
+    "baseline",
+    "protected_additions"
+  ],
+  "arms": [
+    "center",
+    "forward_endpoint",
+    "join_guided_endpoint"
+  ],
+  "primary_arm": "join_guided_endpoint",
+  "forward_arm": "fixed directional-end ablation, not presumed contact truth",
+  "coordinates_only": true,
+  "event_frames_counts_and_order_unchanged": true,
+  "training": false,
+  "new_detector_inference": false,
+  "no_GT_parsed_by_generator": true,
+  "no_parameter_search": true,
+  "no_new_arm_after_results": true,
+  "source_context_protocol": {
+    "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_context_20261014/protocols/context.json",
+    "sha256": "640982bce8f3cdfbbefda8630f793555d6ee9b3e00f3627aa5605203c460b837"
+  },
+  "source_predictions": {
+    "baseline": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_context_20261014/runs/predictions/baseline.jsonl",
+      "sha256": "157828e034b514be9e53f21badce948f84c96f930b8fabf81143ca90bc0845f3"
+    },
+    "protected_additions": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_context_20261014/runs/predictions/protected_additions.jsonl",
+      "sha256": "c871a03f93669e9a40df7c28f24e305c43749a2356394dfdbdb87bca06f2a368"
+    }
+  },
+  "inputs": {
+    "v000001": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000001.json",
+        "sha256": "a86bd6a62d7e99578a97ce526c40fef385c567ee0c5f2f23578c94e03343b894"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000001.json",
+        "sha256": "50c64cc36e63958269ae2f276a5168f483d948fa2687872800db9837b0f45642"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000001",
+          "angle": "0度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 125
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000001/official_reference_track.jsonl",
+            "sha256": "91ac08c4d7462db47f6d891363230779f1777f35c10f9a6808ba906e13abf1e6"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000001/official_reference_events.json",
+            "sha256": "2bf082340d0c77d30ac9232715d55921ec24f6eb3c8a822dc61117ee9bb75a1d"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000001/receipt.json",
+            "sha256": "d5b5f2d781940ad89db6a776b16623debaff802a1a945d522a0bd6fb70b7c90f"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000001.mp4",
+            "sha256": "ed5278e0de96c9f113f013693ae4a442ebcd8d2e624047fee287b29a74252bc8"
+          }
+        }
+      }
+    },
+    "v000010": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000010.json",
+        "sha256": "648bd3f61189a9bf384d5aebf2f948db3e544f7d757ecb5b0276990726c65d51"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000010.json",
+        "sha256": "39776caf52f858f90b3dd13098f7847b25aa16044432e60c72a19aa1e712f6ca"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000010",
+          "angle": "0度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 116
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000010/official_reference_track.jsonl",
+            "sha256": "8e35a4d8331f1c6b61836beb9ac839fadea2c59452f21e80409223e045d4ea9f"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000010/official_reference_events.json",
+            "sha256": "1f8b13aa44eaf606bf384db16e3fe3bd33676ae9f0a02026d205975b7b2992d9"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000010/receipt.json",
+            "sha256": "502df40d5cb4d7da2a86d2c9233683b6b5c3c5a68f376d1fe65b803ffcbff3de"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000010.mp4",
+            "sha256": "7fb76ebd89b9a68b36cb5af147b2347132be7748e08d61fbb8290a98246aeb67"
+          }
+        }
+      }
+    },
+    "v000019": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000019.json",
+        "sha256": "75c183d3c391982aa7465dcc231f30877f7ff0352216096ba8b5dee3dbe3db6e"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000019.json",
+        "sha256": "649c9f0634dbe8a9eb3525d7b48446ce9fbebe0bd342585576e57504e598b1ec"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000019",
+          "angle": "0度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 178
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000019/official_reference_track.jsonl",
+            "sha256": "836c5fa7b2c92810770f7281b93ed342e77be6022680b49b202f975b9007c468"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000019/official_reference_events.json",
+            "sha256": "f73b54a790364e13d0325bf2677e29e97bf7e2ad779997c9281e302aa862f413"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000019/receipt.json",
+            "sha256": "5268162dc186a7cf69b3ab894b42f311f92955c4afcaacb8c45fd361e3f4e71c"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000019.mp4",
+            "sha256": "204dbc4ed26807e7e9423025dafe5b977e6cd76a5e9ba4bd9f207216d1d599f4"
+          }
+        }
+      },
+      "motion": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/motion/v000019.json",
+        "sha256": "6f792c66045afac105cb54ce621c4689dd4f2c48eb71b1c4353c85dfc7a93ba4"
+      }
+    },
+    "v000028": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000028.json",
+        "sha256": "6f7dd074c071fd082cca4a556b48214aacd34d1f8e2ae5a0abff1138753e6cac"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000028.json",
+        "sha256": "118c648d6ddad377aeea7756f1a85c3a572764dd78509d73bc1954c4de463511"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000028",
+          "angle": "0度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 101
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000028/official_reference_track.jsonl",
+            "sha256": "7b658890946e2e3eabc2016dd716ae33fecd5df34eb2bfab3becdffced434f16"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000028/official_reference_events.json",
+            "sha256": "c893f1cebd027dc6d8e7a3a5a6e49f62f2526513b91a69964b5e448f564eb08d"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000028/receipt.json",
+            "sha256": "c8dc8d21ee8834f30815893c9b79f80538ade1ec5b30df973583015a8c27bf7b"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000028.mp4",
+            "sha256": "7f5d67250a3e6ba66a56571a2e4813e7873c379ba193e1e879c71835e762b13e"
+          }
+        }
+      }
+    },
+    "v000037": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000037.json",
+        "sha256": "b2ab0eaee8c76b9e503b6eddc3e06b582abcd9108c2352e39ee8303c73335e54"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000037.json",
+        "sha256": "5dfb7d31551c886644c3464a8049981fcc371b416a0907fa4037892494611b58"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000037",
+          "angle": "0度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 95
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000037/official_reference_track.jsonl",
+            "sha256": "fc3b06bb7765dca6f1a56c34162b2a4a7d4d6602cefeb637c8cf2a12081d1a1a"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000037/official_reference_events.json",
+            "sha256": "3f2edc52358118ae8dbad98eb7edf56a391f940efe2a739589b5f4bdbeba8e80"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000037/receipt.json",
+            "sha256": "be89bdbe55d8d1d9127c0b7b19c82fd31d14f5768b01f05128e4bf8d09746b7d"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000037.mp4",
+            "sha256": "cff626fe8bac5c1dbdcb8a90a03ac240880fc7615be27104ceb8df2d847bbd27"
+          }
+        }
+      }
+    },
+    "v000038": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000038.json",
+        "sha256": "7b9a16595c984974b83eb2436e9fbf7784bf8ad4af3ccd1ae944d9a50ba41802"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000038.json",
+        "sha256": "210da5bd371ab3ded325e6dbee09484e46576f3cd24254c64dd2396180484390"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000038",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 197
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000038/official_reference_track.jsonl",
+            "sha256": "30e5b1368452fa7c7a5e2d69baf0ff33257b4fbff42b0632c42f18e683305972"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000038/official_reference_events.json",
+            "sha256": "8a9c7633055edb3c1bcc47497c78a3e92973df748cd0f0ae6447450153a70412"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000038/receipt.json",
+            "sha256": "ce2b271b6def3cb2f59773f8d3536dc715c033fb42292eb07bf6fe86652d7eab"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000038.mp4",
+            "sha256": "a0e8f4f41257ed2d8137385e3ad45bacc7ea441fdb27c7089e06bb2d50b53d2a"
+          }
+        }
+      },
+      "motion": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/motion/v000038.json",
+        "sha256": "fe8460debc90401474faac2e30b692699439d95c5be8ed3d444bb012165706e9"
+      }
+    },
+    "v000047": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000047.json",
+        "sha256": "9866a315f4f290361eb06cf64596859cbf1940a11f1df8d82e887e1c38336da8"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000047.json",
+        "sha256": "14c268d7903ca529e6ab2d6fca302d141fa8e0a8b4c6ada1eb73f362dfcc9b01"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000047",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 89
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000047/official_reference_track.jsonl",
+            "sha256": "29e78a36d7967b495f2b9f51bab88efa4191d9ff9e59bd867c8a655393064ec4"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000047/official_reference_events.json",
+            "sha256": "fc47847be5ba5c6c18b3adb31a1e29dbddaa12e0f12b2465fb66c036a0d49ab3"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000047/receipt.json",
+            "sha256": "311f6bb29c645fe94cd560ba73b8959bed483a41d2b054538f38299a55818aef"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000047.mp4",
+            "sha256": "dc07d604aba8b348e494876ac9a67d12325a7e3bf17bc6796a9882e419e1f5d4"
+          }
+        }
+      }
+    },
+    "v000057": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000057.json",
+        "sha256": "2a5e2a17af52ef2149bf00d09e9b15b8804f3adda0aa592a550641bfb53544aa"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000057.json",
+        "sha256": "0ab0eb660f31191c144a5794aebbebd2e123c1340dadd752c626ebf021819bfe"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000057",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 131
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000057/official_reference_track.jsonl",
+            "sha256": "2f28a4f557cc219d7e0c2920e06f8ebaccb6a41c58e5dabe1fad70df9d1a0684"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000057/official_reference_events.json",
+            "sha256": "26f57781c08f85a9f47363f81006b6994172dd000d1615f75bf771de2ae89393"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000057/receipt.json",
+            "sha256": "d556d59747ab1c99271408929b4637ec60cd9f55ff3f6021e41e2e68acc3b10d"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000057.mp4",
+            "sha256": "d5c6bd0b87d839f323e21b6aca3684330617c0327e521a9a7a96c1cb4fa4e150"
+          }
+        }
+      }
+    },
+    "v000066": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000066.json",
+        "sha256": "3048e33108211d33343ac333df68f2165741217d7ffdf635e874677c65b61ff3"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000066.json",
+        "sha256": "34a1a9dea1bc9da0ad4437a9fd476b319257f785fa88e04f229dcb86ad024e13"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000066",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 113
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000066/official_reference_track.jsonl",
+            "sha256": "b7f3459e1abf37125393c522b9c61ad389ce7c037c81bf9e7e76298e7228c28b"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000066/official_reference_events.json",
+            "sha256": "3352a772a761013c25a04619fc9ebefbb27fbf565212bc545a806f96f31407e9"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000066/receipt.json",
+            "sha256": "a68a0575480da493ca7e157ea8652f31ded65ab6ad2b4e9bedc3915001eb3410"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000066.mp4",
+            "sha256": "f387aad7f132ff98ab68b3177712546b5615c4420eacc147b0a042957f9ee229"
+          }
+        }
+      }
+    },
+    "v000075": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000075.json",
+        "sha256": "224c6002fffec043b27531cb0b673f262f2625cd48262fc9cef3e56fdb9f7095"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000075.json",
+        "sha256": "9d513ab1f9bb56cf1b9ed8caa39a9cf21a730b1363d542e4562edca6811c4e0e"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000075",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 68
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000075/official_reference_track.jsonl",
+            "sha256": "b018278f82fe8840443a1dcebecc47c8d202049702d5252309dcf05f8e21fd95"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000075/official_reference_events.json",
+            "sha256": "cdd7be3dbdaf8f31a6e26fa447e86fdef5a1fd4d255a993cb7d1b39af8a098f9"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000075/receipt.json",
+            "sha256": "53b99e32bb1e8ca81765c9d026c4c115b16c29ab0c03a51649788ca12ef9cba0"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000075.mp4",
+            "sha256": "2cd479f353c50f0f0861073db5fd71dfb77d2486e5b251a10717928694ebf11e"
+          }
+        }
+      }
+    },
+    "v000085": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000085.json",
+        "sha256": "0203d2c2d9f81ec615d07375838a4bddaff399a30e50c8e31a5daa221a28a24a"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000085.json",
+        "sha256": "29e3fa82d539fee9a721d56538e77b65e530fbc99d38c9868f7ab4489e230ce3"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000085",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 208
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000085/official_reference_track.jsonl",
+            "sha256": "e05f9be88f21a483e70ee655609f6296413c35cfb314a9de149c49d289ddef44"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000085/official_reference_events.json",
+            "sha256": "36acfee6f75c818fd705c7e4c93a69d4a819931892ab50d94490f05693e1121c"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000085/receipt.json",
+            "sha256": "5785c6ccef83b1faa6790674172465157967ffda6cda3ea0fb2bde5778fcc61e"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000085.mp4",
+            "sha256": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a"
+          }
+        }
+      }
+    },
+    "v000094": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000094.json",
+        "sha256": "e7b8cc507dc4575a31bf3c326c8cf5eb07ca82cd320451590aec8ac10b184a7e"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000094.json",
+        "sha256": "12af7bf899c59ab8e25a749b9ae979c6b5b71864c331519b74d238dba9b52bda"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000094",
+          "angle": "45度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 98
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000094/official_reference_track.jsonl",
+            "sha256": "3337175cc1710f84eb36b80b44a128842218fa4ebf30cb03c34bdcb6b4b40d06"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000094/official_reference_events.json",
+            "sha256": "47cbd5d79fa16c6ba7e40728a16e822a37488807e3046784368e0ac4a56f6a83"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000094/receipt.json",
+            "sha256": "d042883f35f8d28daf6d021ead9421c50238a18ce58daac656954bdf8b5b04b6"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000094.mp4",
+            "sha256": "ac0a2618e9bc4145c9ddc9733480420f680a7e04f48b6fc2994df09ced4c9547"
+          }
+        }
+      }
+    },
+    "v000095": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000095.json",
+        "sha256": "585b5d2b0afda0c619d61e13577eea7ba73efe422288fc2757e82016ff370782"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000095.json",
+        "sha256": "6034055cca2fcc6f1a99e28c7710aab776e864ff9b890fff6e48fad83a5222ac"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000095",
+          "angle": "90度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 221
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000095/official_reference_track.jsonl",
+            "sha256": "e7aa99ea3ce9ab546fc12c1d39e8ddf144ce9818c218ef0c46bcce4ddf5c7b96"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000095/official_reference_events.json",
+            "sha256": "f6678b6bb988e945d67fd502fe6a1d47d50e917a9feafd224d99031ae4cceb35"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000095/receipt.json",
+            "sha256": "fc7e191ef2b38a178bbd28d56a49d61ee08b24d21ea3276944f20ef79584c908"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000095.mp4",
+            "sha256": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8"
+          }
+        }
+      }
+    },
+    "v000106": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000106.json",
+        "sha256": "f7a76cac53651b9bf6e7008002a118c883cb8fc639541b21c53d6e596dc6a7fd"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000106.json",
+        "sha256": "c16d06db62ae88dba3721cc28f5d3858e3822cb3081ba006f83a233a3ca37bf7"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000106",
+          "angle": "90度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 191
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000106/official_reference_track.jsonl",
+            "sha256": "1d91128b1349ed18c12aee00f0b329627737ff064b18e0f5d4e8527c99aa06e4"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000106/official_reference_events.json",
+            "sha256": "55ee8c47dd3d60ef152a2e83a634912c08e064eac891c0c92678660e7aa8bf0c"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000106/receipt.json",
+            "sha256": "da19cdc87e6818eb5e982138570e27b609174167b0616c67199a7f9254b270e1"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000106.mp4",
+            "sha256": "28f81809e76397116aa61535e24f53dbd30e10ecbd66c80f5b186e272fbab233"
+          }
+        }
+      },
+      "motion": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/motion/v000106.json",
+        "sha256": "5eb891a47a068f7a30b27816750c5855fe7549f4a6cecf57a752fd5f47af6602"
+      }
+    },
+    "v000117": {
+      "extended": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/extended/v000117.json",
+        "sha256": "9de511c0339b80ee548f25e825d922a24dba6a2ba600806df5c9a974b7b70be7"
+      },
+      "old_window": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000117.json",
+        "sha256": "a13763067716175d2dee9037d78c69846d6c1c17aa4f6bcc1f0c6fb9f838bfd0"
+      },
+      "official_source": {
+        "meta": {
+          "video_id": "v000117",
+          "angle": "90度",
+          "fps": 25,
+          "width": 1920,
+          "height": 1080,
+          "n_frames": 178
+        },
+        "inputs": {
+          "track": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000117/official_reference_track.jsonl",
+            "sha256": "5f005bf796c403fbcd3557e0185d6a00d04f935da24239acd0df5c67e7245d99"
+          },
+          "events": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000117/official_reference_events.json",
+            "sha256": "7b317d1deed9ba6a278c2a852d661baff763dad7a24b0c335227db07f90c188f"
+          },
+          "receipt": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/runs/e01/v000117/receipt.json",
+            "sha256": "b3c34ea000b79b6f51654daee20e5d1056aabb7cdd81f645c77f0b79351964c8"
+          },
+          "video": {
+            "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/official_e04_20261012/inputs/videos/v000117.mp4",
+            "sha256": "0a6be22c6bc0947062e393c1ed2e73c32329c2aed43fa6297cda42f969b6e1a8"
+          }
+        }
+      },
+      "motion": {
+        "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/runs/motion/v000117.json",
+        "sha256": "62a6116c44e671bf7d6dde5cc2bf315acc2d12dae09abebdbfd915161eb8cb70"
+      }
+    }
+  },
+  "evaluation_files": {
+    "manifest": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/inputs/manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    "gt": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/inputs/gt_public.jsonl",
+      "sha256": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98"
+    },
+    "scorer": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/code/frozen_scorer.py",
+      "sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+    }
+  },
+  "code": {
+    "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_endpoint_20261014/code/endpoint.py",
+    "sha256": "25d70e491bab67dbb39329dc922839d0c20fe10c5d9ead3b4022c49ab1b5a6f4"
+  },
+  "scoring_success": "On primary fixed stream reduce fixed temporal-pair mean position error without median deterioration or loss of TP/neutral status. Secondary stream exploratory; no per-video routing or GT endpoint selection.",
+  "measurement": {
+    "foreground": "RGB luminance(current)-median RGB background luminance >= delta; saturation <= .55; common valid warp support; 8 connected, no morphology",
+    "component_choice": "within12px nearest pixel to original anchor; sort distance, centroid distance, first raster index; ambiguity <=3px rejected",
+    "axis": "unweighted PCA of binary foreground support; canonical x-positive eigenvector",
+    "endpoints": "1% and99% axial support quantiles each shrunk inward by half the perpendicular 5%..95% width; approximate center-trajectory endpoints",
+    "shape": "reject support at ROI or valid-warp boundary (1px eroded valid mask); axis ratio>=2.5; width2..18px; corrected axial length>=12px; occupancy>=.75; 3 axial thirds median transverse spread <= max(2,width/2)",
+    "stability": "same selection at delta8,12,16; all valid, each endpoint and centroid change <=max(3,primary_width/2); fixed QC, never choose best threshold"
+  },
+  "background": "nearest fixed ±2,±4 physical frames; at least3 including both sides. Moving4 use cached accepted H into current frame, missing/rejected H excluded; old10 retain prior static-camera assumption.",
+  "direction": "nearest at most3 real confident official observations before/after, exclude center, radius.16s actual PTS; each>=2. Fit position vs time in current image coordinates. Both sides must align with the same PCA-axis direction within45deg, otherwise original-coordinate fallback.",
+  "join": "each side>=3 observations; fit RMS<=max(4,width/2)px. Minimize squared distance of two time lines at shared tau. Velocity difference*median_dt>=3px; |tau|<=median_dt without clipping; mismatch<=max(8,width)px; joined point within96px of anchor. Choose endpoint nearest join only if endpoint preference>2px and improvement over original anchor>2px.",
+  "unknown": "original coordinate fallback, no event removal; failed extraction cannot silently filter FP",
+  "limits": [
+    "Public development data; no independent external score.",
+    "Source events retain manual table geometry from prior z experiment.",
+    "Ball-support endpoints and trajectory join are proxies, not calibrated shutter timing or physical contact ground truth.",
+    "Frame-to-frame registration does not remove within-exposure camera blur.",
+    "Real ball radius/PSF may differ from width-based correction."
+  ]
+}

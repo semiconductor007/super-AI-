@@ -1,0 +1,1133 @@
+{
+  "created_at": "2026-10-14T16:09:00.265345+08:00",
+  "scope": "baseline/join_guided_endpoint; public15 development set; diagnosis only",
+  "metrics": {
+    "tp": 59,
+    "fp": 7,
+    "fn": 33,
+    "ignored_predictions": 2,
+    "score_out_of_75": 55.046942705825714
+  },
+  "counting_note": "40 scoring-error rows, not necessarily 40 independent physical incidents. Wrong-report categories are subsets, not extra counts.",
+  "fn_first_failure_counts": {
+    "预测桌面XY硬门拒绝": 4,
+    "预测高度硬门拒绝": 8,
+    "已有窗口未产生合格中心谷底": 6,
+    "邻近帧配准未通过，窗口支持不足": 3,
+    "原球前后观测不足": 5,
+    "10帧间隔压制": 2,
+    "桌面输入未支持，整段弃权": 5
+  },
+  "fp_visual_summary": {
+    "total_fp": 7,
+    "same_frame_or_one_frame_valid_gt": 0,
+    "all_retained_original_coordinates": true,
+    "background_wrong_ball_confirmed": 3,
+    "racket_neighborhood_inferred": 2,
+    "net_event_inferred": 1,
+    "real_ball_physical_cause_unknown": 1,
+    "genuine_duplicate_bounce_confirmed": 0,
+    "pure_coordinate_out_of_tolerance_confirmed": 0,
+    "note": "此分类是7个评分FP的视觉归因。推断与未知不当作已确认物理非触台；不计入漏报33之外的新独立事件总数。"
+  },
+  "cases": [
+    {
+      "id": "FN_003_v000001_f0045",
+      "type": "漏报",
+      "video": "v000001",
+      "frame": 45,
+      "time": 1.8,
+      "xy": [
+        1005.83,
+        354.7
+      ],
+      "line": 3,
+      "reason_code": "xy_gate",
+      "reason": "预测桌面XY硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选46：预测XY=(1.01672,3.24224)m，不满足X∈[0,1.525]、Y∈[0,2.74]；预测z=-0.857cm，位置差26.70px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：核对桌面几何及预测XY，单独评估图像台面先验，禁止逐视频按GT扩边",
+      "images": {
+        "raw": "fn_visual/FN_003_v000001_f0045_原图.jpg",
+        "overlay": "fn_visual/FN_003_v000001_f0045_标记.jpg",
+        "scene": "fn_visual/FN_003_v000001_f0045_场景.jpg"
+      },
+      "detail": "fn/v000001_gt0045_line3.json"
+    },
+    {
+      "id": "FN_004_v000001_f0058",
+      "type": "漏报",
+      "video": "v000001",
+      "frame": 58,
+      "time": 2.32,
+      "xy": [
+        1082.14,
+        497.1
+      ],
+      "line": 4,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选57：|预测球底z|=6.877cm>5cm，带符号z=6.877cm，预测XY门=通过，位置差5.43px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_004_v000001_f0058_原图.jpg",
+        "overlay": "fn_visual/FN_004_v000001_f0058_标记.jpg",
+        "scene": "fn_visual/FN_004_v000001_f0058_场景.jpg"
+      },
+      "detail": "fn/v000001_gt0058_line4.json"
+    },
+    {
+      "id": "FN_005_v000001_f0066",
+      "type": "漏报",
+      "video": "v000001",
+      "frame": 66,
+      "time": 2.64,
+      "xy": [
+        927.95,
+        354.8
+      ],
+      "line": 5,
+      "reason_code": "xy_gate",
+      "reason": "预测桌面XY硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选66：预测XY=(0.54684,2.76018)m，不满足X∈[0,1.525]、Y∈[0,2.74]；预测z=-0.845cm，位置差4.73px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：核对桌面几何及预测XY，单独评估图像台面先验，禁止逐视频按GT扩边",
+      "images": {
+        "raw": "fn_visual/FN_005_v000001_f0066_原图.jpg",
+        "overlay": "fn_visual/FN_005_v000001_f0066_标记.jpg",
+        "scene": "fn_visual/FN_005_v000001_f0066_场景.jpg"
+      },
+      "detail": "fn/v000001_gt0066_line5.json"
+    },
+    {
+      "id": "FN_007_v000001_f0087",
+      "type": "漏报",
+      "video": "v000001",
+      "frame": 87,
+      "time": 3.48,
+      "xy": [
+        1103.54,
+        345.93
+      ],
+      "line": 7,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心87：窗口状态inferred，观测帧[83, 84, 87, 88, 90, 91]，中心谷底=False",
+        "可匹配中心88：窗口状态inferred，观测帧[84, 87, 88, 90, 91, 92]，中心谷底=False"
+      ],
+      "visual_note": "窗口内相邻回升后第二后继又下降；尚不能区分噪声、后续击球与窗长影响。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_007_v000001_f0087_原图.jpg",
+        "overlay": "fn_visual/FN_007_v000001_f0087_标记.jpg",
+        "scene": "fn_visual/FN_007_v000001_f0087_场景.jpg"
+      },
+      "detail": "fn/v000001_gt0087_line7.json"
+    },
+    {
+      "id": "FN_013_v000019_f0025",
+      "type": "漏报",
+      "video": "v000019",
+      "frame": 25,
+      "time": 0.9999400039997334,
+      "xy": [
+        1041.24,
+        485.83
+      ],
+      "line": 13,
+      "reason_code": "registration_neighbor_support_loss",
+      "reason": "邻近帧配准未通过，窗口支持不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心26：窗口状态unknown_observation_support，观测帧[26, 29]，中心谷底=None"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：检查配准质量和局部桌面追踪；保持失败时未知，不直接放行",
+      "images": {
+        "raw": "fn_visual/FN_013_v000019_f0025_原图.jpg",
+        "overlay": "fn_visual/FN_013_v000019_f0025_标记.jpg",
+        "scene": "fn_visual/FN_013_v000019_f0025_场景.jpg"
+      },
+      "detail": "fn/v000019_gt0025_line13.json"
+    },
+    {
+      "id": "FN_017_v000019_f0077",
+      "type": "漏报",
+      "video": "v000019",
+      "frame": 77,
+      "time": 3.0798152123191787,
+      "xy": [
+        968.82,
+        469.96
+      ],
+      "line": 17,
+      "reason_code": "xy_gate",
+      "reason": "预测桌面XY硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选77：预测XY=(0.76227,2.99359)m，不满足X∈[0,1.525]、Y∈[0,2.74]；预测z=2.241cm，位置差33.34px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：核对桌面几何及预测XY，单独评估图像台面先验，禁止逐视频按GT扩边",
+      "images": {
+        "raw": "fn_visual/FN_017_v000019_f0077_原图.jpg",
+        "overlay": "fn_visual/FN_017_v000019_f0077_标记.jpg",
+        "scene": "fn_visual/FN_017_v000019_f0077_场景.jpg"
+      },
+      "detail": "fn/v000019_gt0077_line17.json"
+    },
+    {
+      "id": "FN_018_v000019_f0090",
+      "type": "漏报",
+      "video": "v000019",
+      "frame": 90,
+      "time": 3.59978401439904,
+      "xy": [
+        860.71,
+        586.02
+      ],
+      "line": 18,
+      "reason_code": "registration_neighbor_support_loss",
+      "reason": "邻近帧配准未通过，窗口支持不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心89：窗口状态unknown_observation_support，观测帧[89, 93]，中心谷底=None"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：检查配准质量和局部桌面追踪；保持失败时未知，不直接放行",
+      "images": {
+        "raw": "fn_visual/FN_018_v000019_f0090_原图.jpg",
+        "overlay": "fn_visual/FN_018_v000019_f0090_标记.jpg",
+        "scene": "fn_visual/FN_018_v000019_f0090_场景.jpg"
+      },
+      "detail": "fn/v000019_gt0090_line18.json"
+    },
+    {
+      "id": "FN_019_v000019_f0115",
+      "type": "漏报",
+      "video": "v000019",
+      "frame": 115,
+      "time": 4.599724018398773,
+      "xy": [
+        967.05,
+        467.84
+      ],
+      "line": 19,
+      "reason_code": "registration_neighbor_support_loss",
+      "reason": "邻近帧配准未通过，窗口支持不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心114：窗口状态unknown_observation_support，观测帧[111, 112, 113, 114, 116]，中心谷底=None",
+        "可匹配中心116：窗口状态unknown_observation_support，观测帧[112, 113, 114, 116, 120]，中心谷底=None"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：检查配准质量和局部桌面追踪；保持失败时未知，不直接放行",
+      "images": {
+        "raw": "fn_visual/FN_019_v000019_f0115_原图.jpg",
+        "overlay": "fn_visual/FN_019_v000019_f0115_标记.jpg",
+        "scene": "fn_visual/FN_019_v000019_f0115_场景.jpg"
+      },
+      "detail": "fn/v000019_gt0115_line19.json"
+    },
+    {
+      "id": "FN_021_v000028_f0035",
+      "type": "漏报",
+      "video": "v000028",
+      "frame": 35,
+      "time": 1.4,
+      "xy": [
+        893.61,
+        600.73
+      ],
+      "line": 21,
+      "reason_code": "source_window_support",
+      "reason": "原球前后观测不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心35：窗口状态unknown_insufficient_points，观测帧[35, 36, 37, 38, 39]，中心谷底=None",
+        "可匹配中心36：窗口状态unknown_insufficient_points，观测帧[35, 36, 37, 38, 39]，中心谷底=None"
+      ],
+      "visual_note": "可接受球点主要从35帧以后出现，缺触台前两点。",
+      "action": "P2：补充可靠球观测或设计缺失/边界专用分支，不能凭空补真轨迹",
+      "images": {
+        "raw": "fn_visual/FN_021_v000028_f0035_原图.jpg",
+        "overlay": "fn_visual/FN_021_v000028_f0035_标记.jpg",
+        "scene": "fn_visual/FN_021_v000028_f0035_场景.jpg"
+      },
+      "detail": "fn/v000028_gt0035_line21.json"
+    },
+    {
+      "id": "FN_025_v000037_f0045",
+      "type": "漏报",
+      "video": "v000037",
+      "frame": 45,
+      "time": 1.8,
+      "xy": [
+        957.38,
+        401.94
+      ],
+      "line": 25,
+      "reason_code": "suppression10",
+      "reason": "10帧间隔压制",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选44：高度/XY通过；决定{'frame_id': 44, 'reason': 'suppression10', 'previous_emitted': 35}，位置差3.88px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：独立测试按事件证据合并；不能按GT平移候选帧",
+      "images": {
+        "raw": "fn_visual/FN_025_v000037_f0045_原图.jpg",
+        "overlay": "fn_visual/FN_025_v000037_f0045_标记.jpg",
+        "scene": "fn_visual/FN_025_v000037_f0045_场景.jpg"
+      },
+      "detail": "fn/v000037_gt0045_line25.json"
+    },
+    {
+      "id": "FN_026_v000037_f0064",
+      "type": "漏报",
+      "video": "v000037",
+      "frame": 64,
+      "time": 2.56,
+      "xy": [
+        1104.7,
+        392.26
+      ],
+      "line": 26,
+      "reason_code": "xy_gate",
+      "reason": "预测桌面XY硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选65：预测XY=(1.54854,2.78576)m，不满足X∈[0,1.525]、Y∈[0,2.74]；预测z=1.206cm，位置差26.10px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：核对桌面几何及预测XY，单独评估图像台面先验，禁止逐视频按GT扩边",
+      "images": {
+        "raw": "fn_visual/FN_026_v000037_f0064_原图.jpg",
+        "overlay": "fn_visual/FN_026_v000037_f0064_标记.jpg",
+        "scene": "fn_visual/FN_026_v000037_f0064_场景.jpg"
+      },
+      "detail": "fn/v000037_gt0064_line26.json"
+    },
+    {
+      "id": "FN_027_v000038_f0060",
+      "type": "漏报",
+      "video": "v000038",
+      "frame": 60,
+      "time": 2.4,
+      "xy": [
+        843.49,
+        457.05
+      ],
+      "line": 27,
+      "reason_code": "suppression10",
+      "reason": "10帧间隔压制",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选59：高度/XY通过；决定{'frame_id': 59, 'reason': 'suppression10', 'previous_emitted': 53}，位置差9.76px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：独立测试按事件证据合并；不能按GT平移候选帧",
+      "images": {
+        "raw": "fn_visual/FN_027_v000038_f0060_原图.jpg",
+        "overlay": "fn_visual/FN_027_v000038_f0060_标记.jpg",
+        "scene": "fn_visual/FN_027_v000038_f0060_场景.jpg"
+      },
+      "detail": "fn/v000038_gt0060_line27.json"
+    },
+    {
+      "id": "FN_028_v000038_f0077",
+      "type": "漏报",
+      "video": "v000038",
+      "frame": 77,
+      "time": 3.08,
+      "xy": [
+        781.13,
+        616.38
+      ],
+      "line": 28,
+      "reason_code": "source_window_support",
+      "reason": "原球前后观测不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心76：窗口状态unknown_observation_support，观测帧[72, 73, 74, 75, 76, 77]，中心谷底=None",
+        "可匹配中心77：窗口状态unknown_observation_support，观测帧[73, 74, 75, 76, 77]，中心谷底=None"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P2：补充可靠球观测或设计缺失/边界专用分支，不能凭空补真轨迹",
+      "images": {
+        "raw": "fn_visual/FN_028_v000038_f0077_原图.jpg",
+        "overlay": "fn_visual/FN_028_v000038_f0077_标记.jpg",
+        "scene": "fn_visual/FN_028_v000038_f0077_场景.jpg"
+      },
+      "detail": "fn/v000038_gt0077_line28.json"
+    },
+    {
+      "id": "FN_045_v000066_f0002",
+      "type": "漏报",
+      "video": "v000066",
+      "frame": 2,
+      "time": 0.08,
+      "xy": [
+        1033.51,
+        570.87
+      ],
+      "line": 45,
+      "reason_code": "source_window_support",
+      "reason": "原球前后观测不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心3：窗口状态unknown_insufficient_points，观测帧[3, 4]，中心谷底=None"
+      ],
+      "visual_note": "事件处于视频开头；附近接受观测只有3、4帧，缺过去信息。",
+      "action": "P2：补充可靠球观测或设计缺失/边界专用分支，不能凭空补真轨迹",
+      "images": {
+        "raw": "fn_visual/FN_045_v000066_f0002_原图.jpg",
+        "overlay": "fn_visual/FN_045_v000066_f0002_标记.jpg",
+        "scene": "fn_visual/FN_045_v000066_f0002_场景.jpg"
+      },
+      "detail": "fn/v000066_gt0002_line45.json"
+    },
+    {
+      "id": "FN_051_v000066_f0074",
+      "type": "漏报",
+      "video": "v000066",
+      "frame": 74,
+      "time": 2.96,
+      "xy": [
+        1090.35,
+        613.99
+      ],
+      "line": 51,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选74：|预测球底z|=5.288cm>5cm，带符号z=5.288cm，预测XY门=通过，位置差10.04px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_051_v000066_f0074_原图.jpg",
+        "overlay": "fn_visual/FN_051_v000066_f0074_标记.jpg",
+        "scene": "fn_visual/FN_051_v000066_f0074_场景.jpg"
+      },
+      "detail": "fn/v000066_gt0074_line51.json"
+    },
+    {
+      "id": "FN_052_v000066_f0083",
+      "type": "漏报",
+      "video": "v000066",
+      "frame": 83,
+      "time": 3.32,
+      "xy": [
+        1174.64,
+        473.85
+      ],
+      "line": 52,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心82：窗口状态inferred，观测帧[78, 79, 80, 81, 82, 84, 85, 86]，中心谷底=False",
+        "可匹配中心84：窗口状态inferred，观测帧[80, 81, 82, 84, 85, 86, 87, 88]，中心谷底=False"
+      ],
+      "visual_note": "GT当帧缺球观测；84帧弱回升后第二后继下降，未通过持续回升条件。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_052_v000066_f0083_原图.jpg",
+        "overlay": "fn_visual/FN_052_v000066_f0083_标记.jpg",
+        "scene": "fn_visual/FN_052_v000066_f0083_场景.jpg"
+      },
+      "detail": "fn/v000066_gt0083_line52.json"
+    },
+    {
+      "id": "FN_056_v000075_f0049",
+      "type": "漏报",
+      "video": "v000075",
+      "frame": 49,
+      "time": 1.96,
+      "xy": [
+        1034.49,
+        554.21
+      ],
+      "line": 56,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选50：|预测球底z|=6.628cm>5cm，带符号z=6.628cm，预测XY门=通过，位置差37.84px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_056_v000075_f0049_原图.jpg",
+        "overlay": "fn_visual/FN_056_v000075_f0049_标记.jpg",
+        "scene": "fn_visual/FN_056_v000075_f0049_场景.jpg"
+      },
+      "detail": "fn/v000075_gt0049_line56.json"
+    },
+    {
+      "id": "FN_057_v000085_f0007",
+      "type": "漏报",
+      "video": "v000085",
+      "frame": 7,
+      "time": 0.28,
+      "xy": [
+        1081.53,
+        422.89
+      ],
+      "line": 57,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选6：|预测球底z|=6.643cm>5cm，带符号z=6.643cm，预测XY门=通过，位置差12.00px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_057_v000085_f0007_原图.jpg",
+        "overlay": "fn_visual/FN_057_v000085_f0007_标记.jpg",
+        "scene": "fn_visual/FN_057_v000085_f0007_场景.jpg"
+      },
+      "detail": "fn/v000085_gt0007_line57.json"
+    },
+    {
+      "id": "FN_059_v000085_f0052",
+      "type": "漏报",
+      "video": "v000085",
+      "frame": 52,
+      "time": 2.08,
+      "xy": [
+        1142.3,
+        447.39
+      ],
+      "line": 59,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选52：|预测球底z|=10.632cm>5cm，带符号z=10.632cm，预测XY门=通过，位置差8.82px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_059_v000085_f0052_原图.jpg",
+        "overlay": "fn_visual/FN_059_v000085_f0052_标记.jpg",
+        "scene": "fn_visual/FN_059_v000085_f0052_场景.jpg"
+      },
+      "detail": "fn/v000085_gt0052_line59.json"
+    },
+    {
+      "id": "FN_060_v000085_f0065",
+      "type": "漏报",
+      "video": "v000085",
+      "frame": 65,
+      "time": 2.6,
+      "xy": [
+        911.98,
+        511.09
+      ],
+      "line": 60,
+      "reason_code": "source_window_support",
+      "reason": "原球前后观测不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心65：窗口状态unknown_insufficient_points，观测帧[64, 65, 66, 67, 68, 69]，中心谷底=None"
+      ],
+      "visual_note": "中心65帧之前仅64帧一个可信观测；66帧虽能推理但位置距离约133.7px。",
+      "action": "P2：补充可靠球观测或设计缺失/边界专用分支，不能凭空补真轨迹",
+      "images": {
+        "raw": "fn_visual/FN_060_v000085_f0065_原图.jpg",
+        "overlay": "fn_visual/FN_060_v000085_f0065_标记.jpg",
+        "scene": "fn_visual/FN_060_v000085_f0065_场景.jpg"
+      },
+      "detail": "fn/v000085_gt0065_line60.json"
+    },
+    {
+      "id": "FN_061_v000085_f0113",
+      "type": "漏报",
+      "video": "v000085",
+      "frame": 113,
+      "time": 4.52,
+      "xy": [
+        1315.77,
+        465.03
+      ],
+      "line": 61,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选113：|预测球底z|=11.166cm>5cm，带符号z=11.166cm，预测XY门=也未通过，位置差8.78px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_061_v000085_f0113_原图.jpg",
+        "overlay": "fn_visual/FN_061_v000085_f0113_标记.jpg",
+        "scene": "fn_visual/FN_061_v000085_f0113_场景.jpg"
+      },
+      "detail": "fn/v000085_gt0113_line61.json"
+    },
+    {
+      "id": "FN_062_v000085_f0128",
+      "type": "漏报",
+      "video": "v000085",
+      "frame": 128,
+      "time": 5.12,
+      "xy": [
+        867.87,
+        501.29
+      ],
+      "line": 62,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选128：|预测球底z|=5.975cm>5cm，带符号z=5.975cm，预测XY门=通过，位置差23.07px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_062_v000085_f0128_原图.jpg",
+        "overlay": "fn_visual/FN_062_v000085_f0128_标记.jpg",
+        "scene": "fn_visual/FN_062_v000085_f0128_场景.jpg"
+      },
+      "detail": "fn/v000085_gt0128_line62.json"
+    },
+    {
+      "id": "FN_063_v000094_f0043",
+      "type": "漏报",
+      "video": "v000094",
+      "frame": 43,
+      "time": 1.72,
+      "xy": [
+        1120.74,
+        560.09
+      ],
+      "line": 63,
+      "reason_code": "unsupported_geometry",
+      "reason": "桌面输入未支持，整段弃权",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "当前扩展缓存source=unknown_geometry；桌面输入原状态=unsupported；原因=固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：补齐移动镜头下有效桌面输入后再评估；不能承诺5次都恢复",
+      "images": {
+        "raw": "fn_visual/FN_063_v000094_f0043_原图.jpg",
+        "overlay": "fn_visual/FN_063_v000094_f0043_标记.jpg",
+        "scene": "fn_visual/FN_063_v000094_f0043_场景.jpg"
+      },
+      "detail": "fn/v000094_gt0043_line63.json"
+    },
+    {
+      "id": "FN_064_v000094_f0052",
+      "type": "漏报",
+      "video": "v000094",
+      "frame": 52,
+      "time": 2.08,
+      "xy": [
+        901.19,
+        486.59
+      ],
+      "line": 64,
+      "reason_code": "unsupported_geometry",
+      "reason": "桌面输入未支持，整段弃权",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "当前扩展缓存source=unknown_geometry；桌面输入原状态=unsupported；原因=固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：补齐移动镜头下有效桌面输入后再评估；不能承诺5次都恢复",
+      "images": {
+        "raw": "fn_visual/FN_064_v000094_f0052_原图.jpg",
+        "overlay": "fn_visual/FN_064_v000094_f0052_标记.jpg",
+        "scene": "fn_visual/FN_064_v000094_f0052_场景.jpg"
+      },
+      "detail": "fn/v000094_gt0052_line64.json"
+    },
+    {
+      "id": "FN_065_v000094_f0067",
+      "type": "漏报",
+      "video": "v000094",
+      "frame": 67,
+      "time": 2.68,
+      "xy": [
+        1191.3,
+        564.01
+      ],
+      "line": 65,
+      "reason_code": "unsupported_geometry",
+      "reason": "桌面输入未支持，整段弃权",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "当前扩展缓存source=unknown_geometry；桌面输入原状态=unsupported；原因=固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：补齐移动镜头下有效桌面输入后再评估；不能承诺5次都恢复",
+      "images": {
+        "raw": "fn_visual/FN_065_v000094_f0067_原图.jpg",
+        "overlay": "fn_visual/FN_065_v000094_f0067_标记.jpg",
+        "scene": "fn_visual/FN_065_v000094_f0067_场景.jpg"
+      },
+      "detail": "fn/v000094_gt0067_line65.json"
+    },
+    {
+      "id": "FN_066_v000094_f0079",
+      "type": "漏报",
+      "video": "v000094",
+      "frame": 79,
+      "time": 3.16,
+      "xy": [
+        787.5,
+        442.49
+      ],
+      "line": 66,
+      "reason_code": "unsupported_geometry",
+      "reason": "桌面输入未支持，整段弃权",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "当前扩展缓存source=unknown_geometry；桌面输入原状态=unsupported；原因=固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：补齐移动镜头下有效桌面输入后再评估；不能承诺5次都恢复",
+      "images": {
+        "raw": "fn_visual/FN_066_v000094_f0079_原图.jpg",
+        "overlay": "fn_visual/FN_066_v000094_f0079_标记.jpg",
+        "scene": "fn_visual/FN_066_v000094_f0079_场景.jpg"
+      },
+      "detail": "fn/v000094_gt0079_line66.json"
+    },
+    {
+      "id": "FN_067_v000094_f0087",
+      "type": "漏报",
+      "video": "v000094",
+      "frame": 87,
+      "time": 3.48,
+      "xy": [
+        1004.1,
+        577.73
+      ],
+      "line": 67,
+      "reason_code": "unsupported_geometry",
+      "reason": "桌面输入未支持，整段弃权",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "当前扩展缓存source=unknown_geometry；桌面输入原状态=unsupported；原因=固定帧及补看24/73帧显示桌角位置随镜头变化约10余像素，且近侧角轮流遮挡；不把不同机位角点拼成静态台面。"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：补齐移动镜头下有效桌面输入后再评估；不能承诺5次都恢复",
+      "images": {
+        "raw": "fn_visual/FN_067_v000094_f0087_原图.jpg",
+        "overlay": "fn_visual/FN_067_v000094_f0087_标记.jpg",
+        "scene": "fn_visual/FN_067_v000094_f0087_场景.jpg"
+      },
+      "detail": "fn/v000094_gt0087_line67.json"
+    },
+    {
+      "id": "FN_071_v000095_f0050",
+      "type": "漏报",
+      "video": "v000095",
+      "frame": 50,
+      "time": 2.0,
+      "xy": [
+        756.01,
+        636.45
+      ],
+      "line": 71,
+      "reason_code": "height_gate",
+      "reason": "预测高度硬门拒绝",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "候选49：|预测球底z|=6.863cm>5cm，带符号z=-6.863cm，预测XY门=也未通过，位置差12.80px"
+      ],
+      "visual_note": "未确认更深层画面原因。",
+      "action": "P1：诊断高度/几何估计及其不确定性；单独比较软门，不能直接去门宣称收益",
+      "images": {
+        "raw": "fn_visual/FN_071_v000095_f0050_原图.jpg",
+        "overlay": "fn_visual/FN_071_v000095_f0050_标记.jpg",
+        "scene": "fn_visual/FN_071_v000095_f0050_场景.jpg"
+      },
+      "detail": "fn/v000095_gt0050_line71.json"
+    },
+    {
+      "id": "FN_073_v000095_f0074",
+      "type": "漏报",
+      "video": "v000095",
+      "frame": 74,
+      "time": 2.96,
+      "xy": [
+        793.99,
+        673.43
+      ],
+      "line": 73,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心73：窗口状态inferred，观测帧[69, 70, 71, 72, 73, 74, 75, 76, 77]，中心谷底=False",
+        "可匹配中心74：窗口状态inferred，观测帧[70, 71, 72, 73, 74, 75, 76, 77, 78]，中心谷底=False"
+      ],
+      "visual_note": "局部有相邻回升，但第二后继高度低于中心；短窗口分支已恢复，仍是开发证据。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_073_v000095_f0074_原图.jpg",
+        "overlay": "fn_visual/FN_073_v000095_f0074_标记.jpg",
+        "scene": "fn_visual/FN_073_v000095_f0074_场景.jpg"
+      },
+      "detail": "fn/v000095_gt0074_line73.json"
+    },
+    {
+      "id": "FN_081_v000095_f0170",
+      "type": "漏报",
+      "video": "v000095",
+      "frame": 170,
+      "time": 6.8,
+      "xy": [
+        756.15,
+        642.2
+      ],
+      "line": 81,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心169：窗口状态inferred，观测帧[165, 166, 167, 168, 169, 170, 171, 172, 173]，中心谷底=False",
+        "可匹配中心170：窗口状态inferred，观测帧[166, 167, 168, 169, 170, 171, 172, 173, 174]，中心谷底=False"
+      ],
+      "visual_note": "相邻中心窗口对169/170帧的预测高度顺序不一致；未验证真实三维高度。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_081_v000095_f0170_原图.jpg",
+        "overlay": "fn_visual/FN_081_v000095_f0170_标记.jpg",
+        "scene": "fn_visual/FN_081_v000095_f0170_场景.jpg"
+      },
+      "detail": "fn/v000095_gt0170_line81.json"
+    },
+    {
+      "id": "FN_085_v000106_f0007",
+      "type": "漏报",
+      "video": "v000106",
+      "frame": 7,
+      "time": 0.28,
+      "xy": [
+        1139.24,
+        486.59
+      ],
+      "line": 85,
+      "reason_code": "source_window_support",
+      "reason": "原球前后观测不足",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心8：窗口状态unknown_observation_support，观测帧[8, 9, 10, 11]，中心谷底=None"
+      ],
+      "visual_note": "视频开头可用历史观测不足；边界信息缺失不应以插值视为真实观测。",
+      "action": "P2：补充可靠球观测或设计缺失/边界专用分支，不能凭空补真轨迹",
+      "images": {
+        "raw": "fn_visual/FN_085_v000106_f0007_原图.jpg",
+        "overlay": "fn_visual/FN_085_v000106_f0007_标记.jpg",
+        "scene": "fn_visual/FN_085_v000106_f0007_场景.jpg"
+      },
+      "detail": "fn/v000106_gt0007_line85.json"
+    },
+    {
+      "id": "FN_093_v000106_f0134",
+      "type": "漏报",
+      "video": "v000106",
+      "frame": 134,
+      "time": 5.36,
+      "xy": [
+        1159.75,
+        485.01
+      ],
+      "line": 93,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心134：窗口状态inferred，观测帧[130, 131, 132, 133, 134, 135, 136, 137]，中心谷底=False"
+      ],
+      "visual_note": "长窗口没有合格中心谷底；短窗口生成133帧，但原点超50px。独立前端端点分支将其救回，当前轨迹引导端点主分支仍未恢复。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_093_v000106_f0134_原图.jpg",
+        "overlay": "fn_visual/FN_093_v000106_f0134_标记.jpg",
+        "scene": "fn_visual/FN_093_v000106_f0134_场景.jpg"
+      },
+      "detail": "fn/v000106_gt0134_line93.json"
+    },
+    {
+      "id": "FN_095_v000106_f0158",
+      "type": "漏报",
+      "video": "v000106",
+      "frame": 158,
+      "time": 6.32,
+      "xy": [
+        1156.02,
+        450.65
+      ],
+      "line": 95,
+      "reason_code": "no_center_valley",
+      "reason": "已有窗口未产生合格中心谷底",
+      "certainty": "处理步骤已确认；图像/物理根因尚未确定",
+      "evidence": [
+        "可匹配中心159：窗口状态inferred，观测帧[155, 156, 157, 159, 161, 162, 163]，中心谷底=False"
+      ],
+      "visual_note": "可用窗口中心未通过谷底形状条件；具体画面根因未确认。",
+      "action": "P1：研究窗口一致性与转折候选，沿用现有误报回归约束",
+      "images": {
+        "raw": "fn_visual/FN_095_v000106_f0158_原图.jpg",
+        "overlay": "fn_visual/FN_095_v000106_f0158_标记.jpg",
+        "scene": "fn_visual/FN_095_v000106_f0158_场景.jpg"
+      },
+      "detail": "fn/v000106_gt0158_line95.json"
+    },
+    {
+      "id": "FP_011_v000038_f0053",
+      "type": "误报",
+      "video": "v000038",
+      "frame": 53,
+      "time": 2.12,
+      "xy": [
+        880.6723521391134,
+        545.5549490481712
+      ],
+      "line": 11,
+      "reason_code": "racket_neighborhood_as_bounce",
+      "reason": "球拍击球附近转折被当作触台（视觉推断）",
+      "certainty": "推断：球真实可见；击球邻域明确，精确触拍帧未标定",
+      "evidence": [
+        "缓存中53帧被估成z谷底且底部z约1.13厘米，通过高度与台内门限。随后59帧候选被10帧抑制拒绝；该59候选与GT60存在合格时空匹配。",
+        "最近时间标签：第60帧；帧差-7；跨时刻距离96.00像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "50–53帧检测点落在真实球上；53帧附近近端球员挥拍，54–56帧球快速向远端移动。图像支持击球附近的运动变化，不支持把这次转折直接等同触台。",
+      "action": "优先核查触拍邻域和事件选择/去重；早期假候选不应直接压掉后续真实反弹。",
+      "images": {
+        "raw": "fp/v000038_f0053/原图序列.jpg",
+        "overlay": "fp/v000038_f0053/模型点序列.jpg",
+        "scene": "fp/v000038_f0053/场景.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_024_v000057_f0076",
+      "type": "误报",
+      "video": "v000057",
+      "frame": 76,
+      "time": 3.04,
+      "xy": [
+        1128.6219996923162,
+        511.92951349017505
+      ],
+      "line": 24,
+      "reason_code": "background_ball_switch",
+      "reason": "球心瞬时跳到球网，形成假谷底",
+      "certainty": "确定（视觉）：76帧预测点与画面真实球分离",
+      "evidence": [
+        "一次检测跳点进入z窗口，被估成底部z约1.51厘米的谷底并放行。最近GT86已经由86帧正确预测匹配；不能因空间接近就把本例称为同一触台的重复。",
+        "最近时间标签：第86帧；帧差-10；跨时刻距离38.93像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "73、75及77–79帧红圈跟随球；76帧真实球在网的上方，预测点却落在网身，下一帧又回到真实球。",
+      "action": "优先检查多候选关联、短时跳点和背景一致性；不能仅依赖检测置信度或z谷底。",
+      "images": {
+        "raw": "fp/v000057_f0076/原图序列.jpg",
+        "overlay": "fp/v000057_f0076/模型点序列.jpg",
+        "scene": "fp/v000057_f0076/场景.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_031_v000066_f0077",
+      "type": "误报",
+      "video": "v000066",
+      "frame": 77,
+      "time": 3.08,
+      "xy": [
+        928.2361000899714,
+        596.6212891218688
+      ],
+      "line": 31,
+      "reason_code": "racket_neighborhood_as_bounce",
+      "reason": "反弹后的击球邻域被当作触台（视觉推断）",
+      "certainty": "推断：真实球与挥拍可见，精确触拍帧未知",
+      "evidence": [
+        "GT74对应候选本来存在，但估计底部z=5.288厘米，超过5厘米门限而被拒；77帧却以2.755厘米通过。证据指向高度判定与事件类型混淆，并非端点坐标造成。",
+        "最近时间标签：第74帧；帧差+3；跨时刻距离163.04像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "74帧是给定触台标签；75–77帧球向近端运动，77–79帧附近球员挥拍后球向远端返回。77帧检测点确实在球上，不是桌线。",
+      "action": "把真实触台与击球邻域成对复核，检查z高度不稳定与事件类型判断，勿直接把77移回74作为修复。",
+      "images": {
+        "raw": "fp/v000066_f0077/原图序列.jpg",
+        "overlay": "fp/v000066_f0077/模型点序列.jpg",
+        "scene": "fp/v000066_f0077/场景.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_032_v000066_f0089",
+      "type": "误报",
+      "video": "v000066",
+      "frame": 89,
+      "time": 3.56,
+      "xy": [
+        1122.337923102231,
+        499.58530790989295
+      ],
+      "line": 32,
+      "reason_code": "net_turn_unknown",
+      "reason": "网附近回转，疑似碰网被当作触台",
+      "certainty": "推断；触网/触台瞬间无法由当前帧率完全分开",
+      "evidence": [
+        "z模型给89帧底部高度约0.86厘米并形成谷底；单一谷底规则无法区分网区运动变化和合法触台。最近GT83相差6帧，不是合法时间匹配。",
+        "最近时间标签：第83帧；帧差+6；跨时刻距离58.29像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "81–96连续帧显示球在远端击球后接近网，89帧位于网顶附近，随后90–92帧朝远端回移。点跟着真实球。行为符合碰网回弹，但不据此硬判接触对象。",
+      "action": "补事件类别和网区证据；不可按网区一刀切删除，以免删掉真实近网触台。",
+      "images": {
+        "raw": "fp/v000066_f0089/原图序列.jpg",
+        "overlay": "fp/v000066_f0089/模型点序列.jpg",
+        "scene": "fp/v000066_f0089/场景.jpg",
+        "extended": "fp/v000066_f0089/更长原图序列.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_037_v000085_f0027",
+      "type": "误报",
+      "video": "v000085",
+      "frame": 27,
+      "time": 1.08,
+      "xy": [
+        1252.5716313282169,
+        461.77901804855406
+      ],
+      "line": 37,
+      "reason_code": "real_ball_z_valley_unconfirmed",
+      "reason": "跟到了真实球，但z谷底缺少触台证据",
+      "certainty": "未知物理原因；确定存在真实球与模型谷底",
+      "evidence": [
+        "缓存把27帧估为底部z约2.01厘米的谷底并放行，公开标签±1帧内没有有效事件。无法从这些证据进一步区分z重建错误、事件定义或标注问题。",
+        "最近时间标签：第16帧；帧差+11；跨时刻距离247.38像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "20–35连续帧中球由近端打向远端并继续升向球员上方；27帧检测点在真实拖影上，无明显换成背景。当前图像不足以确认27帧发生触台，不能只凭图像y单调就否定实际触台。",
+      "action": "本例优先人工复核触台及标签；未核实前不据此设计删除规则。",
+      "images": {
+        "raw": "fp/v000085_f0027/原图序列.jpg",
+        "overlay": "fp/v000085_f0027/模型点序列.jpg",
+        "scene": "fp/v000085_f0027/场景.jpg",
+        "extended": "fp/v000085_f0027/更长原图序列.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_038_v000085_f0170",
+      "type": "误报",
+      "video": "v000085",
+      "frame": 170,
+      "time": 6.8,
+      "xy": [
+        875.6346091407961,
+        578.5742066691362
+      ],
+      "line": 38,
+      "reason_code": "stationary_table_artifact",
+      "reason": "桌沿/球网背景被当成球，形成重复假事件",
+      "certainty": "确定（视觉）：预测点是静止桌沿亮线",
+      "evidence": [
+        "背景伪轨迹进入z模型，仍得到底部z约-0.72厘米的谷底并通过绝对高度≤5厘米检查。",
+        "最近时间标签：第128帧；帧差+42；跨时刻距离77.67像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "167–173帧原图裁剪中没有球经过该点；模型点在网边、台内和近端桌沿之间跳转，170帧落在桌沿固定白线处。场景里球员视线朝画面上方。",
+      "action": "优先过滤背景伪轨迹并识别无球/未知状态；不能靠加大事件合并窗口治本。",
+      "images": {
+        "raw": "fp/v000085_f0170/原图序列.jpg",
+        "overlay": "fp/v000085_f0170/模型点序列.jpg",
+        "scene": "fp/v000085_f0170/场景.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    },
+    {
+      "id": "FP_039_v000085_f0185",
+      "type": "误报",
+      "video": "v000085",
+      "frame": 185,
+      "time": 7.4,
+      "xy": [
+        874.8094109335456,
+        578.1570249252431
+      ],
+      "line": 39,
+      "reason_code": "stationary_table_artifact",
+      "reason": "同一桌沿背景再次触发假事件",
+      "certainty": "确定（视觉）：预测点是静止桌沿亮线",
+      "evidence": [
+        "同类背景跳点又被估成底部z约0.36厘米的谷底；相隔15帧，现有10帧抑制无法阻止。",
+        "最近时间标签：第128帧；帧差+57；跨时刻距离77.18像素。这不证明同一事件，也不是球心定位误差。"
+      ],
+      "visual_note": "182–188帧模型重复网边→桌面→桌沿跳点，185帧预测处仍无球。与170帧预测坐标仅相距约0.92像素，但相隔15帧。",
+      "action": "与170帧归为同一背景失效模式，保持两条独立FP计数；修检测/关联或无球判别。",
+      "images": {
+        "raw": "fp/v000085_f0185/原图序列.jpg",
+        "overlay": "fp/v000085_f0185/模型点序列.jpg",
+        "scene": "fp/v000085_f0185/场景.jpg"
+      },
+      "detail": "fp/全部7次误报.json"
+    }
+  ],
+  "ignored": [
+    {
+      "video_id": "v000117",
+      "frame_id": 142,
+      "x": 902.8772566974025,
+      "y": 589.9059572796046,
+      "prediction_file_line": 67,
+      "prediction_file": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_endpoint_20261014/runs/predictions/baseline_join_guided_endpoint.jsonl",
+      "angle": "90度",
+      "near_invalid_gt": [
+        {
+          "gt_file_line": 103,
+          "gt_frame": 142,
+          "position_error_px": 8.524382858393707,
+          "frame_error": 0
+        }
+      ]
+    },
+    {
+      "video_id": "v000117",
+      "frame_id": 154,
+      "x": 1066.8561118996524,
+      "y": 607.4763541754332,
+      "prediction_file_line": 68,
+      "prediction_file": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_endpoint_20261014/runs/predictions/baseline_join_guided_endpoint.jsonl",
+      "angle": "90度",
+      "near_invalid_gt": [
+        {
+          "gt_file_line": 104,
+          "gt_frame": 154,
+          "position_error_px": 7.004464668677287,
+          "frame_error": 0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Saved z is model output, not measured physical height.",
+    "Visual review is AI interpretation, not new human ground truth.",
+    "Public data has been used for development.",
+    "No prediction, label, model, original cache or server entry changed."
+  ]
+}

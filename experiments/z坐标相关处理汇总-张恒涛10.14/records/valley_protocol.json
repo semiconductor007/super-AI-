@@ -1,0 +1,142 @@
+{
+  "version": "z-miss-factorial-v1",
+  "created_at": "2026-10-14T12:52:39.917002+08:00",
+  "purpose": "diagnose54 baseline FN and run two independent factors without tuning on resulting scores",
+  "known_development_data": true,
+  "no_claim_of_heldout_generalization": true,
+  "factors": {
+    "height": [
+      "previous abs(zbottom)<=.05m",
+      "remove ONLY absolute-height gate; unchanged valley and predicted in-table XY"
+    ],
+    "camera": [
+      "previous supported10 only",
+      "previous10 unchanged plus image-motion-stabilized previously unsupported5"
+    ]
+  },
+  "arms": [
+    "old_abs_gate",
+    "old_relative",
+    "motion_abs_gate",
+    "motion_relative"
+  ],
+  "primary_factor_comparison": "old_relative vs old_abs_gate diagnoses absolute-height rejection on identical cached predictions",
+  "secondary_coverage_comparison": "motion_abs_gate vs old_abs_gate extends camera coverage with identical event gates",
+  "combined": "motion_relative vs motion_abs_gate measures removing height at same expanded camera coverage",
+  "no_other_rule_change": {
+    "window_radius_s": 0.16,
+    "confidence": 0.75,
+    "min_observations": 5,
+    "min_each_side": 2,
+    "nms_min_frames": 10,
+    "valley": "center-only local min, negative 2-observation before change and positive 2-observation after change",
+    "coordinates": "unmodified official xy at the selected physical frame",
+    "table_xy_bounds_old_world": [
+      0,
+      1.525,
+      0,
+      2.74
+    ]
+  },
+  "camera_note": "SIFT similarity registration removes estimated global pan/zoom/rotation, not physical perspective-to-z ambiguity; training/input limitations remain",
+  "unsupported_or_registration_failed": "unknown and no new predictions, full15 denominator retained; no baseline fallback in these z-only arms",
+  "frozen_motion_protocol": {
+    "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/protocols/motion_protocol_v2.json",
+    "sha256": "6cb684d9eb2eeaf607d7b9ff955486e716aa965bd3ad462b5829d937d5ccdc00"
+  },
+  "manual_inputs_note": "reference table points remain AI visual assistance; fixed reference fallback due occlusion before any new inference/score",
+  "old_protocol": {
+    "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/protocols/public_pilot.json",
+    "sha256": "9c95190371f108bf9be3975d8bc24c5f4d6c53ef1736c3863b3fefaeee5254e8"
+  },
+  "old_receipt": {
+    "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public_receipt.json",
+    "sha256": "8e966f76daddcd81b0fd84b27bf48b63eeaf611bac3097d0a2776b2465fdd7ec"
+  },
+  "old_result_hashes": {
+    "v000001": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000001.json",
+      "sha256": "50c64cc36e63958269ae2f276a5168f483d948fa2687872800db9837b0f45642"
+    },
+    "v000010": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000010.json",
+      "sha256": "39776caf52f858f90b3dd13098f7847b25aa16044432e60c72a19aa1e712f6ca"
+    },
+    "v000019": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000019.json",
+      "sha256": "649c9f0634dbe8a9eb3525d7b48446ce9fbebe0bd342585576e57504e598b1ec"
+    },
+    "v000028": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000028.json",
+      "sha256": "118c648d6ddad377aeea7756f1a85c3a572764dd78509d73bc1954c4de463511"
+    },
+    "v000037": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000037.json",
+      "sha256": "5dfb7d31551c886644c3464a8049981fcc371b416a0907fa4037892494611b58"
+    },
+    "v000038": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000038.json",
+      "sha256": "210da5bd371ab3ded325e6dbee09484e46576f3cd24254c64dd2396180484390"
+    },
+    "v000047": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000047.json",
+      "sha256": "14c268d7903ca529e6ab2d6fca302d141fa8e0a8b4c6ada1eb73f362dfcc9b01"
+    },
+    "v000057": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000057.json",
+      "sha256": "0ab0eb660f31191c144a5794aebbebd2e123c1340dadd752c626ebf021819bfe"
+    },
+    "v000066": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000066.json",
+      "sha256": "34a1a9dea1bc9da0ad4437a9fd476b319257f785fa88e04f229dcb86ad024e13"
+    },
+    "v000075": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000075.json",
+      "sha256": "9d513ab1f9bb56cf1b9ed8caa39a9cf21a730b1363d542e4562edca6811c4e0e"
+    },
+    "v000085": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000085.json",
+      "sha256": "29e3fa82d539fee9a721d56538e77b65e530fbc99d38c9868f7ab4489e230ce3"
+    },
+    "v000094": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000094.json",
+      "sha256": "12af7bf899c59ab8e25a749b9ae979c6b5b71864c331519b74d238dba9b52bda"
+    },
+    "v000095": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000095.json",
+      "sha256": "6034055cca2fcc6f1a99e28c7710aab776e864ff9b890fff6e48fad83a5222ac"
+    },
+    "v000106": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000106.json",
+      "sha256": "c16d06db62ae88dba3721cc28f5d3858e3822cb3081ba006f83a233a3ca37bf7"
+    },
+    "v000117": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_score_20261014/runs/public/v000117.json",
+      "sha256": "a13763067716175d2dee9037d78c69846d6c1c17aa4f6bcc1f0c6fb9f838bfd0"
+    }
+  },
+  "evaluation_files": {
+    "manifest": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/inputs/manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    "gt": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/inputs/gt_public.jsonl",
+      "sha256": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98"
+    },
+    "scorer": {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/local_improvement_20261013/code/frozen_scorer.py",
+      "sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+    }
+  },
+  "hashes": {
+    "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_miss_20261014/code/experiment.py": "b4169271bccbd152e03614e53ed3ad62dc5d549bb019e8ec3451d9e78760aaf7",
+    "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_uplifting_20261014/code/backend.py": "0f942729fdc44e7824e792bf77b5d0db135c4366f91106991b6d834e7e805161",
+    "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_uplifting_20261014/upstream/uplifting/model.py": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+    "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/z_uplifting_20261014/weights/official_uplifting_ours.pt": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77"
+  },
+  "no_parameter_sweep": true,
+  "no_GT_parsed_by_generator": true,
+  "torch_threads": 4,
+  "seed": 20261014
+}
