@@ -1,0 +1,41 @@
+{
+  "status": "ok",
+  "checks": [
+    {
+      "case": "v2_unlimited_visible_root",
+      "finish_workers": 16,
+      "quota_verified": true,
+      "budget": 32
+    },
+    {
+      "case": "v2_restrictive_parent",
+      "finish_workers": 8,
+      "quota_verified": true,
+      "budget": 8
+    },
+    {
+      "case": "missing_nested_quota",
+      "finish_workers": 8,
+      "quota_verified": false,
+      "budget": null
+    },
+    {
+      "case": "namespace_unresolved_parent",
+      "finish_workers": 8,
+      "quota_verified": false,
+      "budget": null
+    },
+    {
+      "case": "v1_verified_16",
+      "finish_workers": 16,
+      "quota_verified": true,
+      "budget": 16
+    },
+    {
+      "case": "missing_controller",
+      "finish_workers": 8,
+      "quota_verified": false,
+      "budget": null
+    }
+  ]
+}

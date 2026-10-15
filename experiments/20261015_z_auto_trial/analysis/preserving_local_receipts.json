@@ -1,0 +1,48 @@
+{
+  "status": "local_acceptance_complete_server_pending",
+  "server_connections": 0,
+  "training_runs": 0,
+  "real_CPU_z_batch_forwards": 136,
+  "real_table_forwards": 0,
+  "protected_154_read": false,
+  "runs": {
+    "preserving_decode_v001": {
+      "status": "ok",
+      "status_sha256": "a8aa794b4061b34e55120b58ce22c39d113f15011a1570f801a3081e882b0415",
+      "result_sha256": "8a41c03738f388b99aeb38919582dcb743f01ae406f94d271d910b4fdd369f14",
+      "exit_code": "0"
+    },
+    "preserving_motion_v001": {
+      "status": "ok",
+      "status_sha256": "a267da1b9826a455b76e72adc6355d7f2c0ba926be7cb7f309d021ee17e5a28a",
+      "result_sha256": "37b8c9c9bce42c552e92273aa5a4602a4436c055314f295a3f7f77f373fa41b8",
+      "exit_code": "0"
+    },
+    "preserving_interruptions_v001": {
+      "status": "ok",
+      "status_sha256": "82b269208d31e999f1ab60624c52dc4e104ceef9d252912822e4b01c28b316c5",
+      "result_sha256": "5fa1df3520b7336d9552d552739c8e73d11f30b250fe8fa6bd00a240f9d821cf",
+      "exit_code": "0"
+    },
+    "preserving_lifecycle_v001": {
+      "status": "ok",
+      "status_sha256": "928f38b72d1a71bbdbf5218b7fd07d6c7035ab5be7fa389deb950a063b7a0c76",
+      "result_sha256": "1deed073d852b6a6b1207fd76744fc3705a0cc4800dd461934fc9466d031572d",
+      "exit_code": "0"
+    }
+  },
+  "build_attempts": [
+    {
+      "attempt": "freeze_v001",
+      "status": "failed_before_manifest",
+      "error": "FileNotFoundError: Windows backslash relative path was incorrectly treated as a basename",
+      "evidence": "Original tool console output; no runtime/source changes, no manifest or package written"
+    },
+    {
+      "attempt": "freeze_v002",
+      "status": "ok",
+      "log_sha256": "0f2052d9b5184c1fe60d8f992c7b785aa4a573cbc99fa25fc67ab298d3a51fb2"
+    }
+  ],
+  "receipt_sha256": "260d274aa0a043c56bb06c2d3bb02e92193359ffa45e89cc01e79bc23469a2e4"
+}
