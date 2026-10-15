@@ -1,0 +1,59 @@
+{
+  "method": "For each C1 FN with eligible cached detections, describe the highest-IoU eligible candidate. This is observational; candidates can compete for multiple GT objects.",
+  "subsets": {
+    "all_C1_FN": {
+      "total_events": 17832,
+      "eligible_cached_not_emitted": 4876,
+      "best_candidate_status": {
+        "below_birth_threshold": 770,
+        "unmatched": 3654,
+        "new_unconfirmed": 451,
+        "low_match": 1
+      },
+      "best_candidate_score_bands": {
+        "score_0.6_to_lt_0.7": 770,
+        "score_lt_0.6": 3655,
+        "score_ge_0.7": 451
+      },
+      "best_candidate_status_and_score": {
+        "below_birth_threshold / score_0.6_to_lt_0.7": 770,
+        "unmatched / score_lt_0.6": 3654,
+        "new_unconfirmed / score_ge_0.7": 451,
+        "low_match / score_lt_0.6": 1
+      },
+      "observed_subcategories_not_causal": {
+        "best_eligible_candidate_below_birth_threshold": 770,
+        "best_eligible_low_score_candidate_not_associated": 3654,
+        "best_eligible_candidate_waiting_confirmation_or_removed": 451,
+        "best_eligible_candidate_association_or_duplicate_removal": 1
+      }
+    },
+    "newly_missed": {
+      "total_events": 3234,
+      "eligible_cached_not_emitted": 2786,
+      "best_candidate_status": {
+        "below_birth_threshold": 473,
+        "new_unconfirmed": 323,
+        "unmatched": 1989,
+        "low_match": 1
+      },
+      "best_candidate_score_bands": {
+        "score_0.6_to_lt_0.7": 473,
+        "score_ge_0.7": 323,
+        "score_lt_0.6": 1990
+      },
+      "best_candidate_status_and_score": {
+        "below_birth_threshold / score_0.6_to_lt_0.7": 473,
+        "new_unconfirmed / score_ge_0.7": 323,
+        "unmatched / score_lt_0.6": 1989,
+        "low_match / score_lt_0.6": 1
+      },
+      "observed_subcategories_not_causal": {
+        "best_eligible_candidate_below_birth_threshold": 473,
+        "best_eligible_candidate_waiting_confirmation_or_removed": 323,
+        "best_eligible_low_score_candidate_not_associated": 1989,
+        "best_eligible_candidate_association_or_duplicate_removal": 1
+      }
+    }
+  }
+}

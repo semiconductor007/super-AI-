@@ -1,0 +1,53 @@
+{
+  "frozen_at": "2026-10-15T21:09:46.093119+08:00",
+  "base_commit": "efe45001620dc211d49d5c8c612649df0d21f7ba",
+  "scope": "User steps 1/2 only; 9 dev videos; no training/holdout/inference/scene gate/combined variant",
+  "config": {
+    "track_thresh": 0.6,
+    "match_thresh": 0.8,
+    "lost_buffer_frames": 30,
+    "mot20": false,
+    "variants": {
+      "reference": {
+        "new_track_thresh": 0.7,
+        "output_box": "kalman"
+      },
+      "raw_box": {
+        "new_track_thresh": 0.7,
+        "output_box": "raw_detection"
+      },
+      "lower_birth": {
+        "new_track_thresh": 0.6,
+        "output_box": "kalman"
+      }
+    },
+    "protocol": "Frozen before evaluation; only two single-factor variants, no combination or parameter search; detector .35/NMS .5/top12 unchanged; confirmation unchanged"
+  },
+  "hashes": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\check_runtime.py": "c90e1f726915cbaf4eee0f700b630930fc4ecf72bfc9195ce6e28cf3c74aad49",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\evaluate.py": "649cdec0b8446550ffbd6e154976ccd627f014ecbecfd740497c9a1e41f8a5b4",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\render_review.py": "f0c56fae2be508e85cf6d4f6cd868d3c7652eaa7c9708729df576e0819ae5a42",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\run_ablation.py": "cda3ee4db67e9dbd7a02b750dbbf29319523ad41513db9760404e9c05cb764f2",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\standard_metrics.py": "142bb8bbb0d11f58fed8dd1ac39beac398301cc16e338d9bf1f1f996e24b129c",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracker_ablation_v1\\byte_tracker.py": "320985078de0d30ecb322bb2647de52fc1d8fb12ea828dcbb09a9d6c74e67c23",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracker_ablation_v1\\PROVENANCE.md": "5c2fb3932236e1ba9f8deda96a049509c2732f4974a60b1cc6c89ec32cbdde76",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracker_ablation_v1\\solution.py": "28449fb939ace625ccaa2b32307437731295d869ef45089f6591163998bdf626",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracker_ablation_v1\\__init__.py": "638c12a2da23fbd620b3add266a4dffa5c42b57df8e73eb3c72768f51e52659a",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_tracker_ablation_v1.json": "5dc8d8382c2e6ffbfffb21e77db6198a5dc3c6517717684b8a71289fd3e73c35",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\detections.jsonl": "5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\analysis\\B0_replay_predictions.jsonl": "70ed8d2bf682fe4440afca7ea40f5585972f798ea22d3510d7b747772e69197e",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\output\\predictions.jsonl": "09b5e81c83072bfb845dbb5032b24bc7a356778ba95d4ae03a3ec4b204ed4959"
+  },
+  "reuse_protocol": "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\protocol.json",
+  "variant_names": {
+    "C1": "reference",
+    "R1_raw": "raw_box",
+    "T1_birth06": "lower_birth"
+  },
+  "metric": "Pinned TrackEval standard CLEAR/Identity IoU .5; NOT official score",
+  "FN_note": "2099 is net: newly missed minus recovered; compare exact GT matching masks",
+  "cache_note": "Cache is AFTER .35 threshold/NMS/top12; cannot distinguish raw model miss from filtering",
+  "timing": "Cache-only tracking and diagnostics, not full inference FPS"
+}

@@ -1,0 +1,237 @@
+Known answers passed: exact raw lineage, occlusion ID, birth .65, unchanged delayed confirmation.
+C1 750 frames
+C1 1500 frames
+C1 2250 frames
+C1 3000 frames
+C1 3750 frames
+C1 4500 frames
+C1 5250 frames
+C1 6000 frames
+C1 6750 frames
+R1_raw 750 frames
+R1_raw 1500 frames
+R1_raw 2250 frames
+R1_raw 3000 frames
+R1_raw 3750 frames
+R1_raw 4500 frames
+R1_raw 5250 frames
+R1_raw 6000 frames
+R1_raw 6750 frames
+T1_birth06 750 frames
+T1_birth06 1500 frames
+T1_birth06 2250 frames
+T1_birth06 3000 frames
+T1_birth06 3750 frames
+T1_birth06 4500 frames
+T1_birth06 5250 frames
+T1_birth06 6000 frames
+T1_birth06 6750 frames
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+{
+  "B0": {
+    "IDF1": 0.2285855213902566,
+    "MOTA": 0.3241211544792772,
+    "FN": 15733,
+    "FP": 19918,
+    "IDSW": 1302
+  },
+  "C1": {
+    "IDF1": 0.32876921753919947,
+    "MOTA": 0.4240955481581739,
+    "FN": 17832,
+    "FP": 13141,
+    "IDSW": 514
+  },
+  "R1_raw": {
+    "IDF1": 0.32863544722283267,
+    "MOTA": 0.42468083549767716,
+    "FN": 17801,
+    "FP": 13110,
+    "IDSW": 544
+  },
+  "T1_birth06": {
+    "IDF1": 0.31173547929168627,
+    "MOTA": 0.3851007791637707,
+    "FN": 16967,
+    "FP": 16102,
+    "IDSW": 550
+  }
+}
+{
+  "labels_are_observational_not_causal_oracle": true,
+  "filtered_cache_only_cannot_distinguish_raw_model_vs_filtering": true,
+  "exact_CLEAR_match_counts_verified_for_all_36_sequences": true,
+  "B0_to_C1": {
+    "newly_missed": 3234,
+    "recovered": 1135,
+    "net_FN_increase": 2099,
+    "per_video": {
+      "火箭vs尼克斯_seg2_main": {
+        "GT": 6916,
+        "recovered": 143,
+        "both_missed": 1885,
+        "both_matched": 4390,
+        "newly_missed": 498
+      },
+      "火箭vs尼克斯_seg3_switch": {
+        "GT": 3707,
+        "recovered": 96,
+        "both_missed": 1195,
+        "both_matched": 2195,
+        "newly_missed": 221
+      },
+      "篮网vs国王_seg2_main": {
+        "GT": 6869,
+        "recovered": 157,
+        "both_missed": 1849,
+        "both_matched": 4475,
+        "newly_missed": 388
+      },
+      "篮网vs国王_seg3_switch": {
+        "GT": 3753,
+        "recovered": 73,
+        "both_missed": 979,
+        "both_matched": 2529,
+        "newly_missed": 172
+      },
+      "篮网vs猛龙_seg2_main": {
+        "GT": 7210,
+        "both_missed": 2018,
+        "recovered": 131,
+        "both_matched": 4613,
+        "newly_missed": 448
+      },
+      "马刺vs勇士_seg2_switch": {
+        "GT": 5822,
+        "recovered": 112,
+        "both_missed": 1261,
+        "both_matched": 4127,
+        "newly_missed": 322
+      },
+      "马刺vs勇士_seg3_main": {
+        "GT": 6899,
+        "recovered": 152,
+        "both_missed": 1835,
+        "both_matched": 4512,
+        "newly_missed": 400
+      },
+      "鹈鹕vs公牛_seg1_main": {
+        "GT": 7180,
+        "recovered": 131,
+        "both_missed": 2295,
+        "both_matched": 4289,
+        "newly_missed": 465
+      },
+      "鹈鹕vs公牛_seg3_switch": {
+        "GT": 6318,
+        "recovered": 140,
+        "both_missed": 1281,
+        "both_matched": 4577,
+        "newly_missed": 320
+      }
+    }
+  },
+  "all_C1_FN_categories": {
+    "eligible_cached_box_not_emitted_as_eligible_raw_box": 4876,
+    "no_eligible_box_in_filtered_cache": 11206,
+    "emitted_raw_box_eligible_but_smoothed_output_ineligible": 515,
+    "eligible_output_exists_but_one_to_one_CLEAR_unmatched": 1235
+  },
+  "newly_missed_categories": {
+    "eligible_cached_box_not_emitted_as_eligible_raw_box": 2786,
+    "emitted_raw_box_eligible_but_smoothed_output_ineligible": 266,
+    "eligible_output_exists_but_one_to_one_CLEAR_unmatched": 182
+  },
+  "eligible_candidate_statuses_on_C1_FN_nonexclusive": {
+    "below_birth_threshold": 771,
+    "unmatched": 3673,
+    "new_unconfirmed": 451,
+    "low_match": 367,
+    "unconfirmed_matched": 20,
+    "high_match_or_reactivate": 1360
+  },
+  "detector_coverage_per_video": {
+    "火箭vs尼克斯_seg2_main": {
+      "GT": 6916,
+      "GT_with_any_cached_IoU_ge05": 5467,
+      "max_one_to_one_cached_matches_IoU_ge05": 5216,
+      "not_individually_covered": 1449,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1700
+    },
+    "火箭vs尼克斯_seg3_switch": {
+      "GT": 3707,
+      "GT_with_any_cached_IoU_ge05": 2818,
+      "max_one_to_one_cached_matches_IoU_ge05": 2669,
+      "not_individually_covered": 889,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1038
+    },
+    "篮网vs国王_seg2_main": {
+      "GT": 6869,
+      "GT_with_any_cached_IoU_ge05": 5329,
+      "max_one_to_one_cached_matches_IoU_ge05": 5197,
+      "not_individually_covered": 1540,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1672
+    },
+    "篮网vs国王_seg3_switch": {
+      "GT": 3753,
+      "GT_with_any_cached_IoU_ge05": 2888,
+      "max_one_to_one_cached_matches_IoU_ge05": 2828,
+      "not_individually_covered": 865,
+      "unavoidable_detection_FN_with_this_filtered_cache": 925
+    },
+    "篮网vs猛龙_seg2_main": {
+      "GT": 7210,
+      "GT_with_any_cached_IoU_ge05": 5637,
+      "max_one_to_one_cached_matches_IoU_ge05": 5377,
+      "not_individually_covered": 1573,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1833
+    },
+    "马刺vs勇士_seg2_switch": {
+      "GT": 5822,
+      "GT_with_any_cached_IoU_ge05": 4820,
+      "max_one_to_one_cached_matches_IoU_ge05": 4718,
+      "not_individually_covered": 1002,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1104
+    },
+    "马刺vs勇士_seg3_main": {
+      "GT": 6899,
+      "GT_with_any_cached_IoU_ge05": 5616,
+      "max_one_to_one_cached_matches_IoU_ge05": 5266,
+      "not_individually_covered": 1283,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1633
+    },
+    "鹈鹕vs公牛_seg1_main": {
+      "GT": 7180,
+      "GT_with_any_cached_IoU_ge05": 5335,
+      "max_one_to_one_cached_matches_IoU_ge05": 5080,
+      "not_individually_covered": 1845,
+      "unavoidable_detection_FN_with_this_filtered_cache": 2100
+    },
+    "鹈鹕vs公牛_seg3_switch": {
+      "GT": 6318,
+      "GT_with_any_cached_IoU_ge05": 5294,
+      "max_one_to_one_cached_matches_IoU_ge05": 5171,
+      "not_individually_covered": 1024,
+      "unavoidable_detection_FN_with_this_filtered_cache": 1147
+    }
+  },
+  "variant_transitions_vs_C1": {
+    "R1_raw": {
+      "C1_matched_variant_missed": 420,
+      "C1_missed_variant_matched": 451,
+      "net_FN_reduction": 31
+    },
+    "T1_birth06": {
+      "C1_matched_variant_missed": 77,
+      "C1_missed_variant_matched": 942,
+      "net_FN_reduction": 865
+    }
+  },
+  "all_C1_FN_counterfactual_raw_variant": {
+    "recovered_by_raw_variant": 451,
+    "categories_recovered": {
+      "emitted_raw_box_eligible_but_smoothed_output_ineligible": 278,
+      "eligible_output_exists_but_one_to_one_CLEAR_unmatched": 173
+    }
+  }
+}

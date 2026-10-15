@@ -1,0 +1,51 @@
+Known answers passed: exact raw lineage, occlusion ID, birth .65, unchanged delayed confirmation.
+C1 750 frames
+C1 1500 frames
+C1 2250 frames
+C1 3000 frames
+C1 3750 frames
+C1 4500 frames
+C1 5250 frames
+C1 6000 frames
+C1 6750 frames
+R1_raw 750 frames
+R1_raw 1500 frames
+R1_raw 2250 frames
+R1_raw 3000 frames
+R1_raw 3750 frames
+R1_raw 4500 frames
+R1_raw 5250 frames
+R1_raw 6000 frames
+R1_raw 6750 frames
+T1_birth06 750 frames
+T1_birth06 1500 frames
+T1_birth06 2250 frames
+T1_birth06 3000 frames
+T1_birth06 3750 frames
+T1_birth06 4500 frames
+T1_birth06 5250 frames
+T1_birth06 6000 frames
+T1_birth06 6750 frames
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+Traceback (most recent call last):
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261015_basketball_fn_ablation\code\run_ablation.py", line 111, in <module>
+    main(ap.parse_args())
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261015_basketball_fn_ablation\code\run_ablation.py", line 93, in main
+    evaluate(a,paths,manifest)
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261015_basketball_fn_ablation\code\evaluate.py", line 194, in evaluate
+    print(json.dumps({n:{'IDF1':e['combined']['Identity']['IDF1'],'MOTA':e['combined']['CLEAR']['MOTA'],
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\json\encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int32 is not JSON serializable

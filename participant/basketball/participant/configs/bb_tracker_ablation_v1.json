@@ -1,0 +1,12 @@
+{
+  "track_thresh": 0.6,
+  "match_thresh": 0.8,
+  "lost_buffer_frames": 30,
+  "mot20": false,
+  "variants": {
+    "reference": {"new_track_thresh": 0.7, "output_box": "kalman"},
+    "raw_box": {"new_track_thresh": 0.7, "output_box": "raw_detection"},
+    "lower_birth": {"new_track_thresh": 0.6, "output_box": "kalman"}
+  },
+  "protocol": "Frozen before evaluation; only two single-factor variants, no combination or parameter search; detector .35/NMS .5/top12 unchanged; confirmation unchanged"
+}
