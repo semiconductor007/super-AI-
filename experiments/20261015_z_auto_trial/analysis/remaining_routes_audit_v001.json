@@ -1,0 +1,714 @@
+{
+  "scope": "Audit proof only, not a candidate implementation or speed acceptance",
+  "event_GT_read": false,
+  "model_forwards": 0,
+  "decoder_sha256": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+  "samples": [
+    {
+      "video_id": "v000001",
+      "split_4_plus_9_exact": true,
+      "heat_sha256": "a96e3ed706ff106bb5083eb165eb958cb38e5d407db74d60789d3eddc252fe50"
+    },
+    {
+      "video_id": "v000019",
+      "split_4_plus_9_exact": true,
+      "heat_sha256": "042c3e7046c3ec0a412fda051c7e342520300d77f190321b90880911d7728e44"
+    },
+    {
+      "video_id": "v000028",
+      "split_4_plus_9_exact": true,
+      "heat_sha256": "765456f480bd5dcaa7cf9085cc7d25bc7963e6c597739a20b9808a724af31410"
+    }
+  ],
+  "arms": {
+    "New_A": {
+      "reference_attempts": 47,
+      "corner_gate_rejects": 20,
+      "fits_before": 611,
+      "fits_after": 431,
+      "last_frame_reference_videos": [
+        "v000001",
+        "v000010"
+      ],
+      "last_frame_reference_finish_wait_sec": 2.356867240741849,
+      "all_finish_wait_sec": 7.229444386437535,
+      "after_last_worker_to_metrics_sec": 0.5020445846021175,
+      "references": [
+        {
+          "video_id": "v000001",
+          "frame_id": 62,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 31,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 93,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 124,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 58,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 29,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 87,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 115,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000019",
+          "frame_id": 89,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 50,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 25,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 75,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 47,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 23,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 71,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000038",
+          "frame_id": 98,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 44,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 22,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 66,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 88,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 65,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 32,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 98,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 130,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 56,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 28,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 84,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 112,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 34,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 17,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 51,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 67,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000085",
+          "frame_id": 104,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 49,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 24,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 73,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 97,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000095",
+          "frame_id": 110,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000106",
+          "frame_id": 95,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000117",
+          "frame_id": 89,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        }
+      ]
+    },
+    "New_B": {
+      "reference_attempts": 47,
+      "corner_gate_rejects": 20,
+      "fits_before": 611,
+      "fits_after": 431,
+      "last_frame_reference_videos": [
+        "v000001",
+        "v000010"
+      ],
+      "last_frame_reference_finish_wait_sec": 2.6294867154210806,
+      "all_finish_wait_sec": 7.2389674335718155,
+      "after_last_worker_to_metrics_sec": 0.5022108536213636,
+      "references": [
+        {
+          "video_id": "v000001",
+          "frame_id": 62,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 31,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 93,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000001",
+          "frame_id": 124,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 58,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 29,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 87,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000010",
+          "frame_id": 115,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000019",
+          "frame_id": 89,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 50,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 25,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000028",
+          "frame_id": 75,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 47,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 23,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000037",
+          "frame_id": 71,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000038",
+          "frame_id": 98,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 44,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 22,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 66,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000047",
+          "frame_id": 88,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 65,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 32,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 98,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000057",
+          "frame_id": 130,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 56,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 28,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 84,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000066",
+          "frame_id": 112,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 34,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 17,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 51,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 0,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000075",
+          "frame_id": 67,
+          "corner_gate_rejects": true,
+          "original_reason": "degenerate_or_crossed_corners",
+          "optimizer_calls_avoidable": 9
+        },
+        {
+          "video_id": "v000085",
+          "frame_id": 104,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 49,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 24,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 73,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 0,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000094",
+          "frame_id": 97,
+          "corner_gate_rejects": false,
+          "original_reason": "extra_planar_disagreement",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000095",
+          "frame_id": 110,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000106",
+          "frame_id": 95,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        },
+        {
+          "video_id": "v000117",
+          "frame_id": 89,
+          "corner_gate_rejects": false,
+          "original_reason": "geometry_supported_not_calibrated",
+          "optimizer_calls_avoidable": 0
+        }
+      ]
+    }
+  },
+  "status": "ok"
+}
