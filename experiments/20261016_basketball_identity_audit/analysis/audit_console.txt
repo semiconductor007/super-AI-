@@ -1,0 +1,95 @@
+Error importing BURST due to missing underlying dependency: No module named 'pycocotools'
+audit 火箭vs尼克斯_seg2_main IDF1 0.446161197833705 det recall 0.7541931752458069 track ids 46
+audit 火箭vs尼克斯_seg3_switch IDF1 0.2897016361886429 det recall 0.7199892096034529 track ids 71
+audit 篮网vs国王_seg2_main IDF1 0.3356436414609454 det recall 0.7565875673314894 track ids 60
+audit 篮网vs国王_seg3_switch IDF1 0.28268705625341345 det recall 0.7535305089261923 track ids 111
+audit 篮网vs猛龙_seg2_main IDF1 0.3901070505721668 det recall 0.7457697642163662 track ids 54
+audit 马刺vs勇士_seg2_switch IDF1 0.33783783783783783 det recall 0.8103744417725868 track ids 65
+audit 马刺vs勇士_seg3_main IDF1 0.28631284916201116 det recall 0.7632990288447601 track ids 76
+audit 鹈鹕vs公牛_seg1_main IDF1 0.2909008737571558 det recall 0.7075208913649025 track ids 65
+audit 鹈鹕vs公牛_seg3_switch IDF1 0.2955478889436504 det recall 0.8184552073440963 track ids 64
+{
+  "real": {
+    "CLEAR": {
+      "CLR_TP": 37742,
+      "CLR_FN": 16932,
+      "CLR_FP": 13727,
+      "IDSW": 516,
+      "MT": 24,
+      "PT": 75,
+      "ML": 11,
+      "Frag": 2483.0,
+      "CLR_Frames": 6750,
+      "MOTP_sum": 30368.36561298414,
+      "MTR": 0.21818181818181817,
+      "MLR": 0.1,
+      "PTR": 0.6818181818181818,
+      "CLR_Re": 0.6903098364853495,
+      "CLR_Pr": 0.7332957702694826,
+      "MODA": 0.4392398580678202,
+      "MOTA": 0.42980209971833044,
+      "MOTP": 0.8046305339670431,
+      "sMOTA": 0.2949366355668899,
+      "CLR_F1": 0.7111538207889356,
+      "FP_per_frame": 2.0336296296296297,
+      "MOTAL": 0.43919024308260546
+    },
+    "Identity": {
+      "IDTP": 17596,
+      "IDFN": 37078,
+      "IDFP": 33873,
+      "IDR": 0.32183487580934267,
+      "IDP": 0.3418756921642154,
+      "IDF1": 0.3315527166181472
+    }
+  },
+  "oracle_perframe_relabel_BOUND_NOT_ALGORITHM": {
+    "CLEAR": {
+      "CLR_TP": 37742,
+      "CLR_FN": 16932,
+      "CLR_FP": 13727,
+      "IDSW": 4,
+      "MT": 23,
+      "PT": 79,
+      "ML": 8,
+      "Frag": 2680.0,
+      "CLR_Frames": 6750,
+      "MOTP_sum": 30406.42611245714,
+      "MTR": 0.20909090909090908,
+      "MLR": 0.07272727272727272,
+      "PTR": 0.7181818181818181,
+      "CLR_Re": 0.6903098364853495,
+      "CLR_Pr": 0.7332957702694826,
+      "MODA": 0.4392398580678202,
+      "MOTA": 0.43916669715038226,
+      "MOTP": 0.8056389728275433,
+      "sMOTA": 0.3049973682638391,
+      "CLR_F1": 0.7111538207889356,
+      "FP_per_frame": 2.0336296296296297,
+      "MOTAL": 0.4392288462524906
+    },
+    "Identity": {
+      "IDTP": 37742,
+      "IDFN": 16932,
+      "IDFP": 13727,
+      "IDR": 0.6903098364853495,
+      "IDP": 0.7332957702694826,
+      "IDF1": 0.7111538207889356
+    }
+  },
+  "filtered_detector_hits": 41522,
+  "filtered_detector_FN": 13152,
+  "pred_ids": 612,
+  "GT_ids": 110,
+  "majority_hits_sum": 32995,
+  "mixed_tracks_at_least10_hits_each_two_GT": 81,
+  "pure_tracks_90pct_of_matched": 294,
+  "scope": "dev diagnostic; GT oracles never used at inference or selected as candidate; no holdout access",
+  "hashes": {
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59",
+    "D:\\Projects\\AI+plan\\basketball_recovery_ocsort_20261015\\runs\\fixed_AB\\A_recovery\\predictions.jsonl": "df29b0c84695e4366d20bc1e997786004f19ebbeff886fabe3aa58a93173cd74",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\detections.jsonl": "5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\audit.py": "fcce2e25db72f1bdd009de3a313fffcb6772dfec1e7da865fac406efe3677eb7"
+  }
+}

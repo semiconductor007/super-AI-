@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-10-16T00:39:53.500192+08:00",
+  "base_commit": "66c237185c968654470827b5f6ee044de4a0fa9a",
+  "hashes": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\audit.py": "fcce2e25db72f1bdd009de3a313fffcb6772dfec1e7da865fac406efe3677eb7",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\run_gmc.py": "cefa8c3889aa3de31af97d79b30cbf4a11d9d951daec8c8fbf9c7152089f0489",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\standard_metrics.py": "142bb8bbb0d11f58fed8dd1ac39beac398301cc16e338d9bf1f1f996e24b129c",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\byte_tracker.py": "ed68f801a48cebff02a1b8dccd0812f115899baf3af374f6f385ed07db055af4",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\gmc.py": "847bca43b9ebd454bcfff209472c3e9f04dfcc5ad544f8a6568acd887f5dbb06",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\LICENSE_BOT_SORT": "12a15474ca15cec568da311e6cd89e593e3cd2bb5b790e75b90e1608306a3a5f",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\PROVENANCE.md": "af4bd7ea162b4837b3696c76d72f386908dca23e74e384218aecb2c06847f416",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\solution.py": "14ec3f81024102109766fb27cfe6a0fd478964a83611070cd8c3366e58674a5b",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_gmc_v1\\__init__.py": "7b6583a9088152b926f9d6751a0ae18045ce7d638a26078e74e02ddc1c13b989",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\detections.jsonl": "5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea",
+    "D:\\Projects\\AI+plan\\basketball_recovery_ocsort_20261015\\runs\\fixed_AB\\A_recovery\\predictions.jsonl": "df29b0c84695e4366d20bc1e997786004f19ebbeff886fabe3aa58a93173cd74",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_low_recovery_v1.json": "3dd2775433ad4fd0b4ba923447e723d6a7094eb0eec033bf1387fbfb51bae7e9"
+  },
+  "intervention": "GMC only; original detector+A rules+XYAH; no scene gate, no ReID, no training; one dev regression, no sweep",
+  "fixed_GMC": {
+    "downscale": 4,
+    "max_corners": 500,
+    "quality": 0.01,
+    "min_distance": 7,
+    "minimum_points": 12,
+    "ransac_px": 2,
+    "inlier_fraction": 0.5,
+    "scale": [
+      0.8,
+      1.25
+    ],
+    "rotation_max_deg": 8,
+    "translation_max_fraction": 0.15
+  },
+  "holdout_accessed": false,
+  "timing": "RGB decode + GMC + cached tracking only, NOT full detector FPS"
+}

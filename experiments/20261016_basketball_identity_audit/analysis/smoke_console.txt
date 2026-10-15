@@ -1,0 +1,37 @@
+D:\Projects\AI+plan\basketball_baseline_20261015\.venv\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:69: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+[demo] TRT 不可用（ModuleNotFoundError: No module named 'tensorrt'），回退 onnxruntime
+{
+  "actual_ONNX_prepare_process": true,
+  "first_frame_cached_prediction_exact": true,
+  "reset_identical": true,
+  "schema_from_full_cached_run": "0errors0warnings",
+  "compiled_python_files": 14,
+  "case_image_links": 16,
+  "backend": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "A_plus_GMC_similarity_XYAH_v1",
+    "variant": "recovery",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    }
+  },
+  "browser_buttons_tested": false,
+  "static_evidence_page": true,
+  "not_full_speed_test": true,
+  "exit_code": 0
+}
