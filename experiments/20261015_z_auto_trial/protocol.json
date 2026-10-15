@@ -1,0 +1,17 @@
+{
+  "scope":"Fixed local feasibility of automatic table inputs, using saved real official ball detections; not a complete inference or FPS test",
+  "arms":["current_2d","auto_z","auto_z_then_2d_gap10"],
+  "primary_question":"Can automatic z preserve useful low-FP events and complement the fixed current baseline?",
+  "table_source":"20261014_z_table_keypoints/runs/public_reference_combined_v001/all_results.json",
+  "table_source_sha256":"f750409f9768fdff2e0cf5ae38dbc0c8537e1d60367cdccd62f457fc7c82497e",
+  "table_selection":"Use each video's first previously frozen QC-supported reference; unsupported produces no z events; never read manual table inputs",
+  "registration":"Apply the existing fixed SIFT/similarity QC to all supported videos uniformly, including previously static10; no video ID camera routing",
+  "registration_protocol":"z坐标相关处理汇总-张恒涛10.14/records/motion_protocol_v2.json",
+  "z_checkpoint_sha256":"fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+  "z_rules":{"confidence":0.75,"radius_seconds":0.16,"min_observations":5,"min_each_side":2,"padding":50,"bottom_height_abs_max_m":0.05,"table_xy_bounds":[0,1.525,0,2.74],"min_event_gap_frames":10},
+  "output_coordinates":"Unmodified real official xy at selected physical frame, not stabilized or 3D projected coordinates",
+  "fusion":"Preserve auto-z events, append current2D final outputs only >=10 frames from all retained events; chronological secondary additions. For unknown geometry auto-z is empty, yielding current2D. Negative z decisions are not individually recast as positive z events.",
+  "evaluation":"Generate all streams before scoring with unchanged frozen public scorer; all15/92valid/12ignore retained. Known public-development data, mixed manual oldZ not used in generation.",
+  "selection":"No threshold sweep, per-angle routing, shifts or new arms after results; failed fixed fusion stops this version",
+  "training154_read":false,"server":false,"training_runs":0,"full_inference_FPS":null
+}
