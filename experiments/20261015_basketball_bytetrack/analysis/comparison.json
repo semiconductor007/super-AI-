@@ -1,0 +1,253 @@
+{
+  "protocol": "Same frozen standard TrackEval CLEAR/Identity as B0; not official custom scoring; public development only",
+  "same_detection_inputs_verified": true,
+  "config": {
+    "track_thresh": 0.6,
+    "match_thresh": 0.8,
+    "lost_buffer_frames": 30,
+    "mot20": false,
+    "protocol": "Frozen before scoring: official detector .35 / NMS .5 / top-k12 unchanged; ByteTrack new-track threshold is track_thresh+0.1; no scene gate, ReID or interpolation"
+  },
+  "experiments": {
+    "B0": {
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "frames": 750,
+          "gt_tracks": 10,
+          "predicted_tracks": 142,
+          "predicted_boxes": 7592,
+          "empty_gt_frames": 0,
+          "predictions_on_empty_gt_frames": 0,
+          "empty_gt_frames_with_predictions": 0,
+          "CLEAR": {
+            "MOTA": 0.5843120805369127,
+            "MOTP": 0.8855005945757928,
+            "MODA": 0.6009507829977628,
+            "CLR_Re": 0.8312360178970917,
+            "CLR_Pr": 0.7830611169652265,
+            "MTR": 0.6,
+            "PTR": 0.4,
+            "MLR": 0.0,
+            "sMOTA": 0.4891360507205101,
+            "CLR_F1": 0.8064297341291373,
+            "FP_per_frame": 2.196,
+            "MOTAL": 0.6006605778857114,
+            "MOTP_sum": 5264.301034753088,
+            "CLR_TP": 5945,
+            "CLR_FN": 1207,
+            "CLR_FP": 1647,
+            "IDSW": 119,
+            "MT": 6,
+            "PT": 4,
+            "ML": 0,
+            "Frag": 262.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.33383071079761256,
+            "IDR": 0.3440995525727069,
+            "IDP": 0.32415700737618547,
+            "IDTP": 2461,
+            "IDFN": 4691,
+            "IDFP": 5131
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "frames": 750,
+          "gt_tracks": 11,
+          "predicted_tracks": 166,
+          "predicted_boxes": 5678,
+          "empty_gt_frames": 416,
+          "predictions_on_empty_gt_frames": 2573,
+          "empty_gt_frames_with_predictions": 412,
+          "CLEAR": {
+            "MOTA": -0.36800254452926207,
+            "MOTP": 0.8849152228746414,
+            "MODA": -0.3416030534351145,
+            "CLR_Re": 0.7321882951653944,
+            "CLR_Pr": 0.4054244452271927,
+            "MTR": 0.5454545454545454,
+            "PTR": 0.45454545454545453,
+            "MLR": 0.0,
+            "sMOTA": -0.4522662712921678,
+            "CLR_F1": 0.5218771253683971,
+            "FP_per_frame": 4.501333333333333,
+            "MOTAL": -0.34221344723039954,
+            "MOTP_sum": 2037.0748430574245,
+            "CLR_TP": 2302,
+            "CLR_FN": 842,
+            "CLR_FP": 3376,
+            "IDSW": 83,
+            "MT": 6,
+            "PT": 5,
+            "ML": 0,
+            "Frag": 169.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.24484243935615507,
+            "IDR": 0.3435114503816794,
+            "IDP": 0.19020781965480804,
+            "IDTP": 1080,
+            "IDFN": 2064,
+            "IDFP": 4598
+          }
+        }
+      },
+      "combined": {
+        "CLEAR": {
+          "CLR_TP": 8247,
+          "CLR_FN": 2049,
+          "CLR_FP": 5023,
+          "IDSW": 202,
+          "MT": 12,
+          "PT": 9,
+          "ML": 0,
+          "Frag": 431.0,
+          "CLR_Frames": 1500,
+          "MOTP_sum": 7301.375877810513,
+          "MTR": 0.5714285714285714,
+          "MLR": 0.0,
+          "PTR": 0.42857142857142855,
+          "CLR_Re": 0.800990675990676,
+          "CLR_Pr": 0.6214770158251696,
+          "MODA": 0.31313131313131315,
+          "MOTA": 0.2935120435120435,
+          "MOTP": 0.8853371987159588,
+          "sMOTA": 0.20166820880055486,
+          "CLR_F1": 0.6999066451667657,
+          "FP_per_frame": 3.3486666666666665,
+          "MOTAL": 0.3129074056556481
+        },
+        "Identity": {
+          "IDTP": 3541,
+          "IDFN": 6755,
+          "IDFP": 9729,
+          "IDR": 0.3439199689199689,
+          "IDP": 0.26684250188394876,
+          "IDF1": 0.3005176949842994
+        }
+      }
+    },
+    "C1_ByteTrack": {
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "frames": 750,
+          "gt_tracks": 10,
+          "predicted_tracks": 56,
+          "predicted_boxes": 6990,
+          "empty_gt_frames": 0,
+          "predictions_on_empty_gt_frames": 0,
+          "empty_gt_frames_with_predictions": 0,
+          "CLEAR": {
+            "MOTA": 0.652265100671141,
+            "MOTP": 0.8179865089118152,
+            "MODA": 0.6593959731543624,
+            "CLR_Re": 0.8183724832214765,
+            "CLR_Pr": 0.8373390557939914,
+            "MTR": 0.6,
+            "PTR": 0.4,
+            "MLR": 0.0,
+            "sMOTA": 0.5033102679894931,
+            "CLR_F1": 0.8277471361900721,
+            "FP_per_frame": 1.516,
+            "MOTAL": 0.6591572189351094,
+            "MOTP_sum": 4787.675036660855,
+            "CLR_TP": 5853,
+            "CLR_FN": 1299,
+            "CLR_FP": 1137,
+            "IDSW": 51,
+            "MT": 6,
+            "PT": 4,
+            "ML": 0,
+            "Frag": 206.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.46259369254702304,
+            "IDR": 0.45735458612975394,
+            "IDP": 0.4679542203147353,
+            "IDTP": 3271,
+            "IDFN": 3881,
+            "IDFP": 3719
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "frames": 750,
+          "gt_tracks": 11,
+          "predicted_tracks": 79,
+          "predicted_boxes": 5175,
+          "empty_gt_frames": 416,
+          "predictions_on_empty_gt_frames": 2350,
+          "empty_gt_frames_with_predictions": 412,
+          "CLEAR": {
+            "MOTA": -0.2436386768447837,
+            "MOTP": 0.8194016767695034,
+            "MODA": -0.22868956743002544,
+            "CLR_Re": 0.7086513994910941,
+            "CLR_Pr": 0.4305314009661836,
+            "MTR": 0.36363636363636365,
+            "PTR": 0.5454545454545454,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.3716199313478201,
+            "CLR_F1": 0.5356413030412309,
+            "FP_per_frame": 3.929333333333333,
+            "MOTAL": -0.22922140517109912,
+            "MOTP_sum": 1825.6269358424536,
+            "CLR_TP": 2228,
+            "CLR_FN": 916,
+            "CLR_FP": 2947,
+            "IDSW": 47,
+            "MT": 4,
+            "PT": 6,
+            "ML": 1,
+            "Frag": 129.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.24714508955403294,
+            "IDR": 0.32697201017811706,
+            "IDP": 0.1986473429951691,
+            "IDTP": 1028,
+            "IDFN": 2116,
+            "IDFP": 4147
+          }
+        }
+      },
+      "combined": {
+        "CLEAR": {
+          "CLR_TP": 8081,
+          "CLR_FN": 2215,
+          "CLR_FP": 4084,
+          "IDSW": 98,
+          "MT": 10,
+          "PT": 10,
+          "ML": 1,
+          "Frag": 335.0,
+          "CLR_Frames": 1500,
+          "MOTP_sum": 6613.301972503308,
+          "MTR": 0.47619047619047616,
+          "MLR": 0.047619047619047616,
+          "PTR": 0.47619047619047616,
+          "CLR_Re": 0.7848679098679099,
+          "CLR_Pr": 0.6642827784628031,
+          "MODA": 0.3882090132090132,
+          "MOTA": 0.37869075369075367,
+          "MOTP": 0.8183766826510714,
+          "sMOTA": 0.23614044021982403,
+          "CLR_F1": 0.7195583455767776,
+          "FP_per_frame": 2.7226666666666666,
+          "MOTAL": 0.3880156151830136
+        },
+        "Identity": {
+          "IDTP": 4299,
+          "IDFN": 5997,
+          "IDFP": 7866,
+          "IDR": 0.4175407925407925,
+          "IDP": 0.3533908754623921,
+          "IDF1": 0.3827968478696407
+        }
+      }
+    }
+  }
+}
