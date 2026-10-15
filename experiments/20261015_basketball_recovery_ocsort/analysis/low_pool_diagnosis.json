@@ -1,0 +1,294 @@
+{
+  "scope": "Prior B0-hit/C1-missed events with best eligible score<.6 and unmatched; no oracle outcome assumption",
+  "counts": {
+    "previous_low_unmatched_events": 1989,
+    "no_unmatched_lost_track": 68,
+    "short_lost_spatially_eligible_unique": 476,
+    "short_lost_exists_but_no_spatially_eligible_match": 606,
+    "only_longer_lost_tracks": 833,
+    "short_lost_spatially_eligible_but_ambiguous": 6
+  },
+  "per_video": {
+    "火箭vs尼克斯_seg2_main": {
+      "no_unmatched_lost_track": 11,
+      "short_lost_spatially_eligible_unique": 57,
+      "short_lost_exists_but_no_spatially_eligible_match": 76,
+      "only_longer_lost_tracks": 144,
+      "short_lost_spatially_eligible_but_ambiguous": 1
+    },
+    "火箭vs尼克斯_seg3_switch": {
+      "no_unmatched_lost_track": 1,
+      "short_lost_exists_but_no_spatially_eligible_match": 37,
+      "only_longer_lost_tracks": 77,
+      "short_lost_spatially_eligible_unique": 34
+    },
+    "篮网vs国王_seg2_main": {
+      "no_unmatched_lost_track": 5,
+      "short_lost_exists_but_no_spatially_eligible_match": 69,
+      "only_longer_lost_tracks": 85,
+      "short_lost_spatially_eligible_unique": 76
+    },
+    "篮网vs国王_seg3_switch": {
+      "no_unmatched_lost_track": 6,
+      "short_lost_exists_but_no_spatially_eligible_match": 21,
+      "short_lost_spatially_eligible_unique": 27,
+      "only_longer_lost_tracks": 35
+    },
+    "篮网vs猛龙_seg2_main": {
+      "no_unmatched_lost_track": 13,
+      "short_lost_spatially_eligible_unique": 69,
+      "short_lost_exists_but_no_spatially_eligible_match": 76,
+      "only_longer_lost_tracks": 102,
+      "short_lost_spatially_eligible_but_ambiguous": 1
+    },
+    "马刺vs勇士_seg2_switch": {
+      "no_unmatched_lost_track": 16,
+      "short_lost_exists_but_no_spatially_eligible_match": 65,
+      "short_lost_spatially_eligible_unique": 45,
+      "only_longer_lost_tracks": 96
+    },
+    "马刺vs勇士_seg3_main": {
+      "only_longer_lost_tracks": 102,
+      "short_lost_exists_but_no_spatially_eligible_match": 80,
+      "short_lost_spatially_eligible_unique": 55,
+      "no_unmatched_lost_track": 1,
+      "short_lost_spatially_eligible_but_ambiguous": 1
+    },
+    "鹈鹕vs公牛_seg1_main": {
+      "no_unmatched_lost_track": 8,
+      "short_lost_exists_but_no_spatially_eligible_match": 114,
+      "only_longer_lost_tracks": 129,
+      "short_lost_spatially_eligible_unique": 58
+    },
+    "鹈鹕vs公牛_seg3_switch": {
+      "short_lost_spatially_eligible_unique": 55,
+      "only_longer_lost_tracks": 63,
+      "no_unmatched_lost_track": 7,
+      "short_lost_exists_but_no_spatially_eligible_match": 68,
+      "short_lost_spatially_eligible_but_ambiguous": 3
+    }
+  },
+  "examples": [
+    {
+      "bucket": "no_unmatched_lost_track",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 3,
+      "gt_track_id": 2,
+      "detection_index": 6,
+      "bbox": [
+        1481.923828125,
+        478.2380676269531,
+        1544.23828125,
+        673.564697265625
+      ],
+      "eligible_lost": [],
+      "score": 0.5958575010299683
+    },
+    {
+      "bucket": "no_unmatched_lost_track",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 3,
+      "gt_track_id": 7,
+      "detection_index": 7,
+      "bbox": [
+        1500.3505859375,
+        340.3724365234375,
+        1581.3046875,
+        529.589599609375
+      ],
+      "eligible_lost": [],
+      "score": 0.4938502907752991
+    },
+    {
+      "bucket": "short_lost_spatially_eligible_unique",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 6,
+      "gt_track_id": 1,
+      "detection_index": 7,
+      "bbox": [
+        172.19967651367188,
+        473.3480224609375,
+        235.33816528320312,
+        669.3531494140625
+      ],
+      "eligible_lost": [
+        {
+          "track_id": 3,
+          "state": 2,
+          "gap": 2,
+          "pred_bbox": [
+            146.18133190053618,
+            474.7031684976924,
+            256.7643698706107,
+            656.200521093829
+          ]
+        }
+      ],
+      "score": 0.5326544642448425
+    },
+    {
+      "bucket": "short_lost_exists_but_no_spatially_eligible_match",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 6,
+      "gt_track_id": 2,
+      "detection_index": 6,
+      "bbox": [
+        1486.03759765625,
+        504.1070556640625,
+        1552.5595703125,
+        716.4129638671875
+      ],
+      "eligible_lost": [],
+      "score": 0.5540911555290222
+    },
+    {
+      "bucket": "short_lost_exists_but_no_spatially_eligible_match",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 10,
+      "gt_track_id": 8,
+      "detection_index": 7,
+      "bbox": [
+        1430.616455078125,
+        319.55523681640625,
+        1528.110107421875,
+        530.3500366210938
+      ],
+      "eligible_lost": [],
+      "score": 0.5967110991477966
+    },
+    {
+      "bucket": "only_longer_lost_tracks",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 12,
+      "gt_track_id": 8,
+      "detection_index": 6,
+      "bbox": [
+        1410.54736328125,
+        329.9335021972656,
+        1517.437744140625,
+        527.5560302734375
+      ],
+      "eligible_lost": [],
+      "score": 0.5917137861251831
+    },
+    {
+      "bucket": "only_longer_lost_tracks",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 26,
+      "gt_track_id": 10,
+      "detection_index": 9,
+      "bbox": [
+        1850.66650390625,
+        647.020263671875,
+        1919.48583984375,
+        854.749267578125
+      ],
+      "eligible_lost": [],
+      "score": 0.4742680788040161
+    },
+    {
+      "bucket": "short_lost_spatially_eligible_unique",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 39,
+      "gt_track_id": 2,
+      "detection_index": 8,
+      "bbox": [
+        1262.45703125,
+        376.6268005371094,
+        1409.80712890625,
+        544.1651611328125
+      ],
+      "eligible_lost": [
+        {
+          "track_id": 12,
+          "state": 2,
+          "gap": 2,
+          "pred_bbox": [
+            1259.4756723267392,
+            338.33889857392825,
+            1358.8893487854616,
+            533.0276684550823
+          ]
+        }
+      ],
+      "score": 0.3967185914516449
+    },
+    {
+      "bucket": "short_lost_spatially_eligible_but_ambiguous",
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "frame_id": 586,
+      "gt_track_id": 3,
+      "detection_index": 5,
+      "bbox": [
+        700.1276245117188,
+        474.520263671875,
+        802.2260131835938,
+        729.306396484375
+      ],
+      "eligible_lost": [
+        {
+          "track_id": 37,
+          "state": 2,
+          "gap": 3,
+          "pred_bbox": [
+            681.4648854990177,
+            473.36537787399743,
+            775.3085186172435,
+            716.7734980583668
+          ]
+        },
+        {
+          "track_id": 35,
+          "state": 2,
+          "gap": 2,
+          "pred_bbox": [
+            703.3451604243087,
+            492.1883171536634,
+            817.2663831261755,
+            721.3403994588485
+          ]
+        }
+      ],
+      "score": 0.4617461562156677
+    },
+    {
+      "bucket": "short_lost_spatially_eligible_but_ambiguous",
+      "video_id": "篮网vs猛龙_seg2_main",
+      "frame_id": 210,
+      "gt_track_id": 6,
+      "detection_index": 9,
+      "bbox": [
+        566.8189697265625,
+        539.2330322265625,
+        730.052978515625,
+        785.5526123046875
+      ],
+      "eligible_lost": [
+        {
+          "track_id": 4,
+          "state": 2,
+          "gap": 2,
+          "pred_bbox": [
+            562.4968124120097,
+            553.4118119836954,
+            686.7485543408177,
+            783.5499362564884
+          ]
+        },
+        {
+          "track_id": 20,
+          "state": 2,
+          "gap": 2,
+          "pred_bbox": [
+            578.1097015081805,
+            580.7295750796889,
+            719.2824800219878,
+            806.928688628675
+          ]
+        }
+      ],
+      "score": 0.4288134276866913
+    }
+  ],
+  "note": "Eligibility is a mechanism check, not proof of same physical identity; A rollout may diverge after earlier recoveries"
+}

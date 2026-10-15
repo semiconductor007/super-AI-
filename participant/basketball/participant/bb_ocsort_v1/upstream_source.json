@@ -1,0 +1,37 @@
+{
+  "OC_SORT": {
+    "url": "https://github.com/noahcao/OC_SORT",
+    "commit": "8462e7e729a93ccd3bd995c0a79a890336cb3a0b",
+    "files": {
+      "ocsort.py": "62f69b0f765b6445602f1151c19763b0ffc0b8c74eee2aed404a16e4b25e6fe1",
+      "association.py": "cd837b1eb64022afc1ef519baaa3f21bd953b745c83e511614994a652aa4cf00",
+      "kalmanfilter.py": "25282991539e3818737b41223eb27b24c33c4aa0dfcc47ba4892af451934fa1f"
+    }
+  },
+  "filterpy": {
+    "version": "1.4.5",
+    "archive_sha256": "4f2a4d39e4ea601b9ab42b2db08b5918a9538c168cff1c6895ae26646f3d73b1",
+    "functions": {
+      "pretty_str": {
+        "source_file": "/filterpy/common/helpers.py",
+        "source_file_sha256": "4143df50822611348d7ba90c44bf4f9c2693089689c89ef2904e58284f7dbdfd",
+        "function_sha256": "d3d8c99b9b5cf410c9c67f85c5150db5f9d44461f9aab7790e0f933afb13378a"
+      },
+      "reshape_z": {
+        "source_file": "/filterpy/common/helpers.py",
+        "source_file_sha256": "4143df50822611348d7ba90c44bf4f9c2693089689c89ef2904e58284f7dbdfd",
+        "function_sha256": "733615e8d402536450e77516e006be08d221342ec7756edb499a8d08e416c36c"
+      },
+      "logpdf": {
+        "source_file": "/filterpy/stats/stats.py",
+        "source_file_sha256": "8c83e59d36eb7e3afa9d0691f83f4148c09d08e3bec98fbe9aa18f4d48bcb3c7",
+        "function_sha256": "fe2176ed0609bcc5174baa55a7876abfbe957c148e799e10ca6e8f50a3b01613"
+      }
+    }
+  },
+  "adaptations": [
+    "Only two FilterPy helper imports changed; helper functions copied verbatim",
+    "SciPy supports allow_singular; original FilterPy branch _support_singular=True",
+    "lap absent; upstream association.py already falls back to scipy.optimize.linear_sum_assignment"
+  ]
+}

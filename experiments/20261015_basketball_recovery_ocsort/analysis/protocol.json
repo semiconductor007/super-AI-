@@ -1,0 +1,70 @@
+{
+  "frozen_at": "2026-10-15T21:41:40.396436+08:00",
+  "base_commit": "b6b36fdeef54503b777cd557c2d5fd31c2eca141",
+  "A_config": {
+    "track_thresh": 0.6,
+    "match_thresh": 0.8,
+    "lost_buffer_frames": 30,
+    "mot20": false,
+    "recovery_max_gap": 3,
+    "recovery_min_iou": 0.5,
+    "variants": {
+      "reference": {
+        "output_box": "kalman"
+      },
+      "recovery": {
+        "output_box": "kalman"
+      }
+    },
+    "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+  },
+  "B_config": {
+    "tracker": {
+      "det_thresh": 0.6,
+      "max_age": 30,
+      "min_hits": 3,
+      "iou_threshold": 0.3,
+      "delta_t": 3,
+      "asso_func": "iou",
+      "inertia": 0.2,
+      "use_byte": false
+    },
+    "protocol": "OC-SORT default motion parameters; det_thresh .6 aligned to high-score split. No hyperparameter search, ReID, scene gate, BYTE combination or lower detection threshold."
+  },
+  "hashes": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\check_runtime.py": "ebe878fc580ee36958701267bdfbee3ce0b8ec432337901b9d5d2a3b40a45f91",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\diagnose_pool.py": "bf56fcafc021352c824135cd3637e20d080bff304bb817cda7c0d0a778d9a061",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\prepare_sources.py": "a41b74b053e711a9d299fa678d1927995548b5fe040bfc746fe9eeb991db4d5f",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\run_suite.py": "df1032f0e1eb7f3e2d7557f87474a292a5e51198a1f262ca79345618baef4b08",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\score.py": "7a2c3f890c549d8d0eee25960cad58184af1ff1fc6bbdbfe743f7dd172cfd4d9",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_recovery_ocsort\\code\\standard_metrics.py": "142bb8bbb0d11f58fed8dd1ac39beac398301cc16e338d9bf1f1f996e24b129c",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_low_recovery_v1\\byte_tracker.py": "0db9999a0b827607d9b956ec06ed1c9bdf6d2c74626d21b8a399af4d02e09cbf",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_low_recovery_v1\\PROVENANCE.md": "cdd329fd9d2c55712227195a1e53d3ce62011028b16df115d50f5fca2d6cb96e",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_low_recovery_v1\\solution.py": "8ab52034220ed82973e05c5235fc09b9d84cfd5c2d1bdcc0be9d71db96478f09",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_low_recovery_v1\\__init__.py": "4e1cd68b00f8fc2ded69df754c6269cfad19335fdee103e8f8835be5d2d4f363",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\association.py": "cd837b1eb64022afc1ef519baaa3f21bd953b745c83e511614994a652aa4cf00",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\filterpy_helpers.py": "6e7c32c8bcef2c0066b127ce9c64816288d480ed1432ca07cdada991a6d75be1",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\kalmanfilter.py": "51bd8b3ffcfde97e6b4fcacecb9647018052e9cc02b6dacd7d31453077c07b40",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\LICENSE": "d55e22251df27e2011d431efdd7478e03771db5f5d81dcca45f59072fa0844e8",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\LICENSE.filterpy": "8ffce1097f1b1c0fba42e4449ef49aa05cb7b45566dd0989407839dba07af99c",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\ocsort.py": "62f69b0f765b6445602f1151c19763b0ffc0b8c74eee2aed404a16e4b25e6fe1",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\PROVENANCE.md": "5e0194ff946fb65a2b2a1828277a67ac081f91f7aaa496e258b54ab02807e32f",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\solution.py": "8cc1695b514db1985553f5c76066015f0e2d7c3b8d514207c98c94d7b8c26066",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\upstream_source.json": "28eb18e17ae36d22c899be0ec4ce70613d7ffd27fdebbc04029f89da4950c283",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_ocsort_v1\\__init__.py": "8362c1bae3d9d760a0f2e3b64f71f2b71cea1f2628a324ae9983fc40ffbb545d",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_low_recovery_v1.json": "3dd2775433ad4fd0b4ba923447e723d6a7094eb0eec033bf1387fbfb51bae7e9",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_ocsort_v1.json": "a6b2472f3dfff6dff6c5afa61f397446a9755b5357325ac77bf8bd81ac2d2b4d",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\detections.jsonl": "5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\output\\predictions.jsonl": "09b5e81c83072bfb845dbb5032b24bc7a356778ba95d4ae03a3ec4b204ed4959",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\analysis\\B0_replay_predictions.jsonl": "70ed8d2bf682fe4440afca7ea40f5585972f798ea22d3510d7b747772e69197e",
+    "D:\\Projects\\AI+plan\\basketball_fn_ablation_20261015\\runs\\fixed_two_factors_v2\\newly_missed.jsonl": "8f24f5a6d8d2ff728d56eaeb0c2a5f0ee5d372274cc7ccc3f09d9dfe2dd6ed8e",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_fn_ablation\\code\\evaluate.py": "649cdec0b8446550ffbd6e154976ccd627f014ecbecfd740497c9a1e41f8a5b4"
+  },
+  "OC_SORT_commit": "8462e7e729a93ccd3bd995c0a79a890336cb3a0b",
+  "A_hypothesis": "Only allow mutually unique .5-IoU unmatched low detections to reactivate old Lost tracks within3frames; never lower birth .7",
+  "B_hypothesis": "Independent pinned mature motion tracker with default parameters and det_thresh .6; no BYTE or A combination",
+  "scope": "Dev9/5games only; no training, detector rerun, holdout, ReID, GMC, gate or parameter sweep",
+  "metric": "Standard pinned TrackEval, NOT official custom score; cached timings are not inference speed"
+}
