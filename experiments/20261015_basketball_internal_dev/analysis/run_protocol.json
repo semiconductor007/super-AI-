@@ -1,0 +1,131 @@
+{
+  "frozen_at": "2026-10-15T20:20:37.875974+08:00",
+  "git_base": "d049e664c99b2dfcc270c4134256607191d28f09",
+  "solution": "participant.bb_bytetrack_v1.solution:Solution",
+  "config": {
+    "track_thresh": 0.6,
+    "match_thresh": 0.8,
+    "lost_buffer_frames": 30,
+    "mot20": false,
+    "protocol": "Frozen before scoring: official detector .35 / NMS .5 / top-k12 unchanged; ByteTrack new-track threshold is track_thresh+0.1; no scene gate, ReID or interpolation"
+  },
+  "hashes_before": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\basetrack.py": "c938afcf7c516bba4a77155c2499fcae6f926df7a2faa6f73a4be1b073f9bb2d",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\byte_tracker.py": "b05718fc3a03b0d1294659c87806e0d81a28df9a62e2e98849b980f456af4d53",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\kalman_filter.py": "9842d0dd9957c97e312d42e5789441add55082066d87cc051ac768143a46eb39",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\LICENSE": "e9d83751678cbaba6dfba902ea39215c423d93425e58f8450d6001f7261696f9",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\matching.py": "5768276bd4a140ed2796191a59229307f9754a4e8fa58479cbabae7c9a3d8ad4",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\solution.py": "4016a932fb9cecc3067ee03fa7a9476bb9d64ad5a19dedafa2c3d8431333ef78",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\upstream_source.json": "aa658c75cf89c3c2909c1d1ea05fe71d8d7c666fc816a29513d543304c563688",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_bytetrack_v1\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_bytetrack_v1.json": "170c04ad77841db751b08b3b0a11551d0ebd11a15adcc31a6867ab03c37647c9",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\solution.py": "c5094acc57de1ee2f0c8c965969115d9525ee135de87d3bd9690fcc117128727",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\player_detector.py": "2a84cf5f0f7d79937837f07a0d954794ef1cf6ed782efaffa94554751222635b",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\tracker.py": "67844419518fd07e516081cb99cae110b2488ff8d8ef9b79bc937f1da47f61ff",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\weights\\player.onnx": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\split_by_game.json": "8fed73716f8c78ec095659bd66e53f6d660511a42f9024ecf3d0ccac1e33ba8e",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_internal_dev\\code\\run_dev.py": "c734c1865229ba3c37be75d38b79f1b1c48b26232be7df9495acf2f222ff385b",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_internal_dev\\code\\execute_local.py": "82b0a0c5524f8c07bc6fd6a8492ee7b668ffbf08df29e32e75a8a1e014f4c0b7"
+  },
+  "scope": "Fixed 9 dev videos/5 games only; no training, holdout inference or parameter selection",
+  "platform": "Windows ORT CPU4/PyAV; diagnostic standard metrics, not official score or GPU speed",
+  "baseline": "Official IoU tracker replayed with identical captured detections; no full B0 speed measurement",
+  "candidate_parity_requirement": "Cache replay predictions must be byte identical to full official C1 output",
+  "metric_protocol": "Pinned TrackEval CLEAR/Identity, IoU .5, all frames, no ignore preprocessing; per-video identity mapping",
+  "timing_note": "C1 full inference includes detection-cache observer; cache replay is not full inference speed",
+  "videos": [
+    {
+      "video_id": "火箭vs尼克斯_seg2_main",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_火箭vs尼克斯_邵化谦、闫宇峰、拜月宁_seg2_main.mp4",
+      "game": "火箭vs尼克斯",
+      "cam": "main",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "火箭vs尼克斯_seg3_switch",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_火箭vs尼克斯_邵化谦、闫宇峰、拜月宁_seg3_switch.mp4",
+      "game": "火箭vs尼克斯",
+      "cam": "switch",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "篮网vs国王_seg2_main",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_篮网vs国王_贾磊_seg2_main.mp4",
+      "game": "篮网vs国王",
+      "cam": "main",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "篮网vs国王_seg3_switch",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_篮网vs国王_贾磊_seg3_switch.mp4",
+      "game": "篮网vs国王",
+      "cam": "switch",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "篮网vs猛龙_seg2_main",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_篮网vs猛龙_董倡硕_seg2_main.mp4",
+      "game": "篮网vs猛龙",
+      "cam": "main",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "马刺vs勇士_seg2_switch",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_马刺vs勇士_姜帆、马健、裴优_seg2_switch.mp4",
+      "game": "马刺vs勇士",
+      "cam": "switch",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "马刺vs勇士_seg3_main",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_马刺vs勇士_姜帆、马健、裴优_seg3_main.mp4",
+      "game": "马刺vs勇士",
+      "cam": "main",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "鹈鹕vs公牛_seg1_main",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_鹈鹕vs公牛_吴博文_seg1_main.mp4",
+      "game": "鹈鹕vs公牛",
+      "cam": "main",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    },
+    {
+      "video_id": "鹈鹕vs公牛_seg3_switch",
+      "path": "../../../../datasets/bb_train_data/videos/2025-26NBA_常规赛_鹈鹕vs公牛_吴博文_seg3_switch.mp4",
+      "game": "鹈鹕vs公牛",
+      "cam": "switch",
+      "fps": 25.0,
+      "width": 1920,
+      "height": 1080,
+      "n_frames": 750
+    }
+  ],
+  "expected_frames": 6750
+}

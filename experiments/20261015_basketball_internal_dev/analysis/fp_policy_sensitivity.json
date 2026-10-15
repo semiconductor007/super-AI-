@@ -1,0 +1,29 @@
+{
+  "purpose": "FP-policy sensitivity only; not official MOTA or official score",
+  "assumption": "Keep standard CLEAR matches, FN and IDSW fixed; count FP only on empty-GT frames. Actual official matching/IDF1 may differ.",
+  "official_hint": "Original validate.py: GT有框帧的未匹配预测本不计FP; full external scorer unavailable",
+  "comparison_sha256": "dc4e226ccb15351391e522f76cf38192a5a134983453e449447d458c1120e662",
+  "variants": {
+    "B0": {
+      "GT_boxes": 54674,
+      "standard_FP": 19918,
+      "FP_on_empty_GT": 4836,
+      "FP_on_nonempty_GT": 15082,
+      "FN": 15733,
+      "IDSW": 1302,
+      "standard_MOTA": 0.3241211544792772,
+      "conditional_MOTA_not_official": 0.5999743936788967
+    },
+    "C1_ByteTrack": {
+      "GT_boxes": 54674,
+      "standard_FP": 13141,
+      "FP_on_empty_GT": 3999,
+      "FP_on_nonempty_GT": 9142,
+      "FN": 17832,
+      "IDSW": 514,
+      "standard_MOTA": 0.4240955481581739,
+      "conditional_MOTA_not_official": 0.591304824962505
+    }
+  },
+  "conditional_MOTA_delta_not_official": -0.008669568716391685
+}

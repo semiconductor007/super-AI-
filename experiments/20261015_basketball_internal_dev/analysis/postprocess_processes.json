@@ -1,0 +1,66 @@
+[
+  {
+    "step": "compare",
+    "command": [
+      "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+      "-u",
+      "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_internal_dev\\code\\compare_dev.py",
+      "--task-root",
+      "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+      "--input",
+      "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev",
+      "--run",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed",
+      "--trackeval",
+      "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+      "--output",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\analysis"
+    ],
+    "started_at": "2026-10-15T20:39:13.788676+08:00",
+    "pid": 37168,
+    "exit_code": 0,
+    "finished_at": "2026-10-15T20:39:37.413550+08:00"
+  },
+  {
+    "step": "render",
+    "command": [
+      "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+      "-u",
+      "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_internal_dev\\code\\render_comparison.py",
+      "--input",
+      "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev",
+      "--baseline-pred",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\analysis\\B0_replay_predictions.jsonl",
+      "--candidate-pred",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\output\\predictions.jsonl",
+      "--output",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\view"
+    ],
+    "started_at": "2026-10-15T20:39:37.413550+08:00",
+    "pid": 17452,
+    "exit_code": 0,
+    "finished_at": "2026-10-15T20:41:56.053862+08:00"
+  },
+  {
+    "step": "report",
+    "command": [
+      "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+      "-u",
+      "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_internal_dev\\code\\build_report.py",
+      "--input",
+      "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev",
+      "--run",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed",
+      "--analysis",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\analysis",
+      "--view",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\view",
+      "--output",
+      "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015"
+    ],
+    "started_at": "2026-10-15T20:41:56.055861+08:00",
+    "pid": 35496,
+    "exit_code": 0,
+    "finished_at": "2026-10-15T20:41:56.273705+08:00"
+  }
+]
