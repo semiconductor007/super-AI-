@@ -2,17 +2,18 @@
   "experiment": "RULE-EVENT-01",
   "phase": "R0",
   "date": "2026-10-15",
-  "status": "paused_at_server_policy_check",
+  "status": "paused_missing_same_batch_dependencies",
   "r0_complete": false,
   "r1_ready": false,
-  "scope": "local document review and one authenticated SSH read-only policy-file existence check; no inference, training or project source modification",
+  "scope": "Read-only file, receipt, hash and schema verification. No inference, training, algorithm replay, GPU check or remote project writes in this continuation.",
   "baseline": {
     "name": "official detector + B0 + E03 R12 supplement + E06 v001, without endpoint correction",
     "source_commit": "ac19f42b42b91b5aacfd4f7b01a7612ca5986bb7",
     "source_directory_in_git": "experiments/20261013_e03_e06_combo/versions/v001",
     "source_manifest_expected_sha256": "fcd79db26ac92a953260afcbde1beb49fa0c76effa77cd304cc24fed0772a2ea",
-    "server_cache_verified_this_run": false,
-    "prediction_and_score_snapshot_frozen": false
+    "server_cache_verified_this_run": true,
+    "prediction_and_score_snapshot_frozen": false,
+    "cache_verification_scope": "Partial: source lock entries, 47 full_v001 receipt entries, 32 historic batch files and model hashes verified; no complete same-batch input freeze."
   },
   "local_input_hashes": [
     {
@@ -39,23 +40,29 @@
     "encrypted_agents_exists": true,
     "encrypted_agents_bytes": 8912,
     "check_exit_code": 0,
-    "decision": "stop immediately at policy check; encrypted content not read or decrypted; no recovery or branch changes attempted",
+    "decision": "Policy issue resolved by explicit user authorization to follow local AGENTS; continuation paused on same-batch cache/provenance gaps.",
     "ssh_session_closed": true,
-    "server_cache_read_this_run": false,
-    "gpu_checked_this_run": false
+    "server_cache_read_this_run": true,
+    "gpu_checked_this_run": false,
+    "user_authorized_local_agents": true,
+    "initial_attempt_decision": "stop immediately at policy check; encrypted content not read or decrypted; no recovery or branch changes attempted"
   },
   "admission_gaps": [
-    "Current server policy cannot be read as plaintext; local AGENTS applicability must be confirmed or a readable server policy provided",
-    "Same-batch full-frame track, event diagnostics, predictions and source receipts not yet inspected or verified in this R0 attempt",
-    "Frame mapping, missing/tail handling, pre-gate candidate preservation and original-source grouping not yet frozen",
-    "Existing hit labels are interval/weak labels and are not independently verified boundaries for this baseline"
+    "Full_v001 evidence inspected lacks full per-frame tracks; older full_v2 tracks cannot be called same-batch inputs.",
+    "Five original cache-replay dependency paths are missing; see audit. Availability of copies elsewhere is not established.",
+    "Timestamp/frameclock mapping and full candidate/prediction/score provenance chain are not yet frozen together.",
+    "Existing racket labels are interval/weak proxy labels, not independently verified boundaries; match independence unverified.",
+    "External 720p label clips are incompatible with E06 v001 input contract without separately approved adaptation."
   ],
-  "next_action": "Await user confirmation to use the existing local AGENTS for read-only server cache inventory, or a readable policy path; then resume R0 without editing shared server files",
+  "next_action": "Await user decision: supply missing original dependencies and provenance, or authorize separately versioned CPU replay from verified older tracks. No automatic replay, GPU inference or R1.",
   "counters": {
-    "ssh_logins": 1,
+    "ssh_logins": 2,
     "training_runs": 0,
     "model_inference_runs": 0,
     "algorithm_modifications": 0,
-    "remote_project_files_modified": 0
-  }
+    "remote_project_files_modified": 0,
+    "ssh_logins_this_continuation": 1,
+    "algorithm_replay_runs": 0
+  },
+  "server_audit": "server_cache_audit_20261015.json"
 }

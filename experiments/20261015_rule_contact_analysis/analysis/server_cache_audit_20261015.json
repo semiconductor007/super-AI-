@@ -1,0 +1,606 @@
+{
+  "experiment": "RULE-EVENT-01",
+  "phase": "R0",
+  "date": "2026-10-15",
+  "server_root": "/mnt/storage",
+  "policy_authority": "User authorized existing local AGENTS.md for read-only cache inspection after plaintext server policy was found missing.",
+  "status": "paused_missing_same_batch_dependencies",
+  "r0_complete": false,
+  "r1_ready": false,
+  "scope": "Read-only file, receipt, hash and schema verification. No inference, training, algorithm replay, GPU check or remote project writes in this continuation.",
+  "source_and_full_batch_audit": {
+    "source_manifest_sha256": "fcd79db26ac92a953260afcbde1beb49fa0c76effa77cd304cc24fed0772a2ea",
+    "source_lock_mismatches": [],
+    "full_receipt": {
+      "sha256": "6166bfb6ed8d6db0450eaf8adcc027bda51ccff71bdc0bb5d0e183b83e935f69",
+      "files": 47,
+      "mismatches": []
+    },
+    "historic_receipt_exists": true,
+    "historic_receipt_keys": [
+      "collected_at",
+      "files",
+      "archive",
+      "collector_sha256",
+      "engine_cache_excluded",
+      "worker_exit_code",
+      "run_status"
+    ],
+    "historic_files_sample": [
+      [
+        "experiments/20261008_detector_foundation/analysis/weight_inspection.log",
+        {
+          "sha256": "0db7cb66da48841397612063121acdf1ac2981976f2dbe047a1654dc6f29c14e",
+          "bytes": 826
+        }
+      ]
+    ],
+    "track_count": 15,
+    "track_sample": {
+      "file": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000001_track.jsonl",
+      "rows": 125,
+      "first": {
+        "frame_id": 0,
+        "visible": false,
+        "x": null,
+        "y": null,
+        "confidence": 0
+      },
+      "last": {
+        "frame_id": 124,
+        "visible": false,
+        "x": null,
+        "y": null,
+        "confidence": 0,
+        "missing_reason": "official_ch1_tail_unobserved"
+      }
+    },
+    "full_diag_count": 15,
+    "full_diag_keys": [
+      "e03",
+      "additions",
+      "baseline_events",
+      "combined_before_filter",
+      "e06",
+      "processed_frames",
+      "timestamp_source",
+      "negative_prefill_excluded",
+      "new_tail_inference"
+    ],
+    "e03_keys": [
+      "config",
+      "input_rows",
+      "valid_points",
+      "gap_support_unavailable",
+      "below_threshold",
+      "rejected_peak",
+      "centers",
+      "candidates",
+      "suppressed_gap",
+      "selected",
+      "incomplete_context_selected"
+    ],
+    "e06_keys": [
+      "prior",
+      "decisions",
+      "baseline_events",
+      "selected_events",
+      "event_probability",
+      "post_gate",
+      "coordinate_adjustment"
+    ],
+    "weights": {
+      "participant/pingpang/participant/weights/ball.onnx": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "participant/pingpang/participant/weights/table_contact/table_epoch4.pth": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "experiments/20261013_e03_e06_combo/versions/v001/participant/pingpang/participant/weights/e06/table_epoch4.pth": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f"
+    },
+    "full_comparison_keys": [
+      "scope",
+      "reports",
+      "delta_combo_vs_B0",
+      "delta_combo_vs_E06",
+      "baseline_exact_videos",
+      "same_table_priors_videos",
+      "gained_gt",
+      "lost_gt",
+      "added_candidates",
+      "added_retained",
+      "training_runs",
+      "full_inference_runs",
+      "independent_validation",
+      "scorer_sha256"
+    ]
+  },
+  "historic_trajectory_batch_audit": {
+    "trajectory_batch": "20261008_detector_foundation/full_v2",
+    "files": [
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000001_track.jsonl",
+        "sha256": "9aa50545318d34a43d0505276fafa48267283f665547681fcd5c2e9fcc7ef666",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000001_events.json",
+        "sha256": "09fc44de6e9e0b27b2a1f345f15cd5635fd69f625a1355937e2a1835561615bb",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000010_track.jsonl",
+        "sha256": "f748b2be474a8ab1161370184faf6b46ec30e42f75636ae5d3aa1829f15b6409",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000010_events.json",
+        "sha256": "ef4945e9582d2a4398df122484ba20ed40c065cbf42964dd6be467bb570b3dee",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000019_track.jsonl",
+        "sha256": "4cff5f469b32701de394d718da3c3ebd1a413bc8f5cc4e1da6ff97125e64bb18",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000019_events.json",
+        "sha256": "e9c3e896cdfee9ee62534ca9c85e3790b0cb7001172d487bf0fb57969d88d2e8",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000028_track.jsonl",
+        "sha256": "57f1738980e918d416f60f39f02593597030df27e51601164977221d29e15b22",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000028_events.json",
+        "sha256": "9fad0801962ff1fd6b8f6d45ceb7c75f4c5fc9ca6c1827f9cb60097f1f21e307",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000037_track.jsonl",
+        "sha256": "ede8f5c3b6f1ca2bfe442a2fe0da9dfa8c1740c0b58cf7dc5bac0943067d074f",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000037_events.json",
+        "sha256": "eb3905080f6f8306fc3614b3d374b09d5585e892f2cc16e07685cd823d97d8fb",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000038_track.jsonl",
+        "sha256": "3a0264d789fba85045cb053913afd3230139ff404a5155a519e35adefd7ee483",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000038_events.json",
+        "sha256": "ae634863b8aeccf1814772dca97f69fea30ffa72a7c7928b05b42722146f1ef7",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000047_track.jsonl",
+        "sha256": "97bef0c26e43d1b6e7f8ee0e71bd144bdb9b9afde524d822359ea44a383836b0",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000047_events.json",
+        "sha256": "adeaa15555190cd310823c61ddb565b3671f9dc09a4db22a864c074f0181222f",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000057_track.jsonl",
+        "sha256": "2b25215de517e6dae884df49de03f3e8d8a86e9d40514093664799be464930be",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000057_events.json",
+        "sha256": "e78459fcf64f0cc138876341fec4157fa14990c985c0bce4d161f9432f6a59dc",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000066_track.jsonl",
+        "sha256": "7f10b60547d3433a3994e49afa41cbc0df8350d7f4d19558a99afeb61e85f26a",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000066_events.json",
+        "sha256": "f7a30192eeb470b915160e59c568af98e7fe8f00128936546370b2b9c882f042",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000075_track.jsonl",
+        "sha256": "43b23b1a1a6574022932bbc87ec14d70ba4f1692bbd356f115b0657fd6dc1d43",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000075_events.json",
+        "sha256": "5ce16b0b093ce008cd443e1fdeea2efe66e3801c2bc1b3f774be76ec0084e280",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000085_track.jsonl",
+        "sha256": "f9c68947bca181af08a493d1c7cec2262d7beb7fea497757c35a87f1c80d202f",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000085_events.json",
+        "sha256": "5c4b1538c9fd32387dee2bdbe4d0d754ee989db00b0367df49fcd7959a0dbf69",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000094_track.jsonl",
+        "sha256": "c82bd0ab71ea0155270772659edadf6feea5b7b7f3b14d8b70141599e8680de0",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000094_events.json",
+        "sha256": "f70a09f48b35bb7f6a2af30c867257628046394ec0b76f150302fb81090402f3",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000095_track.jsonl",
+        "sha256": "482bbae25d30a50c16f7c27c5776b556b1019ec285a9631641a176259c37dfc0",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000095_events.json",
+        "sha256": "3e75246d022b943001968ce7af9e8b2e843beeb2698ee71aecc3c1077c8ef00c",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000106_track.jsonl",
+        "sha256": "25e25695f69cb02955da50bd515405d3be319ace39ae060df45d46e7dcf67ebc",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000106_events.json",
+        "sha256": "51a2b9da8548c9dae654a5aa6820e18033846b89bbe635ad489a64a4ee75a4e6",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000117_track.jsonl",
+        "sha256": "046107ef1a9d730dd99b9a03d1768c3bae4d5007128d6a553ffb4618575bd16c",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/v000117_events.json",
+        "sha256": "d19d8da5978a6051471ae8837d70ce826bab8f498fc5a9f2952875ef3be24ee4",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_with_ours_public/diagnostics/effective_config.json",
+        "sha256": "e62c29797ab1de2546a192c4a3602a48837a1f44445c84d62e31afdd889b55c5",
+        "receipt_match": true
+      },
+      {
+        "path": "experiments/20261008_detector_foundation/runs/full_v2/official_native_public/predictions.jsonl",
+        "sha256": "5d0d48f7c9d922999832fa08d58a2005691926bee1dea6d8d489f84a8001c7ef",
+        "receipt_match": true
+      }
+    ],
+    "videos": [
+      {
+        "video_id": "v000001",
+        "angle": "0度",
+        "frames": 125,
+        "rows": 125,
+        "contiguous": true,
+        "visible": 98,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000010",
+        "angle": "0度",
+        "frames": 116,
+        "rows": 116,
+        "contiguous": true,
+        "visible": 97,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000019",
+        "angle": "0度",
+        "frames": 178,
+        "rows": 178,
+        "contiguous": true,
+        "visible": 136,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000028",
+        "angle": "0度",
+        "frames": 101,
+        "rows": 101,
+        "contiguous": true,
+        "visible": 67,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000037",
+        "angle": "0度",
+        "frames": 95,
+        "rows": 95,
+        "contiguous": true,
+        "visible": 79,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000038",
+        "angle": "45度",
+        "frames": 197,
+        "rows": 197,
+        "contiguous": true,
+        "visible": 138,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000047",
+        "angle": "45度",
+        "frames": 89,
+        "rows": 89,
+        "contiguous": true,
+        "visible": 54,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000057",
+        "angle": "45度",
+        "frames": 131,
+        "rows": 131,
+        "contiguous": true,
+        "visible": 123,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000066",
+        "angle": "45度",
+        "frames": 113,
+        "rows": 113,
+        "contiguous": true,
+        "visible": 81,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000075",
+        "angle": "45度",
+        "frames": 68,
+        "rows": 68,
+        "contiguous": true,
+        "visible": 64,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000085",
+        "angle": "45度",
+        "frames": 208,
+        "rows": 208,
+        "contiguous": true,
+        "visible": 168,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000094",
+        "angle": "45度",
+        "frames": 98,
+        "rows": 98,
+        "contiguous": true,
+        "visible": 70,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000095",
+        "angle": "90度",
+        "frames": 221,
+        "rows": 221,
+        "contiguous": true,
+        "visible": 210,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000106",
+        "angle": "90度",
+        "frames": 191,
+        "rows": 191,
+        "contiguous": true,
+        "visible": 143,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      },
+      {
+        "video_id": "v000117",
+        "angle": "90度",
+        "frames": 178,
+        "rows": 178,
+        "contiguous": true,
+        "visible": 161,
+        "tail_missing": true,
+        "tail_reason": "official_ch1_tail_unobserved",
+        "finite_visible": true
+      }
+    ],
+    "total_frames": 2109,
+    "all_receipt_match": true,
+    "table_keys": [
+      "events",
+      "diagnostics"
+    ],
+    "auxiliary": {
+      "experiments/20261011_e03_official_trial/runs/r_fixed12/event_diagnostics.json": {
+        "exists": false,
+        "sha256": null
+      },
+      "experiments/20261011_e03_official_trial/analysis/interactions_v1.json": {
+        "exists": false,
+        "sha256": null
+      },
+      "experiments/20261013_e06_official_trial/runs/fixed_v001/E06_v001/predictions.jsonl": {
+        "exists": false,
+        "sha256": null
+      },
+      "experiments/20261013_e03_e06_combo/runs/fixed_v001/event_diagnostics.json": {
+        "exists": false,
+        "sha256": null
+      },
+      "experiments/20261013_e03_e06_combo/analysis/output_identity.json": {
+        "exists": false,
+        "sha256": null
+      }
+    },
+    "effective_config": {
+      "backend": "official_tensorrt_cached_frozen_lazy_v3",
+      "event_mode": "independent_wrists",
+      "config": {
+        "event_mode": "independent_wrists",
+        "ball": {
+          "path": "weights/table_contact/ball_epoch8.pth",
+          "sha256": "5124f94424987454f2f4b4db9c541542c35bc93c774379e7073de76844752c20",
+          "selected_epoch": 8,
+          "public_gt_used_for_training": false,
+          "public_gt_used_for_selection": false
+        },
+        "table": {
+          "path": "weights/table_contact/table_epoch4.pth",
+          "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+          "selected_epoch": 4,
+          "public_gt_used_for_training": false,
+          "public_gt_used_for_selection": false
+        },
+        "ball_threshold": 0.7,
+        "batch_size": 4,
+        "step": 1,
+        "amp": true,
+        "table_sample_frames": [
+          0,
+          12,
+          24
+        ],
+        "table_confidence": 0.5,
+        "table_agreement_iou": 0.5,
+        "table_padding_at_1080": 20,
+        "independent_side_points": 3,
+        "independent_min_original_points": 2,
+        "independent_thresholds": "unchanged BounceConfig impulse=2.5, turn=8 degrees",
+        "event_development_public_gt_used": true,
+        "public_parameter_sweep": false,
+        "pose": {
+          "path": "weights/table_contact/keypoints_coco.pth",
+          "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+          "source_url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+          "batch_size": 4,
+          "person_confidence": 0.9,
+          "joint_score_relative_to_median": 0.5,
+          "minimum_forearm_pixels_at_480": 8,
+          "wrist_distance_over_forearm": 0.5
+        }
+      },
+      "lazy_config": {
+        "frozen_v2_config_sha256": "e19943d47bbd02852a7a2d2f724107e131d74317615c84f6745c2cbd789502df",
+        "batch_size": 4,
+        "event_mode": "independent_wrists",
+        "change": "Skip wrist-model queries for candidates suppressed by earlier accepted events; preserve scores, thresholds and output coordinates",
+        "training": false,
+        "sg_enabled": false,
+        "quadratic_ranking_enabled": false
+      },
+      "config_ball_entry_role": "A0 comparison reference only; trained ball weight NOT loaded",
+      "actual_ball": {
+        "path": "/mnt/storage/participant/pingpang/participant/weights/ball.onnx",
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "detector": "unchanged participant.ball_detector.BallDetector",
+        "frame_alignment": "received_fid-1; negative prefill discarded; final original row missing",
+        "final_frame_padding": false,
+        "heatmap_threshold": 0.7
+      },
+      "event_methods_inherited_from": "participant.contact_lazy_v3.solution.Solution",
+      "table_pose_weights_unchanged": true,
+      "runtime_external_experiment_paths": false,
+      "runtime_code_root": "/mnt/storage/participant/pingpang/participant",
+      "engine_cache": "/mnt/storage/experiments/20261008_detector_foundation/runs/full_v2/official_native_external/trt_cache",
+      "event_development_public_gt_used": true,
+      "training": false
+    },
+    "manifest_sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+  },
+  "batch_separation": {
+    "full_v001": "47 receipt entries matched, including predictions and candidate-level event diagnostics; no complete per-frame trajectory in inspected evidence.",
+    "historic_full_v2": "15 official-detector tracks, 2109 rows, 1689 visible and 420 missing; 32 associated files matched historical receipt.",
+    "interchangeability": "Not established. Do not attach historical full_v001 scores to an unrun replay on older tracks.",
+    "timestamp_mapping": "Tracks have no direct timestamp field; frameclock/manifest mapping not frozen.",
+    "prefill": "Inspected first sample frame0 is missing; not asserted for every video.",
+    "tail": "All 15 tracks end missing with official_ch1_tail_unobserved; do not infer a new final frame."
+  },
+  "labels": {
+    "source": "experiments/20261007_tcn_controlled_trial",
+    "training": {
+      "clips": 99,
+      "frames": 13989,
+      "events": 922,
+      "bounce_kind1": 472,
+      "racket_kind2": 450,
+      "unknown_intervals": 117
+    },
+    "proxy_holdout": {
+      "clips": 9,
+      "frames": 1261,
+      "events": 83,
+      "bounce_kind1": 44,
+      "racket_kind2": 39,
+      "unknown_intervals": 5
+    },
+    "semantics": "Each (kind,a,b) denotes one event somewhere inside the interval; timestamps derived from original timestamps_seconds[a/b], not exact contact frame GT.",
+    "code_evidence": [
+      "code/freeze_labels.py:19",
+      "code/freeze_labels.py:53",
+      "code/train.py:143"
+    ],
+    "quality": "Agent-adjudicated or weak/tentative labels, not independently verified human contact boundaries. Unknown intervals are not negatives.",
+    "grouping": {
+      "development_proxy": [
+        "03",
+        "08",
+        "11",
+        "15"
+      ],
+      "confirmation_proxy": [
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "match_independence": "unverified; directory proxy only"
+    },
+    "compatibility": "External 720p inputs cannot be passed unchanged into E06 v001's 25 FPS, 1920x1080 contract."
+  },
+  "blocking_scope": "Five original replay dependency paths returned is_file=false. No claim of exhaustive absence of copies everywhere on server.",
+  "next_options": [
+    "Provide original missing files with provenance/receipts.",
+    "Authorize a separately recorded CPU replay baseline from verified older official tracks after tool/source verification; do not reuse full_v001 scores.",
+    "Authorize only limited full_v001 output/candidate diagnostics; this does not complete full R0 or admit automatic segmentation."
+  ],
+  "ssh_session_closed": true
+}
