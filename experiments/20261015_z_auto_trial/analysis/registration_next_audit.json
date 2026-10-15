@@ -1,0 +1,74 @@
+{
+  "audit_date": "2026-10-15",
+  "basis": "v004 frozen candidate; local audit only",
+  "verified_raw_files": 167,
+  "profile_run": "registration_cost_audit_v001",
+  "profile_percentages": {
+    "sift_create_sec": 0.009871772015536693,
+    "features_sec": 92.90650189192438,
+    "forward_match_sec": 3.0696755675641816,
+    "reverse_match_sec": 3.116555221688134,
+    "fit_other_sec": 0.8973955468077692
+  },
+  "reference_availability_groups": {
+    "last": [
+      "v000001",
+      "v000010"
+    ],
+    "middle": [
+      "v000019",
+      "v000038",
+      "v000085",
+      "v000095",
+      "v000106",
+      "v000117"
+    ],
+    "three_quarters": [
+      "v000028",
+      "v000037"
+    ]
+  },
+  "current_median_infer_sec": 54.4,
+  "frames": 2109,
+  "seconds_to_50fps_if_accuracy_unchanged": 12.219999999999999,
+  "scenarios_not_predictions": [
+    {
+      "seconds_saved": 0,
+      "fps": 38.768382352941174,
+      "total_public_local": 76.46849648950489
+    },
+    {
+      "seconds_saved": 2,
+      "fps": 40.24809160305344,
+      "total_public_local": 77.19325204058029
+    },
+    {
+      "seconds_saved": 4,
+      "fps": 41.845238095238095,
+      "total_public_local": 77.97552787348705
+    },
+    {
+      "seconds_saved": 8,
+      "fps": 45.452586206896555,
+      "total_public_local": 79.74239225470753
+    }
+  ],
+  "decision": "One bounded independent v005 streaming registration prototype; same computations and references; evaluate complete latency, do not promise 50 FPS",
+  "execution_boundary": "Audit complete; wait for user to switch back to execution model",
+  "candidate_implemented": false,
+  "new_full_inference_runs": 0,
+  "new_model_forwards": 0,
+  "training_runs": 0,
+  "ssh_calls": 0,
+  "protected_154_read": false,
+  "opencv_sources": [
+    "https://github.com/opencv/opencv/blob/4.11.0/modules/features2d/src/sift.dispatch.cpp",
+    "https://github.com/opencv/opencv/blob/4.11.0/modules/features2d/src/matchers.cpp"
+  ],
+  "profile_run_status": {
+    "status": "ok",
+    "started_at": "2026-10-15T13:47:29.177627+08:00",
+    "exit_code": 0,
+    "finished_at": "2026-10-15T13:47:57.642031+08:00"
+  }
+}

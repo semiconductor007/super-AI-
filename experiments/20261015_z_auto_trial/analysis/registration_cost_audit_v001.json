@@ -1,0 +1,603 @@
+{
+  "scope": "Local CPU audit only; sampled serial calls, not server or full FPS",
+  "opencv": "4.10.0",
+  "cv_threads": 1,
+  "workers": 1,
+  "event_GT_read": false,
+  "protected_154_read": false,
+  "model_forward_count": 0,
+  "server_access": false,
+  "source_manifest_sha256": "2348433c740edab522aaa5e920bb91790f2791c006a965db0776361ea65a3b3c",
+  "sample_rule": "First, middle, last eligible nonreference frame per supported video",
+  "script_sha256": "34aba395e79fb72cee13ef856bfe70c854d1b847c6e75e1a63c69fc2b2c66785",
+  "videos": [
+    {
+      "video_id": "v000001",
+      "input_sha256": "ed5278e0de96c9f113f013693ae4a442ebcd8d2e624047fee287b29a74252bc8",
+      "diagnostic_sha256": "2cbcb96c86191fdc74bd466e1dc4cb5a3c54e46124a7be738592d1d06c9d8f96",
+      "reference_frame": 124,
+      "reference_features": 363,
+      "reference_sift_create_sec": 0.002408599990303628,
+      "reference_features_sec": 0.26145370000449475,
+      "eligible_registration_frames": 98,
+      "upper_support_registration_frames": 98,
+      "sample_frames": [
+        2,
+        66,
+        123
+      ],
+      "samples": [
+        {
+          "frame_id": 2,
+          "features": 423,
+          "reference_features": 363,
+          "sift_create_sec": 0.00039879999530967325,
+          "features_sec": 0.2103369999967981,
+          "fit_total_sec": 0.02481479999551084,
+          "forward_match_sec": 0.008478999996441416,
+          "reverse_match_sec": 0.006688900000881404,
+          "fit_other_sec": 0.009646899998188019,
+          "ratio_unique_reference_count": 153,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 66,
+          "features": 446,
+          "reference_features": 363,
+          "sift_create_sec": 1.2499993317760527e-05,
+          "features_sec": 0.21405789999698754,
+          "fit_total_sec": 0.013709899998502806,
+          "forward_match_sec": 0.005871300003491342,
+          "reverse_match_sec": 0.0057948999892687425,
+          "fit_other_sec": 0.0020437000057427213,
+          "ratio_unique_reference_count": 163,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 123,
+          "features": 346,
+          "reference_features": 363,
+          "sift_create_sec": 1.2999997125007212e-05,
+          "features_sec": 0.22107279999181628,
+          "fit_total_sec": 0.011225399997783825,
+          "forward_match_sec": 0.003921600000467151,
+          "reverse_match_sec": 0.00548119998711627,
+          "fit_other_sec": 0.0018226000102004036,
+          "ratio_unique_reference_count": 287,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000010",
+      "input_sha256": "7fb76ebd89b9a68b36cb5af147b2347132be7748e08d61fbb8290a98246aeb67",
+      "diagnostic_sha256": "6cf0ed91184255526fb6a72e34f042cbba6bc37ad6c20ff698570bcbec561fdc",
+      "reference_frame": 115,
+      "reference_features": 281,
+      "reference_sift_create_sec": 1.7300000763498247e-05,
+      "reference_features_sec": 0.2447857999941334,
+      "eligible_registration_frames": 97,
+      "upper_support_registration_frames": 97,
+      "sample_frames": [
+        4,
+        64,
+        114
+      ],
+      "samples": [
+        {
+          "frame_id": 4,
+          "features": 380,
+          "reference_features": 281,
+          "sift_create_sec": 1.4899997040629387e-05,
+          "features_sec": 0.23028689999773633,
+          "fit_total_sec": 0.00795849999121856,
+          "forward_match_sec": 0.003543400001944974,
+          "reverse_match_sec": 0.0032605000014882535,
+          "fit_other_sec": 0.001154599987785332,
+          "ratio_unique_reference_count": 35,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 64,
+          "features": 374,
+          "reference_features": 281,
+          "sift_create_sec": 8.700008038431406e-06,
+          "features_sec": 0.2412756999983685,
+          "fit_total_sec": 0.008769099993514828,
+          "forward_match_sec": 0.004067600006237626,
+          "reverse_match_sec": 0.003254199997172691,
+          "fit_other_sec": 0.0014472999901045114,
+          "ratio_unique_reference_count": 37,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 114,
+          "features": 304,
+          "reference_features": 281,
+          "sift_create_sec": 9.2999980552122e-06,
+          "features_sec": 0.2522634999913862,
+          "fit_total_sec": 0.008343800000147894,
+          "forward_match_sec": 0.0030442999996012077,
+          "reverse_match_sec": 0.0032415000023320317,
+          "fit_other_sec": 0.0020579999982146546,
+          "ratio_unique_reference_count": 181,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000019",
+      "input_sha256": "204dbc4ed26807e7e9423025dafe5b977e6cd76a5e9ba4bd9f207216d1d599f4",
+      "diagnostic_sha256": "604b50a745711659e57e2d0f14c339899b4880e157a7eac9ae29d47224823f15",
+      "reference_frame": 89,
+      "reference_features": 302,
+      "reference_sift_create_sec": 2.510000194888562e-05,
+      "reference_features_sec": 0.2683113999955822,
+      "eligible_registration_frames": 134,
+      "upper_support_registration_frames": 130,
+      "sample_frames": [
+        3,
+        102,
+        173
+      ],
+      "samples": [
+        {
+          "frame_id": 3,
+          "features": 262,
+          "reference_features": 302,
+          "sift_create_sec": 1.5199999324977398e-05,
+          "features_sec": 0.23684899999352638,
+          "fit_total_sec": 0.006073399999877438,
+          "forward_match_sec": 0.0024927000049501657,
+          "reverse_match_sec": 0.002382999999099411,
+          "fit_other_sec": 0.0011976999958278611,
+          "ratio_unique_reference_count": 36,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 102,
+          "features": 264,
+          "reference_features": 302,
+          "sift_create_sec": 9.000010322779417e-06,
+          "features_sec": 0.23246720001043286,
+          "fit_total_sec": 0.007967500001541339,
+          "forward_match_sec": 0.003093599996645935,
+          "reverse_match_sec": 0.0032287999929394573,
+          "fit_other_sec": 0.0016451000119559467,
+          "ratio_unique_reference_count": 78,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 173,
+          "features": 297,
+          "reference_features": 302,
+          "sift_create_sec": 1.0400006431154907e-05,
+          "features_sec": 0.21670689999882597,
+          "fit_total_sec": 0.006848000004538335,
+          "forward_match_sec": 0.0027163999911863357,
+          "reverse_match_sec": 0.0026577999960863963,
+          "fit_other_sec": 0.001473800017265603,
+          "ratio_unique_reference_count": 40,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000028",
+      "input_sha256": "7f5d67250a3e6ba66a56571a2e4813e7873c379ba193e1e879c71835e762b13e",
+      "diagnostic_sha256": "be0736cd06c557f341204ddebcac78adf959bc476affc8918bed8ffe30f86d23",
+      "reference_frame": 75,
+      "reference_features": 363,
+      "reference_sift_create_sec": 2.099999983329326e-05,
+      "reference_features_sec": 0.2530416000081459,
+      "eligible_registration_frames": 66,
+      "upper_support_registration_frames": 60,
+      "sample_frames": [
+        8,
+        66,
+        99
+      ],
+      "samples": [
+        {
+          "frame_id": 8,
+          "features": 351,
+          "reference_features": 363,
+          "sift_create_sec": 1.2400007108226418e-05,
+          "features_sec": 0.23122539999894798,
+          "fit_total_sec": 0.010832899992237799,
+          "forward_match_sec": 0.00513229999342002,
+          "reverse_match_sec": 0.004110599998966791,
+          "fit_other_sec": 0.0015899999998509884,
+          "ratio_unique_reference_count": 118,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 66,
+          "features": 325,
+          "reference_features": 363,
+          "sift_create_sec": 1.0100004146806896e-05,
+          "features_sec": 0.23232189999544062,
+          "fit_total_sec": 0.010987200003000908,
+          "forward_match_sec": 0.0043080000032205135,
+          "reverse_match_sec": 0.004615500001818873,
+          "fit_other_sec": 0.002063699997961521,
+          "ratio_unique_reference_count": 136,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 99,
+          "features": 341,
+          "reference_features": 363,
+          "sift_create_sec": 1.3199998647905886e-05,
+          "features_sec": 0.27192819998890627,
+          "fit_total_sec": 0.01203220000024885,
+          "forward_match_sec": 0.00543380000453908,
+          "reverse_match_sec": 0.005007699990528636,
+          "fit_other_sec": 0.0015907000051811337,
+          "ratio_unique_reference_count": 106,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000037",
+      "input_sha256": "cff626fe8bac5c1dbdcb8a90a03ac240880fc7615be27104ceb8df2d847bbd27",
+      "diagnostic_sha256": "bedb41d49a4dfbb38e999ee49b66c7b2898e606704782aa354fcc125b44cc83a",
+      "reference_frame": 71,
+      "reference_features": 503,
+      "reference_sift_create_sec": 1.7099999240599573e-05,
+      "reference_features_sec": 0.23671179999655578,
+      "eligible_registration_frames": 79,
+      "upper_support_registration_frames": 79,
+      "sample_frames": [
+        5,
+        49,
+        93
+      ],
+      "samples": [
+        {
+          "frame_id": 5,
+          "features": 462,
+          "reference_features": 503,
+          "sift_create_sec": 1.4699995517730713e-05,
+          "features_sec": 0.2919170000095619,
+          "fit_total_sec": 0.026128400000743568,
+          "forward_match_sec": 0.011771000004955567,
+          "reverse_match_sec": 0.011880899997777306,
+          "fit_other_sec": 0.002476499998010695,
+          "ratio_unique_reference_count": 163,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 49,
+          "features": 474,
+          "reference_features": 503,
+          "sift_create_sec": 1.3800003216601908e-05,
+          "features_sec": 0.2712487999961013,
+          "fit_total_sec": 0.019397700001718476,
+          "forward_match_sec": 0.009132799998042174,
+          "reverse_match_sec": 0.008018900000024587,
+          "fit_other_sec": 0.002246000003651716,
+          "ratio_unique_reference_count": 171,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 93,
+          "features": 369,
+          "reference_features": 503,
+          "sift_create_sec": 1.2799995602108538e-05,
+          "features_sec": 0.21797789999982342,
+          "fit_total_sec": 0.014378499996382743,
+          "forward_match_sec": 0.006123300001490861,
+          "reverse_match_sec": 0.006150000001071021,
+          "fit_other_sec": 0.002105199993820861,
+          "ratio_unique_reference_count": 141,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000038",
+      "input_sha256": "a0e8f4f41257ed2d8137385e3ad45bacc7ea441fdb27c7089e06bb2d50b53d2a",
+      "diagnostic_sha256": "1151433b801ed4850a26c2010630b1101ffe126ccc847ca197e4d0d4462248a5",
+      "reference_frame": 98,
+      "reference_features": 606,
+      "reference_sift_create_sec": 2.239999594166875e-05,
+      "reference_features_sec": 0.2323906999954488,
+      "eligible_registration_frames": 134,
+      "upper_support_registration_frames": 129,
+      "sample_frames": [
+        1,
+        100,
+        195
+      ],
+      "samples": [
+        {
+          "frame_id": 1,
+          "features": 591,
+          "reference_features": 606,
+          "sift_create_sec": 1.6900012269616127e-05,
+          "features_sec": 0.2690351000055671,
+          "fit_total_sec": 0.03336450000642799,
+          "forward_match_sec": 0.015821799999685027,
+          "reverse_match_sec": 0.014769599991268478,
+          "fit_other_sec": 0.0027731000154744834,
+          "ratio_unique_reference_count": 143,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 100,
+          "features": 589,
+          "reference_features": 606,
+          "sift_create_sec": 1.4399993233382702e-05,
+          "features_sec": 0.30492389999562874,
+          "fit_total_sec": 0.03932289998920169,
+          "forward_match_sec": 0.018432400000165217,
+          "reverse_match_sec": 0.017850399992312305,
+          "fit_other_sec": 0.003040099996724166,
+          "ratio_unique_reference_count": 322,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 195,
+          "features": 559,
+          "reference_features": 606,
+          "sift_create_sec": 1.3700002455152571e-05,
+          "features_sec": 0.2775318000058178,
+          "fit_total_sec": 0.025865600007819012,
+          "forward_match_sec": 0.01122169999871403,
+          "reverse_match_sec": 0.012633699996513315,
+          "fit_other_sec": 0.0020102000125916675,
+          "ratio_unique_reference_count": 203,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000085",
+      "input_sha256": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a",
+      "diagnostic_sha256": "d3133c5da2749d0c182d8b7f71591a9f0206004c4702ed7b60c7c636c8c725b1",
+      "reference_frame": 104,
+      "reference_features": 477,
+      "reference_sift_create_sec": 1.7400001524947584e-05,
+      "reference_features_sec": 0.22922509998898022,
+      "eligible_registration_frames": 160,
+      "upper_support_registration_frames": 158,
+      "sample_frames": [
+        1,
+        109,
+        206
+      ],
+      "samples": [
+        {
+          "frame_id": 1,
+          "features": 740,
+          "reference_features": 477,
+          "sift_create_sec": 1.5099998563528061e-05,
+          "features_sec": 0.24224799999501556,
+          "fit_total_sec": 0.026750200006063096,
+          "forward_match_sec": 0.012537200003862381,
+          "reverse_match_sec": 0.011979799994151108,
+          "fit_other_sec": 0.0022332000080496073,
+          "ratio_unique_reference_count": 228,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 109,
+          "features": 502,
+          "reference_features": 477,
+          "sift_create_sec": 1.0200004908256233e-05,
+          "features_sec": 0.2273325999994995,
+          "fit_total_sec": 0.024785400004475378,
+          "forward_match_sec": 0.011667899991152808,
+          "reverse_match_sec": 0.01065789999847766,
+          "fit_other_sec": 0.0024596000148449093,
+          "ratio_unique_reference_count": 297,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 206,
+          "features": 484,
+          "reference_features": 477,
+          "sift_create_sec": 9.300012607127428e-06,
+          "features_sec": 0.222274900006596,
+          "fit_total_sec": 0.01924009999493137,
+          "forward_match_sec": 0.008072799988440238,
+          "reverse_match_sec": 0.009309200002462603,
+          "fit_other_sec": 0.001858100004028529,
+          "ratio_unique_reference_count": 260,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000095",
+      "input_sha256": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8",
+      "diagnostic_sha256": "2ebc541c009b2c0b1ddd834254ec938e1ab39c33b26741fda642b797fd6d0632",
+      "reference_frame": 110,
+      "reference_features": 605,
+      "reference_sift_create_sec": 2.1799991372972727e-05,
+      "reference_features_sec": 0.25191769999219105,
+      "eligible_registration_frames": 210,
+      "upper_support_registration_frames": 210,
+      "sample_frames": [
+        1,
+        109,
+        219
+      ],
+      "samples": [
+        {
+          "frame_id": 1,
+          "features": 606,
+          "reference_features": 605,
+          "sift_create_sec": 1.6000005416572094e-05,
+          "features_sec": 0.2568316999968374,
+          "fit_total_sec": 0.026319800002966076,
+          "forward_match_sec": 0.011551600007805973,
+          "reverse_match_sec": 0.011972399996011518,
+          "fit_other_sec": 0.002795799999148585,
+          "ratio_unique_reference_count": 348,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 109,
+          "features": 595,
+          "reference_features": 605,
+          "sift_create_sec": 1.2800010154023767e-05,
+          "features_sec": 0.29790580000553746,
+          "fit_total_sec": 0.03911929999594577,
+          "forward_match_sec": 0.014428499998757616,
+          "reverse_match_sec": 0.019948299988755025,
+          "fit_other_sec": 0.004742500008433126,
+          "ratio_unique_reference_count": 469,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 219,
+          "features": 578,
+          "reference_features": 605,
+          "sift_create_sec": 1.5400000847876072e-05,
+          "features_sec": 0.298170800000662,
+          "fit_total_sec": 0.037803799990797415,
+          "forward_match_sec": 0.01690650000819005,
+          "reverse_match_sec": 0.018111299999873154,
+          "fit_other_sec": 0.002785999982734211,
+          "ratio_unique_reference_count": 322,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000106",
+      "input_sha256": "28f81809e76397116aa61535e24f53dbd30e10ecbd66c80f5b186e272fbab233",
+      "diagnostic_sha256": "ec8d39aa3b42f2be79fcc2c8c6c3d2ab4857056cff4e78bc64a1178e6d6c1f5e",
+      "reference_frame": 95,
+      "reference_features": 446,
+      "reference_sift_create_sec": 2.059999678749591e-05,
+      "reference_features_sec": 0.22660440001345705,
+      "eligible_registration_frames": 141,
+      "upper_support_registration_frames": 141,
+      "sample_frames": [
+        8,
+        94,
+        178
+      ],
+      "samples": [
+        {
+          "frame_id": 8,
+          "features": 462,
+          "reference_features": 446,
+          "sift_create_sec": 2.3100001271814108e-05,
+          "features_sec": 0.2427934000006644,
+          "fit_total_sec": 0.02033359999768436,
+          "forward_match_sec": 0.00812210000003688,
+          "reverse_match_sec": 0.009812299991608597,
+          "fit_other_sec": 0.002399200006038882,
+          "ratio_unique_reference_count": 148,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 94,
+          "features": 449,
+          "reference_features": 446,
+          "sift_create_sec": 1.4000004739500582e-05,
+          "features_sec": 0.22826079999504145,
+          "fit_total_sec": 0.017549500000313856,
+          "forward_match_sec": 0.006080100007238798,
+          "reverse_match_sec": 0.00887549998878967,
+          "fit_other_sec": 0.0025939000042853877,
+          "ratio_unique_reference_count": 255,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 178,
+          "features": 366,
+          "reference_features": 446,
+          "sift_create_sec": 1.0400006431154907e-05,
+          "features_sec": 0.24154730000009295,
+          "fit_total_sec": 0.01376029998937156,
+          "forward_match_sec": 0.006000800000037998,
+          "reverse_match_sec": 0.005897799986996688,
+          "fit_other_sec": 0.0018617000023368746,
+          "ratio_unique_reference_count": 84,
+          "saved_local_registration_exact": true
+        }
+      ]
+    },
+    {
+      "video_id": "v000117",
+      "input_sha256": "0a6be22c6bc0947062e393c1ed2e73c32329c2aed43fa6297cda42f969b6e1a8",
+      "diagnostic_sha256": "7833cbb1d1bbb8f7e9af7a407f45e18e9cd5a71ae4c5877ae7af240e416f3ec3",
+      "reference_frame": 89,
+      "reference_features": 429,
+      "reference_sift_create_sec": 1.7099999240599573e-05,
+      "reference_features_sec": 0.2523912000033306,
+      "eligible_registration_frames": 160,
+      "upper_support_registration_frames": 160,
+      "sample_frames": [
+        8,
+        88,
+        173
+      ],
+      "samples": [
+        {
+          "frame_id": 8,
+          "features": 517,
+          "reference_features": 429,
+          "sift_create_sec": 2.9700007871724665e-05,
+          "features_sec": 0.22921879999921657,
+          "fit_total_sec": 0.016064600000390783,
+          "forward_match_sec": 0.008150599998771213,
+          "reverse_match_sec": 0.006257000000914559,
+          "fit_other_sec": 0.0016570000007050112,
+          "ratio_unique_reference_count": 224,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 88,
+          "features": 446,
+          "reference_features": 429,
+          "sift_create_sec": 8.999995770864189e-06,
+          "features_sec": 0.2808715999999549,
+          "fit_total_sec": 0.018872200002078898,
+          "forward_match_sec": 0.009617900010198355,
+          "reverse_match_sec": 0.007203100001788698,
+          "fit_other_sec": 0.0020511999900918454,
+          "ratio_unique_reference_count": 282,
+          "saved_local_registration_exact": true
+        },
+        {
+          "frame_id": 173,
+          "features": 520,
+          "reference_features": 429,
+          "sift_create_sec": 1.0399991879239678e-05,
+          "features_sec": 0.2365393999934895,
+          "fit_total_sec": 0.017682300007436424,
+          "forward_match_sec": 0.007662600008188747,
+          "reverse_match_sec": 0.00810069999715779,
+          "fit_other_sec": 0.0019190000020898879,
+          "ratio_unique_reference_count": 219,
+          "saved_local_registration_exact": true
+        }
+      ]
+    }
+  ],
+  "sample_stage_sums_sec": {
+    "sift_create_sec": 0.0007892000576248392,
+    "features_sec": 7.427421999964281,
+    "forward_match_sec": 0.2454056000278797,
+    "reverse_match_sec": 0.24915339988365304,
+    "fit_other_sec": 0.07174240006133914
+  },
+  "sample_count": 30,
+  "reference_queries_total": 13125,
+  "reference_queries_used_after_ratio": 5649,
+  "eligible_frames_total": 1279,
+  "upper_support_frames_total": 1262,
+  "limitations": [
+    "30 frames selected by time, not all descriptors profiled",
+    "Local OpenCV 4.10.0 serial; server 4.11.0 with 16 workers",
+    "No thread waiting or actual server stage speedup measured",
+    "No candidate implementation or new end-to-end benchmark"
+  ]
+}
