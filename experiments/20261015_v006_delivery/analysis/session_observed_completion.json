@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "evidence_kind": "prior_session_tool_observation_transcribed_at_closeout",
+  "not_a_downloaded_original_run_status": true,
+  "server_experiment_path": "/mnt/storage/experiments/20261015_v006_delivery",
+  "tested_source_commit": "46d1d38b228992fa99b6b81f628b63525e6f1672",
+  "tested_manifest_sha256": "98ab377d41ec5d25af17e0367a854a2d8acd747e94fd9ab5d3823eca8cac3648",
+  "joint_run": {
+    "path": "runs/joint_default_v001",
+    "started_at": "2026-10-15T16:32:12+08:00",
+    "official_joint_exit_code": 0,
+    "pingpang_videos": 15,
+    "pingpang_frames": 2109,
+    "pingpang_events": 114,
+    "pingpang_format_errors": 0,
+    "basketball_videos": 2,
+    "basketball_frames": 1500,
+    "basketball_format_errors": 0,
+    "outer_postcheck_status": "failed",
+    "outer_postcheck_error": "Default-entry predictions differ; inspect before adoption",
+    "shared_participant_mapping_unchanged": true,
+    "historical_comparison": {
+      "same_event_frame_keys": true,
+      "all_114_coordinates_numerically_differ": true,
+      "max_xy_distance_px": 0.967985305036816,
+      "old_engine_sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "new_engine_sha256": "4cbbf8df0693434fd93bfcd2549d815929c51f2cb81868dc416dd9c9202143ad",
+      "numerical_difference_root_cause_fully_identified": false
+    }
+  },
+  "same_engine_control": {
+    "path": "runs/same_engine_control_v001",
+    "started_at": "2026-10-15T16:42:55.413+08:00",
+    "observed_status": "ok",
+    "same_engine_predictions_byte_exact": true,
+    "all_15_raw_and_algorithm_decisions_exact": true,
+    "original_failed_postcheck_preserved": true
+  },
+  "pause_observation": {
+    "observed_at": "2026-10-15T16:45:10.288372+08:00",
+    "gpu_applications_empty_then": true,
+    "no_more_work_started": true,
+    "server_pause_record": "logs/user_pause_20261015.json"
+  },
+  "closeout_retrieval_attempt": {
+    "local_date": "2026-10-15",
+    "result": "SSH protocol banner error; no retry or GPU task started",
+    "current_power_state": "unknown",
+    "server_raw_results_downloaded": false,
+    "full_output_size_verified_locally": false
+  },
+  "training_runs": 0,
+  "task_inference_runs": 3,
+  "hidden_generalization_proven": false,
+  "platform_submission_performed": false,
+  "final_disposition": "archive_this_branch_and_wait_for_user_to_identify_teammate_version"
+}

@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-当前已完整测速的融合候选为experiments/20261015_z_auto_trial/versions/v006；采用的2D和原官方默认入口状态以STATUS.md为准。方式一交付适配在experiments/20261015_v006_delivery/versions/v001，完整说明与实际验收状态见该实验记录和交付说明.md；联合验收未完成前不能当正式提交包。Git不含大权重，完整交付ZIP及资产SHA在该实验记录，原数据/环境仍须按官方要求提供。
+本分支的v006工作已收尾归档，源码保留在experiments/20261015_z_auto_trial/versions/v006，默认入口适配在experiments/20261015_v006_delivery/versions/v001。[收尾说明](experiments/20261015_v006_delivery/收尾说明.md)记录官方联合脚本完成、原历史对照失败及同引擎补充对照通过的边界。原始服务器日志尚未取回，不标正式提交验收全部完成。完整代码和6资产ZIP留在本地，路径/SHA见analysis/closeout_receipt.json；Git只含源码和小文档。原默认与已采用2D保持，拟接手的队友版本尚待用户指定，本轮未合并或切换基线。
 
 ### 历史候选复现记录（非当前交付入口）
 
