@@ -96,7 +96,7 @@ def main():
                                'AutoZ also executes the complete 2D shadow path',
                                'Public development data, not hidden generalization evidence'])
     output = e / 'analysis/merger_performance_audit.json'
-    with output.open('x', encoding='utf-8') as stream:
+    with output.open('x', encoding='utf-8', newline='\n') as stream:
         json.dump(result, stream, ensure_ascii=False, indent=2)
         stream.write('\n')
     print(json.dumps({k: v for k, v in result.items() if k not in ['videos', 'scores']}, ensure_ascii=False, indent=2))
