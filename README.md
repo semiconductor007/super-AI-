@@ -29,6 +29,10 @@
 
 ## 重现当前候选
 
+当前已完整测速的融合候选为experiments/20261015_z_auto_trial/versions/v006；采用的2D和原官方默认入口状态以STATUS.md为准。方式一交付适配在experiments/20261015_v006_delivery/versions/v001，完整说明与实际验收状态见该实验记录和交付说明.md；联合验收未完成前不能当正式提交包。Git不含大权重，完整交付ZIP及资产SHA在该实验记录，原数据/环境仍须按官方要求提供。
+
+### 历史候选复现记录（非当前交付入口）
+
 先阅读 experiments/20261002_sg_timefit/实验记录.md。当前显式入口为participant.contact_lazy_v3.solution:Solution，按需姿态查询继承内层table_contact_v2模块与三个原有权重，不需要experiments/作为运行依赖。新配置为participant/pingpang/participant/configs/contact_lazy_v3.json，冻结v2配置哈希；三个权重位于同层weights/table_contact/，来源和SHA256见上一轮20261002_contact_geometry/analysis/packaged_weights.json。本轮没有训练或更换模型。篮球同名入口转接原官方参考Solution。
 
 环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
