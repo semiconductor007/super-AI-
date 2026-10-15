@@ -1,0 +1,40 @@
+{
+  "started_at": "2026-10-16T01:15:26.796964+08:00",
+  "base_commit": "d90ec21f9b874fda647f4d7e9deeb97751b02f77",
+  "fixed": {
+    "hypothesis": "Appearance may reduce identity fragmentation/mixing that survived pure motion A; do not claim pretrained pedestrian performance transfers to basketball",
+    "base": "A, unchanged official filtered detections and all lifecycle thresholds",
+    "model": "author OSNet_x0_25, MSMT17 train split same-domain checkpoint, 256x128 RGB ImageNet mean/std,512D unit embedding",
+    "source_checkpoint_sha256": "6f57607fed9f502b9efed546108132ee715df5a5b6e6932c6269bacb47f59f99",
+    "our_training": 0,
+    "association": "BoT-style high-score first association only: IoU-distance<=.5, cosine-distance/2<=.25, min(original fused IoU cost, appearance cost); EMA alpha.9",
+    "no_changes": "No GMC, no scene gate, no new birth/low-score/lost-buffer/output rule",
+    "selection": "Single published-style configuration fixed before new dev outputs. Train-side6-game retrieval diagnostics, no dev threshold sweep",
+    "checks": "Strict author checkpoint load; PyTorch/ORT batch1/2 output parity; absent appearance6750-frame exact A parity; known-answer cost masks",
+    "inference": "Pixels/detector boxes only; no GT/game/frame branch; no experiments-directory runtime dependency",
+    "dev": "one fixed9-video regression, already-used development set, not independent generalization evidence",
+    "holdout": "eight eligible clips untouched"
+  },
+  "hashes": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\appearance.py": "3f05f7a05bd98fc71de3fa02e0ffbf4a9f683526fb2a0d44b7058d7d1852e456",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\byte_tracker.py": "9ca33c33465ca0dae2814de2aa537410f6a72c82c7e3e63a9327f9e246f35ee1",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\embedder.py": "76253168d7557679abeff185d80f36063df48250a717a60f3b6a8e8ff7ef39b2",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\LICENSE_BOT_SORT": "12a15474ca15cec568da311e6cd89e593e3cd2bb5b790e75b90e1608306a3a5f",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\LICENSE_OSNET": "3ac8ce2a83d170cb1c7c84152e0c1faca1f187794303514383960d2441716247",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\model_card.json": "8c9ed0f93223f9f407e568b746aeb90310e0f1276a51f4bee3098f7fb1a5040d",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\PROVENANCE.md": "75ac0ff2373ff6e6ff8aeb250721ce7f9339d9706e1c471b47f315c6f2ddec10",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\README.md": "f7d5ab288c9d2bdfc5f3e3ead212a5e33d84ff4884241c9641f5f633a3df3515",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\solution.py": "28e7cdff39fab4535c8d66da9b79f45ced46b8ff161b090c741857d0462ce4b1",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_v1\\__init__.py": "78acfbcd11ba5c6b0c52a224e0236a0d06a52aed8931f3989c71b8b4dc225f78",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\run_reid.py": "a29b70297ec7f547c81e64cb5e756a8d379968f7f16f06c082018d535501ffd1",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\standard_metrics.py": "142bb8bbb0d11f58fed8dd1ac39beac398301cc16e338d9bf1f1f996e24b129c",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\reid_protocol.json": "53e155a1bd7d3e9179d6d55ae14d49bd46736cfbeab33673875fe413d68d0e17",
+    "D:\\Projects\\AI+plan\\basketball_internal_dev_20261015\\runs\\C1_dev_fixed\\detections.jsonl": "5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea",
+    "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\models\\OSNet_author_export_v2\\osnet_x0_25_msmt17.onnx": "95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90",
+    "D:\\Projects\\AI+plan\\basketball_recovery_ocsort_20261015\\runs\\fixed_AB\\A_recovery\\predictions.jsonl": "df29b0c84695e4366d20bc1e997786004f19ebbeff886fabe3aa58a93173cd74",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\manifest.json": "514db5d5c27bcca489b1c61a1a8bd9254ca1bbf9acdb7cff4b67dedb3cc6528c",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev\\gt.jsonl": "2d3843ff7de974702e5b3576c4492da3f6befe8ae23fffaf91557492ca1fdc59"
+  },
+  "model_sha256": "95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90",
+  "timing": "Actual decode/ReID+cached detection tracking, excludes detector, NOT full inference speed"
+}

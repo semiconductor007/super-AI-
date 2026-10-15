@@ -1,0 +1,22 @@
+{
+  "entrypoint": "participant.bb_reid_v1.solution:Solution",
+  "status": "experimental; fixed dev IDF1 +1.00pp, FN-4 FP+8 IDSW-5; not adopted as final",
+  "weight": "weights/osnet_x0_25_msmt17.onnx",
+  "weight_sha256": "95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90",
+  "local_weight": "D:/Projects/AI+plan/basketball_optimization_20261016/models/OSNet_author_export_v2/osnet_x0_25_msmt17.onnx",
+  "source": "KaiyangZhou/deep-person-reid, author OSNet_x0_25 same-domain MSMT17 train split checkpoint",
+  "source_checkpoint_sha256": "6f57607fed9f502b9efed546108132ee715df5a5b6e6932c6269bacb47f59f99",
+  "source_commit": "f8cd150fdf77e8d9e1ed143b7f308c2c609ded50",
+  "our_training": 0,
+  "export": "torch2.1.2+cpu, ONNXopset13 dynamic batch, original512Dembedding no classifier, ORT1.18.1 parity",
+  "input": ["batch",3,256,128],
+  "preprocess": "RGB bilinear crop, ImageNet mean/std, unit-length embedding",
+  "association": "high-score phase only, proximity IoU-distance<=.5, embedding cosine-distance/2<=.25, EMA.9, mincost",
+  "our_dev_used_for_model_training": false,
+  "holdout_used": false,
+  "requires_original_detector_weight": "weights/player.onnx",
+  "new_runtime_dependencies": [],
+  "CPU_execution": "4 ORT threads, session.set_denormal_as_zero=1; full6750-frame bit parity against ordinary execution",
+  "GPU_execution_validated": false,
+  "source_license": "MIT, LICENSE_OSNET and LICENSE_BOT_SORT retained"
+}

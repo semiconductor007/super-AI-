@@ -1,0 +1,14 @@
+{
+  "hypothesis": "Appearance may reduce identity fragmentation/mixing that survived pure motion A; do not claim pretrained pedestrian performance transfers to basketball",
+  "base": "A, unchanged official filtered detections and all lifecycle thresholds",
+  "model": "author OSNet_x0_25, MSMT17 train split same-domain checkpoint, 256x128 RGB ImageNet mean/std,512D unit embedding",
+  "source_checkpoint_sha256": "6f57607fed9f502b9efed546108132ee715df5a5b6e6932c6269bacb47f59f99",
+  "our_training": 0,
+  "association": "BoT-style high-score first association only: IoU-distance<=.5, cosine-distance/2<=.25, min(original fused IoU cost, appearance cost); EMA alpha.9",
+  "no_changes": "No GMC, no scene gate, no new birth/low-score/lost-buffer/output rule",
+  "selection": "Single published-style configuration fixed before new dev outputs. Train-side6-game retrieval diagnostics, no dev threshold sweep",
+  "checks": "Strict author checkpoint load; PyTorch/ORT batch1/2 output parity; absent appearance6750-frame exact A parity; known-answer cost masks",
+  "inference": "Pixels/detector boxes only; no GT/game/frame branch; no experiments-directory runtime dependency",
+  "dev": "one fixed9-video regression, already-used development set, not independent generalization evidence",
+  "holdout": "eight eligible clips untouched"
+}

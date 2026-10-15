@@ -31,6 +31,12 @@
 
 先阅读 experiments/20261002_sg_timefit/实验记录.md。当前显式入口为participant.contact_lazy_v3.solution:Solution，按需姿态查询继承内层table_contact_v2模块与三个原有权重，不需要experiments/作为运行依赖。新配置为participant/pingpang/participant/configs/contact_lazy_v3.json，冻结v2配置哈希；三个权重位于同层weights/table_contact/，来源和SHA256见上一轮20261002_contact_geometry/analysis/packaged_weights.json。本轮没有训练或更换模型。篮球同名入口转接原官方参考Solution。
 
+## 篮球本机候选与外部模型
+
+当前篮球状态与边界见[STATUS.md](STATUS.md)。默认官方入口不变，新增方案均需显式指定入口，不能把开发集成绩当隐藏成绩。
+
+外观研究候选为`participant.bb_reid_v1.solution:Solution`，说明见[候选README](participant/basketball/participant/bb_reid_v1/README.md)和[实验记录](experiments/20261016_basketball_identity_audit/实验记录.md)。除原官方`weights/player.onnx`外，需要另行准备`participant/basketball/participant/weights/osnet_x0_25_msmt17.onnx`，SHA256为`95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90`；权重不进Git。作者checkpoint来源、MIT许可、导出要求和本机位置在同目录model_card.json/PROVENANCE.md。比赛推理只依赖ORT/OpenCV/NumPy，不依赖experiments或TorchReID。完整视频/训练包/裁剪缓存依旧按实验记录中的路径和哈希另行准备，服务器不会自动同步本机文件。
+
 环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
 
 ## Git使用

@@ -1,0 +1,38 @@
+{
+  "pid": 31084,
+  "at": "2026-10-16T01:27:07.746577+08:00",
+  "denormal_as_zero": 1,
+  "ORT": "1.18.1",
+  "model_sha256": "95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90",
+  "source": "https://github.com/microsoft/onnxruntime/blob/v1.18.1/include/onnxruntime/core/session/onnxruntime_session_options_config_keys.h",
+  "scope": "3 selected real frames, 3 repeats, not full inference FPS; concurrent fixed regression is live",
+  "frames": {
+    "0": {
+      "detections": 10,
+      "times": [
+        0.02253280000149971,
+        0.021907300000748364,
+        0.03497929999866756
+      ],
+      "median": 0.02253280000149971
+    },
+    "100": {
+      "detections": 9,
+      "times": [
+        0.03201549999721465,
+        0.03184780000083265,
+        0.03289319999748841
+      ],
+      "median": 0.03201549999721465
+    },
+    "600": {
+      "detections": 8,
+      "times": [
+        0.02818420000039623,
+        0.028403799999068724,
+        0.028458999997383216
+      ],
+      "median": 0.028403799999068724
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "variants": {
+    "official35_cap12": {
+      "GT": 2522,
+      "TP": 1853,
+      "FN": 669,
+      "FP": 1250,
+      "frames": 277,
+      "recall": 0.7347343378271214,
+      "precision": 0.5971640348050274
+    },
+    "low10_cap12": {
+      "GT": 2522,
+      "TP": 1890,
+      "FN": 632,
+      "FP": 1434,
+      "frames": 277,
+      "recall": 0.7494052339413164,
+      "precision": 0.5685920577617328
+    },
+    "low01_cap100": {
+      "GT": 2522,
+      "TP": 2314,
+      "FN": 208,
+      "FP": 25066,
+      "frames": 277,
+      "recall": 0.9175257731958762,
+      "precision": 0.08451424397370343
+    }
+  },
+  "scope": "277 nonempty frames from original6 train-side calibration games, no empty scene score, no dev/holdout",
+  "not_MOT_or_official_score": true,
+  "our_training": 0,
+  "elapsed_actual_inference_and_analysis_sec": 77.63473560000057,
+  "model_sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+  "script_sha256": "999620e89b7587620c3a99a9f2957e74bb8103489522037595da44fcff405be7",
+  "data_frames_sha256": "4bfcb1d0581d4c5f4ed65166b00dd34fb2024b52c64d0685215f2f6b54a72f39",
+  "source_decode_unchanged": true,
+  "confidence_and_cap_protocol": {
+    "official35_cap12": [
+      0.35,
+      12
+    ],
+    "low10_cap12": [
+      0.1,
+      12
+    ],
+    "low01_cap100": [
+      0.01,
+      100
+    ]
+  }
+}
