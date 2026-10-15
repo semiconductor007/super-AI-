@@ -8,9 +8,19 @@ def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def dump(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf-8')
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--workspace',type=Path,required=True);ap.add_argument('--dependencies',type=Path,required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--public',action='store_true');a=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--workspace',type=Path,required=True);ap.add_argument('--dependencies',type=Path,required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--public',action='store_true');ap.add_argument('--resume-from',type=Path);a=ap.parse_args()
+ completed=set()
+ if a.resume_from:
+  if not a.public:ap.error('--resume-from requires --public')
+  pause=read(E/'analysis/pause_receipt.json')
+  for name,digest in pause['records'].items():
+   path=a.resume_from/name
+   assert sha(path)==digest,name
+   record=read(path);assert name==record['image_id']+'.json'
+   completed.add(record['image_id'])
+  assert len(completed)==pause['completed_reference_images']==55
  run=E/'runs'/a.run_id;run.mkdir(parents=True,exist_ok=False)
- state=dict(status='running',started_at=now(),exit_code=None,images_forwarded=0,training_runs=0,server_access=False,event_GT_read=False,full_inference_FPS=None);dump(run/'run_status.json',state)
+ state=dict(status='running',started_at=now(),exit_code=None,images_forwarded=0,training_runs=0,server_access=False,event_GT_read=False,full_inference_FPS=None,resume_from=str(a.resume_from) if a.resume_from else None,completed_inputs_preserved=len(completed));dump(run/'run_status.json',state)
  try:
   import socket
   sys.path.insert(0,str(a.dependencies))
@@ -51,14 +61,19 @@ def main():
   if a.public:
    vids=read(a.workspace/'experiments/20261014_z_combo_audit/analysis/video_identity_resolved.json');paths={v['video_id']:v for v in vids}
    for m in manifest:
-    video=Path(paths[m['video_id']]['path']);assert sha(video)==paths[m['video_id']]['actual_sha256'];cap=cv2.VideoCapture(str(video));requests=[m['n_frames']//2,m['n_frames']//4,3*m['n_frames']//4,0,m['n_frames']-1];images={};idx=0
+    requests=[m['n_frames']//2,m['n_frames']//4,3*m['n_frames']//4,0,m['n_frames']-1]
+    pending=[f for f in requests if m['video_id']+f'_f{f:04d}' not in completed]
+    if not pending:continue
+    video=Path(paths[m['video_id']]['path']);assert sha(video)==paths[m['video_id']]['actual_sha256'];cap=cv2.VideoCapture(str(video));images={};idx=0
     while True:
      ok,bgr=cap.read()
      if not ok:break
-     if idx in requests:images[idx]=cv2.cvtColor(bgr,cv2.COLOR_BGR2RGB)
+     if idx in pending:images[idx]=cv2.cvtColor(bgr,cv2.COLOR_BGR2RGB)
      idx+=1
-    cap.release();assert idx==m['n_frames'] and set(images)==set(requests)
-    for j,f in enumerate(requests):inputs.append((m['video_id']+f'_f{f:04d}',images[f],dict(video_id=m['video_id'],frame_id=f,reference_order=j,input_path=str(video),input_sha256=sha(video))))
+    cap.release();assert idx==m['n_frames'] and set(images)==set(pending)
+    for j,f in enumerate(requests):
+     if f in pending:inputs.append((m['video_id']+f'_f{f:04d}',images[f],dict(video_id=m['video_id'],frame_id=f,reference_order=j,input_path=str(video),input_sha256=sha(video))))
+   if a.resume_from:assert len(inputs)==20
   else:
    selection=read(a.workspace/'experiments/20261013_e06_v002_trial/analysis/training_selection.json');prior=read(a.workspace/'experiments/20261013_e06_v002_trial/runs/train_geometry_v1/geometry_results.json');hashes={p['input_path']:p['input_sha256'] for p in prior['cases']}
    for p in selection:
