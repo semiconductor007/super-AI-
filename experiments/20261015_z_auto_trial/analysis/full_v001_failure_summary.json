@@ -1,0 +1,40 @@
+{
+  "run_id": "full_v001",
+  "status": "failed",
+  "completed_full_inferences": 1,
+  "failed_auto_z_attempts": 1,
+  "baseline": {
+    "accuracy_out_of_75": 51.191124730450575,
+    "performance_out_of_25": 25.0,
+    "total_out_of_100": 76.19112473045058,
+    "conservative_total_including_prepare": 56.5396407176417
+  },
+  "baseline_performance": {
+    "source_status": "ok",
+    "complete_run_verified": true,
+    "expected_frames": 2109,
+    "processed_frames": 2109,
+    "prepare_sec": 180.0,
+    "engine_build_sec": 177.4,
+    "infer_sec": 33.6,
+    "total_sec": 213.5,
+    "within_7200_seconds": true,
+    "primary_fps": 62.8,
+    "primary_fps_source": "run_status.performance.infer_fps",
+    "primary_performance_points": 25.0,
+    "recomputed_infer_fps_from_rounded_seconds": 62.76785714285714,
+    "end_to_end_fps_including_prepare": 9.878220140515223,
+    "conservative_end_to_end_performance_points": 5.34851598719113,
+    "total_score_eligible": true,
+    "warnings": []
+  },
+  "first_cause": "ModuleNotFoundError: yapf_third_party during candidate prepare",
+  "secondary_failure": "Unmodified official run.py reports KeyError n_warnings after missing predictions; not the first cause",
+  "fixed_foundation_changed": false,
+  "official_framework_changed": false,
+  "algorithm_changed": false,
+  "followup_import_check_v002": "Missing tqdm; corrected by v003 helper package",
+  "source_manifest_v001_sha256": "33d1afa7e15e18cbe28e1a4afda29652b087b45c5c8c3858299e74304865a839",
+  "source_manifest_v003_sha256": "7780499cdb9bf63f37a7169f334e59fee4f81a0dc1104e7fde35ea16ed62137d",
+  "new_run": "full_v002, versions/v003, reuse full_v001 TRT engine"
+}
