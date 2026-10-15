@@ -1,0 +1,42 @@
+{
+  "initial_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "official_sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+  "torch": "2.1.2+cpu",
+  "ultralytics": "8.4.131",
+  "PT_state_arrays": 204,
+  "official_initializer_arrays": 227,
+  "matching_named_arrays": 204,
+  "all_matching_names_exact": false,
+  "PT_unmatched_state_names": [],
+  "cases": [
+    {
+      "video_id": "太阳vs步行者_seg1_main",
+      "frame_id": 0,
+      "PT_person_detections": 12,
+      "official_person_detections": 12,
+      "raw_array_allclose": true,
+      "decoded_person_parity": true,
+      "max_decoded_abs_difference": 0.000244140625
+    },
+    {
+      "video_id": "热火vs鹈鹕_seg1_main",
+      "frame_id": 150,
+      "PT_person_detections": 12,
+      "official_person_detections": 12,
+      "raw_array_allclose": true,
+      "decoded_person_parity": true,
+      "max_decoded_abs_difference": 0.000244140625
+    },
+    {
+      "video_id": "骑士vs鹈鹕_seg2_switch",
+      "frame_id": 540,
+      "PT_person_detections": 12,
+      "official_person_detections": 12,
+      "raw_array_allclose": true,
+      "decoded_person_parity": true,
+      "max_decoded_abs_difference": 0.00018310546875
+    }
+  ],
+  "scope": "3 fixed original train-side calibration images; no GT/dev/holdout or model training",
+  "identity_claim": "Inspect coverage and numerical evidence; architecture/source similarity alone is insufficient"
+}

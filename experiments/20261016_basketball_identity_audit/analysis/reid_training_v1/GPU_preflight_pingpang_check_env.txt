@@ -1,0 +1,10 @@
+PASS torch 契约: torch 2.1.2+cu118, cuda 可用=True
+PASS numpy 契约: numpy 1.26.4
+FAIL TensorRT: ModuleNotFoundError: No module named 'tensorrt'
+FAIL ORT CUDA EP: AssertionError: CUDA EP 不可用
+FAIL av/opencv: ModuleNotFoundError: No module named 'av'
+FAIL ffmpeg GPU 解码: AssertionError: PATH 里没有 ffmpeg
+PASS GPU 资源: 1 卡: NVIDIA GeForce RTX 4060 Laptop GPU 7GB
+PASS 磁盘额度: / 可用 336.6GB（评测输出限 1GB）
+
+ENV CHECK FAILED: ['TensorRT', 'ORT CUDA EP', 'av/opencv', 'ffmpeg GPU 解码']

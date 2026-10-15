@@ -15,13 +15,16 @@ def main(a):
     from validate import validate_predictions
     manifest=json.loads((a.input/'manifest.json').read_text(encoding='utf-8')); assert manifest['name']=='basketball-internal-dev' and len(manifest['videos'])==9
     export=json.loads(a.model.with_name('export_report.json').read_text(encoding='utf-8')); assert sha(a.model)==export['onnx_sha256']
+    assert not export['dev_or_holdout_accessed']
     retrieval=json.loads((a.retrieval/'retrieval_report.json').read_text(encoding='utf-8')); assert retrieval['model_sha256']==sha(a.model)
     cache=m.rows(a.cache); assert sha(a.cache)=='5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea'
     fixed=json.loads(a.protocol.read_text(encoding='utf-8')); source=pathlib.Path(__file__).parent
-    files=[*a.task_root.glob('participant/bb_reid_v1/*'),source/'run_reid.py',source/'standard_metrics.py',a.protocol,a.cache,a.model,a.reference,a.input/'manifest.json',a.input/'gt.jsonl']
+    files=[*a.task_root.glob('participant/bb_reid_v1/*'),source/'run_reid.py',source/'standard_metrics.py',a.protocol,a.cache,a.model,
+        a.model.with_name('export_report.json'),a.retrieval/'retrieval_report.json',a.reference,a.input/'manifest.json',a.input/'gt.jsonl']
     hashes={str(p.resolve()):sha(p) for p in files if p.is_file()}
     protocol={'started_at':datetime.datetime.now().astimezone().isoformat(),'base_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=a.task_root,text=True).strip(),
-        'fixed':fixed,'hashes':hashes,'model_sha256':sha(a.model),'timing':'Actual decode/ReID+cached detection tracking, excludes detector, NOT full inference speed'}
+        'fixed':fixed,'hashes':hashes,'model_sha256':sha(a.model),'model_training_runs':export['our_training_runs'],
+        'model_source':export['source_training_dataset'],'timing':'Actual decode/ReID+cached detection tracking, excludes detector, NOT full inference speed'}
     save(a.output/'protocol.json',protocol); proc={'pid':os.getpid(),'started_at':protocol['started_at'],'command':[sys.executable,*sys.argv]}; save(a.output/'process.json',proc)
     try:
         with (a.output/'integrity_before.txt').open('x',encoding='utf-8') as f:
@@ -80,7 +83,7 @@ def main(a):
             assert subprocess.run([sys.executable,str(a.task_root/'integrity.py'),'--verify'],stdout=f,stderr=subprocess.STDOUT).returncode==0
         save(a.output/'verification.json',{'no_feature_A_byte_parity':True,'appearance_known_answers':True,'schema':valid,'video_checks':checks,
             'process_sec_EXCLUDES_detector':process_sec,'ReID_provider':sol.embedder.session.get_providers(),
-            'our_training':0,'holdout_used':False,'frozen_assets_changed':[]})
+            'our_training':export['our_training_runs'],'holdout_used':False,'frozen_assets_changed':[]})
         print(json.dumps(m.plain({k:r['combined'] for k,r in variants.items()}),ensure_ascii=False,indent=2),flush=True); proc['exit_code']=0
     except BaseException: proc['exit_code']=1; raise
     finally: proc['finished_at']=datetime.datetime.now().astimezone().isoformat(); save(a.output/'process.json',proc)

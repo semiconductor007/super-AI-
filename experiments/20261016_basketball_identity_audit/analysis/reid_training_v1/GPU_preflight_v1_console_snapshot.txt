@@ -1,0 +1,48 @@
+{
+  "pid": 19684,
+  "started_at": "2026-10-16T02:01:36.802705+08:00",
+  "command": [
+    "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\.venv_training\\Scripts\\python.exe",
+    "experiments/20261016_basketball_identity_audit/code/verify_training_env.py",
+    "--root",
+    "D:/Projects/AI+plan/basketball_optimization_20261016",
+    "--worktree",
+    "D:/Projects/AI+plan/basketball_worktree_20261015",
+    "--output",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/GPU_preflight_v1"
+  ],
+  "prefix": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\.venv_training",
+  "purpose": "local training, not official deployment certification",
+  "training_GPU_checks_passed": true,
+  "GPU": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "CUDA": "11.8",
+  "cudnn": 8700,
+  "conv_CPU_GPU_max_abs_difference": 4.76837158203125e-07,
+  "torchvision_CUDA_NMS": true,
+  "versions": {
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "numpy": "1.26.4",
+    "Pillow": "10.4.0",
+    "onnx": "1.16.2",
+    "onnxruntime": "1.18.1"
+  },
+  "official_contract": {
+    "basketball": {
+      "integrity_exit_code": 0,
+      "integrity": "完整性校验通过",
+      "check_env_exit_code": 1,
+      "contract_passed": false
+    },
+    "pingpang": {
+      "integrity_exit_code": 0,
+      "integrity": "完整性校验通过",
+      "check_env_exit_code": 1,
+      "contract_passed": false
+    }
+  },
+  "deployment_ready": false,
+  "training_scope_boundary": "Local dedicated Torch training does not use TensorRT, ORT CUDA or GPU video decoding. Missing deployment checks must be resolved before claiming official full-pipeline validation.",
+  "exit_code": 0,
+  "finished_at": "2026-10-16T02:02:31.452702+08:00"
+}

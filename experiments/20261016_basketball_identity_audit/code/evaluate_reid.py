@@ -9,10 +9,12 @@ def main(a):
     a.output.mkdir(parents=True,exist_ok=False); cv2.setNumThreads(1)
     proc={'pid':os.getpid(),'started_at':datetime.datetime.now().astimezone().isoformat(),'command':[sys.executable,*sys.argv]}; save(a.output/'process.json',proc)
     try:
-        report=json.loads(a.model.with_name('export_report.json').read_text(encoding='utf-8')); assert report['onnx_sha256']==sha(a.model)
+        export=json.loads(a.model.with_name('export_report.json').read_text(encoding='utf-8')); assert export['onnx_sha256']==sha(a.model)
+        assert not export['dev_or_holdout_accessed']
         data=json.loads((a.data/'verification.json').read_text(encoding='utf-8')); assert not data['dev_or_holdout_used']
         rows=[json.loads(s) for s in (a.data/'crops.jsonl').read_text(encoding='utf-8').splitlines()]
         rows=[r for r in rows if r['subset']=='val']; options=ort.SessionOptions(); options.intra_op_num_threads=4
+        options.add_session_config_entry('session.set_denormal_as_zero','1')
         session=ort.InferenceSession(str(a.model),sess_options=options,providers=['CPUExecutionProvider']); features=[]; start=time.perf_counter()
         mean=np.asarray([.485,.456,.406],np.float32).reshape(1,3,1,1); std=np.asarray([.229,.224,.225],np.float32).reshape(1,3,1,1)
         for first in range(0,len(rows),32):
@@ -33,7 +35,8 @@ def main(a):
                 'hardest_positive_similarity':float(sim[same].min()),'hardest_negative_similarity':float(sim[~same].max()) if (~same).any() else None})
             positive.extend(sim[same].tolist()); negative.extend(sim[~same].tolist()); same_video_pairs+=len(sim)
         assert results and positive and negative
-        report={'model_sha256':sha(a.model),'source_dataset':'author MSMT17, no our model training',
+        report={'model_sha256':sha(a.model),'source_dataset':export['source_training_dataset'],
+            'our_training_runs':export['our_training_runs'],'export_report_sha256':sha(a.model.with_name('export_report.json')),
             'scope':'original6 train-side calibration games only, no dev/holdout; queries at least90frames from gallery; samevideo negatives',
             'rows':len(rows),'queries':len(results),'rank1':float(np.mean([r['rank1'] for r in results])),
             'mAP':float(np.mean([r['AP'] for r in results])),'pair_count':same_video_pairs,
