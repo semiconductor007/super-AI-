@@ -1,0 +1,14 @@
+{
+  "question": "Can a grayscale structural confirmation model reject G1 false closures without discarding all empty-frame filtering?",
+  "reason": "Prior train-only six-fold calibration of G1 needs threshold0 for zero errors; preserve that failure. No new dev feedback was used to select this configuration.",
+  "feature": "16x9 luma from G1 RGB thumbnail, per-image centered/(std+.05), clip[-4,4], horizontal and vertical backward differences, plus original 12 edge densities; 444 features, no RGB/HSV",
+  "model_spec": {"C": 0.01, "class_weight": "balanced", "dual": false, "max_iter": 10000, "random_state": 20261015},
+  "classifier": "sklearn1.3.2 LinearSVC; decision function positive means GT-nonempty",
+  "fit": "one final model on same original18 games/5400 samples; six temporary15-game fits on same folds as RF out-of-game scores",
+  "calibration": "24 original train games ALL36000 frames, each scored by models excluding its game; original6 calibration games scored by final18-game models",
+  "selection": "largest structural-margin threshold on .01 grid with zero closed GT-positive frames; close only after three consecutive frames with G1 p<.52 AND structural margin<threshold",
+  "state": "open immediately if either model no longer votes to close; reset every video",
+  "no_search": "single feature set/C/seed; no dev-based threshold changes or final refit",
+  "dev": "one fixed regression; previous dev has been used for development, not independent validation",
+  "holdout": "eight eligible clips remain untouched"
+}

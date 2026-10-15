@@ -1,0 +1,518 @@
+{
+  "protocol": {
+    "base_commit": "baca51813fef329e05940b5caed2293c4ceec91f",
+    "question": "Does training-side out-of-game zero-positive-closure calibration reduce false closures while retaining useful empty-GT filtering?",
+    "final_image_model": "unchanged G1 RF trained on original 18 fit games",
+    "final_image_model_sha256": "241a2a2ec0afa09da1ef7ec36333375c58509848471b71ba647b8675f76952ab",
+    "crossfit": "original 18 fit games sorted by SHA256(safe_gate_fold_20261015|game), six consecutive groups of three; train15 / predict3, once each",
+    "crossfit_fit_sampling": "original every-fifth-frame fit samples, unchanged RF parameters and seed20261015",
+    "crossfit_prediction": "ALL frames from the three excluded games; original six calibration games scored by unchanged final G1 model",
+    "selection": "largest threshold on [0,G1 threshold .52] step .005 with ZERO closed positive-GT frames over all 24 training-side out-of-fit games; G2 may only relax G1 closures",
+    "state_rule": "unchanged three consecutive low scores to close; immediately open at threshold; reset every video",
+    "no_refit": true,
+    "final_classifier_new_fits": 0,
+    "temporary_crossfit_classifier_fits": 6,
+    "detector_new_fits": 0,
+    "dev": "one fixed regression after threshold freeze; already used for development, not independent evaluation",
+    "holdout": "eight eligible clips remain untouched",
+    "if_unhelpful": "retain failed result; no dev threshold sweep",
+    "runtime_input": "pixels only, same G1 features and model; no game/frame/GT/cache input"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "excluded_games": [
+        "雄鹿vs76人",
+        "热火vs开拓者",
+        "爵士vs奇才"
+      ],
+      "fit_games": [
+        "奇才vs骑士",
+        "快船vs雄鹿",
+        "掘金vs雄鹿",
+        "掘金vs马刺",
+        "森林狼vs奇才",
+        "火箭vs热火",
+        "灰熊vs掘金",
+        "灰熊vs火箭",
+        "爵士vs湖人",
+        "猛龙vs国王",
+        "猛龙vs掘金",
+        "老鹰vs骑士",
+        "雷霆vs魔术",
+        "马刺vs活塞",
+        "鹈鹕vs森林狼"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.7499625000018568,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_1.joblib",
+      "checkpoint_sha256": "6b1c869b84dcdbc5ac05b53bdfd6fe82f99a436255d38fbd3148d8f1fa29d34f"
+    },
+    {
+      "fold": 2,
+      "excluded_games": [
+        "掘金vs马刺",
+        "灰熊vs掘金",
+        "猛龙vs掘金"
+      ],
+      "fit_games": [
+        "奇才vs骑士",
+        "快船vs雄鹿",
+        "掘金vs雄鹿",
+        "森林狼vs奇才",
+        "火箭vs热火",
+        "灰熊vs火箭",
+        "热火vs开拓者",
+        "爵士vs奇才",
+        "爵士vs湖人",
+        "猛龙vs国王",
+        "老鹰vs骑士",
+        "雄鹿vs76人",
+        "雷霆vs魔术",
+        "马刺vs活塞",
+        "鹈鹕vs森林狼"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.8706221000029473,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_2.joblib",
+      "checkpoint_sha256": "898c082f93dbf80944d8fa612464c87a0b197a519dafd442275a8b96d68c58b2"
+    },
+    {
+      "fold": 3,
+      "excluded_games": [
+        "爵士vs湖人",
+        "马刺vs活塞",
+        "森林狼vs奇才"
+      ],
+      "fit_games": [
+        "奇才vs骑士",
+        "快船vs雄鹿",
+        "掘金vs雄鹿",
+        "掘金vs马刺",
+        "火箭vs热火",
+        "灰熊vs掘金",
+        "灰熊vs火箭",
+        "热火vs开拓者",
+        "爵士vs奇才",
+        "猛龙vs国王",
+        "猛龙vs掘金",
+        "老鹰vs骑士",
+        "雄鹿vs76人",
+        "雷霆vs魔术",
+        "鹈鹕vs森林狼"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.8303233999977238,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_3.joblib",
+      "checkpoint_sha256": "ae99ea8c0e3af72371b029bcd4f96cee341d05cf9b1e3e2d21e3a1dcc006be97"
+    },
+    {
+      "fold": 4,
+      "excluded_games": [
+        "奇才vs骑士",
+        "猛龙vs国王",
+        "火箭vs热火"
+      ],
+      "fit_games": [
+        "快船vs雄鹿",
+        "掘金vs雄鹿",
+        "掘金vs马刺",
+        "森林狼vs奇才",
+        "灰熊vs掘金",
+        "灰熊vs火箭",
+        "热火vs开拓者",
+        "爵士vs奇才",
+        "爵士vs湖人",
+        "猛龙vs掘金",
+        "老鹰vs骑士",
+        "雄鹿vs76人",
+        "雷霆vs魔术",
+        "马刺vs活塞",
+        "鹈鹕vs森林狼"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.6673312000020815,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_4.joblib",
+      "checkpoint_sha256": "f7589bb3673850fcb9c218f6c2e0b106b977ca242a8855aac91841a69baee125"
+    },
+    {
+      "fold": 5,
+      "excluded_games": [
+        "鹈鹕vs森林狼",
+        "掘金vs雄鹿",
+        "老鹰vs骑士"
+      ],
+      "fit_games": [
+        "奇才vs骑士",
+        "快船vs雄鹿",
+        "掘金vs马刺",
+        "森林狼vs奇才",
+        "火箭vs热火",
+        "灰熊vs掘金",
+        "灰熊vs火箭",
+        "热火vs开拓者",
+        "爵士vs奇才",
+        "爵士vs湖人",
+        "猛龙vs国王",
+        "猛龙vs掘金",
+        "雄鹿vs76人",
+        "雷霆vs魔术",
+        "马刺vs活塞"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.8165618999992148,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_5.joblib",
+      "checkpoint_sha256": "1acf0ca205a2b93c7740e8c8bfeab487d47a38831e61630229b4802872917a84"
+    },
+    {
+      "fold": 6,
+      "excluded_games": [
+        "雷霆vs魔术",
+        "快船vs雄鹿",
+        "灰熊vs火箭"
+      ],
+      "fit_games": [
+        "奇才vs骑士",
+        "掘金vs雄鹿",
+        "掘金vs马刺",
+        "森林狼vs奇才",
+        "火箭vs热火",
+        "灰熊vs掘金",
+        "热火vs开拓者",
+        "爵士vs奇才",
+        "爵士vs湖人",
+        "猛龙vs国王",
+        "猛龙vs掘金",
+        "老鹰vs骑士",
+        "雄鹿vs76人",
+        "马刺vs活塞",
+        "鹈鹕vs森林狼"
+      ],
+      "fit_samples": 4500,
+      "out_of_game_frames": 4500,
+      "sec": 1.8604420999981812,
+      "checkpoint": "D:\\Projects\\AI+plan\\basketball_scene_gate_safe_20261015\\calibrated\\crossfit6_zero_close\\calibration_fold_6.joblib",
+      "checkpoint_sha256": "5bb774453f199c1794fcadd6f632f103f29f40f4554729a9a8879d2cb424e683"
+    }
+  ],
+  "threshold": 0.0,
+  "close_after": 3,
+  "original_threshold": 0.52,
+  "final_model_new_fits": 0,
+  "temporary_crossfit_fits": 6,
+  "detector_fits": 0,
+  "scored_frames": 36000,
+  "positive_frames": 31872,
+  "empty_frames": 4128,
+  "G1_policy_on_out_of_fit_scores": {
+    "threshold": 0.52,
+    "closed_positive_frames": 1101,
+    "closed_empty_frames": 3558,
+    "games": {
+      "太阳vs步行者": {
+        "positive_frames": 1431,
+        "closed_positive_frames": 0,
+        "empty_frames": 69,
+        "closed_empty_frames": 67
+      },
+      "奇才vs骑士": {
+        "positive_frames": 1060,
+        "closed_positive_frames": 1,
+        "empty_frames": 440,
+        "closed_empty_frames": 382
+      },
+      "尼克斯vs76人": {
+        "positive_frames": 1426,
+        "closed_positive_frames": 0,
+        "empty_frames": 74,
+        "closed_empty_frames": 72
+      },
+      "快船vs雄鹿": {
+        "positive_frames": 1243,
+        "closed_positive_frames": 0,
+        "empty_frames": 257,
+        "closed_empty_frames": 255
+      },
+      "掘金vs雄鹿": {
+        "positive_frames": 1211,
+        "closed_positive_frames": 0,
+        "empty_frames": 289,
+        "closed_empty_frames": 261
+      },
+      "掘金vs马刺": {
+        "positive_frames": 1432,
+        "closed_positive_frames": 0,
+        "empty_frames": 68,
+        "closed_empty_frames": 43
+      },
+      "森林狼vs奇才": {
+        "positive_frames": 1418,
+        "closed_positive_frames": 0,
+        "empty_frames": 82,
+        "closed_empty_frames": 78
+      },
+      "火箭vs热火": {
+        "positive_frames": 1136,
+        "closed_positive_frames": 0,
+        "empty_frames": 364,
+        "closed_empty_frames": 312
+      },
+      "灰熊vs掘金": {
+        "positive_frames": 1459,
+        "closed_positive_frames": 2,
+        "empty_frames": 41,
+        "closed_empty_frames": 21
+      },
+      "灰熊vs火箭": {
+        "positive_frames": 1423,
+        "closed_positive_frames": 0,
+        "empty_frames": 77,
+        "closed_empty_frames": 75
+      },
+      "热火vs开拓者": {
+        "positive_frames": 1147,
+        "closed_positive_frames": 85,
+        "empty_frames": 353,
+        "closed_empty_frames": 334
+      },
+      "热火vs鹈鹕": {
+        "positive_frames": 1414,
+        "closed_positive_frames": 4,
+        "empty_frames": 86,
+        "closed_empty_frames": 84
+      },
+      "爵士vs奇才": {
+        "positive_frames": 1428,
+        "closed_positive_frames": 237,
+        "empty_frames": 72,
+        "closed_empty_frames": 72
+      },
+      "爵士vs湖人": {
+        "positive_frames": 1404,
+        "closed_positive_frames": 0,
+        "empty_frames": 96,
+        "closed_empty_frames": 94
+      },
+      "猛龙vs国王": {
+        "positive_frames": 1271,
+        "closed_positive_frames": 0,
+        "empty_frames": 229,
+        "closed_empty_frames": 41
+      },
+      "猛龙vs掘金": {
+        "positive_frames": 1131,
+        "closed_positive_frames": 0,
+        "empty_frames": 369,
+        "closed_empty_frames": 281
+      },
+      "老鹰vs骑士": {
+        "positive_frames": 1410,
+        "closed_positive_frames": 168,
+        "empty_frames": 90,
+        "closed_empty_frames": 88
+      },
+      "雄鹿vs76人": {
+        "positive_frames": 1435,
+        "closed_positive_frames": 602,
+        "empty_frames": 65,
+        "closed_empty_frames": 48
+      },
+      "雄鹿vs魔术": {
+        "positive_frames": 1345,
+        "closed_positive_frames": 0,
+        "empty_frames": 155,
+        "closed_empty_frames": 152
+      },
+      "雷霆vs魔术": {
+        "positive_frames": 1168,
+        "closed_positive_frames": 0,
+        "empty_frames": 332,
+        "closed_empty_frames": 286
+      },
+      "马刺vs活塞": {
+        "positive_frames": 1299,
+        "closed_positive_frames": 0,
+        "empty_frames": 201,
+        "closed_empty_frames": 199
+      },
+      "骑士vs鹈鹕": {
+        "positive_frames": 1379,
+        "closed_positive_frames": 0,
+        "empty_frames": 121,
+        "closed_empty_frames": 119
+      },
+      "魔术vs爵士": {
+        "positive_frames": 1358,
+        "closed_positive_frames": 0,
+        "empty_frames": 142,
+        "closed_empty_frames": 140
+      },
+      "鹈鹕vs森林狼": {
+        "positive_frames": 1444,
+        "closed_positive_frames": 2,
+        "empty_frames": 56,
+        "closed_empty_frames": 54
+      }
+    }
+  },
+  "G2_policy_on_out_of_fit_scores": {
+    "threshold": 0.0,
+    "closed_positive_frames": 0,
+    "closed_empty_frames": 0,
+    "games": {
+      "太阳vs步行者": {
+        "positive_frames": 1431,
+        "closed_positive_frames": 0,
+        "empty_frames": 69,
+        "closed_empty_frames": 0
+      },
+      "奇才vs骑士": {
+        "positive_frames": 1060,
+        "closed_positive_frames": 0,
+        "empty_frames": 440,
+        "closed_empty_frames": 0
+      },
+      "尼克斯vs76人": {
+        "positive_frames": 1426,
+        "closed_positive_frames": 0,
+        "empty_frames": 74,
+        "closed_empty_frames": 0
+      },
+      "快船vs雄鹿": {
+        "positive_frames": 1243,
+        "closed_positive_frames": 0,
+        "empty_frames": 257,
+        "closed_empty_frames": 0
+      },
+      "掘金vs雄鹿": {
+        "positive_frames": 1211,
+        "closed_positive_frames": 0,
+        "empty_frames": 289,
+        "closed_empty_frames": 0
+      },
+      "掘金vs马刺": {
+        "positive_frames": 1432,
+        "closed_positive_frames": 0,
+        "empty_frames": 68,
+        "closed_empty_frames": 0
+      },
+      "森林狼vs奇才": {
+        "positive_frames": 1418,
+        "closed_positive_frames": 0,
+        "empty_frames": 82,
+        "closed_empty_frames": 0
+      },
+      "火箭vs热火": {
+        "positive_frames": 1136,
+        "closed_positive_frames": 0,
+        "empty_frames": 364,
+        "closed_empty_frames": 0
+      },
+      "灰熊vs掘金": {
+        "positive_frames": 1459,
+        "closed_positive_frames": 0,
+        "empty_frames": 41,
+        "closed_empty_frames": 0
+      },
+      "灰熊vs火箭": {
+        "positive_frames": 1423,
+        "closed_positive_frames": 0,
+        "empty_frames": 77,
+        "closed_empty_frames": 0
+      },
+      "热火vs开拓者": {
+        "positive_frames": 1147,
+        "closed_positive_frames": 0,
+        "empty_frames": 353,
+        "closed_empty_frames": 0
+      },
+      "热火vs鹈鹕": {
+        "positive_frames": 1414,
+        "closed_positive_frames": 0,
+        "empty_frames": 86,
+        "closed_empty_frames": 0
+      },
+      "爵士vs奇才": {
+        "positive_frames": 1428,
+        "closed_positive_frames": 0,
+        "empty_frames": 72,
+        "closed_empty_frames": 0
+      },
+      "爵士vs湖人": {
+        "positive_frames": 1404,
+        "closed_positive_frames": 0,
+        "empty_frames": 96,
+        "closed_empty_frames": 0
+      },
+      "猛龙vs国王": {
+        "positive_frames": 1271,
+        "closed_positive_frames": 0,
+        "empty_frames": 229,
+        "closed_empty_frames": 0
+      },
+      "猛龙vs掘金": {
+        "positive_frames": 1131,
+        "closed_positive_frames": 0,
+        "empty_frames": 369,
+        "closed_empty_frames": 0
+      },
+      "老鹰vs骑士": {
+        "positive_frames": 1410,
+        "closed_positive_frames": 0,
+        "empty_frames": 90,
+        "closed_empty_frames": 0
+      },
+      "雄鹿vs76人": {
+        "positive_frames": 1435,
+        "closed_positive_frames": 0,
+        "empty_frames": 65,
+        "closed_empty_frames": 0
+      },
+      "雄鹿vs魔术": {
+        "positive_frames": 1345,
+        "closed_positive_frames": 0,
+        "empty_frames": 155,
+        "closed_empty_frames": 0
+      },
+      "雷霆vs魔术": {
+        "positive_frames": 1168,
+        "closed_positive_frames": 0,
+        "empty_frames": 332,
+        "closed_empty_frames": 0
+      },
+      "马刺vs活塞": {
+        "positive_frames": 1299,
+        "closed_positive_frames": 0,
+        "empty_frames": 201,
+        "closed_empty_frames": 0
+      },
+      "骑士vs鹈鹕": {
+        "positive_frames": 1379,
+        "closed_positive_frames": 0,
+        "empty_frames": 121,
+        "closed_empty_frames": 0
+      },
+      "魔术vs爵士": {
+        "positive_frames": 1358,
+        "closed_positive_frames": 0,
+        "empty_frames": 142,
+        "closed_empty_frames": 0
+      },
+      "鹈鹕vs森林狼": {
+        "positive_frames": 1444,
+        "closed_positive_frames": 0,
+        "empty_frames": 56,
+        "closed_empty_frames": 0
+      }
+    }
+  },
+  "crossfit_and_calibration_sec": 11.400745700000698,
+  "dev_used_for_selection": false,
+  "holdout_accessed": false,
+  "new_policy_sha256": "9dde5d080e6f9643c73eb21b7d2387c12d358662fdf276ba040f77c62a8785c6"
+}

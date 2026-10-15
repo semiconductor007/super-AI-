@@ -1,0 +1,41 @@
+[demo] TRT 不可用（ModuleNotFoundError: No module named 'tensorrt'），回退 onnxruntime
+D:\Projects\AI+plan\basketball_baseline_20261015\.venv\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:69: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+{
+  "normal_prepare_reset_process": true,
+  "real_first_frame_detector_matches_existing_cache": true,
+  "real_first_frame_gated_tracks_match_replay": true,
+  "video_reset_identical": true,
+  "gate_state_known_answers": true,
+  "consensus_known_answers": true,
+  "sklearn_imported_at_runtime": false,
+  "smoke_only_NOT_full_speed": true,
+  "ORT_intra_op_threads": 4,
+  "backend": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "ByteTrack_guarded_low_recovery_v1",
+    "variant": "recovery",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    },
+    "scene_gate": "RF_gray_structure_consensus_v1",
+    "scene_gate_threshold": 0.52,
+    "structural_threshold": -2.23
+  },
+  "prepare_sec": 0.5057084000000032,
+  "exit_code": 0
+}

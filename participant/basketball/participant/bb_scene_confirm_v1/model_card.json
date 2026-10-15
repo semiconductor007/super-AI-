@@ -1,0 +1,22 @@
+{
+  "entrypoint": "participant.bb_scene_confirm_v1.solution:Solution",
+  "status": "conservative development candidate; no hidden or GPU validation",
+  "weight": "weights/scene_confirm_v1.npz",
+  "weight_bytes": 4151,
+  "weight_sha256": "2354ef984c56d17db83b9acb171dc869fe799d914e7e9953752cdafe45b1dea1",
+  "weight_source": "one final LinearSVC fit on original18 games/5400 samples, 2026-10-16, sklearn1.3.2",
+  "local_weight": "D:/Projects/AI+plan/basketball_scene_gate_safe_20261015/trained/structure_confirm_fixed/scene_confirm_v1.npz",
+  "requires_original_RF_weight": "weights/scene_gate_v1.npz",
+  "RF_sha256": "241a2a2ec0afa09da1ef7ec36333375c58509848471b71ba647b8675f76952ab",
+  "requires_detector_weight": "weights/player.onnx",
+  "feature_version": "gray_layout_normalized_grad_edges_v1_444",
+  "structural_margin_threshold": -2.23,
+  "RF_threshold": 0.52,
+  "close_rule": "three consecutive frames with BOTH scores below respective thresholds; open immediately otherwise",
+  "seed": 20261015,
+  "model_spec": {"C": 0.01, "class_weight": "balanced", "dual": false, "max_iter": 10000},
+  "calibration": "train-only 6-fold game crossfit plus original6 calibration games, zero closed positive frames on36000 out-of-fit training frames",
+  "runtime_new_dependencies": [],
+  "sklearn_at_runtime": false,
+  "dev_result": "A FN/TP/IDSW/IDTP unchanged,890 empty-GT predictions removed;0 positive closures, not a guarantee for new games"
+}

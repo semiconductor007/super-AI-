@@ -1,0 +1,19 @@
+{
+  "base_commit": "baca51813fef329e05940b5caed2293c4ceec91f",
+  "question": "Does training-side out-of-game zero-positive-closure calibration reduce false closures while retaining useful empty-GT filtering?",
+  "final_image_model": "unchanged G1 RF trained on original 18 fit games",
+  "final_image_model_sha256": "241a2a2ec0afa09da1ef7ec36333375c58509848471b71ba647b8675f76952ab",
+  "crossfit": "original 18 fit games sorted by SHA256(safe_gate_fold_20261015|game), six consecutive groups of three; train15 / predict3, once each",
+  "crossfit_fit_sampling": "original every-fifth-frame fit samples, unchanged RF parameters and seed20261015",
+  "crossfit_prediction": "ALL frames from the three excluded games; original six calibration games scored by unchanged final G1 model",
+  "selection": "largest threshold on [0,G1 threshold .52] step .005 with ZERO closed positive-GT frames over all 24 training-side out-of-fit games; G2 may only relax G1 closures",
+  "state_rule": "unchanged three consecutive low scores to close; immediately open at threshold; reset every video",
+  "no_refit": true,
+  "final_classifier_new_fits": 0,
+  "temporary_crossfit_classifier_fits": 6,
+  "detector_new_fits": 0,
+  "dev": "one fixed regression after threshold freeze; already used for development, not independent evaluation",
+  "holdout": "eight eligible clips remain untouched",
+  "if_unhelpful": "retain failed result; no dev threshold sweep",
+  "runtime_input": "pixels only, same G1 features and model; no game/frame/GT/cache input"
+}
