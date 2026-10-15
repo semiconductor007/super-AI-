@@ -1,0 +1,114 @@
+{
+  "scope": "Saved Gap_A/B evidence; component times overlap, not additive savings",
+  "archive_sha256": "0d2b2792c22e520147eef72acdbb9d04bfb3b7f2444ce713720942b22997b9e5",
+  "arms": {
+    "Gap_A": {
+      "reported_timing": {
+        "prepare_sec": 3.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 42.9,
+        "total_sec": 46.2
+      },
+      "reported_performance": {
+        "total_frames": 2109,
+        "infer_sec": 42.9,
+        "infer_fps": 49.1,
+        "avg_video_fps": 48.2,
+        "p50_video_fps": 47.7,
+        "p90_video_fps": 59.7
+      },
+      "including_prepare_fps": 45.649350649350644,
+      "seconds_to_save_for_50fps_from_rounded_status": 0.7199999999999989,
+      "sum_component_seconds_NOT_additive": {
+        "image_cache_sec": 2.3292391803115606,
+        "parent_finish_sec": 1.0001929309219122,
+        "table_reference_sec": 6.476464485749602,
+        "registration_sec": 12.523135324940085,
+        "window_build_sec": 0.0417339913547039,
+        "z_predict_sec": 1.0834394376724958,
+        "event_selection_sec": 0.008259952068328857,
+        "z_joint_postprocess_sec": 0.0011382587254047394,
+        "z_plane_postprocess_sec": 0.0024973824620246887,
+        "z_gap_postprocess_sec": 0.003568224608898163,
+        "diagnostic_serialization_sec": 0.27596534974873066,
+        "diagnostic_write_sec": 0.08499654196202755,
+        "video_elapsed_before_performance_write_sec": 42.899899400770664,
+        "z_gap_finish_before_performance_write_sec": 3.4988965056836605
+      },
+      "last_worker_to_finish_intervals_seconds_NOT_pure_idle": [
+        0.0501419622451067,
+        0.050251005217432976,
+        0.14474228210747242,
+        0.12082618474960327,
+        0.10519904270768166,
+        0.10878309980034828,
+        0.1163782849907875,
+        0.13857442513108253,
+        0.2910110857337713,
+        0.1626375988125801
+      ],
+      "reference_requests": 47,
+      "reference_reasons": {
+        "extra_planar_disagreement": 17,
+        "geometry_supported_not_calibrated": 10,
+        "degenerate_or_crossed_corners": 20
+      },
+      "four_corner_early_rejections": 20,
+      "potential_unused_point_fits": 180
+    },
+    "Gap_B": {
+      "reported_timing": {
+        "prepare_sec": 3.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 43.1,
+        "total_sec": 46.4
+      },
+      "reported_performance": {
+        "total_frames": 2109,
+        "infer_sec": 43.1,
+        "infer_fps": 49.0,
+        "avg_video_fps": 48.0,
+        "p50_video_fps": 48.1,
+        "p90_video_fps": 58.8
+      },
+      "including_prepare_fps": 45.452586206896555,
+      "seconds_to_save_for_50fps_from_rounded_status": 0.9200000000000017,
+      "sum_component_seconds_NOT_additive": {
+        "image_cache_sec": 2.3483399283140898,
+        "parent_finish_sec": 0.9809575397521257,
+        "table_reference_sec": 6.3790535647422075,
+        "registration_sec": 12.731343554332852,
+        "window_build_sec": 0.04130528308451176,
+        "z_predict_sec": 1.0783295724540949,
+        "event_selection_sec": 0.008907409384846687,
+        "z_joint_postprocess_sec": 0.0011383108794689178,
+        "z_plane_postprocess_sec": 0.0025185924023389816,
+        "z_gap_postprocess_sec": 0.0034985318779945374,
+        "diagnostic_serialization_sec": 0.27232314832508564,
+        "diagnostic_write_sec": 0.03576805628836155,
+        "video_elapsed_before_performance_write_sec": 43.04529190994799,
+        "z_gap_finish_before_performance_write_sec": 3.3327939473092556
+      },
+      "last_worker_to_finish_intervals_seconds_NOT_pure_idle": [
+        0.0501610841602087,
+        0.050188757479190826,
+        0.14560715667903423,
+        0.10842722468078136,
+        0.11703468300402164,
+        0.11437447369098663,
+        0.140567135065794,
+        0.11615559086203575,
+        0.23801762983202934,
+        0.14912931434810162
+      ],
+      "reference_requests": 47,
+      "reference_reasons": {
+        "extra_planar_disagreement": 17,
+        "geometry_supported_not_calibrated": 10,
+        "degenerate_or_crossed_corners": 20
+      },
+      "four_corner_early_rejections": 20,
+      "potential_unused_point_fits": 180
+    }
+  }
+}
