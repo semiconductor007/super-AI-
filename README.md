@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-本分支的v006工作已收尾归档，源码保留在experiments/20261015_z_auto_trial/versions/v006，默认入口适配在experiments/20261015_v006_delivery/versions/v001。[收尾说明](experiments/20261015_v006_delivery/收尾说明.md)记录官方联合脚本完成、原历史对照失败及同引擎补充对照通过的边界。原始服务器日志尚未取回，不标正式提交验收全部完成。完整代码和6资产ZIP留在本地，路径/SHA见analysis/closeout_receipt.json；Git只含源码和小文档。原默认与已采用2D保持，拟接手的队友版本尚待用户指定，本轮未合并或切换基线。
+本分支的v006工作已收尾归档，源码保留在experiments/20261015_z_auto_trial/versions/v006，默认入口适配在experiments/20261015_v006_delivery/versions/v001。[收尾说明](experiments/20261015_v006_delivery/收尾说明.md)记录官方联合脚本完成、原历史对照失败及同引擎补充对照通过的边界。原始服务器日志尚未取回，不标正式提交验收全部完成。完整代码和6资产ZIP留在本地，路径/SHA见analysis/closeout_receipt.json；Git只含源码和小文档。原默认与已采用2D保持。用户指定的队友e05_z_gap_final已从main/eee0bb3接收，[审阅记录](experiments/20261015_e05_z_gap_audit/实验记录.md)建议其作为下一研发基线；本轮仅本地审阅，未合并或切换默认。
 
 ### 历史候选复现记录（非当前交付入口）
 
