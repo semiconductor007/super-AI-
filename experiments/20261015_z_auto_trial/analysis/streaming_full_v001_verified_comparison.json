@@ -1,0 +1,1056 @@
+{
+  "scope": "Complete public-development inference; no hidden generalization claim",
+  "training_runs": 0,
+  "full_inference_runs": 5,
+  "scores": {
+    "Current2D": {
+      "accuracy_out_of_75": 51.191124730450575,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 76.19112473045058,
+      "conservative_total_including_prepare": 76.19112473045058
+    },
+    "Old_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 19.024489795918367,
+      "total_out_of_100": 75.99418676561534,
+      "conservative_total_including_prepare": 74.92888064316635
+    },
+    "New_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 21.228571428571428,
+      "total_out_of_100": 78.1982683982684,
+      "conservative_total_including_prepare": 76.89681067232087
+    },
+    "New_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 20.934693877551023,
+      "total_out_of_100": 77.904390847248,
+      "conservative_total_including_prepare": 76.6446430149054
+    },
+    "Old_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 19.122448979591837,
+      "total_out_of_100": 76.0921459492888,
+      "conservative_total_including_prepare": 75.01775490254752
+    }
+  },
+  "timings": {
+    "Current2D": {
+      "timing": {
+        "prepare_sec": 2.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.2,
+        "total_sec": 34.1
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.2,
+        "infer_fps": 65.6,
+        "avg_video_fps": 64.4,
+        "p50_video_fps": 65.5,
+        "p90_video_fps": 71.6
+      }
+    },
+    "Old_A": {
+      "timing": {
+        "prepare_sec": 3.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 55.8,
+        "total_sec": 59.2
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 55.8,
+        "infer_fps": 37.8,
+        "avg_video_fps": 38.1,
+        "p50_video_fps": 38.1,
+        "p90_video_fps": 46.3
+      }
+    },
+    "New_A": {
+      "timing": {
+        "prepare_sec": 3.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 49.8,
+        "total_sec": 53.2
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 49.8,
+        "infer_fps": 42.3,
+        "avg_video_fps": 42.6,
+        "p50_video_fps": 43.8,
+        "p90_video_fps": 51.4
+      }
+    },
+    "New_B": {
+      "timing": {
+        "prepare_sec": 3.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 50.6,
+        "total_sec": 53.9
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 50.6,
+        "infer_fps": 41.7,
+        "avg_video_fps": 41.9,
+        "p50_video_fps": 44.6,
+        "p90_video_fps": 50.2
+      }
+    },
+    "Old_B": {
+      "timing": {
+        "prepare_sec": 3.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 55.5,
+        "total_sec": 58.9
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 55.5,
+        "infer_fps": 38.0,
+        "avg_video_fps": 38.5,
+        "p50_video_fps": 39.6,
+        "p90_video_fps": 45.9
+      }
+    }
+  },
+  "comparisons": {
+    "Old_B": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.00409673910183983
+          }
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.003692245590400489
+          }
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0018965233479661947
+          }
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0032884747004118253
+          }
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0049628201891209756
+          }
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0020475789133342914
+          }
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0027173650751137757
+          }
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.002958863656203903
+          }
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0021929727628844375
+          }
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.007021278079378135
+          }
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.003300621021026018
+          }
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0035296637172450573
+          }
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.002391573688328208
+          }
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.001433621330988899
+          }
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0019923269591117787
+          }
+        }
+      ]
+    },
+    "New_A": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0026353785950732345
+          }
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.001950015404872829
+          }
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0019259843838881352
+          }
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.002570933261608843
+          }
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.00479814685513702
+          }
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0017862130156345302
+          }
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0023520444171936106
+          }
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0020704528130863764
+          }
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.002305777215951821
+          }
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0022514888436830915
+          }
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.001214977751033075
+          }
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0025241901043955295
+          }
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0014642893521568112
+          }
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.001571743600948139
+          }
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0018466820677076612
+          }
+        }
+      ]
+    },
+    "New_B": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.27057897831480204
+          }
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.002864704186436029
+          }
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0014203805374108924
+          }
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0023514123940913123
+          }
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.00536047554248853
+          }
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0020018504867493903
+          }
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0024863469639058167
+          }
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0021395110668436246
+          }
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0023635996324173902
+          }
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.0036159598864742293
+          }
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0016178687822048232
+          }
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": true,
+            "windows_exact": true,
+            "reference_max_component_delta_px": 0.002815087559611129
+          }
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0020003713618734764
+          }
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.001338948685770447
+          }
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "bounded_and_joined": true
+          },
+          "floats": {
+            "reference_review_exact": false,
+            "registration_exact": false,
+            "windows_exact": false,
+            "reference_max_component_delta_px": 0.0011408659482867733
+          }
+        }
+      ]
+    }
+  },
+  "checks_passed": true,
+  "speed": {
+    "old_infer_seconds": [
+      55.8,
+      55.5
+    ],
+    "new_infer_seconds": [
+      49.8,
+      50.6
+    ],
+    "old_median": 55.65,
+    "new_median": 50.2,
+    "median_seconds_saved": 5.449999999999996,
+    "both_new_faster": true,
+    "confidence": "Two repeats only; no confidence interval"
+  },
+  "streaming": {
+    "New_A": {
+      "finish_wait_sec": 7.229444386437535,
+      "worker_sum_sec": 141.99613899365067,
+      "main_advance_sec": 7.4105453584343195,
+      "table_reference_sec": 6.41938854008913,
+      "process_peak_rss_kib": 3092396,
+      "warning": "Worker sum and registration lifetime overlap other work; not additive wall seconds"
+    },
+    "New_B": {
+      "finish_wait_sec": 7.2389674335718155,
+      "worker_sum_sec": 146.84816694818437,
+      "main_advance_sec": 7.235806699842215,
+      "table_reference_sec": 6.290333228185773,
+      "process_peak_rss_kib": 3111784,
+      "warning": "Worker sum and registration lifetime overlap other work; not additive wall seconds"
+    }
+  },
+  "decision": "Faster candidate only; no automatic baseline change"
+}
