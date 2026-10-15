@@ -1,0 +1,131 @@
+{
+  "status": "verified_complete",
+  "source_commit": "45ac05fffe39ef47a3bd2dcb1d8f5073a9914fba",
+  "started_at": "2026-10-15T15:19:59.236320+08:00",
+  "finished_at": "2026-10-15T15:24:05.688310+08:00",
+  "all_four_predictions_exact": true,
+  "all_decisions_exact": true,
+  "fixed_heat_samples": 47,
+  "fixed_heat_used_coordinates_exact": true,
+  "speed": {
+    "old_seconds": [
+      51.0,
+      53.3
+    ],
+    "new_seconds": [
+      47.5,
+      49.4
+    ],
+    "median_seconds_saved": 3.6999999999999957,
+    "both_new_faster": true,
+    "confidence": "Two repeats only; no confidence interval"
+  },
+  "median_infer_time_reduction_pct": 7.094918504314469,
+  "scores": {
+    "Old_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 20.787755102040816,
+      "total_out_of_100": 77.75745207173779,
+      "conservative_total_including_prepare": 76.4336550299853
+    },
+    "New_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 22.257142857142856,
+      "total_out_of_100": 79.22683982683982,
+      "conservative_total_including_prepare": 77.77419558643247
+    },
+    "New_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 21.42448979591837,
+      "total_out_of_100": 78.39418676561533,
+      "conservative_total_including_prepare": 77.0439084724799
+    },
+    "Old_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 19.857142857142858,
+      "total_out_of_100": 76.82683982683983,
+      "conservative_total_including_prepare": 75.53898482469911
+    }
+  },
+  "resource_summary": {
+    "Old_A": {
+      "table_sec": 6.433696515858173,
+      "finish_wait_sec": 7.716945495456457,
+      "after_last_worker_sec": 0.5021129231899977,
+      "reference_feature_sec": 0.8789969999343157,
+      "peak_rss_kib": 3108408,
+      "prepare_sec": 3.5
+    },
+    "New_A": {
+      "table_sec": 5.89139249920845,
+      "finish_wait_sec": 5.232880560681224,
+      "after_last_worker_sec": 0.007372183725237846,
+      "reference_feature_sec": 0.8755678571760654,
+      "peak_rss_kib": 4053180,
+      "prepare_sec": 3.4
+    },
+    "New_B": {
+      "table_sec": 5.816641338169575,
+      "finish_wait_sec": 5.6982412450015545,
+      "after_last_worker_sec": 0.007397305220365524,
+      "reference_feature_sec": 0.8565312586724758,
+      "peak_rss_kib": 3980140,
+      "prepare_sec": 3.4
+    },
+    "Old_B": {
+      "table_sec": 6.501899905502796,
+      "finish_wait_sec": 8.485978743061423,
+      "after_last_worker_sec": 0.5019213948398829,
+      "reference_feature_sec": 0.8588987477123737,
+      "peak_rss_kib": 3078492,
+      "prepare_sec": 3.8
+    }
+  },
+  "tested_finish_workers": 16,
+  "source_default_finish_workers": 8,
+  "default_8_full_speed_not_measured": true,
+  "other_experiment_began_after_our_batch_finished": true,
+  "shutdown_advice": "Do not shut down while the other experiment is running; confirm with its owner. Operator identity unknown.",
+  "source_manifest_hashes": {
+    "v005": "b035b1c148e552a503c3b855119a65de47da22dbb07b7706595c1d09ecdabf2a",
+    "v006": "e2ec7fd0323801d4dde20092974e5dfd445767f058bd84d3db1e19137f349e0d"
+  },
+  "local_recomputation_matches_server": true,
+  "archive_receipt": {
+    "archive_sha256": "a7fac113809b30a2718c32e959a134f191b8ec76186fa26a4b19318f81033b1e",
+    "archive_bytes": 3945715,
+    "members": 178,
+    "original_files": 177,
+    "all_original_sha256_verified": true,
+    "local_root": "D:\\mCloudDownload\\experiments\\20261015_z_auto_trial",
+    "run_id": "preserving_full_v001"
+  },
+  "independent_float_max_computed_point_delta": {
+    "New_A": 0.06526384856169898,
+    "New_B": 0.06461097329486165,
+    "Old_B": 0.2700384545224779
+  },
+  "independent_float_selected_point_delta": {
+    "New_A": 0.06526384856169898,
+    "New_B": 0.06461097329486165,
+    "Old_B": 0.0034560521128241817
+  },
+  "float_origin": "Not isolated; same-heat decoder exact, frozen-input registration exact; full independent forward not bitwise exact",
+  "local_audit_log_sha256": "3acc6075c9acfaf2f4cede4b1b47f3bb6a502d67a4636e5a76a80f6c539ef44a",
+  "close_identity": {
+    "checked_at": "2026-10-15T15:28:25.787039+08:00",
+    "our_batch_status": "ok",
+    "our_batch_finished_at": "2026-10-15T15:24:05.688310+08:00",
+    "our_batch_has_no_pending_work": true,
+    "local_177_file_sha256_verified": true,
+    "other_experiment_processes": [
+      {
+        "pid": 83151,
+        "command": "/opt/conda/envs/conda_env/bin/python /mnt/storage/experiments/20261015_e05_z_joint/registration_r2/run_registration_r2_v002.py ",
+        "started_at": "2026-10-15T15:26:04.170000+08:00"
+      }
+    ],
+    "gpu_apps": "91111, /opt/conda/envs/conda_env/bin/python, 822 MiB\n93546, ffmpeg, 610 MiB\n91111, /opt/conda/envs/conda_env/bin/python, 1636 MiB",
+    "shutdown_advice": "Do not shut down while the other experiment is running; confirm with its owner. Operator identity unknown."
+  }
+}

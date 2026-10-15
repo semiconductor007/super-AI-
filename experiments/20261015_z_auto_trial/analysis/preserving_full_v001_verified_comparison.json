@@ -1,0 +1,971 @@
+{
+  "scope": "Complete public-development speed comparison, not hidden generalization",
+  "training_runs": 0,
+  "full_inference_runs": 4,
+  "scores": {
+    "Old_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 20.787755102040816,
+      "total_out_of_100": 77.75745207173779,
+      "conservative_total_including_prepare": 76.4336550299853
+    },
+    "New_A": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 22.257142857142856,
+      "total_out_of_100": 79.22683982683982,
+      "conservative_total_including_prepare": 77.77419558643247
+    },
+    "New_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 21.42448979591837,
+      "total_out_of_100": 78.39418676561533,
+      "conservative_total_including_prepare": 77.0439084724799
+    },
+    "Old_B": {
+      "accuracy_out_of_75": 56.96969696969697,
+      "performance_out_of_25": 19.857142857142858,
+      "total_out_of_100": 76.82683982683983,
+      "conservative_total_including_prepare": 75.53898482469911
+    }
+  },
+  "timings": {
+    "Old_A": {
+      "timing": {
+        "prepare_sec": 3.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 51.0,
+        "total_sec": 54.5
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 51.0,
+        "infer_fps": 41.4,
+        "avg_video_fps": 41.6,
+        "p50_video_fps": 42.7,
+        "p90_video_fps": 49.7
+      }
+    },
+    "New_A": {
+      "timing": {
+        "prepare_sec": 3.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 47.5,
+        "total_sec": 50.9
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 47.5,
+        "infer_fps": 44.4,
+        "avg_video_fps": 44.4,
+        "p50_video_fps": 48.5,
+        "p90_video_fps": 53.1
+      }
+    },
+    "New_B": {
+      "timing": {
+        "prepare_sec": 3.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 49.4,
+        "total_sec": 52.8
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 49.4,
+        "infer_fps": 42.7,
+        "avg_video_fps": 43.0,
+        "p50_video_fps": 44.5,
+        "p90_video_fps": 50.7
+      }
+    },
+    "Old_B": {
+      "timing": {
+        "prepare_sec": 3.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 53.3,
+        "total_sec": 57.2
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 53.3,
+        "infer_fps": 39.5,
+        "avg_video_fps": 39.9,
+        "p50_video_fps": 41.4,
+        "p90_video_fps": 46.8
+      }
+    }
+  },
+  "comparisons": {
+    "New_A": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.002001971092909116,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0035137919572889587,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001830704904648428,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0037616733111462963,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0028734853500509416,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001768742829654002,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001666256044018155,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0025047459510005865,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0012607518647200777,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.009640087239688455,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001898781659974702,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0020908853346668366,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0012579100459788606,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0013174363459711458,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.06526384856169898,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        }
+      ]
+    },
+    "New_B": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.00269303395401721,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0024623698831192087,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.002052498665307212,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.003216060130398546,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0019613707747225817,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001384119060503508,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0015481731771842533,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0015889353060174471,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0014190605015755864,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 45,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0014711919008050245,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0017726646160554083,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.002343120460636783,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0010975610422292448,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0012673425384264192,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true,
+            "bounded_and_joined": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.06461097329486165,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        }
+      ]
+    },
+    "Old_B": {
+      "all_decisions_and_predictions_exact": true,
+      "videos": [
+        {
+          "video_id": "v000001",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.2700384545224779,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000010",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.003028426366995518,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000019",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0014693324383188155,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000028",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.002192559461491328,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000037",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0034560521128241817,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000038",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0015726195130127962,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000047",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.002264399769501324,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000057",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0028224910239487144,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000066",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.001860683988979872,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000075",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.009617040482055472,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000085",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0014529447619224811,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000094",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.00749933125393909,
+          "registration_floats_exact": true,
+          "window_floats_exact": true
+        },
+        {
+          "video_id": "v000095",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0013210091854034545,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000106",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0016973294139006612,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        },
+        {
+          "video_id": "v000117",
+          "checks": {
+            "raw_exact": true,
+            "reference_decisions_exact": true,
+            "parent_exact": true,
+            "registration_decisions_exact": true,
+            "window_decisions_exact": true,
+            "candidate_decisions_exact": true,
+            "z_events_exact": true,
+            "fused_exact": true,
+            "skipped_coordinates_honestly_unused": true
+          },
+          "skipped_unused_coordinates": 0,
+          "independent_forward_max_computed_coordinate_delta_px": 0.0018028022439011693,
+          "registration_floats_exact": false,
+          "window_floats_exact": false
+        }
+      ]
+    }
+  },
+  "all_checks_passed": true,
+  "finish_workers": 16,
+  "same_heat_samples": 47,
+  "speed": {
+    "old_seconds": [
+      51.0,
+      53.3
+    ],
+    "new_seconds": [
+      47.5,
+      49.4
+    ],
+    "median_seconds_saved": 3.6999999999999957,
+    "both_new_faster": true,
+    "confidence": "Two repeats only; no confidence interval"
+  },
+  "decision": "Faster v006 candidate; no default change"
+}
