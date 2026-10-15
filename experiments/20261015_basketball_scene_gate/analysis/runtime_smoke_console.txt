@@ -1,0 +1,9 @@
+[demo] TRT 不可用（ModuleNotFoundError: No module named 'tensorrt'），回退 onnxruntime
+D:\Projects\AI+plan\basketball_baseline_20261015\.venv\lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py:69: UserWarning: Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
+  warnings.warn(
+Traceback (most recent call last):
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261015_basketball_scene_gate\code\check_runtime.py", line 39, in <module>
+    main(ap.parse_args())
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261015_basketball_scene_gate\code\check_runtime.py", line 21, in main
+    assert np.array_equal(observed,np.asarray(cache['detections'],dtype=cache['dtype']).reshape(-1,5))
+AssertionError

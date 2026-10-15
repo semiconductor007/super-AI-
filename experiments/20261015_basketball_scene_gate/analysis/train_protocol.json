@@ -1,0 +1,57 @@
+{
+  "seed": 20261015,
+  "method": "SHA256 gate_cal_20261015|game, first6 calibration, remaining18 fit; original train only",
+  "fit_games": [
+    "马刺vs活塞",
+    "森林狼vs奇才",
+    "爵士vs湖人",
+    "奇才vs骑士",
+    "爵士vs奇才",
+    "雷霆vs魔术",
+    "灰熊vs火箭",
+    "灰熊vs掘金",
+    "热火vs开拓者",
+    "掘金vs马刺",
+    "掘金vs雄鹿",
+    "火箭vs热火",
+    "猛龙vs掘金",
+    "快船vs雄鹿",
+    "老鹰vs骑士",
+    "鹈鹕vs森林狼",
+    "雄鹿vs76人",
+    "猛龙vs国王"
+  ],
+  "calibration_games": [
+    "骑士vs鹈鹕",
+    "太阳vs步行者",
+    "尼克斯vs76人",
+    "魔术vs爵士",
+    "热火vs鹈鹕",
+    "雄鹿vs魔术"
+  ],
+  "fit_sample_stride": 5,
+  "calibration_stride": 1,
+  "feature_version": "rgb_thumbnail_hsv_edges_v1_478",
+  "model_spec": {
+    "n_estimators": 128,
+    "max_depth": 10,
+    "min_samples_leaf": 8,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 20261015,
+    "n_jobs": 4
+  },
+  "calibration_spec": {
+    "close_after_low_frames": 3,
+    "max_closed_positive_frame_fraction": 0.001,
+    "max_closed_GT_box_fraction": 0.001,
+    "threshold_grid_step": 0.005
+  },
+  "created_at": "2026-10-15T23:27:56.647284+08:00",
+  "input_hashes": {
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\train\\manifest.json": "9c7c90320b74bba881e6d02e89a26fcb1786cbc779fa264e604949bf22419434",
+    "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\train\\gt.jsonl": "0ede0296f7440db397d06af3f985d02a80fa5b03fe137c37eb026c062b65747d",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261015_basketball_scene_gate\\code\\prepare_frames.py": "ae1bde4cfa4b75b23665992036441e70bbf1c842d901763a3faf684fa6cb1314",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_scene_gate_v1\\features.py": "232d4501ec6308688321cc5df5a09c14dd656061637b41dd974d66f4eb06f932"
+  }
+}

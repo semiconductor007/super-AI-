@@ -1,0 +1,18 @@
+{
+  "review_complete": true,
+  "weak_label_scope_accepted_for_pilot": true,
+  "reviewer": "Codex /root, visual review of all four contact sheets",
+  "scope": "32 fixed stills from training split only: 16 GT-empty and 16 GT-nonempty. No GT edits. This is a weak binary output label audit, not a full annotation audit.",
+  "positive_wide_court_indices": [0, 2, 4, 5, 7, 9, 10, 11, 13, 14, 15, 16, 19, 21, 22, 23],
+  "empty_closeup_indices": [3, 6, 8, 12, 17, 18, 20, 24, 25, 30, 31],
+  "empty_bench_or_graphics_indices": [28],
+  "empty_court_action_ambiguous_from_single_frame_indices": [1, 26, 27, 29],
+  "observations": [
+    "Most sampled empty labels correspond to closeups, bench or graphics.",
+    "Indices 1,26,27,29 contain court action. A still image cannot establish replay status; retain official empty label but record ambiguity.",
+    "Index 5 has GT=2 although more people are visible. Positive label means some output is annotated; complete player GT coverage has not been verified.",
+    "Single-frame appearance may confuse live play, replay and changing camera angles. Training-only calibration error constraints are not guarantees on other games.",
+    "No identities, game names, frame IDs, GT counts, detector outputs or dev data enter the runtime image features. Existing HUD in pixels is not masked, so appearance shortcut risk remains."
+  ],
+  "decision": "Proceed with one frozen pilot and measure false closures on nine dev clips; do not sweep dev thresholds. Eight holdout clips remain unused."
+}

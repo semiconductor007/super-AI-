@@ -1,0 +1,21 @@
+{
+  "entrypoint": "participant.bb_scene_gate_v1.solution:Solution",
+  "status": "development candidate; normal-play false closures remain; default unchanged",
+  "weight_relative_to_inner_participant": "weights/scene_gate_v1.npz",
+  "weight_sha256": "241a2a2ec0afa09da1ef7ec36333375c58509848471b71ba647b8675f76952ab",
+  "weight_bytes": 133077,
+  "source": "one RandomForestClassifier fit, sklearn 1.3.2, original train only, 2026-10-15",
+  "feature_version": "rgb_thumbnail_hsv_edges_v1_478",
+  "fit_games": 18,
+  "calibration_games": 6,
+  "seed": 20261015,
+  "threshold": 0.52,
+  "close_after_consecutive_low_scores": 3,
+  "reopen": "immediate on score >= threshold",
+  "runtime_extra_dependencies": ["numpy", "opencv-python"],
+  "sklearn_required_at_runtime": false,
+  "tracker": "bb_low_recovery_v1, unchanged; updates on every frame",
+  "weak_target": "GT nonempty. prob_live is an uncalibrated forest score, not a physical live/replay probability.",
+  "model_local_path": "D:/Projects/AI+plan/basketball_scene_gate_20261015/trained/RF_train18_cal6/scene_gate_v1.npz",
+  "reproduction_record": "experiments/20261015_basketball_scene_gate/实验记录.md"
+}
