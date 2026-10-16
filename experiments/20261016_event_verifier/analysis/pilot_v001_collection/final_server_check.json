@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-16T22:45:58.970500+08:00",
+  "scope": "Final post-transfer check; process names only; no shutdown command issued",
+  "checks": [
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,process_name,used_memory",
+        "--format=csv,noheader"
+      ],
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "ps",
+        "-eo",
+        "pid,ppid,comm,etimes"
+      ],
+      "rc": 0,
+      "stdout": "    PID    PPID COMMAND         ELAPSED\n      1       0 start_services.   26545\n     62       1 sshd              26545\n     68       1 script            26544\n     69       1 tensorboard       26544\n     70       1 tail              26544\n     71      68 jupyter-lab       26544\n    136      69 server            26544\n  89264      62 sshd               1208\n 369269   89264 python                0\n 369272      62 sshd                  0\n 369273      62 sshd                  0\n 369274  369269 ps                    0\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,1229 @@
+{
+  "created_at": "2026-10-16T22:47:56.621786+08:00",
+  "scope": "Internal grouped development conditional classification only; not official contact F1/score/FPS",
+  "real_training_runs": 6,
+  "epochs_each": 80,
+  "total_epochs": 480,
+  "execution_source_commit": "818de1d4cb03cd1afffdd08fbf0cf860e34acd02",
+  "primary_predeclared_seed": 20261016,
+  "best_seed_selection": false,
+  "confirmation_evaluated": false,
+  "public_scoring": false,
+  "majority": {
+    "majority_class_from_training": "landing",
+    "train_counts": {
+      "racket_hit": 482,
+      "landing": 513
+    },
+    "development_counts": {
+      "racket_hit": 163,
+      "landing": 169
+    },
+    "development_accuracy": 0.5090361445783133,
+    "development_conditional_macro_f1": 0.3373253493013972
+  },
+  "known_interval_parent_proxy": {
+    "n": 332,
+    "confusion": [
+      [
+        146,
+        17
+      ],
+      [
+        39,
+        130
+      ]
+    ],
+    "accuracy": 0.8313253012048193,
+    "conditional_macro_f1": 0.8309326349483486
+  },
+  "coverage": {
+    "racket_hit": {
+      "eligible_events": 163,
+      "events_without_in_interval_ball_observation": 8,
+      "source_present_inside_known_interval": {
+        "b0_candidate": 42,
+        "e03_candidate": 124,
+        "z_candidate": 10,
+        "parent_selected": 17
+      },
+      "events_with_unambiguous_labeled_candidate_frame": 125
+    },
+    "landing": {
+      "eligible_events": 169,
+      "events_without_in_interval_ball_observation": 4,
+      "source_present_inside_known_interval": {
+        "b0_candidate": 121,
+        "e03_candidate": 140,
+        "z_candidate": 34,
+        "parent_selected": 130
+      },
+      "events_with_unambiguous_labeled_candidate_frame": 151
+    }
+  },
+  "unlabeled_or_ambiguous_candidate_frames": 203,
+  "identities": {
+    "20261016": {
+      "run": "pilot_v001_pilot",
+      "checkpoint_sha256": {
+        "linear": "52516758b97a57a6d9375f1507b8f1772e9719efff15f434646735b8131e1bd0",
+        "temporal": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8"
+      },
+      "data_identity_sha256": "65d454076247b27098decf10ab2ce86fa9a9fd8d098d3fb2df13d655949357bf"
+    },
+    "20261017": {
+      "run": "pilot_v001_seed20261017",
+      "checkpoint_sha256": {
+        "linear": "52969a157a7adcf6227a9963419acdb38adeefcf05dae7c83747526dda7b005e",
+        "temporal": "a6e241d7b015df1d57e30b59602bedc8b4302f0a9a1652a53b8a71c33b0ba0dc"
+      },
+      "data_identity_sha256": "65d454076247b27098decf10ab2ce86fa9a9fd8d098d3fb2df13d655949357bf"
+    },
+    "20261018": {
+      "run": "pilot_v001_seed20261018",
+      "checkpoint_sha256": {
+        "linear": "aedb70c7c4891deb6b2152a1e3141e4b68dbb5e2dcc0c7adf4536ca41f2f41b7",
+        "temporal": "9615033f93b58e7a00814f9e044fd7168c57adb16c222970903ca9098127092b"
+      },
+      "data_identity_sha256": "65d454076247b27098decf10ab2ce86fa9a9fd8d098d3fb2df13d655949357bf"
+    }
+  },
+  "results": [
+    {
+      "seed": 20261016,
+      "arm": "linear",
+      "best_epoch": 44,
+      "steps": 8880,
+      "elapsed_sec": 17.162111033219844,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            134,
+            29
+          ],
+          [
+            29,
+            140
+          ]
+        ],
+        "accuracy": 0.8253012048192772,
+        "conditional_macro_f1": 0.8252441282172287
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            110,
+            18
+          ],
+          [
+            19,
+            155
+          ]
+        ],
+        "accuracy": 0.8774834437086093,
+        "conditional_macro_f1": 0.8747014431648706
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 8,
+        "hit_frames_called_hit": 102,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_006",
+            "segment_id": "06_006__s000",
+            "frame": 65,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.0266032125800848,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "07_001",
+            "segment_id": "07_001__s000",
+            "frame": 226,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.03688042610883713,
+              "temporal": 0.9999998807907104
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 149,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.01963146962225437,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_002",
+            "segment_id": "08_002__s000",
+            "frame": 57,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.05938180908560753,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_006",
+            "segment_id": "08_006__s000",
+            "frame": 49,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04248196631669998,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "22_001",
+            "segment_id": "22_001__s000",
+            "frame": 233,
+            "truth": 1,
+            "event_ids": [
+              "B16"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.05782506614923477,
+              "temporal": 0.9999969005584717
+            }
+          },
+          {
+            "video_id": "22_003",
+            "segment_id": "22_003__s000",
+            "frame": 24,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.059086304157972336,
+              "temporal": 0.22918684780597687
+            }
+          },
+          {
+            "video_id": "22_004",
+            "segment_id": "22_004__s000",
+            "frame": 87,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.03217016160488129,
+              "temporal": 1.0
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 2,
+        "high_hit_counts_by_truth": {
+          "0": 2
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.8421052631578947
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.7792207792207793
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.7301587301587301
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.7741935483870968
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.9565217391304348
+        }
+      }
+    },
+    {
+      "seed": 20261016,
+      "arm": "temporal",
+      "best_epoch": 79,
+      "steps": 8880,
+      "elapsed_sec": 26.75194864999503,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            154,
+            9
+          ],
+          [
+            14,
+            155
+          ]
+        ],
+        "accuracy": 0.9307228915662651,
+        "conditional_macro_f1": 0.930722263048547
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            122,
+            6
+          ],
+          [
+            6,
+            168
+          ]
+        ],
+        "accuracy": 0.9602649006622517,
+        "conditional_macro_f1": 0.9593211206896552
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 4,
+        "hit_frames_called_hit": 121,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_002",
+            "segment_id": "06_002__s000",
+            "frame": 16,
+            "truth": 1,
+            "event_ids": [
+              "B02"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.80644291639328,
+              "temporal": 1.6609983388704563e-09
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 86,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.8206219673156738,
+              "temporal": 2.340700896686976e-19
+            }
+          },
+          {
+            "video_id": "08_004",
+            "segment_id": "08_004__s000",
+            "frame": 51,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.781675398349762,
+              "temporal": 3.6038034778584915e-08
+            }
+          },
+          {
+            "video_id": "22_001",
+            "segment_id": "22_001__s000",
+            "frame": 5,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": true,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.9964549541473389,
+              "temporal": 9.283017789130099e-06
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 8,
+        "high_hit_counts_by_truth": {
+          "0": 7,
+          "1": 1
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.9473684210526315
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.9090909090909091
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.8571428571428571
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.967741935483871
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.967391304347826
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "arm": "linear",
+      "best_epoch": 28,
+      "steps": 8880,
+      "elapsed_sec": 17.156778931152076,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            137,
+            26
+          ],
+          [
+            29,
+            140
+          ]
+        ],
+        "accuracy": 0.8343373493975904,
+        "conditional_macro_f1": 0.8343238216213764
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            111,
+            17
+          ],
+          [
+            22,
+            152
+          ]
+        ],
+        "accuracy": 0.8708609271523179,
+        "conditional_macro_f1": 0.8684360443684863
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 8,
+        "hit_frames_called_hit": 105,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_006",
+            "segment_id": "06_006__s000",
+            "frame": 65,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.02306932583451271,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "07_001",
+            "segment_id": "07_001__s000",
+            "frame": 226,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04512859135866165,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 149,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.012398488819599152,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_002",
+            "segment_id": "08_002__s000",
+            "frame": 57,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04411313682794571,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_006",
+            "segment_id": "08_006__s000",
+            "frame": 49,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.030420437455177307,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "22_001",
+            "segment_id": "22_001__s000",
+            "frame": 233,
+            "truth": 1,
+            "event_ids": [
+              "B16"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04254462942481041,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "22_003",
+            "segment_id": "22_003__s000",
+            "frame": 24,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04408632218837738,
+              "temporal": 4.606892161973519e-06
+            }
+          },
+          {
+            "video_id": "22_004",
+            "segment_id": "22_004__s000",
+            "frame": 87,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.03494648635387421,
+              "temporal": 1.0
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 2,
+        "high_hit_counts_by_truth": {
+          "0": 2
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.868421052631579
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.8051948051948052
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.7301587301587301
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.7741935483870968
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.9565217391304348
+        }
+      }
+    },
+    {
+      "seed": 20261017,
+      "arm": "temporal",
+      "best_epoch": 74,
+      "steps": 8880,
+      "elapsed_sec": 26.332032856997102,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            156,
+            7
+          ],
+          [
+            15,
+            154
+          ]
+        ],
+        "accuracy": 0.9337349397590361,
+        "conditional_macro_f1": 0.9337325349301397
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            121,
+            7
+          ],
+          [
+            5,
+            169
+          ]
+        ],
+        "accuracy": 0.9602649006622517,
+        "conditional_macro_f1": 0.9592350956130484
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 5,
+        "hit_frames_called_hit": 121,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_002",
+            "segment_id": "06_002__s000",
+            "frame": 16,
+            "truth": 1,
+            "event_ids": [
+              "B02"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.7218461632728577,
+              "temporal": 4.681109178232262e-19
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 86,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.6926494240760803,
+              "temporal": 2.6296914407315797e-13
+            }
+          },
+          {
+            "video_id": "08_004",
+            "segment_id": "08_004__s000",
+            "frame": 52,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.8092262744903564,
+              "temporal": 1.667815752171009e-07
+            }
+          },
+          {
+            "video_id": "22_001",
+            "segment_id": "22_001__s000",
+            "frame": 5,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": true,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.9899606704711914,
+              "temporal": 6.791527084715199e-06
+            }
+          },
+          {
+            "video_id": "22_003",
+            "segment_id": "22_003__s000",
+            "frame": 24,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04408632218837738,
+              "temporal": 4.606892161973519e-06
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 9,
+        "high_hit_counts_by_truth": {
+          "0": 8,
+          "1": 1
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.9736842105263158
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.935064935064935
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.8571428571428571
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.9354838709677419
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.967391304347826
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "arm": "linear",
+      "best_epoch": 43,
+      "steps": 8880,
+      "elapsed_sec": 17.2193953236565,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            136,
+            27
+          ],
+          [
+            29,
+            140
+          ]
+        ],
+        "accuracy": 0.8313253012048193,
+        "conditional_macro_f1": 0.8313008130081301
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            111,
+            17
+          ],
+          [
+            20,
+            154
+          ]
+        ],
+        "accuracy": 0.8774834437086093,
+        "conditional_macro_f1": 0.8749482401656314
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 8,
+        "hit_frames_called_hit": 103,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_006",
+            "segment_id": "06_006__s000",
+            "frame": 65,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.027675051242113113,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "07_001",
+            "segment_id": "07_001__s000",
+            "frame": 226,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04851832240819931,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 149,
+            "truth": 1,
+            "event_ids": [
+              "B06"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.018980056047439575,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_002",
+            "segment_id": "08_002__s000",
+            "frame": 57,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.0641825795173645,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "08_006",
+            "segment_id": "08_006__s000",
+            "frame": 49,
+            "truth": 1,
+            "event_ids": [
+              "B04"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.040814436972141266,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "22_001",
+            "segment_id": "22_001__s000",
+            "frame": 233,
+            "truth": 1,
+            "event_ids": [
+              "B16"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.05558381229639053,
+              "temporal": 1.0
+            }
+          },
+          {
+            "video_id": "22_003",
+            "segment_id": "22_003__s000",
+            "frame": 24,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.04567084088921547,
+              "temporal": 0.9998165965080261
+            }
+          },
+          {
+            "video_id": "22_004",
+            "segment_id": "22_004__s000",
+            "frame": 87,
+            "truth": 1,
+            "event_ids": [
+              "B05"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 0,
+              "temporal": 1
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.03794358670711517,
+              "temporal": 1.0
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 2,
+        "high_hit_counts_by_truth": {
+          "0": 2
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.8947368421052632
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.7792207792207793
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.7301587301587301
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.7741935483870968
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.9565217391304348
+        }
+      }
+    },
+    {
+      "seed": 20261018,
+      "arm": "temporal",
+      "best_epoch": 67,
+      "steps": 8880,
+      "elapsed_sec": 26.72987344302237,
+      "known_interval": {
+        "n": 332,
+        "confusion": [
+          [
+            154,
+            9
+          ],
+          [
+            12,
+            157
+          ]
+        ],
+        "accuracy": 0.9367469879518072,
+        "conditional_macro_f1": 0.9367418228008892
+      },
+      "labeled_candidate_frames": {
+        "n": 302,
+        "confusion": [
+          [
+            119,
+            9
+          ],
+          [
+            3,
+            171
+          ]
+        ],
+        "accuracy": 0.9602649006622517,
+        "conditional_macro_f1": 0.9590508474576271
+      },
+      "fixed_high_hit_diagnostic": {
+        "true_bounce_frames_wrongly_called_hit": 3,
+        "hit_frames_called_hit": 119,
+        "unsafe_bounce_examples": [
+          {
+            "video_id": "06_002",
+            "segment_id": "06_002__s000",
+            "frame": 16,
+            "truth": 1,
+            "event_ids": [
+              "B02"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.7642099857330322,
+              "temporal": 1.1640959463737888e-12
+            }
+          },
+          {
+            "video_id": "07_005",
+            "segment_id": "07_005__s000",
+            "frame": 86,
+            "truth": 1,
+            "event_ids": [
+              "B01"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.787354588508606,
+              "temporal": 4.839988951071614e-14
+            }
+          },
+          {
+            "video_id": "07_007",
+            "segment_id": "07_007__s000",
+            "frame": 31,
+            "truth": 1,
+            "event_ids": [
+              "B03"
+            ],
+            "parent_selected": false,
+            "predicted_class": {
+              "linear": 1,
+              "temporal": 0
+            },
+            "landing_probability_given_contact": {
+              "linear": 0.6549525260925293,
+              "temporal": 0.010485108010470867
+            }
+          }
+        ],
+        "policy": "Diagnostic only; .9 was not selected for production and is not a calibrated full-video probability"
+      },
+      "parent_selected_labeled_frames": {
+        "total": 139,
+        "counts_by_truth": {
+          "1": 126,
+          "0": 13
+        },
+        "high_hit_frames": 5,
+        "high_hit_counts_by_truth": {
+          "0": 5
+        }
+      },
+      "original_directory_group_accuracy": {
+        "06": {
+          "events": 38,
+          "accuracy": 0.9473684210526315
+        },
+        "07": {
+          "events": 77,
+          "accuracy": 0.948051948051948
+        },
+        "08": {
+          "events": 63,
+          "accuracy": 0.8888888888888888
+        },
+        "12": {
+          "events": 62,
+          "accuracy": 0.9032258064516129
+        },
+        "22": {
+          "events": 92,
+          "accuracy": 0.9782608695652174
+        }
+      }
+    }
+  ],
+  "analysis_input_sha256": {
+    "analysis\\pilot_dev_v002_20261016.json": "550418e5d1a3e3ee49af0e2ddde67e6b2aecf062b64e65b9961060f4a6fe53aa",
+    "analysis\\pilot_dev_v002_20261017.json": "5deaab0c45697818a4773d6a298c890cd402efc7c6fff53730b71a478391b7a4",
+    "analysis\\pilot_dev_v002_20261018.json": "bedf76a98a99461a64173a118b517468b345e7e7ae221ddb45a96428d208442b"
+  },
+  "analysis_script_sha256": "72a5981cb31bd738ed23ecb1026579672bd3531e48d2d15dd0531f925ac59a9b",
+  "archive": {
+    "archive": "/mnt/storage/experiments/20261016_event_verifier/delivery/pilot_v001_results.tar.gz",
+    "bytes": 1101135,
+    "sha256": "9ebc118e7385dda5e4e18c989974548b2a66dd952b18ff754b526d8021e404e2",
+    "batch_status": "pilot_completed",
+    "created_at": "2026-10-16T22:42:57.736235+08:00"
+  },
+  "retained_v002_delivery": "Existing 85.17 development delivery unchanged",
+  "next_gate": "Freeze one candidate integration using predeclared pilot seed; test candidate-time choices and fallback before confirmation/public regression; no hard probability veto accepted",
+  "mean_conditional_macro_f1": {
+    "linear": 0.8302895876155784,
+    "temporal": 0.9337322069265254
+  },
+  "analysis_source_format_only_normalization": {
+    "executed_sha256": "72a5981cb31bd738ed23ecb1026579672bd3531e48d2d15dd0531f925ac59a9b",
+    "committed_sha256": "b3fbfaf1dd5e52f7a46decff131bc1115a9343f452627c6549c99b7877f52169",
+    "change": "remove trailing spaces from an empty line; predictions and metrics unchanged"
+  }
+}

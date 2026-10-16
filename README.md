@@ -85,3 +85,7 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 详见 experiments/20261008_evaluation_recovery/实验记录.md。新的coverage_gate.py默认只报告已标事件子集召回；完整F1要求覆盖契约、GT/manifest哈希与两遍无预测提示的完整复核证据。已对当前不完整外部GT实测拒绝F1请求；原冻结脚本保留作历史复现，不能继续沿用撤回的门槛选模型。
 
 固定120秒材料和连续片段复核准备.html均是待复核材料，没有生成新GT或新分数。入口目前仅支持全视频，新窗口评价仍需实现和验证边界。原始媒体与新下载小型作者JSON放在datasets/，不随Git下载。当前不需要服务器。
+
+## 154段区间监督接触分类先导
+
+本轮已完成真实特征提取与三种子训练，尚未接入正式预测；当前V002交付不变。源码、数据/权重SHA、88/33/33分组、复现命令及指标边界见[实验记录](experiments/20261016_event_verifier/实验记录.md)。克隆仓库不含原154视频、新标注JSON、逐段NPZ或训练checkpoint；需按记录恢复原资产及pilot_v001_results.tar.gz（SHA见analysis/pilot_result_receipt.json）。仅复核现有训练可复用该包，不必重新GPU提取。不要把内部规范片段predictions.jsonl用于比赛提交。

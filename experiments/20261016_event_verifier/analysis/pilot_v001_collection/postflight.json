@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-10-16T22:42:57.314392+08:00",
+  "batch_state": {
+    "status": "pilot_completed",
+    "pid": 89616,
+    "started_at": "2026-10-16T22:27:59.196411+08:00",
+    "active_pid": null,
+    "exit_code": 0,
+    "finished_at": "2026-10-16T22:35:44.777838+08:00",
+    "confirmation_evaluated": false,
+    "public_scoring": false
+  },
+  "checks": [
+    {
+      "args": [
+        "nvidia-smi",
+        "--query-compute-apps=pid,process_name,used_memory",
+        "--format=csv,noheader"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "ps",
+        "-eo",
+        "pid,ppid,comm,etimes"
+      ],
+      "returncode": 0,
+      "stdout": "    PID    PPID COMMAND         ELAPSED\n      1       0 start_services.   26363\n     62       1 sshd              26363\n     68       1 script            26362\n     69       1 tensorboard       26362\n     70       1 tail              26362\n     71      68 jupyter-lab       26362\n    136      69 server            26362\n  89264      62 sshd               1026\n 368889   89264 python                0\n 368892  368889 ps                    0\n",
+      "stderr": ""
+    }
+  ]
+}
