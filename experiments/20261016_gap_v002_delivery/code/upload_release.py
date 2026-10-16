@@ -57,8 +57,14 @@ def main():
     release=call(API+f'/releases/{rid}','PATCH',dict(draft=False,prerelease=True,make_latest='false'))
     verify=call(API+'/releases/tags/'+TAG)
     assert not verify['draft'] and verify['id']==rid
+    # Draft uploads have temporary untagged URLs; read canonical URLs after publication.
+    published_assets={x['id']:x for x in verify['assets']}
+    for item in uploaded:
+        current=published_assets[item['id']]
+        assert current['digest']==item['digest'] and current['size']==item['bytes']
+        item['url']=current['browser_download_url']
     result=dict(status='published_prerelease_assets_verified',created_at=datetime.now().astimezone().isoformat(),repository=REPO,tag=TAG,
-                release_url=release['html_url'],source_commit=head,assets=uploaded,remote_sha256_verified=True,competition_submission=False)
+                release_url=verify['html_url'],source_commit=verify['target_commitish'],assets=uploaded,remote_sha256_verified=True,competition_submission=False)
     (EXP/'analysis/github_release.json').write_bytes((json.dumps(result,ensure_ascii=False,indent=2)+'\n').encode())
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
