@@ -1,0 +1,48 @@
+{
+  "acceptance_checks": {
+    "IDF1_ge_60": true,
+    "MOTA_ge_60": true,
+    "FN_lt_B0": true,
+    "FP_lt_B0": true,
+    "IDSW_lt_B0": true,
+    "both_GPU_full_FPS_ge_50": true,
+    "no_game_IDF1_or_MOTA_regression_over_5pp": true
+  },
+  "all_checks_passed": true,
+  "same_variant_repeat_predictions_exact": true,
+  "D1_variants_same_engine": true,
+  "all_predictions_before_GT_parse": true,
+  "full_model_inference_frames": 36000,
+  "holdout_used": true,
+  "not_official_hidden_score": true,
+  "original_batch_status": {
+    "pid": 40754,
+    "started_at": "2026-10-16T17:00:16.200993+08:00",
+    "status": "failed",
+    "command": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/code/server_frozen_holdout.py",
+      "--task-root",
+      "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball",
+      "--input",
+      "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+      "--output",
+      "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1",
+      "--trackeval",
+      "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/vendor/TrackEval",
+      "--engine-source",
+      "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1",
+      "--gpu",
+      "1"
+    ],
+    "completed": 6,
+    "active_trial": null,
+    "active_pid": null,
+    "exit_code": 1,
+    "error": "TypeError('Object of type bool_ is not JSON serializable')",
+    "finished_at": "2026-10-16T17:10:17.094809+08:00"
+  },
+  "known_summary_serialization_failure": true,
+  "recovery": "Native Python values from already sealed comparison JSON; original process/logs unchanged; no inference or parameter rerun",
+  "at": "2026-10-16T17:13:16.413290+08:00"
+}

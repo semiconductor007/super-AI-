@@ -1,0 +1,167 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-16T09:08:33",
+ "videos": [
+  {
+   "video_id": "奇才vs热火_seg1_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5821,
+   "sec": 13.56,
+   "fps": 55.3,
+   "decode_sec": 1.8,
+   "solution_sec": 11.63,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "奇才vs热火_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6390,
+   "sec": 11.92,
+   "fps": 62.9,
+   "decode_sec": 1.48,
+   "solution_sec": 10.33,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "森林狼vs独行侠_seg1_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5380,
+   "sec": 11.79,
+   "fps": 63.6,
+   "decode_sec": 1.57,
+   "solution_sec": 10.11,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "森林狼vs独行侠_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5980,
+   "sec": 11.93,
+   "fps": 62.9,
+   "decode_sec": 1.54,
+   "solution_sec": 10.28,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "活塞vs猛龙_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5919,
+   "sec": 11.9,
+   "fps": 63.0,
+   "decode_sec": 1.6,
+   "solution_sec": 10.18,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "活塞vs猛龙_seg3_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5248,
+   "sec": 11.49,
+   "fps": 65.3,
+   "decode_sec": 1.47,
+   "solution_sec": 9.91,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "独行侠vs篮网_seg1_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6173,
+   "sec": 11.59,
+   "fps": 64.7,
+   "decode_sec": 1.51,
+   "solution_sec": 9.97,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "独行侠vs篮网_seg2_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5645,
+   "sec": 12.31,
+   "fps": 60.9,
+   "decode_sec": 2.13,
+   "solution_sec": 10.06,
+   "write_sec": 0.03
+  }
+ ],
+ "totals": {
+  "videos": 8,
+  "ok": 8,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 6000,
+  "predictions": 46556
+ },
+ "finished_at": "2026-10-16T09:10:12",
+ "solution_info": {
+  "backend": "tensorrt_cached",
+  "tracker": "D1_A_sparse_tracklet_link_v1",
+  "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "tracker_config": {
+   "track_thresh": 0.6,
+   "match_thresh": 0.8,
+   "lost_buffer_frames": 30,
+   "mot20": false,
+   "recovery_max_gap": 3,
+   "recovery_min_iou": 0.5,
+   "variants": {
+    "reference": {
+     "output_box": "kalman"
+    },
+    "recovery": {
+     "output_box": "kalman"
+    }
+   },
+   "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+  },
+  "detector_completed_epochs": 20,
+  "linking_config": {
+   "minimum_cosine": 0.88,
+   "minimum_margin": 0.06,
+   "min_tracklet_length": 10,
+   "max_gap_frames": 250,
+   "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+   "sampling_version": "endpoint_priority_v1",
+   "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+   "flush": "video end, within the official interface latency limit"
+  },
+  "embedding_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "embedding_providers": [
+   "CUDAExecutionProvider",
+   "CPUExecutionProvider"
+  ],
+  "output_latency": "flush at video end"
+ },
+ "timing": {
+  "prepare_sec": 2.1,
+  "engine_build_sec": 0.0,
+  "infer_sec": 96.5,
+  "total_sec": 98.7
+ },
+ "performance": {
+  "total_frames": 6000,
+  "infer_sec": 96.5,
+  "infer_fps": 62.2,
+  "avg_video_fps": 62.3,
+  "p50_video_fps": 63.0,
+  "p90_video_fps": 65.3
+ },
+ "validation": {
+  "n_lines": 46556,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "cap_exceeded_frames": 0,
+  "cap_examples": [],
+  "videos_with_predictions": 8
+ },
+ "output_size_gb": 0.015
+}

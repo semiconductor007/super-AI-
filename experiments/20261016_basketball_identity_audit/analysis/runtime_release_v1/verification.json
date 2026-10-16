@@ -1,0 +1,52 @@
+{
+  "actual_model_frames": 40,
+  "emitted_rows": 357,
+  "second_finish_empty": true,
+  "reset_fresh": true,
+  "all_participant_imports_from_isolated_release": true,
+  "no_experiment_imports": true,
+  "solution_info": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "D1_A_sparse_tracklet_link_v1",
+    "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    },
+    "detector_completed_epochs": 20,
+    "linking_config": {
+      "minimum_cosine": 0.88,
+      "minimum_margin": 0.06,
+      "min_tracklet_length": 10,
+      "max_gap_frames": 250,
+      "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+      "sampling_version": "endpoint_priority_v1",
+      "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+      "flush": "video end, within the official interface latency limit"
+    },
+    "embedding_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+    "embedding_providers": [
+      "CPUExecutionProvider"
+    ],
+    "output_latency": "flush at video end"
+  },
+  "flush_debug": {
+    "tracklets": 12,
+    "samples": 60,
+    "links": 0,
+    "patch_bytes_at_flush": 5898240
+  }
+}

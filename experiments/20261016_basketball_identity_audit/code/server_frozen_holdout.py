@@ -103,6 +103,8 @@ def main(a):
             'both_GPU_full_FPS_ge_50':all(trials[f'D1_L2_{i}']['performance']['infer_fps']>=50 for i in [1,2]),
             'no_game_IDF1_or_MOTA_regression_over_5pp':all(candidate['games'][g][metric][key]>=baseline['games'][g][metric][key]-.05
                 for g in candidate['games'] for metric,key in [('Identity','IDF1'),('CLEAR','MOTA')])}
+        # TrackEval uses numpy.bool_; keep JSON receipts portable without altering scores.
+        checks={key:bool(value) for key,value in checks.items()}
         save(a.output/'verification.json',{'acceptance_checks':checks,'all_checks_passed':all(checks.values()),
             'same_variant_repeat_predictions_exact':True,'D1_variants_same_engine':True,'all_predictions_before_GT_parse':True,
             'full_model_inference_frames':36000,'holdout_used':True,'not_official_hidden_score':True})

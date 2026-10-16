@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+    "-I",
+    "-c",
+    "\nimport sys,pathlib,json,av,numpy as np\nroot=pathlib.Path(sys.argv[1]);sys.path.insert(0,str(root/'participant/basketball'))\nfrom core.types import RunContext,VideoMeta\nfrom participant.bb_tracklet_link_v1.solution import Solution\nvideo=pathlib.Path(sys.argv[2]); output=root/'smoke_output';output.mkdir()\nsolution=Solution();context=RunContext(str(root/'empty_input'),str(output),'cpu');solution.prepare(context)\nwith av.open(str(video)) as container:\n stream=container.streams.video[0]; fps=float(stream.average_rate)\n meta=VideoMeta('release_smoke',str(video),'smoke','main',fps,stream.width,stream.height,40)\n solution.reset(meta)\n count=0\n for frame in container.decode(stream):\n  rgb=frame.to_ndarray(format='rgb24'); tracks=solution.process_frame(rgb,{'frame_id':count,'video_id':meta.video_id})\n  assert tracks==[];count+=1\n  if count==40:break\n assert count==40\n rows=solution.finish_video(meta);assert rows and solution.finish_video(meta)==[]\n assert all(0<=r.frame_id<40 and r.track_id>0 and np.isfinite(r.bbox).all() for r in rows)\n debug=solution.last_link_debug\n solution.reset(meta);assert not solution.buffer and not solution.flushed\nfor name,module in sys.modules.copy().items():\n if name=='participant' or name.startswith('participant.'):\n  path=getattr(module,'__file__',None)\n  if path:assert pathlib.Path(path).resolve().is_relative_to(root.resolve()),(name,path)\n assert 'experiments' not in str(getattr(module,'__file__','')).replace('\\\\','/').split('/')\nresult={'actual_model_frames':40,'emitted_rows':len(rows),'second_finish_empty':True,'reset_fresh':True,\n 'all_participant_imports_from_isolated_release':True,'no_experiment_imports':True,'solution_info':context.info,'flush_debug':debug}\n(root/'smoke_verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')\n",
+    "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\releases\\verification_v1\\isolated",
+    "D:\\Projects\\AI+plan\\datasets\\bb_train_data\\videos\\2025-26NBA_常规赛_火箭vs尼克斯_邵化谦、闫宇峰、拜月宁_seg2_main.mp4"
+  ],
+  "pid": 32164,
+  "started_at": "2026-10-16T17:14:37.600104+08:00",
+  "finished_at": "2026-10-16T17:14:44.117115+08:00",
+  "wall_sec": 6.517125499998656,
+  "exit_code": 0,
+  "archive_sha256": "3d6c1376e8db437c939db6498deee22023f31b50c0dd559c3bcb84a64808644d"
+}

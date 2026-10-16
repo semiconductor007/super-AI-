@@ -1,0 +1,242 @@
+{
+  "B0_1": {
+    "prediction_sha256": "54f4caef5309bee694c81fcf1284ec9e453333db0262667080e9205c212749d6",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player-62741481c326.engine": "2dbc7ec400a8f4cff174a62fbe95ca6b44b3042a0254bf592b33a8e585422d7d"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 88.8,
+      "infer_fps": 67.6,
+      "avg_video_fps": 67.6,
+      "p50_video_fps": 67.9,
+      "p90_video_fps": 68.7
+    },
+    "timing": {
+      "prepare_sec": 1.5,
+      "engine_build_sec": 0.0,
+      "infer_sec": 88.8,
+      "total_sec": 90.3
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/B0_1",
+        "--solution",
+        "participant.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 40852,
+      "exit_code": 0,
+      "wall_sec": 91.802204139065,
+      "sampled_total_GPU_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1070040
+    },
+    "output_size_gb": 0.013
+  },
+  "D1_A_1": {
+    "prediction_sha256": "42a596b4388d01a3342d3737acf00fbe6ad689d56dec0237ff0ef6a225696b16",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 108.1,
+      "infer_fps": 55.5,
+      "avg_video_fps": 55.6,
+      "p50_video_fps": 55.4,
+      "p90_video_fps": 62.2
+    },
+    "timing": {
+      "prepare_sec": 1.6,
+      "engine_build_sec": 0.0,
+      "infer_sec": 108.1,
+      "total_sec": 109.7
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/D1_A_1",
+        "--solution",
+        "participant.bb_detector_finetuned_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 42479,
+      "exit_code": 0,
+      "wall_sec": 111.44768788898364,
+      "sampled_total_GPU_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1076232
+    },
+    "output_size_gb": 0.015
+  },
+  "D1_L2_1": {
+    "prediction_sha256": "116de2586cf09489af0103a36575b101caaae21bcde3ff55c5f6a5834ea72152",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 94.0,
+      "infer_fps": 63.8,
+      "avg_video_fps": 63.9,
+      "p50_video_fps": 64.7,
+      "p90_video_fps": 65.7
+    },
+    "timing": {
+      "prepare_sec": 2.0,
+      "engine_build_sec": 0.0,
+      "infer_sec": 94.0,
+      "total_sec": 96.0
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/D1_L2_1",
+        "--solution",
+        "participant.bb_tracklet_link_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 44179,
+      "exit_code": 0,
+      "wall_sec": 97.92241288814694,
+      "sampled_total_GPU_peak_MiB": 1601,
+      "sampled_main_RSS_peak_KiB": 1507096
+    },
+    "output_size_gb": 0.015
+  },
+  "B0_2": {
+    "prediction_sha256": "54f4caef5309bee694c81fcf1284ec9e453333db0262667080e9205c212749d6",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player-62741481c326.engine": "2dbc7ec400a8f4cff174a62fbe95ca6b44b3042a0254bf592b33a8e585422d7d"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 90.3,
+      "infer_fps": 66.5,
+      "avg_video_fps": 66.5,
+      "p50_video_fps": 67.1,
+      "p90_video_fps": 67.9
+    },
+    "timing": {
+      "prepare_sec": 1.4,
+      "engine_build_sec": 0.0,
+      "infer_sec": 90.3,
+      "total_sec": 91.7
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/B0_2",
+        "--solution",
+        "participant.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 45828,
+      "exit_code": 0,
+      "wall_sec": 92.89957393100485,
+      "sampled_total_GPU_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1070556
+    },
+    "output_size_gb": 0.013
+  },
+  "D1_A_2": {
+    "prediction_sha256": "42a596b4388d01a3342d3737acf00fbe6ad689d56dec0237ff0ef6a225696b16",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 96.3,
+      "infer_fps": 62.3,
+      "avg_video_fps": 62.3,
+      "p50_video_fps": 62.8,
+      "p90_video_fps": 63.9
+    },
+    "timing": {
+      "prepare_sec": 1.5,
+      "engine_build_sec": 0.0,
+      "infer_sec": 96.3,
+      "total_sec": 97.8
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/D1_A_2",
+        "--solution",
+        "participant.bb_detector_finetuned_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 47452,
+      "exit_code": 0,
+      "wall_sec": 99.01460307231173,
+      "sampled_total_GPU_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1077204
+    },
+    "output_size_gb": 0.015
+  },
+  "D1_L2_2": {
+    "prediction_sha256": "116de2586cf09489af0103a36575b101caaae21bcde3ff55c5f6a5834ea72152",
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "performance": {
+      "total_frames": 6000,
+      "infer_sec": 96.5,
+      "infer_fps": 62.2,
+      "avg_video_fps": 62.3,
+      "p50_video_fps": 63.0,
+      "p90_video_fps": 65.3
+    },
+    "timing": {
+      "prepare_sec": 2.1,
+      "engine_build_sec": 0.0,
+      "infer_sec": 96.5,
+      "total_sec": 98.7
+    },
+    "resources": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_holdout_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1",
+        "--output",
+        "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_holdout_v1/D1_L2_2",
+        "--solution",
+        "participant.bb_tracklet_link_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 49104,
+      "exit_code": 0,
+      "wall_sec": 100.55325934570283,
+      "sampled_total_GPU_peak_MiB": 1601,
+      "sampled_main_RSS_peak_KiB": 1508548
+    },
+    "output_size_gb": 0.015
+  }
+}

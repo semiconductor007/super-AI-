@@ -1,0 +1,244 @@
+{
+  "name": "basketball_D1_L2_runtime_v1",
+  "code_commit": "e90e0705c12a8b1c39a68cf47a4507e7481f0eca",
+  "entrypoint": "participant.bb_tracklet_link_v1.solution:Solution",
+  "additive_only": true,
+  "official_framework_and_default_entry_unchanged": true,
+  "required_original_source_receipt": {
+    "expected_framework_hashes": {
+      "participant/basketball/core/dataset.py": "1352e57e563c0ad1cb1c0143976dc9ba32cf5fbf1a7c8fe80a0e76ee1ba952f3",
+      "participant/basketball/core/decoder.py": "ed3dfb425352c8422dd720d4c11280a30fbad58bc0b14fee2c7553c393134e91",
+      "participant/basketball/core/logging_utils.py": "0362c7d583a36d1988a9135e0183a518595c1b8a2e1b6af4557bf556df776cf8",
+      "participant/basketball/core/runner.py": "544bffe61bffc6a922901dade1b29dcd90f91a6d2d455e8b4add5ae740039421",
+      "participant/basketball/core/trt.py": "e68d2c4572981de0187909e6b5559038362a8a31b44c65ca26cdfbfb30fb66ae",
+      "participant/basketball/core/types.py": "dc28a2925876c49910b3dd33ccdb2ea315f31149859b0c0b24e913f7d981da3d",
+      "participant/basketball/core/writer.py": "2a0b69f3819d20a1e9ad856f4fadb6d4cffa0252d7318fd9a5f84e251b24ede0",
+      "participant/basketball/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "participant/basketball/run.py": "060a0f852b9600eec87f0d748fa60d3806b9ea85483f386856033327983d5522",
+      "participant/basketball/integrity.py": "32f9c278f7aa56084bed5602baacebd51b1157aa76b930df903cec362365c095",
+      "participant/basketball/validate.py": "9a08f503392ea83449840a00bbed0e1a30dc9b4bf42afb58f2e8a02a91fab8f0",
+      "participant/basketball/.integrity.json": "ff29f4d6f55371a77c6f80cbaec626fa3cccb48bafac5c798928032e1eb12fa3",
+      "participant/basketball/participant/base_solution.py": "447dd39a4f8adfea834759a1c29a29d0d711537dfdbb195eb72b0d66e097fdac",
+      "participant/basketball/participant/player_detector.py": "2a84cf5f0f7d79937837f07a0d954794ef1cf6ed782efaffa94554751222635b",
+      "participant/basketball/participant/solution.py": "c5094acc57de1ee2f0c8c965969115d9525ee135de87d3bd9690fcc117128727",
+      "participant/basketball/participant/tracker.py": "67844419518fd07e516081cb99cae110b2488ff8d8ef9b79bc937f1da47f61ff",
+      "participant/basketball/participant/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "participant/pingpang/core/dataset.py": "1352e57e563c0ad1cb1c0143976dc9ba32cf5fbf1a7c8fe80a0e76ee1ba952f3",
+      "participant/pingpang/core/decoder.py": "ed3dfb425352c8422dd720d4c11280a30fbad58bc0b14fee2c7553c393134e91",
+      "participant/pingpang/core/logging_utils.py": "0362c7d583a36d1988a9135e0183a518595c1b8a2e1b6af4557bf556df776cf8",
+      "participant/pingpang/core/runner.py": "6bc5b8a97e971855215817c3cf2980cf1d9c274c1a28c7dcfcd6212e65588602",
+      "participant/pingpang/core/trt.py": "e68d2c4572981de0187909e6b5559038362a8a31b44c65ca26cdfbfb30fb66ae",
+      "participant/pingpang/core/types.py": "933fa4120c2a820aee18d333b314ba31ac1cc6f1f3b6476895f480477b91d58f",
+      "participant/pingpang/core/writer.py": "4d0d41688abb353609310217d55c8685c94f88d81dae1f9c0829dc082c8f60cf",
+      "participant/pingpang/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "participant/pingpang/run.py": "65c34a859fa742d5dd8d40aa68e3d186a9978129017eded55a90947a1cc6af84",
+      "participant/pingpang/integrity.py": "e845148739299a5bb2630e4b65cf8c16c4e3fdfbb6a974eb13d45dd4a2d3b1d9",
+      "participant/pingpang/validate.py": "371317dcabebd76cbbd26d26e02131a16ec93722de938da364cd9a76eebcac79",
+      "participant/pingpang/.integrity.json": "4d033f81c720df1d312e8fc3a6a6d5410d11495ce27842f0b65e977dccf6aab3",
+      "participant/pingpang/participant/ball_detector.py": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b",
+      "participant/pingpang/participant/base_solution.py": "b62654aeb39d96c63ee237cc9fba342d060530066fd5c3512909f5a0689b6dc3",
+      "participant/pingpang/participant/blurball_solution.py": "9f26f49ad838d98af0b91cf0017e5b7d15644362047e86e7ed2591adc948d694",
+      "participant/pingpang/participant/bounce_events.py": "08c1449a498ed9579d744cd7cdb9d4d1cd8c8675afdbe0b56315ce221defdbc2",
+      "participant/pingpang/participant/solution.py": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350",
+      "participant/pingpang/participant/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_full_CPU_verification": {
+      "full_inference_frames": 6750,
+      "videos": 9,
+      "official_status_ok": true,
+      "actual_prediction_rows": 52746,
+      "parsed_predictions_exact_to_replay": true,
+      "source_integrity_before_after": true,
+      "frozen_sources_unchanged": true,
+      "holdout_used": false,
+      "CPU_only_not_target_GPU_FPS": true,
+      "actual_prediction_sha256": "96f6ce84f1ae3e590d43fba7a846170b43f825d30fa8a9640965754d08203899",
+      "replay_prediction_sha256": "96f6ce84f1ae3e590d43fba7a846170b43f825d30fa8a9640965754d08203899"
+    }
+  },
+  "contains_GT_videos_engines_or_experiments": false,
+  "licenses": "D1 Ultralytics AGPL-3.0; ByteTrack and OSNet MIT; original provenance retained",
+  "output_latency": "All tracks are emitted at finish_video, not live frame by frame",
+  "acceptance_evidence_sha256": "3910b4f7a07e5794bc855ff04bbc6c7f8f72366419f4d22a8a52e1f5b9f9075d",
+  "files": [
+    {
+      "path": "licenses/LICENSE_ULTRALYTICS_AGPL3",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/LICENSE",
+      "bytes": 1067,
+      "sha256": "e9d83751678cbaba6dfba902ea39215c423d93425e58f8450d6001f7261696f9"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/basetrack.py",
+      "bytes": 951,
+      "sha256": "c938afcf7c516bba4a77155c2499fcae6f926df7a2faa6f73a4be1b073f9bb2d"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/byte_tracker.py",
+      "bytes": 11885,
+      "sha256": "b05718fc3a03b0d1294659c87806e0d81a28df9a62e2e98849b980f456af4d53"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/kalman_filter.py",
+      "bytes": 9547,
+      "sha256": "9842d0dd9957c97e312d42e5789441add55082066d87cc051ac768143a46eb39"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/matching.py",
+      "bytes": 2299,
+      "sha256": "5768276bd4a140ed2796191a59229307f9754a4e8fa58479cbabae7c9a3d8ad4"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/solution.py",
+      "bytes": 1917,
+      "sha256": "4016a932fb9cecc3067ee03fa7a9476bb9d64ad5a19dedafa2c3d8431333ef78"
+    },
+    {
+      "path": "participant/basketball/participant/bb_bytetrack_v1/upstream_source.json",
+      "bytes": 2082,
+      "sha256": "aa658c75cf89c3c2909c1d1ea05fe71d8d7c666fc816a29513d543304c563688"
+    },
+    {
+      "path": "participant/basketball/participant/bb_detector_finetuned_v1/README.md",
+      "bytes": 706,
+      "sha256": "c15f40caab51870ef55144a5cc75f2b0e1dd610c9a4b8a4e93d1c54043c3fbd6"
+    },
+    {
+      "path": "participant/basketball/participant/bb_detector_finetuned_v1/__init__.py",
+      "bytes": 62,
+      "sha256": "215f03402c6efbd39a4964d1260a4bbe197391db1490f6a0768977bb58b5d48b"
+    },
+    {
+      "path": "participant/basketball/participant/bb_detector_finetuned_v1/model_card.json",
+      "bytes": 1492,
+      "sha256": "b1a39765934c8128197549ac27174716d81fa6bdaed1809f30b4ed5873f18567"
+    },
+    {
+      "path": "participant/basketball/participant/bb_detector_finetuned_v1/solution.py",
+      "bytes": 2315,
+      "sha256": "c22cb2b7f6a84076829e1fbad78c77c7f29a6f61560bafe70845c8f9230d542d"
+    },
+    {
+      "path": "participant/basketball/participant/bb_low_recovery_v1/PROVENANCE.md",
+      "bytes": 649,
+      "sha256": "cdd329fd9d2c55712227195a1e53d3ce62011028b16df115d50f5fca2d6cb96e"
+    },
+    {
+      "path": "participant/basketball/participant/bb_low_recovery_v1/__init__.py",
+      "bytes": 75,
+      "sha256": "4e1cd68b00f8fc2ded69df754c6269cfad19335fdee103e8f8835be5d2d4f363"
+    },
+    {
+      "path": "participant/basketball/participant/bb_low_recovery_v1/byte_tracker.py",
+      "bytes": 15227,
+      "sha256": "0db9999a0b827607d9b956ec06ed1c9bdf6d2c74626d21b8a399af4d02e09cbf"
+    },
+    {
+      "path": "participant/basketball/participant/bb_low_recovery_v1/solution.py",
+      "bytes": 1552,
+      "sha256": "8ab52034220ed82973e05c5235fc09b9d84cfd5c2d1bdcc0be9d71db96478f09"
+    },
+    {
+      "path": "participant/basketball/participant/bb_reid_finetuned_v1/model_card.json",
+      "bytes": 1031,
+      "sha256": "20445097a0d4f48a1e5616207b90a1f48c58f3b6298d05bdbe58406704abafe5"
+    },
+    {
+      "path": "participant/basketball/participant/bb_reid_v1/LICENSE_OSNET",
+      "bytes": 1069,
+      "sha256": "3ac8ce2a83d170cb1c7c84152e0c1faca1f187794303514383960d2441716247"
+    },
+    {
+      "path": "participant/basketball/participant/bb_reid_v1/PROVENANCE.md",
+      "bytes": 1349,
+      "sha256": "75ac0ff2373ff6e6ff8aeb250721ce7f9339d9706e1c471b47f315c6f2ddec10"
+    },
+    {
+      "path": "participant/basketball/participant/bb_reid_v1/__init__.py",
+      "bytes": 70,
+      "sha256": "78acfbcd11ba5c6b0c52a224e0236a0d06a52aed8931f3989c71b8b4dc225f78"
+    },
+    {
+      "path": "participant/basketball/participant/bb_reid_v1/embedder.py",
+      "bytes": 1737,
+      "sha256": "7ba653610af726de0f2d490d78b776ac2f5134489c2884e5378a3afedda99048"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracker_ablation_v1/PROVENANCE.md",
+      "bytes": 962,
+      "sha256": "5c2fb3932236e1ba9f8deda96a049509c2732f4974a60b1cc6c89ec32cbdde76"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracker_ablation_v1/__init__.py",
+      "bytes": 59,
+      "sha256": "638c12a2da23fbd620b3add266a4dffa5c42b57df8e73eb3c72768f51e52659a"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracker_ablation_v1/byte_tracker.py",
+      "bytes": 13656,
+      "sha256": "320985078de0d30ecb322bb2647de52fc1d8fb12ea828dcbb09a9d6c74e67c23"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracker_ablation_v1/solution.py",
+      "bytes": 2651,
+      "sha256": "28449fb939ace625ccaa2b32307437731295d869ef45089f6591163998bdf626"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracklet_link_v1/__init__.py",
+      "bytes": 82,
+      "sha256": "2db57c98feb5cd22ec489730f4ae1dad40b495c9b1ceadcd2986b58db03e8929"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracklet_link_v1/linker.py",
+      "bytes": 2314,
+      "sha256": "77ce552a0ae81f42c8dd5975ff5c76e452544b2927a71333f44140956c2d8641"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracklet_link_v1/model_card.json",
+      "bytes": 1899,
+      "sha256": "815c28ff267a4c5c9250ffa54cf390e5392639694a47f6f37009348eb0277bad"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracklet_link_v1/sampling.py",
+      "bytes": 4222,
+      "sha256": "58d851d486b942d2c8b50118871311756e9bb3f52566afd8dcd1eb33d6a05f50"
+    },
+    {
+      "path": "participant/basketball/participant/bb_tracklet_link_v1/solution.py",
+      "bytes": 2769,
+      "sha256": "74af95e0065b7d1da5df18c631b2c7efd114d6bdd229556673b3b99fe3f79069"
+    },
+    {
+      "path": "participant/basketball/participant/configs/bb_low_recovery_v1.json",
+      "bytes": 493,
+      "sha256": "3dd2775433ad4fd0b4ba923447e723d6a7094eb0eec033bf1387fbfb51bae7e9"
+    },
+    {
+      "path": "participant/basketball/participant/configs/bb_tracklet_link_v1.json",
+      "bytes": 397,
+      "sha256": "6dc13e09bc6ac4da1573abc09dd5c0ba33b38b50c84807b2a7837816e4ad61e7"
+    },
+    {
+      "path": "participant/basketball/participant/weights/osnet_x0_25_basketball_v1.onnx",
+      "bytes": 891486,
+      "sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02"
+    },
+    {
+      "path": "participant/basketball/participant/weights/player_basketball_D1.onnx",
+      "bytes": 10103701,
+      "sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645"
+    }
+  ],
+  "archive": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\releases\\basketball_D1_L2_runtime_v1.tar.gz",
+  "archive_sha256": "3d6c1376e8db437c939db6498deee22023f31b50c0dd559c3bcb84a64808644d",
+  "archive_bytes": 9432795,
+  "all_members_reopened_and_verified": true
+}

@@ -33,6 +33,8 @@
 
 ## 篮球本机候选与外部模型
 
+2026-10-16最新篮球交付候选为D1_L2，首次冻结留出IDF1 61.40%/标准MOTA88.16%、RTX4090完整62.2～63.8FPS；说明、两份外部权重SHA、原服务器路径、显式运行命令及许可见[篮球候选交付](experiments/20261016_basketball_identity_audit/篮球候选交付.md)。运行包无experiments依赖，默认入口未切换、未提交平台；下方R1/R2/D1保留为历史研究资产。
+
 当前篮球状态与边界见[STATUS.md](STATUS.md)。默认官方入口不变，新增方案均需显式指定入口，不能把开发集成绩当隐藏成绩。
 
 外观研究候选为`participant.bb_reid_v1.solution:Solution`，说明见[候选README](participant/basketball/participant/bb_reid_v1/README.md)和[实验记录](experiments/20261016_basketball_identity_audit/实验记录.md)。除原官方`weights/player.onnx`外，需要另行准备`participant/basketball/participant/weights/osnet_x0_25_msmt17.onnx`，SHA256为`95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90`；权重不进Git。作者checkpoint来源、MIT许可、导出要求和本机位置在同目录model_card.json/PROVENANCE.md。比赛推理只依赖ORT/OpenCV/NumPy，不依赖experiments或TorchReID。完整视频/训练包/裁剪缓存依旧按实验记录中的路径和哈希另行准备，服务器不会自动同步本机文件。
