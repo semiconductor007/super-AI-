@@ -1,0 +1,177 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-16T16:38:31",
+ "videos": [
+  {
+   "video_id": "火箭vs尼克斯_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6430,
+   "sec": 72.22,
+   "fps": 10.4,
+   "decode_sec": 5.46,
+   "solution_sec": 66.7,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "火箭vs尼克斯_seg3_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 4008,
+   "sec": 73.34,
+   "fps": 10.2,
+   "decode_sec": 4.78,
+   "solution_sec": 68.54,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "篮网vs国王_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6523,
+   "sec": 77.55,
+   "fps": 9.7,
+   "decode_sec": 4.7,
+   "solution_sec": 72.8,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "篮网vs国王_seg3_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 4511,
+   "sec": 107.28,
+   "fps": 7.0,
+   "decode_sec": 6.07,
+   "solution_sec": 101.14,
+   "write_sec": 0.06
+  },
+  {
+   "video_id": "篮网vs猛龙_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6255,
+   "sec": 98.39,
+   "fps": 7.6,
+   "decode_sec": 5.67,
+   "solution_sec": 92.61,
+   "write_sec": 0.11
+  },
+  {
+   "video_id": "马刺vs勇士_seg2_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5912,
+   "sec": 101.88,
+   "fps": 7.4,
+   "decode_sec": 5.68,
+   "solution_sec": 96.13,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "马刺vs勇士_seg3_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6271,
+   "sec": 72.12,
+   "fps": 10.4,
+   "decode_sec": 4.55,
+   "solution_sec": 67.54,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "鹈鹕vs公牛_seg1_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6629,
+   "sec": 72.09,
+   "fps": 10.4,
+   "decode_sec": 5.45,
+   "solution_sec": 66.6,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "鹈鹕vs公牛_seg3_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6207,
+   "sec": 79.38,
+   "fps": 9.4,
+   "decode_sec": 5.52,
+   "solution_sec": 73.8,
+   "write_sec": 0.06
+  }
+ ],
+ "totals": {
+  "videos": 9,
+  "ok": 9,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 6750,
+  "predictions": 52746
+ },
+ "finished_at": "2026-10-16T16:51:07",
+ "solution_info": {
+  "backend": "onnxruntime_cpu",
+  "tracker": "D1_A_sparse_tracklet_link_v1",
+  "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "tracker_config": {
+   "track_thresh": 0.6,
+   "match_thresh": 0.8,
+   "lost_buffer_frames": 30,
+   "mot20": false,
+   "recovery_max_gap": 3,
+   "recovery_min_iou": 0.5,
+   "variants": {
+    "reference": {
+     "output_box": "kalman"
+    },
+    "recovery": {
+     "output_box": "kalman"
+    }
+   },
+   "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+  },
+  "detector_completed_epochs": 20,
+  "linking_config": {
+   "minimum_cosine": 0.88,
+   "minimum_margin": 0.06,
+   "min_tracklet_length": 10,
+   "max_gap_frames": 250,
+   "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+   "sampling_version": "endpoint_priority_v1",
+   "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+   "flush": "video end, within the official interface latency limit"
+  },
+  "embedding_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "embedding_providers": [
+   "CPUExecutionProvider"
+  ],
+  "output_latency": "flush at video end"
+ },
+ "timing": {
+  "prepare_sec": 0.5,
+  "engine_build_sec": 0.0,
+  "infer_sec": 754.2,
+  "total_sec": 754.7
+ },
+ "performance": {
+  "total_frames": 6750,
+  "infer_sec": 754.2,
+  "infer_fps": 8.9,
+  "avg_video_fps": 9.2,
+  "p50_video_fps": 9.7,
+  "p90_video_fps": 10.4
+ },
+ "validation": {
+  "n_lines": 52746,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "cap_exceeded_frames": 0,
+  "cap_examples": [],
+  "videos_with_predictions": 9
+ },
+ "output_size_gb": 0.008
+}
