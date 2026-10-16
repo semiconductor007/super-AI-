@@ -22,6 +22,7 @@ def main(a):
         if not p.is_file() or p.suffix not in ['.json','.log','.txt']: continue
         target=a.output/p.relative_to(source); target.parent.mkdir(parents=True,exist_ok=True)
         if p.suffix in ['.log','.txt']:
+            if p.suffix=='.log': target=target.with_name(target.stem+'_console.txt')
             text=re.sub(r'\x1b\[[0-?]*[ -/]*[@-~]','',p.read_text(encoding='utf-8',errors='replace'))
             target.write_text('\n'.join(s.rstrip() for s in text.splitlines()).rstrip()+'\n',encoding='utf-8')
         else: shutil.copyfile(p,target)
