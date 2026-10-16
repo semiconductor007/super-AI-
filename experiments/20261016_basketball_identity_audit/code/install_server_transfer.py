@@ -3,7 +3,7 @@ import argparse,hashlib,json,pathlib,tarfile
 
 def main(a):
     root=a.worktree.resolve(); added=0; identical=0
-    with tarfile.open(a.archive,'r:gz') as archive:
+    with tarfile.open(a.archive,'r:*') as archive:
         manifest=json.load(archive.extractfile('transfer_manifest.json')); entries={r['path']:r for r in manifest['files']}
         members={r.name:r for r in archive.getmembers() if r.name!='transfer_manifest.json'}
         assert set(members)==set(entries)
