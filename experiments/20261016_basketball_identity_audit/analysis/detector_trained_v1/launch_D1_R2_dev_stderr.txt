@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261016_basketball_identity_audit\code\run_reid.py", line 110, in <module>
+    main(ap.parse_args())
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261016_basketball_identity_audit\code\run_reid.py", line 28, in main
+    proof=json.loads((cache_source/'verification.json').read_text()); original=json.loads((cache_source/'protocol.json').read_text())
+  File "D:\Projects\AI+plan\basketball_baseline_20261015\runtime\python310\tools\lib\pathlib.py", line 1135, in read_text
+    return f.read()
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xab in position 324: illegal multibyte sequence

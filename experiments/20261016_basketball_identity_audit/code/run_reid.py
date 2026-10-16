@@ -13,17 +13,32 @@ def main(a):
     from participant.bb_reid_v1.appearance import association_cost,update_feature
     from core.types import VideoMeta
     from validate import validate_predictions
-    manifest=json.loads((a.input/'manifest.json').read_text(encoding='utf-8')); assert manifest['name']=='basketball-internal-dev' and len(manifest['videos'])==9
+    manifest=json.loads((a.input/'manifest.json').read_text(encoding='utf-8'))
+    calibration=manifest['name']=='basketball-train-calibration-tracking'
+    assert (manifest['name']=='basketball-internal-dev' and len(manifest['videos'])==9) or (calibration and len(manifest['videos'])==12)
+    frames=sum(v['n_frames'] for v in manifest['videos']); assert frames==(9000 if calibration else 6750)
     export=json.loads(a.model.with_name('export_report.json').read_text(encoding='utf-8')); assert sha(a.model)==export['onnx_sha256']
     assert not export['dev_or_holdout_accessed']
     retrieval=json.loads((a.retrieval/'retrieval_report.json').read_text(encoding='utf-8')); assert retrieval['model_sha256']==sha(a.model)
-    cache=m.rows(a.cache); assert sha(a.cache)=='5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea'
+    cache=m.rows(a.cache); cache_source=getattr(a,'cache_source',None)
+    if cache_source is None:
+        assert not calibration and sha(a.cache)=='5c9c28e6582f365de8ce7f1f96ad571a43c6d4aa83766762d390d0a89b74bdea'
+    else:
+        assert json.loads((cache_source/'process.json').read_text(encoding='utf-8'))['exit_code']==0
+        proof=json.loads((cache_source/'verification.json').read_text(encoding='utf-8')); original=json.loads((cache_source/'protocol.json').read_text(encoding='utf-8'))
+        assert proof['frames']==frames and proof['cache_SHA']['detections.jsonl']==sha(a.cache)
+        assert proof['cache_SHA']['predictions.jsonl']==sha(a.reference)
+        for p in [a.input/'manifest.json',a.input/'gt.jsonl']:
+            assert original['hashes'][str(p.resolve())]==sha(p)
+    assert len(cache)==frames
     fixed=json.loads(a.protocol.read_text(encoding='utf-8')); source=pathlib.Path(__file__).parent
     files=[*a.task_root.glob('participant/bb_reid_v1/*'),source/'run_reid.py',source/'standard_metrics.py',a.protocol,a.cache,a.model,
         a.model.with_name('export_report.json'),a.retrieval/'retrieval_report.json',a.reference,a.input/'manifest.json',a.input/'gt.jsonl']
+    if cache_source is not None: files.extend([cache_source/'process.json',cache_source/'verification.json',cache_source/'protocol.json'])
     hashes={str(p.resolve()):sha(p) for p in files if p.is_file()}
     protocol={'started_at':datetime.datetime.now().astimezone().isoformat(),'base_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=a.task_root,text=True).strip(),
         'fixed':fixed,'hashes':hashes,'model_sha256':sha(a.model),'model_training_runs':export['our_training_runs'],
+        'input_scope':'train-side calibration, not independent validation' if calibration else 'development regression',
         'model_source':export['source_training_dataset'],'timing':'Actual decode/ReID+cached detection tracking, excludes detector, NOT full inference speed'}
     save(a.output/'protocol.json',protocol); proc={'pid':os.getpid(),'started_at':protocol['started_at'],'command':[sys.executable,*sys.argv]}; save(a.output/'process.json',proc)
     try:
@@ -49,7 +64,7 @@ def main(a):
                 sol.det.dets=np.asarray(r['detections'],dtype=r['dtype']).reshape(-1,5)
                 for track in sol.process_frame(dummy,{'frame_id':r['frame_id']}): output.write(json.dumps({'video_id':current,**track.to_dict()},ensure_ascii=False)+'\n')
         assert null_path.read_bytes()==a.reference.read_bytes(),'ReID copy without features changed A'
-        print('PASS: absent-feature6750-frame A byte parity and appearance known answers',flush=True)
+        print('PASS: absent-feature',frames,'frame A byte parity and appearance known answers',flush=True)
         sol.embedder=Embedder(a.model,threads=4); sol.embedder.session.run(None,{'images':np.zeros((1,3,256,128),np.float32)})
         index=0; checks=[]; process_sec=0; path=a.output/'R_ReID_predictions.jsonl'
         with path.open('x',encoding='utf-8') as output:
@@ -63,8 +78,8 @@ def main(a):
                         for track in tracks: output.write(json.dumps({'video_id':vid,**track.to_dict()},ensure_ascii=False)+'\n')
                         count+=1; index+=1
                 assert count==v['n_frames']; checks.append({'video_id':vid,'frames':count,'decode_ReID_cached_tracking_sec':time.perf_counter()-timer})
-                print('ReID',len(checks),'/9',vid,round(checks[-1]['decode_ReID_cached_tracking_sec'],1),'sec',flush=True)
-        assert index==6750; valid=validate_predictions(path,list(metas.values())); assert valid['n_errors']==valid['n_warnings']==0
+                print('ReID',len(checks),'/',len(manifest['videos']),vid,round(checks[-1]['decode_ReID_cached_tracking_sec'],1),'sec',flush=True)
+        assert index==frames; valid=validate_predictions(path,list(metas.values())); assert valid['n_errors']==valid['n_warnings']==0
         CLEAR,Identity=m.setup(a.trackeval); clear=CLEAR({'THRESHOLD':.5,'PRINT_CONFIG':False}); ident=Identity({'THRESHOLD':.5,'PRINT_CONFIG':False}); m.check_adapter(clear,ident)
         truth=m.group(m.rows(a.input/'gt.jsonl')); variants={}
         for name,p in [('A',a.reference),('R_ReID',path)]:
@@ -75,9 +90,9 @@ def main(a):
             def aggregate(ids): return {'CLEAR':clear.combine_sequences({v:cr[v] for v in ids}),'Identity':ident.combine_sequences({v:ir[v] for v in ids}),
                 'empty_GT_predictions':sum(videos[v]['empty_GT_predictions'] for v in ids)}
             variants[name]={'combined':aggregate(list(metas)),'videos':videos,'games':{g:aggregate([v['video_id'] for v in manifest['videos'] if v['game']==g]) for g in sorted({v['game'] for v in manifest['videos']})}}
-        old=json.loads((a.prior/'comparison.json').read_text(encoding='utf-8'))['variants']['A_recovery']['combined']
+        old=json.loads((a.prior/'metrics.json').read_text(encoding='utf-8')) if cache_source is not None else json.loads((a.prior/'comparison.json').read_text(encoding='utf-8'))['variants']['A_recovery']['combined']
         assert all(variants['A']['combined'][k]==old[k] for k in ['CLEAR','Identity'])
-        save(a.output/'comparison.json',{'scope':'Standard TrackEval, one development regression, not official score','variants':variants})
+        save(a.output/'comparison.json',{'scope':'Standard TrackEval, '+('training-side calibration' if calibration else 'development regression')+', not official score','variants':variants})
         assert all(sha(pathlib.Path(p))==h for p,h in hashes.items())
         with (a.output/'integrity_after.txt').open('x',encoding='utf-8') as f:
             assert subprocess.run([sys.executable,str(a.task_root/'integrity.py'),'--verify'],stdout=f,stderr=subprocess.STDOUT).returncode==0
@@ -91,4 +106,5 @@ def main(a):
 if __name__=='__main__':
     ap=argparse.ArgumentParser()
     for n in ['task-root','input','cache','reference','prior','model','retrieval','protocol','trackeval','output']: ap.add_argument('--'+n,type=pathlib.Path,required=True)
+    ap.add_argument('--cache-source',type=pathlib.Path)
     main(ap.parse_args())

@@ -1,0 +1,33 @@
+{
+  "entrypoint": "participant.bb_detector_finetuned_v1.solution:Solution",
+  "video_id": "火箭vs尼克斯_seg2_main",
+  "actual_inference_frames": 40,
+  "CPU_exact_cache_parity": true,
+  "reset_repeat_parity": true,
+  "backend": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "A_with_D1_detector",
+    "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    },
+    "detector_completed_epochs": 20
+  },
+  "predictions_sha256": "63759b1be863b6b9bde0800a233af0d16fe93d833126886d1cb05688d592a7c2",
+  "not_full_speed_or_all_frame_runtime_test": true,
+  "holdout_used": false
+}

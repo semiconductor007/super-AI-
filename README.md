@@ -39,6 +39,8 @@
 
 本队训练外观候选为[bb_reid_finetuned_v1](participant/basketball/participant/bb_reid_finetuned_v1/README.md)，入口同名包的`solution:Solution`。独立权重`weights/osnet_x0_25_basketball_v1.onnx`的SHA256为`dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02`，对应20轮中按训练侧cal选择的第18轮，来源/数据/导出见模型卡与同一实验记录。相对A的开发集IDF1仅提高约1.66个百分点，尚未定为最终方案；原官方/作者权重分别保留。
 
+本队训练检测候选为[bb_detector_finetuned_v1](participant/basketball/participant/bb_detector_finetuned_v1/README.md)，独立权重`weights/player_basketball_D1.onnx`的SHA256为`680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645`，原train内18场拟合/6场cal、固定20轮，保留80类头。入口同名包的`solution:Solution`；与R2的固定组合另见[bb_detector_reid_v1](participant/basketball/participant/bb_detector_reid_v1/README.md)。9段dev IDF1分别54.86%/56.36%，不等于隐藏或平台成绩；GPU完整运行验证单独记录。下载模型不随Git克隆，原权重、默认入口和队友文件保留。
+
 环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
 
 ## Git使用
