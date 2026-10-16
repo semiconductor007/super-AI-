@@ -18,6 +18,12 @@ def dump(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encodi
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def now():return datetime.now(timezone(timedelta(hours=8))).isoformat()
 
+def policy_decisions(value):
+    if isinstance(value,dict):return {k:policy_decisions(v) for k,v in value.items()
+        if k!='old_xyz_m' and (not isinstance(v,(int,float)) or isinstance(v,bool) or k=='frame_id')}
+    if isinstance(value,list):return [policy_decisions(v) for v in value]
+    return value
+
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--workspace',type=Path,required=True)
     ap.add_argument('--run-id',required=True);ap.add_argument('--trt-cache',type=Path,required=True)
@@ -115,11 +121,6 @@ def main():
                 assert project(a0['windows'],['center','frames','status','center_is_valley'])==project(b0['windows'],['center','frames','status','center_is_valley']),(name,p.name,'windows')
                 assert project(a0['candidates'],['frame_id','height_pass','xy_pass'])==project(b0['candidates'],['frame_id','height_pass','xy_pass']),(name,p.name,'z candidates')
                 for k in ['current_2d','events','fused']:assert a0[k]==b0[k],(name,p.name,k)
-                def policy_decisions(value):
-                    if isinstance(value,dict):return {k:policy_decisions(v) for k,v in value.items()
-                        if not isinstance(v,(int,float)) or isinstance(v,bool) or k=='frame_id'}
-                    if isinstance(value,list):return [policy_decisions(v) for v in value]
-                    return value
                 for k in ['z_joint_v001','z_plane_v001','z_gap_v001']:
                     assert policy_decisions(x[k])==policy_decisions(y[k]),(name,p.name,k)
                 assert x['z_gap_v001']['final_output']==y['z_gap_v001']['final_output'],(name,p.name,'final output')
