@@ -1,0 +1,872 @@
+{
+  "B0_1": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 8230,
+        "CLR_FN": 2066,
+        "CLR_FP": 5065,
+        "IDSW": 202,
+        "MT": 12,
+        "PT": 8,
+        "ML": 1,
+        "Frag": 441.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 7286.064149759174,
+        "MTR": 0.5714285714285714,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.38095238095238093,
+        "CLR_Re": 0.7993395493395493,
+        "CLR_Pr": 0.6190297104174501,
+        "MODA": 0.3074009324009324,
+        "MOTA": 0.2877816627816628,
+        "MOTP": 0.8853054859974695,
+        "sMOTA": 0.19610180164716143,
+        "CLR_F1": 0.6977237081938027,
+        "FP_per_frame": 3.3766666666666665,
+        "MOTAL": 0.30717702492526744
+      },
+      "Identity": {
+        "IDTP": 3834,
+        "IDFN": 6462,
+        "IDFP": 9461,
+        "IDR": 0.3723776223776224,
+        "IDP": 0.2883790898834148,
+        "IDF1": 0.3250392098681701
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.5774608501118568,
+            "MOTP": 0.8856107726667092,
+            "MODA": 0.5945190156599552,
+            "CLR_Re": 0.8294183445190156,
+            "CLR_Pr": 0.7792958486600106,
+            "MTR": 0.7,
+            "PTR": 0.3,
+            "MLR": 0.0,
+            "sMOTA": 0.4825843265462694,
+            "CLR_F1": 0.8035762665944188,
+            "FP_per_frame": 2.24,
+            "MOTAL": 0.5942272986813933,
+            "MOTP_sum": 5253.443103458919,
+            "CLR_TP": 5932,
+            "CLR_FN": 1220,
+            "CLR_FP": 1680,
+            "IDSW": 122,
+            "MT": 7,
+            "PT": 3,
+            "ML": 0,
+            "Frag": 265.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.3738824166892441,
+            "IDR": 0.3859060402684564,
+            "IDP": 0.3625853914871256,
+            "IDTP": 2760,
+            "IDFN": 4392,
+            "IDFP": 4852
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": -0.3711832061068702,
+            "MOTP": 0.8845174265884489,
+            "MODA": -0.3457379134860051,
+            "CLR_Re": 0.7309160305343512,
+            "CLR_Pr": 0.40436389231039943,
+            "MTR": 0.45454545454545453,
+            "PTR": 0.45454545454545453,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.455591270260733,
+            "CLR_F1": 0.5206752010875723,
+            "FP_per_frame": 4.513333333333334,
+            "MOTAL": -0.34634322200604073,
+            "MOTP_sum": 2032.6210463002556,
+            "CLR_TP": 2298,
+            "CLR_FN": 846,
+            "CLR_FP": 3385,
+            "IDSW": 80,
+            "MT": 5,
+            "PT": 5,
+            "ML": 1,
+            "Frag": 176.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.24334428458139798,
+            "IDR": 0.3416030534351145,
+            "IDP": 0.18898469118423367,
+            "IDTP": 1074,
+            "IDFN": 2070,
+            "IDFP": 4609
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 21.1,
+      "infer_fps": 70.9,
+      "avg_video_fps": 71.0,
+      "p50_video_fps": 72.4,
+      "p90_video_fps": 72.4
+    },
+    "timing": {
+      "prepare_sec": 344.0,
+      "engine_build_sec": 342.2,
+      "infer_sec": 21.1,
+      "total_sec": 365.2
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/B0_1",
+        "--solution",
+        "participant.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 28656,
+      "exit_code": 0,
+      "full_process_wall_sec": 366.3655770341866,
+      "sampled_GPU_total_peak_MiB": 1055,
+      "sampled_main_RSS_peak_KiB": 3844176
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player-62741481c326.engine": "2dbc7ec400a8f4cff174a62fbe95ca6b44b3042a0254bf592b33a8e585422d7d"
+    },
+    "predictions_sha256": "54e84daa80cc1c10e6cded3b40a66cf04524c575ec78fda32d7fc5bb9d689f7a",
+    "output_size_gb": 0.009
+  },
+  "D1_A_1": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 9653,
+        "CLR_FN": 643,
+        "CLR_FP": 2694,
+        "IDSW": 54,
+        "MT": 18,
+        "PT": 2,
+        "ML": 1,
+        "Frag": 162.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 8062.517912264093,
+        "MTR": 0.8571428571428571,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.09523809523809523,
+        "CLR_Re": 0.9375485625485626,
+        "CLR_Pr": 0.7818093463999352,
+        "MODA": 0.6758935508935509,
+        "MOTA": 0.6706487956487956,
+        "MOTP": 0.8352344258017294,
+        "sMOTA": 0.5161730684017184,
+        "CLR_F1": 0.8526255354855805,
+        "FP_per_frame": 1.796,
+        "MOTAL": 0.6757252919813692
+      },
+      "Identity": {
+        "IDTP": 5989,
+        "IDFN": 4307,
+        "IDFP": 6358,
+        "IDR": 0.5816822066822067,
+        "IDP": 0.4850570988904187,
+        "IDF1": 0.5289935079273947
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.9430928411633109,
+            "MOTP": 0.8343056300465796,
+            "MODA": 0.9465883668903803,
+            "CLR_Re": 0.954837807606264,
+            "CLR_Pr": 0.9914343786295006,
+            "MTR": 1.0,
+            "PTR": 0.0,
+            "MLR": 0.0,
+            "sMOTA": 0.7848815922242859,
+            "CLR_F1": 0.9727920227920228,
+            "FP_per_frame": 0.07866666666666666,
+            "MOTAL": 0.9463929054797718,
+            "MOTP_sum": 5697.473147588093,
+            "CLR_TP": 6829,
+            "CLR_FN": 323,
+            "CLR_FP": 59,
+            "IDSW": 25,
+            "MT": 10,
+            "PT": 0,
+            "ML": 0,
+            "Frag": 104.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.663960113960114,
+            "IDR": 0.6517058165548099,
+            "IDP": 0.6766840882694541,
+            "IDTP": 4661,
+            "IDFN": 2491,
+            "IDFP": 2227
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": 0.05089058524173028,
+            "MOTP": 0.8374804407492921,
+            "MODA": 0.060114503816793896,
+            "CLR_Re": 0.8982188295165394,
+            "CLR_Pr": 0.5173108627953837,
+            "MTR": 0.7272727272727273,
+            "PTR": 0.18181818181818182,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.09508754304198448,
+            "CLR_F1": 0.6565151691270487,
+            "FP_per_frame": 3.513333333333333,
+            "MOTAL": 0.05964936450448506,
+            "MOTP_sum": 2365.044764676001,
+            "CLR_TP": 2824,
+            "CLR_FN": 320,
+            "CLR_FP": 2635,
+            "IDSW": 29,
+            "MT": 8,
+            "PT": 2,
+            "ML": 1,
+            "Frag": 58.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.30872951296059514,
+            "IDR": 0.4223918575063613,
+            "IDP": 0.2432679978017952,
+            "IDTP": 1328,
+            "IDFN": 1816,
+            "IDFP": 4131
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 22.0,
+      "infer_fps": 68.1,
+      "avg_video_fps": 68.3,
+      "p50_video_fps": 69.1,
+      "p90_video_fps": 69.1
+    },
+    "timing": {
+      "prepare_sec": 333.5,
+      "engine_build_sec": 331.8,
+      "infer_sec": 22.0,
+      "total_sec": 355.5
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/D1_A_1",
+        "--solution",
+        "participant.bb_detector_finetuned_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 30283,
+      "exit_code": 0,
+      "full_process_wall_sec": 357.15292829694226,
+      "sampled_GPU_total_peak_MiB": 1055,
+      "sampled_main_RSS_peak_KiB": 3890216
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "predictions_sha256": "7d293a36dfc0d50842e35bfa0e742171a9e8fb055b8299e9a3385c1bc7f4b837",
+    "output_size_gb": 0.01
+  },
+  "D1_R2_1": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 9657,
+        "CLR_FN": 639,
+        "CLR_FP": 2693,
+        "IDSW": 52,
+        "MT": 18,
+        "PT": 2,
+        "ML": 1,
+        "Frag": 155.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 8067.975529622427,
+        "MTR": 0.8571428571428571,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.09523809523809523,
+        "CLR_Re": 0.9379370629370629,
+        "CLR_Pr": 0.7819433198380566,
+        "MODA": 0.6763791763791763,
+        "MOTA": 0.6713286713286714,
+        "MOTP": 0.8354536118486514,
+        "sMOTA": 0.5169945153090935,
+        "CLR_F1": 0.8528658482734258,
+        "FP_per_frame": 1.7953333333333332,
+        "MOTAL": 0.6762125093877589
+      },
+      "Identity": {
+        "IDTP": 6215,
+        "IDFN": 4081,
+        "IDFP": 6135,
+        "IDR": 0.6036324786324786,
+        "IDP": 0.5032388663967612,
+        "IDF1": 0.5488828049103595
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.9425335570469798,
+            "MOTP": 0.8343239107130171,
+            "MODA": 0.9463087248322147,
+            "CLR_Re": 0.954837807606264,
+            "CLR_Pr": 0.9911465892597968,
+            "MTR": 1.0,
+            "PTR": 0.0,
+            "MLR": 0.0,
+            "sMOTA": 0.7843397631794174,
+            "CLR_F1": 0.9726534681669278,
+            "FP_per_frame": 0.08133333333333333,
+            "MOTAL": 0.9461085900777183,
+            "MOTP_sum": 5697.597986259194,
+            "CLR_TP": 6829,
+            "CLR_FN": 323,
+            "CLR_FP": 61,
+            "IDSW": 27,
+            "MT": 10,
+            "PT": 0,
+            "ML": 0,
+            "Frag": 98.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.6759720837487537,
+            "IDR": 0.6635906040268457,
+            "IDP": 0.6888243831640058,
+            "IDTP": 4746,
+            "IDFN": 2406,
+            "IDFP": 2144
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": 0.05438931297709924,
+            "MOTP": 0.8381815924198135,
+            "MODA": 0.062340966921119595,
+            "CLR_Re": 0.8994910941475827,
+            "CLR_Pr": 0.517948717948718,
+            "MTR": 0.7272727272727273,
+            "PTR": 0.18181818181818182,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.09116490351042217,
+            "CLR_F1": 0.6573686657368666,
+            "FP_per_frame": 3.509333333333333,
+            "MOTAL": 0.061896329513781156,
+            "MOTP_sum": 2370.3775433632327,
+            "CLR_TP": 2828,
+            "CLR_FN": 316,
+            "CLR_FP": 2632,
+            "IDSW": 25,
+            "MT": 8,
+            "PT": 2,
+            "ML": 1,
+            "Frag": 57.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.3414690841469084,
+            "IDR": 0.4672391857506361,
+            "IDP": 0.26904761904761904,
+            "IDTP": 1469,
+            "IDFN": 1675,
+            "IDFP": 3991
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 37.2,
+      "infer_fps": 40.3,
+      "avg_video_fps": 40.3,
+      "p50_video_fps": 41.2,
+      "p90_video_fps": 41.2
+    },
+    "timing": {
+      "prepare_sec": 1.6,
+      "engine_build_sec": 0.0,
+      "infer_sec": 37.2,
+      "total_sec": 38.8
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/D1_R2_1",
+        "--solution",
+        "participant.bb_detector_reid_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 31873,
+      "exit_code": 0,
+      "full_process_wall_sec": 40.223315715324134,
+      "sampled_GPU_total_peak_MiB": 1187,
+      "sampled_main_RSS_peak_KiB": 1459552
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "predictions_sha256": "6fbb6ecb424fb2edf6aa8450b7b45638c97844fb655601c6fbe98c11235615fd",
+    "output_size_gb": 0.01
+  },
+  "B0_2": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 8230,
+        "CLR_FN": 2066,
+        "CLR_FP": 5065,
+        "IDSW": 202,
+        "MT": 12,
+        "PT": 8,
+        "ML": 1,
+        "Frag": 441.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 7286.064149759174,
+        "MTR": 0.5714285714285714,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.38095238095238093,
+        "CLR_Re": 0.7993395493395493,
+        "CLR_Pr": 0.6190297104174501,
+        "MODA": 0.3074009324009324,
+        "MOTA": 0.2877816627816628,
+        "MOTP": 0.8853054859974695,
+        "sMOTA": 0.19610180164716143,
+        "CLR_F1": 0.6977237081938027,
+        "FP_per_frame": 3.3766666666666665,
+        "MOTAL": 0.30717702492526744
+      },
+      "Identity": {
+        "IDTP": 3834,
+        "IDFN": 6462,
+        "IDFP": 9461,
+        "IDR": 0.3723776223776224,
+        "IDP": 0.2883790898834148,
+        "IDF1": 0.3250392098681701
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.5774608501118568,
+            "MOTP": 0.8856107726667092,
+            "MODA": 0.5945190156599552,
+            "CLR_Re": 0.8294183445190156,
+            "CLR_Pr": 0.7792958486600106,
+            "MTR": 0.7,
+            "PTR": 0.3,
+            "MLR": 0.0,
+            "sMOTA": 0.4825843265462694,
+            "CLR_F1": 0.8035762665944188,
+            "FP_per_frame": 2.24,
+            "MOTAL": 0.5942272986813933,
+            "MOTP_sum": 5253.443103458919,
+            "CLR_TP": 5932,
+            "CLR_FN": 1220,
+            "CLR_FP": 1680,
+            "IDSW": 122,
+            "MT": 7,
+            "PT": 3,
+            "ML": 0,
+            "Frag": 265.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.3738824166892441,
+            "IDR": 0.3859060402684564,
+            "IDP": 0.3625853914871256,
+            "IDTP": 2760,
+            "IDFN": 4392,
+            "IDFP": 4852
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": -0.3711832061068702,
+            "MOTP": 0.8845174265884489,
+            "MODA": -0.3457379134860051,
+            "CLR_Re": 0.7309160305343512,
+            "CLR_Pr": 0.40436389231039943,
+            "MTR": 0.45454545454545453,
+            "PTR": 0.45454545454545453,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.455591270260733,
+            "CLR_F1": 0.5206752010875723,
+            "FP_per_frame": 4.513333333333334,
+            "MOTAL": -0.34634322200604073,
+            "MOTP_sum": 2032.6210463002556,
+            "CLR_TP": 2298,
+            "CLR_FN": 846,
+            "CLR_FP": 3385,
+            "IDSW": 80,
+            "MT": 5,
+            "PT": 5,
+            "ML": 1,
+            "Frag": 176.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.24334428458139798,
+            "IDR": 0.3416030534351145,
+            "IDP": 0.18898469118423367,
+            "IDTP": 1074,
+            "IDFN": 2070,
+            "IDFP": 4609
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 25.7,
+      "infer_fps": 58.5,
+      "avg_video_fps": 58.5,
+      "p50_video_fps": 59.4,
+      "p90_video_fps": 59.4
+    },
+    "timing": {
+      "prepare_sec": 1.5,
+      "engine_build_sec": 0.0,
+      "infer_sec": 25.7,
+      "total_sec": 27.1
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/B0_2",
+        "--solution",
+        "participant.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 32371,
+      "exit_code": 0,
+      "full_process_wall_sec": 27.799451280850917,
+      "sampled_GPU_total_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1067836
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player-62741481c326.engine": "2dbc7ec400a8f4cff174a62fbe95ca6b44b3042a0254bf592b33a8e585422d7d"
+    },
+    "predictions_sha256": "54e84daa80cc1c10e6cded3b40a66cf04524c575ec78fda32d7fc5bb9d689f7a",
+    "output_size_gb": 0.009
+  },
+  "D1_A_2": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 9653,
+        "CLR_FN": 643,
+        "CLR_FP": 2694,
+        "IDSW": 54,
+        "MT": 18,
+        "PT": 2,
+        "ML": 1,
+        "Frag": 162.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 8062.517912264093,
+        "MTR": 0.8571428571428571,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.09523809523809523,
+        "CLR_Re": 0.9375485625485626,
+        "CLR_Pr": 0.7818093463999352,
+        "MODA": 0.6758935508935509,
+        "MOTA": 0.6706487956487956,
+        "MOTP": 0.8352344258017294,
+        "sMOTA": 0.5161730684017184,
+        "CLR_F1": 0.8526255354855805,
+        "FP_per_frame": 1.796,
+        "MOTAL": 0.6757252919813692
+      },
+      "Identity": {
+        "IDTP": 5989,
+        "IDFN": 4307,
+        "IDFP": 6358,
+        "IDR": 0.5816822066822067,
+        "IDP": 0.4850570988904187,
+        "IDF1": 0.5289935079273947
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.9430928411633109,
+            "MOTP": 0.8343056300465796,
+            "MODA": 0.9465883668903803,
+            "CLR_Re": 0.954837807606264,
+            "CLR_Pr": 0.9914343786295006,
+            "MTR": 1.0,
+            "PTR": 0.0,
+            "MLR": 0.0,
+            "sMOTA": 0.7848815922242859,
+            "CLR_F1": 0.9727920227920228,
+            "FP_per_frame": 0.07866666666666666,
+            "MOTAL": 0.9463929054797718,
+            "MOTP_sum": 5697.473147588093,
+            "CLR_TP": 6829,
+            "CLR_FN": 323,
+            "CLR_FP": 59,
+            "IDSW": 25,
+            "MT": 10,
+            "PT": 0,
+            "ML": 0,
+            "Frag": 104.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.663960113960114,
+            "IDR": 0.6517058165548099,
+            "IDP": 0.6766840882694541,
+            "IDTP": 4661,
+            "IDFN": 2491,
+            "IDFP": 2227
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": 0.05089058524173028,
+            "MOTP": 0.8374804407492921,
+            "MODA": 0.060114503816793896,
+            "CLR_Re": 0.8982188295165394,
+            "CLR_Pr": 0.5173108627953837,
+            "MTR": 0.7272727272727273,
+            "PTR": 0.18181818181818182,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.09508754304198448,
+            "CLR_F1": 0.6565151691270487,
+            "FP_per_frame": 3.513333333333333,
+            "MOTAL": 0.05964936450448506,
+            "MOTP_sum": 2365.044764676001,
+            "CLR_TP": 2824,
+            "CLR_FN": 320,
+            "CLR_FP": 2635,
+            "IDSW": 29,
+            "MT": 8,
+            "PT": 2,
+            "ML": 1,
+            "Frag": 58.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.30872951296059514,
+            "IDR": 0.4223918575063613,
+            "IDP": 0.2432679978017952,
+            "IDTP": 1328,
+            "IDFN": 1816,
+            "IDFP": 4131
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 26.2,
+      "infer_fps": 57.3,
+      "avg_video_fps": 57.5,
+      "p50_video_fps": 61.0,
+      "p90_video_fps": 61.0
+    },
+    "timing": {
+      "prepare_sec": 1.4,
+      "engine_build_sec": 0.0,
+      "infer_sec": 26.2,
+      "total_sec": 27.6
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/D1_A_2",
+        "--solution",
+        "participant.bb_detector_finetuned_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 32822,
+      "exit_code": 0,
+      "full_process_wall_sec": 28.889952109195292,
+      "sampled_GPU_total_peak_MiB": 1043,
+      "sampled_main_RSS_peak_KiB": 1076424
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "predictions_sha256": "7d293a36dfc0d50842e35bfa0e742171a9e8fb055b8299e9a3385c1bc7f4b837",
+    "output_size_gb": 0.01
+  },
+  "D1_R2_2": {
+    "metrics": {
+      "CLEAR": {
+        "CLR_TP": 9657,
+        "CLR_FN": 639,
+        "CLR_FP": 2693,
+        "IDSW": 52,
+        "MT": 18,
+        "PT": 2,
+        "ML": 1,
+        "Frag": 155.0,
+        "CLR_Frames": 1500,
+        "MOTP_sum": 8067.975529622427,
+        "MTR": 0.8571428571428571,
+        "MLR": 0.047619047619047616,
+        "PTR": 0.09523809523809523,
+        "CLR_Re": 0.9379370629370629,
+        "CLR_Pr": 0.7819433198380566,
+        "MODA": 0.6763791763791763,
+        "MOTA": 0.6713286713286714,
+        "MOTP": 0.8354536118486514,
+        "sMOTA": 0.5169945153090935,
+        "CLR_F1": 0.8528658482734258,
+        "FP_per_frame": 1.7953333333333332,
+        "MOTAL": 0.6762125093877589
+      },
+      "Identity": {
+        "IDTP": 6215,
+        "IDFN": 4081,
+        "IDFP": 6135,
+        "IDR": 0.6036324786324786,
+        "IDP": 0.5032388663967612,
+        "IDF1": 0.5488828049103595
+      },
+      "videos": {
+        "魔术vs凯尔特人_seg1_main": {
+          "CLEAR": {
+            "MOTA": 0.9425335570469798,
+            "MOTP": 0.8343239107130171,
+            "MODA": 0.9463087248322147,
+            "CLR_Re": 0.954837807606264,
+            "CLR_Pr": 0.9911465892597968,
+            "MTR": 1.0,
+            "PTR": 0.0,
+            "MLR": 0.0,
+            "sMOTA": 0.7843397631794174,
+            "CLR_F1": 0.9726534681669278,
+            "FP_per_frame": 0.08133333333333333,
+            "MOTAL": 0.9461085900777183,
+            "MOTP_sum": 5697.597986259194,
+            "CLR_TP": 6829,
+            "CLR_FN": 323,
+            "CLR_FP": 61,
+            "IDSW": 27,
+            "MT": 10,
+            "PT": 0,
+            "ML": 0,
+            "Frag": 98.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.6759720837487537,
+            "IDR": 0.6635906040268457,
+            "IDP": 0.6888243831640058,
+            "IDTP": 4746,
+            "IDFN": 2406,
+            "IDFP": 2144
+          }
+        },
+        "魔术vs凯尔特人_seg2_switch": {
+          "CLEAR": {
+            "MOTA": 0.05438931297709924,
+            "MOTP": 0.8381815924198135,
+            "MODA": 0.062340966921119595,
+            "CLR_Re": 0.8994910941475827,
+            "CLR_Pr": 0.517948717948718,
+            "MTR": 0.7272727272727273,
+            "PTR": 0.18181818181818182,
+            "MLR": 0.09090909090909091,
+            "sMOTA": -0.09116490351042217,
+            "CLR_F1": 0.6573686657368666,
+            "FP_per_frame": 3.509333333333333,
+            "MOTAL": 0.061896329513781156,
+            "MOTP_sum": 2370.3775433632327,
+            "CLR_TP": 2828,
+            "CLR_FN": 316,
+            "CLR_FP": 2632,
+            "IDSW": 25,
+            "MT": 8,
+            "PT": 2,
+            "ML": 1,
+            "Frag": 57.0,
+            "CLR_Frames": 750
+          },
+          "Identity": {
+            "IDF1": 0.3414690841469084,
+            "IDR": 0.4672391857506361,
+            "IDP": 0.26904761904761904,
+            "IDTP": 1469,
+            "IDFN": 1675,
+            "IDFP": 3991
+          }
+        }
+      },
+      "not_official_score": true
+    },
+    "performance": {
+      "total_frames": 1500,
+      "infer_sec": 37.2,
+      "infer_fps": 40.3,
+      "avg_video_fps": 40.3,
+      "p50_video_fps": 40.5,
+      "p90_video_fps": 40.5
+    },
+    "timing": {
+      "prepare_sec": 1.5,
+      "engine_build_sec": 0.0,
+      "infer_sec": 37.2,
+      "total_sec": 38.8
+    },
+    "resource": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/basketball_linyh_worktree_20261016/participant/basketball/run.py",
+        "--input",
+        "/mnt/storage/participant/basketball/public_data",
+        "--output",
+        "/mnt/storage/basketball_linyh_worktree_20261016/experiments/20261016_basketball_identity_audit/runs/GPU_public_v1/D1_R2_2",
+        "--solution",
+        "participant.bb_detector_reid_v1.solution:Solution",
+        "--decoder",
+        "gpu"
+      ],
+      "pid": 33275,
+      "exit_code": 0,
+      "full_process_wall_sec": 40.214767038822174,
+      "sampled_GPU_total_peak_MiB": 1167,
+      "sampled_main_RSS_peak_KiB": 1462024
+    },
+    "engine_hashes": {
+      "8.6.1/NVIDIA GeForce RTX 4090/player_basketball_D1-1d16cb1c04fb.engine": "aab62c7b93054b76ab2c2fd6b61be7c678252a2e82328a36c710846174e33c62"
+    },
+    "predictions_sha256": "6fbb6ecb424fb2edf6aa8450b7b45638c97844fb655601c6fbe98c11235615fd",
+    "output_size_gb": 0.01
+  }
+}

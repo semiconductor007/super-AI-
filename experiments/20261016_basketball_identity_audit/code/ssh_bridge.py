@@ -57,6 +57,16 @@ def main(a):
                             with sftp.open(remote,'rb') as check: assert hashlib.sha256(check.read()).hexdigest()==digest
                         results.append({'remote':remote,'sha256':digest,'bytes':local.stat().st_size,'already_identical':exists})
                 emit({'uploaded':results})
+            elif action=='download':
+                results=[]
+                with client.open_sftp() as sftp:
+                    for entry in request['files']:
+                        local=pathlib.Path(entry['local']); local.parent.mkdir(parents=True,exist_ok=True)
+                        assert not local.exists(),'Keep an existing local download'
+                        sftp.get(entry['remote'],str(local)); digest=hashlib.sha256(local.read_bytes()).hexdigest()
+                        assert not entry.get('sha256') or digest==entry['sha256'],'Downloaded hash differs'
+                        results.append({'local':str(local),'bytes':local.stat().st_size,'sha256':digest})
+                emit({'downloaded':results})
             else: raise ValueError('Unsupported action')
         except Exception as error: emit({'error':type(error).__name__,'message':str(error)})
     client.close()

@@ -13,7 +13,7 @@ def main(a):
     manifest=json.loads((a.input/'manifest.json').read_text(encoding='utf-8'))
     assert manifest['name']=='basketball-internal-dev' and len(manifest['videos'])==9
     streams=[grouped(a.input/'gt.jsonl'),grouped(a.reference),grouped(a.candidate)]
-    labels=['GROUND TRUTH','A MOTION / LOW RECOVERY','R2 TRAINED APPEARANCE']; prefixes=['G','A','R']; verified=[]
+    labels=['GROUND TRUTH',a.reference_label,a.candidate_label]; prefixes=['G','A','R']; verified=[]
     for index,v in enumerate(manifest['videos'],1):
         dest=a.output/f'comparison_{index:02d}.mp4'
         command=[imageio_ffmpeg.get_ffmpeg_exe(),'-hide_banner','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24',
@@ -47,10 +47,12 @@ def main(a):
         verified.append({'video_id':v['video_id'],'path':str(dest.resolve()),'frames':n,'sha256':hashlib.sha256(dest.read_bytes()).hexdigest()})
         print('rendered/decoded',index,'/9',v['video_id'],n,'frames',flush=True)
     (a.output/'verification.json').write_text(json.dumps(verified,ensure_ascii=False,indent=2),encoding='utf-8')
-    (a.output/'查看外观对照.md').write_text('# GT / A / R2 外观对照\n\n仅绘制已保存的完整预测，不是推理速度测试；不同方案的ID编号独立。\n\n'+
+    (a.output/'查看外观对照.md').write_text('# GT / '+a.reference_label+' / '+a.candidate_label+'\n\n仅绘制已保存的完整预测，不是推理速度测试；不同方案的ID编号独立。\n\n'+
         '\n'.join(f'- [{r["video_id"]}]({r["path"]})' for r in verified)+'\n',encoding='utf-8')
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()
     for n in ['input','reference','candidate','output']: p.add_argument('--'+n,type=pathlib.Path,required=True)
+    p.add_argument('--reference-label',default='A MOTION / LOW RECOVERY')
+    p.add_argument('--candidate-label',default='R2 TRAINED APPEARANCE')
     main(p.parse_args())
