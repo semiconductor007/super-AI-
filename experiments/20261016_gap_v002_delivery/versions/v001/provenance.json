@@ -1,0 +1,79 @@
+{
+  "created_at": "2026-10-16T17:05:06.167715+08:00",
+  "version": "gap_speed_v002_delivery_v001",
+  "baseline_code_commit": "64377702966dbdae5b75f281b2c11298c02de3c5",
+  "actual_gpu_execution_commit": "b99b0aa41ba6b8470f4fbe290d3017a0fea6e185",
+  "parent_source_manifest_sha256": "70fa7c8ad5d83ec75525cbc7b5872c34628ffbd467b318b02e168fef36c0c19b",
+  "official_zip_sha256": "93fa695d27596f085131756073669a5c255486a935e2c7b94ef7719270126052",
+  "default_entry": "participant.solution:Solution",
+  "pingpang_actual_class": "participant.z_gap_v001.solution:Solution",
+  "basketball": "original official reference; teammate integration pending",
+  "allowed_delivery_changes": [
+    "participant/pingpang/participant/e06_v001/solution.py",
+    "participant/pingpang/participant/e03_e06_v001/solution.py",
+    "participant/pingpang/participant/solution.py"
+  ],
+  "preserved_official_reference": "participant/pingpang/participant/official_reference.py",
+  "protected_files_exact": 33,
+  "measured_public_development_result": {
+    "accuracy_points": 60.1715357813,
+    "total_points": 85.1715357813,
+    "fps": [
+      50.5,
+      50.6
+    ],
+    "tp": 78,
+    "fp": 27,
+    "fn": 14,
+    "prediction_sha256": "4a97b76143d2df587eff23b537330c6dd7a8bf089782032b0837784ebf5ac4a8"
+  },
+  "timing_scope": "Historical explicit-entry dual-4090 warm-engine run. Not a new delivery default-entry GPU result or hidden score.",
+  "full_default_entry_GPU_acceptance": "pending",
+  "actual_competition_submission": "not performed",
+  "assets": [
+    {
+      "path": "participant/pingpang/participant/z_auto_v001/runtime_dependencies.zip",
+      "sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+      "bytes": 2262399,
+      "included": true
+    },
+    {
+      "path": "participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "bytes": 99028986,
+      "included": true
+    },
+    {
+      "path": "participant/pingpang/participant/weights/z_auto/uplifting_ours.pt",
+      "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+      "bytes": 8328966,
+      "included": true
+    },
+    {
+      "path": "participant/pingpang/participant/weights/ball.onnx",
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "bytes": 5318190,
+      "included": true
+    },
+    {
+      "path": "participant/pingpang/participant/weights/e06/table_epoch4.pth",
+      "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "bytes": 14067418,
+      "included": true
+    },
+    {
+      "path": "participant/basketball/participant/weights/player.onnx",
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "bytes": 10151850,
+      "included": true
+    }
+  ],
+  "excludes": [
+    "training data",
+    "public videos and GT",
+    "TRT engines",
+    "predictions and logs",
+    "credentials",
+    "experiments runtime dependencies"
+  ]
+}
