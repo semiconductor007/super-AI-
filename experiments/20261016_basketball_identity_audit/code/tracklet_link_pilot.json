@@ -1,0 +1,9 @@
+{
+  "minimum_cosine": 0.88,
+  "minimum_margin": 0.06,
+  "min_tracklet_length": 10,
+  "max_gap_frames": 250,
+  "pooling": "unit-normalized mean of at most five uniform saved-tracklet image features",
+  "scope": "one fixed training-side pilot, not a runtime entry or dev-selected configuration",
+  "selection_inputs": "image embeddings, time intervals, tracklet length; no GT identities or boxes"
+}

@@ -1,0 +1,69 @@
+{
+  "actual_model_prepare": true,
+  "actual_detector_frames": 80,
+  "repeats": [
+    {
+      "tracklets": 9,
+      "samples": 44,
+      "links": 0,
+      "patch_bytes_at_flush": 4325376
+    },
+    {
+      "tracklets": 9,
+      "samples": 44,
+      "links": 0,
+      "patch_bytes_at_flush": 4325376
+    }
+  ],
+  "repeat_predictions_exact": true,
+  "source_boxes_and_frames_preserved": true,
+  "sampling_indices_and_pixels_750_lengths": true,
+  "direct_embedder_vs_sparse_preprocessing_bit_exact": true,
+  "scope": "first40 train-cal frames twice; no GT opened",
+  "solution_info": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "D1_A_sparse_tracklet_link_v1",
+    "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    },
+    "detector_completed_epochs": 20,
+    "linking_config": {
+      "minimum_cosine": 0.88,
+      "minimum_margin": 0.06,
+      "min_tracklet_length": 10,
+      "max_gap_frames": 250,
+      "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+      "sampling_version": "endpoint_priority_v1",
+      "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+      "flush": "video end, within the official interface latency limit"
+    },
+    "embedding_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+    "embedding_providers": [
+      "CPUExecutionProvider"
+    ],
+    "output_latency": "flush at video end"
+  },
+  "GT_opened": false,
+  "holdout_used": false,
+  "source_sha256": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracklet_link_v1\\linker.py": "77ce552a0ae81f42c8dd5975ff5c76e452544b2927a71333f44140956c2d8641",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracklet_link_v1\\sampling.py": "58d851d486b942d2c8b50118871311756e9bb3f52566afd8dcd1eb33d6a05f50",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracklet_link_v1\\solution.py": "74af95e0065b7d1da5df18c631b2c7efd114d6bdd229556673b3b99fe3f79069",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_tracklet_link_v1\\__init__.py": "2db57c98feb5cd22ec489730f4ae1dad40b495c9b1ceadcd2986b58db03e8929"
+  }
+}

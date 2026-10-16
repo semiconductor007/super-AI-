@@ -1,0 +1,10 @@
+{
+  "minimum_cosine": 0.88,
+  "minimum_margin": 0.06,
+  "min_tracklet_length": 10,
+  "max_gap_frames": 250,
+  "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+  "sampling_version": "endpoint_priority_v1",
+  "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+  "flush": "video end, within the official interface latency limit"
+}

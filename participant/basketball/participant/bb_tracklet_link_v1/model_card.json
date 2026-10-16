@@ -1,0 +1,32 @@
+{
+  "entrypoint": "participant.bb_tracklet_link_v1.solution:Solution",
+  "candidate": "D1_L2: D1 detector, fixed A tracking, sparse R2 tracklet linking",
+  "card_scope": "Frozen after original-six-game training-side calibration; later evidence is in the experiment record",
+  "detector_weight": "weights/player_basketball_D1.onnx",
+  "detector_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "detector_source_card": "bb_detector_finetuned_v1/model_card.json",
+  "embedding_weight": "weights/osnet_x0_25_basketball_v1.onnx",
+  "embedding_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "embedding_source_card": "bb_reid_finetuned_v1/model_card.json",
+  "extra_training_runs": 0,
+  "calibration": {
+    "games": 6,
+    "videos": 12,
+    "frames": 9000,
+    "IDF1_before": 0.509142567224759,
+    "IDF1_after": 0.6144562827667851,
+    "standard_MOTA_after": 0.896094702481614,
+    "FN": 6085,
+    "FP": 1348,
+    "IDSW_before": 537,
+    "IDSW_after": 493
+  },
+  "inference_inputs": "RGB frames and tracker outputs only; no GT, video-name identity tables or external experiment files",
+  "sampling": "At most five 128x256 RGB crops per tracklet; endpoints plus three minimum-priority interior observations",
+  "output_delay": "Video-end flush, allowed by the unchanged official core.types.Solution contract",
+  "runtime_memory": "Bounded crop count per tracklet and buffered prediction rows; no full RGB video retained",
+  "new_linker_implementation": "Own mutual-best, margin-checked time-directed cosine matching; no StrongSORT implementation or weights copied",
+  "licenses": "Inherits D1 Ultralytics AGPL-3.0 obligations and R2 OSNet MIT provenance; see the two source model cards",
+  "holdout_used_at_freeze": false,
+  "full_GPU_speed_of_this_composition": "Not yet measured; previous D1_A speed does not prove this candidate's speed"
+}

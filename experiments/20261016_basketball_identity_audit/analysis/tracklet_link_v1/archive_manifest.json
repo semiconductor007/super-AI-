@@ -1,0 +1,528 @@
+{
+  "created_at": "2026-10-16T16:39:10.478653+08:00",
+  "stages": [
+    {
+      "stage": "L1_uniform_pilot",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot",
+      "process": {
+        "pid": 38268,
+        "started_at": "2026-10-16T16:13:56.407761+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "experiments\\20261016_basketball_identity_audit\\code\\evaluate_tracklet_link.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--features",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2",
+          "--reference",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\A_original_resume1",
+          "--config",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\tracklet_link_pilot.json",
+          "--trackeval",
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:14:05.567808+08:00"
+      }
+    },
+    {
+      "stage": "L2_stream_pilot",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot",
+      "process": {
+        "pid": 25288,
+        "started_at": "2026-10-16T16:33:32.283026+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "experiments\\20261016_basketball_identity_audit\\code\\evaluate_tracklet_link.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--features",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2",
+          "--reference",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\A_original_resume1",
+          "--config",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\configs\\bb_tracklet_link_v1.json",
+          "--trackeval",
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:33:41.421225+08:00"
+      }
+    },
+    {
+      "stage": "features_uniform",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2",
+      "process": {
+        "pid": 26792,
+        "started_at": "2026-10-16T16:01:52.452621+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\cache_tracklet_features.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--predictions",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\A_original_resume1\\predictions.jsonl",
+          "--model",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\models\\R2_trained_export\\osnet_x0_25_basketball.onnx",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:02:55.354392+08:00"
+      }
+    },
+    {
+      "stage": "features_stream",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2",
+      "process": {
+        "pid": 35704,
+        "started_at": "2026-10-16T16:31:21.994799+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "experiments\\20261016_basketball_identity_audit\\code\\cache_streaming_tracklet_features.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--predictions",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\A_original_resume1\\predictions.jsonl",
+          "--model",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\models\\R2_trained_export\\osnet_x0_25_basketball.onnx",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:32:44.342089+08:00"
+      }
+    },
+    {
+      "stage": "D1_cal",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A",
+      "process": {
+        "pid": 37584,
+        "started_at": "2026-10-16T16:11:57.955455+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\collect_tracking_calibration.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A",
+          "--trackeval",
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+          "--model",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\models\\D1_trained_export\\player_d1.onnx"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:34:15.708161+08:00"
+      }
+    },
+    {
+      "stage": "runtime_verify",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\runtime_verify",
+      "process": {
+        "pid": 37576,
+        "started_at": "2026-10-16T16:34:49.613248+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\verify_sparse_runtime.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\runtime_verify"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:34:58.860582+08:00"
+      }
+    },
+    {
+      "stage": "D1_L2_cal",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal",
+      "process": {
+        "pid": 6524,
+        "started_at": "2026-10-16T16:35:07.175012+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\evaluate_sparse_runtime.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\input",
+          "--reference",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A",
+          "--trackeval",
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+          "--scope",
+          "cal",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:36:44.276636+08:00"
+      }
+    },
+    {
+      "stage": "D1_L2_dev",
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev",
+      "process": {
+        "pid": 25304,
+        "started_at": "2026-10-16T16:37:04.033322+08:00",
+        "command": [
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\experiments\\20261016_basketball_identity_audit\\code\\evaluate_sparse_runtime.py",
+          "--task-root",
+          "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball",
+          "--input",
+          "D:\\Projects\\AI+plan\\basketball_data_20261015\\prepared_v2\\splits\\dev",
+          "--reference",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\runs\\D1_A_dev",
+          "--trackeval",
+          "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\vendor\\TrackEval",
+          "--scope",
+          "dev",
+          "--output",
+          "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev"
+        ],
+        "exit_code": 0,
+        "finished_at": "2026-10-16T16:38:12.187149+08:00"
+      }
+    }
+  ],
+  "files": [
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\comparison.json",
+      "archive": "L1_uniform_pilot\\comparison.json",
+      "sha256": "a62fd3a236249ef8dd14de500049d5cf2006305b7d2fd15313457424a85b1453",
+      "bytes": 28443
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\links_without_GT.json",
+      "archive": "L1_uniform_pilot\\links_without_GT.json",
+      "sha256": "867efb05c131470d3a95e1c785bf90524517b0beb1de6c66b03d594c84ee917f",
+      "bytes": 22799
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\pair_diagnostics.json",
+      "archive": "L1_uniform_pilot\\pair_diagnostics.json",
+      "sha256": "f2f1370d0dd60721260c19a4beebfce6ee3b8af70810660cb6234b049b8c1e4a",
+      "bytes": 40663
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\process.json",
+      "archive": "L1_uniform_pilot\\process.json",
+      "sha256": "fa0125ba8a47132a18045cd6db2ba1d837446aad31b5156fd3cd304ebd648a66",
+      "bytes": 1179
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\protocol.json",
+      "archive": "L1_uniform_pilot\\protocol.json",
+      "sha256": "ccd43c122d92e6a96685cee0264ae0454a2e3dcf2dc8aa9fad67ea52c05c3490",
+      "bytes": 2145
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L1_fixed_pilot\\verification.json",
+      "archive": "L1_uniform_pilot\\verification.json",
+      "sha256": "5311f1d21ceb7f5c9916b83535c63c0c6561797ba5ad3e3e4c756bfeae02c69d",
+      "bytes": 372
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\comparison.json",
+      "archive": "L2_stream_pilot\\comparison.json",
+      "sha256": "deacb3d92785ba15cce40cbb61d37d5bccd6aa749fbbf8168e1e19a6f502370c",
+      "bytes": 28430
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\links_without_GT.json",
+      "archive": "L2_stream_pilot\\links_without_GT.json",
+      "sha256": "b2502a752600bb30d31703da8a28e014999ee762d6ae79bfc6e8cd5ac6e0cc87",
+      "bytes": 20448
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\pair_diagnostics.json",
+      "archive": "L2_stream_pilot\\pair_diagnostics.json",
+      "sha256": "afbf9ea33cb364fa97e48fae9f8fef04f7794142e52fc9899505238cb5ef6b10",
+      "bytes": 36544
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\process.json",
+      "archive": "L2_stream_pilot\\process.json",
+      "sha256": "937926ca4fb4cf98a1f3272ceafb4ab97b02dfdded4e5519bbc3e4aa0634e753",
+      "bytes": 1172
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\protocol.json",
+      "archive": "L2_stream_pilot\\protocol.json",
+      "sha256": "a9af8c4dbd3c03a556ce9b59483e6dc5920bfd928fe38d8bd2444f7646305cd1",
+      "bytes": 2140
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\L2_stream_pilot\\verification.json",
+      "archive": "L2_stream_pilot\\verification.json",
+      "sha256": "b7566d00a32f6ddebdc64ec741fcf299c561852e5b30838612a19fd0e9319b92",
+      "bytes": 372
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2\\process.json",
+      "archive": "features_uniform\\process.json",
+      "sha256": "516ecdfd2115d1171ec97c8748c2e8c8e0a881b0c294972de719f6b59c45bc18",
+      "bytes": 1019
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2\\protocol.json",
+      "archive": "features_uniform\\protocol.json",
+      "sha256": "96ab1e1b8328bafae2df97eb70a4b9c9a944d71186972f26daf717ce07a9e6d3",
+      "bytes": 1096
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_sparse_R2\\verification.json",
+      "archive": "features_uniform\\verification.json",
+      "sha256": "e76c9959805b70a0185c48081c6260f388fb18b815d6fdbfcd8c6707d0adbea4",
+      "bytes": 464
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2\\process.json",
+      "archive": "features_stream\\process.json",
+      "sha256": "fef410248a49fb14a5275df374fc8668bd514f412a0f53eddc7ab56ed0fb10be",
+      "bytes": 976
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2\\protocol.json",
+      "archive": "features_stream\\protocol.json",
+      "sha256": "368b4021e466ce36869fd581915734fb85eb1f2ff78f0bb8e04971465e63811f",
+      "bytes": 1279
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\tracklets_stream_R2\\verification.json",
+      "archive": "features_stream\\verification.json",
+      "sha256": "b41d5a93e0c243f6705d6ded775e97d982f1b5539dbdb260f589d0086ee28fd6",
+      "bytes": 569
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A\\metrics.json",
+      "archive": "D1_cal\\metrics.json",
+      "sha256": "a7e4a7b68eb32d66fd8bfb9b3c70d97096dcda2641d10789a01c85d6714cc844",
+      "bytes": 12501
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A\\process.json",
+      "archive": "D1_cal\\process.json",
+      "sha256": "ba2e68d7a37c41003264ee40ab663cc5525f279cc533ae294ad911e963055bdf",
+      "bytes": 948
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A\\progress.json",
+      "archive": "D1_cal\\progress.json",
+      "sha256": "a40215ca9d8d3d6ff26eb47d124931b4c8cc4e1303edb09275c6b95412821a5b",
+      "bytes": 220
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A\\protocol.json",
+      "archive": "D1_cal\\protocol.json",
+      "sha256": "8f2ef1f88b7ec98308fd05d73025fce3612431cf1babcee697f37fb4934bd00c",
+      "bytes": 4379
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\calibration_tracking\\D1_A\\verification.json",
+      "archive": "D1_cal\\verification.json",
+      "sha256": "43372625886b1e30b6d4851b4465a2dfb28f4be86aab79663990267f3bf0f73d",
+      "bytes": 2509
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\runtime_verify\\process.json",
+      "archive": "runtime_verify\\process.json",
+      "sha256": "496d53fab88bdfcecbda79c51a314ebd1d1862f93a1d5c2f8317994cbee91eb8",
+      "bytes": 722
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\runtime_verify\\verification.json",
+      "archive": "runtime_verify\\verification.json",
+      "sha256": "784ff7cbe978b12cc59b252a87c3221b51c48abb76c685d20744da807be8de7b",
+      "bytes": 3004
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\comparison.json",
+      "archive": "D1_L2_cal\\comparison.json",
+      "sha256": "1e41f014db8f436ac8b60e53ba329b86d7450518ee36526fa5a1627715265b5b",
+      "bytes": 28506
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\links_without_GT.json",
+      "archive": "D1_L2_cal\\links_without_GT.json",
+      "sha256": "9d66efb8c6ae07eab383b1f95226fbc1521a008a93daeb30f4bd7c596e155626",
+      "bytes": 18940
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\process.json",
+      "archive": "D1_L2_cal\\process.json",
+      "sha256": "a3852e5ae79754d9a25e2ac0b8cd36227c5a92f603bb732b40d0f5bcc2465a98",
+      "bytes": 957
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\progress.json",
+      "archive": "D1_L2_cal\\progress.json",
+      "sha256": "e1ef656e1247128a0856eeb97e84541c0bf306fc873e3442c971767743ed88c2",
+      "bytes": 84
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\protocol.json",
+      "archive": "D1_L2_cal\\protocol.json",
+      "sha256": "561b8884ba2f0b02f5d2c3fb21ca2b605af71d1935d344c7438082d8c038253c",
+      "bytes": 5878
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_cal\\verification.json",
+      "archive": "D1_L2_cal\\verification.json",
+      "sha256": "bba750bbc5862b371622d2f6caf2e8fcc1a2125813c1e0ae5c2f6e993c7da526",
+      "bytes": 4778
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\comparison.json",
+      "archive": "D1_L2_dev\\comparison.json",
+      "sha256": "b659ccb99989eeb4df7b8add395701e2b096def57bfa6cdf79b35e1ddbdd212c",
+      "bytes": 21820
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\links_without_GT.json",
+      "archive": "D1_L2_dev\\links_without_GT.json",
+      "sha256": "fad4196ecc28bb4232ea16a95543ff1be82645f5b87c0f12798ef7a459a6b244",
+      "bytes": 13892
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\process.json",
+      "archive": "D1_L2_dev\\process.json",
+      "sha256": "e92fc90e5f27c9a7fbc0a5bcdb98b257d39c175d09167a429d3bd49236682fe6",
+      "bytes": 935
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\progress.json",
+      "archive": "D1_L2_dev\\progress.json",
+      "sha256": "81ddc4a143413c162fb3b5845c505b5f23de1f8aa362d4e3573bcd02ed8e9a5b",
+      "bytes": 83
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\protocol.json",
+      "archive": "D1_L2_dev\\protocol.json",
+      "sha256": "221f0b0529686000d202eb38099e101ba3a6a3baabd99105ea7d473ccbfb4e48",
+      "bytes": 5843
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\D1_L2_dev\\verification.json",
+      "archive": "D1_L2_dev\\verification.json",
+      "sha256": "7b09cc539318b62f2c727107dc197ca346c5444943277bc3dc9d431c0fbda1c5",
+      "bytes": 3737
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\detector_training\\launch_D1_cal\\launch.json",
+      "archive": "D1_cal/launch.json",
+      "sha256": "669cdf2545b940b9ffaa902d1bdecfe6bf16667ee255ec56dccd8cd5a1161974",
+      "bytes": 1321
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\detector_training\\launch_D1_cal\\stderr.log",
+      "archive": "D1_cal\\stderr_console.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "source_encoding": "utf-8",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\detector_training\\launch_D1_cal\\stdout.log",
+      "archive": "D1_cal\\stdout_console.txt",
+      "raw_sha256": "6125fcb70e927ce4a83fd403047bbea5f5cd9e474874e0aeb934bc66ce3722d1",
+      "raw_bytes": 690,
+      "source_encoding": "gb18030",
+      "archive_sha256": "0a5709b1f2b4af39a529f4f7c9c5a3ad7ffd3fe1cb64a3e4299a1843e96057d7",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_runtime_verify\\launch.json",
+      "archive": "runtime_verify/launch.json",
+      "sha256": "6875ed4a0341f0284022ae050eed84bfe3826a0b27f5a013355702b527c7c69d",
+      "bytes": 1103
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_runtime_verify\\stderr.log",
+      "archive": "runtime_verify\\stderr_console.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "source_encoding": "utf-8",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_runtime_verify\\stdout.log",
+      "archive": "runtime_verify\\stdout_console.txt",
+      "raw_sha256": "fa11ff4cd5605d1ec3e99f7ca537fca4de97f17845dd6e2314fc1e3621ded099",
+      "raw_bytes": 69,
+      "source_encoding": "utf-8",
+      "archive_sha256": "54d87b17066f6b4bb209ad45d2f2b865b4e8a373c79a39c8639b46109e253d49",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_cal\\launch.json",
+      "archive": "D1_L2_cal/launch.json",
+      "sha256": "2d0296bd14122905bdbdfa5ab2509c6aaa16ea5ba231915d086fd45e34e16204",
+      "bytes": 1329
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_cal\\stderr.log",
+      "archive": "D1_L2_cal\\stderr_console.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "source_encoding": "utf-8",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_cal\\stdout.log",
+      "archive": "D1_L2_cal\\stdout_console.txt",
+      "raw_sha256": "a2064861c7098bf6c6687371c55d356b009d862b3768934b793e24701250af7d",
+      "raw_bytes": 3483,
+      "source_encoding": "gb18030",
+      "archive_sha256": "795dfd86ccc3305fbf915b0be564d56ab29b9721fc8cd46295846f7796ba697a",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_dev\\launch.json",
+      "archive": "D1_L2_dev/launch.json",
+      "sha256": "cbcf853d0e492ead3ea7829535fc8f0ca2bfdb755c95510f38924257b3755514",
+      "bytes": 1306
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_dev\\stderr.log",
+      "archive": "D1_L2_dev\\stderr_console.txt",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_bytes": 0,
+      "source_encoding": "utf-8",
+      "archive_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_line_endings": "LF"
+    },
+    {
+      "source": "D:\\Projects\\AI+plan\\basketball_optimization_20261016\\tracklet_link\\launch_D1_L2_dev\\stdout.log",
+      "archive": "D1_L2_dev\\stdout_console.txt",
+      "raw_sha256": "6c753c4992e7177f1ae354ee3034ed351468dff5d60f70058b0b38368ec78655",
+      "raw_bytes": 2703,
+      "source_encoding": "gb18030",
+      "archive_sha256": "6821119c0c88d1f876d61372c2f1ccf77746350d5468676e09b7132082c781e0",
+      "archive_line_endings": "LF"
+    }
+  ],
+  "scope": "small evidence only; full predictions and embeddings remain at source paths",
+  "initial_pilot_console": "Direct exec tool output, not independently captured to a raw console file",
+  "holdout_used": false
+}
