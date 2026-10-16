@@ -1,0 +1,36 @@
+{
+  "phase": "interruptions",
+  "opencv": "4.10.0",
+  "GT_read": false,
+  "model_forwards": 0,
+  "full_inference_FPS": null,
+  "server_access": false,
+  "checks": [
+    {
+      "case": "normal_finish",
+      "joined": true,
+      "queue_balanced": true
+    },
+    {
+      "case": "cancel_full_queue",
+      "joined": true,
+      "queue_balanced": true
+    },
+    {
+      "case": "worker_failure",
+      "joined": true,
+      "queue_balanced": true
+    },
+    {
+      "case": "idle_expiry",
+      "joined": true,
+      "queue_balanced": true
+    },
+    {
+      "case": "repeat_close",
+      "joined": true,
+      "queue_balanced": true
+    }
+  ],
+  "status": "ok"
+}
