@@ -1,0 +1,68 @@
+{
+  "status": "stopped_not_adopted",
+  "finished_at": "2026-10-16T17:25:50.156797+08:00",
+  "reason": "No real rejection proposals; one synthetic low-contrast real ball falsely rejected. Predetermined safety stop, no retuning.",
+  "public_development_only": true,
+  "by_kind": {
+    "TP": {
+      "events": 78,
+      "proposals": 0,
+      "reasons": {
+        "direct_z_event_preserved": 44,
+        "three_real_observation_patches": 10,
+        "observation_gap": 5,
+        "registration_unknown": 19
+      }
+    },
+    "FP": {
+      "events": 27,
+      "proposals": 0,
+      "reasons": {
+        "observation_gap": 9,
+        "direct_z_event_preserved": 3,
+        "three_real_observation_patches": 8,
+        "registration_unknown": 7
+      }
+    },
+    "ignored": {
+      "events": 5,
+      "proposals": 0,
+      "reasons": {
+        "observation_gap": 2,
+        "registration_unknown": 1,
+        "three_real_observation_patches": 1,
+        "direct_z_event_preserved": 1
+      }
+    }
+  },
+  "synthetic_cases": 11,
+  "synthetic_failures": [
+    "equal_marking_ball"
+  ],
+  "event_reasons": {
+    "direct_z_event_preserved": 48,
+    "three_real_observation_patches": 19,
+    "observation_gap": 16,
+    "registration_unknown": 27
+  },
+  "point_reasons": {
+    "insufficient_independent_context": 14,
+    "visible_temporal_change": 34,
+    "patch_out_of_image": 1,
+    "no_positive_background_structure": 4,
+    "ambiguous_temporal_difference": 4
+  },
+  "changed_final_predictions": 0,
+  "current_tp_lost": 0,
+  "current_fp_removed": 0,
+  "unchanged_predictions_sha256": "4a97b76143d2df587eff23b537330c6dd7a8bf089782032b0837784ebf5ac4a8",
+  "CPU_decode_seconds": 17.20522510000228,
+  "CPU_probe_seconds": 0.11411669999870355,
+  "full_inference_FPS": null,
+  "new_accuracy_score": null,
+  "training_runs": 0,
+  "model_forwards": 0,
+  "server_connections": 0,
+  "production_candidate_created": false,
+  "retained_baseline": "gap speed V002; 20261016_gap_v002_delivery archive untouched"
+}

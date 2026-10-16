@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-10-16T17:22:33.460785+08:00",
+  "config": {
+    "gray_scale": 2,
+    "heatmap_width": 512,
+    "heatmap_height": 288,
+    "context_radius_frames": 8,
+    "minimum_context_separation_frames": 3,
+    "context_per_side": 2,
+    "observation_gap_frames": 2,
+    "patch_radius_heat_cells": 6,
+    "center_radius_heat_cells": 2,
+    "minimum_motion_heat_cells": 2,
+    "registration_error_heat_cells": 0.5,
+    "noise_floor_gray": 2.0,
+    "structure_sigma": 6.0,
+    "foreground_sigma": 6.0,
+    "background_match_sigma": 2.0,
+    "context_consistency_sigma": 3.0,
+    "minimum_brightness_headroom_sigma": 6.0
+  },
+  "source_hashes": {
+    "check_synthetic.py": "f3719dee37fc1f52ea6e078aac76510558cafc825956b049284717a2ed01e598",
+    "probe.py": "4371b2985b95da17d0a0e30b5bfd8afeab3f1aefc0e6234c7e1fb434485a268e",
+    "run_probe.py": "b3601fee13d2a973a5a8df54c56615477de85b9dfd952482ec4e03ae7cc37b1a"
+  },
+  "prediction_sha256": "4a97b76143d2df587eff23b537330c6dd7a8bf089782032b0837784ebf5ac4a8",
+  "video_hashes": {
+    "v000001": "ed5278e0de96c9f113f013693ae4a442ebcd8d2e624047fee287b29a74252bc8",
+    "v000010": "7fb76ebd89b9a68b36cb5af147b2347132be7748e08d61fbb8290a98246aeb67",
+    "v000019": "204dbc4ed26807e7e9423025dafe5b977e6cd76a5e9ba4bd9f207216d1d599f4",
+    "v000028": "7f5d67250a3e6ba66a56571a2e4813e7873c379ba193e1e879c71835e762b13e",
+    "v000037": "cff626fe8bac5c1dbdcb8a90a03ac240880fc7615be27104ceb8df2d847bbd27",
+    "v000038": "a0e8f4f41257ed2d8137385e3ad45bacc7ea441fdb27c7089e06bb2d50b53d2a",
+    "v000047": "dc07d604aba8b348e494876ac9a67d12325a7e3bf17bc6796a9882e419e1f5d4",
+    "v000057": "d5c6bd0b87d839f323e21b6aca3684330617c0327e521a9a7a96c1cb4fa4e150",
+    "v000066": "f387aad7f132ff98ab68b3177712546b5615c4420eacc147b0a042957f9ee229",
+    "v000075": "2cd479f353c50f0f0861073db5fd71dfb77d2486e5b251a10717928694ebf11e",
+    "v000085": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a",
+    "v000094": "ac0a2618e9bc4145c9ddc9733480420f680a7e04f48b6fc2994df09ced4c9547",
+    "v000095": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8",
+    "v000106": "28f81809e76397116aa61535e24f53dbd30e10ecbd66c80f5b186e272fbab233",
+    "v000117": "0a6be22c6bc0947062e393c1ed2e73c32329c2aed43fa6297cda42f969b6e1a8"
+  },
+  "hypothesis": "Three independently aligned detected positions coincide with persistent image structures, with no resolved foreground change.",
+  "scope": "Public-development diagnostic. Prior audit used these clips. No GT read in probe.",
+  "acceptance": "Synthetic true balls must never be proposed for rejection; all 78 current TP must be preserved. If unresolved or TP lost, stop without threshold retuning or GPU.",
+  "production_changes": false,
+  "model_forwards": 0,
+  "training": 0,
+  "server_access": false
+}

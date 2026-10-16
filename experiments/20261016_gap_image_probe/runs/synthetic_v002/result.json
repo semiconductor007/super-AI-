@@ -1,0 +1,553 @@
+{
+  "status": "rejected_for_candidate_use",
+  "checks": [
+    {
+      "case": "static_feature_switch",
+      "expected_proposal_reject": true,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": true,
+        "state": "background_proposal",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "camera_translation",
+      "expected_proposal_reject": true,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": true,
+        "state": "background_proposal",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "real_bright_ball",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "keep",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "real_blur",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "keep",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 20.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "slow_turn",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "unknown",
+        "reason": "slow_or_stationary_trajectory",
+        "motion_px": 0.05000000000001137
+      }
+    },
+    {
+      "case": "occluded_ball",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "keep",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 80.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 30.0
+          },
+          {
+            "frame_id": 0,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 80.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 30.0
+          },
+          {
+            "frame_id": 1,
+            "state": "foreground",
+            "reason": "visible_temporal_change",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 80.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 30.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "unknown_registration",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "unknown",
+        "reason": "registration_unknown"
+      }
+    },
+    {
+      "case": "uncertain_registration",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "keep",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "unknown",
+            "reason": "registration_not_resolved_at_ball_scale",
+            "error_px": 5.0,
+            "limit_px": 0.9375
+          },
+          {
+            "frame_id": 1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.0,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "boundary_context",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "keep",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "unknown",
+            "reason": "missing_observation_or_registration"
+          },
+          {
+            "frame_id": 0,
+            "state": "unknown",
+            "reason": "insufficient_independent_context",
+            "side": -1,
+            "available": 0
+          },
+          {
+            "frame_id": 1,
+            "state": "unknown",
+            "reason": "insufficient_independent_context",
+            "side": -1,
+            "available": 0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "equal_marking_ball",
+      "expected_proposal_reject": false,
+      "passed": false,
+      "evidence": {
+        "proposal_reject": true,
+        "state": "background_proposal",
+        "reason": "three_real_observation_patches",
+        "frames": [
+          -1,
+          0,
+          1
+        ],
+        "point_evidence": [
+          {
+            "frame_id": -1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -4,
+              -5,
+              2,
+              3
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.5,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 0,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -3,
+              -4,
+              3,
+              4
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.5,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          },
+          {
+            "frame_id": 1,
+            "state": "background_like",
+            "reason": "persistent_structure_without_resolved_foreground",
+            "context_frames": [
+              -2,
+              -3,
+              4,
+              5
+            ],
+            "noise_gray": 2.0,
+            "center_change_sigma": 0.5,
+            "structure_sigma": 80.0,
+            "headroom_sigma": 27.5,
+            "context_variation_sigma": 0.0,
+            "brightness_offset": 0.0
+          }
+        ],
+        "motion_px": 20.0
+      }
+    },
+    {
+      "case": "direct_z_protected",
+      "expected_proposal_reject": false,
+      "passed": true,
+      "evidence": {
+        "proposal_reject": false,
+        "state": "protected",
+        "reason": "direct_z_event_preserved"
+      }
+    }
+  ],
+  "started_at": "2026-10-16T17:24:23.304631+08:00",
+  "finished_at": "2026-10-16T17:24:23.404354+08:00",
+  "model_forwards": 0,
+  "failures": [
+    "equal_marking_ball"
+  ],
+  "scope": "Synthetic feasibility challenges, not generalization evidence. No threshold changes allowed after this gate."
+}
