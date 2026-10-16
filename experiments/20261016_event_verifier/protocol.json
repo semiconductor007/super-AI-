@@ -1,0 +1,58 @@
+{
+  "schema": "conditional-contact-pilot-v1",
+  "parent_commit": "64377702966dbdae5b75f281b2c11298c02de3c5",
+  "parent_execution_commit": "b99b0aa41ba6b8470f4fbe290d3017a0fea6e185",
+  "dataset_sha256": "0d81675403e807ff2777e7bd88433748ea43ce44310fee573d97a72ab9ea0b33",
+  "split_sha256": "917dac17a08c0fac41ed4ed9c2f6159be34fb1bcd7cebb54bd9d4c955a396957",
+  "label_sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+  "source_zip_sha256": "c2cb0443bf1c84d41d455dc569c6be8cc419a1127580db11291d21b45f3ffe17",
+  "training": {
+    "seeds": [
+      20261016,
+      20261017,
+      20261018
+    ],
+    "pilot_seed": 20261016,
+    "epochs": 80,
+    "linear_lr": 0.01,
+    "temporal_lr": 0.001,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "optimizer": "AdamW",
+    "device": "cpu",
+    "cpu_threads": 2,
+    "mkldnn": false,
+    "checkpoint_selection": "minimum development mean segment conditional NLL, earlier tie",
+    "normalization": "training features only; std >=0.1",
+    "updates": "one update per supervised continuous segment per epoch, fixed shuffled order",
+    "loss": "class probability marginalized over distinct compatible frames in annotated contact intervals; uniform assignment prior; no background supervision",
+    "temporal": {
+      "width": 32,
+      "conv_kernel": 3,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "activation": "SiLU",
+      "residual": true,
+      "output_classes": [
+        "racket_hit",
+        "landing"
+      ]
+    },
+    "evaluation": "Known contact interval conditional classification, sampling/observability coverage separately; not event localization F1 or official score"
+  },
+  "runtime_features": 30,
+  "extraction": {
+    "fps": 25,
+    "width": 1920,
+    "height": 1080,
+    "workers": 8,
+    "clock": "nearest original PTS; absolute error <=20ms; cut all unsampled gaps",
+    "new_ball_weights": false,
+    "annotation_xy_used": false
+  },
+  "pilot_confirmation": "No confirmation feature files opened; no confirmation performance or public scoring",
+  "next_gate": "Inspect development class confusion versus linear/majority controls, missing support and parent candidate coverage before further seeds or production policy; no automatic adoption"
+}
