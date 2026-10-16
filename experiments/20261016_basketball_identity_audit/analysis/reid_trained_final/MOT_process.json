@@ -1,0 +1,30 @@
+{
+  "pid": 31876,
+  "started_at": "2026-10-16T10:41:26.929814+08:00",
+  "command": [
+    "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+    "experiments/20261016_basketball_identity_audit/code/run_reid.py",
+    "--task-root",
+    "D:/Projects/AI+plan/basketball_worktree_20261015/participant/basketball",
+    "--input",
+    "D:/Projects/AI+plan/basketball_data_20261015/prepared_v2/splits/dev",
+    "--cache",
+    "D:/Projects/AI+plan/basketball_internal_dev_20261015/runs/C1_dev_fixed/detections.jsonl",
+    "--reference",
+    "D:/Projects/AI+plan/basketball_recovery_ocsort_20261015/runs/fixed_AB/A_recovery/predictions.jsonl",
+    "--prior",
+    "D:/Projects/AI+plan/basketball_recovery_ocsort_20261015/runs/fixed_AB",
+    "--model",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/models/R2_trained_export/osnet_x0_25_basketball.onnx",
+    "--retrieval",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/reid_calibration/R2_trained",
+    "--protocol",
+    "experiments/20261016_basketball_identity_audit/code/reid_protocol.json",
+    "--trackeval",
+    "D:/Projects/AI+plan/basketball_baseline_20261015/vendor/TrackEval",
+    "--output",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/runs/R2_trained_fixed"
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-10-16T10:44:50.967075+08:00"
+}

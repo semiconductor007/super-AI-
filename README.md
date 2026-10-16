@@ -37,6 +37,8 @@
 
 外观研究候选为`participant.bb_reid_v1.solution:Solution`，说明见[候选README](participant/basketball/participant/bb_reid_v1/README.md)和[实验记录](experiments/20261016_basketball_identity_audit/实验记录.md)。除原官方`weights/player.onnx`外，需要另行准备`participant/basketball/participant/weights/osnet_x0_25_msmt17.onnx`，SHA256为`95cf01c49b6574453dee56fc9f94df68025a7b8f077c41539b17831042907c90`；权重不进Git。作者checkpoint来源、MIT许可、导出要求和本机位置在同目录model_card.json/PROVENANCE.md。比赛推理只依赖ORT/OpenCV/NumPy，不依赖experiments或TorchReID。完整视频/训练包/裁剪缓存依旧按实验记录中的路径和哈希另行准备，服务器不会自动同步本机文件。
 
+本队训练外观候选为[bb_reid_finetuned_v1](participant/basketball/participant/bb_reid_finetuned_v1/README.md)，入口同名包的`solution:Solution`。独立权重`weights/osnet_x0_25_basketball_v1.onnx`的SHA256为`dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02`，对应20轮中按训练侧cal选择的第18轮，来源/数据/导出见模型卡与同一实验记录。相对A的开发集IDF1仅提高约1.66个百分点，尚未定为最终方案；原官方/作者权重分别保留。
+
 环境和数据就绪后，使用原官方run_all.sh及新输出目录复现，完整命令见实验记录。原官方默认participant.solution:Solution仍保留；当前候选尚未正式提交。
 
 ## Git使用

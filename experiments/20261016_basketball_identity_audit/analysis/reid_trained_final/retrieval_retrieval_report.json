@@ -1,0 +1,81 @@
+{
+  "model_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "source_dataset": "author MSMT17 initialization; fixed original18 fit games, original6 calibration games; video-local identities",
+  "our_training_runs": 1,
+  "export_report_sha256": "d2373e89015c01ba7f007c163d0905833aac6d423b85ee2b93d4ec143bb8d8a1",
+  "scope": "original6 train-side calibration games only, no dev/holdout; queries at least90frames from gallery; samevideo negatives",
+  "rows": 2522,
+  "queries": 121,
+  "rank1": 0.9090909090909091,
+  "mAP": 0.8420927488667368,
+  "pair_count": 20562,
+  "positive_cosine_quantiles": [
+    0.24097399413585663,
+    0.4101891994476318,
+    0.5440066754817963,
+    0.6318216919898987,
+    0.8343740701675415,
+    0.920845627784729,
+    0.9728659391403198
+  ],
+  "negative_cosine_quantiles": [
+    0.10739955306053162,
+    0.43418455123901367,
+    0.6425274610519409,
+    0.7069576680660248,
+    0.8099136233329772,
+    0.9603040814399719
+  ],
+  "runtime_features_cpu_sec": 7.114905000002182,
+  "not_full_tracking_speed": true,
+  "per_video": {
+    "太阳vs步行者_seg1_main": {
+      "queries": 10,
+      "rank1": 0.8
+    },
+    "太阳vs步行者_seg2_switch": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "尼克斯vs76人_seg1_main": {
+      "queries": 11,
+      "rank1": 0.9090909090909091
+    },
+    "尼克斯vs76人_seg2_switch": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "热火vs鹈鹕_seg1_main": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "热火vs鹈鹕_seg2_switch": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "雄鹿vs魔术_seg2_switch": {
+      "queries": 10,
+      "rank1": 1.0
+    },
+    "雄鹿vs魔术_seg3_main": {
+      "queries": 10,
+      "rank1": 0.8
+    },
+    "骑士vs鹈鹕_seg2_switch": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "骑士vs鹈鹕_seg3_main": {
+      "queries": 10,
+      "rank1": 1.0
+    },
+    "魔术vs爵士_seg1_switch": {
+      "queries": 10,
+      "rank1": 0.9
+    },
+    "魔术vs爵士_seg3_main": {
+      "queries": 10,
+      "rank1": 1.0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "actual_detector_and_trained_embedding": true,
+  "same_association_lifecycle_as_R1": true,
+  "first_frame_cache_parity": true,
+  "reset_repeat_parity": true,
+  "backend": {
+    "backend": "onnxruntime_cpu",
+    "tracker": "A_high_score_OSNet_basketball_v1",
+    "variant": "recovery",
+    "tracker_config": {
+      "track_thresh": 0.6,
+      "match_thresh": 0.8,
+      "lost_buffer_frames": 30,
+      "mot20": false,
+      "recovery_max_gap": 3,
+      "recovery_min_iou": 0.5,
+      "variants": {
+        "reference": {
+          "output_box": "kalman"
+        },
+        "recovery": {
+          "output_box": "kalman"
+        }
+      },
+      "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+    },
+    "ReID_backend": "CPUExecutionProvider",
+    "ReID_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+    "ReID_selected_epoch": 18
+  },
+  "weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "predictions_sha256": "9c06efa55edfb8b4bcfdd0349176c25dda1d4aa185cba1b9f0554e857f57564c",
+  "not_full_speed_or_all_frame_test": true,
+  "runtime_sources": {
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_finetuned_v1\\model_card.json": "20445097a0d4f48a1e5616207b90a1f48c58f3b6298d05bdbe58406704abafe5",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_finetuned_v1\\README.md": "d6cf91e0ef210eff86d27923ce1bc4015e99329158b256e39f27cc5342e81b0a",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_finetuned_v1\\solution.py": "35b672e22a181abd8b6d98b6cb697d414d6edbafc9e0a2dd83f8a6d9c9f96997",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015\\participant\\basketball\\participant\\bb_reid_finetuned_v1\\__init__.py": "9fd70c387f625bf0f43d321b0a0c2ff899f17abcd5e179d8673998a637810f63"
+  }
+}
