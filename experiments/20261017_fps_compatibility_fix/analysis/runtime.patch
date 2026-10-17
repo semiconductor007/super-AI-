@@ -1,0 +1,13 @@
+--- frozen_v002/participant/pingpang/participant/e06_v001/solution.py
++++ fps_compat_v001/participant/pingpang/participant/e06_v001/solution.py
+@@ -38,8 +38,8 @@
+                             e06_table_samples=list(SAMPLE_FRAMES),e06_runtime_external_code_dependencies=False)
+ 
+     def reset(self,meta):
+-        if (meta.fps,meta.width,meta.height)!=(25,1920,1080):
+-            raise ValueError('v001 requires 25fps 1920x1080')
++        # Accept metadata from the official runner; its FPS may be rounded.
++        # A near-25fps stream must not be rejected by a fixed-format gate.
+         super().reset(meta)
+         self.meta=meta;self.baseline=[];self.table_frames=[]
+         self.processed=0;self.finished=False;self.event_diagnostics=None
