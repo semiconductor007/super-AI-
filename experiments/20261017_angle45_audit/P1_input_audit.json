@@ -58,7 +58,7 @@
     "experiments/20261002_event_diagnosis/analysis/cached_impulse_retry1/v000038_events.json",
     "experiments/20261002_event_diagnosis/analysis/cached_impulse_retry1/v000085_events.json"
   ],
-  "decision": "P1_inputs_retrieved_pending_offline_ablation",
+  "decision": "P1_completed_failed_acceptance_route_revised_to_N0_N2",
   "server_action": "read_only_lookup_and_download_completed",
   "minimum_artifacts_to_resume": [
     "v000038 and v000085 V002 per-frame raw detections/ball centers with frame ids and confidence",
@@ -69,5 +69,28 @@
   ],
   "initial_audit_decision": "P1_stopped_missing_frozen_v002_inputs",
   "latest_intake_receipt": "analysis/P1_server_intake_receipt.json",
-  "initial_scope": "Read-only local input existence check; no model forward, training, server connection, production edit, or baseline replacement."
+  "initial_scope": "Read-only local input existence check; no model forward, training, server connection, production edit, or baseline replacement.",
+  "latest_experiment_status": {
+    "stage": "P1",
+    "status": "completed_failed_acceptance",
+    "baseline": [
+      78,
+      27,
+      14
+    ],
+    "candidate": [
+      78,
+      28,
+      14
+    ],
+    "stop_reason": "no FP reduction; +1FP",
+    "result": "runs/p1_rectified_v001/comparison.json",
+    "P2_started": false
+  },
+  "latest_route_status": {
+    "N0": "existing_fallback_verified",
+    "N1": "evidence_audit_completed",
+    "N2": "single_scene_offline_candidate_78_24_14",
+    "N3": "not_started"
+  }
 }

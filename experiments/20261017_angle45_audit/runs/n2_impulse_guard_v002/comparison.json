@@ -1,0 +1,109 @@
+{
+  "status": "single_scene_candidate_stop_before_N3",
+  "baseline": {
+    "tp": 78,
+    "fp": 27,
+    "fn": 14,
+    "ignored_predictions": 5,
+    "predictions": 110,
+    "near_duplicate_predictions": 0,
+    "precision": 0.7428571428571429,
+    "recall": 0.8478260869565217,
+    "f1": 0.7918781725888325
+  },
+  "candidate": {
+    "tp": 78,
+    "fp": 24,
+    "fn": 14,
+    "ignored_predictions": 5,
+    "predictions": 107,
+    "near_duplicate_predictions": 0,
+    "precision": 0.7647058823529411,
+    "recall": 0.8478260869565217,
+    "f1": 0.8041237113402062
+  },
+  "baseline_accuracy": 60.17153578129188,
+  "candidate_accuracy": 60.770936380692476,
+  "accuracy_delta": 0.599400599400596,
+  "changes": [
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "event": {
+        "frame_id": 138,
+        "x": 875.1853061321426,
+        "y": 578.9053816558211
+      },
+      "classification": "FP"
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "event": {
+        "frame_id": 154,
+        "x": 961.0235850558971,
+        "y": 547.6839347708379
+      },
+      "classification": "FP"
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "event": {
+        "frame_id": 192,
+        "x": 888.3564467766117,
+        "y": 563.4878777716405
+      },
+      "classification": "FP"
+    }
+  ],
+  "lost_baseline_matched_gt": [],
+  "improved_videos": [
+    "v000085"
+  ],
+  "single_scene_only": true,
+  "formal_default_changed": false,
+  "parameters": {
+    "version": "N2_impulse_guard_v002_numeric_protection",
+    "baseline": "frozen V002 78TP/27FP/14FN",
+    "scope": "one post-fusion consistency veto; no new events, ranking, interpolation or coordinate correction",
+    "discovery": "Rule hypothesis selected after N1 inspection of public-development TP/FP features. This is NOT a blind independent validation.",
+    "rule": "For a non-direct-z output identical to an actual >=0.75 confidence detection, require two real observations each side, adjacent gaps <=0.08s and each side span <=0.16s. Compute 25fps-reference velocities v0,v1,v2,v3. Reject only if dot(v2-v1, v3-v0) < 0. Otherwise retain.",
+    "reason": "reuse existing E03 R independent-side impulse consistency; strictly negative dot expresses opposing directions, with no fitted magnitude threshold",
+    "preserve": [
+      "all direct z outputs",
+      "missing or invalid evidence",
+      "zero dot including static zero vectors",
+      "original output coordinates/order",
+      "original detection/confidence and event thresholds",
+      "all existing 10-frame guards",
+      "all upstream generation/fusion/filtering"
+    ],
+    "application": "after complete V002 final output, before serialization; do not refill removed events",
+    "acceptance": "protect all78 baseline matched GT, all three angle metrics no worse, final FP decreases; gain only one video must be labeled single-scene candidate and not production-ready",
+    "next_stage": "Do not invent same-event clustering or relax time gaps; N3 requires separate evidence. If benefit is confined to one scene, stop after local verification and report limited support.",
+    "performance": "cache replay and isolated lifecycle checks only; full pipeline FPS and official submission not measured",
+    "threshold_search": false,
+    "new_models": 0,
+    "numerical_protection": "Reject only dot < -B, B=2*e*(norm(local)+norm(outer))+2*e^2, e=32*ulp(max(1,max(abs(velocities)))); fixed arithmetic roundoff protection, not a fitted motion threshold",
+    "revision_reason": "Boundary test of exact uniform motion exposed dot=-9.86e-31 from floating-point timestamps in v001. Preserve original result and failed check; no GT-based parameter selection."
+  },
+  "guard_sha256": "edef6875dd26cb5193df4097cf48ea1e2e1d446c4f95e992d9c6760cf36faa5e",
+  "protocol_sha256": "a1167efe95c1151f6c9214ed84273078fc4446fbe74bdf51a538d703f2395226",
+  "helper_sha256": {
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\e06_v001\\prior.py": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\e03_e06_v001\\supplement.py": "cf63521d31fb8b6cdfcdea63171bf1cd65fc8c65b797dd4f57d483cacea94781",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\e05_gap_v001\\release.py": "a22197be8067e6f9b68bae039c756b1e0fa1340433da45396848533b442e43d4",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\z_joint_v001\\fusion.py": "66f54bc600947d650e8142cb20f6b6d1f5c36db19105712be865a265e7818d84",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\z_plane_v001\\evidence_filter.py": "578cb954a8dd26db86bebeaaddd67dc28409c51e70931680cb770c265b6db174",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\z_gap_v001\\strategies.py": "878ecf6b02c3349fa5e5e920e4b10acbc1ec93f44be5e6b124b6ff36fe0946ab",
+    "experiments\\20261016_gap_speed\\versions\\v002\\participant\\pingpang\\participant\\z_gap_v001\\one_sided.py": "2f2ff7b4b47d698cdf8d1b3deba35ab076d3cb82ca26b302a984fd63aefe1430",
+    "experiments\\20261016_gap_speed\\code\\frozen_scorer.py": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+  },
+  "script_sha256": "46f0a031c6e09f459d962f8b3cbea485b4c8fe16952b469ef8be89c5ad730c71",
+  "archive_sha256": "6e80976c84e29fcd2ca82e89b4886726c67d057d012a46ca984479a71f806734",
+  "current_development_only": true,
+  "complete_inference_fps": null,
+  "official_total_score": null
+}

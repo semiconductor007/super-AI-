@@ -1,0 +1,25 @@
+{
+  "version": "P1_rectified_metric_v001",
+  "scope": "offline cached event-decision ablation only; no detector/model execution",
+  "targets": ["v000038", "v000085"],
+  "source": "experiments/20261016_gap_speed/versions/v002",
+  "input_archive_sha256": "6e80976c84e29fcd2ca82e89b4886726c67d057d012a46ca984479a71f806734",
+  "mapping": {
+    "plane_dimensions_m": [2.74, 1.525],
+    "center_m": [0, 0],
+    "axes": "x=table length, y=table width; signs of each axis chosen from reference center Jxx and Jyy to preserve corresponding image-axis direction",
+    "formula": "p_ref=project(H_source_to_reference,p); q=project(inverse(H_plane_to_image),p_ref); decision=(sx*s*q_x,sy*s*q_y)",
+    "scale_pixels_per_meter": "s=sqrt(abs(det(J))), J=Jacobian of plane-to-reference-image projection at (0,0)",
+    "reason": "single isotropic scale preserves reference-center area while rectifying perspective and foreshortening; geometric convention, not GT-calibrated threshold equivalence",
+    "validity": "selected usable reference, accepted registration with finite nonnegative holdout residual (identity=0), finite projection on same side of plane horizon as table center",
+    "fallback": "whole decision support uses original coordinates if any required point lacks valid mapping; no interpolation or mixed-coordinate derivatives"
+  },
+  "changed_layers": ["B0 three-point y test", "E03 local velocity-change scores and neighboring peaks", "E05 five-point kinematic support"],
+  "preserved_layers": ["raw detections and confidence", "all numeric thresholds and 10-frame rules", "E06 original-image spatial filtering", "cached z events and evidence", "fusion", "plane3", "short-gap and one-sided geometry filtering", "output original-image frame/x/y"],
+  "support": {"B0": "three actual trajectory points, padding cannot map", "E03": "union of center and neighbor-score support, at most seven real points", "E05": "five real points"},
+  "arms": ["exact_raw_replay_all15", "rectified_targets_only", "existing_z_only_diagnostic"],
+  "no_label_parameter_search": true,
+  "acceptance": "both targets preserve all baseline matched GT; reduce FP; all78 baseline matched GT protected; otherwise stop and do not enter P2",
+  "performance": "offline replay wall time only; full FPS, end-to-end inference time and candidate total score remain unmeasured",
+  "limitations": ["airborne ball is not on table plane: q is a ray-plane intersection, not physical ball height or world position", "image-y extrema are not invariant under this mapping", "fixed numeric pixel thresholds do not imply identical physical sensitivity", "public set repeatedly used for development; no independent validation"]
+}

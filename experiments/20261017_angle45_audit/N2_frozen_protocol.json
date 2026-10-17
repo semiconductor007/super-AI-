@@ -1,0 +1,25 @@
+{
+  "version": "N2_impulse_guard_v002_numeric_protection",
+  "baseline": "frozen V002 78TP/27FP/14FN",
+  "scope": "one post-fusion consistency veto; no new events, ranking, interpolation or coordinate correction",
+  "discovery": "Rule hypothesis selected after N1 inspection of public-development TP/FP features. This is NOT a blind independent validation.",
+  "rule": "For a non-direct-z output identical to an actual >=0.75 confidence detection, require two real observations each side, adjacent gaps <=0.08s and each side span <=0.16s. Compute 25fps-reference velocities v0,v1,v2,v3. Reject only if dot(v2-v1, v3-v0) < 0. Otherwise retain.",
+  "reason": "reuse existing E03 R independent-side impulse consistency; strictly negative dot expresses opposing directions, with no fitted magnitude threshold",
+  "preserve": [
+    "all direct z outputs",
+    "missing or invalid evidence",
+    "zero dot including static zero vectors",
+    "original output coordinates/order",
+    "original detection/confidence and event thresholds",
+    "all existing 10-frame guards",
+    "all upstream generation/fusion/filtering"
+  ],
+  "application": "after complete V002 final output, before serialization; do not refill removed events",
+  "acceptance": "protect all78 baseline matched GT, all three angle metrics no worse, final FP decreases; gain only one video must be labeled single-scene candidate and not production-ready",
+  "next_stage": "Do not invent same-event clustering or relax time gaps; N3 requires separate evidence. If benefit is confined to one scene, stop after local verification and report limited support.",
+  "performance": "cache replay and isolated lifecycle checks only; full pipeline FPS and official submission not measured",
+  "threshold_search": false,
+  "new_models": 0,
+  "numerical_protection": "Reject only dot < -B, B=2*e*(norm(local)+norm(outer))+2*e^2, e=32*ulp(max(1,max(abs(velocities)))); fixed arithmetic roundoff protection, not a fitted motion threshold",
+  "revision_reason": "Boundary test of exact uniform motion exposed dot=-9.86e-31 from floating-point timestamps in v001. Preserve original result and failed check; no GT-based parameter selection."
+}
