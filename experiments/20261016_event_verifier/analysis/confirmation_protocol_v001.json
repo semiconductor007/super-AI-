@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-10-17T20:44:57.915688+08:00",
+  "role": "confirmation",
+  "seed": 20261016,
+  "checkpoint_epoch": 79,
+  "checkpoint_sha256": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8",
+  "module_relative_path": "versions/selection_v002/participant/pingpang/participant/event_selection_v002/selection.py",
+  "module_sha256": "82971227981fad21be958b01e9cb1b62f5792ded6c766b2bc1ce95c98b92972a",
+  "config": {
+    "conditional_class_threshold": 0.9,
+    "context_radius": 7,
+    "parent_minimum_gap": 10,
+    "eligible_source_stages": [
+      "e03",
+      "b0"
+    ]
+  },
+  "previous_protocol_sha256": "a4dd7fb2a04fd38359ad3cc36c1c23864bbba9c0d2faf7b20fd925fc2e725624",
+  "development_result_sha256": "5d5ba70517e2784b3294c3d6abc85d77f9e8540c8f365b3d419faa422032392c",
+  "request_sha256": "31e3221f8ed9a20edc081cddcfa7b55ec1f772f5032d3c8a62ad7e8220e7376d",
+  "cache_index_sha256": "936ba6cd41315e3f8848422a9e151df71f11e900598b833a14a50f9cfd339d6b",
+  "split_sha256": "917dac17a08c0fac41ed4ed9c2f6159be34fb1bcd7cebb54bd9d4c955a396957",
+  "scope": "One-shot grouped internal confirmation; historical source/model exposure prevents a wholly unseen-test claim",
+  "guard_checks": "Same frozen confidence, context, source, geometry, uniqueness and separation conditions",
+  "evaluation": {
+    "primary": "One-to-one coverage of eligible annotated landing intervals, exact canonical interval",
+    "secondary": "Outputs in eligible hit-only intervals, overlaps/unknowns separately",
+    "time_only": true,
+    "official_xy_or_validity_scoring": false,
+    "no_full_video_precision_or_f1": true,
+    "confirmation_opened": false,
+    "proceed_gate": "No loss in annotated landing coverage and either greater coverage or fewer hit-only outputs",
+    "failure": "Keep parent; no threshold/stage/guard sweep after this result"
+  },
+  "prohibition": "No checkpoint, threshold, source or guard selection from confirmation; failure retains parent"
+}

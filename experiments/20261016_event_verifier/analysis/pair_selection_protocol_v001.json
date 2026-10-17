@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-10-17T20:34:33.915011+08:00",
+  "scope": "Single development pair substitution prototype; no GT in selector",
+  "rationale": {
+    "threshold": "Existing .9 diagnostic level, not calibrated existence probability or newly swept",
+    "context": "Actual temporal receptive field is 15 frames; require seven real frames on either side",
+    "gap": "Only reopen existing less-than-10-frame competitions, preserve other parent spacing",
+    "geometry": "Alternative must already have survived 2D or z branch selection",
+    "ambiguity": "Mutually unique pairs only; otherwise fall back to parent",
+    "prototype_limit": "No standalone rejection, addition, new coordinates or recovered unfiltered peaks"
+  },
+  "config": {
+    "conditional_class_threshold": 0.9,
+    "context_radius": 7,
+    "parent_minimum_gap": 10,
+    "eligible_alternative_stages": [
+      "2d_selected",
+      "z_selected"
+    ]
+  },
+  "seed": 20261016,
+  "checkpoint_epoch": 79,
+  "module_sha256": "781f54f19726061a11fbd984130d4f11104aa0f79c4a4f685e0dad9a178c5b73",
+  "checkpoint_sha256": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8",
+  "input_receipt_sha256": "32ab360b0afc050e5d152a6627140f7b0bba5643a72d75a89b136dc963703af8",
+  "input_stream_sha256": "386961bd02155b42c5525f485bcc45543174e3dc3cd438b719dcbd6378c2c2b1",
+  "cache_index_sha256": "936ba6cd41315e3f8848422a9e151df71f11e900598b833a14a50f9cfd339d6b",
+  "split_sha256": "917dac17a08c0fac41ed4ed9c2f6159be34fb1bcd7cebb54bd9d4c955a396957",
+  "prior_knowledge": "Development class diagnostics have already been viewed; this is development, not blind evidence",
+  "evaluation": {
+    "primary": "One-to-one coverage of eligible annotated landing intervals, exact canonical interval",
+    "secondary": "Outputs in eligible hit-only intervals, overlaps/unknowns separately",
+    "time_only": true,
+    "official_xy_or_validity_scoring": false,
+    "no_full_video_precision_or_f1": true,
+    "confirmation_opened": false,
+    "proceed_gate": "No loss in annotated landing coverage and either greater coverage or fewer hit-only outputs",
+    "failure": "Keep parent; no threshold/stage/guard sweep after this result"
+  }
+}
