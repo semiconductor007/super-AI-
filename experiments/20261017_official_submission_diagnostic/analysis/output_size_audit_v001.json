@@ -1,0 +1,284 @@
+{
+  "scope": "Local file audit and bounded synthetic CPU serialization; not actual hidden evaluation",
+  "limit": {
+    "per_task_bytes": 1073741824,
+    "per_task_exit_code": 3,
+    "per_task_checks": "All files recursively under args.output, including diagnostics and TRT cache",
+    "joint_selftest_checks": "du -sm of combined output tree, failure if >1024MiB",
+    "platform_failure_label_mapping": "UNKNOWN; generic inference-stage label alone cannot rule out size"
+  },
+  "observed_v002": {
+    "acceptance_v001": {
+      "pingpang": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\acceptance_v001\\joint\\pingpang",
+        "videos": 15,
+        "frames": 2109,
+        "source_run_status_sha256": "b08b17865b6e15087c1bbc0c349f61a1dcc9ab177efde2fbb0bccbf64b79d8b1",
+        "server_reported_output_size_gib_rounded": 0.012,
+        "retained_bytes_without_engine_caches": 7234564,
+        "categories_bytes": {
+          "predictions.jsonl": 9720,
+          "run.log": 1548,
+          "run_status.json": 6026,
+          "diagnostics": 7217270
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "diagnostics/v000095_events.json",
+            "bytes": 1085030
+          },
+          {
+            "path": "diagnostics/v000085_events.json",
+            "bytes": 817815
+          },
+          {
+            "path": "diagnostics/v000117_events.json",
+            "bytes": 803438
+          }
+        ]
+      },
+      "basketball": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\acceptance_v001\\joint\\basketball",
+        "videos": 2,
+        "frames": 1500,
+        "source_run_status_sha256": "04308fc0cc10f9c2f155376982707173ea76f049964fa17641c03da2f4e7be1c",
+        "server_reported_output_size_gib_rounded": 0.01,
+        "retained_bytes_without_engine_caches": 1598031,
+        "categories_bytes": {
+          "predictions.jsonl": 1596106,
+          "run.log": 707,
+          "run_status.json": 1218
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "predictions.jsonl",
+            "bytes": 1596106
+          },
+          {
+            "path": "run_status.json",
+            "bytes": 1218
+          },
+          {
+            "path": "run.log",
+            "bytes": 707
+          }
+        ]
+      }
+    },
+    "joint_recheck_v001": {
+      "pingpang": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\joint_recheck_v001\\joint\\pingpang",
+        "videos": 15,
+        "frames": 2109,
+        "source_run_status_sha256": "a457ab6260f78eb0ea43ce3e9c665e8c875562d0509862121316e04207effd9c",
+        "server_reported_output_size_gib_rounded": 0.012,
+        "retained_bytes_without_engine_caches": 7234626,
+        "categories_bytes": {
+          "predictions.jsonl": 9720,
+          "run.log": 1551,
+          "run_status.json": 6026,
+          "diagnostics": 7217329
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "diagnostics/v000095_events.json",
+            "bytes": 1084980
+          },
+          {
+            "path": "diagnostics/v000085_events.json",
+            "bytes": 817840
+          },
+          {
+            "path": "diagnostics/v000117_events.json",
+            "bytes": 803427
+          }
+        ]
+      },
+      "basketball": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\joint_recheck_v001\\joint\\basketball",
+        "videos": 2,
+        "frames": 1500,
+        "source_run_status_sha256": "7764af27d48236bc893e492f07471da0b2ef3246d4c8e6dc416ce9071a1cab81",
+        "server_reported_output_size_gib_rounded": 0.01,
+        "retained_bytes_without_engine_caches": 1598030,
+        "categories_bytes": {
+          "predictions.jsonl": 1596106,
+          "run.log": 708,
+          "run_status.json": 1216
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "predictions.jsonl",
+            "bytes": 1596106
+          },
+          {
+            "path": "run_status.json",
+            "bytes": 1216
+          },
+          {
+            "path": "run.log",
+            "bytes": 708
+          }
+        ]
+      }
+    },
+    "joint_recheck_v002": {
+      "pingpang": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\joint_recheck_v002\\joint\\pingpang",
+        "videos": 15,
+        "frames": 2109,
+        "source_run_status_sha256": "b403556e6cc5bb05aa77d339c9e90ee63a5824e1221651a918c53398836ff767",
+        "server_reported_output_size_gib_rounded": 0.012,
+        "retained_bytes_without_engine_caches": 7234661,
+        "categories_bytes": {
+          "predictions.jsonl": 9720,
+          "run.log": 1551,
+          "run_status.json": 6023,
+          "diagnostics": 7217367
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "diagnostics/v000095_events.json",
+            "bytes": 1085059
+          },
+          {
+            "path": "diagnostics/v000085_events.json",
+            "bytes": 817792
+          },
+          {
+            "path": "diagnostics/v000117_events.json",
+            "bytes": 803481
+          }
+        ]
+      },
+      "basketball": {
+        "path": "D:\\mCloudDownload\\experiments\\20261017_gap_v002_submission\\delivery\\acceptance_v001_evidence\\runs\\joint_recheck_v002\\joint\\basketball",
+        "videos": 2,
+        "frames": 1500,
+        "source_run_status_sha256": "65401e968f77250ef16036e1758f6a0de8d03faa6719345c53d628b3addb554a",
+        "server_reported_output_size_gib_rounded": 0.01,
+        "retained_bytes_without_engine_caches": 1598030,
+        "categories_bytes": {
+          "predictions.jsonl": 1596106,
+          "run.log": 708,
+          "run_status.json": 1216
+        },
+        "engine_caches_retained": false,
+        "largest_retained_files": [
+          {
+            "path": "predictions.jsonl",
+            "bytes": 1596106
+          },
+          {
+            "path": "run_status.json",
+            "bytes": 1216
+          },
+          {
+            "path": "run.log",
+            "bytes": 708
+          }
+        ]
+      }
+    }
+  },
+  "observed_original": {
+    "pingpang": {
+      "path": "D:\\mCloudDownload\\experiments\\20261017_official_submission_diagnostic\\runs\\acceptance_v001\\joint\\pingpang",
+      "videos": 15,
+      "frames": 2109,
+      "source_run_status_sha256": "46e0c25033999375de616d86b0d97cba11be313fa1d3ea1fa72a44d48d545222",
+      "server_reported_output_size_gib_rounded": 0.005,
+      "retained_bytes_without_engine_caches": 14871,
+      "categories_bytes": {
+        "predictions.jsonl": 9721,
+        "run.log": 1507,
+        "run_status.json": 3643
+      },
+      "engine_caches_retained": false,
+      "largest_retained_files": [
+        {
+          "path": "predictions.jsonl",
+          "bytes": 9721
+        },
+        {
+          "path": "run_status.json",
+          "bytes": 3643
+        },
+        {
+          "path": "run.log",
+          "bytes": 1507
+        }
+      ]
+    },
+    "basketball": {
+      "path": "D:\\mCloudDownload\\experiments\\20261017_official_submission_diagnostic\\runs\\acceptance_v001\\joint\\basketball",
+      "videos": 2,
+      "frames": 1500,
+      "source_run_status_sha256": "d0f265114e14db125541c0e26d0d6f60e3ecbc248a924f919bc4ff18d679014e",
+      "server_reported_output_size_gib_rounded": 0.009,
+      "retained_bytes_without_engine_caches": 1598910,
+      "categories_bytes": {
+        "predictions.jsonl": 1597027,
+        "run.log": 664,
+        "run_status.json": 1219
+      },
+      "engine_caches_retained": false,
+      "largest_retained_files": [
+        {
+          "path": "predictions.jsonl",
+          "bytes": 1597027
+        },
+        {
+          "path": "run_status.json",
+          "bytes": 1219
+        },
+        {
+          "path": "run.log",
+          "bytes": 664
+        }
+      ]
+    }
+  },
+  "actual_frozen_fusion_source_sha256": "66f54bc600947d650e8142cb20f6b6d1f5c36db19105712be865a265e7818d84",
+  "synthetic_diagnostic_scaling": [
+    {
+      "primary": 32,
+      "secondary": 32,
+      "pair_records": 1024,
+      "diagnostic_subset_json_bytes": 382961,
+      "prediction_payload_bytes": 1333,
+      "original_outputs_preserved": true
+    },
+    {
+      "primary": 64,
+      "secondary": 64,
+      "pair_records": 4096,
+      "diagnostic_subset_json_bytes": 1460465,
+      "prediction_payload_bytes": 2677,
+      "original_outputs_preserved": true
+    },
+    {
+      "primary": 128,
+      "secondary": 128,
+      "pair_records": 16384,
+      "diagnostic_subset_json_bytes": 5702769,
+      "prediction_payload_bytes": 5393,
+      "original_outputs_preserved": true
+    }
+  ],
+  "findings": [
+    "Public runs were far below quota; actual hidden output size remains UNKNOWN.",
+    "Diagnostic pair comparisons can grow quadratically while retained predictions remain linear.",
+    "The 1GiB limit concerns output directories, not image size or all experiments on the source server.",
+    "No inference-time downloader or root cause established by this audit."
+  ],
+  "official_failure_cause": "UNKNOWN",
+  "server_connections": 0,
+  "model_forwards": 0,
+  "production_changes": 0
+}
