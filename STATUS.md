@@ -2,6 +2,8 @@
 
 更新：2026-10-17（Asia/Shanghai）。详细指标和证据见实验记录。
 
+- **服务器只读查找受本机SSH权限阻塞**：用户已开机并授权查找；本次已请求并获得网络/指定SSH文件读取许可，但SSH仍报私钥Permission denied、严格主机校验失败，未完成登录、服务器命令执行0。按遇到问题停止，未修改密钥ACL/SSH配置；详见本实验记录§13。待用户在本人PowerShell验证或代执行只读查找，不需保持GPU服务器等待本机权限排查。
+
 - **N2本地独立样本检验因输入不足暂停**：[记录§12](experiments/20261017_angle45_audit/实验记录.md)、[输入审计](experiments/20261017_angle45_audit/runs/n2_independent_input_audit_v001/run_status.json)。本地有154段训练视频及154份物体框标注，但未找到对应V002原始检测/最终事件和触台区间缓存；D:/mCloudDownload当前为空。独立实际检验0段，误删数/独立F1未知，不能把公开78TP保留当泛化通过。已列出49份开发诊断（约11.11MiB）的路径、SHA及辅助文件；历史提取使用PTS而本规则仅支持manifest时钟，恢复后须先审计有效覆盖，不能把全部回退当验证通过。未连接服务器/推理/调参，不进入N3；确认集性能未读。
 
 - **新路线N0/N1/N2已执行，单场景候选暂停于N3前**：[计划](experiments/20261017_angle45_audit/执行计划书.md)、[记录§11](experiments/20261017_angle45_audit/实验记录.md)、[结果](experiments/20261017_angle45_audit/runs/n2_impulse_guard_v002/comparison.json)。未知几何5段已是2D回退；新增独立impulse_guard最终一致性过滤，78TP/27FP/14FN→78/24/14，精度+0.599401/75。3FP均来自v85；其他14段/78TP保持，仅单场景证据。12边界/15回放封装检查通过（匀速舍入失败已修，历史保留）；完整GPU/FPS未测，默认V002/官方文件不改，本轮SSH/训练/模型前向0。下一步独立安全性验证，不直接改排序/10帧。本地代码提交0e9f399，GitHub推送因当前执行用户wincredman凭据不可用失败，未同步远端。
