@@ -1,0 +1,1008 @@
+{
+  "schema": "P0_geometry_audit_v001",
+  "created_at": "2026-10-17T12:53:38.009Z",
+  "scope": "Read-only aggregation of frozen diagnostics; no model forward, training, production edit, or server execution.",
+  "baseline": {
+    "tp": 78,
+    "fp": 27,
+    "fn": 14,
+    "ignored": 5,
+    "accuracy_out_of_75": 60.17153578129188
+  },
+  "angle_summary": {
+    "0度": {
+      "videos": 5,
+      "reference_known": 5,
+      "reference_unknown": 0,
+      "tp": 16,
+      "fp": 4,
+      "fn": 5
+    },
+    "45度": {
+      "videos": 7,
+      "reference_known": 2,
+      "reference_unknown": 5,
+      "tp": 32,
+      "fp": 21,
+      "fn": 6
+    },
+    "90度": {
+      "videos": 3,
+      "reference_known": 3,
+      "reference_unknown": 0,
+      "tp": 30,
+      "fp": 2,
+      "fn": 3
+    }
+  },
+  "per_video": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "n_frames": 125,
+      "valid_gt": 6,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 81,
+      "repeated_frame_z_range_m": {
+        "n": 97,
+        "median": 0.37394776940345764,
+        "p90": 1.0541140526533128,
+        "maximum": 1.571049690246582
+      },
+      "error_counts": {
+        "FP": 0,
+        "FN": 2
+      },
+      "error_categories": {
+        "fusion_guard": 1,
+        "support_gap": 1
+      },
+      "errors": [
+        {
+          "id": "FN_v000001_058",
+          "kind": "FN",
+          "frame_id": 58,
+          "x": 1082.14,
+          "y": 497.1,
+          "category": "fusion_guard",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "not_relabelled",
+          "observation": "B0/2D已有58；距z事件66不足10帧；joint因±1无合格z谷底拒绝。"
+        },
+        {
+          "id": "FN_v000001_087",
+          "kind": "FN",
+          "frame_id": 87,
+          "x": 1103.54,
+          "y": 345.93,
+          "category": "support_gap",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03候选88可匹配GT，但前向支持缺口超限，release明确support_gap。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "n_frames": 116,
+      "valid_gt": 3,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 60,
+      "repeated_frame_z_range_m": {
+        "n": 71,
+        "median": 0.4030899703502655,
+        "p90": 0.9613440930843353,
+        "maximum": 1.1265171468257904
+      },
+      "error_counts": {
+        "FP": 0,
+        "FN": 0
+      },
+      "error_categories": {},
+      "errors": []
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "n_frames": 178,
+      "valid_gt": 6,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 79,
+      "repeated_frame_z_range_m": {
+        "n": 99,
+        "median": 0.2825908772647381,
+        "p90": 0.8029764950275421,
+        "maximum": 1.0532764196395874
+      },
+      "error_counts": {
+        "FP": 1,
+        "FN": 1
+      },
+      "error_categories": {
+        "hit_neighborhood": 1,
+        "guard_before_fusion": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000019_041",
+          "kind": "FP",
+          "frame_id": 41,
+          "x": 843.3697232355926,
+          "y": 558.0041555805469,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "近侧球员挥拍，41附近球点被头肩遮挡；接触瞬间未看清。"
+        },
+        {
+          "id": "FN_v000019_077",
+          "kind": "FN",
+          "frame_id": 77,
+          "x": 968.82,
+          "y": 469.96,
+          "category": "guard_before_fusion",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03候选76可匹配GT，被ten_frame_guard_preserved挡住；z77高度通过但平面范围不通过。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "n_frames": 101,
+      "valid_gt": 2,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 47,
+      "repeated_frame_z_range_m": {
+        "n": 54,
+        "median": 0.4771212711930275,
+        "p90": 0.7747742466628552,
+        "maximum": 1.056255429983139
+      },
+      "error_counts": {
+        "FP": 2,
+        "FN": 1
+      },
+      "error_categories": {
+        "object_false_point": 1,
+        "hit_neighborhood": 1,
+        "missing_support": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000028_028",
+          "kind": "FP",
+          "frame_id": 28,
+          "x": 1107.1043246253907,
+          "y": 692.8751931438427,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测圆落在右侧台角白色结构；连续画面结构仍在，不是可见运动球。"
+        },
+        {
+          "id": "FP_v000028_043",
+          "kind": "FP",
+          "frame_id": 43,
+          "x": 915,
+          "y": 594.4695431472081,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "远侧回击后球经过近侧头部投影，43附近遮挡；不能把43硬标成击球时刻。"
+        },
+        {
+          "id": "FN_v000028_035",
+          "kind": "FN",
+          "frame_id": 35,
+          "x": 893.61,
+          "y": 600.73,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "33/34缺点，35前向支持间隔0.28秒；GT附近无E03/z候选。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "n_frames": 95,
+      "valid_gt": 4,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 65,
+      "repeated_frame_z_range_m": {
+        "n": 77,
+        "median": 0.3053171932697296,
+        "p90": 0.7281433492898941,
+        "maximum": 1.1709255576133728
+      },
+      "error_counts": {
+        "FP": 1,
+        "FN": 1
+      },
+      "error_categories": {
+        "occluded_unknown": 1,
+        "z_temporal_guard": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000037_055",
+          "kind": "FP",
+          "frame_id": 55,
+          "x": 928.3265510037243,
+          "y": 439.1341629575802,
+          "category": "occluded_unknown",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "unknown",
+          "observation": "球进入近侧头部遮挡，随后挥拍；055附近是否存在可辨识接触未知。"
+        },
+        {
+          "id": "FN_v000037_045",
+          "kind": "FN",
+          "frame_id": 45,
+          "x": 957.38,
+          "y": 401.94,
+          "category": "z_temporal_guard",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "z44高度/平面通过，可匹配45，但距已选z35仅9帧，被z内部10帧门挡住；E0344/45低于12。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "n_frames": 197,
+      "valid_gt": 6,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 101,
+      "repeated_frame_z_range_m": {
+        "n": 129,
+        "median": 0.28891895711421967,
+        "p90": 0.6121705025434494,
+        "maximum": 0.8734624236822128
+      },
+      "error_counts": {
+        "FP": 4,
+        "FN": 0
+      },
+      "error_categories": {
+        "hit_neighborhood": 1,
+        "flight_or_net": 2,
+        "object_false_point": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000038_004",
+          "kind": "FP",
+          "frame_id": 4,
+          "x": 897.1960081546758,
+          "y": 510.98303807201603,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong_context",
+          "observation": "近侧球员挥拍，球进入手臂/躯干邻域后遮挡；只支持击球邻域，不声称接触恰在004。"
+        },
+        {
+          "id": "FP_v000038_053",
+          "kind": "FP",
+          "frame_id": 53,
+          "x": 880.6692370734614,
+          "y": 545.5518924154374,
+          "category": "flight_or_net",
+          "origins": [
+            "direct_z"
+          ],
+          "visual_confidence": "possible",
+          "observation": "直接z输出，但可见球继续越过台面；窗口未见相应台面接触，不能将z谷底当视觉真值。"
+        },
+        {
+          "id": "FP_v000038_167",
+          "kind": "FP",
+          "frame_id": 167,
+          "x": 760.4019796288123,
+          "y": 410.14186662330724,
+          "category": "flight_or_net",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "球在台外背景投影处连续飞行，167附近没有可见球拍接触或桌面落点。"
+        },
+        {
+          "id": "FP_v000038_184",
+          "kind": "FP",
+          "frame_id": 184,
+          "x": 1017.2175655976675,
+          "y": 447.13131681243925,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测圆连续贴住远侧白色台线交点，随后又跳到网线。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "n_frames": 89,
+      "valid_gt": 3,
+      "reference_status": "unknown_automatic_reference",
+      "inferred_windows": 0,
+      "repeated_frame_z_range_m": {
+        "n": 0
+      },
+      "error_counts": {
+        "FP": 2,
+        "FN": 0
+      },
+      "error_categories": {
+        "hit_neighborhood": 1,
+        "object_false_point": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000047_050",
+          "kind": "FP",
+          "frame_id": 50,
+          "x": 1071.8304701364443,
+          "y": 513.0691240217612,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "双打近侧球员在网边接球，球被身体遮挡；050不是可确认的接触精确帧。"
+        },
+        {
+          "id": "FP_v000047_081",
+          "kind": "FP",
+          "frame_id": 81,
+          "x": 1378.6898434133027,
+          "y": 545.64940382129,
+          "category": "object_false_point",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "80/81检测圆落在远侧球员抬起的白鞋上，随后落到台边结构。鞋本身会动，不能称为静止球。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "n_frames": 131,
+      "valid_gt": 7,
+      "reference_status": "unknown_automatic_reference",
+      "inferred_windows": 0,
+      "repeated_frame_z_range_m": {
+        "n": 0
+      },
+      "error_counts": {
+        "FP": 4,
+        "FN": 2
+      },
+      "error_categories": {
+        "hit_neighborhood": 3,
+        "flight_or_net": 1,
+        "guard_before_fusion": 2
+      },
+      "errors": [
+        {
+          "id": "FP_v000057_006",
+          "kind": "FP",
+          "frame_id": 6,
+          "x": 753.7094022364743,
+          "y": 562.5094556816313,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong_context",
+          "observation": "发球抛球下降到挥拍/手部邻域，010才是官方有效触台；006属于发球击球邻域。"
+        },
+        {
+          "id": "FP_v000057_067",
+          "kind": "FP",
+          "frame_id": 67,
+          "x": 954.7208165536244,
+          "y": 631.880100148368,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "064有效触台之后球驶向台外球拍，067/068附近接近回击；不能简单把067移回064。"
+        },
+        {
+          "id": "FP_v000057_097",
+          "kind": "FP",
+          "frame_id": 97,
+          "x": 1073.7824867896043,
+          "y": 412.595168769546,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "远侧球员准备并完成回击，097在击球前后邻域；球与空手/拍之间的精确关系不确定。"
+        },
+        {
+          "id": "FP_v000057_119",
+          "kind": "FP",
+          "frame_id": 119,
+          "x": 1163.301693641394,
+          "y": 410.665502585168,
+          "category": "flight_or_net",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "球沿台外/网柱邻域飞行，119与白色结构重叠；保留为飞行/结构混淆待定，不计明确物体误检。"
+        },
+        {
+          "id": "FN_v000057_010",
+          "kind": "FN",
+          "frame_id": 10,
+          "x": 880.61,
+          "y": 565.97,
+          "category": "guard_before_fusion",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03 10已有且连续性通过，ten_frame_guard_preserved；自动桌面未知。"
+        },
+        {
+          "id": "FN_v000057_064",
+          "kind": "FN",
+          "frame_id": 64,
+          "x": 1143.28,
+          "y": 600.27,
+          "category": "guard_before_fusion",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03 64已有且连续性通过，ten_frame_guard_preserved；自动桌面未知。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "n_frames": 113,
+      "valid_gt": 7,
+      "reference_status": "unknown_automatic_reference",
+      "inferred_windows": 0,
+      "repeated_frame_z_range_m": {
+        "n": 0
+      },
+      "error_counts": {
+        "FP": 2,
+        "FN": 2
+      },
+      "error_categories": {
+        "occluded_unknown": 1,
+        "flight_or_net": 1,
+        "missing_support": 2
+      },
+      "errors": [
+        {
+          "id": "FP_v000066_024",
+          "kind": "FP",
+          "frame_id": 24,
+          "x": 981.4179387787724,
+          "y": 535.2962156329924,
+          "category": "occluded_unknown",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "unknown",
+          "observation": "球经过近侧头肩遮挡，后续挥拍；024无法可靠区分被遮挡球与结构。"
+        },
+        {
+          "id": "FP_v000066_089",
+          "kind": "FP",
+          "frame_id": 89,
+          "x": 1122.335707984966,
+          "y": 499.5929374089131,
+          "category": "flight_or_net",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "possible",
+          "observation": "回球至网附近并改变运动，可能与网相关；不把未看清的网接触标成确定事实。"
+        },
+        {
+          "id": "FN_v000066_002",
+          "kind": "FN",
+          "frame_id": 2,
+          "x": 1033.51,
+          "y": 570.87,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "0–2无球点，3虽满足±1/50px但缺少触台前支持；遮挡与片头边界。"
+        },
+        {
+          "id": "FN_v000066_083",
+          "kind": "FN",
+          "frame_id": 83,
+          "x": 1174.64,
+          "y": 473.85,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "83缺点，82/84有合格观测，但没有相应选出的局部E03/z候选；自动桌面未知。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "n_frames": 68,
+      "valid_gt": 4,
+      "reference_status": "unknown_automatic_reference",
+      "inferred_windows": 0,
+      "repeated_frame_z_range_m": {
+        "n": 0
+      },
+      "error_counts": {
+        "FP": 0,
+        "FN": 0
+      },
+      "error_categories": {},
+      "errors": []
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "n_frames": 208,
+      "valid_gt": 6,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 143,
+      "repeated_frame_z_range_m": {
+        "n": 156,
+        "median": 0.33250809647142887,
+        "p90": 0.8947653025388718,
+        "maximum": 1.3876785039901733
+      },
+      "error_counts": {
+        "FP": 7,
+        "FN": 0
+      },
+      "error_categories": {
+        "flight_or_net": 1,
+        "object_false_point": 6
+      },
+      "errors": [
+        {
+          "id": "FP_v000085_027",
+          "kind": "FP",
+          "frame_id": 27,
+          "x": 1252.5734151865092,
+          "y": 461.7812423964514,
+          "category": "flight_or_net",
+          "origins": [
+            "direct_z"
+          ],
+          "visual_confidence": "strong",
+          "observation": "球连续从近侧越网飞向远侧，027直接z伪谷底不对应可见台面接触。"
+        },
+        {
+          "id": "FP_v000085_103",
+          "kind": "FP",
+          "frame_id": 103,
+          "x": 876.5187258081389,
+          "y": 578.4441364159431,
+          "category": "object_false_point",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测在近侧台边/中线交点上停留，随后跳至远侧网线/台线。"
+        },
+        {
+          "id": "FP_v000085_138",
+          "kind": "FP",
+          "frame_id": 138,
+          "x": 875.1853061321426,
+          "y": 578.9053816558211,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测贴近侧固定台边/中线交点；相机平移下像素会移动。"
+        },
+        {
+          "id": "FP_v000085_154",
+          "kind": "FP",
+          "frame_id": 154,
+          "x": 961.0235850558971,
+          "y": 547.6839347708379,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测在网线和台面中线结构之间跳转；154不是可见球的连续轨迹。"
+        },
+        {
+          "id": "FP_v000085_165",
+          "kind": "FP",
+          "frame_id": 165,
+          "x": 982.9315292791999,
+          "y": 447.93214549808096,
+          "category": "object_false_point",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测由近台边跳到网线/远台线交会结构。"
+        },
+        {
+          "id": "FP_v000085_182",
+          "kind": "FP",
+          "frame_id": 182,
+          "x": 982.6047252010724,
+          "y": 450,
+          "category": "object_false_point",
+          "origins": [
+            "E03",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "近台边与网线结构反复切换；182检测圆落网线交会处。"
+        },
+        {
+          "id": "FP_v000085_192",
+          "kind": "FP",
+          "frame_id": 192,
+          "x": 888.3564467766117,
+          "y": 563.4878777716405,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "检测从网线沿台面中线向近台边切换，192落在固定线条上。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "n_frames": 98,
+      "valid_gt": 5,
+      "reference_status": "unknown_automatic_reference",
+      "inferred_windows": 0,
+      "repeated_frame_z_range_m": {
+        "n": 0
+      },
+      "error_counts": {
+        "FP": 2,
+        "FN": 2
+      },
+      "error_categories": {
+        "hit_neighborhood": 2,
+        "missing_support": 1,
+        "guard_before_fusion": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000094_039",
+          "kind": "FP",
+          "frame_id": 39,
+          "x": 1257.1630629522938,
+          "y": 566.4680891238671,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong_context",
+          "observation": "近侧发球挥拍邻域，043为之后的有效台面接触；不是同一落点的坐标偏差。"
+        },
+        {
+          "id": "FP_v000094_092",
+          "kind": "FP",
+          "frame_id": 92,
+          "x": 1170.7509607993852,
+          "y": 655.9871893415321,
+          "category": "hit_neighborhood",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong_context",
+          "observation": "087有效触台后，092球在近侧挥拍邻域，随后回球。"
+        },
+        {
+          "id": "FN_v000094_043",
+          "kind": "FN",
+          "frame_id": 43,
+          "x": 1120.74,
+          "y": 560.09,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "40–42缺点，43前向间隔0.16秒不满足当前支持要求；自动桌面未知。"
+        },
+        {
+          "id": "FN_v000094_087",
+          "kind": "FN",
+          "frame_id": 87,
+          "x": 1004.1,
+          "y": 577.73,
+          "category": "guard_before_fusion",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03 87已有且连续性通过，ten_frame_guard_preserved；自动桌面未知。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "n_frames": 221,
+      "valid_gt": 15,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 198,
+      "repeated_frame_z_range_m": {
+        "n": 210,
+        "median": 0.3966894019395113,
+        "p90": 0.9228562414646149,
+        "maximum": 1.3761687278747559
+      },
+      "error_counts": {
+        "FP": 1,
+        "FN": 0
+      },
+      "error_categories": {
+        "flight_or_net": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000095_188",
+          "kind": "FP",
+          "frame_id": 188,
+          "x": 954.3411734951948,
+          "y": 663.2375442589782,
+          "category": "flight_or_net",
+          "origins": [
+            "B0",
+            "2D"
+          ],
+          "visual_confidence": "strong",
+          "observation": "球从右向左到网处后留在右半侧附近，属于网附近异常，不是手腕邻域。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "n_frames": 191,
+      "valid_gt": 11,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 120,
+      "repeated_frame_z_range_m": {
+        "n": 140,
+        "median": 0.2132708877325058,
+        "p90": 0.7783249109983446,
+        "maximum": 1.2743939757347107
+      },
+      "error_counts": {
+        "FP": 0,
+        "FN": 2
+      },
+      "error_categories": {
+        "missing_support": 2
+      },
+      "errors": [
+        {
+          "id": "FN_v000106_007",
+          "kind": "FN",
+          "frame_id": 7,
+          "x": 1139.24,
+          "y": 486.59,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "5–7缺点，8观测可匹配GT但缺前向支持；原始画面近侧球员遮挡。"
+        },
+        {
+          "id": "FN_v000106_158",
+          "kind": "FN",
+          "frame_id": 158,
+          "x": 1156.02,
+          "y": 450.65,
+          "category": "missing_support",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "158缺点，159可匹配但前后点稀疏且E03变化分低于12；无合格z候选。"
+        }
+      ]
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "n_frames": 178,
+      "valid_gt": 7,
+      "reference_status": "automatic_reference_evaluated",
+      "inferred_windows": 156,
+      "repeated_frame_z_range_m": {
+        "n": 160,
+        "median": 0.42525958456099033,
+        "p90": 1.016574075818062,
+        "maximum": 1.487254023551941
+      },
+      "error_counts": {
+        "FP": 1,
+        "FN": 1
+      },
+      "error_categories": {
+        "object_false_point": 1,
+        "guard_before_fusion": 1
+      },
+      "errors": [
+        {
+          "id": "FP_v000117_102",
+          "kind": "FP",
+          "frame_id": 102,
+          "x": 924.0634942284113,
+          "y": 616.1505569029498,
+          "category": "object_false_point",
+          "origins": [
+            "B0",
+            "2D",
+            "direct_z"
+          ],
+          "visual_confidence": "strong",
+          "observation": "99–101球在高处，102检测突然跳到台面中心网线固定结构，104回到高处球。"
+        },
+        {
+          "id": "FN_v000117_111",
+          "kind": "FN",
+          "frame_id": 111,
+          "x": 757.05,
+          "y": 622.14,
+          "category": "guard_before_fusion",
+          "origins": [],
+          "visual_confidence": "not_relabelled",
+          "observation": "E03 110可匹配GT，ten_frame_guard_preserved；z111谷底高度0.06187m大于0.05m。"
+        }
+      ]
+    }
+  ],
+  "geometric_observations": {
+    "known_reference_videos": [
+      "v000001",
+      "v000010",
+      "v000019",
+      "v000028",
+      "v000037",
+      "v000038",
+      "v000085",
+      "v000095",
+      "v000106",
+      "v000117"
+    ],
+    "unknown_reference_videos": [
+      "v000047",
+      "v000057",
+      "v000066",
+      "v000075",
+      "v000094"
+    ],
+    "multiple_component_frames": 18,
+    "heatmap_multiple_component_videos": [
+      "v000085",
+      "v000106"
+    ],
+    "heatmap_centroid_distance_summary": [
+      {
+        "video_id": "v000001",
+        "counts": {
+          "real_heatmaps": 124,
+          "nonempty": 98
+        },
+        "centroid_distance_heat_px": {
+          "n": 0
+        }
+      },
+      {
+        "video_id": "v000085",
+        "counts": {
+          "real_heatmaps": 207,
+          "nonempty": 168,
+          "multiple_components": 17,
+          "centroid_off_mask": 15
+        },
+        "centroid_distance_heat_px": {
+          "n": 17,
+          "median": 11.303920049266576,
+          "p90": 32.09439362689478,
+          "maximum": 51.44726911497083
+        }
+      },
+      {
+        "video_id": "v000106",
+        "counts": {
+          "real_heatmaps": 190,
+          "nonempty": 143,
+          "multiple_components": 1,
+          "centroid_off_mask": 1
+        },
+        "centroid_distance_heat_px": {
+          "n": 1,
+          "median": 3.062289430362891,
+          "p90": 3.062289430362891,
+          "maximum": 3.062289430362891
+        }
+      },
+      {
+        "video_id": "v000117",
+        "counts": {
+          "real_heatmaps": 177,
+          "nonempty": 161
+        },
+        "centroid_distance_heat_px": {
+          "n": 0
+        }
+      }
+    ]
+  },
+  "interpretation": [
+    "45-degree geometric reference is unknown in 5/7 videos, so the current z branch cannot be treated as a uniform 45-degree solution.",
+    "The two known-reference 45-degree videos are v000038 and v000085; they contain 12 TP and 11 FP in the frozen final audit, so reference availability alone does not explain all 45-degree false positives.",
+    "v000085 has 17 recorded multi-component heatmap frames and 15 centroid-off-mask records in the historical structural audit; this supports a component-selection audit but is not proof that each event is caused by centroid bias.",
+    "Unknown reference status prevents causal claims for v000047/v000057/v000066/v000075/v000094; the current evidence supports conservative fallback testing rather than a hard z rule."
+  ],
+  "limitations": [
+    "Frozen diagnostics and visual classifications are development-set evidence, not independent validation.",
+    "Raw per-frame diagnostics are not present in this worktree; no new inference was run.",
+    "No complete rally-phase labels are available, so P0 does not attribute errors to serve/end-of-rally phases."
+  ],
+  "source_files": [
+    "experiments/20261015_e05_z_gap_audit/analysis/saved_evidence_audit_v002.json",
+    "experiments/20261016_gap_error_audit/analysis/reviewed_events.json",
+    "experiments/20261016_gap_direction_audit/analysis/structural_evidence_v002.json"
+  ]
+}
