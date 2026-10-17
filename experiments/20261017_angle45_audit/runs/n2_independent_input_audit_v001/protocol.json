@@ -1,0 +1,19 @@
+{
+  "purpose": "Independent safety input audit before any event outcomes are scored",
+  "guard_sha256": "edef6875dd26cb5193df4097cf48ea1e2e1d446c4f95e992d9c6760cf36faa5e",
+  "frozen_rule_protocol_sha256": "a1167efe95c1151f6c9214ed84273078fc4446fbe74bdf51a538d703f2395226",
+  "policy": "Use existing development split only; no confirmation performance access",
+  "no_threshold_search": true,
+  "no_timestamp_adapter": true,
+  "exact_inputs_required": [
+    "raw detection frame/x/y/conf/padding",
+    "parent final outputs",
+    "exact direct-z events",
+    "timestamp source and canonical mapping",
+    "annotated event intervals and exclusion rules"
+  ],
+  "incomplete_labels": "Unknown frames are not FP; no full precision/F1 from partial labels",
+  "stop_if_missing": true,
+  "no_inference": true,
+  "no_network": true
+}
