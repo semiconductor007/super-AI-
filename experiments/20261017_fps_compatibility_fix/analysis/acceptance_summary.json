@@ -1,0 +1,82 @@
+{
+  "official_seven_stages_exit_zero": true,
+  "tasks": {
+    "pingpang": {
+      "videos": 15,
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 43.1,
+        "infer_fps": 49.0,
+        "avg_video_fps": 48.4,
+        "p50_video_fps": 52.3,
+        "p90_video_fps": 56.3
+      },
+      "validation": {
+        "n_lines": 110,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "near_dup_examples": [],
+        "videos_with_predictions": 15
+      },
+      "predictions_sha256": "cea13e2b94c6607b1941342cf9452326bdc69839988c5a04c1d829f37f500a69"
+    },
+    "basketball": {
+      "videos": 2,
+      "performance": {
+        "total_frames": 1500,
+        "infer_sec": 21.0,
+        "infer_fps": 71.3,
+        "avg_video_fps": 71.3,
+        "p50_video_fps": 72.5,
+        "p90_video_fps": 72.5
+      },
+      "validation": {
+        "n_lines": 13295,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "cap_exceeded_frames": 0,
+        "cap_examples": [],
+        "videos_with_predictions": 2
+      },
+      "predictions_sha256": "e3f9d34ce09717dd7f28c83b5b6d74f61ea381a1520e8a084269c3549c319b09"
+    }
+  },
+  "initial_wrapper_status": "failed",
+  "initial_wrapper_error": "AssertionError('Inspect actual default output mismatch')",
+  "same_fresh_engine_control": {
+    "checked_at": "2026-10-17T23:56:36.617444+08:00",
+    "actual_default_equals_parent_same_new_engine": true,
+    "initial_cached_vs_fresh_equal": false,
+    "engine_sha256": {
+      "old_cached": {
+        "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine": "44096d545673f8b61319d3b125c471d7d2e7d3feef50a766ffa2569ce8b640ad"
+      },
+      "new_joint": {
+        "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine": "bbb27e21def9f3f64cd6234170e99c2ff8e74b28c2413b112d09d372424c6372"
+      },
+      "control": {
+        "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine": "bbb27e21def9f3f64cd6234170e99c2ff8e74b28c2413b112d09d372424c6372"
+      }
+    },
+    "same_new_engine_bytes": true,
+    "original_cross_engine_guard_status": "failed",
+    "parent_performance": {
+      "total_frames": 2109,
+      "infer_sec": 42.8,
+      "infer_fps": 49.3,
+      "avg_video_fps": 48.5,
+      "p50_video_fps": 51.4,
+      "p90_video_fps": 57.5
+    },
+    "official_submission": false,
+    "explanation": "Cross-engine numeric or event differences are distinct from the one-line admission fix; only claim equivalence after controlled comparison"
+  },
+  "original_failed_record_preserved": true,
+  "actual_default_ready_for_image_upload": true,
+  "platform_image_uploaded": false,
+  "official_submission": false,
+  "official_hidden_score": null,
+  "public_gt_scoring_performed": false
+}
