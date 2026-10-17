@@ -1,0 +1,51 @@
+{
+  "scope": "Static byte comparison of local frozen V002 and original package; no server or new submission",
+  "unchanged_original_files": 45,
+  "changed_original_files": [
+    "participant/pingpang/participant/solution.py"
+  ],
+  "added_files": 86,
+  "added_groups": {
+    "e03_e06_v001": 4,
+    "e03_events.py": 1,
+    "e05_gap_v001": 3,
+    "e06_v001": 5,
+    "official_reference.py": 1,
+    "weights": 3,
+    "z_auto_v001": 59,
+    "z_gap_v001": 4,
+    "z_joint_v001": 3,
+    "z_plane_v001": 3
+  },
+  "added_weights": [
+    "participant/pingpang/participant/weights/e06/table_epoch4.pth",
+    "participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+    "participant/pingpang/participant/weights/z_auto/uplifting_ours.pt"
+  ],
+  "protected_files_equal": 27,
+  "original_ball_model_unchanged": true,
+  "original_basketball_files_changed": [],
+  "risk_paths": [
+    {
+      "component": "Additional models",
+      "test": "Missing exported assets or imports and GPU initialization",
+      "evidence": "Original has two ONNX models; V002 adds three checkpoint models and participant-local vendor/dependency archive"
+    },
+    {
+      "component": "Video-dependent exceptions",
+      "test": "Geometry/3D/registration exceptions with actual failing input",
+      "evidence": "z_auto models.predict raises on non-finite xyz; Solution requires exact complete declared frame count"
+    },
+    {
+      "component": "Scaling",
+      "test": "Real hidden input duration, peak CPU memory, total diagnostic output size",
+      "evidence": "z_auto retains one 960x540 uint8 gray image per frame and emits per-frame/window diagnostics"
+    }
+  ],
+  "root_cause": "UNKNOWN",
+  "official_success": "User reports official original passed; exact status, score and remaining chances not independently read",
+  "next_priority": "Obtain failing V002 stage or traceback; do not attribute to default Python without official launch evidence",
+  "original_nonpublic_files_omitted_from_v002": [
+    "participant/basketball/participant/weights/README.md"
+  ]
+}
