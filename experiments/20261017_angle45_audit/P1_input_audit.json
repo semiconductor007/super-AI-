@@ -1,0 +1,73 @@
+{
+  "schema": "P1_input_audit_v001",
+  "date": "2026-10-17",
+  "scope": "Initial local missing-input audit plus read-only server retrieval; no inference, algorithm change or P1 ablation.",
+  "baseline": "85.17 frozen V002 / audit-v002-loss-breakdown-20261017",
+  "target_videos": [
+    "v000038",
+    "v000085"
+  ],
+  "required_inputs": {
+    "v002_per_frame_ball_centers_or_raw_detections": {
+      "status": "available_in_verified_server_intake",
+      "checked": [
+        "experiments/20261016_gap_speed/runs/full_v001/",
+        "experiments/20261016_gap_v002_delivery/runs/",
+        "experiments/20261017_gap_v002_submission/"
+      ],
+      "initial_status": "missing",
+      "latest_evidence": "analysis/P1_server_intake_receipt.json",
+      "initial_note": "Only run receipts/status and archived summaries are present; no current V002 per-frame trajectory cache was found.",
+      "note": "Previously missing locally; now available in the verified server-intake cache."
+    },
+    "v002_table_keypoints_and_homography": {
+      "status": "available_in_verified_server_intake",
+      "checked": [
+        "experiments/20261016_gap_speed/",
+        "experiments/20261016_gap_v002_delivery/",
+        "experiments/20261017_angle45_audit/"
+      ],
+      "initial_status": "missing",
+      "latest_evidence": "analysis/P1_server_intake_receipt.json",
+      "initial_note": "The delivery contains table model weights and source code, but no v000038/v000085 V002 keypoint/H cache.",
+      "note": "Previously missing locally; now available in the verified server-intake cache."
+    },
+    "v002_event_replay_diagnostics": {
+      "status": "available_in_verified_server_intake",
+      "checked": [
+        "experiments/20261016_gap_speed/",
+        "experiments/20261016_gap_v002_delivery/",
+        "experiments/20261017_gap_v002_submission/"
+      ],
+      "initial_status": "missing",
+      "latest_evidence": "analysis/P1_server_intake_receipt.json",
+      "initial_note": "No current V002 candidate/filter-path cache suitable for replay was found.",
+      "note": "Previously missing locally; now available in the verified server-intake cache."
+    },
+    "same_version_video_identity": {
+      "status": "available_in_verified_server_intake",
+      "initial_status": "not_available_locally",
+      "latest_evidence": "analysis/P1_server_intake_receipt.json",
+      "initial_note": "The local worktree has manifests and historical evidence, but not the V002 video/diagnostic bundle needed to tie geometry to the frozen run.",
+      "note": "Previously missing locally; now available in the verified server-intake cache."
+    }
+  },
+  "legacy_files_excluded": [
+    "experiments/20261002_event_diagnosis/analysis/cached_impulse/v000038_events.json",
+    "experiments/20261002_event_diagnosis/analysis/cached_impulse/v000085_events.json",
+    "experiments/20261002_event_diagnosis/analysis/cached_impulse_retry1/v000038_events.json",
+    "experiments/20261002_event_diagnosis/analysis/cached_impulse_retry1/v000085_events.json"
+  ],
+  "decision": "P1_inputs_retrieved_pending_offline_ablation",
+  "server_action": "read_only_lookup_and_download_completed",
+  "minimum_artifacts_to_resume": [
+    "v000038 and v000085 V002 per-frame raw detections/ball centers with frame ids and confidence",
+    "the selected table reference frame and keypoints_xy for each video",
+    "H_source_to_reference or equivalent plane homography for each video",
+    "V002 candidate/event diagnostics and final event list for both videos",
+    "input video identity/hash or an explicit mapping to the frozen V002 run"
+  ],
+  "initial_audit_decision": "P1_stopped_missing_frozen_v002_inputs",
+  "latest_intake_receipt": "analysis/P1_server_intake_receipt.json",
+  "initial_scope": "Read-only local input existence check; no model forward, training, server connection, production edit, or baseline replacement."
+}

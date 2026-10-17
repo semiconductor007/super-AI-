@@ -1,0 +1,163 @@
+{
+  "schema": "P1_server_intake_v001",
+  "verified_at": "2026-10-17T21:36:10.909479+08:00",
+  "status": "inputs_retrieved_and_verified_ablation_not_run",
+  "server_operations": "read-only SSH inspection and SCP downloads; no server writes or inference",
+  "server_git_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+  "server_agents_status": "working-tree file absent; read tracked HEAD:AGENTS.md; did not restore",
+  "archive": {
+    "server_path": "/mnt/storage/experiments/20261016_gap_speed/delivery/full_v001_results.tar.gz",
+    "local_path": "experiments/20261017_angle45_audit/cache/p1_server_intake_20261017/full_v001_results.tar.gz",
+    "bytes": 6404671,
+    "sha256": "6e80976c84e29fcd2ca82e89b4886726c67d057d012a46ca984479a71f806734",
+    "members": 249,
+    "sealed_files_sha256_verified": 248
+  },
+  "targets": {
+    "v000038": {
+      "diagnostic_archive_member": "runs/full_v001/V2_A/diagnostics/v000038_events.json",
+      "frames": 197,
+      "raw_detection_rows": 197,
+      "selected_reference_frame": 98,
+      "keypoints_count": 13,
+      "H_plane_to_image_available": true,
+      "registration_rows": 134,
+      "registration_with_H_rows": 134,
+      "final_events": 10,
+      "video_sha256": "a0e8f4f41257ed2d8137385e3ad45bacc7ea441fdb27c7089e06bb2d50b53d2a",
+      "current_server_video_hash_matches_frozen_input": true
+    },
+    "v000085": {
+      "diagnostic_archive_member": "runs/full_v001/V2_A/diagnostics/v000085_events.json",
+      "frames": 208,
+      "raw_detection_rows": 208,
+      "selected_reference_frame": 104,
+      "keypoints_count": 13,
+      "H_plane_to_image_available": true,
+      "registration_rows": 160,
+      "registration_with_H_rows": 160,
+      "final_events": 13,
+      "video_sha256": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a",
+      "current_server_video_hash_matches_frozen_input": true
+    }
+  },
+  "source_identity": {
+    "manifest_sha256": "70fa7c8ad5d83ec75525cbc7b5872c34628ffbd467b318b02e168fef36c0c19b",
+    "verified_local_files": 131,
+    "missing_local_files": [
+      "participant/basketball/public_data/gt_public.jsonl",
+      "participant/pingpang/participant/z_auto_v001/runtime_dependencies.zip",
+      "participant/pingpang/public_data/gt_public.jsonl"
+    ],
+    "mismatches": []
+  },
+  "new_gpu_runs": 0,
+  "new_metrics": false,
+  "server_gpu_snapshot": {
+    "devices": 2,
+    "model": "RTX 4090",
+    "memory_used_MiB_each": [
+      1,
+      1
+    ],
+    "utilization_percent_each": [
+      0,
+      0
+    ],
+    "compute_apps_at_final_check": 0
+  },
+  "limitations": [
+    "Public development data, not independent validation.",
+    "No new P1 normalization predictions, metrics or full FPS measured.",
+    "Per-frame registration has partial coverage; offline design must preserve existing validity gates and define fallback.",
+    "Plane homography is not a recovery of airborne ball height."
+  ],
+  "command": {
+    "args": [
+      "/opt/conda/envs/conda_env/bin/python",
+      "/mnt/storage/experiments/20261016_gap_speed/versions/v002/participant/pingpang/run.py",
+      "--input",
+      "/mnt/storage/participant/pingpang/public_data",
+      "--output",
+      "/mnt/storage/experiments/20261016_gap_speed/runs/full_v001/V2_A",
+      "--solution",
+      "participant.z_gap_v001.solution:Solution",
+      "--decoder",
+      "gpu"
+    ],
+    "cwd": "/mnt/storage/experiments/20261016_gap_speed/versions/v002/participant/pingpang",
+    "version": "v002",
+    "module": "participant.z_gap_v001.solution:Solution",
+    "source_manifest_sha256": "70fa7c8ad5d83ec75525cbc7b5872c34628ffbd467b318b02e168fef36c0c19b"
+  },
+  "historical_score_from_archive": {
+    "aggregate_event_metrics": {
+      "tp": 78,
+      "fp": 27,
+      "fn": 14,
+      "predictions": 110,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 5,
+      "precision": 0.7428571428571429,
+      "recall": 0.8478260869565217,
+      "f1": 0.7918781725888325
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 32,
+        "fp": 21,
+        "fn": 6,
+        "predictions": 54,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 1,
+        "n_frames": 904,
+        "precision": 0.6037735849056604,
+        "recall": 0.8421052631578947,
+        "f1": 0.7032967032967034,
+        "accuracy_points": 17.582417582417584
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 30,
+        "fp": 2,
+        "fn": 3,
+        "predictions": 34,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 0.9375,
+        "recall": 0.9090909090909091,
+        "f1": 0.9230769230769231,
+        "accuracy_points": 23.076923076923077
+      }
+    ],
+    "scores": {
+      "accuracy_out_of_75": 60.17153578129188,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 85.17153578129188,
+      "conservative_total_including_prepare": 83.58594367305169
+    }
+  }
+}
