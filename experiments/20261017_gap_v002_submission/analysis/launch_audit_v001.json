@@ -1,0 +1,312 @@
+{
+  "started_at": "2026-10-17T05:39:39.321284+00:00",
+  "finished_at": "2026-10-17T05:39:47.570847+00:00",
+  "participant": {
+    "exists": true,
+    "is_symlink": false,
+    "resolved": "/participant"
+  },
+  "verified_files": 135,
+  "mismatches": [],
+  "profiles": {
+    "clean_conda_official_ld.stdout.log": {
+      "executable": "/opt/conda/envs/conda_env/bin/python3",
+      "imports": {
+        "numpy": {
+          "ok": true,
+          "version": "1.26.4",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/numpy/__init__.py"
+        },
+        "cv2": {
+          "ok": true,
+          "version": "4.11.0",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/cv2/__init__.py"
+        },
+        "scipy": {
+          "ok": true,
+          "version": "1.15.3",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/scipy/__init__.py"
+        },
+        "av": {
+          "ok": true,
+          "version": "17.1.0",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/av/__init__.py"
+        },
+        "torch": {
+          "ok": true,
+          "version": "2.1.2+cu118",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/torch/__init__.py"
+        },
+        "torchvision": {
+          "ok": true,
+          "version": "0.16.2+cu118",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/torchvision/__init__.py"
+        },
+        "tensorrt": {
+          "ok": true,
+          "version": "8.6.1",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/tensorrt/__init__.py"
+        },
+        "onnxruntime": {
+          "ok": true,
+          "version": "1.18.1",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/onnxruntime/__init__.py"
+        }
+      },
+      "libraries": {
+        "libcudnn.so.8": {
+          "loadable": true
+        },
+        "libcublas.so.11": {
+          "loadable": true
+        },
+        "libnvcuvid.so.1": {
+          "loadable": true
+        }
+      },
+      "default_entry": {
+        "ok": true,
+        "class": "participant.z_gap_v001.solution.Solution"
+      }
+    },
+    "clean_conda_without_ld.stdout.log": {
+      "executable": "/opt/conda/envs/conda_env/bin/python3",
+      "imports": {
+        "numpy": {
+          "ok": true,
+          "version": "1.26.4",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/numpy/__init__.py"
+        },
+        "cv2": {
+          "ok": true,
+          "version": "4.11.0",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/cv2/__init__.py"
+        },
+        "scipy": {
+          "ok": true,
+          "version": "1.15.3",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/scipy/__init__.py"
+        },
+        "av": {
+          "ok": true,
+          "version": "17.1.0",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/av/__init__.py"
+        },
+        "torch": {
+          "ok": true,
+          "version": "2.1.2+cu118",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/torch/__init__.py"
+        },
+        "torchvision": {
+          "ok": true,
+          "version": "0.16.2+cu118",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/torchvision/__init__.py"
+        },
+        "tensorrt": {
+          "ok": true,
+          "version": "8.6.1",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/tensorrt/__init__.py"
+        },
+        "onnxruntime": {
+          "ok": true,
+          "version": "1.18.1",
+          "file": "/opt/conda/envs/conda_env/lib/python3.10/site-packages/onnxruntime/__init__.py"
+        }
+      },
+      "libraries": {
+        "libcudnn.so.8": {
+          "loadable": true
+        },
+        "libcublas.so.11": {
+          "loadable": true
+        },
+        "libnvcuvid.so.1": {
+          "loadable": true
+        }
+      },
+      "default_entry": {
+        "ok": true,
+        "class": "participant.z_gap_v001.solution.Solution"
+      }
+    },
+    "clean_system_python.stdout.log": {
+      "executable": "/usr/bin/python3",
+      "imports": {
+        "numpy": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'numpy'\")"
+        },
+        "cv2": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'cv2'\")"
+        },
+        "scipy": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'scipy'\")"
+        },
+        "av": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'av'\")"
+        },
+        "torch": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'torch'\")"
+        },
+        "torchvision": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'torchvision'\")"
+        },
+        "tensorrt": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'tensorrt'\")"
+        },
+        "onnxruntime": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'onnxruntime'\")"
+        }
+      },
+      "libraries": {
+        "libcudnn.so.8": {
+          "loadable": false,
+          "error": "libcudnn.so.8: cannot open shared object file: No such file or directory"
+        },
+        "libcublas.so.11": {
+          "loadable": true
+        },
+        "libnvcuvid.so.1": {
+          "loadable": true
+        }
+      },
+      "default_entry": {
+        "ok": false,
+        "error": "ModuleNotFoundError(\"No module named 'numpy'\")",
+        "traceback": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n  File \"/participant/pingpang/run.py\", line 26, in <module>\n    from core.dataset import load_manifest, resolve_manifest  # noqa: E402\n  File \"/participant/pingpang/core/dataset.py\", line 8, in <module>\n    from .types import VideoMeta\n  File \"/participant/pingpang/core/types.py\", line 12, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\n"
+      }
+    },
+    "shell_python.stdout.log": {
+      "executable": "/usr/bin/python3",
+      "imports": {
+        "numpy": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'numpy'\")"
+        },
+        "cv2": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'cv2'\")"
+        },
+        "scipy": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'scipy'\")"
+        },
+        "av": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'av'\")"
+        },
+        "torch": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'torch'\")"
+        },
+        "torchvision": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'torchvision'\")"
+        },
+        "tensorrt": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'tensorrt'\")"
+        },
+        "onnxruntime": {
+          "ok": false,
+          "error": "ModuleNotFoundError(\"No module named 'onnxruntime'\")"
+        }
+      },
+      "libraries": {
+        "libcudnn.so.8": {
+          "loadable": false,
+          "error": "libcudnn.so.8: cannot open shared object file: No such file or directory"
+        },
+        "libcublas.so.11": {
+          "loadable": true
+        },
+        "libnvcuvid.so.1": {
+          "loadable": true
+        }
+      },
+      "default_entry": {
+        "ok": false,
+        "error": "ModuleNotFoundError(\"No module named 'numpy'\")",
+        "traceback": "Traceback (most recent call last):\n  File \"<string>\", line 16, in <module>\n  File \"/participant/pingpang/run.py\", line 26, in <module>\n    from core.dataset import load_manifest, resolve_manifest  # noqa: E402\n  File \"/participant/pingpang/core/dataset.py\", line 8, in <module>\n    from .types import VideoMeta\n  File \"/participant/pingpang/core/types.py\", line 12, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\n"
+      }
+    }
+  },
+  "inventory": {
+    "pid1_selected_environment": {
+      "PATH": "/usr/local/cuda/bin:/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "LD_LIBRARY_PATH": "/usr/local/cuda/lib64",
+      "NVIDIA_DRIVER_CAPABILITIES": "compute,utility,video,graphics"
+    },
+    "paths": {
+      "/participant": {
+        "resolved": "/participant",
+        "mount": [
+          "/",
+          "overlay"
+        ]
+      },
+      "/opt/conda": {
+        "resolved": "/opt/conda",
+        "mount": [
+          "/",
+          "overlay"
+        ]
+      },
+      "/opt/conda/envs/conda_env": {
+        "resolved": "/opt/conda/envs/conda_env",
+        "mount": [
+          "/",
+          "overlay"
+        ]
+      },
+      "/mnt/storage": {
+        "resolved": "/mnt/storage",
+        "mount": [
+          "/mnt/storage",
+          "nfs"
+        ]
+      }
+    },
+    "base_python": {
+      "rc": 0,
+      "stdout": "{\"executable\": \"/opt/conda/bin/python\", \"numpy\": false, \"torch\": false}\n",
+      "stderr": ""
+    }
+  },
+  "entrypoint_comparison": [
+    {
+      "label": "pid1_default_run_help",
+      "args": [
+        "python3",
+        "/participant/pingpang/run.py",
+        "--help"
+      ],
+      "rc": 1,
+      "stderr": "Traceback (most recent call last):\n  File \"/participant/pingpang/run.py\", line 26, in <module>\n    from core.dataset import load_manifest, resolve_manifest  # noqa: E402\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/participant/pingpang/core/dataset.py\", line 8, in <module>\n    from .types import VideoMeta\n  File \"/participant/pingpang/core/types.py\", line 12, in <module>\n    import numpy as np\nModuleNotFoundError: No module named 'numpy'\n"
+    },
+    {
+      "label": "explicit_conda_run_help",
+      "args": [
+        "/opt/conda/envs/conda_env/bin/python3",
+        "/participant/pingpang/run.py",
+        "--help"
+      ],
+      "rc": 0,
+      "stderr": ""
+    }
+  ],
+  "archive_sha256": "ca05890ad87b573ddea734a6a1daeccb475d9d54d48b3441716d9eb0d073156a",
+  "archive_bytes": 9550,
+  "actual_official_launch_command": "UNKNOWN",
+  "official_failure_cause": "UNKNOWN",
+  "gpu_inference_runs": 0,
+  "official_integrity_and_environment_checks": "Both tasks passed in source instance; captured in session tool output",
+  "scope": "Source-instance controlled reproduction, not exported image or actual official job"
+}
