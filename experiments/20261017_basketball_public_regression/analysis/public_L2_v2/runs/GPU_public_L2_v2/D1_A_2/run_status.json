@@ -1,0 +1,85 @@
+{
+ "status": "ok",
+ "started_at": "2026-10-17T12:48:25",
+ "videos": [
+  {
+   "video_id": "魔术vs凯尔特人_seg1_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6888,
+   "sec": 11.86,
+   "fps": 63.2,
+   "decode_sec": 1.73,
+   "solution_sec": 9.98,
+   "write_sec": 0.07
+  },
+  {
+   "video_id": "魔术vs凯尔特人_seg2_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5459,
+   "sec": 11.57,
+   "fps": 64.8,
+   "decode_sec": 1.75,
+   "solution_sec": 9.69,
+   "write_sec": 0.06
+  }
+ ],
+ "totals": {
+  "videos": 2,
+  "ok": 2,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 1500,
+  "predictions": 12347
+ },
+ "finished_at": "2026-10-17T12:48:50",
+ "solution_info": {
+  "backend": "tensorrt_cached",
+  "tracker": "A_with_D1_detector",
+  "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "tracker_config": {
+   "track_thresh": 0.6,
+   "match_thresh": 0.8,
+   "lost_buffer_frames": 30,
+   "mot20": false,
+   "recovery_max_gap": 3,
+   "recovery_min_iou": 0.5,
+   "variants": {
+    "reference": {
+     "output_box": "kalman"
+    },
+    "recovery": {
+     "output_box": "kalman"
+    }
+   },
+   "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+  },
+  "detector_completed_epochs": 20
+ },
+ "timing": {
+  "prepare_sec": 1.4,
+  "engine_build_sec": 0.0,
+  "infer_sec": 23.4,
+  "total_sec": 24.9
+ },
+ "performance": {
+  "total_frames": 1500,
+  "infer_sec": 23.4,
+  "infer_fps": 64.0,
+  "avg_video_fps": 64.0,
+  "p50_video_fps": 64.8,
+  "p90_video_fps": 64.8
+ },
+ "validation": {
+  "n_lines": 12347,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "cap_exceeded_frames": 0,
+  "cap_examples": [],
+  "videos_with_predictions": 2
+ },
+ "output_size_gb": 0.01
+}

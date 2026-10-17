@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261017_basketball_public_regression/code/server_public_regression.py", line 99, in <module>
+    main(p.parse_args())
+  File "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261017_basketball_public_regression/code/server_public_regression.py", line 23, in main
+    assert all(sha(pathlib.Path(p))==h for p,h in frozen.items())
+  File "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261017_basketball_public_regression/code/server_public_regression.py", line 23, in <genexpr>
+    assert all(sha(pathlib.Path(p))==h for p,h in frozen.items())
+  File "/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261017_basketball_public_regression/code/server_public_regression.py", line 7, in sha
+    def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+  File "/opt/conda/envs/conda_env/lib/python3.10/pathlib.py", line 1126, in read_bytes
+    with self.open(mode='rb') as f:
+  File "/opt/conda/envs/conda_env/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/mnt/storage/basketball_linyh_holdout_20261016/experiments/20261016_basketball_identity_audit/input/frozen_holdout_v1/videos/2025-26NBA_常规赛_奇才vs热火_金哲豪_seg1_switch.mp4'
