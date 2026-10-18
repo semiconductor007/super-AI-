@@ -1,0 +1,53 @@
+{
+  "started_at_utc": "2026-10-18T05:09:35.039084+00:00",
+  "checks": [
+    {
+      "name": "gpu_list",
+      "command": "nvidia-smi -L",
+      "exit_code": 0
+    },
+    {
+      "name": "gpu_processes",
+      "command": "nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv,noheader",
+      "exit_code": 0
+    },
+    {
+      "name": "shared_pingpang_integrity",
+      "command": "python pingpang/integrity.py --verify",
+      "exit_code": 0
+    },
+    {
+      "name": "shared_basketball_integrity",
+      "command": "python basketball/integrity.py --verify",
+      "exit_code": 0
+    },
+    {
+      "name": "pingpang_environment",
+      "command": "python pingpang/scripts/check_env.py",
+      "exit_code": 0
+    },
+    {
+      "name": "basketball_environment",
+      "command": "python basketball/scripts/check_env.py",
+      "exit_code": 0
+    },
+    {
+      "name": "runtime_pingpang_integrity",
+      "command": "python /mnt/storage/experiments/20261018_runtime_opt_contact_pair/versions/runtime_v001/participant/pingpang/integrity.py --verify",
+      "exit_code": 0
+    },
+    {
+      "name": "runtime_basketball_integrity",
+      "command": "python /mnt/storage/experiments/20261018_runtime_opt_contact_pair/versions/runtime_v001/participant/basketball/integrity.py --verify",
+      "exit_code": 0
+    }
+  ],
+  "status": "passed",
+  "agents_actual_present": false,
+  "server_git_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+  "shared_status_sha256_before": "1841404acb071e2787659767f16ca4e342920a0f92ba86eef4e7442cff262d47",
+  "git_status_before": " D AGENTS.md\n M STATUS.md\n D \"experiments/20261002_event_diagnosis/\\345\\256\\236\\351\\252\\214\\350\\256\\260\\345\\275\\225.md\"\n D \"experiments/20261002_sg_timefit/\\345\\256\\236\\351\\252\\214\\350\\256\\260\\345\\275\\225.md\"\n D \"experiments/20261007_candidate_rank/\\345\\256\\236\\351\\252\\214\\350\\256\\260\\345\\275\\225.md\"\n D \"experiments/20261007_external_batch/\\345\\256\\236\\351\\252\\214\\350\\256\\260\\345\\275\\225.md\"\n D \"experiments/20261007_tcn_controlled_trial/\\345\\256\\236\\351\\252\\214\\350\\256\\260\\345\\275\\225.md\"\n?? experiments/20261007_candidate_rank/logs/\n?? experiments/20261007_candidate_rank/runs/\n?? experiments/20261007_event_rule_fusion/logs/\n?? experiments/20261007_event_rule_fusion/runs/\n?? experiments/20261007_external_batch/analysis/result_receipt_full_v2.json\n?? experiments/20261007_external_batch/analysis/reuse_verification_full_v2.json\n?? experiments/20261007_external_batch/code/launch_resume.py\n?? experiments/20261007_external_batch/code/pause_after_control.py\n?? experiments/20261007_external_batch/code/resume_candidate.py\n?? experiments/20261007_tcn_controlled_trial/logs/\n?? experiments/20261007_tcn_controlled_trial/runs/\n?? experiments/20261008_detector_foundation/\n?? experiments/20261008_evaluation_recovery/\n?? experiments/20261009_continuous_review/\n?? experiments/20261010_isolated_foundation/\n?? experiments/20261010_roi_improvement/\n?? experiments/20261010_window_comparison/\n?? experiments/20261011_accuracy/\n?? experiments/20261011_e04_segmented/\n?? experiments/20261012_e01_components/\n?? experiments/20261012_e01b_peak_window/\n?? experiments/20261013_chk_event_plan/\n?? experiments/20261013_e03_e06_combo/\n?? experiments/20261013_e06_official_trial/\n?? experiments/20261014_combo_conflict_heatmap/\n?? experiments/20261014_combo_conflict_selection/\n?? experiments/20261014_combo_tip_trial/\n?? experiments/20261015_e05_z_followup/\n?? experiments/20261015_e05_z_followup_full_v001/\n?? experiments/20261015_e05_z_joint/\n?? experiments/20261015_e05_z_research_r3/\n?? experiments/20261015_v006_delivery/\n?? experiments/20261015_z_auto_trial/\n?? experiments/20261016_event_verifier/\n?? experiments/20261016_gap_speed/\n?? experiments/20261018_event_selector_integration/\n?? experiments/20261018_p1_numeric_acceptance/\n?? experiments/20261018_runtime_opt_contact_pair/\n?? participant/pingpang/participant/ball_detector_e01.py\n?? participant/pingpang/participant/ball_detector_e01b.py\n?? participant/pingpang/participant/codex_accuracy_20261011/\n?? participant/pingpang/participant/codex_accuracy_fallback_20261011/\n?? participant/pingpang/participant/codex_e04_20261011/\n?? participant/pingpang/participant/codex_native_rules_20261010/\n?? participant/pingpang/participant/codex_roi_20261010/\n?? participant/pingpang/participant/official_contact_v1/\n?? participant/pingpang/participant/solution_e01.py\n?? participant/pingpang/participant/solution_e01b.py\n?? participant/pingpang/participant/table_guard_v1/\n",
+  "frozen_runtime_files_checked": 144,
+  "runtime_root": "/mnt/storage/experiments/20261018_runtime_opt_contact_pair/versions/runtime_v001",
+  "finished_at_utc": "2026-10-18T05:09:41.364843+00:00"
+}

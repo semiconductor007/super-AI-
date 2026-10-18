@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "started_at_utc": "2026-10-18T05:09:34.989992+00:00",
+  "pid": 2358,
+  "commands": [
+    {
+      "stage": "official_preflight",
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/experiments/20261018_p1_numeric_acceptance/code/server_preflight.py",
+        "--experiment",
+        "/mnt/storage/experiments/20261018_p1_numeric_acceptance"
+      ],
+      "started_at_utc": "2026-10-18T05:09:34.990467+00:00",
+      "exit_code": 0,
+      "finished_at_utc": "2026-10-18T05:09:41.371230+00:00"
+    },
+    {
+      "stage": "six_table_forwards",
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "/mnt/storage/experiments/20261018_p1_numeric_acceptance/code/probe_table_repeat.py",
+        "--pingpang-root",
+        "/mnt/storage/experiments/20261018_runtime_opt_contact_pair/versions/runtime_v001/participant/pingpang",
+        "--input-root",
+        "/mnt/storage/participant/pingpang/public_data",
+        "--protocol",
+        "/mnt/storage/experiments/20261018_p1_numeric_acceptance/protocol.json",
+        "--output",
+        "/mnt/storage/experiments/20261018_p1_numeric_acceptance/runs/table_repeat_v001/result.json",
+        "--device",
+        "cuda:1"
+      ],
+      "started_at_utc": "2026-10-18T05:09:41.375900+00:00",
+      "exit_code": 0,
+      "finished_at_utc": "2026-10-18T05:09:47.521061+00:00"
+    }
+  ],
+  "active_stage": "six_table_forwards",
+  "exit_code": 0,
+  "finished_at_utc": "2026-10-18T05:09:47.524567+00:00"
+}
