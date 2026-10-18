@@ -110,7 +110,7 @@ def main():
                                          exact_roundtrip=True, runtime_implemented=False, fps_measured=False))
     dest = OUT / 'analysis/evidence_review.json'
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    dest.write_bytes((json.dumps(report, ensure_ascii=False, indent=2)+'\n').encode('utf-8'))
     print(json.dumps({k: report[k] for k in ('status', 'runtime_files', 'official_protected_files', 'original_full_intermediate_gate', 'p3_offline_format')}, ensure_ascii=False))
 
 
