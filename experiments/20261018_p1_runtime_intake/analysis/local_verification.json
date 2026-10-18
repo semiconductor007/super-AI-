@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-18T12:36:35.000083+08:00",
+  "runtime_files": 144,
+  "official_manifest_hashes_checked": 28,
+  "python_syntax_passed": true,
+  "new_inference": 0,
+  "scope": "Local file/integrity-manifest and syntax validation only; not official GPU environment or runtime self-test",
+  "failed_local_attempts": [
+    {
+      "stage": "receiver_preflight",
+      "error": "Compared SHA string against {sha256,bytes} record",
+      "runtime_created": false,
+      "resolution": "Use record.sha256; receiver completed successfully"
+    },
+    {
+      "stage": "integrity_manifest_reader",
+      "error": "Top-level protected mapping treated as filename",
+      "official_files_modified": false,
+      "resolution": "Read official protected mapping; all 28 hashes verified"
+    }
+  ],
+  "runtime_source_changes_from_teammate": false
+}
