@@ -1,0 +1,267 @@
+{
+  "status": "passed",
+  "checked_at": "2026-10-18T17:27:49.610940+08:00",
+  "runtime_files": 144,
+  "official_protected_files": 28,
+  "frozen_prefix_ast_exact": true,
+  "original_tail_no_pos_reassignment": true,
+  "archive_sha256": "05304f36832b03eb25a487c42c1e29502cb440f16254db478554d3deea885983",
+  "prediction_sha256": {
+    "runs/P1/control_A/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P1/optimized_A/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P1/optimized_B/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P1/control_B/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P2_clean/control_A/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P2_clean/optimized_A/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P2_clean/optimized_B/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "runs/P2_clean/control_B/predictions.jsonl": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29"
+  },
+  "historical_fixed_input_checks": {
+    "verification/position_cuda.json": {
+      "status": "passed",
+      "real_video_count": 15,
+      "videos_with_z_inputs": 10,
+      "actual_windows": 1050,
+      "paired_batches": 70,
+      "batch_size": 16,
+      "sequence_size": 50,
+      "exact_inputs_and_mask": true,
+      "exact_raw_pos_including_padding": true,
+      "exact_postprocessed_positions": true,
+      "bytewise_positions_equal": true,
+      "tolerance_used": false,
+      "evidence_sha256": "e05ad61f2cdfb02402a08771b86909c52e76211ec95b95ebe127e62cd3bc4dcb",
+      "input_tensor_sha256": "88a61e06e24fc71cbdd4e086785981bae90e6d184d582252332ea0b79d4a5be1",
+      "adapter": {
+        "enabled": true,
+        "reason": "frozen_connectstage_large_dynamic_new",
+        "checkpoint_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+        "model_source_sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+        "full_checkpoint_loaded": true,
+        "original_predict_preserved": true,
+        "unused_rotation_return": null
+      },
+      "torch_version": "2.1.2+cu118",
+      "device": "cuda:1",
+      "downstream_fullrun_verified_by_this_script": false
+    },
+    "verification/downstream_cuda_v002.json": {
+      "status": "passed",
+      "scope": "fixed real 2D/reference/registration replay; original complete z-to-head finish chain",
+      "saved_cuda_z_values_used": false,
+      "comparison_device": "cuda:1",
+      "full_and_position_same_device": true,
+      "actual_windows": 1050,
+      "paired_batches": 70,
+      "videos": 15,
+      "exact_raw_pos": true,
+      "exact_all_non_timing_diagnostics": true,
+      "exact_all_layer_outputs": true,
+      "exact_head_30d_features": true,
+      "exact_head_normalized_features": true,
+      "exact_head_logits": true,
+      "exact_final_frame_x_y": true,
+      "tolerance_used": false,
+      "strict_bytewise_head_arrays": true,
+      "head_trace_sha256": "9efaa415f591fa85e51987f48ba3827522866a3e7fe336eeb08dd5f645b45b67",
+      "evidence_sha256": "e05ad61f2cdfb02402a08771b86909c52e76211ec95b95ebe127e62cd3bc4dcb",
+      "adapter": {
+        "enabled": true,
+        "reason": "frozen_connectstage_large_dynamic_new",
+        "checkpoint_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+        "model_source_sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+        "full_checkpoint_loaded": true,
+        "original_predict_preserved": true,
+        "unused_rotation_return": null
+      },
+      "torch_version": "2.1.2+cu118",
+      "full_decoding_detection_fps_measured": false
+    }
+  },
+  "p1_runs": [
+    {
+      "stage": "P1",
+      "arm": "control_A",
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 42.0,
+        "infer_fps": 50.3,
+        "avg_video_fps": 49.7,
+        "p50_video_fps": 51.4,
+        "p90_video_fps": 61.8
+      },
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 42.0,
+        "total_sec": 44.7
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.10958430994444
+      },
+      "counts": {
+        "tp": 80,
+        "fp": 25,
+        "fn": 12,
+        "predictions": 110,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.7619047619047619,
+        "recall": 0.8695652173913043,
+        "f1": 0.8121827411167513
+      },
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "adapter": null,
+      "exit_code": 0
+    },
+    {
+      "stage": "P1",
+      "arm": "optimized_A",
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 41.0,
+        "infer_fps": 51.4,
+        "avg_video_fps": 50.7,
+        "p50_video_fps": 54.6,
+        "p90_video_fps": 61.2
+      },
+      "timing": {
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 41.0,
+        "total_sec": 44.0
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.47723008698618
+      },
+      "counts": {
+        "tp": 80,
+        "fp": 25,
+        "fn": 12,
+        "predictions": 110,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.7619047619047619,
+        "recall": 0.8695652173913043,
+        "f1": 0.8121827411167513
+      },
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "adapter": {
+        "enabled": true,
+        "reason": "frozen_connectstage_large_dynamic_new",
+        "checkpoint_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+        "model_source_sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+        "full_checkpoint_loaded": true,
+        "original_predict_preserved": true,
+        "unused_rotation_return": null
+      },
+      "exit_code": 0
+    },
+    {
+      "stage": "P1",
+      "arm": "optimized_B",
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 41.5,
+        "infer_fps": 50.8,
+        "avg_video_fps": 50.2,
+        "p50_video_fps": 52.6,
+        "p90_video_fps": 61.9
+      },
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 41.5,
+        "total_sec": 44.3
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.31824492509874
+      },
+      "counts": {
+        "tp": 80,
+        "fp": 25,
+        "fn": 12,
+        "predictions": 110,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.7619047619047619,
+        "recall": 0.8695652173913043,
+        "f1": 0.8121827411167513
+      },
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "adapter": {
+        "enabled": true,
+        "reason": "frozen_connectstage_large_dynamic_new",
+        "checkpoint_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+        "model_source_sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+        "full_checkpoint_loaded": true,
+        "original_predict_preserved": true,
+        "unused_rotation_return": null
+      },
+      "exit_code": 0
+    },
+    {
+      "stage": "P1",
+      "arm": "control_B",
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 42.1,
+        "infer_fps": 50.1,
+        "avg_video_fps": 49.3,
+        "p50_video_fps": 49.6,
+        "p90_video_fps": 59.7
+      },
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 42.1,
+        "total_sec": 44.9
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.00664817128815
+      },
+      "counts": {
+        "tp": 80,
+        "fp": 25,
+        "fn": 12,
+        "predictions": 110,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.7619047619047619,
+        "recall": 0.8695652173913043,
+        "f1": 0.8121827411167513
+      },
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "adapter": null,
+      "exit_code": 0
+    }
+  ],
+  "original_full_intermediate_gate": "FAILED_UNCHANGED",
+  "probe_archive_sha256": "0cc715ddb49a931df73e260a1b22940c67a3610b3f1dba7e54640ae056202bf1",
+  "new_model_forwards": 0,
+  "ssh_connections": 0,
+  "p3_offline_format": {
+    "videos": 15,
+    "pretty_bytes": 7205101,
+    "compact_bytes": 4095746,
+    "exact_roundtrip": true,
+    "runtime_implemented": false,
+    "fps_measured": false
+  }
+}
