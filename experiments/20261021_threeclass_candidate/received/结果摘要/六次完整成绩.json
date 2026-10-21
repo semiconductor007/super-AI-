@@ -1,0 +1,614 @@
+[
+  {
+    "batch": "full_v001",
+    "arm": "baseline",
+    "entry": "participant.contact_position_v001.solution:Solution",
+    "process_sec": 46.80937719903886,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 42.0,
+      "infer_fps": 50.2,
+      "avg_video_fps": 49.8,
+      "p50_video_fps": 52.1,
+      "p90_video_fps": 61.0
+    },
+    "timing": {
+      "prepare_sec": 2.9,
+      "engine_build_sec": 0.0,
+      "infer_sec": 42.0,
+      "total_sec": 44.9
+    },
+    "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "timing_uncontaminated": false,
+    "event_metrics": {
+      "tp": 80,
+      "fp": 25,
+      "fn": 12,
+      "predictions": 110,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 5,
+      "precision": 0.7619047619047619,
+      "recall": 0.8695652173913043,
+      "f1": 0.8121827411167513
+    },
+    "scores": {
+      "accuracy_out_of_75": 61.4902170999732,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 86.4902170999732,
+      "conservative_total_including_prepare": 85.00664817128815
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 33,
+        "fp": 20,
+        "fn": 5,
+        "predictions": 54,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 1,
+        "n_frames": 904,
+        "precision": 0.6226415094339622,
+        "recall": 0.868421052631579,
+        "f1": 0.7252747252747253,
+        "accuracy_points": 18.13186813186813
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 1,
+        "fn": 2,
+        "predictions": 34,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 0.96875,
+        "recall": 0.9393939393939394,
+        "f1": 0.9538461538461539,
+        "accuracy_points": 23.846153846153847
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  },
+  {
+    "batch": "full_v001",
+    "arm": "threeclass",
+    "entry": "participant.ds_unified_v001.solution:ThreeClassSolution",
+    "process_sec": 45.50021690502763,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 41.2,
+      "infer_fps": 51.2,
+      "avg_video_fps": 50.3,
+      "p50_video_fps": 53.1,
+      "p90_video_fps": 61.0
+    },
+    "timing": {
+      "prepare_sec": 2.4,
+      "engine_build_sec": 0.0,
+      "infer_sec": 41.2,
+      "total_sec": 43.6
+    },
+    "prediction_sha256": "f6650d2ce67617b5e7243b9bac7905990dccd7ad4ed08579b28490610a65eead",
+    "timing_uncontaminated": false,
+    "event_metrics": {
+      "tp": 78,
+      "fp": 16,
+      "fn": 14,
+      "predictions": 98,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 4,
+      "precision": 0.8297872340425532,
+      "recall": 0.8478260869565217,
+      "f1": 0.8387096774193549
+    },
+    "scores": {
+      "accuracy_out_of_75": 62.86674759108702,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 87.86674759108702,
+      "conservative_total_including_prepare": 87.06914414603928
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 31,
+        "fp": 12,
+        "fn": 7,
+        "predictions": 43,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 0,
+        "n_frames": 904,
+        "precision": 0.7209302325581395,
+        "recall": 0.8157894736842105,
+        "f1": 0.7654320987654321,
+        "accuracy_points": 19.1358024691358
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 0,
+        "fn": 2,
+        "predictions": 33,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 1.0,
+        "recall": 0.9393939393939394,
+        "f1": 0.96875,
+        "accuracy_points": 24.21875
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  },
+  {
+    "batch": "full_v001",
+    "arm": "upstream",
+    "entry": "participant.z_peak_reference_v001.solution:Solution",
+    "process_sec": 51.78856923803687,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 47.4,
+      "infer_fps": 44.5,
+      "avg_video_fps": 44.0,
+      "p50_video_fps": 37.8,
+      "p90_video_fps": 60.2
+    },
+    "timing": {
+      "prepare_sec": 2.4,
+      "engine_build_sec": 0.0,
+      "infer_sec": 47.4,
+      "total_sec": 49.8
+    },
+    "prediction_sha256": "9baca4d421a9b3326a291e6542f7ae8748ced2d44e2702857e29a4adbc2b45b6",
+    "timing_uncontaminated": false,
+    "event_metrics": {
+      "tp": 80,
+      "fp": 24,
+      "fn": 12,
+      "predictions": 109,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 5,
+      "precision": 0.7692307692307693,
+      "recall": 0.8695652173913043,
+      "f1": 0.8163265306122449
+    },
+    "scores": {
+      "accuracy_out_of_75": 61.027725661872005,
+      "performance_out_of_25": 22.306122448979593,
+      "total_out_of_100": 83.33384811085159,
+      "conservative_total_including_prepare": 82.28049182857966
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 15,
+        "fp": 5,
+        "fn": 6,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.75,
+        "recall": 0.7142857142857143,
+        "f1": 0.7317073170731707,
+        "accuracy_points": 18.29268292682927
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 34,
+        "fp": 18,
+        "fn": 4,
+        "predictions": 53,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 1,
+        "n_frames": 904,
+        "precision": 0.6538461538461539,
+        "recall": 0.8947368421052632,
+        "f1": 0.7555555555555555,
+        "accuracy_points": 18.88888888888889
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 1,
+        "fn": 2,
+        "predictions": 34,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 0.96875,
+        "recall": 0.9393939393939394,
+        "f1": 0.9538461538461539,
+        "accuracy_points": 23.846153846153847
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  },
+  {
+    "batch": "full_v001",
+    "arm": "combined",
+    "entry": "participant.ds_unified_v001.combined:Solution",
+    "process_sec": 51.979575634002686,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 47.3,
+      "infer_fps": 44.6,
+      "avg_video_fps": 44.0,
+      "p50_video_fps": 36.6,
+      "p90_video_fps": 60.4
+    },
+    "timing": {
+      "prepare_sec": 2.6,
+      "engine_build_sec": 0.0,
+      "infer_sec": 47.3,
+      "total_sec": 49.8
+    },
+    "prediction_sha256": "cf7b64b310ba73bd3bb56ca8c6d934f5fd8b7101da97169909203f01aa7105ad",
+    "timing_uncontaminated": false,
+    "event_metrics": {
+      "tp": 78,
+      "fp": 17,
+      "fn": 14,
+      "predictions": 99,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 4,
+      "precision": 0.8210526315789474,
+      "recall": 0.8478260869565217,
+      "f1": 0.8342245989304813
+    },
+    "scores": {
+      "accuracy_out_of_75": 62.02362804878049,
+      "performance_out_of_25": 22.355102040816327,
+      "total_out_of_100": 84.37873008959681,
+      "conservative_total_including_prepare": 83.27639421548814
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 15,
+        "fp": 5,
+        "fn": 6,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.75,
+        "recall": 0.7142857142857143,
+        "f1": 0.7317073170731707,
+        "accuracy_points": 18.29268292682927
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 32,
+        "fp": 12,
+        "fn": 6,
+        "predictions": 44,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 0,
+        "n_frames": 904,
+        "precision": 0.7272727272727273,
+        "recall": 0.8421052631578947,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 0,
+        "fn": 2,
+        "predictions": 33,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 1.0,
+        "recall": 0.9393939393939394,
+        "f1": 0.96875,
+        "accuracy_points": 24.21875
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  },
+  {
+    "batch": "full_v002_reverse",
+    "arm": "threeclass",
+    "entry": "participant.ds_unified_v001.solution:ThreeClassSolution",
+    "process_sec": 46.51235928758979,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 41.7,
+      "infer_fps": 50.6,
+      "avg_video_fps": 49.9,
+      "p50_video_fps": 51.4,
+      "p90_video_fps": 60.8
+    },
+    "timing": {
+      "prepare_sec": 2.7,
+      "engine_build_sec": 0.0,
+      "infer_sec": 41.7,
+      "total_sec": 44.4
+    },
+    "prediction_sha256": "f6650d2ce67617b5e7243b9bac7905990dccd7ad4ed08579b28490610a65eead",
+    "timing_uncontaminated": true,
+    "event_metrics": {
+      "tp": 78,
+      "fp": 16,
+      "fn": 14,
+      "predictions": 98,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 4,
+      "precision": 0.8297872340425532,
+      "recall": 0.8478260869565217,
+      "f1": 0.8387096774193549
+    },
+    "scores": {
+      "accuracy_out_of_75": 62.86674759108702,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 87.86674759108702,
+      "conservative_total_including_prepare": 86.64225779516866
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 31,
+        "fp": 12,
+        "fn": 7,
+        "predictions": 43,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 0,
+        "n_frames": 904,
+        "precision": 0.7209302325581395,
+        "recall": 0.8157894736842105,
+        "f1": 0.7654320987654321,
+        "accuracy_points": 19.1358024691358
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 0,
+        "fn": 2,
+        "predictions": 33,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 1.0,
+        "recall": 0.9393939393939394,
+        "f1": 0.96875,
+        "accuracy_points": 24.21875
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  },
+  {
+    "batch": "full_v002_reverse",
+    "arm": "baseline",
+    "entry": "participant.contact_position_v001.solution:Solution",
+    "process_sec": 45.775740657001734,
+    "performance": {
+      "total_frames": 2109,
+      "infer_sec": 41.3,
+      "infer_fps": 51.0,
+      "avg_video_fps": 50.4,
+      "p50_video_fps": 52.0,
+      "p90_video_fps": 61.0
+    },
+    "timing": {
+      "prepare_sec": 2.6,
+      "engine_build_sec": 0.0,
+      "infer_sec": 41.3,
+      "total_sec": 43.9
+    },
+    "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+    "timing_uncontaminated": true,
+    "event_metrics": {
+      "tp": 80,
+      "fp": 25,
+      "fn": 12,
+      "predictions": 110,
+      "valid_gt": 92,
+      "ignored_gt": 12,
+      "ignored_predictions": 5,
+      "precision": 0.7619047619047619,
+      "recall": 0.8695652173913043,
+      "f1": 0.8121827411167513
+    },
+    "scores": {
+      "accuracy_out_of_75": 61.4902170999732,
+      "performance_out_of_25": 25.0,
+      "total_out_of_100": 86.4902170999732,
+      "conservative_total_including_prepare": 85.53070801159981
+    },
+    "per_angle": [
+      {
+        "angle": "0度",
+        "n_videos": 5,
+        "tp": 16,
+        "fp": 4,
+        "fn": 5,
+        "predictions": 22,
+        "valid_gt": 21,
+        "ignored_gt": 5,
+        "ignored_predictions": 2,
+        "n_frames": 615,
+        "precision": 0.8,
+        "recall": 0.7619047619047619,
+        "f1": 0.7804878048780488,
+        "accuracy_points": 19.51219512195122
+      },
+      {
+        "angle": "45度",
+        "n_videos": 7,
+        "tp": 33,
+        "fp": 20,
+        "fn": 5,
+        "predictions": 54,
+        "valid_gt": 38,
+        "ignored_gt": 3,
+        "ignored_predictions": 1,
+        "n_frames": 904,
+        "precision": 0.6226415094339622,
+        "recall": 0.868421052631579,
+        "f1": 0.7252747252747253,
+        "accuracy_points": 18.13186813186813
+      },
+      {
+        "angle": "90度",
+        "n_videos": 3,
+        "tp": 31,
+        "fp": 1,
+        "fn": 2,
+        "predictions": 34,
+        "valid_gt": 33,
+        "ignored_gt": 4,
+        "ignored_predictions": 2,
+        "n_frames": 590,
+        "precision": 0.96875,
+        "recall": 0.9393939393939394,
+        "f1": 0.9538461538461539,
+        "accuracy_points": 23.846153846153847
+      }
+    ],
+    "rules": {
+      "frame_tolerance_inclusive": 1,
+      "pixel_tolerance_euclidean_inclusive": 50.0,
+      "matching": "Maximum-cardinality one-to-one matching to valid=true GT, per video.",
+      "angle_aggregation": "Pool TP/FP/FN within each angle, then sum 25 * F1_angle across 0/45/90.",
+      "ignore_policy_local_assumption": "After valid-GT matching, any unmatched prediction within ±1 frame and 50 px of any valid=false GT is ignored. Ignore regions may absorb multiple predictions. Prefer non-ignore predictions among maximum-TP solutions.",
+      "ignore_policy_limitation": "The public framework provides no official scorer or exact ignored-region matching implementation. This is a documented local assumption.",
+      "performance_formula": "1 + (fps - 1) * 24 / 49 for 1 <= fps <= 50; 25 for fps > 50; undefined below 1.",
+      "primary_timing": "Official framework performance.infer_fps; excludes prepare, includes decoding, solution, writing and runner overhead.",
+      "deadline_timing": "Official framework timing.total_sec, including prepare and engine build; <= 7200 seconds.",
+      "rounding": "Do not round F1 or intermediate scores; input FPS is already rounded by the official runner."
+    }
+  }
+]

@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-本分支的v006工作已收尾归档，源码保留在experiments/20261015_z_auto_trial/versions/v006，默认入口适配在experiments/20261015_v006_delivery/versions/v001。[收尾说明](experiments/20261015_v006_delivery/收尾说明.md)记录官方联合脚本完成、原历史对照失败及同引擎补充对照通过的边界。原始服务器日志尚未取回，不标正式提交验收全部完成。完整代码和6资产ZIP留在本地，路径/SHA见analysis/closeout_receipt.json；Git只含源码和小文档。原默认与已采用2D保持。用户指定的队友e05_z_gap_final已从main/eee0bb3接收，[审阅记录](experiments/20261015_e05_z_gap_audit/实验记录.md)建议其作为下一研发基线；本轮仅本地审阅，未合并或切换默认。
+当前采用[三分类完整候选](experiments/20261021_threeclass_candidate/README.md)，分支`threeclass-candidate-20261021`。完整源码在对应实验`versions/v001/participant`；权重及离线依赖从该README链接的Release下载。必须使用`participant.ds_unified_v001.solution:ThreeClassSolution`显式入口。公开本地87.866748、队友完整反序50.6FPS；不等于隐藏成绩或正式提交通过。篮球仍参考实现，队长镜像尚未更新。
 
 ### 历史候选复现记录（非当前交付入口）
 

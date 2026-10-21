@@ -1,0 +1,519 @@
+{
+  "reviewed_at": "2026-10-20T21:18:07.352356+08:00",
+  "scope": "Read-only review of completed runs; no new model, video or parameter experiment",
+  "evidence_files_checked": 293,
+  "invalid_evidence": [],
+  "arms": [
+    {
+      "run": "full_v001",
+      "arm": "baseline",
+      "entry": "participant.contact_position_v001.solution:Solution",
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "accuracy": 61.4902170999732,
+      "tp_fp_fn": [
+        80,
+        25,
+        12
+      ],
+      "fps": 50.2,
+      "prepare_sec": 2.9,
+      "infer_sec": 42.0,
+      "end_to_end_sec": 44.9,
+      "process_sec": 46.80937719903886,
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.00664817128815
+      },
+      "timing_uncontaminated_record": false,
+      "concurrent_gpu_evidence": [
+        {
+          "at": "2026-10-20T13:03:57.799133+00:00",
+          "other_pids": [
+            1122
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:02.836822+00:00",
+          "other_pids": [
+            1326
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:07.860054+00:00",
+          "other_pids": [
+            1851
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:12.883336+00:00",
+          "other_pids": [
+            2231
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:17.911398+00:00",
+          "other_pids": [
+            2769
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:22.943715+00:00",
+          "other_pids": [
+            3108
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:27.970929+00:00",
+          "other_pids": [
+            3750
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:32.994637+00:00",
+          "other_pids": [
+            4365
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:38.018622+00:00",
+          "other_pids": [
+            4737
+          ]
+        }
+      ],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "tp": 33,
+          "fp": 20,
+          "fn": 5,
+          "accuracy_points": 18.13186813186813
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 1,
+          "fn": 2,
+          "accuracy_points": 23.846153846153847
+        }
+      ]
+    },
+    {
+      "run": "full_v001",
+      "arm": "threeclass",
+      "entry": "participant.ds_unified_v001.solution:ThreeClassSolution",
+      "prediction_sha256": "f6650d2ce67617b5e7243b9bac7905990dccd7ad4ed08579b28490610a65eead",
+      "accuracy": 62.86674759108702,
+      "tp_fp_fn": [
+        78,
+        16,
+        14
+      ],
+      "fps": 51.2,
+      "prepare_sec": 2.4,
+      "infer_sec": 41.2,
+      "end_to_end_sec": 43.6,
+      "process_sec": 45.50021690502763,
+      "scores": {
+        "accuracy_out_of_75": 62.86674759108702,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.86674759108702,
+        "conservative_total_including_prepare": 87.06914414603928
+      },
+      "timing_uncontaminated_record": false,
+      "concurrent_gpu_evidence": [
+        {
+          "at": "2026-10-20T13:04:44.840636+00:00",
+          "other_pids": [
+            5450
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:54.891787+00:00",
+          "other_pids": [
+            6189
+          ]
+        },
+        {
+          "at": "2026-10-20T13:04:59.915801+00:00",
+          "other_pids": [
+            6564
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:04.939467+00:00",
+          "other_pids": [
+            7124
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:09.963325+00:00",
+          "other_pids": [
+            7631
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:14.990272+00:00",
+          "other_pids": [
+            8242
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:20.014142+00:00",
+          "other_pids": [
+            8702
+          ]
+        }
+      ],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "tp": 31,
+          "fp": 12,
+          "fn": 7,
+          "accuracy_points": 19.1358024691358
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "run": "full_v001",
+      "arm": "upstream",
+      "entry": "participant.z_peak_reference_v001.solution:Solution",
+      "prediction_sha256": "9baca4d421a9b3326a291e6542f7ae8748ced2d44e2702857e29a4adbc2b45b6",
+      "accuracy": 61.027725661872005,
+      "tp_fp_fn": [
+        80,
+        24,
+        12
+      ],
+      "fps": 44.5,
+      "prepare_sec": 2.4,
+      "infer_sec": 47.4,
+      "end_to_end_sec": 49.8,
+      "process_sec": 51.78856923803687,
+      "scores": {
+        "accuracy_out_of_75": 61.027725661872005,
+        "performance_out_of_25": 22.306122448979593,
+        "total_out_of_100": 83.33384811085159,
+        "conservative_total_including_prepare": 82.28049182857966
+      },
+      "timing_uncontaminated_record": false,
+      "concurrent_gpu_evidence": [
+        {
+          "at": "2026-10-20T13:05:30.572127+00:00",
+          "other_pids": [
+            9721
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:40.642552+00:00",
+          "other_pids": [
+            10496
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:45.666178+00:00",
+          "other_pids": [
+            10910
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:50.700892+00:00",
+          "other_pids": [
+            11481
+          ]
+        },
+        {
+          "at": "2026-10-20T13:05:55.724787+00:00",
+          "other_pids": [
+            11699
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:00.748661+00:00",
+          "other_pids": [
+            12040
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:05.771902+00:00",
+          "other_pids": [
+            12459
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:10.795039+00:00",
+          "other_pids": [
+            13099
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:15.821215+00:00",
+          "other_pids": [
+            13459
+          ]
+        }
+      ],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 15,
+          "fp": 5,
+          "fn": 6,
+          "accuracy_points": 18.29268292682927
+        },
+        {
+          "angle": "45度",
+          "tp": 34,
+          "fp": 18,
+          "fn": 4,
+          "accuracy_points": 18.88888888888889
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 1,
+          "fn": 2,
+          "accuracy_points": 23.846153846153847
+        }
+      ]
+    },
+    {
+      "run": "full_v001",
+      "arm": "combined",
+      "entry": "participant.ds_unified_v001.combined:Solution",
+      "prediction_sha256": "cf7b64b310ba73bd3bb56ca8c6d934f5fd8b7101da97169909203f01aa7105ad",
+      "accuracy": 62.02362804878049,
+      "tp_fp_fn": [
+        78,
+        17,
+        14
+      ],
+      "fps": 44.6,
+      "prepare_sec": 2.6,
+      "infer_sec": 47.3,
+      "end_to_end_sec": 49.8,
+      "process_sec": 51.979575634002686,
+      "scores": {
+        "accuracy_out_of_75": 62.02362804878049,
+        "performance_out_of_25": 22.355102040816327,
+        "total_out_of_100": 84.37873008959681,
+        "conservative_total_including_prepare": 83.27639421548814
+      },
+      "timing_uncontaminated_record": false,
+      "concurrent_gpu_evidence": [
+        {
+          "at": "2026-10-20T13:06:22.633908+00:00",
+          "other_pids": [
+            14158
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:27.671206+00:00",
+          "other_pids": [
+            14361
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:32.695222+00:00",
+          "other_pids": [
+            14924
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:37.717618+00:00",
+          "other_pids": [
+            15308
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:42.752215+00:00",
+          "other_pids": [
+            15849
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:47.775173+00:00",
+          "other_pids": [
+            16065
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:52.798192+00:00",
+          "other_pids": [
+            16406
+          ]
+        },
+        {
+          "at": "2026-10-20T13:06:57.826022+00:00",
+          "other_pids": [
+            16849
+          ]
+        },
+        {
+          "at": "2026-10-20T13:07:02.849369+00:00",
+          "other_pids": [
+            17508
+          ]
+        },
+        {
+          "at": "2026-10-20T13:07:07.872887+00:00",
+          "other_pids": [
+            17874
+          ]
+        }
+      ],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 15,
+          "fp": 5,
+          "fn": 6,
+          "accuracy_points": 18.29268292682927
+        },
+        {
+          "angle": "45度",
+          "tp": 32,
+          "fp": 12,
+          "fn": 6,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "run": "full_v002_reverse",
+      "arm": "threeclass",
+      "entry": "participant.ds_unified_v001.solution:ThreeClassSolution",
+      "prediction_sha256": "f6650d2ce67617b5e7243b9bac7905990dccd7ad4ed08579b28490610a65eead",
+      "accuracy": 62.86674759108702,
+      "tp_fp_fn": [
+        78,
+        16,
+        14
+      ],
+      "fps": 50.6,
+      "prepare_sec": 2.7,
+      "infer_sec": 41.7,
+      "end_to_end_sec": 44.4,
+      "process_sec": 46.51235928758979,
+      "scores": {
+        "accuracy_out_of_75": 62.86674759108702,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.86674759108702,
+        "conservative_total_including_prepare": 86.64225779516866
+      },
+      "timing_uncontaminated_record": true,
+      "concurrent_gpu_evidence": [],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "tp": 31,
+          "fp": 12,
+          "fn": 7,
+          "accuracy_points": 19.1358024691358
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "run": "full_v002_reverse",
+      "arm": "baseline",
+      "entry": "participant.contact_position_v001.solution:Solution",
+      "prediction_sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29",
+      "accuracy": 61.4902170999732,
+      "tp_fp_fn": [
+        80,
+        25,
+        12
+      ],
+      "fps": 51.0,
+      "prepare_sec": 2.6,
+      "infer_sec": 41.3,
+      "end_to_end_sec": 43.9,
+      "process_sec": 45.775740657001734,
+      "scores": {
+        "accuracy_out_of_75": 61.4902170999732,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.4902170999732,
+        "conservative_total_including_prepare": 85.53070801159981
+      },
+      "timing_uncontaminated_record": true,
+      "concurrent_gpu_evidence": [],
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "tp": 33,
+          "fp": 20,
+          "fn": 5,
+          "accuracy_points": 18.13186813186813
+        },
+        {
+          "angle": "90度",
+          "tp": 31,
+          "fp": 1,
+          "fn": 2,
+          "accuracy_points": 23.846153846153847
+        }
+      ]
+    }
+  ],
+  "v002_primary_total_delta": 1.3765304911138259,
+  "v002_including_prepare_total_delta": 1.1115497835688473,
+  "decision": "adopt_threeclass_as_recommended_pingpang_candidate; no default or submission deployment implied",
+  "remaining_limits": [
+    "public development evaluation, not hidden score",
+    "internal coverage not full F1",
+    "v001 timing_uncontaminated false retained; no clean repetition for rejected upstream/combined",
+    "single clean reverse pair supports this hardware/run, not general latency distribution"
+  ]
+}

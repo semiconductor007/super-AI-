@@ -1,0 +1,90 @@
+{
+  "finished_at": "2026-10-20T20:54:58.885654+08:00",
+  "status": "passed",
+  "tests_run": 12,
+  "failures": [],
+  "errors": [],
+  "elapsed_seconds": 0.07286333399997602,
+  "calls": {
+    "parent_prepare_stub": 22,
+    "parent_finish_stub": 19,
+    "real_numpy_mlp_calls": 10,
+    "real_existing_cpu_tcn_calls": 2
+  },
+  "observations": {
+    "inherited_reset_owner": "participant.z_auto_v001.solution",
+    "no_reference_decisions": 6,
+    "actual_fps_over_manifest": {
+      "manifest": 29,
+      "used": 29.97
+    },
+    "gate_exception_retry_contract": "Exception propagates; parent finished is already true. Same-video finish retry is not supported; a fresh reset permits another video/run.",
+    "prior_threeclass_audit_crosscheck": {
+      "internal_segments_all_metrics": 93,
+      "internal_deleted_event_identities": 47,
+      "public_event_decisions": 110
+    }
+  },
+  "real": [
+    "Gate frozen NPZ",
+    "feature builder",
+    "Landing",
+    "inherited reset chain",
+    "child prepare/finish",
+    "AND existing CPU TCN"
+  ],
+  "substituted": [
+    "parent prepare",
+    "parent finish",
+    "detector during reset",
+    "VideoCapture metadata",
+    "VideoPipeline construction"
+  ],
+  "upstream_model_forwards": 0,
+  "training": 0,
+  "complete_video_inference": 0,
+  "server_connections": 0,
+  "limitations": [
+    "Not complete GPU runtime verification",
+    "No decoder/process_frame execution",
+    "Synthetic missing observations validate interface only, not accuracy"
+  ],
+  "inputs": [
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/experiments/20261020_three_tracks_integration/versions/v001/participant/pingpang/participant/ds_unified_v001/gate.py",
+      "sha256": "1b80d9e4d9385a8bcdc8520a29b890d4f56a74830b2e2953e48023312560348b"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/experiments/20261020_three_tracks_integration/versions/v001/participant/pingpang/participant/ds_unified_v001/solution.py",
+      "sha256": "1b0f372e53037a0bdd2d2f22fbef9b636dd8658b3c33c95a88527962158e89d2"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/experiments/20261020_three_tracks_integration/versions/v001/participant/pingpang/participant/contact_pair_v001/features.py",
+      "sha256": "e69f2d9497780d27a0624ba462dd689bf982c824e431c58b420f2b6f1aa870e8"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/experiments/20261020_three_tracks_integration/versions/v001/participant/pingpang/participant/z_auto_v001/solution.py",
+      "sha256": "a8d898eaab07389c4e41ed70b6fdcfeeba9d872a7dbcaa3a4d4ceaa6bf551c26"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/experiments/20261020_three_tracks_integration/versions/v001/participant/pingpang/participant/e06_v001/solution.py",
+      "sha256": "c513d2d324bfc07aafe6869f1f0b81de03fb2129bfdf685baeda1bb96ca8641f"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/review/test_unified_lifecycle.py",
+      "sha256": "4202630567b5b1f96017e960d3e5aa63b046a8cc7625e97c328fcd16041dc567"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/input/project/experiments/20261018_event_selector_integration/runs/full_v001/candidate/diagnostics/v000047_events.json",
+      "sha256": "7db33dbaa80bc852596388bb97c22ecb5ab4890d31fa7dd13aacfb293bcedf36"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/input/project/participant/pingpang/public_data/manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    {
+      "path": "/Users/zhanghengtao/Documents/Codex/2026-09-28/qing/work/three_tracks_v002_20261020/input/project/experiments/20261018_event_selector_integration/runs/full_v001/candidate/predictions.jsonl",
+      "sha256": "76f4dce21e465d28473902c5f9f0b0630dddcbaa67974bd79df613f0ba863b29"
+    }
+  ]
+}
