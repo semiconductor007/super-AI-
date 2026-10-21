@@ -1,0 +1,96 @@
+{
+  "protocol": {
+    "created_at": "2026-10-21T20:43:21.421889+08:00",
+    "authorization": "User requests using existing Astra Ultra annotations without further labelling",
+    "post_hoc_metric": true,
+    "independent_blind_test": false,
+    "predictions_sha256": "6c3b6ee071a4c97319607d297d467ffd0c0ccf3100d6e70f9e769629f6b7748a",
+    "source_annotation_sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "source_code_sha256": "dfaaaa03c4536e8aeed5a1616316d51f35877c3d30d972e83cbf743b994f6c2e",
+    "assumption": "Existing annotation list is treated as complete outside its explicit uncertain/excluded intervals. Unmatched predictions there count as FP conditionally, not independently verified false events.",
+    "time_rule": "Same eligible event bags as prior coverage; no extra frame tolerance",
+    "xy_rule": "Existing x_estimate/y_estimate scaled from native dimensions to 1920x1080, Euclidean <=50 pixels; no prediction-based coordinate choice",
+    "ignore_rule": "Existing unknown/excluded event frames; missing XY GT also excluded for spatial metric only",
+    "aggregation": "Maximum one-to-one matching, pooled across clips and per original role. Not official angle-weighted score.",
+    "training": false,
+    "parameters_changed": false
+  },
+  "metrics": {
+    "time_interval": {
+      "original_development": {
+        "tp": 130,
+        "fp": 34,
+        "fn": 39,
+        "ignored_predictions": 12,
+        "eligible_gt": 169,
+        "missing_xy_gt": 0,
+        "predictions": 176,
+        "precision": 0.7926829268292683,
+        "recall": 0.7692307692307693,
+        "f1": 0.7807807807807807
+      },
+      "original_confirmation": {
+        "tp": 91,
+        "fp": 27,
+        "fn": 34,
+        "ignored_predictions": 21,
+        "eligible_gt": 125,
+        "missing_xy_gt": 0,
+        "predictions": 139,
+        "precision": 0.7711864406779662,
+        "recall": 0.728,
+        "f1": 0.7489711934156379
+      },
+      "combined": {
+        "tp": 221,
+        "fp": 61,
+        "fn": 73,
+        "ignored_predictions": 33,
+        "eligible_gt": 294,
+        "missing_xy_gt": 0,
+        "predictions": 315,
+        "precision": 0.7836879432624113,
+        "recall": 0.7517006802721088,
+        "f1": 0.7673611111111112
+      }
+    },
+    "time_interval_estimated_xy_50px": {
+      "original_development": {
+        "tp": 129,
+        "fp": 35,
+        "fn": 39,
+        "ignored_predictions": 12,
+        "eligible_gt": 168,
+        "missing_xy_gt": 1,
+        "predictions": 176,
+        "precision": 0.7865853658536586,
+        "recall": 0.7678571428571429,
+        "f1": 0.7771084337349398
+      },
+      "original_confirmation": {
+        "tp": 83,
+        "fp": 35,
+        "fn": 41,
+        "ignored_predictions": 21,
+        "eligible_gt": 124,
+        "missing_xy_gt": 1,
+        "predictions": 139,
+        "precision": 0.7033898305084746,
+        "recall": 0.6693548387096774,
+        "f1": 0.6859504132231405
+      },
+      "combined": {
+        "tp": 212,
+        "fp": 70,
+        "fn": 80,
+        "ignored_predictions": 33,
+        "eligible_gt": 292,
+        "missing_xy_gt": 2,
+        "predictions": 315,
+        "precision": 0.75177304964539,
+        "recall": 0.726027397260274,
+        "f1": 0.7386759581881533
+      }
+    }
+  }
+}
