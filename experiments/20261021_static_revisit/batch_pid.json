@@ -1,0 +1,21 @@
+{
+  "pid": 875,
+  "started_at": "2026-10-21T19:25:56.016004+08:00",
+  "command": [
+    "bash",
+    "-c",
+    "source \"$1\"; rc=$?; if [ \"$rc\" -eq 0 ]; then cd \"$2\" && python -B code/run_server_batch.py --input \"$3\" --trt-seed \"$4\"; rc=$?; fi; printf \"%s\\n\" \"$rc\" > \"$2/batch_exit_code.txt\"; exit \"$rc\"",
+    "static-revisit",
+    "/mnt/storage/competition_setup/env.sh",
+    "/mnt/storage/experiments/20261021_static_revisit",
+    "/mnt/storage/participant/pingpang/public_data",
+    "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v002_reverse/threeclass/trt_cache"
+  ],
+  "runtime_identity": "156 files matched frozen manifest",
+  "sequence": [
+    "current",
+    "prototype",
+    "prototype",
+    "current"
+  ]
+}

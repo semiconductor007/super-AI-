@@ -29,9 +29,13 @@
 
 ## 重现当前候选
 
-当前采用[三分类完整候选](experiments/20261021_threeclass_candidate/README.md)，分支`threeclass-candidate-20261021`。完整源码在对应实验`versions/v001/participant`；权重及离线依赖从该README链接的Release下载。必须使用`participant.ds_unified_v001.solution:ThreeClassSolution`显式入口。公开本地87.866748、队友完整反序50.6FPS；不等于隐藏成绩或正式提交通过。篮球仍参考实现，队长镜像尚未更新。
+当前本方研发候选为[固定位置反复伪球v001](experiments/20261021_static_revisit/README.md)，完整源码位于experiments/20261021_static_revisit/versions/v001/participant，显式入口participant.static_revisit_v001.solution:Solution。分支static-revisit-validation-20261021，运行源码冻结39a6ee0；四次完整公开对照通过，公开本地实际总分89.456845、53.2/58.3FPS，不是隐藏成绩。父三分类保留回退；9项权重/离线资产沿用父Release并按156文件manifest恢复，无新增模型。默认与队长镜像尚未切换。当前状态以STATUS首条为准，详细证据及历史运行差异见实验记录§8。
 
 ### 历史候选复现记录（非当前交付入口）
+
+以下v006文字为2026-10-15收尾时的历史记录：
+
+当前采用[三分类完整候选](experiments/20261021_threeclass_candidate/README.md)，分支`threeclass-candidate-20261021`。完整源码在对应实验`versions/v001/participant`；权重及离线依赖从该README链接的Release下载。必须使用`participant.ds_unified_v001.solution:ThreeClassSolution`显式入口。公开本地87.866748、队友完整反序50.6FPS；不等于隐藏成绩或正式提交通过。篮球仍参考实现，队长镜像尚未更新。
 
 先阅读 experiments/20261002_sg_timefit/实验记录.md。当前显式入口为participant.contact_lazy_v3.solution:Solution，按需姿态查询继承内层table_contact_v2模块与三个原有权重，不需要experiments/作为运行依赖。新配置为participant/pingpang/participant/configs/contact_lazy_v3.json，冻结v2配置哈希；三个权重位于同层weights/table_contact/，来源和SHA256见上一轮20261002_contact_geometry/analysis/packaged_weights.json。本轮没有训练或更换模型。篮球同名入口转接原官方参考Solution。
 

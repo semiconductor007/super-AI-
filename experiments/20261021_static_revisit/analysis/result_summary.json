@@ -1,21 +1,50 @@
 {
-  "status": "local_ready_server_validation_pending",
-  "adopted": false,
-  "public_precision_points_before": 62.86674759108702,
-  "public_precision_points_after": 63.86081525182135,
-  "deleted_public_tp": 0,
-  "deleted_public_fp": 4,
-  "public_source_run": "runs/local_v001",
-  "training_source_run": "runs/training_alignment_v002",
-  "training_videos": 88,
-  "training_segments": 137,
-  "old_v002_output_deletions": 0,
-  "trigger_observations": 5,
-  "trigger_video": "14_006",
-  "contract_checks": 31,
-  "new_gpu_forwards": 0,
-  "new_training_runs": 0,
-  "complete_inference_runs": 0,
-  "complete_fps": null,
-  "next_batch": "four full public runs: current, prototype, prototype, current"
+  "status": "full_validation_passed_research_candidate",
+  "adopted_as_research_candidate": true,
+  "default_entry_changed": false,
+  "runtime_source_commit": "39a6ee006af0e54ad2c03f48fffdfe8602f18f03",
+  "entry": "participant.static_revisit_v001.solution:Solution",
+  "local_cached_result": {
+    "before": 62.86674759108702,
+    "after": 63.86081525182135,
+    "deleted_fp": 4,
+    "deleted_tp": 0
+  },
+  "complete_current_result": {
+    "accuracy_points": 63.93736471861472,
+    "public_local_total": 88.93736471861472,
+    "tp_fp_fn": [
+      78,
+      13,
+      14
+    ],
+    "fps": [
+      56.3,
+      55.8
+    ]
+  },
+  "complete_candidate_result": {
+    "accuracy_points": 64.45684523809524,
+    "public_local_total": 89.45684523809524,
+    "tp_fp_fn": [
+      78,
+      11,
+      14
+    ],
+    "fps": [
+      53.2,
+      58.3
+    ]
+  },
+  "paired_accuracy_delta": 0.5194805194805241,
+  "full_inference_runs": 4,
+  "training_runs": 0,
+  "same_stream_replay_identical": true,
+  "both_repetitions_identical": true,
+  "runtime_post_sha_files": 156,
+  "evidence_archive_files": 195,
+  "protected66_data_used": false,
+  "historical_raw_drift_root_cause": "UNKNOWN",
+  "server_power": "Shutdown reminder given; actual state unknown; no further probes",
+  "next_gpu_task": null
 }

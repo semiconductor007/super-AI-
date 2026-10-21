@@ -1,0 +1,292 @@
+{
+  "scope": "public development full runs, not hidden evaluation",
+  "runs": [
+    {
+      "batch": "full_v001",
+      "arm": "baseline",
+      "prediction_sha256": "00f0fed7cd348729e6ab8d7337cb8ea75724362ae14dee031aa3ad430d6de9ec",
+      "scores": {
+        "accuracy_out_of_75": 63.93736471861472,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 88.93736471861472,
+        "conservative_total_including_prepare": 88.93736471861472
+      },
+      "counts": {
+        "tp": 78,
+        "fp": 13,
+        "fn": 14
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 37.4,
+        "infer_fps": 56.3,
+        "avg_video_fps": 55.6,
+        "p50_video_fps": 58.9,
+        "p90_video_fps": 72.5
+      },
+      "timing": {
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 37.4,
+        "total_sec": 40.4
+      },
+      "uncontaminated": true
+    },
+    {
+      "batch": "full_v001",
+      "arm": "static_revisit",
+      "prediction_sha256": "f3cbecbed4eafe046adc8af9977424034629866bdf4f3265c300a1b6b057ffd9",
+      "scores": {
+        "accuracy_out_of_75": 64.45684523809524,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 89.45684523809524,
+        "conservative_total_including_prepare": 89.3297755422924
+      },
+      "counts": {
+        "tp": 78,
+        "fp": 11,
+        "fn": 14
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 39.6,
+        "infer_fps": 53.2,
+        "avg_video_fps": 52.6,
+        "p50_video_fps": 54.9,
+        "p90_video_fps": 64.6
+      },
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.6,
+        "total_sec": 42.4
+      },
+      "uncontaminated": true
+    },
+    {
+      "batch": "full_v002_reverse",
+      "arm": "baseline",
+      "prediction_sha256": "00f0fed7cd348729e6ab8d7337cb8ea75724362ae14dee031aa3ad430d6de9ec",
+      "scores": {
+        "accuracy_out_of_75": 63.93736471861472,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 88.93736471861472,
+        "conservative_total_including_prepare": 88.93736471861472
+      },
+      "counts": {
+        "tp": 78,
+        "fp": 13,
+        "fn": 14
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 37.8,
+        "infer_fps": 55.8,
+        "avg_video_fps": 55.1,
+        "p50_video_fps": 54.4,
+        "p90_video_fps": 70.5
+      },
+      "timing": {
+        "prepare_sec": 2.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": 37.8,
+        "total_sec": 40.5
+      },
+      "uncontaminated": true
+    },
+    {
+      "batch": "full_v002_reverse",
+      "arm": "static_revisit",
+      "prediction_sha256": "f3cbecbed4eafe046adc8af9977424034629866bdf4f3265c300a1b6b057ffd9",
+      "scores": {
+        "accuracy_out_of_75": 64.45684523809524,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 89.45684523809524,
+        "conservative_total_including_prepare": 89.45684523809524
+      },
+      "counts": {
+        "tp": 78,
+        "fp": 11,
+        "fn": 14
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 36.2,
+        "infer_fps": 58.3,
+        "avg_video_fps": 57.4,
+        "p50_video_fps": 58.5,
+        "p90_video_fps": 75.9
+      },
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 36.2,
+        "total_sec": 38.9
+      },
+      "uncontaminated": true
+    }
+  ],
+  "same_stream": [
+    {
+      "batch": "full_v001",
+      "filter_replay_equals_complete_output": true,
+      "parent_accuracy_points": 63.93736471861472,
+      "filtered_accuracy_points": 64.45684523809524,
+      "parent_angle_tp_fp_fn": {
+        "0度": [
+          17,
+          4,
+          4
+        ],
+        "45度": [
+          30,
+          9,
+          8
+        ],
+        "90度": [
+          31,
+          0,
+          2
+        ]
+      },
+      "final_angle_tp_fp_fn": {
+        "0度": [
+          17,
+          4,
+          4
+        ],
+        "45度": [
+          30,
+          7,
+          8
+        ],
+        "90度": [
+          31,
+          0,
+          2
+        ]
+      },
+      "deleted": [
+        {
+          "video_id": "v000085",
+          "event": {
+            "frame_id": 165,
+            "x": 982.9534275248561,
+            "y": 447.8897174254317
+          },
+          "prior_label": "FP"
+        },
+        {
+          "video_id": "v000085",
+          "event": {
+            "frame_id": 185,
+            "x": 874.72977037347,
+            "y": 578.6700360916415
+          },
+          "prior_label": "FP"
+        }
+      ]
+    },
+    {
+      "batch": "full_v002_reverse",
+      "filter_replay_equals_complete_output": true,
+      "parent_accuracy_points": 63.93736471861472,
+      "filtered_accuracy_points": 64.45684523809524,
+      "parent_angle_tp_fp_fn": {
+        "0度": [
+          17,
+          4,
+          4
+        ],
+        "45度": [
+          30,
+          9,
+          8
+        ],
+        "90度": [
+          31,
+          0,
+          2
+        ]
+      },
+      "final_angle_tp_fp_fn": {
+        "0度": [
+          17,
+          4,
+          4
+        ],
+        "45度": [
+          30,
+          7,
+          8
+        ],
+        "90度": [
+          31,
+          0,
+          2
+        ]
+      },
+      "deleted": [
+        {
+          "video_id": "v000085",
+          "event": {
+            "frame_id": 165,
+            "x": 982.9534275248561,
+            "y": 447.8897174254317
+          },
+          "prior_label": "FP"
+        },
+        {
+          "video_id": "v000085",
+          "event": {
+            "frame_id": 185,
+            "x": 874.72977037347,
+            "y": 578.6700360916415
+          },
+          "prior_label": "FP"
+        }
+      ]
+    }
+  ],
+  "input_pairs": [
+    {
+      "batch": "full_v001",
+      "raw_detections_equal": true,
+      "current_output_equals_prototype_parent": true
+    },
+    {
+      "batch": "full_v002_reverse",
+      "raw_detections_equal": true,
+      "current_output_equals_prototype_parent": true
+    }
+  ],
+  "stability": {
+    "baseline": {
+      "predictions_identical": true,
+      "full_fps": [
+        56.3,
+        55.8
+      ],
+      "median_full_fps": 56.05,
+      "totals": [
+        88.93736471861472,
+        88.93736471861472
+      ]
+    },
+    "static_revisit": {
+      "predictions_identical": true,
+      "full_fps": [
+        53.2,
+        58.3
+      ],
+      "median_full_fps": 55.75,
+      "totals": [
+        89.45684523809524,
+        89.45684523809524
+      ]
+    }
+  },
+  "no_new_tp_deleted": true,
+  "all_timings_uncontaminated": true,
+  "complete_fps_at_least_50": true
+}
