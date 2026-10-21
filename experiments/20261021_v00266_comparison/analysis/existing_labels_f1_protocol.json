@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-10-21T21:21:05.491602+08:00",
+  "authorization": "User requests using existing Astra Ultra annotations without further labelling",
+  "post_hoc_metric": true,
+  "independent_blind_test": false,
+  "predictions_sha256": "184ad96b946ada474ef1a3510c8ca5b45749a5002f2c6975bbaf77e557810180",
+  "source_annotation_sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+  "source_code_sha256": "dfaaaa03c4536e8aeed5a1616316d51f35877c3d30d972e83cbf743b994f6c2e",
+  "assumption": "Existing annotation list is treated as complete outside its explicit uncertain/excluded intervals. Unmatched predictions there count as FP conditionally, not independently verified false events.",
+  "time_rule": "Same eligible event bags as prior coverage; no extra frame tolerance",
+  "xy_rule": "Existing x_estimate/y_estimate scaled from native dimensions to 1920x1080, Euclidean <=50 pixels; no prediction-based coordinate choice",
+  "ignore_rule": "Existing unknown/excluded event frames; missing XY GT also excluded for spatial metric only",
+  "aggregation": "Maximum one-to-one matching, pooled across clips and per original role. Not official angle-weighted score.",
+  "training": false,
+  "parameters_changed": false
+}
