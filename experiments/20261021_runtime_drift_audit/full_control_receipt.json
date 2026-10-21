@@ -1,0 +1,80 @@
+{
+  "purpose": "diagnostic only; no algorithm/default/framework modification",
+  "argv": [
+    "/opt/conda/envs/conda_env/bin/python",
+    "run.py",
+    "--input",
+    "/mnt/storage/participant/pingpang/public_data",
+    "--output",
+    "/mnt/storage/experiments/20261021_runtime_drift_audit/runs/no_cpu_simd_baseline",
+    "--solution",
+    "participant.ds_unified_v001.solution:ThreeClassSolution",
+    "--decoder",
+    "gpu",
+    "--timeout-sec",
+    "1200"
+  ],
+  "cwd": "/mnt/storage/experiments/20261021_static_revisit/versions/v001/participant/pingpang",
+  "ffmpeg_wrapper": "#!/bin/sh\nexec /usr/bin/ffmpeg -cpuflags 0 \"$@\"\n",
+  "engine_files": [
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v001/baseline/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v001/combined/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v001/threeclass/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v001/upstream/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v002_reverse/baseline/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261020_three_tracks_integration_codex_v001/runs/full_v002_reverse/threeclass/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261021_static_revisit/runs/full_v001/baseline/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261021_static_revisit/runs/full_v001/static_revisit/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261021_static_revisit/runs/full_v002_reverse/baseline/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    },
+    {
+      "path": "/mnt/storage/experiments/20261021_static_revisit/runs/full_v002_reverse/static_revisit/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "a450cbf1d75702bdf2e9c077a5d97a376b565df53160f2100e6fe632933ba8dc",
+      "bytes": 7287628
+    }
+  ],
+  "start": 1792583635.7889569,
+  "pid": 3769,
+  "end": 1792583679.2419958,
+  "exit_code": 0,
+  "scorer_exit_code": 0,
+  "scorer_stdout": "{\n  \"output\": \"/mnt/storage/experiments/20261021_runtime_drift_audit/runs/no_cpu_simd_baseline/score.json\",\n  \"scores\": {\n    \"accuracy_out_of_75\": 63.60273999374609,\n    \"performance_out_of_25\": 25.0,\n    \"total_out_of_100\": 88.6027399937461,\n    \"conservative_total_including_prepare\": 88.6027399937461\n  },\n  \"warnings\": []\n}\n",
+  "scorer_stderr": "",
+  "runtime_after_verified": true,
+  "gpu_after": ""
+}

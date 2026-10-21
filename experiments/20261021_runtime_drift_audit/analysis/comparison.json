@@ -1,0 +1,588 @@
+{
+  "source_archive_sha256": "6d6d4401eab44c1bc6c60b73a40c463badff442df1780df12c7ac9fc470e3ecd",
+  "parent_files_checked": 153,
+  "runtime_mismatches": [],
+  "public_manifest_equal": true,
+  "scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+  "timing_and_scores": [
+    {
+      "name": "teammate_reverse",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": 41.7,
+        "total_sec": 44.4
+      },
+      "fps": 50.6,
+      "decode_sum": 11.81,
+      "solution_sum": 28.73,
+      "scores": {
+        "accuracy_out_of_75": 62.86674759108702,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.86674759108702,
+        "conservative_total_including_prepare": 86.64225779516866
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "predictions": 22,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8,
+          "recall": 0.7619047619047619,
+          "f1": 0.7804878048780488,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 31,
+          "fp": 12,
+          "fn": 7,
+          "predictions": 43,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.7209302325581395,
+          "recall": 0.8157894736842105,
+          "f1": 0.7654320987654321,
+          "accuracy_points": 19.1358024691358
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "name": "full_v001/baseline",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 37.4,
+        "total_sec": 40.4
+      },
+      "fps": 56.3,
+      "decode_sum": 7.87,
+      "solution_sum": 28.57,
+      "scores": {
+        "accuracy_out_of_75": 63.93736471861472,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 88.93736471861472,
+        "conservative_total_including_prepare": 88.93736471861472
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 17,
+          "fp": 4,
+          "fn": 4,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8095238095238095,
+          "recall": 0.8095238095238095,
+          "f1": 0.8095238095238095,
+          "accuracy_points": 20.238095238095237
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 30,
+          "fp": 9,
+          "fn": 8,
+          "predictions": 39,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.7692307692307693,
+          "recall": 0.7894736842105263,
+          "f1": 0.7792207792207793,
+          "accuracy_points": 19.480519480519483
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "name": "full_v001/static_revisit",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.6,
+        "total_sec": 42.4
+      },
+      "fps": 53.2,
+      "decode_sum": 7.91,
+      "solution_sum": 30.8,
+      "scores": {
+        "accuracy_out_of_75": 64.45684523809524,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 89.45684523809524,
+        "conservative_total_including_prepare": 89.3297755422924
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 17,
+          "fp": 4,
+          "fn": 4,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8095238095238095,
+          "recall": 0.8095238095238095,
+          "f1": 0.8095238095238095,
+          "accuracy_points": 20.238095238095237
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 30,
+          "fp": 7,
+          "fn": 8,
+          "predictions": 37,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.8108108108108109,
+          "recall": 0.7894736842105263,
+          "f1": 0.8,
+          "accuracy_points": 20.0
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "name": "full_v002_reverse/static_revisit",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 36.2,
+        "total_sec": 38.9
+      },
+      "fps": 58.3,
+      "decode_sum": 7.45,
+      "solution_sum": 27.71,
+      "scores": {
+        "accuracy_out_of_75": 64.45684523809524,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 89.45684523809524,
+        "conservative_total_including_prepare": 89.45684523809524
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 17,
+          "fp": 4,
+          "fn": 4,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8095238095238095,
+          "recall": 0.8095238095238095,
+          "f1": 0.8095238095238095,
+          "accuracy_points": 20.238095238095237
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 30,
+          "fp": 7,
+          "fn": 8,
+          "predictions": 37,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.8108108108108109,
+          "recall": 0.7894736842105263,
+          "f1": 0.8,
+          "accuracy_points": 20.0
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "name": "full_v002_reverse/baseline",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": 37.8,
+        "total_sec": 40.5
+      },
+      "fps": 55.8,
+      "decode_sum": 7.5,
+      "solution_sum": 29.28,
+      "scores": {
+        "accuracy_out_of_75": 63.93736471861472,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 88.93736471861472,
+        "conservative_total_including_prepare": 88.93736471861472
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 17,
+          "fp": 4,
+          "fn": 4,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8095238095238095,
+          "recall": 0.8095238095238095,
+          "f1": 0.8095238095238095,
+          "accuracy_points": 20.238095238095237
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 30,
+          "fp": 9,
+          "fn": 8,
+          "predictions": 39,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.7692307692307693,
+          "recall": 0.7894736842105263,
+          "f1": 0.7792207792207793,
+          "accuracy_points": 19.480519480519483
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    },
+    {
+      "name": "diagnostic_no_cpu_simd",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 38.6,
+        "total_sec": 41.5
+      },
+      "fps": 54.6,
+      "decode_sum": 7.43,
+      "solution_sum": 30.09,
+      "scores": {
+        "accuracy_out_of_75": 63.60273999374609,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 88.6027399937461,
+        "conservative_total_including_prepare": 88.6027399937461
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 16,
+          "fp": 4,
+          "fn": 5,
+          "predictions": 22,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.8,
+          "recall": 0.7619047619047619,
+          "f1": 0.7804878048780488,
+          "accuracy_points": 19.51219512195122
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 31,
+          "fp": 9,
+          "fn": 7,
+          "predictions": 40,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.775,
+          "recall": 0.8157894736842105,
+          "f1": 0.7948717948717948,
+          "accuracy_points": 19.871794871794872
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 33,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 1.0,
+          "recall": 0.9393939393939394,
+          "f1": 0.96875,
+          "accuracy_points": 24.21875
+        }
+      ]
+    }
+  ],
+  "raw_drift": [
+    {
+      "video_id": "v000001_events",
+      "changed_rows": 98,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 0.8238284698371333,
+      "max_conf_difference": 0.01025390625
+    },
+    {
+      "video_id": "v000010_events",
+      "changed_rows": 97,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 1.9939357056792182,
+      "max_conf_difference": 0.01025390625
+    },
+    {
+      "video_id": "v000019_events",
+      "changed_rows": 136,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 1,
+      "max_xy_distance": 1.7232645152037662,
+      "max_conf_difference": 0.0146484375
+    },
+    {
+      "video_id": "v000028_events",
+      "changed_rows": 67,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 5.530456852791872,
+      "max_conf_difference": 0.01171875
+    },
+    {
+      "video_id": "v000037_events",
+      "changed_rows": 79,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 0.48410669557124636,
+      "max_conf_difference": 0.00390625
+    },
+    {
+      "video_id": "v000038_events",
+      "changed_rows": 138,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 1.8440614545163623,
+      "max_conf_difference": 0.0302734375
+    },
+    {
+      "video_id": "v000047_events",
+      "changed_rows": 55,
+      "detection_presence_changes": 1,
+      "confidence_gate_crossings": 1,
+      "max_xy_distance": 1.84422024623791,
+      "max_conf_difference": 0.0185546875
+    },
+    {
+      "video_id": "v000057_events",
+      "changed_rows": 123,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 2.4794202158118948,
+      "max_conf_difference": 0.0185546875
+    },
+    {
+      "video_id": "v000066_events",
+      "changed_rows": 81,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 1.889895003057411,
+      "max_conf_difference": 0.02001953125
+    },
+    {
+      "video_id": "v000075_events",
+      "changed_rows": 64,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 0.7027189789173894,
+      "max_conf_difference": 0.005859375
+    },
+    {
+      "video_id": "v000085_events",
+      "changed_rows": 169,
+      "detection_presence_changes": 3,
+      "confidence_gate_crossings": 5,
+      "max_xy_distance": 108.87390945433357,
+      "max_conf_difference": 0.09375
+    },
+    {
+      "video_id": "v000094_events",
+      "changed_rows": 70,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 3,
+      "max_xy_distance": 2.5564635670659617,
+      "max_conf_difference": 0.01904296875
+    },
+    {
+      "video_id": "v000095_events",
+      "changed_rows": 210,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 7.071708832595434,
+      "max_conf_difference": 0.01708984375
+    },
+    {
+      "video_id": "v000106_events",
+      "changed_rows": 145,
+      "detection_presence_changes": 2,
+      "confidence_gate_crossings": 1,
+      "max_xy_distance": 1.8290701125260966,
+      "max_conf_difference": 0.025390625
+    },
+    {
+      "video_id": "v000117_events",
+      "changed_rows": 161,
+      "detection_presence_changes": 0,
+      "confidence_gate_crossings": 0,
+      "max_xy_distance": 2.3024154569663247,
+      "max_conf_difference": 0.0322265625
+    }
+  ],
+  "event_count_changes": [
+    {
+      "video_id": "v000019",
+      "old": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1
+      },
+      "current": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    {
+      "video_id": "v000057",
+      "old": {
+        "tp": 6,
+        "fp": 1,
+        "fn": 1
+      },
+      "current": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 2
+      }
+    },
+    {
+      "video_id": "v000085",
+      "old": {
+        "tp": 6,
+        "fp": 7,
+        "fn": 0
+      },
+      "current": {
+        "tp": 6,
+        "fp": 4,
+        "fn": 0
+      }
+    }
+  ],
+  "historical_score_restored": false,
+  "protected_66_used": false
+}
