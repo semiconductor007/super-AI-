@@ -146,7 +146,7 @@ def main():
                    "ssh_connections": 0, "parameter_sweeps": 0}}
     assert all(x["matches"] for x in present), "Parent source mismatch"
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2)+"\n", encoding="utf-8", newline="\n")
     print(json.dumps({"status": result["status"], "schedule_cases": len(cases),
                       "parent_files_verified": len(present), "missing_assets": len(missing),
                       "output": str(args.output)}, ensure_ascii=False))
