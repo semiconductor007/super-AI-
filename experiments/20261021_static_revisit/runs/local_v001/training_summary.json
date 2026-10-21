@@ -1,0 +1,712 @@
+{
+  "scope": "original 88 training videos only; old V002 normalized raw-feature mechanism probe, not current-chain evaluation",
+  "input_format": "select permitted IDs before decoding segment objects or opening feature arrays; skip protected inventory bodies",
+  "allowed_video_count": 88,
+  "visited_video_count": 88,
+  "segments": 137,
+  "feature_files_opened": 137,
+  "protected_feature_files_opened": 0,
+  "protected_label_objects_decoded": 0,
+  "trigger_observations": 5,
+  "old_v002_outputs": 559,
+  "old_v002_output_deletions": 0,
+  "trigger_observations_within_one_frame_of_landing_label": 0,
+  "limitations": [
+    "Old cached selected output is not current three-class output",
+    "Feature float32 coordinates; not a strict raw-diagnostic replay",
+    "Unmatched outputs are unknown, not false positives",
+    "Training observations and labels cannot prove independent generalization"
+  ],
+  "inputs": {
+    "split_sha256": "917dac17a08c0fac41ed4ed9c2f6159be34fb1bcd7cebb54bd9d4c955a396957",
+    "protected_ids_sha256": "c9d16a38d4a8368d27336f7abce8394ffa09cf520388ec1041012e00e07dfa8e",
+    "inventory_sha256": "936ba6cd41315e3f8848422a9e151df71f11e900598b833a14a50f9cfd339d6b"
+  },
+  "opened_feature_manifest": [
+    {
+      "video_id": "00_001",
+      "segment_id": "00_001__s000",
+      "sha256": "ccf3fa494a6c994484eb273cfdc589a905e32af96bfb930d3b828dc12b0bd523"
+    },
+    {
+      "video_id": "00_001",
+      "segment_id": "00_001__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "00_002",
+      "segment_id": "00_002__s000",
+      "sha256": "f096d33541377f895b7eaaa87f2573f99e62dda555446fc80a7d6dcd98840373"
+    },
+    {
+      "video_id": "00_002",
+      "segment_id": "00_002__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "00_003",
+      "segment_id": "00_003__s000",
+      "sha256": "0aae9d48fe413c84bef249363150263e3e82b91a74fcd1afaef6f00a3c8617c9"
+    },
+    {
+      "video_id": "00_003",
+      "segment_id": "00_003__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "00_004",
+      "segment_id": "00_004__s000",
+      "sha256": "32efb5696502fccc3e99ee2999ca4dd256fbb7b5e22f61211bf269f5bd1d3104"
+    },
+    {
+      "video_id": "00_005",
+      "segment_id": "00_005__s000",
+      "sha256": "49046775101e6e6545175eb0e448ee5173d80b803dd3b826f0150ef9b0357a9e"
+    },
+    {
+      "video_id": "00_006",
+      "segment_id": "00_006__s000",
+      "sha256": "52a9ef34fe1979b44a8fd7cd31b484fa253d0dd2e433b233a6f14c9e56999ebb"
+    },
+    {
+      "video_id": "00_006",
+      "segment_id": "00_006__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "00_007",
+      "segment_id": "00_007__s000",
+      "sha256": "25ad2e847466e3abf163938b3c6e7b0bb9eeffac9e480fb01e173cd772924c52"
+    },
+    {
+      "video_id": "00_007",
+      "segment_id": "00_007__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "01_001",
+      "segment_id": "01_001__s000",
+      "sha256": "c97ad8549fed834fb62be7a19e5a7e7901b3c3312ae44888c9caf23f09e501c2"
+    },
+    {
+      "video_id": "01_001",
+      "segment_id": "01_001__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "01_002",
+      "segment_id": "01_002__s000",
+      "sha256": "5c0b8e18771e389f7a9b5239b53537ca1f0542f2e6766dd99342f06a67d72b9e"
+    },
+    {
+      "video_id": "01_003",
+      "segment_id": "01_003__s000",
+      "sha256": "55a81f900ef6be585608a5750e071d3b89a8870ddf4b6c0098050aa0608855b3"
+    },
+    {
+      "video_id": "01_004",
+      "segment_id": "01_004__s000",
+      "sha256": "629e1a320e517e790efc362a68b256960a4d06f9571365795e1c3c6e6da62817"
+    },
+    {
+      "video_id": "01_005",
+      "segment_id": "01_005__s000",
+      "sha256": "2bb8be3769061d2e3eeac5440cbe3ecf33885a9f88fdfd4f09c3d5f86471bcfe"
+    },
+    {
+      "video_id": "01_006",
+      "segment_id": "01_006__s000",
+      "sha256": "864e0411e1a0f2a9372bea34c07669381bb214af0bd60cae78d29043a5c175cc"
+    },
+    {
+      "video_id": "01_007",
+      "segment_id": "01_007__s000",
+      "sha256": "2facea6eaf9092b57250cf690e9cde2c08b7a8543a688e32098af16e93324748"
+    },
+    {
+      "video_id": "05_001",
+      "segment_id": "05_001__s000",
+      "sha256": "d18afaf40ad01cdb4c8098df147a927dbc088c313eab7444a8d2d38971d94efa"
+    },
+    {
+      "video_id": "10_001",
+      "segment_id": "10_001__s000",
+      "sha256": "1feced8a52758583c63cea5da13dcfcc4ed7bdb235af5d4b5894948ebaa20fde"
+    },
+    {
+      "video_id": "10_002",
+      "segment_id": "10_002__s000",
+      "sha256": "dc0e42980f3abc9ba3e1f4f10f8064d502a31cfd4dcfa929414f78335a2e6ffa"
+    },
+    {
+      "video_id": "10_002",
+      "segment_id": "10_002__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "10_003",
+      "segment_id": "10_003__s000",
+      "sha256": "c063c8d333df91a4194d0bb9cd08f67ac2834ba031f6233134268d799088017b"
+    },
+    {
+      "video_id": "10_004",
+      "segment_id": "10_004__s000",
+      "sha256": "ca10f8a3040dc46293f5f0a0a7dbe9231282502eddb6bbb86fda84fb4f139ec1"
+    },
+    {
+      "video_id": "10_005",
+      "segment_id": "10_005__s000",
+      "sha256": "1920749309749dc0854bb57703eeb719f4635cea08b0250123dea6de6ed9a446"
+    },
+    {
+      "video_id": "10_006",
+      "segment_id": "10_006__s000",
+      "sha256": "444e78d8d20e789bfdb512d13ca73d02c1c66383a207bd881af350200098c945"
+    },
+    {
+      "video_id": "10_006",
+      "segment_id": "10_006__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "10_007",
+      "segment_id": "10_007__s000",
+      "sha256": "39127231a7cf43fd2b7014c5de8409708ffe5bb77b7f7f853d3f71e6c1456257"
+    },
+    {
+      "video_id": "13_001",
+      "segment_id": "13_001__s000",
+      "sha256": "84cd393fadc24a430ab46f800740f897d2950a6685534ac1ae6a277c0b1d765c"
+    },
+    {
+      "video_id": "13_002",
+      "segment_id": "13_002__s000",
+      "sha256": "47aadadc451db48652dd79bbb3d4595e9062ca862f82581bfa28cdeb23df1a05"
+    },
+    {
+      "video_id": "13_003",
+      "segment_id": "13_003__s000",
+      "sha256": "2ff8d858938f7fafca14bcbc9749ec8a0cc11c289c1197c6f8535323be639db5"
+    },
+    {
+      "video_id": "13_004",
+      "segment_id": "13_004__s000",
+      "sha256": "c326e911d371f796d8397e62beaf37ba26ef674c4884e0c756f7d380621f6a56"
+    },
+    {
+      "video_id": "13_005",
+      "segment_id": "13_005__s000",
+      "sha256": "dfdaa44e5b618a6ab34ee4677868f98945ad41e9b87eb35123b94c2b360a7129"
+    },
+    {
+      "video_id": "13_006",
+      "segment_id": "13_006__s000",
+      "sha256": "b4fa9b01e0cd29999609753a62e4579f2b4d9879f29a0ba44920516e0945fae6"
+    },
+    {
+      "video_id": "13_007",
+      "segment_id": "13_007__s000",
+      "sha256": "26502b59f6008dcaea4eb4c260136126a9ac86cb98f3d8b048a2c1f75ff82e8f"
+    },
+    {
+      "video_id": "14_001",
+      "segment_id": "14_001__s000",
+      "sha256": "492602df228c241d0c16a39a61ebf0501a15e67652bb3a97f2f07e44b03a70bc"
+    },
+    {
+      "video_id": "14_001",
+      "segment_id": "14_001__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "14_002",
+      "segment_id": "14_002__s000",
+      "sha256": "4a705f8f04b83e39f38497f6ba007556d4f08c044b891186230b97c81c903265"
+    },
+    {
+      "video_id": "14_002",
+      "segment_id": "14_002__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "14_003",
+      "segment_id": "14_003__s000",
+      "sha256": "e0ba638c5672212b513adcb405c16e0bfa4307bc8329ebdd2987905a9d0186cc"
+    },
+    {
+      "video_id": "14_003",
+      "segment_id": "14_003__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "14_004",
+      "segment_id": "14_004__s000",
+      "sha256": "8f360ab26eb5e4db352fe92dd586e6afb2e2891d1b2cc30c73e8f48d4a866c10"
+    },
+    {
+      "video_id": "14_004",
+      "segment_id": "14_004__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "14_005",
+      "segment_id": "14_005__s000",
+      "sha256": "a37e5db2fc6a09da0ec8c6d9bbb01ec20ff9d149b0f019d01acc2b8b8fdb2061"
+    },
+    {
+      "video_id": "14_006",
+      "segment_id": "14_006__s000",
+      "sha256": "d00d7820a7f58766d6787ebeb33cf19f61e0029c2a95743cd529a02a7f418b1b"
+    },
+    {
+      "video_id": "14_006",
+      "segment_id": "14_006__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "14_007",
+      "segment_id": "14_007__s000",
+      "sha256": "d99051cc23fff2a725f3a6a9709ad16b0cc654abe65f8e63ed78eef9223887de"
+    },
+    {
+      "video_id": "15_001",
+      "segment_id": "15_001__s000",
+      "sha256": "4d0dea683e8e0f499321317f3cae3d15e5e6144a5280d3cc200d1523e6196fa7"
+    },
+    {
+      "video_id": "15_001",
+      "segment_id": "15_001__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "15_002",
+      "segment_id": "15_002__s000",
+      "sha256": "e222c1ce86cb324471336f7d349d0a1b2b090d8ef623b62e8e64884c9fd8fac1"
+    },
+    {
+      "video_id": "15_002",
+      "segment_id": "15_002__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "15_003",
+      "segment_id": "15_003__s000",
+      "sha256": "622c629a7a26206e389b1ebefa782d5e5cb06dfb4f552410e1152136f119959f"
+    },
+    {
+      "video_id": "15_004",
+      "segment_id": "15_004__s000",
+      "sha256": "9a80d5f704b72347ac9e4c7cb0a2fd8474035fafcb3d4f317bb58925fac16220"
+    },
+    {
+      "video_id": "15_004",
+      "segment_id": "15_004__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "15_005",
+      "segment_id": "15_005__s000",
+      "sha256": "167d6281ac50032c2f75b2d5db91ad70d7ceb68b04b7a00ceada33a5866e296f"
+    },
+    {
+      "video_id": "15_006",
+      "segment_id": "15_006__s000",
+      "sha256": "97b159a3fdf16b2179145f9db3c109a01ded4d802335711d9f09d1f0040b2c52"
+    },
+    {
+      "video_id": "15_007",
+      "segment_id": "15_007__s000",
+      "sha256": "fff68a81b605c355ab0d25a85aba5a2f1f97c4741e3b0658f0c4da61a185486c"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s000",
+      "sha256": "358a600e47088e5b8a5b4141b7b7155350a8927cbb43544add27dc687bfc3df8"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s001",
+      "sha256": "fd145b580b6d67560d9a27e3176e58a6ded6d142f4a881f0000980929ceb7668"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s002",
+      "sha256": "122b17df06ee66f8a3124b4ccbe03b89dc05e09cd2764d2ecc978833a2990e7c"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s003",
+      "sha256": "ab52bb0624c58e53cecb6d7c575fb14ef60004f3232445a704ed9b6bd165e56f"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s004",
+      "sha256": "ae21141fc39e2300cc8a345f4f2f97ad2a2d6ddb86e5f1f812817e2deaf04873"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s005",
+      "sha256": "5edd4f5369d190e221646991a016d9fea130f3fddbab80e8c5c8401bfc547cc1"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s006",
+      "sha256": "3ded690f6a5b87eec847d9acea2075b4ad7d3aecfeba6b896fdb8879105a1789"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s007",
+      "sha256": "1378783803ced9db0a82e0a490a910e4cbe6f080c855c3c1cca9bfd0872344e5"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s008",
+      "sha256": "dbcff33b05c008bc9f05f69ea01b0c6083e1caf982cede14b7a480980b04f476"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s009",
+      "sha256": "f9e2c40881787e542ef0408547290dd7a5efaa54ca8869511a291acc34a50bb3"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s010",
+      "sha256": "3581ab1e538196ecc9e04b7dbc6c2043692e48b45a97ac08a6694607df0af99c"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s011",
+      "sha256": "40a7cd6a7862c85edc22d7f16269a2e3195c9f64a6fca42e74786208888df3bb"
+    },
+    {
+      "video_id": "16_001",
+      "segment_id": "16_001__s012",
+      "sha256": "4938534d9e7eb46b8c85d124a07e211844e176d5caf027f977efd9ba98a86c93"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s000",
+      "sha256": "9efa25ccf29936d15307a9132fbd80444ba2a0e417c4108cf62d095d025fb76d"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s001",
+      "sha256": "4b884df19f49f87c24fb680190fbd9b59c6d183c49218adc5583eba12e4c6785"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s002",
+      "sha256": "d986d6622df888d854d7f5d9929833742bea9225f84fdb2efe9212433c53a156"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s003",
+      "sha256": "342de336f8ba55f408e51595924867f56317a36c12219686903541d33b9ba143"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s004",
+      "sha256": "4d6742f10ab7b04a12b43bb4a63ada0e2dd8749dec64a9cb13de0fc5fbd6c7ee"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s005",
+      "sha256": "fc5d99d6d38194ed17e826c629583eea323ee00af3c3a9ae119dc38d440d0ec7"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s006",
+      "sha256": "e188897f2062e4a327b833b9ac154ca58396c08c991f8727c22903d085880213"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s007",
+      "sha256": "28e9ae56f3a6d2d9eaeaf2b2d7e11519dd2b6d9a1f81e8bab7c7a217628900c0"
+    },
+    {
+      "video_id": "16_002",
+      "segment_id": "16_002__s008",
+      "sha256": "8e905b43b067f1c7548f58d427dc053821079a12484e4fdde05c387b1670a7af"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s000",
+      "sha256": "da6c624288ba43f1cb56f660ce2ac8b4b01544581a9cc1e526a216801a18bafe"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s001",
+      "sha256": "dd595c076a8cd41a71381af2e7be1033445834ea0a6a03cc3646888588500e5b"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s002",
+      "sha256": "142f5c81016196d6569e079305f1a18f950d88c510878d48ffa5f45a0583b60a"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s003",
+      "sha256": "d55dab2ca986a66590ba053b6021514ba51883ac6bd41b537d38800dc03843c6"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s004",
+      "sha256": "570a05e41853e51fa7f734cc80841dd807f925520aabcda27d6dc48f9553cf23"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s005",
+      "sha256": "3552b2f1eb350558dfc93c1f22f642014211d3b346848e4ed03309eee9df4157"
+    },
+    {
+      "video_id": "16_003",
+      "segment_id": "16_003__s006",
+      "sha256": "da5d8844ecc985fe0db6e5e00b44fc047453b543f2378d3a366cbf59f66a0473"
+    },
+    {
+      "video_id": "16_004",
+      "segment_id": "16_004__s000",
+      "sha256": "21593c3f7afaf5d05b36204f98a570dc852ff99421a867a3cbf002a03b7b7cf5"
+    },
+    {
+      "video_id": "16_004",
+      "segment_id": "16_004__s001",
+      "sha256": "70f8d55df3eef64eabaee3c7dc946b88ac6cd90a919ecaa87c267094b50b05de"
+    },
+    {
+      "video_id": "16_004",
+      "segment_id": "16_004__s002",
+      "sha256": "74ec8c54729c2d0942a06396a4777237c19f6c23cfd6408e8c63722c022c72db"
+    },
+    {
+      "video_id": "16_004",
+      "segment_id": "16_004__s003",
+      "sha256": "a4097885135e3b55f40e3ef7bfaef265c620821237d5d2789b15940320ad376d"
+    },
+    {
+      "video_id": "17_001",
+      "segment_id": "17_001__s000",
+      "sha256": "0bbe08e2a0ccf88e8ac255c154599240ee7ac7022b877515b8406c976de61599"
+    },
+    {
+      "video_id": "17_002",
+      "segment_id": "17_002__s000",
+      "sha256": "c284aeed0768a69d38fed4daeab8b4c7feeb31a9ef97005119caa50f8ac354af"
+    },
+    {
+      "video_id": "18_001",
+      "segment_id": "18_001__s000",
+      "sha256": "31c06e7dbff02758ed6ecda52c5a4a44ddd941abe69957ccf7f1f3cae3f78f5d"
+    },
+    {
+      "video_id": "18_002",
+      "segment_id": "18_002__s000",
+      "sha256": "d89d0ba6a40c6a83abc02f1af3d58a9a908b1e08e3e8ca24a2716fc2c1fe16e5"
+    },
+    {
+      "video_id": "18_003",
+      "segment_id": "18_003__s000",
+      "sha256": "eccb40192ba5e7873338fef38a4ea177895c77f5497096deb745c899c20f4863"
+    },
+    {
+      "video_id": "18_004",
+      "segment_id": "18_004__s000",
+      "sha256": "bfe265e37517c394347eab6905e9c9da0c6ce3a653cff56fb9a3924409bd8a17"
+    },
+    {
+      "video_id": "18_005",
+      "segment_id": "18_005__s000",
+      "sha256": "0351b91c5a0f7c7a2a8fda9377d723db9b54064e9eda5c90448119f7dd94d1ec"
+    },
+    {
+      "video_id": "18_006",
+      "segment_id": "18_006__s000",
+      "sha256": "205d6ea4765d466d13dec4633583a0cce4f14defdfc72d7ff134b9c790b58bda"
+    },
+    {
+      "video_id": "18_007",
+      "segment_id": "18_007__s000",
+      "sha256": "2bf2eff9d182d1263e7d2e8b8c4c64acf9241ae9a6afcb3cd99f4188780cfee8"
+    },
+    {
+      "video_id": "19_001",
+      "segment_id": "19_001__s000",
+      "sha256": "160f4b29e1871b3b342519fe2933e39969fea82e591264feaef10461d115a820"
+    },
+    {
+      "video_id": "19_001",
+      "segment_id": "19_001__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "19_002",
+      "segment_id": "19_002__s000",
+      "sha256": "7cd6c67ee82812bda5956c5ac32aa951705d35560bd124fba43564d15e2898c7"
+    },
+    {
+      "video_id": "19_003",
+      "segment_id": "19_003__s000",
+      "sha256": "87be1648d656090b84c6f9b0d362a8d58137922db7f714072a3b6b46fffb3b52"
+    },
+    {
+      "video_id": "19_004",
+      "segment_id": "19_004__s000",
+      "sha256": "390e5465df9fa0f6dcf8659df11fa64cf120e63d2572992b93b29793f75dad4d"
+    },
+    {
+      "video_id": "19_005",
+      "segment_id": "19_005__s000",
+      "sha256": "625a27bf2d6f3f195535dd67e98932e04f63f3c82d26a6f3ed1a7aaeb51870c5"
+    },
+    {
+      "video_id": "19_006",
+      "segment_id": "19_006__s000",
+      "sha256": "546a8296dd7836434c149660521c18054cd3fca6002de072d2994a96c97ef7ef"
+    },
+    {
+      "video_id": "19_007",
+      "segment_id": "19_007__s000",
+      "sha256": "8c6a4b96681b08f38aad46e1aa6fd30d435b9f9bfddd03f71fa8bba92fb8959e"
+    },
+    {
+      "video_id": "20_001",
+      "segment_id": "20_001__s000",
+      "sha256": "414f406fca1038bcc9449384e7b74a747dc813fb1e08332bfc5af7798ac29988"
+    },
+    {
+      "video_id": "20_002",
+      "segment_id": "20_002__s000",
+      "sha256": "a6bcc1978d8bacf9a3990af8220bd742da9dae6bfa5f519a1cbc0b09971ad23f"
+    },
+    {
+      "video_id": "20_003",
+      "segment_id": "20_003__s000",
+      "sha256": "ebf71d73c146354beb64422d19b51ece2be9227f68129ebb3336aca685a8b188"
+    },
+    {
+      "video_id": "20_004",
+      "segment_id": "20_004__s000",
+      "sha256": "f8d073443226d2fcba5c036cc07e83c9d407149939ce0ebbcf2674447b75f4c5"
+    },
+    {
+      "video_id": "21_001",
+      "segment_id": "21_001__s000",
+      "sha256": "534804ec5f7e01e1ecdaa5df4cbc4a98efb2d7e5cf141824c96decd3354bd305"
+    },
+    {
+      "video_id": "21_002",
+      "segment_id": "21_002__s000",
+      "sha256": "04c5f0928f9df07ab2724b6d4aedc2a9efdaf58f3d5d7c11309baee8e6c47041"
+    },
+    {
+      "video_id": "21_003",
+      "segment_id": "21_003__s000",
+      "sha256": "f8c195c5eabd0e7fc317f39dbb69bad060f042beb3eafe5b2854721cef3ac4f2"
+    },
+    {
+      "video_id": "21_004",
+      "segment_id": "21_004__s000",
+      "sha256": "da36086ff7c3555f013b6589456ecdea8b077e920a6223e1717162b4fdecb09c"
+    },
+    {
+      "video_id": "21_004",
+      "segment_id": "21_004__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "21_005",
+      "segment_id": "21_005__s000",
+      "sha256": "00df3bbc8bedad2725a613349a8e6400edce58142b3bced2422f8ff81adcf8aa"
+    },
+    {
+      "video_id": "21_006",
+      "segment_id": "21_006__s000",
+      "sha256": "19976cd7c413283cecfb41301872dfde132e94e27003dcc8f956c010a4d4749b"
+    },
+    {
+      "video_id": "21_007",
+      "segment_id": "21_007__s000",
+      "sha256": "09ee2b035431be6897d687624f3189750327e4f59e39153be42db4c54c89296a"
+    },
+    {
+      "video_id": "23_001",
+      "segment_id": "23_001__s000",
+      "sha256": "5682acfd1ec65fe98787fe16b3038c9363de264a0f27ec3d8efc86a8c23eb559"
+    },
+    {
+      "video_id": "23_002",
+      "segment_id": "23_002__s000",
+      "sha256": "6285a10df81adaa835d586aef4b25e0499c41f29acd91f0eb5c97a83d1097a96"
+    },
+    {
+      "video_id": "23_003",
+      "segment_id": "23_003__s000",
+      "sha256": "06594cd4d91c2d9902d9f24208e145a26b14eee8bd756b1c6f44f02cfcbe0d49"
+    },
+    {
+      "video_id": "23_004",
+      "segment_id": "23_004__s000",
+      "sha256": "db28e7eb6998de7eefaa81d8d483c3da12f40638687162e0e22c0edf8ccac4f1"
+    },
+    {
+      "video_id": "23_004",
+      "segment_id": "23_004__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "23_005",
+      "segment_id": "23_005__s000",
+      "sha256": "621242b9c62cfb5844040386cfbc83f61a9077f50bef1a4c4d97cfc91c576c92"
+    },
+    {
+      "video_id": "23_006",
+      "segment_id": "23_006__s000",
+      "sha256": "9a8ef23388e7ad883839b06cea57b26067d28bc4c20318ccd1dad54e64ff8fb6"
+    },
+    {
+      "video_id": "23_006",
+      "segment_id": "23_006__s001",
+      "sha256": "a5ff7ba94d05f182f9eaed3a88d17f50c36588e7ac831a13a90eeb73a5f66673"
+    },
+    {
+      "video_id": "23_007",
+      "segment_id": "23_007__s000",
+      "sha256": "ce7d51bcbbcf54a9175d0649d0bcb9325ead82b12d9f8596c6cd0134a0011279"
+    },
+    {
+      "video_id": "24_001",
+      "segment_id": "24_001__s000",
+      "sha256": "bbef87519513d73688217ea6714f7d483bc2349b0a1358bb234347702e7d8b42"
+    },
+    {
+      "video_id": "24_002",
+      "segment_id": "24_002__s000",
+      "sha256": "5ed39404d13e7417d08783793152b899b055fa6702dc3557ff6966ca9b566625"
+    },
+    {
+      "video_id": "24_003",
+      "segment_id": "24_003__s000",
+      "sha256": "64430b281541847a6af4b08a679e612be6907c04ee2eefc87553550a7e8ab93a"
+    },
+    {
+      "video_id": "24_004",
+      "segment_id": "24_004__s000",
+      "sha256": "1def864696795847c1bca315da5060edccd9fcc9b697bc75b471397a30c581d1"
+    },
+    {
+      "video_id": "24_005",
+      "segment_id": "24_005__s000",
+      "sha256": "815a48b3a543f8ceae8d4696ffcb42b23b4ca32df5e19ad7f0d610c1732c40f8"
+    },
+    {
+      "video_id": "24_006",
+      "segment_id": "24_006__s000",
+      "sha256": "60267a25910f80f89c48f679c8051073ff84427796238b9ba746e97704b9bdd7"
+    },
+    {
+      "video_id": "24_007",
+      "segment_id": "24_007__s000",
+      "sha256": "6cf2af9460fdcb70be05a6e98da2ac6891c322edf9db09563935b836c40ae63f"
+    }
+  ]
+}
