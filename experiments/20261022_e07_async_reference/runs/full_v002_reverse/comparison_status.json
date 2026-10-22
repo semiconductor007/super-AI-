@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "started_at": "2026-10-22T02:41:20.923307+00:00",
+  "pid": 1061,
+  "entries": {
+    "async_reference": "participant.e07_async_reference_v001.solution:Solution",
+    "baseline": "participant.ds_unified_v001.solution:ThreeClassSolution"
+  },
+  "completed": [
+    {
+      "arm": "async_reference",
+      "entry": "participant.e07_async_reference_v001.solution:Solution",
+      "process_sec": 37.575731525197625,
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 33.1,
+        "infer_fps": 63.8,
+        "avg_video_fps": 63.6,
+        "p50_video_fps": 67.4,
+        "p90_video_fps": 78.2
+      },
+      "timing": {
+        "prepare_sec": 2.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.1,
+        "total_sec": 35.6
+      },
+      "prediction_sha256": "00f0fed7cd348729e6ab8d7337cb8ea75724362ae14dee031aa3ad430d6de9ec",
+      "timing_uncontaminated": true
+    },
+    {
+      "arm": "baseline",
+      "entry": "participant.ds_unified_v001.solution:ThreeClassSolution",
+      "process_sec": 42.42046779207885,
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 37.7,
+        "infer_fps": 56.0,
+        "avg_video_fps": 55.7,
+        "p50_video_fps": 57.7,
+        "p90_video_fps": 69.5
+      },
+      "timing": {
+        "prepare_sec": 2.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 37.7,
+        "total_sec": 40.5
+      },
+      "prediction_sha256": "00f0fed7cd348729e6ab8d7337cb8ea75724362ae14dee031aa3ad430d6de9ec",
+      "timing_uncontaminated": true
+    }
+  ],
+  "scope": "public local full inference; no hidden or full internal F1",
+  "finished_at": "2026-10-22T02:42:47.247468+00:00"
+}

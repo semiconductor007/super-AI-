@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "/opt/conda/envs/conda_env/bin/python",
+    "-c",
+    "import torch,json; a=torch.ones((512,512),device='cuda'); b=a@a; torch.cuda.synchronize(); assert b[0,0].item()==512; print(json.dumps({'cuda':torch.cuda.device_count(),'torch':torch.__version__}))"
+  ],
+  "cwd": "/mnt/storage/experiments/20261022_e07_async_reference/versions/v001/participant/pingpang",
+  "exit_code": 0,
+  "resource_checks": 0,
+  "concurrent_gpu_evidence": [],
+  "elapsed_sec": 1.6374555565416813,
+  "finished_at": "2026-10-22T02:41:26.370945+00:00"
+}
