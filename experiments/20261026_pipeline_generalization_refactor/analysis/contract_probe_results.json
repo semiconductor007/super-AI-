@@ -1,0 +1,153 @@
+{
+  "schema": "generalization_contract_audit.v1",
+  "mode": "synthetic_only",
+  "source_sha256": {
+    "e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "e03_e06_v001/solution.py": "880a1b7553c4c3469f6ed2eb68c88692b5b5d08f4258136f10098ba3fb49b855",
+    "contact_pair_v001/features.py": "e69f2d9497780d27a0624ba462dd689bf982c824e431c58b420f2b6f1aa870e8",
+    "contact_pair_v001/book.py": "ec5d587a51f53030f2e97696a8ad5da7935b79fac9d3f5c2b8ca316dd9a2a32e",
+    "z_auto_v001/streaming.py": "bc5541e5d7243652550f273701d14deb2345fbac42efa8f689e8111e26d95649",
+    "z_auto_v001/motion_math.py": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5",
+    "z_auto_v001/lk_registration.py": "2b34d31f89601ce40d33fa7c6c9d7cec06097a60ee9854341b809fdb8e03e5c6",
+    "z_auto_v001/solution.py": "a8d898eaab07389c4e41ed70b6fdcfeeba9d872a7dbcaa3a4d4ceaa6bf551c26",
+    "z_auto_v001/engine.py": "479a6d696be5c04cf20faffebd991a7078ef731121358197bbf2c880ba707de4"
+  },
+  "real_video_reads": 0,
+  "labels_read": 0,
+  "weight_loads": 0,
+  "model_forwards": 0,
+  "registration_mask": {
+    "source": "original RegistrationKernel.__init__; SIFT stubbed",
+    "equal_normalized_table": true,
+    "image_processing_grid": [
+      960,
+      540
+    ],
+    "native_1920x1080_bbox": [
+      175,
+      60,
+      725,
+      490
+    ],
+    "native_1280x720_bbox": [
+      75,
+      50,
+      525,
+      357
+    ],
+    "mask_iou": 0.38400443295160697,
+    "equal_masks": false,
+    "interpretation": "Same normalized table produces different masks on the same resized grid."
+  },
+  "registration_translation_algebra": {
+    "real_registration_run": false,
+    "native_dimensions": [
+      1280,
+      720
+    ],
+    "actual_native_displacement": [
+      20.0,
+      0.0
+    ],
+    "parent_applied_point": [
+      670.0,
+      360.0
+    ],
+    "coordinate_consistent_point": [
+      660.0,
+      360.0
+    ],
+    "error_px": 10.0
+  },
+  "e03_spatial_units": {
+    "native_1080p": {
+      "selected_frames": [
+        2
+      ],
+      "gap_support_unavailable": 0,
+      "center_scores": [
+        0.0,
+        15.999999999999998,
+        3.552713678800501e-15
+      ]
+    },
+    "native_720p": {
+      "selected_frames": [],
+      "gap_support_unavailable": 0,
+      "center_scores": [
+        0.0,
+        10.666666666666686,
+        1.7763568394002505e-15
+      ]
+    },
+    "interpretation": "Same normalized motion changes the pixel-valued R score; no accuracy claim."
+  },
+  "e03_gap_boundary": {
+    "manifest_clock_25": {
+      "selected_frames": [
+        4
+      ],
+      "gap_support_unavailable": 0,
+      "center_scores": [
+        0.0,
+        15.999999999999998,
+        3.552713678800501e-15
+      ]
+    },
+    "container_clock_24_96": {
+      "selected_frames": [],
+      "gap_support_unavailable": 3,
+      "center_scores": [
+        null,
+        null,
+        null
+      ]
+    },
+    "interpretation": "Exact .08s support gate and a rounded frame clock can disagree. Changing the clock is not guaranteed output-equivalent; no FPS rejection is warranted."
+  },
+  "head_feature_contract": {
+    "count": 30,
+    "names": [
+      "x",
+      "y",
+      "confidence",
+      "observed",
+      "vx",
+      "vy",
+      "velocity_known",
+      "delta_vx",
+      "delta_vy",
+      "turn_known",
+      "previous_gap_sec",
+      "next_gap_sec",
+      "box_relative_x",
+      "box_relative_y",
+      "box_known",
+      "box_reliability",
+      "z_x",
+      "z_y",
+      "z_bottom_m",
+      "z_known",
+      "z_interior_range_m",
+      "z_interior_count",
+      "z_interior_valley_fraction",
+      "z_interior_known",
+      "e03_score",
+      "e03_score_known",
+      "b0_candidate",
+      "e03_candidate",
+      "z_candidate",
+      "parent_selected"
+    ],
+    "upstream_policy_dependent": [
+      "e03_score",
+      "e03_score_known",
+      "b0_candidate",
+      "e03_candidate",
+      "z_candidate",
+      "parent_selected"
+    ],
+    "model_loaded": false
+  },
+  "result": "Historical assumptions reproduced; no candidate implementation or accuracy evaluation."
+}
