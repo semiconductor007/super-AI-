@@ -1,0 +1,35 @@
+{
+  "verified_at": "2026-10-26T17:00:54.946663+08:00",
+  "original_package_sha256": "93fa695d27596f085131756073669a5c255486a935e2c7b94ef7719270126052",
+  "unchanged_runtime_files": 156,
+  "old_cpu_checks": 24,
+  "new_runner_checks": 5,
+  "failure_cleanup_boundary_preserved": true,
+  "gpu_forwards": 0,
+  "video_inference_runs": 0,
+  "training_runs": 0,
+  "ssh_connections": 0,
+  "rules_source": {
+    "path": "赛题详情.md",
+    "sha256": "88b140f00812b08e1747472fed710303ff4e644eec7851e4c9f1d6939a5e5050",
+    "evidence": [
+      {
+        "line": 71,
+        "text": "1. **创建开发资源**：在咪咕仝学平台创建 2 卡 4090 资源，选择指定镜像 `pytorch 2.1.2-ubuntu22.04-p3.10-cuda11.8`（与评测环境一致，勿选其他），基础环境由平台提供。"
+      },
+      {
+        "line": 152,
+        "text": "- **测评环境限制**：Intel CPU + 2×4090 服务器，方案最多使用两张 4090 显卡，单卡显存占用 <24 GB，镜像新增空间大小 <50 GB，输出物大小 <1 GB；每任务运行总时长限制 7200 秒，从任务启动起全程计时。"
+      },
+      {
+        "line": 154,
+        "text": "- **框架完整性限制**：参赛作品不得修改工程包内 `core/`、`run.py`、`validate.py` 等评测框架文件，评测全程进行完整性校验，检测到恶意改动将取消比赛成绩。"
+      },
+      {
+        "line": 155,
+        "text": "- **环境一致性限制**：不得升级或替换基础镜像中的 torch / numpy / onnxruntime / TensorRT 等基础组件。评测环境无网络安装环节，改动基础组件版本可能会导致作品在评测机上无法运行。"
+      }
+    ]
+  },
+  "local_tests_not_official_gpu_environment": true
+}

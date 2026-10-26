@@ -1,0 +1,20 @@
+{
+  "status": "passed_with_documented_failure_cleanup_boundary",
+  "scope": "Synthetic CPU contract checks; no real frames, models, GPU, accuracy or FPS.",
+  "checks": [
+    "nonblocking_dispatch_and_at_most_one_worker",
+    "official_runner_finish_waits_before_timing_and_tail_output_return",
+    "worker_exception_propagates_through_official_runner",
+    "next_reset_joins_abandoned_worker_before_model_reuse",
+    "process_frame_pipeline_failure_closes_selector"
+  ],
+  "observations": [
+    {
+      "case": "official_decoder_error_skips_finish",
+      "worker_still_active_at_error_return": true,
+      "next_reset_joins": true,
+      "scope": "Bounded fake CPU worker; no proof of GPU cancellation or timing on failure."
+    }
+  ],
+  "threads_left": 0
+}
