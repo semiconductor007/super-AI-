@@ -1,0 +1,19 @@
+{
+  "schema": "g1_decoder_protocol_revision.v1",
+  "recorded_at": "2026-10-27T22:10:19+08:00",
+  "reason": "Original 119-frame TRAIN_REVIEW_002 yields 123 frames through official GPU rawvideo decoder; official PyAV CPU decoder yields 119",
+  "original_run": "native15_v001",
+  "original_arms_started": 0,
+  "new_run": "native15_cpu_diagnostic_v001",
+  "original_decoder": "gpu",
+  "new_decoder": "cpu",
+  "framework_changes": false,
+  "video_transcoding": false,
+  "frame_relabeling": false,
+  "algorithm_changes": false,
+  "training": false,
+  "model_inference_devices": "unchanged GPU ball/table/Z and CPU frozen heads",
+  "speed_scope": "CPU decode + GPU model diagnostic only; not formal GPU decode FPS",
+  "runtime_manifest_sha256": "88165a9c48a61890a80cc503cba3db39d6d0ddc4598d6c63416eb439c8264248",
+  "new_runner_sha256": "2e11c970b0c8c75860c3d470f4c0063353931d952c21b0107cdbe12b69b0de72"
+}

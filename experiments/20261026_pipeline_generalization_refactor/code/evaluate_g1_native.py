@@ -67,6 +67,8 @@ def main():
         runtime_does_not_receive_evaluation_pts=True,selection_or_adoption='not automatic',
         algorithm_contribution_identifiable=batch['algorithm_contribution_identifiable'],
         same_detection_stream_L_G1=batch['same_detection_stream_L_G1'],
+        inference_decoder=batch['decoder'],
+        formal_gpu_decode_speed_test=batch.get('formal_gpu_decode_speed_test',False),
         full_F1=None,official_score=None)
     target=root/'native15_partial_diagnosis.json'
     with target.open('x',encoding='utf8',newline='\n') as f:

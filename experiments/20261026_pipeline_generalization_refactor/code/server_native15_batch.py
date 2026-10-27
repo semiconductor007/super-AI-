@@ -1,8 +1,9 @@
 """Bounded official C0/L/G1 native15 batch. Run only after user power-on.
 
 No changes to shared /participant, defaults, environment versions or model logic.
-Official GPU decode is checked before any model inference; a failed input gate
+The selected official decoder is checked before model inference; a failed input gate
 stops the batch and preserves diagnostics rather than silently changing inputs.
+CPU decoding is an explicitly recorded native-frame diagnostic, not formal GPU FPS.
 """
 import argparse
 from datetime import datetime, timezone
@@ -38,13 +39,16 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--experiment',type=Path,required=True)
     ap.add_argument('--run',required=True)
+    ap.add_argument('--decoder',choices=['gpu','cpu'],default='gpu')
     options=ap.parse_args()
     exp=options.experiment.resolve()
     assert '/' not in options.run and '\\' not in options.run and options.run not in ('.','..')
     out=exp/'runs'/options.run
     out.mkdir(parents=True,exist_ok=False)
     receipt=dict(status='running',pid=os.getpid(),started_at=datetime.now(timezone.utc).isoformat(),commands=[],
-                 arms=[],training_runs=0,decoder='gpu',candidate_slots=['C0','C1_reserved','L','G1'])
+                 arms=[],training_runs=0,decoder=options.decoder,
+                 formal_gpu_decode_speed_test=options.decoder=='gpu',
+                 candidate_slots=['C0','C1_reserved','L','G1'])
     env=os.environ.copy()
     env.pop('SOLUTION',None)
     env['PYTHONDONTWRITEBYTECODE']='1'
@@ -78,7 +82,7 @@ def main():
         for task in ('pingpang','basketball'):
             call([sys.executable,str(runtime/task/'integrity.py'),'--verify'],task+'_integrity')
             call([sys.executable,str(runtime/task/'scripts/check_env.py')],task+'_environment')
-        # Exact official decoder, no FPS/size conversion, one clip at a time.
+        # Exact selected official decoder; no FPS/size conversion or frame remap.
         sys.path.insert(0,str(runtime/'pingpang'))
         from core.dataset import load_manifest
         from core.decoder import decode_video
@@ -87,7 +91,7 @@ def main():
         for meta in clips:
             count=0
             try:
-                for fid,rgb in decode_video(meta,input_root,'gpu'):
+                for fid,rgb in decode_video(meta,input_root,options.decoder):
                     assert fid == count and rgb.shape == (meta.height,meta.width,3)
                     count+=1
             except Exception as error:
@@ -121,7 +125,7 @@ def main():
             if cache_seed is not None and cache_seed.exists():
                 shutil.copytree(cache_seed,target/'trt_cache')
             call([sys.executable,str(project/'pingpang/run.py'),'--input',str(input_root),
-                  '--output',str(target),'--solution',entry,'--decoder','gpu'],name+'_official_run',
+                  '--output',str(target),'--solution',entry,'--decoder',options.decoder],name+'_official_run',
                  cwd=project/'pingpang')
             status=read(target/'run_status.json')
             assert status['status']=='ok' and status['totals']['ok']==15 and status['totals']['frames']==3133
