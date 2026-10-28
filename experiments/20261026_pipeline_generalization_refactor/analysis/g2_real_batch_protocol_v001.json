@@ -1,0 +1,54 @@
+{
+  "schema": "g2_real_native15_two_arm_protocol.v1",
+  "date": "2026-10-28 Asia/Shanghai",
+  "status": "prepared_not_authorized_for_automatic_server_connection",
+  "parent_implementation_commit": "ab0c7bb02fb975c2c28acb329ae0e5d9993a3dd1",
+  "runtime_manifest_sha256": "28b0b29aebda2526212cf15e14cfbbe8ad81867fe738cf7fa4440aa92fbee0bc",
+  "arms": [
+    "G1",
+    "G2"
+  ],
+  "maximum_full_runs": 2,
+  "maximum_clips_per_arm": 15,
+  "frames_per_arm": 3133,
+  "decoder": "official_cpu",
+  "models": "unchanged competition GPU environment",
+  "scope": "fixed allowed88 subset only; no public15/protected66",
+  "no_fixed_25fps_admission": true,
+  "no_fps_or_size_conversion": true,
+  "all_fps_robustness_proven": false,
+  "fps_risk": "Existing 80/160ms and 10-frame policies remain. Two frames at24.999/24.96fps exceed80ms; correct timestamps alone do not prove robustness.",
+  "report_boundaries": "For changed E03/E05 eligibility record support physical frame IDs, legacy/native dt and signed margins to80/160ms; report native durations of10-frame gaps. Do not label changes as true errors without declared GT.",
+  "evaluation_assets_sha256": {
+    "timeline.json": "1eaddefb8544298ffcccd22f279ef916ed87107b1f45fbdbf2e21945435f9fee",
+    "evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "native_index.json": "dd3d02fc01320613658080e2402fcdf67df54e93d44d03e4c75975dd712cf90e",
+    "RELEASE_EVALUATOR_SEAL.json": "ab42c5104aad7d384ee4ca89e33bf95bb4684d489cb2c1f17b6f68b5335f9d02"
+  },
+  "evaluation_source_archive_sha256": "62e40485fbd1569aeeaf4387c834fcadbed386a1f891b8dc71f5809713a5cb75",
+  "evaluation_source_members": {
+    "timeline.json": "annotation/timeline.json",
+    "evaluate_timeline.py": "evaluation/evaluate_timeline.py",
+    "native_index.json": "data/native_index.json",
+    "RELEASE_EVALUATOR_SEAL.json": "evaluation/RELEASE_EVALUATOR_SEAL.json"
+  },
+  "evaluation_materials_server_upload": false,
+  "evaluation_methods": [
+    "strict interval",
+    "fixed +/-40ms"
+  ],
+  "positive_truth_status": "71 provisional development contacts; human/AI labels,58.20s evaluable and34.76s unknown",
+  "prediction_time_mapping": "Source PTS[physical frame_id]; no additional -1 or frame/fps",
+  "official_score": null,
+  "XY_groundtruth": false,
+  "speed_claim": "single-order official CPU-decoder diagnostic only; model inference still GPU; no competition speed score",
+  "upstream_gate": "Exact raw ball, E06 prior and table/reference predictions. Keep false gate and descriptive results; no attribution or automatic adoption if false.",
+  "no_model_or_parameter_selection_during_batch": true,
+  "no_new_annotations": true,
+  "stop_conditions": [
+    "Failure -> save evidence and stop, no changed frame counts or silent decoder fallback.",
+    "No demonstrated benefit or adverse effect -> retain old candidate and negative result; no per-video patches.",
+    "Unknown coverage or upstream drift prevents conclusion -> inconclusive; no automatic extra runs."
+  ],
+  "server_policy": "Prepare locally. Announce concrete task and estimated duration, ask user power-on, then read server STATUS and inspect tasks before execution. No automated instance control."
+}

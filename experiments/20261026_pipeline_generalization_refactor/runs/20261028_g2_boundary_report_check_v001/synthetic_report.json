@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "scope": "synthetic boundary-report integration only; no model/GT/video",
+  "initial_attempt": "OS temp directory denied creating child paths; reran in new workspace run directory without changing logic",
+  "report": {
+    "schema": "g2_fixed_time_boundary_risk.v1",
+    "per_clip": [
+      {
+        "clip_id": "synthetic",
+        "declared_integer_fps": 25,
+        "raw_detections_exact": true,
+        "fixed_10_frame_native_seconds_range": [
+          0.4006410256410256,
+          0.4006410256410256
+        ],
+        "legacy_10_frame_seconds": 0.4,
+        "qualification_changes": [
+          {
+            "frame_id": 4,
+            "parent": {
+              "center_exists": true,
+              "score_available": true,
+              "extra_support": true,
+              "is_candidate": true,
+              "e05_accepted": null,
+              "e05_reason": null
+            },
+            "candidate": {
+              "center_exists": true,
+              "score_available": false,
+              "extra_support": null,
+              "is_candidate": false,
+              "e05_accepted": null,
+              "e05_reason": null
+            },
+            "support": {
+              "G1": {
+                "support_frame_ids": [
+                  0,
+                  2,
+                  4,
+                  6,
+                  8
+                ],
+                "full_five_point_support": true,
+                "neighbor_gaps": [
+                  {
+                    "frame_ids": [
+                      0,
+                      2
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      2,
+                      4
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      4,
+                      6
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      6,
+                      8
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  }
+                ],
+                "side_spans": [
+                  {
+                    "frame_ids": [
+                      0,
+                      4
+                    ],
+                    "legacy_seconds": 0.16,
+                    "native_seconds": 0.16025641025641024,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00025641025641023885
+                  },
+                  {
+                    "frame_ids": [
+                      4,
+                      8
+                    ],
+                    "legacy_seconds": 0.16,
+                    "native_seconds": 0.16025641025641024,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00025641025641023885
+                  }
+                ]
+              },
+              "G2": {
+                "support_frame_ids": [
+                  0,
+                  2,
+                  4,
+                  6,
+                  8
+                ],
+                "full_five_point_support": true,
+                "neighbor_gaps": [
+                  {
+                    "frame_ids": [
+                      0,
+                      2
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      2,
+                      4
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      4,
+                      6
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  },
+                  {
+                    "frame_ids": [
+                      6,
+                      8
+                    ],
+                    "legacy_seconds": 0.08,
+                    "native_seconds": 0.08012820512820512,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00012820512820511942
+                  }
+                ],
+                "side_spans": [
+                  {
+                    "frame_ids": [
+                      0,
+                      4
+                    ],
+                    "legacy_seconds": 0.16,
+                    "native_seconds": 0.16025641025641024,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00025641025641023885
+                  },
+                  {
+                    "frame_ids": [
+                      4,
+                      8
+                    ],
+                    "legacy_seconds": 0.16,
+                    "native_seconds": 0.16025641025641024,
+                    "legacy_margin_to_limit_seconds": 0.0,
+                    "native_margin_to_limit_seconds": -0.00025641025641023885
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "labels_used_to_choose_boundaries": false,
+    "thresholds_changed": false,
+    "near_25fps_two_frame_seconds": {
+      "24.999": 0.08000320012800513,
+      "24.96": 0.08012820512820512,
+      "25.0": 0.08,
+      "25.04": 0.07987220447284345
+    },
+    "boundary_epsilon_seconds": 1e-09,
+    "interpretation": "Native timestamps are correct input; existing 80/160ms and 10-frame policies are not thereby proven FPS-robust. Qualification changes are not automatically true errors."
+  }
+}
