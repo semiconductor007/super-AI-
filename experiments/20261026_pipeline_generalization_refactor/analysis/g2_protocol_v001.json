@@ -1,0 +1,53 @@
+{
+  "schema": "g2_native_2d_time_protocol.v1",
+  "date": "2026-10-28 Asia/Shanghai",
+  "stage": "frozen_before_G2_creation_and_outputs",
+  "objective": "Use native input-video PTS in existing E03/E05 handwritten 2D rules, preserving physical frame identities and all fixed thresholds.",
+  "parent": "G1 versions/v001/participant",
+  "entry": "participant.generalization_time_v001.solution:Solution",
+  "candidate": "versions/v002/participant",
+  "changes": [
+    "New outer participant entry resolves input-frame native PTS, including official pts=None, then passes it to unchanged inherited process_frame.",
+    "E03 already assigns previous input time to the physical fid-1 observation; do not shift twice.",
+    "E05 naturally consumes the same timestamped observations.",
+    "Reuse the delivered NativeTime source byte-identically; actual-video PyAV indexing is lazy in process_frame, with explicit exception cleanup.",
+    "Record clock scope and input propagation truthfully."
+  ],
+  "unchanged": [
+    "G1's 162 runtime files, official protected files and defaults",
+    "E03 R/12 pixel scale, confidence, .08/.16 second limits and peak rules",
+    "B0 and all 10-frame competition rules",
+    "E06 sampling/duration, Z/fusion/geometric filters and static revisit clock policies",
+    "Both contact heads: source, 30 feature definitions, normalization, weights, thresholds and call order",
+    "All model assets and the competition environment"
+  ],
+  "head_input_policy": "New upstream candidate scores, flags and parent_selected must propagate honestly. Log actual per-column changes; do not inject legacy values to manufacture compatibility.",
+  "independent_audit_findings": {
+    "time": "A true .12s observation gap can be hidden by a regular clock and change existing R/12 eligibility.",
+    "competition": "In existing allowed15 trace, all three otherwise-qualified E05 candidates blocked by eventually absent events were recovered downstream. No verified permanent loss satisfying all existing independent gates was found.",
+    "meaning": "Mechanism and contract evidence only; no guaranteed accuracy benefit."
+  },
+  "data_policy": {
+    "synthetic": "Primary implementation and lifecycle validation",
+    "allowed15": "Only the already fixed 15 from allowed88; source identities, PTS and existing unlabelled detector/trace caches for audit",
+    "public15": "No development read or selection",
+    "protected66": "Only ID blacklist for scope checking; no videos, labels, features or outputs",
+    "annotations": "No new annotation work or GT-driven parameter search in this batch"
+  },
+  "local_acceptance": [
+    "NativeTime explicit/None/mixed PTS, nonzero origin, irregular gaps, invalid source and frame identities, reset isolation",
+    "25fps zero-origin CFR: G2/G1 actual postprocessing, final outputs and 30-column frozen-head inputs agree with deterministic perception substitutes",
+    "Irregular-time observations use physical fid-1 PTS, no first padding or new tail observation",
+    "Existing R/12 and E05 gates respond to true time gaps without new thresholds",
+    "Resolve/index and pre-finish failures close the inherited pipeline; reset and repeated finish work",
+    "Trace switch preserves predictions; all parent assets and official framework remain byte-identical"
+  ],
+  "current_real_run_budget": 0,
+  "real_run_gate": "Prepare a separate finite official-CPU-decoder batch after local acceptance. No SSH or power-on without the announced task and estimated duration. GPU frame correspondence remains unverified because the previous official GPU path produced 119->123 frames.",
+  "comparison_policy": "Never subtract scores between the new teammate CPU-ORT cache and prior G1 TensorRT cache. Same MP4 identity does not establish identical detector observations or RGB.",
+  "stop_conditions": [
+    "No FPS or accuracy claim from synthetic checks or cached mechanism replay",
+    "No automatic adoption over the old static candidate or final-submission version",
+    "If a fix requires changing threshold, competition, head semantics or another clock consumer, stop the finite batch and audit that expanded scope separately"
+  ]
+}

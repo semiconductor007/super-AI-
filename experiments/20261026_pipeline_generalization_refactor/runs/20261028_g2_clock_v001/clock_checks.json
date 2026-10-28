@@ -1,0 +1,354 @@
+{
+  "schema": "g2_native_clock_synthetic_checks.v1",
+  "passed": true,
+  "checks_passed": 34,
+  "checks_total": 34,
+  "mode": "standard_library_fake_av_and_original_pure_functions",
+  "source_sha256": {
+    "native_time": "3d3017e9633c8426e3d164c46f1b34c62aa1bffa146877f32999a8b9e644fe6c",
+    "e03": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "e05": "a22197be8067e6f9b68bae039c756b1e0fa1340433da45396848533b442e43d4"
+  },
+  "helper_sha256": "3d192686468cd86b4698b11188fc5186548113f8724959fe9a3bbbdefbdf4d22",
+  "checks": [
+    {
+      "name": "none_indexes_actual_path_once_preserves_nonzero_irregular_pts",
+      "passed": true,
+      "detail": {
+        "values": [
+          1.25,
+          1.267,
+          1.341,
+          1.51
+        ],
+        "index_open_count": 1,
+        "receipt": {
+          "sources": [
+            "actual_video_pts_pyav"
+          ],
+          "native_pts_count": 4,
+          "video_pts_index_count": 4,
+          "pts_index_seconds": 8.87999776750803e-05,
+          "fps_estimation_used": false
+        }
+      }
+    },
+    {
+      "name": "native_fractional_time_base_and_absent_pts_key",
+      "passed": true,
+      "detail": {
+        "values": [
+          3.003,
+          3.069733333333333,
+          3.2365666666666666
+        ],
+        "absent_pts_key_uses_native_index": true
+      }
+    },
+    {
+      "name": "explicit_pts_needs_no_input_file_or_fps",
+      "passed": true,
+      "detail": {
+        "sources": [
+          "explicit_frame_pts"
+        ],
+        "native_pts_count": 4,
+        "video_pts_index_count": null,
+        "pts_index_seconds": 0.0,
+        "fps_estimation_used": false
+      }
+    },
+    {
+      "name": "explicit_then_none_matching",
+      "passed": true,
+      "detail": {
+        "values": [
+          1.25,
+          1.267,
+          1.341,
+          1.51
+        ],
+        "sources": [
+          "actual_video_pts_pyav",
+          "explicit_frame_pts"
+        ]
+      }
+    },
+    {
+      "name": "none_then_explicit_matching",
+      "passed": true,
+      "detail": {
+        "values": [
+          1.25,
+          1.267,
+          1.341,
+          1.51
+        ],
+        "sources": [
+          "actual_video_pts_pyav",
+          "explicit_frame_pts"
+        ]
+      }
+    },
+    {
+      "name": "explicit_then_none_wrong_time_origin_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Explicit PTS disagree with video PTS at frame 0"
+      }
+    },
+    {
+      "name": "none_then_explicit_mismatch_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Explicit PTS disagree with video PTS at frame 1"
+      }
+    },
+    {
+      "name": "none_requires_context_and_video_metadata",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Missing PTS requires reset(VideoMeta) and prepare(RunContext)"
+      }
+    },
+    {
+      "name": "none_requires_video_metadata",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Missing PTS requires reset(VideoMeta) and prepare(RunContext)"
+      }
+    },
+    {
+      "name": "missing_file_is_explicit_failure_no_fps_fallback",
+      "passed": true,
+      "detail": {
+        "exception": "FileNotFoundError",
+        "message": "Native PTS source video not found: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\absent.mp4"
+      }
+    },
+    {
+      "name": "missing_native_pts_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Video frame 0 has no native timestamp: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "missing_native_time_base_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Video frame 0 has no native timestamp: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "duplicate_native_pts_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Non-finite or non-increasing native PTS at frame 2: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "backward_native_pts_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Non-finite or non-increasing native PTS at frame 2: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "nonfinite_native_nan_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Non-finite or non-increasing native PTS at frame 0: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "nonfinite_native_positive_infinity_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Non-finite or non-increasing native PTS at frame 0: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "nonfinite_native_negative_infinity_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Non-finite or non-increasing native PTS at frame 0: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "native_frame_count_mismatch_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "PTS frame count 3 != manifest 4: D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\runs\\20261028_g2_clock_v001\\g2-clock-synthetic-yjkorekp\\videos\\synthetic.mp4"
+      }
+    },
+    {
+      "name": "none_cannot_exceed_indexed_video",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Input frame exceeds native PTS video length"
+      }
+    },
+    {
+      "name": "explicit_cannot_exceed_existing_index",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Explicit PTS disagree with video PTS at frame 4"
+      }
+    },
+    {
+      "name": "invalid_frame_id_nonzero_start_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Contiguous zero-based frame_id values are required"
+      }
+    },
+    {
+      "name": "invalid_frame_id_negative_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Contiguous zero-based frame_id values are required"
+      }
+    },
+    {
+      "name": "invalid_frame_id_boolean_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Contiguous zero-based frame_id values are required"
+      }
+    },
+    {
+      "name": "invalid_frame_id_floating_point_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Contiguous zero-based frame_id values are required"
+      }
+    },
+    {
+      "name": "noncontiguous_frame_sequence_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Contiguous zero-based frame_id values are required"
+      }
+    },
+    {
+      "name": "invalid_explicit_pts_boolean_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "A Boolean is not a timestamp"
+      }
+    },
+    {
+      "name": "invalid_explicit_pts_nan_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Native PTS must be finite and strictly increasing"
+      }
+    },
+    {
+      "name": "invalid_explicit_pts_positive_infinity_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Native PTS must be finite and strictly increasing"
+      }
+    },
+    {
+      "name": "invalid_explicit_pts_negative_infinity_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Native PTS must be finite and strictly increasing"
+      }
+    },
+    {
+      "name": "explicit_pts_duplicate_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Native PTS must be finite and strictly increasing"
+      }
+    },
+    {
+      "name": "explicit_pts_backward_rejected",
+      "passed": true,
+      "detail": {
+        "exception": "ValueError",
+        "message": "Native PTS must be finite and strictly increasing"
+      }
+    },
+    {
+      "name": "per_video_clock_state_isolation",
+      "passed": true,
+      "detail": {
+        "first_consumed": [
+          1.25
+        ],
+        "second_consumed": [
+          9.0,
+          9.1
+        ]
+      }
+    },
+    {
+      "name": "unchanged_e03_e05_same_duration_native_gap_counterexample",
+      "passed": true,
+      "detail": {
+        "same_duration_seconds": 0.24,
+        "uniform_e03_selected": [
+          2
+        ],
+        "irregular_e03_selected": [],
+        "irregular_e03_gap_unavailable": 2,
+        "uniform_e05_passed": true,
+        "irregular_e05_reason": "support_gap",
+        "thresholds_changed": false,
+        "event_truth_claimed": false
+      }
+    },
+    {
+      "name": "unchanged_e03_e05_cfr25_time_origin_invariance",
+      "passed": true,
+      "detail": {
+        "selected_frames": [
+          2
+        ],
+        "origin_shift_seconds": 7.125,
+        "score_comparison": "relative/absolute 1e-12, diagnostic only; runtime unchanged"
+      }
+    }
+  ],
+  "real_video_decodes": 0,
+  "real_video_payload_reads": 0,
+  "labels_read": 0,
+  "weights_loaded": 0,
+  "model_forwards": 0,
+  "gpu_used": false,
+  "network_used": false,
+  "limitations": [
+    "Fake timestamp stream proves lifecycle and validation behavior, not PyAV codec compatibility.",
+    "This is not full-pipeline equivalence, real-video accuracy, FPS, or GPU frame-order acceptance.",
+    "G2 timestamp injection changes only E03/E05; other pipeline clocks remain legacy."
+  ]
+}
