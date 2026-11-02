@@ -1,0 +1,108 @@
+{
+  "created_utc": "2026-11-02T14:56:38.620549+00:00",
+  "decision": "evidence_insufficient_keep_candidate_offline",
+  "algorithm_adopted": false,
+  "runtime_changed": false,
+  "current_runtime": "participant.p1_pts_parallel:Solution",
+  "current_runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "candidate": "close_contact_release_v001",
+  "candidate_runs": 1,
+  "implementation_gate": true,
+  "known_event_source_group_gate": true,
+  "fixed_partial_coverage_gate": true,
+  "source_groups_with_gain": [
+    "family_00_14_18_23_24",
+    "family_01_15_16",
+    "family_06_07_08_12",
+    "family_10",
+    "family_13"
+  ],
+  "known_event_coverage": {
+    "denominator": 682,
+    "parent": 500,
+    "candidate": 522
+  },
+  "added_predictions": {
+    "total": 56,
+    "tp_in_fixed_continuous_scope": 2,
+    "unknown_in_scope": 3,
+    "outside_fixed_scope": 51
+  },
+  "reason": "Only two additions have evaluable continuous-label support; 54 remain unjudged by that coverage. The frozen protocol forbids adoption from partial-scope pass alone.",
+  "scope_results": {
+    "native15": {
+      "parent": {
+        "tp": 64,
+        "fp": 23,
+        "fn": 7,
+        "precision": 0.735632183908046,
+        "recall": 0.9014084507042254,
+        "f1": 0.810126582278481
+      },
+      "candidate": {
+        "tp": 66,
+        "fp": 23,
+        "fn": 5,
+        "precision": 0.7415730337078652,
+        "recall": 0.9295774647887324,
+        "f1": 0.825
+      },
+      "delta": {
+        "tp": 2,
+        "fp": 0,
+        "fn": -2
+      }
+    },
+    "preselected19_intersection4": {
+      "parent": {
+        "tp": 29,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.8285714285714286,
+        "recall": 0.9666666666666667,
+        "f1": 0.8923076923076924
+      },
+      "candidate": {
+        "tp": 29,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.8285714285714286,
+        "recall": 0.9666666666666667,
+        "f1": 0.8923076923076924
+      },
+      "delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "next": "Keep this rule frozen. Expand continuous event/negative/unknown coverage using the preselected19 queue, before using prediction differences; separately predeclare any further validation or implementation round. Do not tune cooldown constants or claim full121 F1.",
+  "model_calls": 0,
+  "training": 0,
+  "ssh": 0,
+  "protected_label_records_parsed": 0,
+  "artifacts": {
+    "protocol": {
+      "path": "experiments/20261102_close_contact_release/analysis/protocol_v003.json",
+      "sha256": "ec4d5c6d04d87463a53dfb209a80ad88db8f3156adf6bb2d4ed6fd66622ca65a"
+    },
+    "known_events": {
+      "path": "experiments/20261102_close_contact_release/analysis/release_result_v001.json",
+      "sha256": "7e43161352c82b15c54cd7464df18dd35ef560ddcee36e34ec18e43cf07b5164"
+    },
+    "continuous": {
+      "path": "experiments/20261102_close_contact_release/analysis/coverage_result_v001.json",
+      "sha256": "52364b90db82d5895bb48b42a18da947e836c19774877e39355e43c36424e455"
+    },
+    "synthetic_checks": {
+      "path": "experiments/20261102_close_contact_release/runs/rule_checks_protocol_v003/result.json",
+      "sha256": "8b945b2054044ab7d4f777381985e3936e8bef15b598b1876872842292d3d6a4"
+    },
+    "visual": {
+      "path": "experiments/20261102_close_contact_release/analysis/visual_close_pairs_v001.json",
+      "sha256": "df3a49a3db3891eee4295979553b97128fca8af95751034626d4792caccd8232"
+    }
+  },
+  "finalizer_sha256": "ffeb1ec5f20cf6e67d7b975f8565a412df5117d9088c4ab9297db6f5ed81d436"
+}

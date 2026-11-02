@@ -1,0 +1,124 @@
+{
+  "schema": "close-contact-release-v001",
+  "frozen_utc": "2026-11-02T14:46:32.124366+00:00",
+  "candidate_count": 1,
+  "scope": "121 development; frozen raw detections; complete P1 replay and one finish",
+  "algorithm": "first-qualified original-amplitude minimum-gap candidate; strict same vx sign; exactly one per parent blocker",
+  "native_source_frame": "input_frame-1 once, never clamp support frames",
+  "lifecycle": "2 future qualified observations in process; 1 in finish; complete-video offline grouping",
+  "parent_path": "unchanged; additional events never update last_emit or create new windows",
+  "thresholds": {
+    "parent_min_gap_frames": 10,
+    "confidence": 0.75,
+    "fall_px": 2,
+    "rise_px": 1,
+    "horizontal_sign": "both strict positive or both strict negative; no magnitude threshold"
+  },
+  "gates": {
+    "parent_exact_outputs": 799,
+    "exact_first_candidates": 921,
+    "minimum_gaining_families": 2,
+    "fixed_scopes": [
+      "native15",
+      "preselected19_intersection4"
+    ],
+    "maximum_added_fp_each_scope": 0,
+    "maximum_added_same_event_redundancy_each_scope": 0,
+    "require_any_new_tp_in_fixed_scopes": true,
+    "unreviewed_added_outputs": "inconclusive even if partial scopes pass",
+    "no_rule_or_scope_tuning_after_results": true
+  },
+  "sources": {
+    "development": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "protected_ids": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "policy": {
+      "path": "experiments/20261102_research_foundation/data/data_policy.json",
+      "sha256": "08cf66913b41f601031aecd8c2b7f708792d32e87df4ba9cab4a582a9866206b"
+    },
+    "manifest": {
+      "path": "experiments/20261102_research_foundation/cache/native121/manifest.json",
+      "sha256": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "raw_ball": {
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/probe_raw_ball.jsonl",
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f"
+    },
+    "parent_predictions": {
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/predictions.jsonl",
+      "sha256": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56"
+    },
+    "first_candidates": {
+      "path": "experiments/20261102_p1_time_selection/runs/selection_audit_v001/qualifying_candidates.json",
+      "sha256": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c"
+    },
+    "parent_audit_code": {
+      "path": "experiments/20261102_p1_time_selection/code/selection_audit_v001.py",
+      "sha256": "1d0a41557224e759cb66d7d1364dfd0aa4636c0af233b6f324ee4ffedcacec2c"
+    },
+    "p1_entry": {
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/p1_entry.py",
+      "sha256": "19280ff71fb4eb31d37072e01343a570b4cafaee609a0a2ec364c2b27ac3fad7"
+    },
+    "runtime_manifest": {
+      "path": "experiments/20261102_research_foundation/versions/v001/runtime_manifest.json",
+      "sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f"
+    },
+    "known_evaluator": {
+      "path": "experiments/20261102_research_foundation/code/evaluation_known_events.py",
+      "sha256": "d1fc97f4192ae8dd654d30c08b5733d5990d99128128d29bfbd109ee605c813e"
+    },
+    "label_gate": {
+      "path": "experiments/20261102_research_foundation/code/data_inventory.py",
+      "sha256": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7"
+    },
+    "labels": {
+      "path": "04_训练集事件标注_154段.json",
+      "sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76"
+    },
+    "timeline_native15": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/timeline_native15_original_ids.json",
+      "sha256": "19bf18ffffbd199294f3e70d88a0b0991f6ce8de371eb3471ca3e696fee9349b"
+    },
+    "timeline_intersection4": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/timeline_preselected19_intersection4_original_ids.json",
+      "sha256": "d359d75d7b3fbe7f648d863152a9fc9b8a46bdc9c9c5317f286120476bd62317"
+    },
+    "timeline_evaluator": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "timeline_adapter": {
+      "path": "experiments/20261102_p1_time_selection/code/coverage_evaluate_fixed_scope.py",
+      "sha256": "bc36eefce713db1cf3ea632f9a0e1bcce4df5c3dcd7860732c40937d1cf0c3d6"
+    },
+    "proposal": {
+      "path": "experiments/20261102_p1_time_selection/analysis/next_contact_mechanism_proposal.md",
+      "sha256": "fdd63c0a9363d2c60a4244e00eeaf9fea9267f31be0d34621cefc8a5b9a904f4"
+    },
+    "pre_run_record": {
+      "path": "experiments/20261102_close_contact_release/实验记录.md",
+      "sha256": "c1c2839151212ab112d2a6dd1daa529e2cc9168d5286a9abf65988460fcbd526"
+    },
+    "rule_code": {
+      "path": "experiments/20261102_close_contact_release/code/release_rule.py",
+      "sha256": "5f6f7504fd0eb1abc97f2098ee9b016129a07a43bb01d1292da7bfac54db3126"
+    }
+  },
+  "limits": [
+    "Not full-video 121 F1 or independent generalization.",
+    "No online fixed-latency guarantee. No runtime, model, training or SSH changes.",
+    "Visual four-pair audit is diagnostic only; never changes these gates or GT."
+  ],
+  "supersedes_protocol_sha256": "9e00a5f9b829aef3d93a09d3ae226328ca9a762c48c3ad6d03ec5e4c56fa0bf1",
+  "pre_execution_implementation_correction": "Synthetic nonfinite time-difference counterexample abstains before division; previous NaN confidence and nonfinite velocity corrections retained. No real candidate run or label scoring yet; all selection rules and acceptance gates unchanged."
+}

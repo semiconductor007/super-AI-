@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "arm": "frozen_release_v001_candidate",
+  "prediction_source_path": "D:\\mCloudDownload\\experiments\\20261102_close_contact_release\\runs\\release_v001\\predictions.jsonl",
+  "prediction_source_sha256": "8ca58b565f8e011842766e1d2653335afd382a1156cdb1571e24480ece4a652a",
+  "source_prediction_rows": 855,
+  "mapped_assets": "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\coverage_mapping_v001",
+  "timeline_hashes": {
+    "native15": "19bf18ffffbd199294f3e70d88a0b0991f6ce8de371eb3471ca3e696fee9349b",
+    "preselected19_intersection4": "d359d75d7b3fbe7f648d863152a9fc9b8a46bdc9c9c5317f286120476bd62317"
+  },
+  "evaluator_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+  "adapter_sha256": "bc36eefce713db1cf3ea632f9a0e1bcce4df5c3dcd7860732c40937d1cf0c3d6",
+  "frame_mapping": "Zero-based native output display frame; identity mapping; no shift, no FPS conversion.",
+  "primary": "strict",
+  "diagnostic_only": "fixed40ms",
+  "annotation_changes": 0,
+  "independent_generalization": false,
+  "full121_f1": null,
+  "official_score": null,
+  "limitations": "Exposed provisional development timeline only; unknown remains excluded. No model forward or end-to-end speed measurement.",
+  "summary": {
+    "native15": {
+      "strict": {
+        "metrics_on_declared_evaluable_regions": {
+          "tp": 66,
+          "fp": 23,
+          "fn": 5,
+          "precision": 0.7415730337078652,
+          "recall": 0.9295774647887324,
+          "f1": 0.825
+        },
+        "unknown_excluded_predictions": 65,
+        "partial_positive_excluded_predictions": 0,
+        "total_predictions_in_scope": 154,
+        "eligible_positive_events": 71,
+        "coverage": {
+          "native_frames": 3133,
+          "evaluable_frames": 2101,
+          "unknown_frames": 1032,
+          "observed_duration_seconds": 92.96615633565078,
+          "evaluable_seconds": 58.20396276377656,
+          "unknown_seconds": 34.76219357187423,
+          "acquisition_gap_seconds": 0.5936327216614306,
+          "evaluable_duration_fraction": 0.6260768978512283
+        }
+      },
+      "tolerance40ms": {
+        "metrics_on_declared_evaluable_regions": {
+          "tp": 66,
+          "fp": 23,
+          "fn": 5,
+          "precision": 0.7415730337078652,
+          "recall": 0.9295774647887324,
+          "f1": 0.825
+        },
+        "unknown_excluded_predictions": 65,
+        "partial_positive_excluded_predictions": 0,
+        "total_predictions_in_scope": 154,
+        "eligible_positive_events": 71,
+        "coverage": {
+          "native_frames": 3133,
+          "evaluable_frames": 2101,
+          "unknown_frames": 1032,
+          "observed_duration_seconds": 92.96615633565078,
+          "evaluable_seconds": 58.20396276377656,
+          "unknown_seconds": 34.76219357187423,
+          "acquisition_gap_seconds": 0.5936327216614306,
+          "evaluable_duration_fraction": 0.6260768978512283
+        }
+      }
+    },
+    "preselected19_intersection4": {
+      "strict": {
+        "metrics_on_declared_evaluable_regions": {
+          "tp": 29,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.8285714285714286,
+          "recall": 0.9666666666666667,
+          "f1": 0.8923076923076924
+        },
+        "unknown_excluded_predictions": 33,
+        "partial_positive_excluded_predictions": 0,
+        "total_predictions_in_scope": 68,
+        "eligible_positive_events": 30,
+        "coverage": {
+          "native_frames": 1308,
+          "evaluable_frames": 842,
+          "unknown_frames": 466,
+          "observed_duration_seconds": 44.064483333333335,
+          "evaluable_seconds": 27.497666666666678,
+          "unknown_seconds": 16.566816666666657,
+          "acquisition_gap_seconds": 0.0,
+          "evaluable_duration_fraction": 0.6240324312588864
+        }
+      },
+      "tolerance40ms": {
+        "metrics_on_declared_evaluable_regions": {
+          "tp": 29,
+          "fp": 6,
+          "fn": 1,
+          "precision": 0.8285714285714286,
+          "recall": 0.9666666666666667,
+          "f1": 0.8923076923076924
+        },
+        "unknown_excluded_predictions": 33,
+        "partial_positive_excluded_predictions": 0,
+        "total_predictions_in_scope": 68,
+        "eligible_positive_events": 30,
+        "coverage": {
+          "native_frames": 1308,
+          "evaluable_frames": 842,
+          "unknown_frames": 466,
+          "observed_duration_seconds": 44.064483333333335,
+          "evaluable_seconds": 27.497666666666678,
+          "unknown_seconds": 16.566816666666657,
+          "acquisition_gap_seconds": 0.0,
+          "evaluable_duration_fraction": 0.6240324312588864
+        }
+      }
+    }
+  },
+  "output_hashes": {
+    "native15/native_predictions.json": "f56e0103d67a10a24cbe85e6537cb4a7a7fc64d5969adbf7da9204015bb9b446",
+    "native15/strict.json": "291af6a084239ba018aa8959d595a43b554e01859a8130f5f7dfc492070bb430",
+    "native15/tolerance40ms.json": "168715777f21d6e5773fc29f44390c0606a5d50c87c226a5b772716a0f399c0b",
+    "preselected19_intersection4/native_predictions.json": "875e63c851fc89275a46a6099495036677c93675f36d49c31f624a462c5fbc4d",
+    "preselected19_intersection4/strict.json": "93aee429d4c48615a5c896542f27a17bee4ede02d2bdf079459bf7e446d8a80c",
+    "preselected19_intersection4/tolerance40ms.json": "9f834c4aa8261680162a9a762ceb99d124d9290d262f8ab81f7ff64f4bdd0ae0"
+  }
+}

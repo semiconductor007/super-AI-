@@ -1,0 +1,814 @@
+{
+  "created_utc": "2026-11-02T14:31:52.299167+00:00",
+  "task": "/root/release_visual_check",
+  "purpose": "Four preselected diagnostic close pairs, not scoring or GT creation",
+  "argv": [
+    "D:\\mCloudDownload\\experiments\\20261102_close_contact_release\\code\\visual_extract_close_pairs.py"
+  ],
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "av_version": "17.1.0",
+  "numpy_version": "2.4.3",
+  "source_sha256": {
+    "pair_json": "2f1f70dd69eb0bac0af145e59298f2a8435fc1f4cb1750ba930dbe5f890a3cd4",
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "development_ids": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_ids": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "script": "c06d03d7be9e5f12c7cd417cf740e9fc36de015ad1b9cfe338fe1472a0dde8c4"
+  },
+  "protected_media_opened": 0,
+  "model_runs": 0,
+  "training_runs": 0,
+  "frame_convention": "Zero-based presentation-order native decode; actual frame PTS; no lag correction, FPS conversion or resampling",
+  "cases": [
+    {
+      "video_id": "00_005",
+      "source_pair": {
+        "video_id": "00_005",
+        "family": "family_00_14_18_23_24",
+        "left": {
+          "event_id": "B04",
+          "native_interval": [
+            46,
+            48
+          ],
+          "usable_frames": [
+            46,
+            47,
+            48
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B05",
+          "native_interval": [
+            52,
+            54
+          ],
+          "usable_frames": [
+            52,
+            53,
+            54
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 4,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.16000000000000014,
+        "maximum_possible_pts_gap_seconds": 0.32000000000000006
+      },
+      "source_media_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\native121\\videos\\00_005.mp4",
+      "source_media_sha256": "4d9dfa684207f45b81e7d8ad4c16162b5490a25113607af392100bd629fe126a",
+      "decoded_frame_count": 74,
+      "frame_dimensions": [
+        1280,
+        720
+      ],
+      "extracted_interval": [
+        42,
+        58
+      ],
+      "frames": [
+        {
+          "native_frame_id": 42,
+          "pts": 21504,
+          "time_base": "1/12800",
+          "pts_seconds": 1.68,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0042.png",
+          "sha256": "6c49bb40c7c83bd5baa48813cd8b6f1770596ea4fbd7064825ca9d98b620564e"
+        },
+        {
+          "native_frame_id": 43,
+          "pts": 22016,
+          "time_base": "1/12800",
+          "pts_seconds": 1.72,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0043.png",
+          "sha256": "c6e5f4dfb00e1e1ab45f107323bcee52880009e66ebaa85610fecf14bc52c4f4"
+        },
+        {
+          "native_frame_id": 44,
+          "pts": 22528,
+          "time_base": "1/12800",
+          "pts_seconds": 1.76,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0044.png",
+          "sha256": "c9b4ebb9cf41460e4f76ee4ec913133f9345b7dffab3bba6a0b232e7d6c4a4e2"
+        },
+        {
+          "native_frame_id": 45,
+          "pts": 23040,
+          "time_base": "1/12800",
+          "pts_seconds": 1.8,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0045.png",
+          "sha256": "36a4391475f6ee079d4d216c633539a07a8103d9455335520092249ce27ba23f"
+        },
+        {
+          "native_frame_id": 46,
+          "pts": 23552,
+          "time_base": "1/12800",
+          "pts_seconds": 1.84,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0046.png",
+          "sha256": "bee4bc072abc8be14094a433b5f268a296fa6f0d799ab95d1e35693ea3f56da3"
+        },
+        {
+          "native_frame_id": 47,
+          "pts": 24064,
+          "time_base": "1/12800",
+          "pts_seconds": 1.88,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0047.png",
+          "sha256": "f62a1ca22721b42cb79d904da63608bcaa5ccf6d4680715ba98a0fbb32f86dd2"
+        },
+        {
+          "native_frame_id": 48,
+          "pts": 24576,
+          "time_base": "1/12800",
+          "pts_seconds": 1.92,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0048.png",
+          "sha256": "32c1322e414dea64e7cb0038c6e57874b4ec1388a1278629596a9023bed9bb75"
+        },
+        {
+          "native_frame_id": 49,
+          "pts": 25088,
+          "time_base": "1/12800",
+          "pts_seconds": 1.96,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0049.png",
+          "sha256": "54406d9b3a9304e73e54dbaac3d752f528aaff6c96af8502a1c91609ce2a5202"
+        },
+        {
+          "native_frame_id": 50,
+          "pts": 25600,
+          "time_base": "1/12800",
+          "pts_seconds": 2.0,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0050.png",
+          "sha256": "293123efc07a7e59c2b30bd28206eb1974c9ea56f798403b897c98d65dca0675"
+        },
+        {
+          "native_frame_id": 51,
+          "pts": 26112,
+          "time_base": "1/12800",
+          "pts_seconds": 2.04,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0051.png",
+          "sha256": "b3746916e7b40e515791ca34520d88a6cdda3256443cafdad364dde48f9f1092"
+        },
+        {
+          "native_frame_id": 52,
+          "pts": 26624,
+          "time_base": "1/12800",
+          "pts_seconds": 2.08,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0052.png",
+          "sha256": "82b91fedf74cbe5576aee2fc98325522c96a7b093586f1e13825ef26d2765314"
+        },
+        {
+          "native_frame_id": 53,
+          "pts": 27136,
+          "time_base": "1/12800",
+          "pts_seconds": 2.12,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0053.png",
+          "sha256": "975a2f2eb4bf724d906d3862807cf53948d6119aa6213ce829a81e9ea4eecd3d"
+        },
+        {
+          "native_frame_id": 54,
+          "pts": 27648,
+          "time_base": "1/12800",
+          "pts_seconds": 2.16,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0054.png",
+          "sha256": "7ee18ec0797996cea3b3287ded649958250fb7932625fac3f5050225036cb571"
+        },
+        {
+          "native_frame_id": 55,
+          "pts": 28160,
+          "time_base": "1/12800",
+          "pts_seconds": 2.2,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0055.png",
+          "sha256": "0e406949d123ff92e56080f7543f5a29b8e386dfeb19e79a58d85000aed1a4d4"
+        },
+        {
+          "native_frame_id": 56,
+          "pts": 28672,
+          "time_base": "1/12800",
+          "pts_seconds": 2.24,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0056.png",
+          "sha256": "ce1f16e02e15b5329b8960ff4382b6bbb74d69361d196abfea25259ee166fa8d"
+        },
+        {
+          "native_frame_id": 57,
+          "pts": 29184,
+          "time_base": "1/12800",
+          "pts_seconds": 2.28,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0057.png",
+          "sha256": "f36bffa81f88fa29de5366cb2d03a21e632584ed7b27d5e7110c676dd0d0f983"
+        },
+        {
+          "native_frame_id": 58,
+          "pts": 29696,
+          "time_base": "1/12800",
+          "pts_seconds": 2.32,
+          "path": "runs\\visual_close_pairs_v001\\00_005\\frames\\0058.png",
+          "sha256": "68c29f8a84022f13a2a89df54db42fe8facff774ead7aaa05e7d1062fb2093df"
+        }
+      ],
+      "overview_sheets": [
+        "runs\\visual_close_pairs_v001\\00_005\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\00_005\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\00_005\\overview_03.png"
+      ]
+    },
+    {
+      "video_id": "14_007",
+      "source_pair": {
+        "video_id": "14_007",
+        "family": "family_00_14_18_23_24",
+        "left": {
+          "event_id": "B04",
+          "native_interval": [
+            61,
+            62
+          ],
+          "usable_frames": [
+            61,
+            62
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B05",
+          "native_interval": [
+            68,
+            69
+          ],
+          "usable_frames": [
+            68,
+            69
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 6,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.2400000000000002,
+        "maximum_possible_pts_gap_seconds": 0.31999999999999984
+      },
+      "source_media_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\native121\\videos\\14_007.mp4",
+      "source_media_sha256": "e2c9dae48c28a99c915421c77e9de93385cbd81b16a2692d77651bfaeb7b2703",
+      "decoded_frame_count": 110,
+      "frame_dimensions": [
+        1266,
+        720
+      ],
+      "extracted_interval": [
+        57,
+        73
+      ],
+      "frames": [
+        {
+          "native_frame_id": 57,
+          "pts": 29184,
+          "time_base": "1/12800",
+          "pts_seconds": 2.28,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0057.png",
+          "sha256": "a829e3a9135012fa581cff7de80f4bb0a7b18aa2cf897138090f9476a206597f"
+        },
+        {
+          "native_frame_id": 58,
+          "pts": 29696,
+          "time_base": "1/12800",
+          "pts_seconds": 2.32,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0058.png",
+          "sha256": "fb05cff1c51f362c46093d72a852558a67b0f16e55ca069eb317380f6003fffc"
+        },
+        {
+          "native_frame_id": 59,
+          "pts": 30208,
+          "time_base": "1/12800",
+          "pts_seconds": 2.36,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0059.png",
+          "sha256": "d8c4be872e00afdab4d69c2cf559105afbbc703ee239ada64accf90fc0532102"
+        },
+        {
+          "native_frame_id": 60,
+          "pts": 30720,
+          "time_base": "1/12800",
+          "pts_seconds": 2.4,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0060.png",
+          "sha256": "9927d89bde9d94cd1a5a3e65a6af5127df573d01d5240b0aac6b03194c302307"
+        },
+        {
+          "native_frame_id": 61,
+          "pts": 31232,
+          "time_base": "1/12800",
+          "pts_seconds": 2.44,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0061.png",
+          "sha256": "9982fb6c2d5edc9b0cdcd8463d6e34e128c88537dea3fd7526f82621dd00f5c2"
+        },
+        {
+          "native_frame_id": 62,
+          "pts": 31744,
+          "time_base": "1/12800",
+          "pts_seconds": 2.48,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0062.png",
+          "sha256": "881f8338ce8fb00ee341c8505c3115cbf8d3fd317c0924fb1ebe7519650effd0"
+        },
+        {
+          "native_frame_id": 63,
+          "pts": 32256,
+          "time_base": "1/12800",
+          "pts_seconds": 2.52,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0063.png",
+          "sha256": "cb4d930fe611e5cad0aac139cee596cef0d8fdb8f38d93ff39946af13f3100bd"
+        },
+        {
+          "native_frame_id": 64,
+          "pts": 32768,
+          "time_base": "1/12800",
+          "pts_seconds": 2.56,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0064.png",
+          "sha256": "fcd6b3c4791f0a95e8cb753354f06d74473f2c1be17725fe4ea52fc2294a51a1"
+        },
+        {
+          "native_frame_id": 65,
+          "pts": 33280,
+          "time_base": "1/12800",
+          "pts_seconds": 2.6,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0065.png",
+          "sha256": "304b395fc15a41c374db8a366c1d5438933e45fbed692a06fee7c75bb37d604d"
+        },
+        {
+          "native_frame_id": 66,
+          "pts": 33792,
+          "time_base": "1/12800",
+          "pts_seconds": 2.64,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0066.png",
+          "sha256": "da78c150d130a977a2e1c5a070176d0ed3893759d46cc48f3461340b6830fc63"
+        },
+        {
+          "native_frame_id": 67,
+          "pts": 34304,
+          "time_base": "1/12800",
+          "pts_seconds": 2.68,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0067.png",
+          "sha256": "c460ab093c6adec0b6128ff4f6ae87d7ca97cf609c325c613fae68cc9175d285"
+        },
+        {
+          "native_frame_id": 68,
+          "pts": 34816,
+          "time_base": "1/12800",
+          "pts_seconds": 2.72,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0068.png",
+          "sha256": "49a27b59a9dd24e16cd67e1548a4f4f1968801ba6ac802a6777ae9b193c9802b"
+        },
+        {
+          "native_frame_id": 69,
+          "pts": 35328,
+          "time_base": "1/12800",
+          "pts_seconds": 2.76,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0069.png",
+          "sha256": "9c6508ddefe153539b445fe0c85843499d37bce4166f5f7c35e0feff495dcd59"
+        },
+        {
+          "native_frame_id": 70,
+          "pts": 35840,
+          "time_base": "1/12800",
+          "pts_seconds": 2.8,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0070.png",
+          "sha256": "e864f2feb2f988af580b7de8b6fc6113dd99fe81bb66e80cc34e8d589d09f047"
+        },
+        {
+          "native_frame_id": 71,
+          "pts": 36352,
+          "time_base": "1/12800",
+          "pts_seconds": 2.84,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0071.png",
+          "sha256": "a8a16f15573b9d67a6c1cfa5559d4e4bec4511c6d4393d71c768c964277acf57"
+        },
+        {
+          "native_frame_id": 72,
+          "pts": 36864,
+          "time_base": "1/12800",
+          "pts_seconds": 2.88,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0072.png",
+          "sha256": "aa39bc608ce664744370d7ee002ded706a2803576db27fb2583057d9b39d0e66"
+        },
+        {
+          "native_frame_id": 73,
+          "pts": 37376,
+          "time_base": "1/12800",
+          "pts_seconds": 2.92,
+          "path": "runs\\visual_close_pairs_v001\\14_007\\frames\\0073.png",
+          "sha256": "b1adc3907a070d99cac62e168d518da84bcef5bfdf9db959080374c65cc3e187"
+        }
+      ],
+      "overview_sheets": [
+        "runs\\visual_close_pairs_v001\\14_007\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\14_007\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\14_007\\overview_03.png"
+      ]
+    },
+    {
+      "video_id": "15_001",
+      "source_pair": {
+        "video_id": "15_001",
+        "family": "family_01_15_16",
+        "left": {
+          "event_id": "B03",
+          "native_interval": [
+            51,
+            52
+          ],
+          "usable_frames": [
+            51,
+            52
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B04",
+          "native_interval": [
+            58,
+            59
+          ],
+          "usable_frames": [
+            58,
+            59
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 6,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.23999999999999977,
+        "maximum_possible_pts_gap_seconds": 0.31999999999999984
+      },
+      "source_media_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\native121\\videos\\15_001.mp4",
+      "source_media_sha256": "54436a49ff15a42d5ea06566d462ea70c2e4a8b8b58f106a9ffaa9ff899dcd33",
+      "decoded_frame_count": 240,
+      "frame_dimensions": [
+        1266,
+        720
+      ],
+      "extracted_interval": [
+        47,
+        63
+      ],
+      "frames": [
+        {
+          "native_frame_id": 47,
+          "pts": 24064,
+          "time_base": "1/12800",
+          "pts_seconds": 1.88,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0047.png",
+          "sha256": "7579854ff2c390ddf8bd014030ecd76695512db30e224589b0dd47282a02c658"
+        },
+        {
+          "native_frame_id": 48,
+          "pts": 24576,
+          "time_base": "1/12800",
+          "pts_seconds": 1.92,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0048.png",
+          "sha256": "03e3f79e277e805ce566406a9571f42054b2cfc3bb32dbd0b622c07363596bd6"
+        },
+        {
+          "native_frame_id": 49,
+          "pts": 25088,
+          "time_base": "1/12800",
+          "pts_seconds": 1.96,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0049.png",
+          "sha256": "a3ca945005f0505a265f6bed07b7c1b00847766769df6bb2683663442b205380"
+        },
+        {
+          "native_frame_id": 50,
+          "pts": 25600,
+          "time_base": "1/12800",
+          "pts_seconds": 2.0,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0050.png",
+          "sha256": "51c8810bda7acea717b93e2d521616a7a1acf791e23816701057703e248a17e8"
+        },
+        {
+          "native_frame_id": 51,
+          "pts": 26112,
+          "time_base": "1/12800",
+          "pts_seconds": 2.04,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0051.png",
+          "sha256": "fe9eec1bf671785201943493fa638ce61ebe3696d32a5d38e710424c659ccb44"
+        },
+        {
+          "native_frame_id": 52,
+          "pts": 26624,
+          "time_base": "1/12800",
+          "pts_seconds": 2.08,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0052.png",
+          "sha256": "a3ce88f1423450af67f3140b47370f2f6c8c92b190a1965a37460da7120dd75f"
+        },
+        {
+          "native_frame_id": 53,
+          "pts": 27136,
+          "time_base": "1/12800",
+          "pts_seconds": 2.12,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0053.png",
+          "sha256": "dbbe196857e797c09e9019e61a396604f9971871ac0aa2c7ef5290c7416b9286"
+        },
+        {
+          "native_frame_id": 54,
+          "pts": 27648,
+          "time_base": "1/12800",
+          "pts_seconds": 2.16,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0054.png",
+          "sha256": "e11f413a2820f8d67516fe3a288eaf3d1ee59053006661830aea16ccc80996cd"
+        },
+        {
+          "native_frame_id": 55,
+          "pts": 28160,
+          "time_base": "1/12800",
+          "pts_seconds": 2.2,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0055.png",
+          "sha256": "fd5f83e7d6d0855c24deee5d19c0c816d5d5fa993f8e69775bfa6f2097aebc7f"
+        },
+        {
+          "native_frame_id": 56,
+          "pts": 28672,
+          "time_base": "1/12800",
+          "pts_seconds": 2.24,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0056.png",
+          "sha256": "805eae51b93b961b58413a72a939bb94d6ba6f339c61fbcd925c178ef802ebf1"
+        },
+        {
+          "native_frame_id": 57,
+          "pts": 29184,
+          "time_base": "1/12800",
+          "pts_seconds": 2.28,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0057.png",
+          "sha256": "6442997213ed59fc0d23f633c66c8a066895f41141ebce9bf42561bfd57dad81"
+        },
+        {
+          "native_frame_id": 58,
+          "pts": 29696,
+          "time_base": "1/12800",
+          "pts_seconds": 2.32,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0058.png",
+          "sha256": "4be2a84ee24d72df5b1d80606c19030c7e5c949af2b1c1c1f74506b711cd0bcf"
+        },
+        {
+          "native_frame_id": 59,
+          "pts": 30208,
+          "time_base": "1/12800",
+          "pts_seconds": 2.36,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0059.png",
+          "sha256": "40af8974bae0ed8234aacbd9ede6b10fa4e7078f092533c2475733806190b167"
+        },
+        {
+          "native_frame_id": 60,
+          "pts": 30720,
+          "time_base": "1/12800",
+          "pts_seconds": 2.4,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0060.png",
+          "sha256": "9f46f6e658b3baa77cc9f36aa0ccd05512d90e04df41864bb11892a0df515663"
+        },
+        {
+          "native_frame_id": 61,
+          "pts": 31232,
+          "time_base": "1/12800",
+          "pts_seconds": 2.44,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0061.png",
+          "sha256": "0636065685d8da209bb18a14db940b7cd5648afca33b8e880bc200f6dede5b43"
+        },
+        {
+          "native_frame_id": 62,
+          "pts": 31744,
+          "time_base": "1/12800",
+          "pts_seconds": 2.48,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0062.png",
+          "sha256": "234ccaa1cbcceaae0fc66e40bea3b193b9e790e6933e3875061ef2235880ef57"
+        },
+        {
+          "native_frame_id": 63,
+          "pts": 32256,
+          "time_base": "1/12800",
+          "pts_seconds": 2.52,
+          "path": "runs\\visual_close_pairs_v001\\15_001\\frames\\0063.png",
+          "sha256": "a270836b3e941ea6d0d8a51ec81a0fe217eca15c18e7aaad37b4902268382338"
+        }
+      ],
+      "overview_sheets": [
+        "runs\\visual_close_pairs_v001\\15_001\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\15_001\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\15_001\\overview_03.png"
+      ]
+    },
+    {
+      "video_id": "16_001",
+      "source_pair": {
+        "video_id": "16_001",
+        "family": "family_01_15_16",
+        "left": {
+          "event_id": "B03",
+          "native_interval": [
+            40,
+            41
+          ],
+          "usable_frames": [
+            40,
+            41
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B04",
+          "native_interval": [
+            48,
+            49
+          ],
+          "usable_frames": [
+            48,
+            49
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 7,
+        "maximum_possible_frame_gap": 9,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.2919583333333331,
+        "maximum_possible_pts_gap_seconds": 0.37537500000000024
+      },
+      "source_media_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\native121\\videos\\16_001.mp4",
+      "source_media_sha256": "571dba2a23b38e0a99a81afd47605ee71bbe0d12786fa8edbb543035337d2280",
+      "decoded_frame_count": 279,
+      "frame_dimensions": [
+        1280,
+        720
+      ],
+      "extracted_interval": [
+        36,
+        53
+      ],
+      "frames": [
+        {
+          "native_frame_id": 36,
+          "pts": 36036,
+          "time_base": "1/24000",
+          "pts_seconds": 1.5015,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0036.png",
+          "sha256": "459396b2acbed47cbaedc85a02a9f20f490f352140845c1192069b4689a2a98b"
+        },
+        {
+          "native_frame_id": 37,
+          "pts": 37037,
+          "time_base": "1/24000",
+          "pts_seconds": 1.5432083333333333,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0037.png",
+          "sha256": "ae4ef3d70297c736562279e68ee9a924b0ed21f77ead5e217a08cd123f890d66"
+        },
+        {
+          "native_frame_id": 38,
+          "pts": 38038,
+          "time_base": "1/24000",
+          "pts_seconds": 1.5849166666666668,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0038.png",
+          "sha256": "a48a56ea8d2f0850b38eac3dbd770126d0fe1478d1a7c30d193db63729931f3d"
+        },
+        {
+          "native_frame_id": 39,
+          "pts": 39039,
+          "time_base": "1/24000",
+          "pts_seconds": 1.626625,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0039.png",
+          "sha256": "dcb5a220fc6015d2ac11edcd45b163fd49ccab10393e2ae88b572902dc36faa4"
+        },
+        {
+          "native_frame_id": 40,
+          "pts": 40040,
+          "time_base": "1/24000",
+          "pts_seconds": 1.6683333333333332,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0040.png",
+          "sha256": "0fa62a9fb25ae6e64c4a5593aedbed4476aa86fdca29df12f8cc104b25c61219"
+        },
+        {
+          "native_frame_id": 41,
+          "pts": 41041,
+          "time_base": "1/24000",
+          "pts_seconds": 1.7100416666666667,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0041.png",
+          "sha256": "7df753d8ced8519df9ad6ff17ff5e894f291d934063c5f14e3291f25dd238707"
+        },
+        {
+          "native_frame_id": 42,
+          "pts": 42042,
+          "time_base": "1/24000",
+          "pts_seconds": 1.75175,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0042.png",
+          "sha256": "d716f437b3a2ec0a08ec6ee4173748294e44bbb8ffb5b3d0e66424485b30698e"
+        },
+        {
+          "native_frame_id": 43,
+          "pts": 43043,
+          "time_base": "1/24000",
+          "pts_seconds": 1.7934583333333334,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0043.png",
+          "sha256": "eb48e568d6fc04c313ff9d1235bff83878909308ecdaa2aee937f00b236903ac"
+        },
+        {
+          "native_frame_id": 44,
+          "pts": 44044,
+          "time_base": "1/24000",
+          "pts_seconds": 1.8351666666666666,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0044.png",
+          "sha256": "cb5a63107bd3e977711af8c29e80602d0f1510aaa0379e48f44278655e91462f"
+        },
+        {
+          "native_frame_id": 45,
+          "pts": 45045,
+          "time_base": "1/24000",
+          "pts_seconds": 1.876875,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0045.png",
+          "sha256": "910377771abd1c0d5d402a51207a1f0db0cdc876bbc922a7e40e70519e3c6f2b"
+        },
+        {
+          "native_frame_id": 46,
+          "pts": 46046,
+          "time_base": "1/24000",
+          "pts_seconds": 1.9185833333333333,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0046.png",
+          "sha256": "196d1c120f70ad6bbca9b4bcc9a41acb7e32ada2bd796a69490c2d9562731f9f"
+        },
+        {
+          "native_frame_id": 47,
+          "pts": 47047,
+          "time_base": "1/24000",
+          "pts_seconds": 1.9602916666666668,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0047.png",
+          "sha256": "64f169fe40017de2a90f6b4d3284096cb887314bea931b445f5d05d837c98689"
+        },
+        {
+          "native_frame_id": 48,
+          "pts": 48048,
+          "time_base": "1/24000",
+          "pts_seconds": 2.002,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0048.png",
+          "sha256": "ee0ee5854d04de98bc9433fd460a5c94df1892f2f2262cd8732cf806c576df7f"
+        },
+        {
+          "native_frame_id": 49,
+          "pts": 49049,
+          "time_base": "1/24000",
+          "pts_seconds": 2.0437083333333335,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0049.png",
+          "sha256": "0b555eff08498f028177bea30e531f2276b25a8b6934695420d8e81f006a788e"
+        },
+        {
+          "native_frame_id": 50,
+          "pts": 50050,
+          "time_base": "1/24000",
+          "pts_seconds": 2.0854166666666667,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0050.png",
+          "sha256": "1dbab7aa71d457c6ef2e75dd890c16e5fc1f785eaad584cedaa14d5cace84596"
+        },
+        {
+          "native_frame_id": 51,
+          "pts": 51051,
+          "time_base": "1/24000",
+          "pts_seconds": 2.127125,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0051.png",
+          "sha256": "98faba1a522004008aea0af9199e7da816f3e269b35f1b6203323f3f64ed8a7a"
+        },
+        {
+          "native_frame_id": 52,
+          "pts": 52052,
+          "time_base": "1/24000",
+          "pts_seconds": 2.168833333333333,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0052.png",
+          "sha256": "90536193dc293fb3553b17280a55e6743e671cc2b03103ebe5fb6fa77dd8c965"
+        },
+        {
+          "native_frame_id": 53,
+          "pts": 53053,
+          "time_base": "1/24000",
+          "pts_seconds": 2.210541666666667,
+          "path": "runs\\visual_close_pairs_v001\\16_001\\frames\\0053.png",
+          "sha256": "ff1647cadddf7a66f658a7d1b24fb44696743f16040537ad32f566177bae4c32"
+        }
+      ],
+      "overview_sheets": [
+        "runs\\visual_close_pairs_v001\\16_001\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\16_001\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\16_001\\overview_03.png"
+      ]
+    }
+  ]
+}

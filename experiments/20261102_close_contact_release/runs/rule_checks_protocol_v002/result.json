@@ -1,0 +1,155 @@
+{
+  "scope": "Synthetic inputs only; no real detections, candidate outcomes, labels or SSH",
+  "rule_sha256": "324dc94c10d493d6abf4ea482848f886794c955773b3e643618af12533141ead",
+  "protocol_sha256": "9e00a5f9b829aef3d93a09d3ae226328ca9a762c48c3ad6d03ec5e4c56fa0bf1",
+  "tests": [
+    {
+      "name": "positive_sign_at_exact_confidence_threshold",
+      "passed": true
+    },
+    {
+      "name": "negative_sign",
+      "passed": true
+    },
+    {
+      "name": "one_zero_speed",
+      "passed": true
+    },
+    {
+      "name": "opposite_sign",
+      "passed": true
+    },
+    {
+      "name": "nan_x",
+      "passed": true
+    },
+    {
+      "name": "infinite_x",
+      "passed": true
+    },
+    {
+      "name": "nan_pts",
+      "passed": true
+    },
+    {
+      "name": "infinite_pts",
+      "passed": true
+    },
+    {
+      "name": "zero_time_difference",
+      "passed": true
+    },
+    {
+      "name": "negative_time_difference",
+      "passed": true
+    },
+    {
+      "name": "missing_pts",
+      "passed": true
+    },
+    {
+      "name": "unclamped_negative_support_source",
+      "passed": true
+    },
+    {
+      "name": "support_order_invalid",
+      "passed": true
+    },
+    {
+      "name": "missing_detection",
+      "passed": true
+    },
+    {
+      "name": "below_confidence_threshold",
+      "passed": true
+    },
+    {
+      "name": "nan_confidence_must_not_qualify",
+      "passed": true
+    },
+    {
+      "name": "support_outside_parent_window_is_allowed",
+      "passed": true
+    },
+    {
+      "name": "single_release_preserves_all_inputs_and_parent_xy",
+      "passed": true
+    },
+    {
+      "name": "two_passing_candidates_abstain",
+      "passed": true
+    },
+    {
+      "name": "uniqueness_count_after_sign_gate",
+      "passed": true
+    },
+    {
+      "name": "zero_gap_excluded",
+      "passed": true
+    },
+    {
+      "name": "negative_gap_excluded",
+      "passed": true
+    },
+    {
+      "name": "gap_ten_excluded",
+      "passed": true
+    },
+    {
+      "name": "fallback_excluded",
+      "passed": true
+    },
+    {
+      "name": "non_peak_excluded",
+      "passed": true
+    },
+    {
+      "name": "insufficient_amplitude_excluded",
+      "passed": true
+    },
+    {
+      "name": "duplicate_first_records_rejected",
+      "passed": true
+    },
+    {
+      "name": "finish_with_one_actual_future_support",
+      "passed": true
+    },
+    {
+      "name": "finish_missing_future_support_abstains",
+      "passed": true
+    },
+    {
+      "name": "separate_parent_groups_and_sorted_output",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_velocity_abstains_and_json_is_finite",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_time_difference_abstains_and_json_is_finite",
+      "passed": false,
+      "error": "ValueError: Out of range float values are not JSON compliant: inf"
+    }
+  ],
+  "passed": 31,
+  "total": 32,
+  "caller_contract_probes": [
+    {
+      "name": "process_record_with_only_one_future",
+      "accepted_by_selector": true,
+      "interpretation": "Caller must prove exact first-record identity and completed lifecycle before select."
+    },
+    {
+      "name": "unknown_phase",
+      "accepted_by_selector": true,
+      "interpretation": "Caller must prove exact first-record identity and completed lifecycle before select."
+    },
+    {
+      "name": "support_not_yet_available_at_record_time",
+      "accepted_by_selector": true,
+      "interpretation": "Caller must prove exact first-record identity and completed lifecycle before select."
+    }
+  ]
+}

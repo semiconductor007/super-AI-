@@ -1,0 +1,23 @@
+{
+  "scope": "Read-only source wiring review; synthetic checks only",
+  "reviewer": "release_protocol_review",
+  "protocol_sha256": "ec4d5c6d04d87463a53dfb209a80ad88db8f3156adf6bb2d4ed6fd66622ca65a",
+  "runner_sha256": "0c3cb346ce9df3299059c701457dbfba6b320f827eaed0f3b6d0424683d905d2",
+  "status": "passed",
+  "checks": [
+    "Complete per-video process_frame replay and exactly one finish_video before selection",
+    "Exact parent frame and XY equality before selection",
+    "Exact first-qualification records field equality before selection",
+    "Frozen detections and actual source-frame PTS passed to selector",
+    "Predictions and diagnostics written before permitted-label parsing",
+    "No new candidate execution, real-result reading, label reading, or SSH by reviewer"
+  ],
+  "selector_contract": "select trusts exact first-record provenance; run_release.py enforces it through full replay and exact equality",
+  "synthetic_result": "result.json",
+  "synthetic_passed": 32,
+  "synthetic_total": 32,
+  "earlier_failure_evidence_preserved": [
+    "../rule_checks_protocol_v001/result.json",
+    "../rule_checks_protocol_v002/result.json"
+  ]
+}

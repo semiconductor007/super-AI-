@@ -1,0 +1,392 @@
+{
+  "created_utc": "2026-11-02T14:38:32.399459+00:00",
+  "reviewer": "agent /root/release_visual_check; no independent human adjudication",
+  "method": "Actual view_image inspection of all 12 full-scene overview pages and all 12 native-pixel table/player crop pages; 69 distinct native source frames",
+  "selection": "Fixed before new candidate results: the four pre-existing rally/rally pairs whose label intervals necessarily imply a frame gap below 10",
+  "scope": {
+    "development_videos_opened": 4,
+    "protected_media_opened": 0,
+    "displayed_native_frames": 69,
+    "source_frames_decoded_for_integrity": 703,
+    "training_runs": 0,
+    "model_runs": 0,
+    "new_truth_labels": 0,
+    "old_gt_modified": false,
+    "runtime_modified": false,
+    "candidate_parameters_changed": false,
+    "added_to_effectiveness_scoring": false
+  },
+  "source_sha256": {
+    "frame_mapping": "4b37280fb62e3cea0d7f69c9ca34571b23b2a419b65f3acd1a84d759911c4718",
+    "crop_mapping": "7a11899471087db176b84f5febc9fbeece97673693fed009ff5d086463207a63",
+    "review_script": "887faf0b7911564f2a0d37274eaef9234d36c46f7e78269b2217f00105c0d53c"
+  },
+  "conclusions": {
+    "pairs_visually_supporting_two_distinct_contacts": 2,
+    "pairs_retaining_event_interval_uncertainty": 2,
+    "exact_contact_frames_newly_certified": 0,
+    "definite_or_suspected_label_errors_identified": 0
+  },
+  "limits": [
+    "目的性选取的四例只能诊断机制，不能估计收益、FP 或泛化表现。",
+    "这里的视觉支持是 agent 的有限视觉判断，不是完整连续 GT、人工复核或比赛评分。",
+    "未发现明确标签问题不等于证明全部标签正确；未确认的遮挡/拖影不能填成确定真值。",
+    "小于10帧的数值范围仍来自既有区间；所有秒数由实际 PTS 读取，不按固定25FPS推算。",
+    "不根据这四例修改本轮候选阈值、冷却值、结构或评价规则。"
+  ],
+  "argv": [
+    "D:\\mCloudDownload\\experiments\\20261102_close_contact_release\\code\\visual_finalize_close_pairs.py"
+  ],
+  "cases": [
+    {
+      "video_id": "00_005",
+      "source_pair": {
+        "video_id": "00_005",
+        "family": "family_00_14_18_23_24",
+        "left": {
+          "event_id": "B04",
+          "native_interval": [
+            46,
+            48
+          ],
+          "usable_frames": [
+            46,
+            47,
+            48
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B05",
+          "native_interval": [
+            52,
+            54
+          ],
+          "usable_frames": [
+            52,
+            53,
+            54
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 4,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.16000000000000014,
+        "maximum_possible_pts_gap_seconds": 0.32000000000000006
+      },
+      "source_interval_pts_seconds": [
+        [
+          1.84,
+          1.92
+        ],
+        [
+          2.08,
+          2.16
+        ]
+      ],
+      "media_sha256": "4d9dfa684207f45b81e7d8ad4c16162b5490a25113607af392100bd629fe126a",
+      "inspected_frame_interval": [
+        42,
+        58
+      ],
+      "inspected_pts_seconds": [
+        1.68,
+        2.32
+      ],
+      "viewed_overviews": [
+        "runs\\visual_close_pairs_v001\\00_005\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\00_005\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\00_005\\overview_03.png"
+      ],
+      "viewed_native_pixel_crops": [
+        {
+          "path": "runs\\visual_close_pairs_v001\\00_005\\crop_01.png",
+          "sha256": "60ae21b01cb56ca513e48890fa593b298289c7aac1976057c6840912506a2b75"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\00_005\\crop_02.png",
+          "sha256": "5e0264f255cffbaba2256e866c393f625b98140fab80cf659fdeb78f986b5ffc"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\00_005\\crop_03.png",
+          "sha256": "8927f9ac9da7ac73054424aa9e8e62b1235023ff63b7050f39d08a556e1599f3"
+        }
+      ],
+      "exact_contact_frame_ids": null,
+      "event_pair_status": "uncertain_partial_occlusion",
+      "confirmed_observations": [
+        "F43–46 可见球从远端向近端飞行；F47–49 的关键区域与近端球员头肩重叠，不能连续追踪球与台面的关系。",
+        "F50–54 可见回球向远端飞行，远半台附近的轨迹变化与第二个区间相容；之后远端球员继续回击。"
+      ],
+      "uncertainty": "两次不同落台的标签在回合上下文上合理，但第一事件的触台瞬间受遮挡，不能仅凭这组图把 [46,48] 独立确认为精确触台区间。第二事件有拖影，也不硬选单帧。",
+      "suspected_label_problem": null
+    },
+    {
+      "video_id": "14_007",
+      "source_pair": {
+        "video_id": "14_007",
+        "family": "family_00_14_18_23_24",
+        "left": {
+          "event_id": "B04",
+          "native_interval": [
+            61,
+            62
+          ],
+          "usable_frames": [
+            61,
+            62
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B05",
+          "native_interval": [
+            68,
+            69
+          ],
+          "usable_frames": [
+            68,
+            69
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 6,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.2400000000000002,
+        "maximum_possible_pts_gap_seconds": 0.31999999999999984
+      },
+      "source_interval_pts_seconds": [
+        [
+          2.44,
+          2.48
+        ],
+        [
+          2.72,
+          2.76
+        ]
+      ],
+      "media_sha256": "e2c9dae48c28a99c915421c77e9de93385cbd81b16a2692d77651bfaeb7b2703",
+      "inspected_frame_interval": [
+        57,
+        73
+      ],
+      "inspected_pts_seconds": [
+        2.28,
+        2.92
+      ],
+      "viewed_overviews": [
+        "runs\\visual_close_pairs_v001\\14_007\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\14_007\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\14_007\\overview_03.png"
+      ],
+      "viewed_native_pixel_crops": [
+        {
+          "path": "runs\\visual_close_pairs_v001\\14_007\\crop_01.png",
+          "sha256": "29abeec8f81b2ccd4492939ec2e197930056e5fc904ba029a4a765f528751c99"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\14_007\\crop_02.png",
+          "sha256": "ac651dcbdb6815f73f60a1cdded694b84f7db2660b0c55d230a62ea04fa59257"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\14_007\\crop_03.png",
+          "sha256": "9aac74937fdbefc48665309e9db8e04348391029e8e566f3a229f475d63b6624"
+        }
+      ],
+      "exact_contact_frame_ids": null,
+      "event_pair_status": "two_distinct_contacts_visually_supported",
+      "confirmed_observations": [
+        "F57–63 球从远端落向近半台，在 F61–62 附近由下落走势转为离台走势；近端球员随后挥拍。",
+        "F65–70 回球到远半台，球的高度走势发生另一处变化，随后向远端球员上升；两事件之间存在近端球员的回击，支持它们是两个不同触台。"
+      ],
+      "uncertainty": "支持既有两个事件及区间的近邻关系，但单视角的透视、有限曝光时间和球像素大小不足以把接触瞬时硬定为某一帧；第二事件尤其不根据图像平面最低点直接取帧。",
+      "suspected_label_problem": null
+    },
+    {
+      "video_id": "15_001",
+      "source_pair": {
+        "video_id": "15_001",
+        "family": "family_01_15_16",
+        "left": {
+          "event_id": "B03",
+          "native_interval": [
+            51,
+            52
+          ],
+          "usable_frames": [
+            51,
+            52
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B04",
+          "native_interval": [
+            58,
+            59
+          ],
+          "usable_frames": [
+            58,
+            59
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 6,
+        "maximum_possible_frame_gap": 8,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.23999999999999977,
+        "maximum_possible_pts_gap_seconds": 0.31999999999999984
+      },
+      "source_interval_pts_seconds": [
+        [
+          2.04,
+          2.08
+        ],
+        [
+          2.32,
+          2.36
+        ]
+      ],
+      "media_sha256": "54436a49ff15a42d5ea06566d462ea70c2e4a8b8b58f106a9ffaa9ff899dcd33",
+      "inspected_frame_interval": [
+        47,
+        63
+      ],
+      "inspected_pts_seconds": [
+        1.88,
+        2.52
+      ],
+      "viewed_overviews": [
+        "runs\\visual_close_pairs_v001\\15_001\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\15_001\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\15_001\\overview_03.png"
+      ],
+      "viewed_native_pixel_crops": [
+        {
+          "path": "runs\\visual_close_pairs_v001\\15_001\\crop_01.png",
+          "sha256": "ba733c551cf826b1eb225c8ba7b4e9efe9a60b9532d9c4b6185b95497dcd3284"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\15_001\\crop_02.png",
+          "sha256": "32136ca192398124c8837fa320816813e09cd1f2f22c75828ea852fbcac3249c"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\15_001\\crop_03.png",
+          "sha256": "d831ae7def80f7df3e1284decb61be126fa82f1f6c519d6147c675b21fa09d0d"
+        }
+      ],
+      "exact_contact_frame_ids": null,
+      "event_pair_status": "uncertain_motion_blur",
+      "confirmed_observations": [
+        "F47–53 可见球向近端右侧移动，近半台边缘附近存在明显长条拖影；F53–55 近端球员完成回击。",
+        "F56–60 可见球转向远半台，之后远端球员接球；F57/F58 视觉内容很相近，但导出的整帧 PNG 哈希并不相同。"
+      ],
+      "uncertainty": "回合上下文支持两个不同事件的解释，原 [51,52]、[58,59] 未见明确矛盾；然而球拖影和相近帧限制了触台转折的独立判定，因此本记录不把该对升级为已确认的精确区间或帧。",
+      "suspected_label_problem": null
+    },
+    {
+      "video_id": "16_001",
+      "source_pair": {
+        "video_id": "16_001",
+        "family": "family_01_15_16",
+        "left": {
+          "event_id": "B03",
+          "native_interval": [
+            40,
+            41
+          ],
+          "usable_frames": [
+            40,
+            41
+          ],
+          "source_phase": "rally"
+        },
+        "right": {
+          "event_id": "B04",
+          "native_interval": [
+            48,
+            49
+          ],
+          "usable_frames": [
+            48,
+            49
+          ],
+          "source_phase": "rally"
+        },
+        "source_intervals_overlap": false,
+        "usable_frames_overlap": false,
+        "classification": "necessarily_lt10_given_label_intervals",
+        "minimum_possible_frame_gap": 7,
+        "maximum_possible_frame_gap": 9,
+        "possible_frame_gap_buckets": [
+          "lt10"
+        ],
+        "minimum_possible_pts_gap_seconds": 0.2919583333333331,
+        "maximum_possible_pts_gap_seconds": 0.37537500000000024
+      },
+      "source_interval_pts_seconds": [
+        [
+          1.6683333333333332,
+          1.7100416666666667
+        ],
+        [
+          2.002,
+          2.0437083333333335
+        ]
+      ],
+      "media_sha256": "571dba2a23b38e0a99a81afd47605ee71bbe0d12786fa8edbb543035337d2280",
+      "inspected_frame_interval": [
+        36,
+        53
+      ],
+      "inspected_pts_seconds": [
+        1.5015,
+        2.210541666666667
+      ],
+      "viewed_overviews": [
+        "runs\\visual_close_pairs_v001\\16_001\\overview_01.png",
+        "runs\\visual_close_pairs_v001\\16_001\\overview_02.png",
+        "runs\\visual_close_pairs_v001\\16_001\\overview_03.png"
+      ],
+      "viewed_native_pixel_crops": [
+        {
+          "path": "runs\\visual_close_pairs_v001\\16_001\\crop_01.png",
+          "sha256": "bf7399ac48bd516f20b55d13afff9984eaab021d19fe84b4e69fd60e0ccb9505"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\16_001\\crop_02.png",
+          "sha256": "ff9264cd1f14610dff4bb43bf3d84510dc4abec911f8cbbec11ac497433ad4fd"
+        },
+        {
+          "path": "runs\\visual_close_pairs_v001\\16_001\\crop_03.png",
+          "sha256": "50281b260d9739290f8c081a58b2e1faf907ace1673aab4ebc0965f1ca4dbe5f"
+        }
+      ],
+      "exact_contact_frame_ids": null,
+      "event_pair_status": "two_distinct_contacts_visually_supported",
+      "confirmed_observations": [
+        "F36–43 可连续看到球向右半台运动，F40–41 附近接近台面后离开；F43–45 右侧球员挥拍回球。",
+        "F45–51 可见回球跨过球网到左半台，在 F48–49 附近再次靠近台面后向左侧球员离开；两次轨迹变化和中间回击支持两个不同触台。"
+      ],
+      "uncertainty": "这是四例中较清楚的机制材料，支持原区间对应两个近邻触台；球仍有拖影，物理接触可发生在两次采样之间，不能把 F41/F49 写成新精确真值。",
+      "suspected_label_problem": null
+    }
+  ]
+}
