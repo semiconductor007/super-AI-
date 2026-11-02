@@ -1,0 +1,1000 @@
+{
+  "started_utc": "2026-11-02T13:04:58.543791+00:00",
+  "completed": true,
+  "command": [
+    "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\code\\pts_verify.py",
+    "--output",
+    "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001"
+  ],
+  "source_sha256": "d79c56d3fb9fde05e013e231889a553c6d1683ddaefc0659f90f9bf50a50cb80",
+  "runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "synthetic_contracts": [
+    {
+      "case": "real_h264_vfr_b_frames",
+      "passed": true,
+      "frames": 24,
+      "sha256": "a26246a9dc911a0f2520f73e18d9f1e96fd1047598c36d8459c6f46ae518463b",
+      "B_frames": 15,
+      "pts_seconds": [
+        0.0,
+        0.04,
+        0.08,
+        0.12,
+        0.18,
+        0.22,
+        0.26,
+        0.32,
+        0.36,
+        0.4,
+        0.48,
+        0.52,
+        0.56,
+        0.6,
+        0.68,
+        0.72,
+        0.76,
+        0.84,
+        0.88,
+        0.92,
+        0.96,
+        1.08,
+        1.12,
+        1.16
+      ]
+    },
+    {
+      "case": "bad.mp4_n24",
+      "passed": true,
+      "exception": [
+        "InvalidDataError",
+        "[Errno 1094995529] Invalid data found when processing input: 'D:\\\\mCloudDownload\\\\experiments\\\\20261102_p1_time_selection\\\\runs\\\\pts_verify_v001\\\\synthetic\\\\bad.mp4'"
+      ]
+    },
+    {
+      "case": "vfr_bframes.mp4_n25",
+      "passed": true,
+      "exception": [
+        "ValueError",
+        "PTS frame count 24 != manifest 25: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ]
+    },
+    {
+      "case": "absent.mp4_n24",
+      "passed": true,
+      "exception": [
+        "FileNotFoundError",
+        "Native PTS source video not found: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\absent.mp4"
+      ]
+    },
+    {
+      "case": "missing_pts",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Video frame 1 has no native timestamp: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "duplicate_pts",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "decreasing_pts",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "missing_timebase",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Video frame 1 has no native timestamp: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "nonfinite_pts",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "changed_dimensions",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "changed_pixel_format",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "corrupt_flag",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "normal",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 2,
+      "all_closed": true
+    },
+    {
+      "case": "unsupported_threads",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "thread_setup_failure",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ],
+      "containers_opened": 3,
+      "all_closed": true
+    },
+    {
+      "case": "explicit_only",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ]
+    },
+    {
+      "case": "mixed_matching",
+      "passed": true,
+      "result": [
+        "ok",
+        [
+          0.0,
+          0.04
+        ]
+      ]
+    },
+    {
+      "case": "mixed_disagree",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Explicit PTS disagree with video PTS at frame 0"
+      ]
+    },
+    {
+      "case": "bool_frame_id",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Contiguous zero-based frame_id values are required"
+      ]
+    },
+    {
+      "case": "skipped_frame_id",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Contiguous zero-based frame_id values are required"
+      ]
+    },
+    {
+      "case": "bool_pts",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "A Boolean is not a timestamp"
+      ]
+    },
+    {
+      "case": "explicit_nonfinite",
+      "passed": true,
+      "result": [
+        "ValueError",
+        "Native PTS must be finite and strictly increasing"
+      ]
+    }
+  ],
+  "cache_replay": {
+    "videos": 121,
+    "frames_each_arm": 19778,
+    "events_each_arm": 799,
+    "rows": [
+      {
+        "video_id": "00_001",
+        "frames": 193,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_002",
+        "frames": 107,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_003",
+        "frames": 70,
+        "events": 1,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_004",
+        "frames": 77,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_005",
+        "frames": 74,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_006",
+        "frames": 79,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "00_007",
+        "frames": 81,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_001",
+        "frames": 109,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_002",
+        "frames": 139,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_003",
+        "frames": 94,
+        "events": 1,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_004",
+        "frames": 76,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_005",
+        "frames": 91,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_006",
+        "frames": 70,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "01_007",
+        "frames": 172,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "05_001",
+        "frames": 839,
+        "events": 51,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_001",
+        "frames": 74,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_002",
+        "frames": 77,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_003",
+        "frames": 64,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_004",
+        "frames": 121,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_005",
+        "frames": 46,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_006",
+        "frames": 105,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "06_007",
+        "frames": 62,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_001",
+        "frames": 249,
+        "events": 9,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_002",
+        "frames": 127,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_003",
+        "frames": 87,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_004",
+        "frames": 233,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_005",
+        "frames": 173,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_006",
+        "frames": 147,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "07_007",
+        "frames": 164,
+        "events": 12,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_001",
+        "frames": 175,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_002",
+        "frames": 143,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_003",
+        "frames": 67,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_004",
+        "frames": 130,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_005",
+        "frames": 56,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_006",
+        "frames": 94,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "08_007",
+        "frames": 85,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_001",
+        "frames": 95,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_002",
+        "frames": 62,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_003",
+        "frames": 165,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_004",
+        "frames": 98,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_005",
+        "frames": 106,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_006",
+        "frames": 107,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "10_007",
+        "frames": 224,
+        "events": 12,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_001",
+        "frames": 86,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_002",
+        "frames": 46,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_003",
+        "frames": 122,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_004",
+        "frames": 92,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_005",
+        "frames": 66,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_006",
+        "frames": 88,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_007",
+        "frames": 67,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "12_008",
+        "frames": 61,
+        "events": 1,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_001",
+        "frames": 136,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_002",
+        "frames": 105,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_003",
+        "frames": 78,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_004",
+        "frames": 126,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_005",
+        "frames": 125,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_006",
+        "frames": 77,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "13_007",
+        "frames": 173,
+        "events": 10,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_001",
+        "frames": 133,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_002",
+        "frames": 119,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_003",
+        "frames": 80,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_004",
+        "frames": 83,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_005",
+        "frames": 109,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_006",
+        "frames": 158,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "14_007",
+        "frames": 110,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_001",
+        "frames": 240,
+        "events": 11,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_002",
+        "frames": 77,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_003",
+        "frames": 81,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_004",
+        "frames": 64,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_005",
+        "frames": 81,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_006",
+        "frames": 56,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "15_007",
+        "frames": 46,
+        "events": 1,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "16_001",
+        "frames": 279,
+        "events": 16,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "16_002",
+        "frames": 187,
+        "events": 8,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "16_003",
+        "frames": 154,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "16_004",
+        "frames": 76,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "17_001",
+        "frames": 693,
+        "events": 31,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "17_002",
+        "frames": 405,
+        "events": 21,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_001",
+        "frames": 177,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_002",
+        "frames": 312,
+        "events": 8,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_003",
+        "frames": 226,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_004",
+        "frames": 171,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_005",
+        "frames": 156,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_006",
+        "frames": 248,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "18_007",
+        "frames": 469,
+        "events": 10,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_001",
+        "frames": 96,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_002",
+        "frames": 127,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_003",
+        "frames": 86,
+        "events": 2,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_004",
+        "frames": 72,
+        "events": 0,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_005",
+        "frames": 91,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_006",
+        "frames": 142,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "19_007",
+        "frames": 121,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "20_001",
+        "frames": 749,
+        "events": 37,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "20_002",
+        "frames": 328,
+        "events": 12,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "20_003",
+        "frames": 286,
+        "events": 12,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "20_004",
+        "frames": 152,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_001",
+        "frames": 143,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_002",
+        "frames": 147,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_003",
+        "frames": 283,
+        "events": 9,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_004",
+        "frames": 182,
+        "events": 0,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_005",
+        "frames": 197,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_006",
+        "frames": 193,
+        "events": 8,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "21_007",
+        "frames": 319,
+        "events": 11,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "22_001",
+        "frames": 702,
+        "events": 26,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "22_002",
+        "frames": 443,
+        "events": 15,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "22_003",
+        "frames": 272,
+        "events": 11,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "22_004",
+        "frames": 309,
+        "events": 10,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_001",
+        "frames": 69,
+        "events": 4,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_002",
+        "frames": 234,
+        "events": 13,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_003",
+        "frames": 160,
+        "events": 9,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_004",
+        "frames": 99,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_005",
+        "frames": 469,
+        "events": 30,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_006",
+        "frames": 108,
+        "events": 6,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "23_007",
+        "frames": 150,
+        "events": 9,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_001",
+        "frames": 179,
+        "events": 11,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_002",
+        "frames": 140,
+        "events": 8,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_003",
+        "frames": 235,
+        "events": 11,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_004",
+        "frames": 75,
+        "events": 3,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_005",
+        "frames": 140,
+        "events": 7,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_006",
+        "frames": 119,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      },
+      {
+        "video_id": "24_007",
+        "frames": 116,
+        "events": 5,
+        "each_process_and_finish_exact": true
+      }
+    ],
+    "model_calls": 0,
+    "GPU_calls": 0,
+    "both_receive_pts_none": true,
+    "scope": "real algorithm plus sealed detector cache; no live model prepare",
+    "reset_reuse_and_finish_each_video": true
+  },
+  "exit_code": 0,
+  "finished_utc": "2026-11-02T13:10:33.223303+00:00"
+}

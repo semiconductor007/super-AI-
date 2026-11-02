@@ -1,0 +1,249 @@
+[
+  {
+    "case": "real_h264_vfr_b_frames",
+    "passed": true,
+    "frames": 24,
+    "sha256": "a26246a9dc911a0f2520f73e18d9f1e96fd1047598c36d8459c6f46ae518463b",
+    "B_frames": 15,
+    "pts_seconds": [
+      0.0,
+      0.04,
+      0.08,
+      0.12,
+      0.18,
+      0.22,
+      0.26,
+      0.32,
+      0.36,
+      0.4,
+      0.48,
+      0.52,
+      0.56,
+      0.6,
+      0.68,
+      0.72,
+      0.76,
+      0.84,
+      0.88,
+      0.92,
+      0.96,
+      1.08,
+      1.12,
+      1.16
+    ]
+  },
+  {
+    "case": "bad.mp4_n24",
+    "passed": true,
+    "exception": [
+      "InvalidDataError",
+      "[Errno 1094995529] Invalid data found when processing input: 'D:\\\\mCloudDownload\\\\experiments\\\\20261102_p1_time_selection\\\\runs\\\\pts_verify_v001\\\\synthetic\\\\bad.mp4'"
+    ]
+  },
+  {
+    "case": "vfr_bframes.mp4_n25",
+    "passed": true,
+    "exception": [
+      "ValueError",
+      "PTS frame count 24 != manifest 25: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ]
+  },
+  {
+    "case": "absent.mp4_n24",
+    "passed": true,
+    "exception": [
+      "FileNotFoundError",
+      "Native PTS source video not found: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\absent.mp4"
+    ]
+  },
+  {
+    "case": "missing_pts",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Video frame 1 has no native timestamp: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "duplicate_pts",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "decreasing_pts",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "missing_timebase",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Video frame 1 has no native timestamp: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "nonfinite_pts",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Non-finite or non-increasing native PTS at frame 1: D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\runs\\pts_verify_v001\\synthetic\\vfr_bframes.mp4"
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "changed_dimensions",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "changed_pixel_format",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "corrupt_flag",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "normal",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 2,
+    "all_closed": true
+  },
+  {
+    "case": "unsupported_threads",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "thread_setup_failure",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ],
+    "containers_opened": 3,
+    "all_closed": true
+  },
+  {
+    "case": "explicit_only",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ]
+  },
+  {
+    "case": "mixed_matching",
+    "passed": true,
+    "result": [
+      "ok",
+      [
+        0.0,
+        0.04
+      ]
+    ]
+  },
+  {
+    "case": "mixed_disagree",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Explicit PTS disagree with video PTS at frame 0"
+    ]
+  },
+  {
+    "case": "bool_frame_id",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Contiguous zero-based frame_id values are required"
+    ]
+  },
+  {
+    "case": "skipped_frame_id",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Contiguous zero-based frame_id values are required"
+    ]
+  },
+  {
+    "case": "bool_pts",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "A Boolean is not a timestamp"
+    ]
+  },
+  {
+    "case": "explicit_nonfinite",
+    "passed": true,
+    "result": [
+      "ValueError",
+      "Native PTS must be finite and strictly increasing"
+    ]
+  }
+]

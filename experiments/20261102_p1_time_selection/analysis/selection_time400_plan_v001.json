@@ -1,0 +1,24 @@
+{
+  "version": "selection_time400_v001",
+  "hypothesis": "A physical time interval of 10/25 seconds, equivalent to the historical 25fps reference, can replace 10 native input frames without losing known-event coverage across source groups.",
+  "reference_fps_is_hidden_test_assumption": false,
+  "scope": "One cached mechanism counterfactual on the frozen native121 development raw detector stream. No new detector run, no runtime modification, no parameter sweep.",
+  "baseline": "Frozen official plus fixed P1, 10 input-frame gap, chronological online readiness and shared last_emit.",
+  "candidate": {
+    "minimum_source_pts_gap_seconds": 0.4,
+    "comparison_epsilon_seconds": 1e-9,
+    "acceptance_comparison": "candidate_source_pts - last_emitted_source_pts >= 0.4 - 1e-9",
+    "epsilon_origin": "Reuse frozen P1 PTS comparison epsilon of 1e-9 seconds; chosen before this candidate is evaluated.",
+    "first_qualifying_candidate": "Accept without a time comparison, preserving the original negative last_emit sentinel's first-emission behavior.",
+    "candidate_order": "The exact chronological qualifying P1 candidates, whose two-future or tail one-future readiness and geometry were captured and verified by an unmodified P1 lifecycle replay.",
+    "last_emit_update": "Only accepted emissions update the shared last event. Rejecting a candidate does not update it; reordering or prioritizing original/fallback branches is prohibited.",
+    "all_other_logic": "Detector confidence, image-y maximum, 2/1 native-pixel amplitudes, two accepted side observations within 80ms fallback, frame-minus-one output mapping, tail and coordinates remain fixed."
+  },
+  "counterfactual_prerequisite": "Before applying the new gap, the same chronological candidate-selection replay using 10 input frames must reproduce all 121 real baseline output lists, including exact frame/x/y values.",
+  "reported_evidence": [
+    "Known-event maximum-cardinality coverage and category counts overall and by camera family and measured native frame-rate group.",
+    "Added/removed output frames and their existing-label categories, without calling unknown outputs false positives.",
+    "Interval support gain/loss for qualified landing event IDs; maximum-matching ambiguity kept explicit."
+  ],
+  "decision": "Any overall or source-group known-event coverage loss rejects this simple conversion as a new runtime candidate. Coverage gain alone cannot adopt it because continuous annotation coverage and precision are unknown. No subsequent threshold is tried in this experiment."
+}

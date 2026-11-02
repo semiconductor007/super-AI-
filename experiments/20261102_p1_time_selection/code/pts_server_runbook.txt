@@ -1,0 +1,82 @@
+PTS AUTO2 / fixed P1 engineering comparison — PREPARED, NOT EXECUTED
+
+Scope: 121 allowed development videos, 19,778 native frames per arm.
+Order: A1 fixed P1, B1 AUTO2, B2 AUTO2, A2 fixed P1.
+Same official CPU decoder + cached original TensorRT ball engine; diagnostic
+raw-ball logging is present in every arm. No labels, training, public15 or
+confirmation33 inference. Do not use this batch as official GPU-decode FPS.
+
+Payload: versions/pts_server_payload_v002.zip, 13,635,351 bytes, 69 ZIP members
+SHA256: 463760228d9cc486807fb67bc49257ded9f51b3a99058f72e032b49b65792e6a
+Protocol: data/pts_server_protocol_v002.json
+SHA256: cfed1fe389ed71cc9e4e0a3e886e86d3380a8efbd154e120c2b048432af129bb
+v001 payload is superseded by v002 (target-environment PTS check and strict
+no-build harness guard added). Both preparation receipts are preserved.
+
+Before connecting: local work must be finished and user must confirm the
+development instance is available. Estimated power-on budget: 20–25 minutes,
+including upload, checks, four inference arms and download; this is an estimate.
+No automatic instance startup. If the existing native121/engine is unavailable,
+stop before model work and re-plan locally instead of rebuilding silently.
+
+On connection: start /mnt/storage, read actual AGENTS.md and STATUS.md, inspect
+branch/status, current related processes and GPU occupancy. Preserve existing
+dirty files and the previously absent shared AGENTS.md if still absent.
+Use isolated rules/AGENTS.md from the current authorized snapshot; copy actual
+server STATUS.md into rules/STATUS.md. Do not restore/delete shared files.
+Original shared participant must pass both integrity and check_env scripts.
+
+New isolated server base (must not exist before deployment):
+/mnt/storage/experiments/20261102_p1_time_selection/server_batches/pts_abba_v001
+
+Transfer payload into this base, verify external SHA, duplicate-safe member
+inventory against PAYLOAD_MANIFEST.json, CRC, relative paths (no .., absolute,
+backslash or symlink members), member sizes and SHA before extraction. Preserve
+failed preparation/transport artifacts. Never unpack into shared participant.
+
+Already existing immutable input:
+/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/input/native121
+Already existing frozen engine cache:
+/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache
+
+Prepared Linux command (no substitutions into shell from untrusted input):
+
+source /mnt/storage/competition_setup/env.sh
+cd /mnt/storage
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8 PYTHONDONTWRITEBYTECODE=1
+BATCH=/mnt/storage/experiments/20261102_p1_time_selection/server_batches/pts_abba_v001
+PREVIOUS=/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001
+python -B "$BATCH/stage2/code/pts_server_batch.py" \
+  --version "$BATCH/stage2/versions/pts_v001" \
+  --parent-manifest "$BATCH/stage2/data/parent_runtime_manifest.json" \
+  --protocol "$BATCH/stage2/data/pts_server_protocol_v002.json" \
+  --input "$PREVIOUS/research_foundation/input/native121" \
+  --native-index "$PREVIOUS/research_foundation/input/native121/native_index.json" \
+  --development-ids "$BATCH/stage2/data/development_videos.json" \
+  --protected-ids "$BATCH/stage2/data/protected_videos.json" \
+  --engine-cache "$PREVIOUS/run_native121/S1/trt_cache" \
+  --server-root "$BATCH/rules" \
+  --output "$BATCH/run_pts_abba" --execute
+
+Launch the above in a persistent/background session after the checks, storing
+launcher PID, command, log and eventual exit code. Do not repeat a launch if
+the launcher PID or output directory already exists. The runner checks runtime,
+121 media SHA, policy, native decoded PTS, candidate AUTO2 PTS and environment.
+The engine preflight directly loads the original engine in a separate process;
+the inference harness blocks any unexpected engine build without modifying
+official files. All four arms must load the same existing engine and finish
+without fallback. Model runs and arm PIDs are tracked in batch_status.json.
+
+Acceptance: every arm handles all121/19778, exact raw-ball stream SHA and final
+prediction SHA agree across all arms, PTS receipts valid and B uses AUTO2 with
+no fallback; all57 runtime assets remain sealed. Report each arm and ABBA means
+for prepare/infer/PTS/logging/wall time. No claim of peak GPU memory or process
+CPU use (not measured by this frozen probe), full F1 or hidden-set accuracy.
+
+Collection: wait for exit_code.txt plus evidence_receipt.json, download
+evidence.zip and receipt, externally verify the server-side archive SHA, CRC,
+member inventory and SHA locally, and separately attest final57 runtime assets
+and four engine SHA on the server. Keep all failed artifacts. Once GPU tasks
+finish, remind user to shut down; do not leave paid hardware idle for local
+analysis/Git work. Close SSH, finish local comparisons and update experiment
+record/STATUS, then push this branch and verify remote hash.

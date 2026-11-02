@@ -1,0 +1,145 @@
+{
+  "status": "local_equivalence_and_index_cost_passed_gpu_end_to_end_pending",
+  "candidate_entry": "participant.p1_pts_parallel:Solution",
+  "runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "runtime_parent_files_unchanged": 54,
+  "runtime_added_files": 3,
+  "local_run_started_utc": "2026-11-02T13:04:58.543791+00:00",
+  "local_run_finished_utc": "2026-11-02T13:10:33.223303+00:00",
+  "fixed_scope": {
+    "videos": 121,
+    "frames": 19778,
+    "development_only": true,
+    "labels_read": false,
+    "gpu_model_calls": 0,
+    "training_runs": 0,
+    "ssh_connections": 0
+  },
+  "equivalence": {
+    "all_pts_exact_each_of_four_passes": true,
+    "same_process_frame_and_finish_output": true,
+    "same_emission_history": true,
+    "events_each_arm": 799,
+    "matches_sealed_server_P1_output": true,
+    "synthetic_contracts": 22,
+    "cancellation": {
+      "completed": true,
+      "cancellation_propagates": true,
+      "cancelled_container_closed": true,
+      "no_fallback_after_cancellation": true,
+      "identical_inherited_methods": [
+        "prepare",
+        "process_frame",
+        "finish_video",
+        "_emit",
+        "_fallback_window"
+      ],
+      "model_calls": 0
+    },
+    "infrastructure": {
+      "completed": true,
+      "tasks": [
+        {
+          "task": "pingpang",
+          "python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+          "real_import_exit_code": 0,
+          "integrity_exit_code": 0,
+          "module": "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\versions\\pts_v001\\participant\\pingpang\\participant\\p1_pts_parallel.py",
+          "model_calls": 0
+        },
+        {
+          "task": "basketball",
+          "python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+          "real_import_exit_code": 0,
+          "integrity_exit_code": 0,
+          "module": "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\versions\\pts_v001\\participant\\basketball\\participant\\p1_pts_parallel.py",
+          "model_calls": 0
+        }
+      ],
+      "pyav_execution_in_310": false,
+      "pyav_execution_in_313": true
+    }
+  },
+  "ABBA_local_indexing": {
+    "order": [
+      "baseline",
+      "parallel",
+      "parallel",
+      "baseline"
+    ],
+    "wall_seconds": [
+      65.8251608999999,
+      41.27626600000076,
+      42.15195179999864,
+      65.8684629999916
+    ],
+    "index_seconds_sum": [
+      65.56690049974713,
+      41.071560700031114,
+      41.945708999963244,
+      65.60854679989279
+    ],
+    "mean_wall_seconds": {
+      "baseline": 65.84681194999575,
+      "parallel": 41.7141088999997
+    },
+    "mean_wall_reduction_percent": 36.649766838100675,
+    "indexing_only_speed_ratio": 1.5785261554513568,
+    "peak_working_set_MiB": [
+      60.6640625,
+      64.5390625,
+      64.9765625,
+      59.63671875
+    ],
+    "max_python_pts_list_bytes": 27072,
+    "parallel_fallbacks_each_pass": [
+      0,
+      0
+    ]
+  },
+  "resource_contract": {
+    "parallel_codec_threads_requested": 2,
+    "python_workers": 0,
+    "active_index_containers_maximum": 1,
+    "cross_video_prefetch": false,
+    "python_pts_storage": "O(video_frame_count), unchanged list representation",
+    "absolute_memory_cap": null,
+    "memory_limit_note": "Codec reference buffers depend on codec/resolution; measured process peaks are observations, not universal bounds."
+  },
+  "asset_gate": {
+    "completed": true,
+    "started_utc": "2026-11-02T13:11:20.925566+00:00",
+    "finished_utc": "2026-11-02T13:11:21.642889+00:00",
+    "parent_manifest_sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f",
+    "runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+    "parent_files_verified_unchanged": 54,
+    "runtime_files_exact_set": 57,
+    "video_files_checked": 121,
+    "video_bytes": 472527416,
+    "protected_payloads_read": 0,
+    "script_sha256": "22ca8d9b9a60318f242bea4d71e642185571e5a01a33589dc705089c7a10ddff"
+  },
+  "asset_gate_timing_note": "Additional byte-level video/runtime seal was checked after ABBA and replay; future runbook makes it a preflight. No timing rerun was needed.",
+  "limits": [
+    "Local Windows CPU/PyAV17.1 index timings are not GPU inference FPS.",
+    "Cannot subtract this reduction from the older server 51.2185 seconds or promise recovered end-to-end time.",
+    "No live model prepare/inference in this experiment; cached detection replay proves downstream equivalence only.",
+    "Official GPU decoder frame correspondence remains a separate unresolved gate.",
+    "No broad codec correctness claim from finite tests; unsupported capabilities, exceptions, corrupt flags and format changes use the original path."
+  ],
+  "sources": {
+    "pyav_threading_docs": "https://pyav.org/docs/stable/cookbook/basics.html#threading",
+    "ffmpeg_threading_docs": "https://github.com/FFmpeg/FFmpeg/blob/master/doc/multithreading.txt"
+  },
+  "evidence": {
+    "asset_seal.json": "4ac6064d88b10342d049be151723e8211025d240e72c161462136b14f0fccc52",
+    "contracts.json": "f0cc3b033e13084fa88c951e212914c31511811a1efb3450227b8cef46584fb4",
+    "infrastructure.json": "6b33b08519a745acd98052a4a7c2f02b0a9fd54b895d056f6a4b1bfd7e8ea9f5",
+    "lifecycle.json": "0b8d7ac954437759c3b432ab05a0cae1f0b3823b20c77c3f52d8bbd01f894402",
+    "run_status.json": "4848f4b0d82db7c3ebec7c42dfe99d6d41fb26e301c88ebaca74a9506ddca05c",
+    "timing_0_baseline.json": "829cd864ce8fd99b4bd1c8da7659847f97015528e3713aef43c4301356bb60b8",
+    "timing_1_parallel.json": "d1942f659d243d1ce9e48855e8debec087261a8872644c7823610e971c7ed9ab",
+    "timing_2_parallel.json": "1e48a9e0f5572e996b826f7f5012d498f728b73f4bfa31a6fe3b98bb059f24fe",
+    "timing_3_baseline.json": "dfebebba037071aad2fab4d968c0ade1f0f351a2ff7f3b0281c71545af8de895"
+  }
+}

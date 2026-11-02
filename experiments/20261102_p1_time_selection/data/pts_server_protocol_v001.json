@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "purpose": "engineering equivalence and diagnostic ABBA speed; no new algorithm",
+  "order": [
+    "A1",
+    "B1",
+    "B2",
+    "A2"
+  ],
+  "videos_per_arm": 121,
+  "frames_per_arm": 19778,
+  "runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "parent_manifest_sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f",
+  "input_manifest_sha256": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3",
+  "native_index_sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+  "development_ids_sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+  "protected_ids_sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+  "support_sha256": {
+    "baseline_server_batch.py": "68b33ab612ae4dcf4804e2c2686479cde0acb140cc8744c78ad86215f1251e6d",
+    "baseline_inference_probe.py": "1091ccd2782968225e77272501135ed06946558fb65f3f7054c13982b421ae8f"
+  },
+  "engine_sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+  "new_algorithm_thresholds": false,
+  "labels_loaded": false,
+  "cold_build_allowed": false,
+  "adoption_gates": [
+    "all 4 arms complete with no CPU model fallback",
+    "all raw ball streams and final predictions byte-identical",
+    "121 native-PTS receipts complete in each arm; B uses AUTO2 without fallback",
+    "same existing engine SHA, no rebuild, unchanged 54 parent runtime assets",
+    "report every timing and ABBA means; measured gain is diagnostic only"
+  ],
+  "speed_claim_exclusions": [
+    "official GPU-decode FPS",
+    "training",
+    "full precision/F1",
+    "hidden-test generalization"
+  ]
+}

@@ -95,3 +95,8 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 ## 154段区间监督接触分类先导
 
 本轮已完成真实特征提取与三种子训练，尚未接入正式预测；当前V002交付不变。源码、数据/权重SHA、88/33/33分组、复现命令及指标边界见[实验记录](experiments/20261016_event_verifier/实验记录.md)。克隆仓库不含原154视频、新标注JSON、逐段NPZ或训练checkpoint；需按记录恢复原资产及pilot_v001_results.tar.gz（SHA见analysis/pilot_result_receipt.json）。仅复核现有训练可复用该包，不必重新GPU提取。不要把内部规范片段predictions.jsonl用于比赛提交。
+
+
+## P1时间间隔与等价PTS并行（2026-11-02）
+
+本轮代码、固定协议、局部覆盖证据和原生121对照见[实验记录](experiments/20261102_p1_time_selection/实验记录.md)。独立运行候选为versions/pts_v001，主算法仍固定P1，仅新增AUTO2同步PTS解码。Git不含原视频、两任务原ONNX、原始检测流、完整标注、复核图证或批量输出；按阶段1和本轮manifest的路径及SHA恢复，不生成替代资产。原模型来自participant.zip；runtime54父文件加3新增的完整清单纳入Git。原生121素材与已建TensorRT engine的服务器引用、有限ABBA命令及哈希见code/pts_server_runbook.txt。400ms算法对照未采用；运行包仅用作工程验收，不是比赛提交包。

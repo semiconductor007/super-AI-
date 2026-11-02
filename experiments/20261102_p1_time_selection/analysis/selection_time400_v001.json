@@ -1,0 +1,267 @@
+{
+  "created_utc": "2026-11-02T13:07:03.196952+00:00",
+  "scope": {
+    "mode": "cached_exact_candidate_selection_counterfactual",
+    "videos": 121,
+    "raw_input_frames": 19778,
+    "full_P1_baseline_lifecycle_exactly_replayed_in_prior_audit": true,
+    "chronological_10_frame_selection_exact_to_real_baseline_frame_and_xy": true,
+    "real_model_calls": 0,
+    "protected_label_records_parsed": 0,
+    "runtime_changed": false,
+    "candidate_thresholds_evaluated": [
+      0.4
+    ],
+    "official_batch_or_full_inference_FPS_claimed": false
+  },
+  "hashes": {
+    "plan": "65408d248b87716fac529bd10c6655673ef251fe50887d666455c0e526e100b2",
+    "code": "50823a68212e4fcc1c1dba1f07df5e64ab9e084db75c5c038f4beb1b316e60bf",
+    "source_competition_audit": "d1c411339f640ee961de26dbbcb6ae2ccfe623d0b343f20097a9808b261c8c4f",
+    "candidate_details": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c",
+    "raw_ball_stream": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+    "source_labels": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "input_manifest": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3",
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "development_ids": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_ids": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "evaluator": "d1fc97f4192ae8dd654d30c08b5733d5990d99128128d29bfbd109ee605c813e",
+    "label_record_reader": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7",
+    "catalog": "d11a9f53810235447c0c0dfbceef4bb1d198b3bf2b26ddbb5a72e7257aa03211",
+    "outputs": {
+      "coverage.json": "b0614d6489d715e46fcc468b92a49380036aabaeba0df9deb94aaa68374e9c99",
+      "coverage_by_native_fps.json": "895ed6dc97d03282c77277dce7b098e0408f5878e7574e2e97c4d23c3090d44c",
+      "event_and_prediction_changes.json": "55745d042f328450229e2c5d10bdc040d7bc5c3a616347edd4a86f7231204043",
+      "predictions.jsonl": "21b483ad229177a35bf0f3261a3cd8856e7043b4a0251e6e833946fb6f59d8e4"
+    }
+  },
+  "totals": {
+    "P1_10_frames": {
+      "primary": {
+        "eligible_landings": 682,
+        "covered_landings": 500,
+        "missed_landings": 182,
+        "known_event_recall": 0.7331378299120235
+      },
+      "source_qualified": {
+        "eligible_landings": 682,
+        "covered_landings": 500,
+        "missed_landings": 182,
+        "known_event_recall": 0.7331378299120235
+      },
+      "categories": {
+        "landing_only_interval": 490,
+        "hit_only_interval_confusion_candidate": 119,
+        "source_unknown_interval": 51,
+        "outside_known_intervals_unjudged": 129,
+        "landing_and_hit_interval": 10
+      }
+    },
+    "P1_400ms": {
+      "primary": {
+        "eligible_landings": 682,
+        "covered_landings": 475,
+        "missed_landings": 207,
+        "known_event_recall": 0.6964809384164223
+      },
+      "source_qualified": {
+        "eligible_landings": 682,
+        "covered_landings": 475,
+        "missed_landings": 207,
+        "known_event_recall": 0.6964809384164223
+      },
+      "categories": {
+        "landing_only_interval": 465,
+        "hit_only_interval_confusion_candidate": 65,
+        "source_unknown_interval": 45,
+        "outside_known_intervals_unjudged": 120,
+        "landing_and_hit_interval": 10
+      }
+    }
+  },
+  "source_group_changes": [
+    {
+      "family": "family_00_14_18_23_24",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 177,
+      "covered_change": -2,
+      "known_event_recall_change": -0.011299435028248594
+    },
+    {
+      "family": "family_01_15_16",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 94,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "family_05",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 44,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "family_06_07_08_12",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 122,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "family_10",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 35,
+      "covered_change": -4,
+      "known_event_recall_change": -0.11428571428571432
+    },
+    {
+      "family": "family_13",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 29,
+      "covered_change": -3,
+      "known_event_recall_change": -0.10344827586206895
+    },
+    {
+      "family": "family_17_20",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 87,
+      "covered_change": -10,
+      "known_event_recall_change": -0.11494252873563215
+    },
+    {
+      "family": "family_19",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 22,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "family_21",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 25,
+      "covered_change": -3,
+      "known_event_recall_change": -0.12
+    },
+    {
+      "family": "family_22",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 47,
+      "covered_change": -3,
+      "known_event_recall_change": -0.06382978723404253
+    }
+  ],
+  "native_fps_group_changes": [
+    {
+      "family": "fps_23.976",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 35,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "fps_25.0",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 338,
+      "covered_change": 0,
+      "known_event_recall_change": 0.0
+    },
+    {
+      "family": "fps_29.918",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 35,
+      "covered_change": -4,
+      "known_event_recall_change": -0.11428571428571432
+    },
+    {
+      "family": "fps_29.97",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 51,
+      "covered_change": -3,
+      "known_event_recall_change": -0.05882352941176472
+    },
+    {
+      "family": "fps_30.0",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 39,
+      "covered_change": 1,
+      "known_event_recall_change": 0.02564102564102566
+    },
+    {
+      "family": "fps_59.94",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 134,
+      "covered_change": -13,
+      "known_event_recall_change": -0.09701492537313439
+    },
+    {
+      "family": "fps_60.0",
+      "baseline": "P1_10_frames",
+      "candidate": "P1_400ms",
+      "eligible_landings": 50,
+      "covered_change": -6,
+      "known_event_recall_change": -0.12
+    }
+  ],
+  "prediction_lines": {
+    "baseline": 799,
+    "candidate": 705
+  },
+  "frame_changes": {
+    "added": {
+      "count": 4,
+      "categories": {
+        "landing_only_interval": 3,
+        "source_unknown_interval": 1
+      }
+    },
+    "removed": {
+      "count": 98,
+      "categories": {
+        "landing_only_interval": 28,
+        "outside_known_intervals_unjudged": 9,
+        "hit_only_interval_confusion_candidate": 54,
+        "source_unknown_interval": 7
+      }
+    }
+  },
+  "known_landing_interval_support_changes": {
+    "gained": 3,
+    "lost": 28,
+    "gained_mandatory_in_candidate": 3,
+    "lost_mandatory_in_baseline": 28
+  },
+  "decision": "reject_simple_400ms_conversion",
+  "known_landing_coverage_delta": -25,
+  "source_groups_with_coverage_loss": [
+    "family_00_14_18_23_24",
+    "family_10",
+    "family_13",
+    "family_17_20",
+    "family_21",
+    "family_22"
+  ],
+  "limits": [
+    "This is one predeclared hypothesis, not a threshold search and not a hidden-FPS robustness fix.",
+    "400ms is a historical 25fps equivalent reference; no claim establishes it as a universal bounce separation.",
+    "Known-event coverage is not full-video F1 or independent generalization; hit-only output categories remain confusion candidates.",
+    "Candidate output uses real cached detector XY, but no candidate runtime or fresh video/model inference occurred.",
+    "Matching counts and interval support changes are separate; event identities may be ambiguous for overlapping label intervals."
+  ]
+}

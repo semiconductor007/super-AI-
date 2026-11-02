@@ -1,0 +1,793 @@
+{
+  "created_utc": "2026-11-02T13:22:37.298572+00:00",
+  "purpose": "Read-only support for a later frozen candidate mechanism; no new rule or parameter evaluated",
+  "scope": {
+    "development_videos": 121,
+    "qualified_usable_landing_events": 682,
+    "protected_label_records_parsed": 0,
+    "training_runs": 0,
+    "model_runs": 0,
+    "new_algorithm_candidates": 0,
+    "runtime_modified": false
+  },
+  "command": {
+    "argv": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "D:\\mCloudDownload\\experiments\\20261102_p1_time_selection\\code\\selection_audit_close_events_v001.py"
+    ],
+    "environment": {
+      "PYTHONUTF8": "1",
+      "PYTHONIOENCODING": "utf-8",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  },
+  "source_sha256": {
+    "source_labels": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "input_manifest": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3",
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "development_ids": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_ids": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "evaluator": "d1fc97f4192ae8dd654d30c08b5733d5990d99128128d29bfbd109ee605c813e",
+    "label_record_reader": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7",
+    "catalog": "d11a9f53810235447c0c0dfbceef4bb1d198b3bf2b26ddbb5a72e7257aa03211",
+    "code": "25988218dfe13cb6ccf6f8e14fc37ae085931008296e4be874a829a9bae86c3e",
+    "imported_selection_helper": "1d0a41557224e759cb66d7d1364dfd0aa4636c0af233b6f324ee4ffedcacec2c",
+    "existing_competition_audit": "d1c411339f640ee961de26dbbcb6ae2ccfe623d0b343f20097a9808b261c8c4f",
+    "existing_candidate_details": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c",
+    "real_P1_predictions": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56"
+  },
+  "definitions": {
+    "adjacency": "Consecutive qualified usable landing labels within a video, ordered by native source interval start/end/event_id. Does not assert completeness or temporal adjacency among all real contacts.",
+    "gap": "Difference of decoded native source frame indexes; not count of frames strictly between them. No further lag correction.",
+    "possible_frame_gap": "Earliest allowed right minus latest allowed left through latest allowed right minus earliest allowed left.",
+    "actual_pts_gap": "Same endpoint frames mapped through the frozen original PTS list; no FPS conversion or resampling.",
+    "overlap": "Any overlap of original closed source label intervals is reported separately and excluded from distinct-event gap bins, even if unknown filtering removes the shared frames.",
+    "necessarily_lt10": "Maximum possible frame gap <10, conditional on both qualified label intervals describing distinct correct events.",
+    "possibly_lt10": "Minimum possible gap <10 but maximum >=10; timing uncertainty prevents a definite claim.",
+    "phase": "Unchanged source event phase metadata, used only to separate e.g. rally from serve; not newly inferred.",
+    "boundary_shift_clue": "The blocked target is tied for nearest usable landing interval and blocker is outside all usable landing intervals and target source interval; report distances without inferring that it is the same physical event. Hit/unknown categories remain visible."
+  },
+  "adjacent_interval_summary": {
+    "adjacent_pairs": 562,
+    "source_interval_overlap_pairs_separate": 0,
+    "disjoint_interval_pairs": 562,
+    "classification_counts": {
+      "cannot_be_lt10_given_label_intervals": 452,
+      "possibly_but_not_necessarily_lt10": 101,
+      "necessarily_lt10_given_label_intervals": 9
+    },
+    "possible_bucket_combinations_disjoint": {
+      "eq10|gt10": 44,
+      "eq10|gt10|lt10": 83,
+      "gt10": 408,
+      "eq10|lt10": 18,
+      "lt10": 9
+    },
+    "minimum_and_maximum_frame_gap_bins_disjoint": {
+      "minimum": {
+        "lt10": {
+          "pairs": 110,
+          "endpoint_frame_gap": {
+            "n": 110,
+            "min": 4,
+            "median": 8.0,
+            "max": 9
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 110,
+            "min": 0.16000000000000014,
+            "median": 0.31999999999999995,
+            "max": 0.375375
+          }
+        },
+        "eq10": {
+          "pairs": 44,
+          "endpoint_frame_gap": {
+            "n": 44,
+            "min": 10,
+            "median": 10.0,
+            "max": 10
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 44,
+            "min": 0.33333333333333337,
+            "median": 0.3999999999999999,
+            "max": 0.41708333333333414
+          }
+        },
+        "gt10": {
+          "pairs": 408,
+          "endpoint_frame_gap": {
+            "n": 408,
+            "min": 11,
+            "median": 21.0,
+            "max": 77
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 408,
+            "min": 0.25,
+            "median": 0.5009352062303631,
+            "max": 1.5432083333333342
+          }
+        }
+      },
+      "maximum": {
+        "lt10": {
+          "pairs": 9,
+          "endpoint_frame_gap": {
+            "n": 9,
+            "min": 8,
+            "median": 9,
+            "max": 9
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 9,
+            "min": 0.3003,
+            "median": 0.3599999999999999,
+            "max": 0.37537500000000024
+          }
+        },
+        "eq10": {
+          "pairs": 18,
+          "endpoint_frame_gap": {
+            "n": 18,
+            "min": 10,
+            "median": 10.0,
+            "max": 10
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 18,
+            "min": 0.39999999999999947,
+            "median": 0.3999999999999999,
+            "max": 0.4170833333333337
+          }
+        },
+        "gt10": {
+          "pairs": 535,
+          "endpoint_frame_gap": {
+            "n": 535,
+            "min": 11,
+            "median": 19,
+            "max": 81
+          },
+          "corresponding_actual_pts_gap_seconds": {
+            "n": 535,
+            "min": 0.3166666666666669,
+            "median": 0.5833333333333335,
+            "max": 1.6266249999999989
+          }
+        }
+      }
+    }
+  },
+  "by_family": {
+    "family_00_14_18_23_24": {
+      "adjacent_pairs": 142,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 142,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 111,
+        "possibly_but_not_necessarily_lt10": 29,
+        "necessarily_lt10_given_label_intervals": 2
+      }
+    },
+    "family_01_15_16": {
+      "adjacent_pairs": 76,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 76,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 16,
+        "cannot_be_lt10_given_label_intervals": 56,
+        "necessarily_lt10_given_label_intervals": 4
+      }
+    },
+    "family_05": {
+      "adjacent_pairs": 43,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 43,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 3,
+        "cannot_be_lt10_given_label_intervals": 40
+      }
+    },
+    "family_06_07_08_12": {
+      "adjacent_pairs": 94,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 94,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 41,
+        "cannot_be_lt10_given_label_intervals": 51,
+        "necessarily_lt10_given_label_intervals": 2
+      }
+    },
+    "family_10": {
+      "adjacent_pairs": 28,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 28,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 21,
+        "possibly_but_not_necessarily_lt10": 7
+      }
+    },
+    "family_13": {
+      "adjacent_pairs": 22,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 22,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 3,
+        "cannot_be_lt10_given_label_intervals": 18,
+        "necessarily_lt10_given_label_intervals": 1
+      }
+    },
+    "family_17_20": {
+      "adjacent_pairs": 81,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 81,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 81
+      }
+    },
+    "family_19": {
+      "adjacent_pairs": 15,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 15,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 13,
+        "possibly_but_not_necessarily_lt10": 2
+      }
+    },
+    "family_21": {
+      "adjacent_pairs": 18,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 18,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 18
+      }
+    },
+    "family_22": {
+      "adjacent_pairs": 43,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 43,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 43
+      }
+    }
+  },
+  "by_source_phase_pair": [
+    {
+      "left_phase": "rally",
+      "right_phase": "rally",
+      "adjacent_pairs": 170,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 170,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 16,
+        "cannot_be_lt10_given_label_intervals": 150,
+        "necessarily_lt10_given_label_intervals": 4
+      }
+    },
+    {
+      "left_phase": "serve",
+      "right_phase": "rally",
+      "adjacent_pairs": 37,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 37,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 32,
+        "possibly_but_not_necessarily_lt10": 5
+      }
+    },
+    {
+      "left_phase": "serve",
+      "right_phase": "serve",
+      "adjacent_pairs": 31,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 31,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 22,
+        "necessarily_lt10_given_label_intervals": 2,
+        "cannot_be_lt10_given_label_intervals": 7
+      }
+    },
+    {
+      "left_phase": "serve_first_bounce",
+      "right_phase": "serve_second_bounce",
+      "adjacent_pairs": 1,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 1,
+      "classification_counts": {
+        "cannot_be_lt10_given_label_intervals": 1
+      }
+    },
+    {
+      "left_phase": "serve_second_bounce",
+      "right_phase": "rally",
+      "adjacent_pairs": 1,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 1,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 1
+      }
+    },
+    {
+      "left_phase": "unknown",
+      "right_phase": "unknown",
+      "adjacent_pairs": 322,
+      "source_interval_overlap_pairs_separate": 0,
+      "disjoint_interval_pairs": 322,
+      "classification_counts": {
+        "possibly_but_not_necessarily_lt10": 57,
+        "cannot_be_lt10_given_label_intervals": 262,
+        "necessarily_lt10_given_label_intervals": 3
+      }
+    }
+  ],
+  "illustrative_identifiers": {
+    "cannot_be_lt10_given_label_intervals": [
+      {
+        "video_id": "00_001",
+        "left_id": "B01",
+        "right_id": "B02",
+        "source_phases": [
+          "serve_first_bounce",
+          "serve_second_bounce"
+        ],
+        "intervals": [
+          [
+            60,
+            62
+          ],
+          [
+            72,
+            74
+          ]
+        ],
+        "possible_frame_gap": [
+          10,
+          14
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.3999999999999999,
+          0.56
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B04",
+        "right_id": "B05",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            91,
+            93
+          ],
+          [
+            106,
+            107
+          ]
+        ],
+        "possible_frame_gap": [
+          13,
+          16
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.52,
+          0.6400000000000001
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B05",
+        "right_id": "B06",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            106,
+            107
+          ],
+          [
+            119,
+            121
+          ]
+        ],
+        "possible_frame_gap": [
+          12,
+          15
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.47999999999999954,
+          0.5999999999999996
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B06",
+        "right_id": "B07",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            119,
+            121
+          ],
+          [
+            132,
+            134
+          ]
+        ],
+        "possible_frame_gap": [
+          11,
+          15
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.4400000000000004,
+          0.6000000000000005
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B08",
+        "right_id": "B09",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            141,
+            143
+          ],
+          [
+            159,
+            160
+          ]
+        ],
+        "possible_frame_gap": [
+          16,
+          19
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.6400000000000006,
+          0.7600000000000007
+        ]
+      }
+    ],
+    "necessarily_lt10_given_label_intervals": [
+      {
+        "video_id": "00_005",
+        "left_id": "B04",
+        "right_id": "B05",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            46,
+            48
+          ],
+          [
+            52,
+            54
+          ]
+        ],
+        "possible_frame_gap": [
+          4,
+          8
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.16000000000000014,
+          0.32000000000000006
+        ]
+      },
+      {
+        "video_id": "01_002",
+        "left_id": "B01",
+        "right_id": "B02",
+        "source_phases": [
+          "serve",
+          "serve"
+        ],
+        "intervals": [
+          [
+            40,
+            42
+          ],
+          [
+            47,
+            49
+          ]
+        ],
+        "possible_frame_gap": [
+          5,
+          9
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.19999999999999996,
+          0.3599999999999999
+        ]
+      },
+      {
+        "video_id": "08_002",
+        "left_id": "B03",
+        "right_id": "B04",
+        "source_phases": [
+          "unknown",
+          "unknown"
+        ],
+        "intervals": [
+          [
+            48,
+            50
+          ],
+          [
+            55,
+            57
+          ]
+        ],
+        "possible_frame_gap": [
+          5,
+          9
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.19999999999999973,
+          0.3599999999999999
+        ]
+      },
+      {
+        "video_id": "12_001",
+        "left_id": "B04",
+        "right_id": "B05",
+        "source_phases": [
+          "unknown",
+          "unknown"
+        ],
+        "intervals": [
+          [
+            50,
+            52
+          ],
+          [
+            57,
+            59
+          ]
+        ],
+        "possible_frame_gap": [
+          5,
+          9
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.19999999999999973,
+          0.3599999999999999
+        ]
+      },
+      {
+        "video_id": "13_001",
+        "left_id": "B04",
+        "right_id": "B05",
+        "source_phases": [
+          "unknown",
+          "unknown"
+        ],
+        "intervals": [
+          [
+            124,
+            126
+          ],
+          [
+            131,
+            133
+          ]
+        ],
+        "possible_frame_gap": [
+          5,
+          9
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.16683333333333294,
+          0.3003
+        ]
+      }
+    ],
+    "possibly_but_not_necessarily_lt10": [
+      {
+        "video_id": "00_001",
+        "left_id": "B02",
+        "right_id": "B03",
+        "source_phases": [
+          "serve_second_bounce",
+          "rally"
+        ],
+        "intervals": [
+          [
+            72,
+            74
+          ],
+          [
+            81,
+            83
+          ]
+        ],
+        "possible_frame_gap": [
+          7,
+          11
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.28000000000000025,
+          0.43999999999999995
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B03",
+        "right_id": "B04",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            81,
+            83
+          ],
+          [
+            91,
+            93
+          ]
+        ],
+        "possible_frame_gap": [
+          8,
+          12
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.3200000000000003,
+          0.48
+        ]
+      },
+      {
+        "video_id": "00_001",
+        "left_id": "B07",
+        "right_id": "B08",
+        "source_phases": [
+          "rally",
+          "rally"
+        ],
+        "intervals": [
+          [
+            132,
+            134
+          ],
+          [
+            141,
+            143
+          ]
+        ],
+        "possible_frame_gap": [
+          7,
+          11
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.27999999999999936,
+          0.4399999999999995
+        ]
+      },
+      {
+        "video_id": "00_002",
+        "left_id": "B01",
+        "right_id": "B02",
+        "source_phases": [
+          "serve",
+          "serve"
+        ],
+        "intervals": [
+          [
+            45,
+            47
+          ],
+          [
+            55,
+            57
+          ]
+        ],
+        "possible_frame_gap": [
+          8,
+          12
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.32000000000000006,
+          0.4800000000000002
+        ]
+      },
+      {
+        "video_id": "00_004",
+        "left_id": "B01",
+        "right_id": "B02",
+        "source_phases": [
+          "serve",
+          "serve"
+        ],
+        "intervals": [
+          [
+            21,
+            23
+          ],
+          [
+            31,
+            33
+          ]
+        ],
+        "possible_frame_gap": [
+          8,
+          12
+        ],
+        "possible_actual_pts_gap_seconds": [
+          0.31999999999999995,
+          0.4800000000000001
+        ]
+      }
+    ]
+  },
+  "competition_23_summary": {
+    "missed_events": 23,
+    "blocked_candidates": 23,
+    "blocker_category_counts": {
+      "another_usable_landing_interval": 11,
+      "hit_only_interval": 6,
+      "outside_all_usable_contact_and_unknown_intervals_unmarked": 5,
+      "source_unknown_interval": 1
+    },
+    "target_boundary_relation_counts": {
+      "before_target": 23
+    },
+    "boundary_distance_frames": {
+      "n": 23,
+      "min": 3,
+      "median": 8,
+      "max": 9
+    },
+    "boundary_distance_seconds": {
+      "n": 23,
+      "min": 0.1200000000000001,
+      "median": 0.30082224747643505,
+      "max": 0.375375
+    },
+    "unadjudicated_boundary_shift_clues": 8,
+    "boundary_shift_clues_by_label_category": {
+      "hit_only_interval": 2,
+      "outside_all_usable_contact_and_unknown_intervals_unmarked": 5,
+      "source_unknown_interval": 1
+    },
+    "same_target_usable_interval_count_is_zero_by_miss_definition": true,
+    "other_landing_pair_classifications": {
+      "possibly_but_not_necessarily_lt10": 10,
+      "necessarily_lt10_given_label_intervals": 1
+    }
+  },
+  "artifacts": [
+    {
+      "path": "runs\\selection_audit_close_events_v001\\adjacent_qualified_landing_pairs.json",
+      "bytes": 487791,
+      "sha256": "2f1f70dd69eb0bac0af145e59298f2a8435fc1f4cb1750ba930dbe5f890a3cd4"
+    },
+    {
+      "path": "runs\\selection_audit_close_events_v001\\competition_blocker_details.json",
+      "bytes": 38319,
+      "sha256": "58dd0b2fc4d528e8a8f4acb51ef1ab51502b0df9272f684d96193e836e372273"
+    }
+  ],
+  "limits": [
+    "Existing labels are provisional and development-exposed. These interval statements do not establish exact physical truth frames.",
+    "Hit-only blocker labels are not reclassified as landings. Unmarked/unknown points are not automatically false positives.",
+    "The missed-target definition makes a blocker inside its usable landing interval impossible; apparent early boundary shifts require independent review.",
+    "One close pair does not prescribe a replacement cooldown value. No threshold, false-positive filter, or candidate ranking was tried."
+  ]
+}
