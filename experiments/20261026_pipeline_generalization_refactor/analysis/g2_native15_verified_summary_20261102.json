@@ -1,0 +1,341 @@
+{
+  "schema": "g2_native15_verified_summary.v1",
+  "date": "2026-11-02 Asia/Shanghai",
+  "question": "Effect and risk of native-PTS E03/E05 wiring on the final second-route full chain; not a new shared-start adoption",
+  "source_commit": "bbd7799e707cf687589e90c4e266ed5a4859aac6",
+  "server_batch": "/mnt/storage/experiments/20261026_pipeline_generalization_refactor/server_batches/20261102_g2_native15_v001",
+  "run": "native15_time2d_cpu_v001",
+  "started_at": "2026-11-02T18:23:17.232253+08:00",
+  "finished_at": "2026-11-02T18:28:30.470625+08:00",
+  "status": "completed",
+  "exit_code": 0,
+  "model_runs_started": 2,
+  "model_runs": 2,
+  "arms": [
+    {
+      "name": "G1",
+      "entry": "participant.generalization_geometry_v001.solution:Solution",
+      "official_exit_code": 0,
+      "status": "completed",
+      "run_status": "G1/run_status.json",
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 3133,
+        "predictions": 122
+      },
+      "timing": {
+        "prepare_sec": 182.9,
+        "engine_build_sec": 179.3,
+        "infer_sec": 48.0,
+        "total_sec": 230.9
+      },
+      "performance": {
+        "total_frames": 3133,
+        "infer_sec": 48.0,
+        "infer_fps": 65.2,
+        "avg_video_fps": 58.4,
+        "p50_video_fps": 55.5,
+        "p90_video_fps": 81.8
+      },
+      "predictions_sha256": "a56fd270909827d08eb3a0e09ed2ffc5a026cd66e9a85efebbaad0f5adb86e84",
+      "engines_before": [],
+      "engines_after": [
+        {
+          "path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+          "bytes": 5420732,
+          "sha256": "867562844a98a451392c631b94158dcec5f42d0450019247ad640bd250ec072a"
+        }
+      ]
+    },
+    {
+      "name": "G2",
+      "entry": "participant.generalization_time_v001.solution:Solution",
+      "official_exit_code": 0,
+      "status": "completed",
+      "run_status": "G2/run_status.json",
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 3133,
+        "predictions": 122
+      },
+      "timing": {
+        "prepare_sec": 2.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 54.9,
+        "total_sec": 57.4
+      },
+      "performance": {
+        "total_frames": 3133,
+        "infer_sec": 54.9,
+        "infer_fps": 57.1,
+        "avg_video_fps": 51.6,
+        "p50_video_fps": 53.4,
+        "p90_video_fps": 72.2
+      },
+      "predictions_sha256": "a56fd270909827d08eb3a0e09ed2ffc5a026cd66e9a85efebbaad0f5adb86e84",
+      "engines_before": [
+        {
+          "path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+          "bytes": 5420732,
+          "sha256": "867562844a98a451392c631b94158dcec5f42d0450019247ad640bd250ec072a"
+        }
+      ],
+      "engines_after": [
+        {
+          "path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+          "bytes": 5420732,
+          "sha256": "867562844a98a451392c631b94158dcec5f42d0450019247ad640bd250ec072a"
+        }
+      ]
+    }
+  ],
+  "decode": "unchanged official CPU decoder; models use original competition GPU environment",
+  "prediction_files_byte_identical": true,
+  "same_ball_detection_stream": true,
+  "raw_ball_exact_clips": 15,
+  "e06_prior_exact_clips": 15,
+  "table_reference_exact_clips": 0,
+  "strict_upstream_gate": false,
+  "algorithm_contribution_identifiable": false,
+  "table_reference_differences": "Actual keypoints_xy and geometry H_plane_to_image numeric fields differ; not just timing. Root cause unknown. Do not relabel strict gate as passed.",
+  "metrics": {
+    "G1": {
+      "strict": {
+        "metrics": {
+          "tp": 64,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0.9014084507042254,
+          "recall": 0.9014084507042254,
+          "f1": 0.9014084507042254
+        },
+        "unknown_excluded_predictions": 51,
+        "eligible_positive_events": 71
+      },
+      "tolerance40ms": {
+        "metrics": {
+          "tp": 65,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.9154929577464789,
+          "recall": 0.9154929577464789,
+          "f1": 0.9154929577464789
+        },
+        "unknown_excluded_predictions": 51,
+        "eligible_positive_events": 71
+      }
+    },
+    "G2": {
+      "strict": {
+        "metrics": {
+          "tp": 64,
+          "fp": 7,
+          "fn": 7,
+          "precision": 0.9014084507042254,
+          "recall": 0.9014084507042254,
+          "f1": 0.9014084507042254
+        },
+        "unknown_excluded_predictions": 51,
+        "eligible_positive_events": 71
+      },
+      "tolerance40ms": {
+        "metrics": {
+          "tp": 65,
+          "fp": 6,
+          "fn": 6,
+          "precision": 0.9154929577464789,
+          "recall": 0.9154929577464789,
+          "f1": 0.9154929577464789
+        },
+        "unknown_excluded_predictions": 51,
+        "eligible_positive_events": 71
+      }
+    }
+  },
+  "evaluation_status": "71 provisional development contacts in declared evaluable regions; 51 output events unknown and excluded per arm; no XY/official score/independent test claim",
+  "qualification_changes": 0,
+  "per_clip_time_effects": [
+    {
+      "clip_id": "TRAIN_REVIEW_001",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 0.0,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 69,
+      "pts_index_seconds": 0.2991903369547799
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_002",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 0.0,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 119,
+      "pts_index_seconds": 0.22740429895929992
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_003",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 0.0,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 64,
+      "pts_index_seconds": 0.12523997493553907
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_004",
+      "e03_scores_abs_difference_over_1e_9": 43,
+      "max_e03_score_abs_difference": 0.07164829625115487,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 76,
+      "pts_index_seconds": 0.16356100200209767
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_005",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 2.316613567643344e-11,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 839,
+      "pts_index_seconds": 1.5282110719708726
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_006",
+      "e03_scores_abs_difference_over_1e_9": 96,
+      "max_e03_score_abs_difference": 0.22756477695060084,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 165,
+      "pts_index_seconds": 0.25455789593979716
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_007",
+      "e03_scores_abs_difference_over_1e_9": 134,
+      "max_e03_score_abs_difference": 0.14285796677578588,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 224,
+      "pts_index_seconds": 0.3369339839555323
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_008",
+      "e03_scores_abs_difference_over_1e_9": 124,
+      "max_e03_score_abs_difference": 0.07487921918652773,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 173,
+      "pts_index_seconds": 1.0611004910897464
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_009",
+      "e03_scores_abs_difference_over_1e_9": 58,
+      "max_e03_score_abs_difference": 0.06043305317831482,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 78,
+      "pts_index_seconds": 0.910540180047974
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_010",
+      "e03_scores_abs_difference_over_1e_9": 210,
+      "max_e03_score_abs_difference": 0.14330141238670535,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 328,
+      "pts_index_seconds": 0.9387165909865871
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_011",
+      "e03_scores_abs_difference_over_1e_9": 299,
+      "max_e03_score_abs_difference": 0.24453986248309434,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 405,
+      "pts_index_seconds": 0.6878123088972643
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_012",
+      "e03_scores_abs_difference_over_1e_9": 63,
+      "max_e03_score_abs_difference": 0.0459620301051018,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 91,
+      "pts_index_seconds": 0.23563912708777934
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_013",
+      "e03_scores_abs_difference_over_1e_9": 60,
+      "max_e03_score_abs_difference": 0.021627176725072417,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 72,
+      "pts_index_seconds": 0.10172808798961341
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_014",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 0.0,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 147,
+      "pts_index_seconds": 0.7090276259696111
+    },
+    {
+      "clip_id": "TRAIN_REVIEW_015",
+      "e03_scores_abs_difference_over_1e_9": 0,
+      "max_e03_score_abs_difference": 0.0,
+      "e03_candidate_frame_identity_equal": true,
+      "e05_decision_identity_equal": true,
+      "native_pts_count": 283,
+      "pts_index_seconds": 0.9882634929381311
+    }
+  ],
+  "time_effect_summary": {
+    "e03_scores_abs_difference_over_1e_9": 1087,
+    "clips_with_e03_score_difference_over_1e_9": 9,
+    "max_e03_score_abs_difference": 0.24453986248309434,
+    "native_pts_index_seconds_sum": 8.567926469724625,
+    "numeric_1e_9_is_descriptive_only": true
+  },
+  "evidence_receipt": {
+    "schema": "g2_time2d_evidence_receipt.v1",
+    "run": "native15_time2d_cpu_v001",
+    "remote_base": "/mnt/storage/experiments/20261026_pipeline_generalization_refactor/server_batches/20261102_g2_native15_v001",
+    "path": "evidence_v001.tar.gz",
+    "bytes": 1746329,
+    "sha256": "0224212a759e7cf0326ca52d96556860de3d21f2dd251c63ca251342274f0ea5",
+    "members": 126,
+    "file_count": 125,
+    "manifest_sha256": "d78d48117dd144d62ff6aca3c0efd90113accd8d58cbe675485ef31912bc06da"
+  },
+  "download_verification_passed": true,
+  "runtime_files_after_verified": true,
+  "gpu_idle_at_collection": true,
+  "collected_at": "2026-11-02T18:28:35.852570+08:00",
+  "interpretation": "neutral final outputs on this fixed development batch; strict attribution gate failed; no automatic adoption or extra runs",
+  "candidate_adoption": "Old full static candidate retained; G1/G2 remain experiment candidates",
+  "training_runs": 0,
+  "public15_used": false,
+  "protected66_used": false,
+  "official_framework_or_defaults_modified": false,
+  "private_handoff_uploaded": false,
+  "models_or_thresholds_changed": false,
+  "remaining": [
+    "Only E03/E05 native clock; whole-chain clock and 10-frame/80ms/160ms robustness not resolved",
+    "Official GPU decoder frame correspondence remains unverified after prior119-to123 count failure",
+    "Shared table-reference numeric differences remain unexplained",
+    "Rule/module selection and overfitting problem remain; E07 deferred; no head retraining"
+  ],
+  "next_step": "Close this two-arm batch without further runs or patches; separately audit one physical time/scale rule before a next frozen experiment",
+  "reproduce_evaluation": "python -B code/evaluate_time2d_batch.py --experiment <local-experiment> --batch <verified-output>/payload/runs/native15_time2d_cpu_v001 --output <new-local-output>",
+  "evidence_verification": "python -B code/verify_time2d_evidence.py --archive <archive> --receipt <receipt> --output <new-extraction> --report <new-report>"
+}
