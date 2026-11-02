@@ -1,0 +1,44 @@
+{
+  "status": "ready_for_downloaded_evidence",
+  "source": "local synthetic checks only",
+  "verifier_sha256": "83938441785426884a5d7d89b72afd23e4752520be32476d8ceeb39052daa2be",
+  "checker_sha256": "d06249b06d3282e0661fc2d0c58574f4f436b015bde9716feedcf4d47c3c699d",
+  "checks_receipt": "runs/verification_checks_v003/receipt.json",
+  "checks_count": 28,
+  "real_evidence_verified": false,
+  "required_inputs": [
+    "archive",
+    "external evidence_receipt",
+    "sealed native121 index",
+    "sealed54 runtime manifest",
+    "separate final_assets receipt for a completed batch"
+  ],
+  "required_final_assets_schema": {
+    "checked_after_batch": true,
+    "batch_status_sha256": "SHA of final batch_status.json",
+    "runtime_manifest_sha256": "sealed runtime manifest SHA",
+    "runtime_files": 54,
+    "files": [
+      {
+        "path": "relative to participant",
+        "bytes": "integer",
+        "sha256": "64 lowercase hex"
+      }
+    ],
+    "engines": [
+      {
+        "arm": "S0 or S1",
+        "path": "relative to that arm trt_cache",
+        "bytes": "integer",
+        "sha256": "64 lowercase hex"
+      }
+    ]
+  },
+  "limits": [
+    "Post-run runtime and engine SHA checks are server attestations associated with frozen local identities; engine binaries are not downloaded.",
+    "Server STATUS is hashed/extracted as an opaque evidence artifact, not parsed for development.",
+    "Valid archive integrity does not promote a failed batch or substitute a missing raw detector file."
+  ],
+  "supersedes": "analysis/verification_tool_readiness_v001.json",
+  "independent_review_fix": "Required prediction x/y and raw detection schema, finite numeric values including 1e999 rejection, image-coordinate bounds and original sigmoid/threshold confidence contract"
+}

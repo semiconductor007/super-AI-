@@ -1,0 +1,71 @@
+{
+  "argv": [
+    "experiments/20261102_research_foundation/code/evaluation_known_events.py",
+    "score",
+    "--labels",
+    "04_训练集事件标注_154段.json",
+    "--input-manifest",
+    "experiments/20261102_research_foundation/cache/native121/manifest.json",
+    "--native-index",
+    "experiments/20261102_research_foundation/cache/native121/native_index.json",
+    "--protocol",
+    "experiments/20261102_research_foundation/runs/evaluation_prepare_v003/protocol.json",
+    "--arm",
+    "S0=D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001/S0/predictions.jsonl",
+    "--run-status",
+    "S0=D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001/S0/run_status.json",
+    "--arm",
+    "S1=D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001/S1/predictions.jsonl",
+    "--run-status",
+    "S1=D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001/S1/run_status.json",
+    "--batch-status",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001/batch_status.json",
+    "--output",
+    "experiments/20261102_research_foundation/runs/evaluation_native121_real_v001"
+  ],
+  "started_at": "2026-11-02T20:28:22.978797+08:00",
+  "mode": "score",
+  "model_calls": 0,
+  "training_runs": 0,
+  "protected_contents_analyzed": false,
+  "batch_source": {
+    "path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001\\batch_status.json",
+    "sha256": "a29317c697877c68ae4b6c2c0a224903d5e095497c8541de73071e55deadc115"
+  },
+  "prediction_sources": {
+    "S0": {
+      "path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001\\S0\\predictions.jsonl",
+      "sha256": "732ddbf2a06702759ac2554e3a8b14f3ed1209586e436658b901a97c6980998f",
+      "run_status_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001\\S0\\run_status.json",
+      "run_status_sha256": "032beaa49dcd677cf0fd1246c70eab2b4e223ec2db5f3dc9d44edad6b0470572"
+    },
+    "S1": {
+      "path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001\\S1\\predictions.jsonl",
+      "sha256": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56",
+      "run_status_path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\cache\\server_native121_evidence_v001\\S1\\run_status.json",
+      "run_status_sha256": "46d761d86efa68d8ee6f4084ac3bfe8be0bbe4989373016f4549c05b2134d587"
+    }
+  },
+  "result": "known_event_subset_coverage_only",
+  "signatures": {
+    "source_labels": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "input_manifest": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3",
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "development_ids": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_ids": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "evaluator": "d1fc97f4192ae8dd654d30c08b5733d5990d99128128d29bfbd109ee605c813e",
+    "label_record_reader": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7",
+    "catalog": "d11a9f53810235447c0c0dfbceef4bb1d198b3bf2b26ddbb5a72e7257aa03211"
+  },
+  "totals": {
+    "source_qualified_landings": 682,
+    "effective_landings": 682,
+    "landings_excluded_by_source_uncertainty": 0,
+    "landing_intervals_cropped": 2,
+    "unmapped_uncertainty_records": 0,
+    "videos_with_label_sampling_conflict": 0
+  },
+  "completed": true,
+  "exit_code": 0,
+  "finished_at": "2026-11-02T20:28:23.246289+08:00"
+}

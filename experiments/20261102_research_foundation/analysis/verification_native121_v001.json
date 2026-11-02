@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-02T12:27:37.045931+00:00",
+  "verifier_sha256": "83938441785426884a5d7d89b72afd23e4752520be32476d8ceeb39052daa2be",
+  "archive_verified": true,
+  "batch_accepted": true,
+  "transport": {
+    "archive_sha256": "f63033ba51d9a4d7fbff2fcc7dccaf976de5f3122c1909300da1c08d7c2a1287",
+    "receipt_sha256": "722251986a3488189325d2e21b6f12c753f6dbfe83db08f262ab27f378367b1f",
+    "payload_members": 27,
+    "zip_members": 28,
+    "payload_bytes": 5908190,
+    "all_member_crcs_and_sha256_verified": true,
+    "extracted_sha256_verified": true
+  },
+  "batch": {
+    "batch_status": "cpu_decode_gpu_model_acceptance_complete",
+    "batch_accepted": true,
+    "arms": [
+      {
+        "arm": "S0",
+        "videos": 121,
+        "frames": 19778,
+        "raw_calls_including_warmup": 19779,
+        "predictions": 689,
+        "predictions_sha256": "732ddbf2a06702759ac2554e3a8b14f3ed1209586e436658b901a97c6980998f",
+        "locally_recomputed_raw_ball_sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+        "backend": "tensorrt_built"
+      },
+      {
+        "arm": "S1",
+        "videos": 121,
+        "frames": 19778,
+        "raw_calls_including_warmup": 19779,
+        "predictions": 799,
+        "predictions_sha256": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56",
+        "locally_recomputed_raw_ball_sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+        "backend": "tensorrt_cached"
+      }
+    ],
+    "raw_ball_stream_identical_locally_recomputed": true,
+    "frozen_engine_sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+    "final_runtime_files_matched": 54,
+    "final_assets_receipt_sha256": "33f0c28e4bbe26f2950d4dc3a4cb6e38d46ee170597ed60954fdd146b1311ecd",
+    "limits": [
+      "Runtime/engine post-run SHA values are server attestations matched to frozen local identities; engine payloads are not included.",
+      "Official CPU decode plus GPU models only; GPU decoder acceptance and clean speed benchmark are not established.",
+      "No scoring, protected-label reading, independent-generalization or full-video-F1 claim."
+    ]
+  },
+  "status": "verified_completed_batch"
+}
