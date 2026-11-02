@@ -100,3 +100,5 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 ## P1时间间隔与等价PTS并行（2026-11-02）
 
 本轮代码、固定协议、局部覆盖证据和原生121对照见[实验记录](experiments/20261102_p1_time_selection/实验记录.md)。独立运行候选为versions/pts_v001，主算法仍固定P1，仅新增AUTO2同步PTS解码。Git不含原视频、两任务原ONNX、原始检测流、完整标注、复核图证或批量输出；按阶段1和本轮manifest的路径及SHA恢复，不生成替代资产。原模型来自participant.zip；runtime54父文件加3新增的完整清单纳入Git。原生121素材与已建TensorRT engine的服务器引用、有限ABBA命令及哈希见code/pts_server_runbook.txt。400ms算法对照未采用；运行包仅用作工程验收，不是比赛提交包。
+
+本轮ABBA已完成并逐项验收：固定P1＋AUTO2采用为后续研发工程版本，显式入口participant.p1_pts_parallel:Solution；121原生视频输出保持，诊断推理平均耗时减少7.39%。真实证据及失败验证器修正见同一实验记录；官方默认入口和比赛提交未改。
