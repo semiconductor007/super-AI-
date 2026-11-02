@@ -1,0 +1,163 @@
+{
+  "created_utc": "2026-11-02T16:26:55.409718+00:00",
+  "reviewer": "/root/coverage19_c",
+  "scope": "Read-only audit of existing sealed results and matching/classification ledgers; no rerun of scoring, inference, training, SSH or video review",
+  "status": "passed_no_numeric_correction_required",
+  "report_sha256": "819e9ea9a39f8af62d3e032f0af7827ea28b464d36d06aea6bea8ea304ebc833",
+  "prepare_seal_sha256": "2c6c40850d65b96be9942e1184db781c10acf91c97510f75294d978e75c1a6c5",
+  "protocol_sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0",
+  "ledger": {
+    "strict": {
+      "P1": {
+        "rows": 799,
+        "tp": 498,
+        "fp": 247,
+        "fn": 182,
+        "unknown_excluded": 54,
+        "unknown_reasons": {
+          "inside_unknown_native_frame": 54
+        },
+        "maximum_matching_verified_by_no_augmenting_path": true,
+        "same_event_redundant_fp": []
+      },
+      "conditional_release": {
+        "rows": 855,
+        "tp": 520,
+        "fp": 273,
+        "fn": 160,
+        "unknown_excluded": 62,
+        "unknown_reasons": {
+          "inside_unknown_native_frame": 62
+        },
+        "maximum_matching_verified_by_no_augmenting_path": true,
+        "same_event_redundant_fp": [
+          [
+            "07_005",
+            86
+          ]
+        ]
+      }
+    },
+    "tolerance40ms": {
+      "P1": {
+        "rows": 799,
+        "tp": 518,
+        "fp": 215,
+        "fn": 162,
+        "unknown_excluded": 66,
+        "unknown_reasons": {
+          "inside_unknown_native_frame": 54,
+          "near_unknown_partition": 12
+        },
+        "maximum_matching_verified_by_no_augmenting_path": true,
+        "same_event_redundant_fp": []
+      },
+      "conditional_release": {
+        "rows": 855,
+        "tp": 541,
+        "fp": 240,
+        "fn": 139,
+        "unknown_excluded": 74,
+        "unknown_reasons": {
+          "inside_unknown_native_frame": 62,
+          "near_unknown_partition": 12
+        },
+        "maximum_matching_verified_by_no_augmenting_path": true,
+        "same_event_redundant_fp": [
+          [
+            "07_005",
+            86
+          ]
+        ]
+      }
+    }
+  },
+  "parent_preserved_rows": 799,
+  "added_outputs": 56,
+  "strict_added_by_camera_family": [
+    {
+      "camera_family": "family_00_14_18_23_24",
+      "added_tp": 6,
+      "added_fp": 9,
+      "added_unknown": 2,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_01_15_16",
+      "added_tp": 4,
+      "added_fp": 4,
+      "added_unknown": 2,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_05",
+      "added_tp": 0,
+      "added_fp": 0,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_06_07_08_12",
+      "added_tp": 7,
+      "added_fp": 10,
+      "added_unknown": 3,
+      "added_redundant_fp": 1
+    },
+    {
+      "camera_family": "family_10",
+      "added_tp": 4,
+      "added_fp": 0,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_13",
+      "added_tp": 1,
+      "added_fp": 1,
+      "added_unknown": 1,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_17_20",
+      "added_tp": 0,
+      "added_fp": 1,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_19",
+      "added_tp": 0,
+      "added_fp": 1,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_21",
+      "added_tp": 0,
+      "added_fp": 0,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    },
+    {
+      "camera_family": "family_22",
+      "added_tp": 0,
+      "added_fp": 0,
+      "added_unknown": 0,
+      "added_redundant_fp": 0
+    }
+  ],
+  "numeric_reconciliation_passed": true,
+  "artifact_hash_checks_passed": true,
+  "maximum_matching_and_native_interval_checks_passed": true,
+  "unknown_closure_checks_passed": true,
+  "guard_decision_supported": true,
+  "reporting_qualifications": [
+    "Use FP relative to this provisional original-completion-claim temporal label protocol; do not imply independent expert-confirmed error or official scoring.",
+    "Strict means within the original closed event interval with zero additional tolerance, not exact single-frame GT.",
+    "The 40 ms diagnostic both expands event matching and excludes unmatched outputs near unknown partitions/acquisition gaps; its F1 change is not solely a timing relaxation.",
+    "94.5156% is evaluable duration coverage; frame coverage is 19087/19778. Unknown outputs are excluded rather than negative.",
+    "The 680-event denominator differs from the historical 682 known-subset recall due to whole-interval uncertainty closure, not algorithm behavior.",
+    "The candidate raises strict F1 by about 0.7095 percentage points while precision drops and 26 additional outputs are FP under this protocol; the fixed zero-added-FP gate rejects this rule without proving all aggregate quality is worse."
+  ],
+  "limits": "This auditor implemented the preparation/scoring entry points earlier; the current result reconciliation was independently computed from saved artifacts, but is not an independent-human or independent-implementation label validation."
+}

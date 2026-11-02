@@ -1,0 +1,77 @@
+{
+  "schema": "original-annotation-reuse-v001",
+  "frozen_utc": "2026-11-02T16:07:38.485873+00:00",
+  "scope": "development121 only, source full-video completion declarations; provisional, not independently certified complete",
+  "source_inputs": {
+    "labels": {
+      "path": "04_训练集事件标注_154段.json",
+      "sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76"
+    },
+    "development": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "protected_ids": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "inventory_tool": {
+      "path": "experiments/20261102_research_foundation/code/data_inventory.py",
+      "sha256": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7"
+    },
+    "evaluator": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "original_annotation_task": {
+      "path": "experiments/20261011_official_data_handoff/交接说明.md",
+      "sha256": "f67d5df00f1f0a7692cf6e67b9603d8cdda99449bbbb413e77db48df4883f597"
+    },
+    "candidate_rule": {
+      "path": "experiments/20261102_close_contact_release/code/release_rule.py",
+      "sha256": "5f6f7504fd0eb1abc97f2098ee9b016129a07a43bb01d1292da7bfac54db3126"
+    },
+    "known_event_evaluator": {
+      "path": "experiments/20261102_research_foundation/code/evaluation_known_events.py",
+      "sha256": "d1fc97f4192ae8dd654d30c08b5733d5990d99128128d29bfbd109ee605c813e"
+    }
+  },
+  "frozen_prediction_hashes": {
+    "P1": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56",
+    "conditional_release": "8ca58b565f8e011842766e1d2653335afd382a1156cdb1571e24480ece4a652a"
+  },
+  "unknown_policy": {
+    "excluded_events": "existence confidence not high, needs_event_review not false, phase absent/None or post_rally",
+    "phase_unknown_string_is_not_excluded_by_itself": true,
+    "other_contacts_and_uncertainties": "entire declared intervals unknown",
+    "unmapped_uncertainty": "whole video unknown",
+    "overlapping_high_event": "whole interval unknown; fixed-point closure",
+    "unqualified_completion_or_media_identity": "fail closed before scoring"
+  },
+  "frame_mapping": "original native output frame; identity, no lag correction or FPS resampling",
+  "evaluation": {
+    "primary": "strict",
+    "diagnostic_seconds": 0.04,
+    "evaluator_unchanged": true,
+    "seal_before_predictions": true,
+    "claim": "provisional source-declared full-review development temporal metrics on non-unknown regions; not official or expert-certified full-video F1"
+  },
+  "gates": {
+    "maximum_added_false_positives": 0,
+    "maximum_added_same_event_redundancy": 0,
+    "change_rule_after_results": false,
+    "change_original_labels": false,
+    "partial_metrics_may_not_replace_prior_682_recall": true
+  },
+  "operations": {
+    "training": 0,
+    "new_model_inference": 0,
+    "ssh": 0,
+    "protected_label_payloads": 0,
+    "default_entry_changed": false
+  }
+}

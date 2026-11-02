@@ -1,0 +1,809 @@
+{
+  "schema": "source-annotation-independent-audit-v001",
+  "created_utc": "2026-11-02T16:32:25.830121+00:00",
+  "auditor": "/root/coverage19_a",
+  "scope": "Source declarations and frozen annotation interval agreement only; no new media, predictions, or protected payloads.",
+  "source_refs": {
+    "protocol": {
+      "path": "experiments/20261103_annotation_reuse/analysis/protocol_v001.json",
+      "sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0"
+    },
+    "labels": {
+      "path": "04_训练集事件标注_154段.json",
+      "sha256": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76"
+    },
+    "development": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "protected_ids": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "inventory_tool": {
+      "path": "experiments/20261102_research_foundation/code/data_inventory.py",
+      "sha256": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7"
+    },
+    "original_annotation_task": {
+      "path": "experiments/20261011_official_data_handoff/交接说明.md",
+      "sha256": "f67d5df00f1f0a7692cf6e67b9603d8cdda99449bbbb413e77db48df4883f597"
+    },
+    "audit_code": {
+      "path": "experiments/20261103_annotation_reuse/code/source_audit_v001.py",
+      "sha256": "ead216914cd2953362de77719a136e2468bf5b8a9173ad2fe5bec7499b3fa517"
+    }
+  },
+  "summary": {
+    "allowed_label_records_decoded": 121,
+    "protected_label_records_decoded": 0,
+    "completion_declaration_counts": {
+      "complete_pass_true_and_training_span": 95,
+      "reviewed_video_span": 26
+    },
+    "full_span_matches": 121,
+    "annotation_status_counts": {
+      "completed_with_review_candidates": 121
+    },
+    "event_type_counts": {
+      "racket_hit": 709,
+      "landing": 772
+    },
+    "needs_event_review_true_in_events": 137,
+    "other_contacts_and_uncertainties_count": 18,
+    "invalid_event_frame_intervals": 0,
+    "invalid_other_frame_intervals": 0,
+    "expert_validated_counts": {
+      "False": 121
+    },
+    "final_training_ready_counts": {
+      "False": 121
+    },
+    "official_validation_answers_read_counts": {
+      "True": 61,
+      "None": 60
+    },
+    "sealed_annotation_files_compared": 18,
+    "sealed_high_table_contacts": 13,
+    "overlapping_original_landing_support": 13,
+    "nonoverlap_timing_disagreement_or_unresolved": 0,
+    "direct_missing_label_evidence_from_this_comparison": 0,
+    "new_video_frames_viewed": 0,
+    "prediction_payloads_read": 0,
+    "gt_changes": 0,
+    "ssh": 0
+  },
+  "sealed_review_inputs": [
+    {
+      "video_id": "01_003",
+      "path": "experiments/20261102_coverage19_review/annotation/a/01_003.json",
+      "sha256": "37d54ca439fdfa859382faf4e2275bd9ffe12077a5b8ce56651c301a6a591f1e"
+    },
+    {
+      "video_id": "06_007",
+      "path": "experiments/20261102_coverage19_review/annotation/a/06_007.json",
+      "sha256": "eaa2b3331df12c1814298e4a699208f4bd4ef3b50eccdffbc54b626be5afff93"
+    },
+    {
+      "video_id": "07_007",
+      "path": "experiments/20261102_coverage19_review/annotation/a/07_007.json",
+      "sha256": "ce47b8734f06494aaea62fe0570b3af434fa35d83013fee09fae7d445d2523e7"
+    },
+    {
+      "video_id": "10_001",
+      "path": "experiments/20261102_coverage19_review/annotation/a/10_001.json",
+      "sha256": "d4b7447ade77f5d0b86df8219380885041468f4ff7f0dd9a46672c1354db044a"
+    },
+    {
+      "video_id": "10_005",
+      "path": "experiments/20261102_coverage19_review/annotation/a/10_005.json",
+      "sha256": "65db562fbc1a7a1ecdeb4ce83a1778bb839fd60c0583fb57c31bc189256f6cc2"
+    },
+    {
+      "video_id": "13_004",
+      "path": "experiments/20261102_coverage19_review/annotation/a/13_004.json",
+      "sha256": "ee2207575342543a1f78f6cade614c6030f8fed8c159527da51331cb8c7831d3"
+    },
+    {
+      "video_id": "13_006",
+      "path": "experiments/20261102_coverage19_review/annotation/a/13_006.json",
+      "sha256": "08395203122c676ef20519dfa1c41a0998b99437553f158a3c45f1496f82c1d9"
+    },
+    {
+      "video_id": "15_005",
+      "path": "experiments/20261102_coverage19_review/annotation/a/15_005.json",
+      "sha256": "3dccbd8637de02565c77ecc1402427498498acc06e54eaa7226a61f249290452"
+    },
+    {
+      "video_id": "19_004",
+      "path": "experiments/20261102_coverage19_review/annotation/a/19_004.json",
+      "sha256": "87477aab47e00fa08c2f558a2246bf86a5bb7f9a2dca90ecbff72921a8f3eebe"
+    },
+    {
+      "video_id": "19_006",
+      "path": "experiments/20261102_coverage19_review/annotation/a/19_006.json",
+      "sha256": "c4542e8fc2cc634233c4f1738d8d25696dcaff961f093e1d67f83ffecb08f3bd"
+    },
+    {
+      "video_id": "23_001",
+      "path": "experiments/20261102_coverage19_review/annotation/a/23_001.json",
+      "sha256": "54752ddc80dc9d04a89d620de03150dd66bae073d5f07fd1f40543eb9c24c273"
+    },
+    {
+      "video_id": "23_006",
+      "path": "experiments/20261102_coverage19_review/annotation/a/23_006.json",
+      "sha256": "50c6293c69d6309eda3f8ef47346a3f997efac4fcf1a80431e959caa86590297"
+    },
+    {
+      "video_id": "05_001",
+      "path": "experiments/20261102_coverage19_review/annotation/b/05_001.json",
+      "sha256": "bb8a8e580b67d9ff7a168d735d00d1efb278f94e2a79aff1748ba5e90a6e652a"
+    },
+    {
+      "video_id": "20_001",
+      "path": "experiments/20261102_coverage19_review/annotation/c/20_001.json",
+      "sha256": "cf5eca7ea7ca51a0cf194eab6229c090d4e6284d4d8bf6d9bea74f2f64ea06fa"
+    },
+    {
+      "video_id": "20_002",
+      "path": "experiments/20261102_coverage19_review/annotation/c/20_002.json",
+      "sha256": "8a91d5557c76986733695da23515c98fc60874a0eef9a18f46881b254b18a2fb"
+    },
+    {
+      "video_id": "21_004",
+      "path": "experiments/20261102_coverage19_review/annotation/c/21_004.json",
+      "sha256": "30614708810d81b24878147b6050a2d41b5a97d5fdd2f9eae44828894afaf50b"
+    },
+    {
+      "video_id": "21_007",
+      "path": "experiments/20261102_coverage19_review/annotation/c/21_007.json",
+      "sha256": "bca63579f40bcfbb9ed0fcaab5382f3eb412a782c462931deda4da166b9fd7dc"
+    },
+    {
+      "video_id": "22_004",
+      "path": "experiments/20261102_coverage19_review/annotation/c/22_004.json",
+      "sha256": "73e223f2228b3cd8a8570075f2cd8fa3061cf85e932e6a77b419a56b5f21d496"
+    }
+  ],
+  "high_table_contact_comparisons": [
+    {
+      "video_id": "10_001",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/10_001.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        45,
+        47
+      ],
+      "old_landing_count_in_video": 4,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            45,
+            47
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            45,
+            47
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            33,
+            35
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 10
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "10_005",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/10_005.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        45,
+        47
+      ],
+      "old_landing_count_in_video": 6,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            45,
+            47
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            45,
+            47
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            35,
+            37
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 8
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "13_006",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/13_006.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        43,
+        45
+      ],
+      "old_landing_count_in_video": 4,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            43,
+            45
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            43,
+            45
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            31,
+            33
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 10
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "15_005",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/15_005.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        43,
+        45
+      ],
+      "old_landing_count_in_video": 2,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            44,
+            45
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            44,
+            45
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            35,
+            36
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve",
+          "interval_endpoint_gap_frames": 7
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "23_001",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/23_001.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        26,
+        28
+      ],
+      "old_landing_count_in_video": 4,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            25,
+            27
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            25,
+            27
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B04",
+          "frame_interval": [
+            38,
+            42
+          ],
+          "event_existence_confidence": "medium",
+          "needs_event_review": true,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 10
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "23_006",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/a/23_006.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        41,
+        43
+      ],
+      "old_landing_count_in_video": 5,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            41,
+            43
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            41,
+            43
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B04",
+          "frame_interval": [
+            56,
+            58
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 13
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "05_001",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/b/05_001.json",
+      "new_event_index": 2,
+      "new_frame_interval": [
+        96,
+        98
+      ],
+      "old_landing_count_in_video": 48,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            96,
+            98
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            96,
+            98
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            85,
+            87
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "serve",
+          "interval_endpoint_gap_frames": 9
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "05_001",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/b/05_001.json",
+      "new_event_index": 9,
+      "new_frame_interval": [
+        738,
+        740
+      ],
+      "old_landing_count_in_video": 48,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B42",
+          "frame_interval": [
+            738,
+            740
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "rally"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B42",
+          "frame_interval": [
+            738,
+            740
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "rally",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B43",
+          "frame_interval": [
+            749,
+            751
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "rally",
+          "interval_endpoint_gap_frames": 9
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "20_001",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/c/20_001.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        19,
+        21
+      ],
+      "old_landing_count_in_video": 27,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            19,
+            21
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            19,
+            21
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            48,
+            50
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 27
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "20_002",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/c/20_002.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        23,
+        25
+      ],
+      "old_landing_count_in_video": 9,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            22,
+            24
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            22,
+            24
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            55,
+            57
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 30
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "21_004",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/c/21_004.json",
+      "new_event_index": 1,
+      "new_frame_interval": [
+        89,
+        91
+      ],
+      "old_landing_count_in_video": 3,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            89,
+            91
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            89,
+            91
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            61,
+            63
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 26
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "21_007",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/c/21_007.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        105,
+        107
+      ],
+      "old_landing_count_in_video": 9,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            105,
+            107
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B03",
+          "frame_interval": [
+            105,
+            107
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            77,
+            79
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 26
+        }
+      ],
+      "direct_missing_label_evidence": false
+    },
+    {
+      "video_id": "22_004",
+      "new_annotation_path": "experiments/20261102_coverage19_review/annotation/c/22_004.json",
+      "new_event_index": 0,
+      "new_frame_interval": [
+        74,
+        75
+      ],
+      "old_landing_count_in_video": 7,
+      "overlapping_old_landings": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            72,
+            74
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown"
+        }
+      ],
+      "classification": "original_has_overlapping_landing_support",
+      "nearest_old_landings_diagnostic_only": [
+        {
+          "event_id": "B02",
+          "frame_interval": [
+            72,
+            74
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 0
+        },
+        {
+          "event_id": "B01",
+          "frame_interval": [
+            50,
+            52
+          ],
+          "event_existence_confidence": "high",
+          "needs_event_review": false,
+          "phase": "unknown",
+          "interval_endpoint_gap_frames": 22
+        }
+      ],
+      "direct_missing_label_evidence": false
+    }
+  ],
+  "interpretation": [
+    "95+26 are verified source full-video completion declarations with exact [0,N-1] spans; this audit does not independently replay the original annotation process.",
+    "137 event-review flags and 18 separate other-contact/uncertainty records are confirmed local uncertainties, not evidence that the rest of each video was unreviewed.",
+    "data_inventory full_timeline_completeness_independently_verified=False and total zero are assigned constants, not measured missing-label counts.",
+    "Source-declared completion can support explicitly provisional development temporal precision/recall/F1 after local unknown intervals are excluded and all identity/frame gates pass.",
+    "Source-declared completion is not expert no-omission certification; agent annotation error outside declared doubts remains possible. Do not describe the result as independent or official.",
+    "Full-interval exclusion and overlap closure are appropriate safeguards. Never remove an uncertain label but retain that interval as definite negative.",
+    "Strict interval overlap checks support label correspondence only. Nonoverlap, if any, does not by itself identify a missing event or prove either annotation wrong.",
+    "The 13-event audit is small, selected and positive-only; agreement cannot prove all 121 videos have no omissions or validate every negative interval."
+  ],
+  "full_audit_local_path": "analysis/source_audit_v001.json",
+  "full_audit_sha256": "89ce9ec8f589f8025a4d15b0f91c8bde6cf20d9900947abad80b35a79acfda2e"
+}

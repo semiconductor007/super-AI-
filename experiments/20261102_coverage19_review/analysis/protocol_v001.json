@@ -1,0 +1,50 @@
+{
+  "schema": "coverage19-prediction-blind-agent-review-v001",
+  "created_utc": "2026-11-02T15:21:09.763119+00:00",
+  "scope": "19 preselected development originals, 4624 native frames, no outcome based clip selection",
+  "new_labels_authority": "agent_visual; provisional development only, not human independent GT",
+  "default_state": "unknown",
+  "minimum_evidence": "view all overview sheets; evaluable intervals require native-detail viewing and complete contact enumeration; no event is not automatic negative",
+  "unknown_overrides_known": true,
+  "root_second_check": "First evaluable interval in queue-first clip per reviewer (23_001,05_001,20_002); if no evaluable interval, record no check possible. Done before any scoring. No outcome based selection.",
+  "source_inputs": {
+    "queue": {
+      "path": "experiments/20261102_research_foundation/data/asset_next_coverage_audit_v001.json",
+      "sha256": "ffdeb4db3bed65c8ade73fc30916dbbcae71dabf2e3395d9e0fbbf94a81b67d7"
+    },
+    "development": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "protected_ids": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "review_record": {
+      "path": "experiments/20261102_coverage19_review/实验记录.md",
+      "sha256": "c6b769ac1ebaddae61c588cc207694a8861d2bac01556892a45ac248dd8a3892"
+    },
+    "media_tool": {
+      "path": "experiments/20261102_coverage19_review/code/review_media.py",
+      "sha256": "934ae84f80d5915ab56cedff9d4f16f08147081dc9422e48e7d279c8cbcff707"
+    },
+    "sealed_evaluator": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "frozen_candidate_rule": {
+      "path": "experiments/20261102_close_contact_release/code/release_rule.py",
+      "sha256": "5f6f7504fd0eb1abc97f2098ee9b016129a07a43bb01d1292da7bfac54db3126"
+    }
+  },
+  "frozen_prediction_hashes": {
+    "P1": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56",
+    "conditional_release": "8ca58b565f8e011842766e1d2653335afd382a1156cdb1571e24480ece4a652a"
+  },
+  "evaluation": "seal annotations and all metadata first; unchanged evaluator strict primary + fixed40ms diagnostic; report actual coverage, TP/FP/FN, excluded, groups, added outputs",
+  "decision": "Any added confirmed FP fails new-coverage guard. If partial evidence is favorable but additions remain unresolved, still offline evidence-insufficient. No change to previous adoption gate or algorithm."
+}
