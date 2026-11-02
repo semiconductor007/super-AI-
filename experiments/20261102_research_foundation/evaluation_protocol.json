@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "effective_date": "2026-11-02",
+  "purpose": "Development selection and runtime acceptance; not an independent generalization score",
+  "data_policy": "data/data_policy.json",
+  "main_baseline": "participant.p1_entry:Solution",
+  "official_reference": "participant.official_entry:Solution",
+  "historical_challenger": "participant.static_revisit_v001.solution:Solution",
+  "comparison": {
+    "same_input_hashes": true,
+    "same_labels_and_evaluator_hashes": true,
+    "same_decoding_backend_and_model_hashes": true,
+    "freeze_candidate_before_each_comparison": true,
+    "cross_backend_score_subtraction_allowed": false,
+    "historical_challenger_every_small_trial_required": false
+  },
+  "metrics": {
+    "partial_event_lists": "Annotated-event subset recall and documented confusion only; unmatched predictions are not presumed false positives",
+    "recall_alone_allows_algorithm_adoption": false,
+    "new_unmatched_outputs": "Keep unknown until adjudicated within prespecified coverage; more hits alone cannot establish a gain if added errors remain unknown",
+    "covered_intervals": "Use sealed coverage/unknown intervals, strict annotated-time intervals as primary and existing +/-40ms as sensitivity analysis; exclude unknown predictions and report their count",
+    "label_quality": "Provisional or AI-assisted labels retain provenance and uncertainty; never relabel to favor a candidate",
+    "coordinates": "Report XY only when corresponding GT is available and semantically valid; public official GT is exposed development reference",
+    "group_reports": "Report eligible denominators and gains/losses by source family, plus pooled counts; approximate camera families do not prove independent matches",
+    "public_score": "Local recalculation only; not an official hidden score",
+    "missing_coverage": "Keep unknown; add a bounded source-selected annotation batch only for a concrete experiment"
+  },
+  "performance_each_round": {
+    "record": ["input frame count", "decoding backend", "preparation and engine-build time", "inference including finish/join", "full process wall time", "CPU and per-GPU peak memory if measured", "per-stage bottleneck evidence"],
+    "cache_replay_is_full_pipeline_fps": false,
+    "single_order_run_proves_speedup": false,
+    "material_cost_increase": "Investigate immediately; simplify, parallelize with equivalent semantics, or reject before adoption. Do not assume future parallelism will recover the loss.",
+    "equivalent_parallelism": "Check frame ordering, lifecycle/error cleanup, upstream numeric behavior and final outputs; use paired repeated timings for an adoption claim",
+    "new_baseline_official_speed_score": "Pending actual official-path acceptance; historical versions do not supply this measurement"
+  },
+  "stage1_exit": {
+    "local": ["121/33 partition checked", "official+P1 identity and protected originals checked", "local imports/lifecycle/replay checked", "label and source coverage inventoried", "finite server task prepared"],
+    "before_new_algorithm_comparison": ["new baseline same-backend finite real run and input/frame correspondence checked", "comparison-specific label coverage and source coverage fixed", "initial time/resource costs recorded"],
+    "formal_submission": "Separate later acceptance on the official execution path; stage1 CPU-decoding GPU-model diagnostic does not substitute for it"
+  },
+  "confirmation33_evaluation_authorized_by_this_protocol": false,
+  "training_authorized_by_this_protocol": false
+}

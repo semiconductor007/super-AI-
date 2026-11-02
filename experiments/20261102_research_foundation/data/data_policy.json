@@ -1,0 +1,29 @@
+{
+  "source_split": "experiments/20261016_event_verifier/analysis/split.json",
+  "source_split_sha256": "917dac17a08c0fac41ed4ed9c2f6159be34fb1bcd7cebb54bd9d4c955a396957",
+  "effective_date": "2026-11-02",
+  "schema_version": 1,
+  "authorization": "User approved retaining original confirmation33 for evaluation, returning all remaining data to development, and instructed stage1 to begin.",
+  "development": {
+    "manifest": "development_videos.json",
+    "count": 121
+  },
+  "evaluation_only": {
+    "manifest": "protected_videos.json",
+    "count": 33
+  },
+  "official_public": {
+    "count": 15,
+    "role": "exposed_development_reference",
+    "independent_test": false,
+    "sole_selection_criterion": false
+  },
+  "historical_split_unchanged": true,
+  "supersedes": [
+    "20261021: development33+confirmation33 evaluation-only",
+    "20261026: official public15 algorithm-development freeze"
+  ],
+  "mixed_artifact_rule": "Filter by source ID before inspecting label/prediction/error contents. Aggregates including confirmation33 remain protected.",
+  "full154_training_authorized": false,
+  "sampling_rule": "Select source coverage from IDs/family metadata before results; never select evaluation roles by candidate scores."
+}

@@ -29,7 +29,9 @@
 
 ## 重现当前候选
 
-当前本方研发候选为[固定位置反复伪球v001](experiments/20261021_static_revisit/README.md)，完整源码位于experiments/20261021_static_revisit/versions/v001/participant，显式入口participant.static_revisit_v001.solution:Solution。分支static-revisit-validation-20261021，运行源码冻结39a6ee0；四次当前同批公开对照通过，公开本地实际总分89.456845、53.2/58.3FPS，不是隐藏成绩。**历史基线跨次复现尚未通过，不能把87.866748→89.456845都归给新算法；本规则只计同批+0.519481，未验证跨环境稳定性。** 复现审计见[原因核查与失败控制实验](experiments/20261021_runtime_drift_audit/实验记录.md)。父三分类保留回退；9项权重/离线资产沿用父Release并按156文件manifest恢复，无新增模型。默认与队长镜像尚未切换。当前状态以STATUS首条为准。
+2026-11-02起，本方以[官方＋固定P1](experiments/20261102_research_foundation/实验记录.md)为主研发起点，显式入口`participant.p1_entry:Solution`；官方S0为固定对照，旧完整static保留为历史强对照。独立runtime、原包与交付来源、资产哈希及当前验收状态见该实验记录。源码和小型清单进入Git，视频／权重按原包及清单恢复；克隆后不等于完整运行资产已齐全。当前数据为121开发、原confirmation33保留评估、公开15开发参考；每小轮一并检查效果与成本。未替换共享默认或队长镜像，不因选择研发起点而宣称精度／泛化／正式提交验收通过。
+
+旧[固定位置反复伪球v001](experiments/20261021_static_revisit/README.md)源码仍为`experiments/20261021_static_revisit/versions/v001/participant`，入口`participant.static_revisit_v001.solution:Solution`，源码冻结39a6ee0。历史同批公开本地总分89.456845、53.2/58.3FPS，不是隐藏成绩；跨次漂移与同批贡献边界见[复现审计](experiments/20261021_runtime_drift_audit/实验记录.md)，不拿历史结果与新后端直接相减。当前状态以STATUS首条为准。
 
 ### 历史候选复现记录（非当前交付入口）
 

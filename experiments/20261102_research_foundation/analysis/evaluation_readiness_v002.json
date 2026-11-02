@@ -1,0 +1,147 @@
+{
+  "state": "ready_for_actual_native121_predictions_after_real_batch",
+  "actual_model_predictions_evaluated": false,
+  "actual_inference_runs": 0,
+  "training_runs": 0,
+  "protocol_path": "experiments\\20261102_research_foundation\\runs\\evaluation_prepare_v002\\protocol.json",
+  "protocol_sha256": "ec5e4ed072ac251988d6cd484cf7f8119892821b72b3f581c2e205e5fbce47c0",
+  "prepare_receipt": "experiments\\20261102_research_foundation\\runs\\evaluation_prepare_v002\\run_status.json",
+  "checks_receipt": "experiments\\20261102_research_foundation\\runs\\evaluation_checks_v002\\run_status.json",
+  "checks_passed": 18,
+  "evaluator_sha256": "dea31af35059bfbe7f796c277084a5a176678916d94f7203a1787d5e8ffba0b2",
+  "qualification_totals": {
+    "source_qualified_landings": 682,
+    "effective_landings": 682,
+    "landings_excluded_by_source_uncertainty": 0,
+    "landing_intervals_cropped": 2,
+    "unmapped_uncertainty_records": 0,
+    "videos_with_label_sampling_conflict": 0
+  },
+  "denominators_by_family": {
+    "family_00_14_18_23_24": {
+      "source_qualified_landings": 177,
+      "effective_landings": 177,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 2,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 35
+    },
+    "family_01_15_16": {
+      "source_qualified_landings": 94,
+      "effective_landings": 94,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 18
+    },
+    "family_05": {
+      "source_qualified_landings": 44,
+      "effective_landings": 44,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 1
+    },
+    "family_06_07_08_12": {
+      "source_qualified_landings": 122,
+      "effective_landings": 122,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 29
+    },
+    "family_10": {
+      "source_qualified_landings": 35,
+      "effective_landings": 35,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_13": {
+      "source_qualified_landings": 29,
+      "effective_landings": 29,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_17_20": {
+      "source_qualified_landings": 87,
+      "effective_landings": 87,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 6
+    },
+    "family_19": {
+      "source_qualified_landings": 22,
+      "effective_landings": 22,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_21": {
+      "source_qualified_landings": 25,
+      "effective_landings": 25,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_22": {
+      "source_qualified_landings": 47,
+      "effective_landings": 47,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 4
+    }
+  },
+  "version_history": "v001 was first successful 17-check/protocol preparation. v002 retains explicit zero count fields and adds a complete two-arm synthetic scoring CLI check. Earlier evidence preserved.",
+  "source_coordinate_evidence": "Original per-video label frame_index_base=0 and frame_order=decoded_presentation_order; frame_interval is native closed interval. Official/P1 Landing.frame_id already subtracts detector one-frame lag; evaluator applies no offset.",
+  "unknown_policy": "Only source ineligible-event intervals and source other_contacts_and_uncertainties frame intervals. Subtract their exact native frames from qualified event bags; exclude bags only if emptied. Missing uncertainty intervals are reported, never invented.",
+  "limitations": [
+    "full-video precision",
+    "full-video F1",
+    "XY accuracy",
+    "official hidden score",
+    "independent generalization",
+    "speed"
+  ],
+  "score_command_template": [
+    "python",
+    "-B",
+    "experiments/20261102_research_foundation/code/evaluation_known_events.py",
+    "score",
+    "--labels",
+    "04_训练集事件标注_154段.json",
+    "--input-manifest",
+    "experiments/20261102_research_foundation/cache/native121/manifest.json",
+    "--native-index",
+    "experiments/20261102_research_foundation/cache/native121/native_index.json",
+    "--protocol",
+    "experiments/20261102_research_foundation/runs/evaluation_prepare_v002/protocol.json",
+    "--arm",
+    "S0=<actual_batch>/S0/predictions.jsonl",
+    "--run-status",
+    "S0=<actual_batch>/S0/run_status.json",
+    "--arm",
+    "S1=<actual_batch>/S1/predictions.jsonl",
+    "--run-status",
+    "S1=<actual_batch>/S1/run_status.json",
+    "--output",
+    "experiments/20261102_research_foundation/runs/evaluation_native121_real_v001"
+  ]
+}

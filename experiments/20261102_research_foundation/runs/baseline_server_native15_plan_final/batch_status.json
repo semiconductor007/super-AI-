@@ -1,0 +1,51 @@
+{
+  "execute_requested": false,
+  "profile": "native15",
+  "completed": true,
+  "model_runs": 0,
+  "decoder": "official unchanged CPU/PyAV",
+  "model_backend": "TensorRT",
+  "training_runs": 0,
+  "labels_read": false,
+  "gpu_decoder_gate": {
+    "status": "not_passed",
+    "reason": "Earlier unchanged GPU decoder produced 123 frames for a 119-frame native clip; this batch explicitly uses CPU decoding. It is not GPU-decode acceptance."
+  },
+  "argv": [
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\code\\baseline_server_batch.py",
+    "--profile",
+    "native15",
+    "--version",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\versions\\v001",
+    "--input",
+    "D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\cache\\native15",
+    "--native-index",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\analysis\\baseline_native15_index.json",
+    "--development-ids",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\data\\development_videos.json",
+    "--protected-ids",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\data\\protected_videos.json",
+    "--output",
+    "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\runs\\baseline_server_native15_plan_final"
+  ],
+  "runner_sha256": "68b33ab612ae4dcf4804e2c2686479cde0acb140cc8744c78ad86215f1251e6d",
+  "python": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "arms": [],
+  "asset_verification": {
+    "runtime_files": 54,
+    "runtime_manifest_sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f",
+    "native_index_sha256": "dd3d02fc01320613658080e2402fcdf67df54e93d44d03e4c75975dd712cf90e",
+    "input_manifest_sha256": "fea79df3b37ce37cd8c5adfc33193233a7369909f5d810fd68bff3f4d96dcbce",
+    "development_list_sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_list_sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "all_input_video_sha256_verified": true,
+    "videos": 15,
+    "frames_each_arm": 3133,
+    "purpose": "bounded engineering acceptance on already exposed original-train88 videos"
+  },
+  "probe_sha256": "1091ccd2782968225e77272501135ed06946558fb65f3f7054c13982b421ae8f",
+  "status": "plan_only_assets_verified",
+  "speed_claim": null,
+  "whole_batch_wall_seconds": 0.21033560000068974,
+  "exit_code": 0
+}

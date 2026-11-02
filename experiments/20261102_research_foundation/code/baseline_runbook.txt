@@ -1,0 +1,41 @@
+阶段1：官方 S0 / 官方+P1 S1 复现及服务器运行准备
+
+本地runtime：versions/v001/participant。原官方47文件、默认solution、框架、两个原模型未改；只添加5个封存P1源码和2个篮球原参考转接入口。
+S0 = participant.official_entry:Solution
+S1 = participant.p1_entry:Solution
+P1仍有10输入帧的最小间隔、80ms且每侧最多2个有效轨迹点的回退窗口、2/1原图像素幅度门。P1回退更新同一last_emit，可能抑制稍后的原分支事件。支持原生PTS不等于全链FPS/尺寸泛化已解决。
+
+已完成本地检查：双任务官方integrity和实际导入；原88来源的15段/3133帧封存缓存，在显式PTS和实际视频恢复PTS两个模式下，S0/S1逐调用结果一致（131/150事件）。这是缓存/时钟检查，模型新推理为0，不是GPU验收或精度提高证据。公开15与此原88来源15不是同一批。
+
+固定两种服务器profile：
+native15：15段/3133帧，入口工程预检；已有开发曝光。
+native121：全部121开发视频，保留原MP4字节及原生PTS，原confirmation33仅有保护ID元数据、不含视频/标签/输出。视频不按旧25Hz网格拆分。用于取得开发基线，标签覆盖不足处不算全片F1。
+
+baseline_server_batch.py默认仅plan，只有显式--execute才运行GPU模型。封存runtime/input index/manifest/121与33名单都必须SHA吻合。正式运行前阅读服务器当前AGENTS/STATUS、检查已有PID/命令/日志；用户开机后才连接。不要自行开机、升级环境或修改官方清单。
+
+服务器载荷解压到新的独立目录；PAYLOAD_MANIFEST.json列出逐文件SHA。policy/AGENTS.snapshot.md仅为当前本地约定快照，不覆盖服务器AGENTS。保持server现有participant/default入口不动；输入显式传给run.py。
+
+从解压后父目录执行（以下为准备命令，本轮没有执行）：
+source /mnt/storage/competition_setup/env.sh
+cd /mnt/storage
+# 先读取服务器AGENTS.md、STATUS.md，核查相关任务和GPU占用。
+# B设为载荷内research_foundation的绝对路径；O设为全新输出目录。
+B=/mnt/storage/experiments/20261102_research_foundation/stage1_payload/research_foundation
+O=/mnt/storage/experiments/20261102_research_foundation/runs/baseline_native121_first
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8 PYTHONDONTWRITEBYTECODE=1
+python -B "$B/code/baseline_server_batch.py" --profile native121 --version "$B/versions/v001" --input "$B/input/native121" --native-index "$B/input/native121/native_index.json" --development-ids "$B/data/development_videos.json" --protected-ids "$B/data/protected_videos.json" --output "${O}_plan"
+
+确认已准备好且当前资源检查允许后，在持久会话运行同一命令，换全新--output "$O" 并加--execute。如用nohup，外层console.log放O旁边并记录PID；批次内部也保存batch.pid。不要把日志重定向到尚未创建的O内。不要重复启动相同输出目录。
+
+运行流程：双任务官方integrity/check_env；GPU空闲检查；实际逐视频解码计数、尺寸、有限且递增PTS及封存时间轴对照；S0原球模型冷构建TensorRT engine；将唯一engine逐SHA复制到S1新缓存；S1必须加载相同engine且无重建。外部diagnostic probe仅记录每次原球检测返回值、计数和SHA，不改runtime。两臂原始检测流必须完全相同，才允许把事件差归到后处理。
+
+耗时：分别记录冷/暖prepare、engine_build、官方infer、逐视频decode/solution/write、外部进程wall和全批次wall。每视频finish记录P1 NativeTime.receipt()并合计pts_index_seconds：官方runner不提供PTS，因此P1首process_frame会额外完整解码视频取时间轴；这部分在solution_sec内，不能全归为80ms规则计算。S0冷构建与S1暖加载不能相减称为P1加速；probe日志开销另列，其结果不是干净速度基准。后续性能阶段需明确关闭诊断并另测。显存/内存峰值本批未测，明确unknown，GPU空闲检查不是峰值测量。
+
+原官方GPU解码曾把119帧变成123帧，仍是未解决独立gate。本批明确用未改的官方CPU/PyAV解码+GPU TensorRT模型；不能写成GPU解码验收或比赛速度验收。篮球只完成integrity/env/显式转接导入准备，本批不跑篮球视频联合自测。
+
+每臂保留predictions.jsonl、run_status.json、console.log、exit_code.txt、probe_raw_ball.jsonl及probe_summary.json；总目录保存batch_status.json、plan.json、native_media_preflight.json和evidence.zip。证据ZIP附逐成员SHA和外置archive回执；engine、视频不装进证据包。失败及中断保留现场。完成或阻塞后提醒用户关机。
+
+本地重建原runtime：
+python -B code/baseline_build.py --official-zip D:\mCloudDownload\participant.zip --delivery-zip D:\mCloudDownload\20261027_共同研发起点_v002\01_代码与原始结果.zip --destination <新目录> --receipt <新receipt.json>
+baseline_verify.py --mode infrastructure用已有Python3.10.20+numpy1.26.4+cv2，并在--deps追加现有z-keypoints-deps导入scipy；--mode replay --pts-mode explicit同解释器可用。
+实际PTS检查用已有系统Python3.13.12，--deps按尾部追加e06-segmentation-env310/Lib/site-packages（cv2）及event-pilot-deps（PyAV17.1）。该检查实际numpy2.4.3、cv2 4.10、av17.1，属于本地CPU时钟/缓存验证，绝不冒充官方固定GPU环境。未安装升级任何包。

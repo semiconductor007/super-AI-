@@ -1,0 +1,21 @@
+{
+  "research_baseline": "S1 official + P1",
+  "control": "S0 official",
+  "entrypoints": {
+    "S0": "participant.official_entry:Solution",
+    "S1": "participant.p1_entry:Solution"
+  },
+  "default_solution": "unchanged official original",
+  "basketball": "both explicit entries alias unchanged original Solution",
+  "final_submission_selected": false,
+  "independent_generalization_claimed": false,
+  "official_gpu_acceptance_complete": false,
+  "source_release": "shared_start_20261026_v002",
+  "known_algorithm_boundaries": [
+    "MIN_GAP=10 input frames, not a time interval",
+    "P1 fallback within 80ms and at most 2 valid trajectory points per side",
+    "fall/rise amplitudes 2/1 native image pixels",
+    "last_emit shared by original and fallback; fallback may suppress a later original event",
+    "native PTS supported; no fixed-25FPS guarantee or admission rule"
+  ]
+}

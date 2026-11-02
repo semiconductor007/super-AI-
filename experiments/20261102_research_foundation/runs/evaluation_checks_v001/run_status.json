@@ -1,0 +1,28 @@
+{
+  "scope": "Synthetic evaluator contract checks only; no actual model predictions or protected content",
+  "model_calls": 0,
+  "completed": true,
+  "checks_passed": [
+    "one_prediction_covers_at_most_one_event",
+    "same_frame_duplicates_do_not_inflate_recall",
+    "one_event_not_counted_twice",
+    "maximum_matching_reassigns_overlapping_bags",
+    "closed_interval_zero_and_last_frame",
+    "no_second_detector_lag_offset",
+    "empty_outputs_are_zero_recall",
+    "empty_denominator_is_null",
+    "source_uncertainty_crops_without_midpoint",
+    "fully_unknown_bag_excluded",
+    "missing_unknown_interval_not_invented",
+    "post_rally_not_qualified",
+    "hit_and_unlabelled_outputs_are_not_FP",
+    "protected_id_rejected_before_JSON_decode",
+    "out_of_range_prediction_rejected",
+    "official_prediction_schema_read",
+    "overall_ok_does_not_hide_failed_video"
+  ],
+  "count": 17,
+  "evaluator_sha256": "006ba49f144966cbe405a60220ba1291893879bec6d39efa557281e349085e39",
+  "checks_sha256": "8e131b02693afc028336767023f5b804a7954d568fd9f8285fe02556cd4a1755",
+  "exit_code": 0
+}

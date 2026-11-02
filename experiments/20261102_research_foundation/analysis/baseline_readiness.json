@@ -1,0 +1,81 @@
+{
+  "completed_local_preparation": true,
+  "research_baseline": "S1 official+P1",
+  "control": "S0 official",
+  "selected_for_final_submission": false,
+  "runtime_root": "versions/v001/participant",
+  "runtime_files": 54,
+  "runtime_manifest_sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f",
+  "official_original_files_unchanged": 47,
+  "sealed_p1_additions": 5,
+  "basketball_alias_additions": 2,
+  "runtime_external_experiment_dependency": false,
+  "integrity_and_real_imports_both_tasks": true,
+  "cache_checks": {
+    "scope": "15 original train88-source clips; NOT official public15",
+    "videos": 15,
+    "frames_each_arm": 3133,
+    "explicit_pts_exact_calls": 6266,
+    "missing_pts_exact_calls": 6266,
+    "S0_events": 131,
+    "S1_events": 150,
+    "native_time_tests_all_passed": 15,
+    "new_real_model_calls": 0,
+    "no_labels_read": true
+  },
+  "probe_synthetic_integration": "runs/baseline_probe_synthetic_contract_final/contract_comparison.json",
+  "local_dependency_limitation": "Python3.10 has no compatible existing PyAV. Actual-video timing/cache checks reused Python3.13 + existing PyAV17.1/cv2 with numpy2.4.3; not official fixed-stack GPU evidence. Nothing installed/upgraded. Negative probe retained.",
+  "known_algorithm_boundaries": [
+    "10 input-frame gap",
+    "80ms native-PTS fallback with at most two valid trajectory points per side",
+    "2/1 native-pixel fall/rise amplitudes",
+    "fallback updates shared last_emit and may suppress subsequent original event",
+    "native time indexing performs an extra full-video CPU decode on first P1 process_frame; measured separately by prepared probe",
+    "no fixed25fps admission or robustness claim"
+  ],
+  "profiles": {
+    "native15": "runs/baseline_server_native15_plan_final/plan.json",
+    "native121": "runs/baseline_server_native121_plan_final/plan.json"
+  },
+  "server_prepared_gates": [
+    "54-file/runtime/input/index/policy SHA",
+    "both official integrity/environment checks and GPU occupancy",
+    "per-video native frame count/dimensions/PTS identity",
+    "S0 cold engine frozen by SHA; S1 must load identical cached engine",
+    "per-arm official status/schema/frame totals and raw ball stream equality",
+    "P1 per-video native time receipts and pts_index_seconds_sum",
+    "failure/interruption child-process cleanup, logs/status/exit codes and verified evidence ZIP"
+  ],
+  "server_execution_performed": false,
+  "real_model_runs": 0,
+  "training_runs": 0,
+  "score_or_speed_improvement_claim": false,
+  "unverified": [
+    "real TensorRT/official fixed-stack two-arm execution",
+    "unmodified official GPU decoder gate remains failed historically (119->123)",
+    "joint basketball video runtime",
+    "clean speed benchmark without probe",
+    "peak memory/GPU memory usage"
+  ],
+  "run_all_sh_caveat": "Original run_all.sh is byte-preserved and hardcodes /participant. Running it from the isolated directory does not redirect that root. This batch uses explicit original task run.py paths; joint deployment requires a separately authorized correct /participant mount/environment.",
+  "payload": {
+    "path": "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\versions\\baseline_server_native121_payload_v001.zip",
+    "sha256": "02ddf0f04bc049f0e77502791da5c6300c52b8afa9a75485f8c4eb4e565ab585",
+    "bytes": 486151638,
+    "uncompressed_bytes": 488751127,
+    "videos": 121,
+    "frames": 19778,
+    "members_crc_sha_verified": true,
+    "contains_labels": false,
+    "contains_protected_video_content": false,
+    "uploaded": false
+  },
+  "artifacts": {
+    "code/baseline_build.py": "fb76da29bb9788faa0b6d540805d132484c22edd1fb5f35dbcb5a95cb5161a2f",
+    "code/baseline_inference_probe.py": "1091ccd2782968225e77272501135ed06946558fb65f3f7054c13982b421ae8f",
+    "code/baseline_package.py": "ba3e15da79007cda9e63e12c08c50201bedb9234e1e00bb49aad315b19dd0262",
+    "code/baseline_runbook.txt": "1c17229bc7d7c5c542f0b84d6b592fc7a430de1e35e93aca0e6b9aca0938e1d1",
+    "code/baseline_server_batch.py": "68b33ab612ae4dcf4804e2c2686479cde0acb140cc8744c78ad86215f1251e6d",
+    "code/baseline_verify.py": "c2f1584b24db11abf107f488772db58936b170771af7b5e236fbaab3a5db41e0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "commands": {
+    "S0": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\code\\baseline_inference_probe.py",
+      "--project",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\versions\\v001\\participant\\pingpang",
+      "--probe-output",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\runs\\baseline_server_native15_plan_v002\\S0",
+      "--input",
+      "D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\cache\\native15",
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\runs\\baseline_server_native15_plan_v002\\S0",
+      "--solution",
+      "participant.official_entry:Solution",
+      "--decoder",
+      "cpu",
+      "--timeout-sec",
+      "3600"
+    ],
+    "S1": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\code\\baseline_inference_probe.py",
+      "--project",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\versions\\v001\\participant\\pingpang",
+      "--probe-output",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\runs\\baseline_server_native15_plan_v002\\S1",
+      "--input",
+      "D:\\mCloudDownload\\experiments\\20261026_pipeline_generalization_refactor\\cache\\native15",
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261102_research_foundation\\runs\\baseline_server_native15_plan_v002\\S1",
+      "--solution",
+      "participant.p1_entry:Solution",
+      "--decoder",
+      "cpu",
+      "--timeout-sec",
+      "3600"
+    ]
+  },
+  "gpu_model_work_only_with_execute": true,
+  "arm_order": [
+    "S0",
+    "S1"
+  ],
+  "engine_cache": "S0 cold build frozen then copied by SHA into S1 separate output; S1 must load cached unchanged engine",
+  "speed_scope": "Diagnostic probe logging included; S0 cold / S1 warm prepare cannot establish P1 overhead",
+  "scope": {
+    "runtime_files": 54,
+    "runtime_manifest_sha256": "f2159d180ca24231506c68800ad117ed7f7b746f921edee91a29e4b88714413f",
+    "native_index_sha256": "dd3d02fc01320613658080e2402fcdf67df54e93d44d03e4c75975dd712cf90e",
+    "input_manifest_sha256": "fea79df3b37ce37cd8c5adfc33193233a7369909f5d810fd68bff3f4d96dcbce",
+    "development_list_sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_list_sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "all_input_video_sha256_verified": true,
+    "videos": 15,
+    "frames_each_arm": 3133,
+    "purpose": "bounded engineering acceptance on already exposed original-train88 videos"
+  }
+}

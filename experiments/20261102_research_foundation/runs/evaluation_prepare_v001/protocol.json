@@ -1,0 +1,129 @@
+{
+  "protocol_version": "native-known-event-coverage-v001",
+  "signatures": {
+    "source_labels": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "input_manifest": "5e9a48240e84f5bbde8ed021812a5d05130afa9e4593b1bd46f96747dc4b7ac3",
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "development_ids": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "protected_ids": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "evaluator": "006ba49f144966cbe405a60220ba1291893879bec6d39efa557281e349085e39",
+    "label_record_reader": "fe6be47e6327294d60703aeb624e0c1db6619477294fc5905158d99a8f540bc7",
+    "catalog": "d11a9f53810235447c0c0dfbceef4bb1d198b3bf2b26ddbb5a72e7257aa03211"
+  },
+  "qualification": "Source high confidence AND needs_event_review=false AND phase!=post_rally",
+  "native_coordinates": "Original zero-based decoded presentation-order closed frame intervals; predictions already include detector lag correction. No second offset, resampling, frame tolerance or FPS assumption.",
+  "unknown_policy": "Only source ineligible-event intervals and source other_contacts_and_uncertainties frame intervals. Subtract their exact native frames from qualified event bags; exclude bags only if emptied. Missing uncertainty intervals are reported, never invented.",
+  "label_sampling_conflicts": "Report without reinterpreting labels or inventing unknown regions; retain qualified denominator and use maximum one-to-one matching.",
+  "matching": "Deterministic maximum cardinality matching of landing events to unique prediction frame IDs. Same-frame duplicates cannot create additional coverage. Matched event identity may be ambiguous for overlapping bags.",
+  "primary": "Effective known-landing subset recall after source-uncertainty exclusion",
+  "secondary": "Original source-qualified landing subset recall before exclusion; diagnostic only",
+  "unmatched_predictions": "Unjudged. Hit-only intervals are confusion candidates, not true false positives.",
+  "no_metrics": [
+    "full-video precision",
+    "full-video F1",
+    "XY accuracy",
+    "official hidden score",
+    "independent generalization",
+    "speed"
+  ],
+  "historical_comparison": "New native-frame protocol; do not subtract old 25Hz or +/-20ms-derived scores",
+  "totals": {
+    "source_qualified_landings": 682,
+    "effective_landings": 682,
+    "landing_intervals_cropped": 2
+  },
+  "groups": {
+    "family_00_14_18_23_24": {
+      "source_qualified_landings": 177,
+      "effective_landings": 177,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 2,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 35
+    },
+    "family_01_15_16": {
+      "source_qualified_landings": 94,
+      "effective_landings": 94,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 18
+    },
+    "family_05": {
+      "source_qualified_landings": 44,
+      "effective_landings": 44,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 1
+    },
+    "family_06_07_08_12": {
+      "source_qualified_landings": 122,
+      "effective_landings": 122,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 29
+    },
+    "family_10": {
+      "source_qualified_landings": 35,
+      "effective_landings": 35,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_13": {
+      "source_qualified_landings": 29,
+      "effective_landings": 29,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_17_20": {
+      "source_qualified_landings": 87,
+      "effective_landings": 87,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 6
+    },
+    "family_19": {
+      "source_qualified_landings": 22,
+      "effective_landings": 22,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_21": {
+      "source_qualified_landings": 25,
+      "effective_landings": 25,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 7
+    },
+    "family_22": {
+      "source_qualified_landings": 47,
+      "effective_landings": 47,
+      "landings_excluded_by_source_uncertainty": 0,
+      "landing_intervals_cropped": 0,
+      "unmapped_uncertainty_records": 0,
+      "videos_with_label_sampling_conflict": 0,
+      "videos": 4
+    }
+  },
+  "protected_contents_analyzed": false,
+  "prediction_used_to_choose_denominator": false
+}
