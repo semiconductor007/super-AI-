@@ -1,0 +1,108 @@
+{
+  "schema": "dataset_runner_readonly_review.v1",
+  "reviewer": "/root/coverage19_a",
+  "created_utc": "2026-11-02T17:42:38.214275+00:00",
+  "reviewed_path": "experiments/20261103_candidate_type_refactor/code/train_compare.py",
+  "reviewed_sha256": "c61284ad9582e26f8782b83a7b19617d107d67b561d7de052f0d0e8ad87c3bb7",
+  "dataset_sha256": "19c209b047bdbeb1561d94fe82ba82c6ce4f59fa3101a44fbf6c9691e7eb109f",
+  "dataset_receipt_sha256": "40680a4913d45faef65bc530ca3c4809b7735ada474a9d98618452ffa2d75c8b",
+  "status": "no_data_or_split_blocker_found_in_reviewed_source",
+  "checks": [
+    {
+      "item": "sealed source and baseline identity",
+      "status": "passed_static_review",
+      "lines": [
+        49,
+        89
+      ],
+      "evidence": "prepare binds raw P1/release hashes and strict references to sealed old report; validates every dataset receipt output and verified input, including prior source anchors"
+    },
+    {
+      "item": "NPZ interface",
+      "status": "passed_static_review",
+      "lines": [
+        151,
+        159
+      ],
+      "evidence": "allow_pickle=False, X float64[921,45], finite feature checks, bool eligible/context; keys agree with frozen dataset"
+    },
+    {
+      "item": "native IDs, groups and membership",
+      "status": "passed_static_review",
+      "lines": [
+        160,
+        177
+      ],
+      "evidence": "row key uniqueness, native PTS and family identity, exact memberships for799/855, strict baseline full-object identity before fitting"
+    },
+    {
+      "item": "LOFO fit isolation",
+      "status": "passed_static_review",
+      "lines": [
+        184,
+        191
+      ],
+      "evidence": "train=eligible & family!=heldout; heldout family never passed to fit; y excludes -1 through eligible"
+    },
+    {
+      "item": "prediction eligibility independent of labels",
+      "status": "passed_static_review",
+      "lines": [
+        186,
+        191
+      ],
+      "evidence": "predict=heldout family & context; excluded-label centers with sufficient observed context can still be predicted"
+    },
+    {
+      "item": "feature leakage",
+      "status": "passed_static_review",
+      "lines": [
+        189,
+        191
+      ],
+      "evidence": "fit/predict receive only X and fit y; membership/group metadata used solely for splitting and output mapping"
+    },
+    {
+      "item": "insufficient-context retention",
+      "status": "passed_static_review",
+      "lines": [
+        112,
+        119
+      ],
+      "evidence": "keep_event retains original output when context is false"
+    },
+    {
+      "item": "final-fit scope",
+      "status": "passed_static_review",
+      "lines": [
+        235,
+        245
+      ],
+      "evidence": "only after frozen advance condition; final fit X[eligible], predictions X[context], final-fit report explicitly distinguished from grouped result"
+    }
+  ],
+  "note": {
+    "line": 116,
+    "observed": "keep_event asserts finite scores, aborting offline evaluation on invalid numeric predictions; it does not silently retain in that failure case",
+    "implication": "This is a fail-stop integrity behavior. Root was notified to distinguish it from deployed fallback behavior described in the experiment record. No change made by reviewer.",
+    "severity": "documentation_or_contract_clarification; not an observed numeric failure",
+    "root_clarification": "Root explicitly confirmed offline invalid numerics should fail-stop; deployed retain-original fallback has not been implemented. This clarification changes no frozen runner code.",
+    "followup_results_read_by_reviewer": false
+  },
+  "scope_limits": [
+    "Static review of runner plus frozen dataset contract, not execution of train_compare.py.",
+    "No model fit, normalization fit, score computation or evaluation was run by this reviewer.",
+    "This is not a proof of the linear optimizer or future runtime adapter; those are separate checks."
+  ],
+  "dataset_qualification_context_loss": {
+    "table_contact": 10,
+    "racket_hit": 1,
+    "background_provisional": 7
+  },
+  "operations": {
+    "training": 0,
+    "scoring": 0,
+    "runner_executed": false,
+    "root_code_modified": false
+  }
+}

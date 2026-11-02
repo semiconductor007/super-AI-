@@ -1,0 +1,231 @@
+{
+  "schema_version": "table_reuse_audit_v001",
+  "date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "/root/coverage19_b",
+  "workspace": "D:/mCloudDownload",
+  "scope": "只读审计旧终版E06台框/台外过滤源码、模型来源元信息与现P1/AUTO2接口；本文件为唯一新增交付，不改旧文件或运行代码。",
+  "conclusion": {
+    "code_reuse": "纯几何prior/select和RGB台框检测接口可以作为重构来源；旧Solution不可直接当作已适配P1/AUTO2的入口。",
+    "weight_reuse": "table_epoch4物理资产与历史来源身份已确认，但其训练及checkpoint选择合计153段的范围不是现121专用。当前没有足够证据将其视为符合本轮开发隔离的可直接采用权重。",
+    "blocking_evidence_gap": "未对training_samples或旧split逐ID交叉核对；发现153段来源风险后依根agent指示停止读取混合内容。训练与checkpoint选择分别和现保护33重合多少尚未知。未读取保护33标签、媒体或旧66成绩/错误。",
+    "recommended_minimum": "先准备独立TableObservation输入与P1事件后置几何筛查接口，用人工构造观测验证PTS、尺寸、缺失回退和事件身份。真实台框检测及算法效果验证等待权重来源决策与服务器开机；不立即套用旧权重或旧阈值宣称提分。",
+    "implementation_performed": false
+  },
+  "verified_asset": {
+    "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/e06/table_epoch4.pth",
+    "bytes": 14067418,
+    "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "checked_by": "直接计算本地文件SHA256，与旧static runtime_manifest及独立model_provenance核对一致；没有torch.load或模型运行。",
+    "historical_source_checkpoint": "/mnt/storage/experiments/20261002_table_roi/weights/table_best.pth",
+    "provenance_path": "experiments/20261002_table_roi/model_provenance.json",
+    "provenance_sha256": "dd8296ca59a96322318ac5c4bb307138b5f90a6a166d5a27a44a48ce8d922c07",
+    "architecture": "torchvision ssdlite320_mobilenet_v3_large; num_classes=91; table label=67; state_dict",
+    "upstream_initialization": "torchvision COCO SSDLite320 MobileNetV3 large DEFAULT（训练代码记录）；上游预训练数据覆盖未在本轮另行审计。",
+    "local_loadability": "未验证；静态确认constructor与state_dict加载代码，实际torch/torchvision算子与CUDA兼容性仍需环境检查。"
+  },
+  "training_and_selection_provenance": {
+    "code": "experiments/20261002_table_roi/code/train_table.py",
+    "code_sha256": "cb5126925f7c26af83fa173a88d2c829795cf46e7f37c7e8aab00d851df22c14",
+    "data_root_recorded": "/mnt/storage/datasets/pp_train_data",
+    "old_split_recorded": "/mnt/storage/experiments/blurball_training_20260929/train_run/split.json",
+    "source_lines": [
+      18,
+      19,
+      51,
+      52,
+      58,
+      60,
+      70,
+      72,
+      131,
+      158,
+      159,
+      160
+    ],
+    "mechanism": "遍历原数据annotations下全部JSON，取每段有table框的最多4个等间隔已标帧；按旧split的train_video_ids/validation_video_ids分组。框缩放到320×320。原标签内容本轮未读取。",
+    "train_videos_recorded": 120,
+    "train_images_recorded": 472,
+    "selection_videos_recorded": 33,
+    "selection_images_recorded": 132,
+    "exclusion_metadata": [
+      {
+        "video_id": "02_002",
+        "reason": "No table annotations; excluded, not treated as background"
+      }
+    ],
+    "selection_rule": "旧按来源分组的内部留出集上，选择mean best-table IoU最大的checkpoint；selected_epoch=4。",
+    "validation_groups_recorded": [
+      "03",
+      "08",
+      "11",
+      "15",
+      "23"
+    ],
+    "training_parameters": {
+      "seed": 20261002,
+      "epochs": 12,
+      "batch_size": 8,
+      "lr": 0.0003,
+      "optimizer": "AdamW",
+      "weight_decay": 0.0001,
+      "frozen_batchnorm_statistics": true
+    },
+    "public_gt_used_for_training_recorded": false,
+    "public_gt_used_for_selection_recorded": false,
+    "current_policy_assessment": "120+33=153的来源总量超过当前121段开发池；缺少逐ID现策略对照，不能证明训练和选择都避开当前保护33。旧历史权重身份与历史时点语义保持，不将其历史选型结果用作本轮选择依据。",
+    "not_opened": [
+      "training_samples.json",
+      "training_history.json",
+      "原annotations内容",
+      "旧split.json内容",
+      "原confirmation33内容",
+      "旧66成绩与错误分析"
+    ],
+    "incidental_metadata_notice": "独立model_provenance含历史台框IoU汇总字段，读取元信息时被动可见；本审计不抄录数值、不用其选择候选或阈值，发现范围风险后停止进一步混合内容检查。"
+  },
+  "source_interfaces": [
+    {
+      "file": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/table.py",
+      "sha256": "d7061155eaecdd4c516a3213ade7dcd48082c3f416ee863cc4d2bbca12c97fb2",
+      "interface": "TableLocator(path, device).locate(frames_rgb) -> (bounds_or_none, diagnostic_dict)",
+      "behavior": "RGB uint8原帧经cv2.resize到320×320，转CHW float/255。模型每帧只取label67且score≥0.5最高分框，xyxy乘原宽高/320回原像素。locator内部至少2个IoU≥0.5同组框才能给最终bounds，但下游实际忽略此bounds，只读取observations。"
+    },
+    {
+      "file": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py",
+      "sha256": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9",
+      "interface": "build_prior(observations, width, height, fps, n_frames, config); select(events, prior, config)",
+      "behavior": "强制3个观测，逐框合法且score≥0.5，所有两两IoU最小值≥0.5。中位框外扩20*height/1080；距离尺度=max(40*height/1080, 2*最大坐标离散)。event距框外欧氏距离d，penalty=0.8*min_pairwise_iou*min(1,d/scale)，1-penalty≥0.5保留；prior不可用时原样保留。仅删事件，不新增/改坐标/改帧号。proves_whole_table恒False。"
+    },
+    {
+      "file": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/solution.py",
+      "sha256": "c513d2d324bfc07aafe6869f1f0b81de03fb2129bfdf685baeda1bb96ca8641f",
+      "interface": "旧OfficialSolution子类，prepare/reset/process_frame/finish_video",
+      "behavior": "prepare启用时硬编码cuda:0并SHA锁定table_epoch4；复制输入帧0/12/24；仅n_frames/fps≤10秒时检测；积累原候选并在finish后置select。"
+    },
+    {
+      "file": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e03_e06_v001/solution.py",
+      "interface": "组合调用链",
+      "behavior": "一次旧官方检测；先旧B0与E03 supplement组合，再沿用E06 observations→prior→select。此事实不代表当前P1需要E03。"
+    },
+    {
+      "file": "experiments/20261102_p1_time_selection/versions/pts_v001/participant/pingpang/participant/p1_entry.py",
+      "sha256": "19280ff71fb4eb31d37072e01343a570b4cafae609a0a2ec364c2b27ac3fad7",
+      "interface": "当前P1 Solution.prepare/process_frame/_emit",
+      "behavior": "prepare_detector保留当前后端；native_pts按原输入帧记录；轨迹fid映射到物理fid-1仅在P1候选出处处理，Landing输出已经是原生帧号。TableObservation采样输入fid不能再次减1；后置筛查须保持所有Landing身份。"
+    },
+    {
+      "file": "experiments/20261102_p1_time_selection/versions/pts_v001/participant/pingpang/participant/p1_pts_parallel.py",
+      "interface": "AUTO2的P1子类reset",
+      "behavior": "用ParallelNativeTime提供PTS；台框组件应组合接入，不覆盖其time_source/prepare_detector。"
+    }
+  ],
+  "adaptation_risks": [
+    {
+      "issue": "时间采样语义",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/solution.py:13,52-54",
+      "risk": "0/12/24只在25fps对应0/0.48/0.96秒；变FPS/VFR时覆盖不同实时时长。",
+      "minimal_action": "以现P1已解析native_pts选择预先固定的真实时间锚点，记录实际source_frame_id及pts；不足观测neutral，不插值伪造观测。此更改是新适配，需要验证而非声称等价。"
+    },
+    {
+      "issue": "时长门",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py:45",
+      "risk": "n_frames/fps与原PTS时域并不等同；直接取消10秒门会把首秒静态框外推整片且无移动镜头证据。",
+      "minimal_action": "先保留短时作用范围；后续重构为有起止PTS的有界空间证据，窗外neutral。跨度定义包含最后帧区间的口径必须预先固定。"
+    },
+    {
+      "issue": "空间尺度",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py:62,65",
+      "risk": "仅按图像高度缩放对同高不同裁剪、镜头远近与台面大小并不等变；RGB→320拉伸有目标比例变化。",
+      "minimal_action": "接口明确原始width/height及xyxy坐标域；不将旧padding和距离阈值冒充已针对新来源校准。可后续审计台框相对尺度，但本轮不选新阈值。"
+    },
+    {
+      "issue": "三次一致不保证整台",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py:39-40,56-69",
+      "risk": "三次相似的桌腿/局部框或同一错误框仍可高一致；框外不是触台不可能的完整证明。",
+      "minimal_action": "保留proves_whole_table=False及neutral回退；没有可核实台面覆盖证据不作强几何解释。"
+    },
+    {
+      "issue": "多目标与丢失观测身份",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/table.py",
+      "risk": "每帧取最高分label67且未携带源帧/PTS；多人多台或漏检时不能直接知道是哪一帧缺失或是否同台。",
+      "minimal_action": "新TableObservation显式附video_id/source_frame_id/source_pts/原尺寸/score/box/model_sha256；按样本逐条记录no_detection。"
+    },
+    {
+      "issue": "生命周期与延迟",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/solution.py:17-75; experiments/20261102_p1_time_selection/versions/pts_v001/participant/pingpang/participant/p1_entry.py:27-42",
+      "risk": "直接继承旧E06会重走旧官方prepare与候选逻辑；旧finish统一过滤还改变当前流式返回时机。",
+      "minimal_action": "组合封装当前P1，拦截并暂存其Landing；有界筛查后再发出。验证finish幂等、reset释放、异常回退、native PTS worker关闭、事件顺序与重复。"
+    },
+    {
+      "issue": "算力与资源",
+      "evidence": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/solution.py:32",
+      "risk": "另驻torch/torchvision模型与现ONNX/TensorRT资源共存；三帧一次调用的实际时延、峰值显存、线程冲突未知。",
+      "minimal_action": "明天先单独3帧台框检测与预热计时，再一次显式候选单视频与基线同输入比较；不引用旧E07加速率。"
+    }
+  ],
+  "minimum_local_preparable_direction": {
+    "name": "P1后的原生时间有界台框观测筛查接口",
+    "work_allowed_now": "仅审计完成。本地可由根agent另行实现独立候选接口与纯几何自测，不加载旧table_epoch4、不训练、不自动改变默认入口。",
+    "proposed_observation_fields": [
+      "video_id",
+      "source_frame_id",
+      "source_pts_seconds",
+      "width",
+      "height",
+      "box_xyxy_native_or_null",
+      "score_or_null",
+      "sample_anchor_seconds",
+      "model_sha256",
+      "status"
+    ],
+    "proposed_prior_fields": [
+      "valid_source_pts_interval",
+      "bounds_native",
+      "coordinate_dispersion",
+      "min_pairwise_iou",
+      "usable",
+      "neutral_reason",
+      "proves_whole_table"
+    ],
+    "proposed_event_input": "当前P1输出的Landing(frame_id,x,y)，可附原分支信息作诊断；原生frame_id不重新映射。",
+    "pure_checks": [
+      "相同原像素/原PTS输入输出保真",
+      "missing/weak/disagreeing/invalid观测全部neutral",
+      "非规则PTS不通过fid/fps倒推",
+      "输入事件的帧号坐标和顺序保持，最多删除",
+      "视频reset与finish幂等/工作线程关闭",
+      "分辨率与尺度声明匹配；固定框距离算例"
+    ],
+    "readiness": "现有RGB输入流、P1原生PTS与纯prior代码足够本地准备接口；真实模型台框输出和符合现用途的权重未ready。",
+    "expected_claim": "只有接口正确性与证据适用范围；不预先承诺误报下降或召回不变。"
+  },
+  "server_needed_after_user_opens": {
+    "prerequisites": [
+      "先由根agent解决table_epoch4训练/选择来源及本轮可用性；若改为仅121训练需单独冻结来源分组与训练任务，不能沿用旧153训练脚本直接运行。",
+      "用户次日开机后按AGENTS先读服务器AGENTS/STATUS、查进程与GPU，核两任务完整性和环境。"
+    ],
+    "required_assets": [
+      "experiments/20261102_p1_time_selection/versions/pts_v001/participant/pingpang/participant/p1_entry.py（现P1运行树与固定球检测权重，需核服务器实际SHA）",
+      "经来源审定的台框权重及架构版本",
+      "开发121内预先固定的原MP4及原PTS，严禁保护33内容",
+      "本轮候选及纯自测通过记录"
+    ],
+    "detector_checks": [
+      "核torch/torchvision和ssdlite算子可导入加载，不升级固定环境",
+      "按RGB输入实测三帧检测，检查label67/score/320回原像素坐标及无检出",
+      "记录样本source帧与PTS、输入媒体SHA、框元数据与模型SHA",
+      "记录准备/模型加载/首轮/稳定推理耗时、峰值显存与主P1共存",
+      "同输入P1对照验证格式、完整帧、事件顺序、原PTS及实际端到端耗时"
+    ],
+    "estimated_time": "未实测不承诺；待权重选择和固定样本数量明确后再估时。旧训练耗时不作为当前硬件/任务预计。",
+    "stop_state": "服务器已关闭；本轮SSH=0、模型推理=0、训练=0。"
+  },
+  "audit_limits": [
+    "未开模型文件反序列化；权重存在且身份一致不等于当前环境可跑。",
+    "未读取混合训练样本中的框或原标签；保护33在旧训练/选择两臂中的精确分布未知。",
+    "未运行原标注评分或任何新候选；不作台框带来增益的结论。",
+    "历史元数据提及公开GT未用于台框训练/选择，但不替代当前开发121边界审核。"
+  ],
+  "memory_note": "只用MEMORY.md第60行的旧时钟边界提示定位风险；最终接口与时长门均在本轮实际源码核实。"
+}

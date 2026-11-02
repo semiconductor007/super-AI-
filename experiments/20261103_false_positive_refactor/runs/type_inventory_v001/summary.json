@@ -1,0 +1,788 @@
+{
+  "schema": "fixed_candidate_type_data_inventory.v1",
+  "created_utc": "2026-11-02T17:13:58.109374+00:00",
+  "scope": "121 allowed videos; fixed921 qualifying P1 candidates; conditional candidate classification only",
+  "verified_inputs": [
+    {
+      "path": "experiments/20261102_close_contact_release/analysis/protocol_v001.json",
+      "sha256": "88b812c5c42a1a4d8f767d9d834fb7c426cd6219087af5719bcb4b9df35aa9ea",
+      "basis": "read frozen release protocol; its explicit source SHA values are checked below"
+    },
+    {
+      "path": "experiments/20261103_annotation_reuse/analysis/protocol_v001.json",
+      "sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0",
+      "basis": "pinned reuse protocol"
+    },
+    {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_prepare_v001/seal.json",
+      "sha256": "2c6c40850d65b96be9942e1184db781c10acf91c97510f75294d978e75c1a6c5",
+      "basis": "pinned prepare seal"
+    },
+    {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_prepare_v001/timeline.json",
+      "sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+      "basis": "sealed timeline"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/probe_raw_ball.jsonl",
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_p1_time_selection/runs/selection_audit_v001/qualifying_candidates.json",
+      "sha256": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_p1_time_selection/code/selection_audit_v001.py",
+      "sha256": "1d0a41557224e759cb66d7d1364dfd0aa4636c0af233b6f324ee4ffedcacec2c",
+      "basis": "frozen release protocol"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/official_reference.py",
+      "sha256": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350",
+      "basis": "source provenance for ch1 middle-frame coordinate ownership, not a model execution"
+    },
+    {
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/ball_detector.py",
+      "sha256": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b",
+      "basis": "source provenance for ch1 middle-frame coordinate ownership, not a model execution"
+    }
+  ],
+  "frame_mapping": {
+    "raw_input_f_detection_source_frame": "f-1, ch1 middle-frame lag; discard each video f=0 padding",
+    "candidate_native_frame": "already corrected; use directly for labels and PTS",
+    "candidate_center_detection": "rawball[candidate_input_frame], not rawball[candidate_native_frame]",
+    "center_identity_checks": 921,
+    "final_native_frame_missing_from_raw_observations_per_clip": true,
+    "video_id_null_warmup_rows_ignored": 1
+  },
+  "raw_quality": {
+    "input_records": 19778,
+    "padding_records_discarded": 121,
+    "mapped_source_frame_records": 19657,
+    "mapped_null_detections": 2349,
+    "mapped_finite_detections": 17308,
+    "mapped_in_bounds_detections": 17308
+  },
+  "summary": {
+    "candidates": 921,
+    "center_types": {
+      "table_contact": 511,
+      "racket_hit": 178,
+      "non_event_center": 153,
+      "unknown": 68,
+      "table_racket_overlap": 11
+    },
+    "provisional_qualifications": {
+      "reserved_boundary": 84,
+      "table_contact": 472,
+      "racket_hit": 169,
+      "background_provisional": 117,
+      "excluded_unknown_center": 68,
+      "excluded_table_racket_overlap": 11
+    },
+    "overlapping_boundary_flags": {
+      "within40ms_opposite_type_interval": 46,
+      "within40ms_unknown_partition": 80,
+      "within40ms_event_boundary": 25,
+      "within40ms_acquisition_gap": 2
+    },
+    "center_confidence": {
+      "count": 921,
+      "min": 0.75,
+      "median": 0.91162109375,
+      "max": 0.9912109375
+    },
+    "nearest_observation_before_seconds": {
+      "count": 921,
+      "min": 0.016666666666666607,
+      "median": 0.03999999999999915,
+      "max": 0.4
+    },
+    "nearest_observation_after_seconds": {
+      "count": 921,
+      "min": 0.016666666666666607,
+      "median": 0.03999999999999915,
+      "max": 0.5599999999999999
+    },
+    "missing_before": 0,
+    "missing_after": 0
+  },
+  "by_camera_family": [
+    {
+      "camera_family": "family_00_14_18_23_24",
+      "clip_count": 35,
+      "candidates": 267,
+      "center_types": {
+        "table_contact": 131,
+        "racket_hit": 65,
+        "non_event_center": 48,
+        "unknown": 22,
+        "table_racket_overlap": 1
+      },
+      "provisional_qualifications": {
+        "reserved_boundary": 29,
+        "table_contact": 114,
+        "racket_hit": 61,
+        "background_provisional": 40,
+        "excluded_unknown_center": 22,
+        "excluded_table_racket_overlap": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_opposite_type_interval": 20,
+        "within40ms_unknown_partition": 27,
+        "within40ms_event_boundary": 4
+      },
+      "center_confidence": {
+        "count": 267,
+        "min": 0.75341796875,
+        "median": 0.91943359375,
+        "max": 0.97802734375
+      },
+      "nearest_observation_before_seconds": {
+        "count": 267,
+        "min": 0.016666666666666607,
+        "median": 0.040000000000000036,
+        "max": 0.4
+      },
+      "nearest_observation_after_seconds": {
+        "count": 267,
+        "min": 0.016666666666666607,
+        "median": 0.040000000000000036,
+        "max": 0.34999999999999987
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_01_15_16",
+      "clip_count": 18,
+      "candidates": 102,
+      "center_types": {
+        "table_contact": 50,
+        "racket_hit": 18,
+        "non_event_center": 24,
+        "unknown": 9,
+        "table_racket_overlap": 1
+      },
+      "provisional_qualifications": {
+        "reserved_boundary": 15,
+        "table_contact": 47,
+        "racket_hit": 18,
+        "background_provisional": 12,
+        "excluded_unknown_center": 9,
+        "excluded_table_racket_overlap": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_opposite_type_interval": 3,
+        "within40ms_event_boundary": 10,
+        "within40ms_unknown_partition": 11
+      },
+      "center_confidence": {
+        "count": 102,
+        "min": 0.75,
+        "median": 0.91748046875,
+        "max": 0.98681640625
+      },
+      "nearest_observation_before_seconds": {
+        "count": 102,
+        "min": 0.03999999999999915,
+        "median": 0.041708333333333236,
+        "max": 0.2799999999999998
+      },
+      "nearest_observation_after_seconds": {
+        "count": 102,
+        "min": 0.03999999999999915,
+        "median": 0.041708333333333236,
+        "max": 0.28000000000000025
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_05",
+      "clip_count": 1,
+      "candidates": 53,
+      "center_types": {
+        "non_event_center": 1,
+        "table_contact": 41,
+        "table_racket_overlap": 3,
+        "unknown": 4,
+        "racket_hit": 4
+      },
+      "provisional_qualifications": {
+        "background_provisional": 1,
+        "table_contact": 31,
+        "excluded_table_racket_overlap": 3,
+        "reserved_boundary": 10,
+        "excluded_unknown_center": 4,
+        "racket_hit": 4
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_opposite_type_interval": 10,
+        "within40ms_unknown_partition": 4
+      },
+      "center_confidence": {
+        "count": 53,
+        "min": 0.75439453125,
+        "median": 0.88427734375,
+        "max": 0.9775390625
+      },
+      "nearest_observation_before_seconds": {
+        "count": 53,
+        "min": 0.03999999999999915,
+        "median": 0.03999999999999915,
+        "max": 0.08000000000000007
+      },
+      "nearest_observation_after_seconds": {
+        "count": 53,
+        "min": 0.03999999999999915,
+        "median": 0.03999999999999915,
+        "max": 0.16000000000000014
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_06_07_08_12",
+      "clip_count": 29,
+      "candidates": 160,
+      "center_types": {
+        "table_contact": 71,
+        "non_event_center": 45,
+        "racket_hit": 25,
+        "unknown": 15,
+        "table_racket_overlap": 4
+      },
+      "provisional_qualifications": {
+        "table_contact": 67,
+        "background_provisional": 39,
+        "racket_hit": 21,
+        "excluded_unknown_center": 15,
+        "reserved_boundary": 14,
+        "excluded_table_racket_overlap": 4
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_unknown_partition": 17,
+        "within40ms_event_boundary": 4,
+        "within40ms_opposite_type_interval": 8
+      },
+      "center_confidence": {
+        "count": 160,
+        "min": 0.7685546875,
+        "median": 0.912841796875,
+        "max": 0.9912109375
+      },
+      "nearest_observation_before_seconds": {
+        "count": 160,
+        "min": 0.03999999999999959,
+        "median": 0.040000000000000036,
+        "max": 0.19999999999999996
+      },
+      "nearest_observation_after_seconds": {
+        "count": 160,
+        "min": 0.03999999999999915,
+        "median": 0.040000000000000036,
+        "max": 0.5599999999999999
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_10",
+      "clip_count": 7,
+      "candidates": 46,
+      "center_types": {
+        "table_contact": 30,
+        "racket_hit": 8,
+        "non_event_center": 7,
+        "table_racket_overlap": 1
+      },
+      "provisional_qualifications": {
+        "table_contact": 29,
+        "racket_hit": 8,
+        "background_provisional": 6,
+        "reserved_boundary": 2,
+        "excluded_table_racket_overlap": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_event_boundary": 1,
+        "within40ms_opposite_type_interval": 1
+      },
+      "center_confidence": {
+        "count": 46,
+        "min": 0.75927734375,
+        "median": 0.871337890625,
+        "max": 0.951171875
+      },
+      "nearest_observation_before_seconds": {
+        "count": 46,
+        "min": 0.03342469416404814,
+        "median": 0.03342469416404836,
+        "max": 0.13369877665619345
+      },
+      "nearest_observation_after_seconds": {
+        "count": 46,
+        "min": 0.03342469416404814,
+        "median": 0.033424694164048585,
+        "max": 0.10027408249214531
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_13",
+      "clip_count": 7,
+      "candidates": 46,
+      "center_types": {
+        "non_event_center": 12,
+        "table_contact": 27,
+        "unknown": 3,
+        "racket_hit": 3,
+        "table_racket_overlap": 1
+      },
+      "provisional_qualifications": {
+        "background_provisional": 11,
+        "table_contact": 24,
+        "reserved_boundary": 4,
+        "excluded_unknown_center": 3,
+        "racket_hit": 3,
+        "excluded_table_racket_overlap": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_opposite_type_interval": 2,
+        "within40ms_acquisition_gap": 1,
+        "within40ms_unknown_partition": 3,
+        "within40ms_event_boundary": 1
+      },
+      "center_confidence": {
+        "count": 46,
+        "min": 0.81298828125,
+        "median": 0.92529296875,
+        "max": 0.9833984375
+      },
+      "nearest_observation_before_seconds": {
+        "count": 46,
+        "min": 0.03336666666666588,
+        "median": 0.03336666666666677,
+        "max": 0.06673333333333353
+      },
+      "nearest_observation_after_seconds": {
+        "count": 46,
+        "min": 0.03336666666666632,
+        "median": 0.03336666666666677,
+        "max": 0.06673333333333309
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_17_20",
+      "clip_count": 6,
+      "candidates": 120,
+      "center_types": {
+        "non_event_center": 6,
+        "table_contact": 83,
+        "racket_hit": 29,
+        "unknown": 2
+      },
+      "provisional_qualifications": {
+        "reserved_boundary": 3,
+        "table_contact": 83,
+        "racket_hit": 29,
+        "excluded_unknown_center": 2,
+        "background_provisional": 3
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_event_boundary": 3,
+        "within40ms_unknown_partition": 2
+      },
+      "center_confidence": {
+        "count": 120,
+        "min": 0.775390625,
+        "median": 0.899658203125,
+        "max": 0.978515625
+      },
+      "nearest_observation_before_seconds": {
+        "count": 120,
+        "min": 0.01668333333333294,
+        "median": 0.016683333333333335,
+        "max": 0.03336666666666588
+      },
+      "nearest_observation_after_seconds": {
+        "count": 120,
+        "min": 0.01668333333333294,
+        "median": 0.016683333333333383,
+        "max": 0.3503499999999997
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_19",
+      "clip_count": 7,
+      "candidates": 23,
+      "center_types": {
+        "table_contact": 10,
+        "non_event_center": 5,
+        "racket_hit": 6,
+        "unknown": 2
+      },
+      "provisional_qualifications": {
+        "table_contact": 10,
+        "reserved_boundary": 3,
+        "racket_hit": 5,
+        "excluded_unknown_center": 2,
+        "background_provisional": 3
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_unknown_partition": 4,
+        "within40ms_opposite_type_interval": 1
+      },
+      "center_confidence": {
+        "count": 23,
+        "min": 0.77734375,
+        "median": 0.92138671875,
+        "max": 0.98974609375
+      },
+      "nearest_observation_before_seconds": {
+        "count": 23,
+        "min": 0.03336666666666632,
+        "median": 0.033366666666666656,
+        "max": 0.36703333333333354
+      },
+      "nearest_observation_after_seconds": {
+        "count": 23,
+        "min": 0.033366666666666545,
+        "median": 0.03336666666666677,
+        "max": 0.13346666666666662
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_21",
+      "clip_count": 7,
+      "candidates": 42,
+      "center_types": {
+        "table_contact": 22,
+        "racket_hit": 5,
+        "unknown": 11,
+        "non_event_center": 4
+      },
+      "provisional_qualifications": {
+        "table_contact": 22,
+        "racket_hit": 5,
+        "excluded_unknown_center": 11,
+        "reserved_boundary": 3,
+        "background_provisional": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_unknown_partition": 12,
+        "within40ms_event_boundary": 2,
+        "within40ms_acquisition_gap": 1
+      },
+      "center_confidence": {
+        "count": 42,
+        "min": 0.76953125,
+        "median": 0.897216796875,
+        "max": 0.982421875
+      },
+      "nearest_observation_before_seconds": {
+        "count": 42,
+        "min": 0.016666666666666607,
+        "median": 0.016666666666666607,
+        "max": 0.19999999999999996
+      },
+      "nearest_observation_after_seconds": {
+        "count": 42,
+        "min": 0.016666666666666607,
+        "median": 0.016666666666666607,
+        "max": 0.18333333333333335
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    },
+    {
+      "camera_family": "family_22",
+      "clip_count": 4,
+      "candidates": 62,
+      "center_types": {
+        "table_contact": 46,
+        "racket_hit": 15,
+        "non_event_center": 1
+      },
+      "provisional_qualifications": {
+        "table_contact": 45,
+        "racket_hit": 15,
+        "background_provisional": 1,
+        "reserved_boundary": 1
+      },
+      "overlapping_boundary_flags": {
+        "within40ms_opposite_type_interval": 1
+      },
+      "center_confidence": {
+        "count": 62,
+        "min": 0.75439453125,
+        "median": 0.919189453125,
+        "max": 0.95849609375
+      },
+      "nearest_observation_before_seconds": {
+        "count": 62,
+        "min": 0.01668333333333294,
+        "median": 0.016683333333333383,
+        "max": 0.08341666666666692
+      },
+      "nearest_observation_after_seconds": {
+        "count": 62,
+        "min": 0.01668333333333294,
+        "median": 0.016683333333333383,
+        "max": 0.03336666666666677
+      },
+      "missing_before": 0,
+      "missing_after": 0
+    }
+  ],
+  "candidate_event_interval_coverage": {
+    "accepted_events": {
+      "racket_hit": 641,
+      "table_contact": 680
+    },
+    "events_with_any_fixed_candidate_center": {
+      "table_contact": 521,
+      "racket_hit": 189
+    },
+    "not_a_new_score": "center support count only, no matching or event metric"
+  },
+  "leave_one_camera_family_out_support": [
+    {
+      "validation_family": "family_00_14_18_23_24",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 358,
+        "racket_hit": 108,
+        "background_provisional": 77
+      },
+      "validation_class_support": {
+        "table_contact": 114,
+        "racket_hit": 61,
+        "background_provisional": 40
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_01_15_16",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 425,
+        "racket_hit": 151,
+        "background_provisional": 105
+      },
+      "validation_class_support": {
+        "table_contact": 47,
+        "racket_hit": 18,
+        "background_provisional": 12
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_05",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 441,
+        "racket_hit": 165,
+        "background_provisional": 116
+      },
+      "validation_class_support": {
+        "table_contact": 31,
+        "racket_hit": 4,
+        "background_provisional": 1
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_06_07_08_12",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 405,
+        "racket_hit": 148,
+        "background_provisional": 78
+      },
+      "validation_class_support": {
+        "table_contact": 67,
+        "racket_hit": 21,
+        "background_provisional": 39
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_10",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 443,
+        "racket_hit": 161,
+        "background_provisional": 111
+      },
+      "validation_class_support": {
+        "table_contact": 29,
+        "racket_hit": 8,
+        "background_provisional": 6
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_13",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 448,
+        "racket_hit": 166,
+        "background_provisional": 106
+      },
+      "validation_class_support": {
+        "table_contact": 24,
+        "racket_hit": 3,
+        "background_provisional": 11
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_17_20",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 389,
+        "racket_hit": 140,
+        "background_provisional": 114
+      },
+      "validation_class_support": {
+        "table_contact": 83,
+        "racket_hit": 29,
+        "background_provisional": 3
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_19",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 462,
+        "racket_hit": 164,
+        "background_provisional": 114
+      },
+      "validation_class_support": {
+        "table_contact": 10,
+        "racket_hit": 5,
+        "background_provisional": 3
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_21",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 450,
+        "racket_hit": 164,
+        "background_provisional": 116
+      },
+      "validation_class_support": {
+        "table_contact": 22,
+        "racket_hit": 5,
+        "background_provisional": 1
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    },
+    {
+      "validation_family": "family_22",
+      "train_family_count": 9,
+      "train_class_support": {
+        "table_contact": 427,
+        "racket_hit": 154,
+        "background_provisional": 116
+      },
+      "validation_class_support": {
+        "table_contact": 45,
+        "racket_hit": 15,
+        "background_provisional": 1
+      },
+      "training_all_three_present": true,
+      "validation_all_three_present": true,
+      "status": "feasibility_only_not_a_frozen_training_schedule"
+    }
+  ],
+  "conservative_center_audit_policy": {
+    "margin_seconds": 0.04,
+    "origin": "existing frozen 40ms diagnostic; no search; audit reservation only, not a runtime algorithm parameter or final training choice",
+    "precedence": [
+      "unknown center",
+      "both table and racket",
+      "known center near unknown/acquisition/clip/event/opposite-type boundary",
+      "single type or provisional background"
+    ],
+    "background": "source-declared known non-event center, outside all reserved boundaries; not expert-certified true background",
+    "window_requirement": "No context window chosen. Training remains blocked until window/lifecycle contract and full-window qualification are frozen."
+  },
+  "leakage_policy": {
+    "candidate_membership": "fixed legacy P1 candidate generator remains a selection condition; claims limited to these candidates",
+    "feature_allowlist": "raw aligned x,y,conf,finite/availability masks,native observation/availability PTS,width,height and derivatives from them only",
+    "forbidden_features": [
+      "parent_selected",
+      "source",
+      "e03_score",
+      "reason",
+      "branch",
+      "independent_branch",
+      "last_emit_input_before",
+      "gap_input_frames",
+      "elapsed_seconds_from_last_emit",
+      "need_future",
+      "phase",
+      "at_input_frame",
+      "annotation/GT fields",
+      "clip_id",
+      "camera_family"
+    ]
+  },
+  "operations": {
+    "new_inference": 0,
+    "training": 0,
+    "fitted_parameters": 0,
+    "scoring": 0,
+    "new_video_review": 0,
+    "ssh": 0,
+    "mixed154_labels_read": false,
+    "protected_content_records_read": 0
+  }
+}

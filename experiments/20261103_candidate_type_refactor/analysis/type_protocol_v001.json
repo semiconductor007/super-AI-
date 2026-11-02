@@ -1,0 +1,61 @@
+{
+  "schema": "native-candidate-type-v001",
+  "candidate_count": 1,
+  "scope": "Allowed development121 only; fixed first-qualified921 centers; no protected33 payload",
+  "backbones": ["P1_799", "frozen_release_855_diagnostic_only"],
+  "features": {
+    "source": "Official ball ch1 detection: raw[input_frame_id] belongs to native[input_frame_id-1]; omit padding",
+    "center_identity": "candidate_native_frame and output frame_id already native; never shift twice",
+    "target_offsets_seconds": [-0.16, -0.12, -0.08, -0.04, 0.0, 0.04, 0.08, 0.12, 0.16],
+    "maximum_slot_distance_seconds": 0.02,
+    "observation_confidence_minimum": 0.75,
+    "assignment": "Each qualified observation is assigned to its nearest physical-time slot (ties earlier slot), then each slot takes nearest observation (ties earlier native frame). Center slot must use the exact center observation. No duplicate observation across slots and no interpolation.",
+    "per_slot_channels": ["valid", "actual_dt_div_0.16", "relative_x_div_width", "relative_y_div_height", "confidence"],
+    "missing_slot": "all zeros including valid=0; no invented coordinate",
+    "minimum_context": "valid exact center and at least one valid observation at a strictly earlier and strictly later native time",
+    "no_context_action": "exclude from fitting; retain original event at inference",
+    "dimensions": 45,
+    "forbidden": ["video_id", "camera_family", "parent_selected", "candidate_source", "e03_score", "candidate_branch", "candidate_reason", "GT-derived_features"]
+  },
+  "labels": {
+    "classes": ["table_contact", "racket_hit", "background"],
+    "source": "Frozen original-annotation-reuse timeline only",
+    "center_eligibility": "Reuse type_inventory_v001 center qualification: 472 table,169 racket,117 provisional background; unknown, overlapping types and fixed40ms ambiguous boundaries remain excluded",
+    "context": "Only raw observations are features; unknown labels never become target negatives",
+    "after_context_filter": "Sample counts may decrease; report actual counts without changing feature window"
+  },
+  "model": {
+    "type": "multinomial_linear_softmax",
+    "dtype": "float64",
+    "feature_standardization": "per-feature train-fold mean/std; std<1e-6 becomes1; no fitting to held-out family",
+    "class_weights": "inverse class count, equal total weight per class, calculated from training fold only",
+    "initial_weights": "all zero; deterministic, no stochastic seed search",
+    "optimizer": "full_batch_adam",
+    "steps": 400,
+    "learning_rate": 0.03,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-8,
+    "l2_weights_only": 0.01,
+    "checkpoint": "fixed final step400; no epoch selection",
+    "decision": "Delete an eligible parent event only if max(hit_score,background_score)-table_score > 1e-9; otherwise retain",
+    "scores_are_calibrated_event_probabilities": false
+  },
+  "development_comparison": {
+    "split": "leave_one_camera_family_out over the10 existing approximate camera families",
+    "held_out_predictions": "All candidate centers in that family predicted with a model and normalization fitted only to other families",
+    "primary": "strict original-interval temporal F1 of the P1 backbone",
+    "diagnostic": "fixed40ms and frozen-release backbone; never used to replace primary decision",
+    "advance": "P1 strict micro F1 increases, unweighted mean of10 family F1 does not decrease, at least2 families increase, all contract/data checks pass",
+    "tradeoff": "Report TP loss, FP reduction, FN, all family results and unknown exclusions; improvement need not mean zero TP loss",
+    "no_post_result_changes": true,
+    "claim": "Grouped development comparison, not independent test/generalization proof"
+  },
+  "final_model": {
+    "only_if_advance": true,
+    "fit": "same fixed settings on all eligible121 development samples",
+    "verify": "freeze final weight/normalization SHA; cached final predictions bind later CPU/GPU real inference comparison",
+    "final_fit_scores": "training-exposed development diagnostics, not cross-group results"
+  },
+  "server_boundary": "After local model/data/adapter checks and explicit batch preparation, stop before SSH/GPU; user will arrange next-day startup"
+}

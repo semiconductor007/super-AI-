@@ -1,0 +1,107 @@
+{
+  "schema": "static-cache-runner-independent-audit-v001",
+  "review_date_local": "2026-11-03",
+  "reviewer": "/root/coverage19_b",
+  "scope": "Read-only source review of the sealed six-arm runner, protocol, synthetic-check source/receipt and directly relevant pure-function/evaluator interfaces. Only this audit file was written.",
+  "verdict": "No blocking issue found for executing the frozen local CPU cache experiment under the normal non-optimized Python invocation. Numerical conclusions still require the actual run and its assertions to complete.",
+  "blocking_findings": [],
+  "reviewed_assets": {
+    "runner": {
+      "path": "code/static_cache_experiment.py",
+      "sha256": "efc01e26ef9217475221483b606d7f7c06d28cd155b7e4e3e6d29594c8ba24e5"
+    },
+    "protocol": {
+      "path": "analysis/static_protocol_v001.json",
+      "sha256": "b1d7a7e803283b9e4ecd0cfb92aaaccf2b597b38e70fc44ebee4e4bb2a683930"
+    },
+    "candidate_filter": {
+      "path": "versions/static_pts_v001/participant/pingpang/participant/static_pts_v001/filter.py",
+      "sha256": "7e9fc6ce7501559bf210f7c99e3ae9eeafdbe746bed582d9430712ec95006831"
+    },
+    "legacy_filter_sha256": "d9531a813d44ec9084593e04dda3b53f1d4eecacceb92d3d858b3672b1a01407",
+    "synthetic_receipt": {
+      "path": "runs/static_checks_v001/receipt.json",
+      "sha256": "2e5423fef104a36016c5ec3d546ac8cc28c29ef430d216a117e7fec69fa8dcac",
+      "passed": true,
+      "tests_run": 17,
+      "test_code_sha256": "913ca3f74d20e7a0dd9889e06489053eeeb4157d5bbab6dc1a0083ca4db4444e",
+      "failures": [],
+      "errors": [],
+      "reviewer_reran_tests": false
+    }
+  },
+  "checks": [
+    {
+      "name": "development_121_gate",
+      "status": "source_verified",
+      "runner_lines": [102, 118, 141, 160],
+      "evidence": "Execution rechecks every sealed input SHA, requires exactly 121 development IDs and 33 disjoint protected IDs, and requires timeline/native-index clip sets to equal the development set. Raw and prediction JSONL require one allowed video_id before JSON parsing. The sole raw warmup row must have null video_id and null detection. Protected IDs are used only for exclusion; no protected payload path is introduced. Timeline and native-index safety additionally depends on their frozen 121-only input provenance because these two JSON documents are loaded before the set assertion."
+    },
+    {
+      "name": "raw_center_mapping_once",
+      "status": "source_verified",
+      "runner_lines": [122, 134, 166, 170, 201, 203],
+      "evidence": "Raw row count must equal native frame_count and input_frame_id must equal its sequence index. Input row 0 is omitted as padding. Each remaining raw row becomes observed_frame_id=i-1 exactly once. Parent output frame_id is used directly to look up that observation and directly as the final native_frame_id and PTS index; no second subtraction occurs."
+    },
+    {
+      "name": "original_799_855_and_xy_identity",
+      "status": "source_verified",
+      "runner_lines": [164, 175, 198, 203],
+      "evidence": "Both frozen parent streams require unique frame IDs and exact x/y equality to the corresponding original observed detection. Counts must be 799 and 855 and every P1 event must occur identically in the release stream. Every filter output must be a unique subset of its original event dictionaries, preserving original frame and XY. Source review confirms both filter interfaces copy event dictionaries rather than mutating their caller's parent event list."
+    },
+    {
+      "name": "six_arm_fairness",
+      "status": "source_verified",
+      "runner_lines": [155, 160, 182, 210],
+      "evidence": "Two parent streams each receive none, frozen legacy, and one new filter, in protocol order. All arms use the same frozen observations, dimensions, native index and evaluator. Legacy alone receives frozen native_average_rate; the new filter receives the complete native PTS array as specified before evaluation. Both filter CONFIG dictionaries must equal the same frozen parameters. Both strict and fixed 40 ms evaluations run for every arm. This compares the combined new clock/visit mechanism against legacy and does not identify their separate effects."
+    },
+    {
+      "name": "hash_freeze_and_no_overwrite",
+      "status": "source_verified",
+      "runner_lines": [35, 39, 65, 98, 138, 156],
+      "evidence": "Preparation seals all runtime inputs, evaluator, old/new filters, protocol, runner, synthetic receipt and two frozen baseline reference objects. Preparation requires passing checks for the exact candidate SHA and unchanged filter parameters. Execution rehashes the sealed files before processing. Existing real-cache run directories are rejected and each artifact uses create-only writes. The receipt records test-code SHA; the current runner does not independently bind that test-code file as an execution source, which does not invalidate the inspected passing receipt."
+    },
+    {
+      "name": "baseline_exact_reproduction",
+      "status": "source_verified_runtime_pending_for_this_reviewer",
+      "runner_lines": [207, 219],
+      "evidence": "Each none arm first checks frozen TP/FP/FN and then requires equality of the entire strict evaluator result object with its separately hashed baseline reference. A result mismatch aborts. Removed outcomes are derived from the same backbone's none-arm event outcomes, retaining TP/FP/unknown distinctions. The reviewer did not read or independently reproduce actual cache-run results."
+    },
+    {
+      "name": "timing_and_resource_scope",
+      "status": "source_verified_with_reporting_limit",
+      "runner_lines": [49, 62, 176, 197, 240, 248],
+      "evidence": "filter_seconds measures direct per-video filter calls with perf_counter, excluding serialization and scoring. wall_seconds starts after input hashing/loading, observation reconstruction and original-center checks; it includes subsequent six-arm work and intermediate artifact writes but excludes final report/status writes. Memory is Windows process working set and process-lifetime peak, not an isolated arm peak or incremental filter allocation. These are local CPU cache measurements, not video/model inference FPS."
+    }
+  ],
+  "nonblocking_findings": [
+    {
+      "id": "N1",
+      "priority": "reporting",
+      "runner_lines": [176, 243],
+      "issue": "The generic wall_seconds field omits cache loading, hashing, observation construction and original-center checks.",
+      "impact": "Valid for the measured six-arm evaluation phase, but cannot support a claim of complete cache-command wall time or full inference speed.",
+      "recommendation": "Describe the measured phase explicitly in this experiment's report. If a later version needs full command cost, start an additional timer before preflight and preserve the existing phase timer. Do not alter this frozen algorithm after seeing results."
+    },
+    {
+      "id": "N2",
+      "priority": "operational",
+      "runner_lines": [137, 181, 249, 255],
+      "issue": "Preflight is outside the exception/status wrapper. After report.json and successful run_status.json are written, failure saving the analysis summary or printing can enter the exception handler, whose create-only run_status write then collides with the existing success file.",
+      "impact": "A preflight failure may lack a persisted run status; a late reporting failure may leave completed=true despite the process failing, with the original exception masked by FileExistsError. This does not change already-produced numerical results in a normal fresh successful run.",
+      "recommendation": "For this frozen run, retain actual process exit code and console output and check required final artifacts alongside run_status. In a future runner version, put terminal success status after all required writes and use a separate create-only failure artifact so earlier status is never overwritten."
+    }
+  ],
+  "reviewer_actions": {
+    "real_cache_executions": 0,
+    "synthetic_executions": 0,
+    "model_calls": 0,
+    "training": 0,
+    "ssh_calls": 0,
+    "current_cache_results_read": false,
+    "protected_payloads_read": false,
+    "old_mixed_config_or_score_files_read": false,
+    "source_files_changed": false
+  },
+  "limits": "This is a source-level runner audit plus inspection of the existing 17-test synthetic receipt. It is not independent reproduction of actual six-arm outputs, not a runtime deployment approval, and not a claim of independent generalization. The root agent owns final execution/result verification and experiment records."
+}

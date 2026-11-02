@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-02T17:39:53.816819+00:00",
+  "execution_seal_sha256": "9ce9ee524802235198bb367ff81486693ccb9525023079ddbcf0fa0773995995",
+  "family_count": 10,
+  "source_rows": 921,
+  "eligible_training_samples": 740,
+  "model_config": {
+    "type": "multinomial_linear_softmax",
+    "dtype": "float64",
+    "feature_standardization": "per-feature train-fold mean/std; std<1e-6 becomes1; no fitting to held-out family",
+    "class_weights": "inverse class count, equal total weight per class, calculated from training fold only",
+    "initial_weights": "all zero; deterministic, no stochastic seed search",
+    "optimizer": "full_batch_adam",
+    "steps": 400,
+    "learning_rate": 0.03,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "l2_weights_only": 0.01,
+    "checkpoint": "fixed final step400; no epoch selection",
+    "decision": "Delete an eligible parent event only if max(hit_score,background_score)-table_score > 1e-9; otherwise retain",
+    "scores_are_calibrated_event_probabilities": false
+  }
+}

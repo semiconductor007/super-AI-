@@ -1,0 +1,165 @@
+{
+  "schema": "candidate_type_classifier_feasibility_plan.v1",
+  "date_local": "2026-11-03",
+  "author": "/root/coverage19_a",
+  "status": "data_qualification_complete; feature_window_and_training_scope_await_root_selection",
+  "scope": "121 allowed development videos, fixed 921 P1 qualifying candidate centers, source-declared provisional annotation coverage",
+  "conclusion": {
+    "feasible_to_prepare_three_class_material": true,
+    "training_ready": false,
+    "reason": "已有三类中心支持和原生rawball坐标/置信度，可准备小规模候选类型判别材料；完整上下文窗口、可用时刻、边界资格及按来源分组验证方案尚待冻结。",
+    "not_a_claim": "未训练、未评分，未证明泛化改善；固定候选集之外的漏检不属于本方案能力范围。"
+  },
+  "evidence": {
+    "error_report": "analysis/error_inventory_v001.md",
+    "error_ledger": "runs/error_inventory_v002/fp_ledger.json",
+    "data_audit_summary": "runs/type_inventory_v001/summary.json",
+    "data_audit_summary_sha256": "6dae5cf265dd81fb4969706c5f99e920209c2864a5918fc031177a857173f51e",
+    "data_audit_rows": "runs/type_inventory_v001/candidate_qualification.json",
+    "data_audit_code": "code/type_data_inventory.py",
+    "data_audit_code_sha256": "55f85b979d5842d5d91ad24ebdacd0bac1ea097ae233c2911fda276e9a2de33f",
+    "actual_run_code_copy": "runs/type_inventory_v001/type_data_inventory.py",
+    "source_sha_receipt": "runs/type_inventory_v001/summary.json#verified_inputs",
+    "run_receipt": "runs/type_inventory_v001/run_status.json",
+    "protocol_sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0",
+    "timeline_sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "rawball_sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+    "first_candidates_sha256": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c"
+  },
+  "motivation_from_error_inventory": {
+    "parent_strict_fp": 247,
+    "parent_fp_overlapping_accepted_racket_interval": 118,
+    "added_strict_fp": 26,
+    "added_fp_overlapping_accepted_racket_interval": 15,
+    "parent_tp_overlapping_accepted_racket_interval": 10,
+    "parent_tp_near_racket_within_fixed40ms_without_overlap": 37,
+    "interpretation": "优先检查候选类型判别是有依据的研究方向；拍击区间重合不是视觉因果证明，不能据此硬滤。时间邻近本身也不足以保护相近的真实触台。"
+  },
+  "frame_and_observation_identity": {
+    "verified_source": [
+      "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/official_reference.py:88",
+      "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/ball_detector.py:OUT_CHANNEL=1"
+    ],
+    "rawball": "input_frame_id=f表示当前输入，但detection取三帧栈中间通道，观测属于原生f-1；每片f=0为padding，丢弃。",
+    "candidate": "candidate_native_frame已经是candidate_input_frame-1，标签与PTS直接用candidate_native_frame，绝不能再减1。",
+    "center_coordinate_join": "候选原生n对应rawball[n+1].detection，即rawball[candidate_input_frame].detection。不能取rawball[n].detection。",
+    "identity_checks_passed_candidates": 921,
+    "input_video_records": 19778,
+    "padding_records_discarded": 121,
+    "video_id_null_warmup_records_ignored": 1,
+    "mapped_native_source_records": 19657,
+    "mapped_null_detections": 2349,
+    "mapped_finite_in_bounds_detections": 17308,
+    "mapped_nonfinite_or_out_of_bounds_detections": 0,
+    "last_frame": "每片最后原生帧没有该缓存中的中间帧检测观测，不复制/钳制末帧，不把padding或无观测伪造为球点。",
+    "time": "观测时间使用native_pts[f-1]，结果可用时刻至少为当前输入native_pts[f]；后续窗口必须同时保存观测时间与可用时刻，不以固定25fps推导。",
+    "correction": "本子任务早期消息把raw输入帧当观测帧的表述已撤回；正式脚本和结果均使用以上一次滞后映射。"
+  },
+  "center_class_support": {
+    "total": 921,
+    "table_contact_only": 511,
+    "racket_hit_only": 178,
+    "known_non_event_center_not_automatically_background": 153,
+    "unknown_center": 68,
+    "table_racket_interval_overlap": 11
+  },
+  "conservative_center_qualification": {
+    "table_contact": 472,
+    "racket_hit": 169,
+    "background_provisional": 117,
+    "reserved_boundary": 84,
+    "excluded_unknown_center": 68,
+    "excluded_table_racket_overlap": 11,
+    "three_class_potential_total": 758,
+    "reservation_seconds": 0.04,
+    "reservation_basis": "只沿用上一轮既定40ms诊断值作一次保守资格审计；未扫描，不是算法阈值或已选定训练边界。",
+    "reserved_cases": [
+      "unknown中心直接排除，即使附近有事件也不补贴类别",
+      "触台与拍击闭区间重叠的中心排除，不按优先级强贴一个类别",
+      "距unknown分区、采集时间缺口或视频端点不超过既定40ms的已知中心保留待定",
+      "无事件中心距任何已接受事件边界不超过既定40ms时保留待定",
+      "单一正类中心距另一类区间不超过既定40ms时保留待定"
+    ],
+    "background_semantics": "仅为来源声明已复核的已知区内、避开上述边界的非事件候选中心；不称专家认证背景，不从未匹配预测或未标事件直接推负例。",
+    "positive_semantics": "中心落在原有高置信事件区间内提供区间级监督，不宣称该中心帧就是确定接触瞬间。",
+    "remaining_window_gate": "尚未选取上下文时长。正式窗口若跨unknown、采集缺口、截断或类型重叠，须进一步排除或使用明确的弃权/弱监督方案；758只是中心资格上限。"
+  },
+  "camera_family_support": [
+    {"family": "family_00_14_18_23_24", "clips": 35, "candidates": 267, "table": 114, "racket": 61, "background_provisional": 40},
+    {"family": "family_01_15_16", "clips": 18, "candidates": 102, "table": 47, "racket": 18, "background_provisional": 12},
+    {"family": "family_05", "clips": 1, "candidates": 53, "table": 31, "racket": 4, "background_provisional": 1},
+    {"family": "family_06_07_08_12", "clips": 29, "candidates": 160, "table": 67, "racket": 21, "background_provisional": 39},
+    {"family": "family_10", "clips": 7, "candidates": 46, "table": 29, "racket": 8, "background_provisional": 6},
+    {"family": "family_13", "clips": 7, "candidates": 46, "table": 24, "racket": 3, "background_provisional": 11},
+    {"family": "family_17_20", "clips": 6, "candidates": 120, "table": 83, "racket": 29, "background_provisional": 3},
+    {"family": "family_19", "clips": 7, "candidates": 23, "table": 10, "racket": 5, "background_provisional": 3},
+    {"family": "family_21", "clips": 7, "candidates": 42, "table": 22, "racket": 5, "background_provisional": 1},
+    {"family": "family_22", "clips": 4, "candidates": 62, "table": 45, "racket": 15, "background_provisional": 1}
+  ],
+  "grouped_training_validation_proposal": {
+    "unit": "整个camera_family，同源片段和同事件的多个候选不得跨集合；不按候选行随机划分。",
+    "feasibility_option": "10组逐组留出：一组作外层验证，其余9组训练；尚未冻结训练安排。",
+    "all_outer_training_folds_have_three_classes": true,
+    "minimum_training_class_support_before_window_gate": {"table": 358, "racket": 108, "background_provisional": 77},
+    "all_validation_families_have_three_classes": true,
+    "small_support_limit": "family_05、family_21、family_22的暂定背景各仅1条；family_13拍击仅3条。报告逐组原始计数和不确定性，不能以这些小分母许诺稳定组内精度。",
+    "model_selection": "若需要调模型/归一化/类权重，必须只用外层训练组内预先确定的内层来源划分；或预注册单一模型配置。外层验证不能反复调参后仍称独立验证。",
+    "fit_scope": "任何数值归一化、填补、类权重或校准仅拟合训练组。raw缺失必须留mask，不从验证组统计补值。",
+    "candidate_selection_bias": "921集由既有P1候选器产生，只检验该固定条件下的候选类型判别。已有候选器和本开发池的历史曝光均应披露；不等同独立测试或任意球事件识别。",
+    "event_deduplication": "训练抽样或损失权重按事件关联去重/分组，避免一个宽事件区间内多个候选被当成独立重复证据。具体实现待root冻结。",
+    "evaluation_later": "未来同时报告候选三类混淆、逐来源支持、父TP保护及既定unknown排除下的事件级结果；当前没有执行评分。"
+  },
+  "minimal_observation_features_proposal": {
+    "status": "feature_contract_proposal_only; no feature matrix fitted or model trained",
+    "raw_inputs_available": ["aligned x", "aligned y", "raw confidence", "native observation PTS", "detection availability PTS", "image width", "image height", "missing/finite/in-bounds masks"],
+    "center": ["x/width", "y/height", "confidence", "valid-observation mask"],
+    "native_time_motion": [
+      "冻结物理时间窗口后，用原生PTS计算左右有效观测的时间差；不把邻接点视为等时距",
+      "归一化坐标差、每秒位移、左右方向变化及曲率/加速度摘要，同时保留对应时间跨度与缺失mask",
+      "前后幅度按图像宽高归一化；不沿用固定像素阈值作为学习标签或特征分箱",
+      "中心相对的有效观测数、缺失比例、最长观测间隔、置信度分布及可用时延"
+    ],
+    "minimum_context_feasibility": "全部921中心有前后有效raw观测，但最近前观测最大间隔0.4秒、后观测最大0.56秒；不能把这些远点强当连续运动证据。窗口冻结后超窗观测应标缺失。",
+    "scale_limit": "宽高归一化仅解决像素分辨率尺度，不等于球台平面或透视尺度不变；当前rawball无球台几何和球拍位置，不能伪造这些特征。若加入球台归一化，需另核可部署的独立几何来源。",
+    "lifecycle": "明确分类是在首个候选可用时刻、固定未来时长，还是finish阶段进行。训练上下文只允许使用该时刻已经到达的观测；候选at_input_frame可作可用性审计元数据，不能作为预测特征。",
+    "no_interpolation_claim": "本审计没有插值轨迹。未来若插值必须保留观测/插值mask并阻断缺口，不能把合成点当新增独立证据。",
+    "forbidden_predictors": ["parent_selected", "source", "e03_score", "reason", "branch", "independent_branch", "last_emit_input_before", "gap_input_frames", "elapsed_seconds_from_last_emit", "need_future", "phase", "at_input_frame", "clip_id", "camera_family", "label or GT fields"],
+    "upstream_dependency_limit": "固定候选集的成员身份仍来自P1，必须披露；最小特征本身只从原始对齐观测计算，不学习上游是否选中或来自哪个分支。"
+  },
+  "compute_plan": {
+    "current_audit": "本地CPU一次JSON资格计数，已完成。",
+    "first_feature_and_small_classifier_work": "921候选的时序统计特征与小型分类器可先在CPU完成；不需要为本轮数据准备或等待开GPU。模型形式/窗口/配置待root选范围，本文件不提供训练实现。",
+    "gpu_tasks_if_later_authorized": [
+      {
+        "task": "冻结候选类型模块后，真实官方+P1父链及独立候选链在允许121上执行完整两臂推理，核对事件输出、实际耗时与资源。",
+        "prerequisites": ["训练与来源分组方案完成且冻结", "模型/权重/模块和参数SHA固定", "原生帧/观测可用时刻身份校验通过", "父TP及unknown回归门已预先确定", "本地执行清单和输出目录准备完成", "用户另行安排服务器开机后读取服务器规则并核对GPU占用/完整性"],
+        "runtime_estimate": "尚未测量，不承诺时长；开机申请前依据当前真实父链121耗时和新增模块CPU计时给出估算。"
+      },
+      {
+        "task": "只有root另选视觉/较大时序模型时，才讨论训练GPU或新增图像特征推理。",
+        "prerequisites": ["新增输入和标签用途另行冻结", "仅121内来源隔离", "新看帧/特征生成范围明确", "原始混合模型和保护33继续排除"],
+        "required_for_minimal_plan": false
+      }
+    ],
+    "score_promise": "无。数据可构造不等于模型有效；小类、标签区间不确定及候选选择偏差均需在后续结果中保留。"
+  },
+  "next_decisions_for_root": [
+    "确认本轮只做固定921候选类型判别，还是先重构候选器；后者需要重新冻结候选集",
+    "冻结原生时间上下文与在线/finish可用时刻，决定缺口和边界如何弃权",
+    "选择单一最小特征/模型范围及来源组验证安排，再授权实现训练入口",
+    "预先确定父TP保护、unknown处理和逐组报告要求；不得用本轮观察回写原标签"
+  ],
+  "operations": {
+    "training_runs": 0,
+    "model_inference": 0,
+    "parameter_fitting": 0,
+    "new_scoring": 0,
+    "new_visual_review": 0,
+    "ssh": 0,
+    "original_labels_modified": false,
+    "predictions_modified": false,
+    "mixed154_labels_read": false,
+    "protected33_content_read": false,
+    "old_mixed_model_config_read": false
+  }
+}

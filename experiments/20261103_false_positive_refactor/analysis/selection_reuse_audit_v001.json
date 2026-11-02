@@ -1,0 +1,161 @@
+{
+  "schema": "selection-reuse-audit-v001",
+  "created_utc": "2026-11-02 17:06:08 UTC",
+  "reviewer": "/root/coverage19_c",
+  "scope": "只读源码、运行契约及单独训练来源元数据；当前方向依据允许121开发证据，不以旧混合成绩或新增26FP逐点调参。",
+  "recommendation": "优先冻结一个真实PTS、原始观测身份明确的纯轨迹静态证据候选，先缓存验证；旧contact_pair/DS仅迁移约束和任务定义，不直接接入旧模型。",
+  "operations": {
+    "model_inference": 0,
+    "training": 0,
+    "ssh": 0,
+    "candidate_scoring": 0,
+    "threshold_search": 0,
+    "video_review": 0,
+    "original_files_modified": 0
+  },
+  "access_exception": {
+    "occurred": true,
+    "description": "为核权重来源读取旧contact_fallback_v001/config.json时，配置附带的旧混合评估汇总被工具一并显示。已告知根agent并停止该类读取；未据该汇总判断、未转存其数值。不能声称本轮完全没有旧成绩曝光。",
+    "followup": "后续只使用运行/训练源码和单独来源元数据；不继续追查该汇总。"
+  },
+  "audited_source_root": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant",
+  "modules": {
+    "static_revisit": {
+      "source": "static_revisit_v001/filter.py",
+      "sha256": "d9531a813d44ec9084593e04dda3b53f1d4eecacceb92d3d858b3672b1a01407",
+      "mechanism": "仅删除原事件，不新增、不改坐标。对去padding、去冲突且置信度达门的原始检测，查事件周围局部坐标连通簇；足够紧凑、成员数、分次出现及时间跨度同时满足才删除。",
+      "original_constants_not_retuned": {
+        "confidence": 0.75,
+        "reference_dimensions": [
+          1920,
+          1080
+        ],
+        "window_side_seconds": 2,
+        "link_radius_reference_pixels": 3,
+        "maximum_centroid_radius_reference_pixels": 3,
+        "minimum_members": 5,
+        "minimum_visits": 3,
+        "minimum_span_seconds": 1,
+        "coordinate_identity_tolerance_reference_pixels": 0.0001,
+        "maximum_window_observations": 4096
+      },
+      "relevant_lines": {
+        "padding_and_conflicts": "26–44",
+        "geometry_normalization": 85,
+        "raw_coordinate_identity": "98–99",
+        "fps_window": "101–102",
+        "visit_and_span": "114–115"
+      },
+      "current_cache_precondition": "当前S1存在probe_raw_ball.jsonl（目录记录2749432字节）、121原生PTS/尺寸索引；本审计未重新解析轨迹或生成过滤输出。无须先获取台框或运行新模型。",
+      "required_internal_refactor": [
+        "当前probe记录input_frame_id，旧filter接收observed_frame_id。适配器须按检测器中心帧定义绑定真实原始观测，排除prepare warmup、首端padding和冲突/重复记录；不能把负中心帧clamp成额外真实第0帧。已输出prediction frame_id保持原生身份，评分不得再次减一。",
+        "窗口范围和跨度使用native PTS。均匀帧情况下可验证与旧时间含义相符，非均匀时间轴不得再以平均fps替代。",
+        "旧visits仅以相邻成员frame差大于1计数，会把缺测后重现与真实离开后返回混在一起。两种证据须分别记录；若采用更严格的离开/返回条件，作为单独冻结的结构变更，不能按26个FP逐点选择。",
+        "保留检测原坐标、最终事件坐标和原观测身份。坐标校正、插值或合并后的事件不可强行当成原始检测来执行删除；证据不足保持原事件。",
+        "1920×1080缩放只统一图像尺寸，不消除台面透视、视野裁切和真实短位移。固定3px紧簇仅是假设性证据，必须逐来源组验证，不能描述为视角无关物理判据。",
+        "旧实现位于finish_video链末；当前P1逐帧返回事件。运行集成要显式设计延迟缓冲和末尾flush，不能在finish阶段悄悄撤销已经写出的在线输出。先缓存比较，尚不改运行入口。"
+      ],
+      "cost": "缓存路径不新增视频解码、球/台模型或GPU前向；需一次原生轨迹适配、时间窗口索引和事件局部连通簇计算。邻域密集时连通搜索仍有二次遍历风险，保留窗口上限并测真实CPU墙钟/峰值内存。在线使用±2秒证据会带来未来上下文等待或整段finish延迟，不能只报零GPU成本。",
+      "unresolved": "原始观测适配后各事件满足坐标身份/连续支持的比例、静态证据触发数量及CPU耗时尚未运行测量；不预言其能处理26个新增FP。"
+    },
+    "contact_pair": {
+      "sources": [
+        "contact_pair_v001/selection.py",
+        "contact_pair_v001/runtime.py",
+        "contact_pair_v001/features.py",
+        "contact_pair_v001/config.json"
+      ],
+      "feature_sha256": "e69f2d9497780d27a0624ba462dd689bf982c824e431c58b420f2b6f1aa870e8",
+      "mechanism": "仅在相反高条件类别、两侧观测/转向支持、已有来源候选、E06保留、配对互唯一且不冲突时一换一，输出数量不增加。类别分数是已知接触条件下的触台/击拍区分，不是事件存在概率。",
+      "evidence": {
+        "conditional_probability_warning": "runtime.py:56",
+        "parent_identity": "runtime.py:45–48",
+        "one_to_one_and_count": "selection.py:53–67",
+        "context_and_spacing": "selection.py:15–17,28–29"
+      },
+      "migration_risks": [
+        "30列依赖旧E03分数、Z窗口、台框、候选来源和parent_selected；当前P1+近邻补报并不具备相同语义。补零只能匹配shape，不能匹配分布。",
+        "旧特征速度/间隔由fps及frame差计算，context_radius=7、parent_minimum_gap=10是帧单位；旧提取协议为25Hz近邻原PTS映射。改为原生PTS会改变特征和感受野，不能继续沿用原均值方差/权重并声称等价。",
+        "互唯一、证据不足保留、输出基数受控可复用为选择结构；一换一本身不能证明新位置更真实，且不能修复真实需要两个接触的近邻片段。"
+      ],
+      "provenance": {
+        "checkpoint_sha256_declared": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8",
+        "training_protocol": "experiments/20261016_event_verifier/protocol.json",
+        "protocol_sha256": "d0ae09a2109298e72ce1db4dff1775dd4a51c537f2ecf2b7865d55e0d8076a20",
+        "training_code": "experiments/20261016_event_verifier/code/train.py",
+        "identity_receipt": "experiments/20261016_event_verifier/runs/pilot_v001_pilot/data_identity.json",
+        "identity_receipt_sha256": "65d454076247b27098decf10ab2ce86fa9a9fd8d098d3fb2df13d655949357bf",
+        "verified_scope": "训练代码只加载旧train/development特征；均值方差只拟合train，checkpoint按development条件NLL选择。单独data_identity回执声明confirmation_features_loaded=0、normalization_fit=training only、无background监督；该训练角色现属于允许121。",
+        "unresolved_scope": "本审计没有打开权重或旧确认成绩；不能由训练排除33直接证明后续规则、结构、采用或checkpoint选择全程未参考现保留33。运行配置中的confirmation协议哈希只是身份，不是数据用途清白证明。",
+        "decision": "不因数据文件名含154就断言权重在154上训练；也不默认直接复用。当前特征契约已改变，模型迁移本身需要新证据。"
+      }
+    },
+    "contact_position": {
+      "source": "contact_position_v001/position.py",
+      "sha256": "ceae8f79b8d6a92adcaaf10344acb7c53951d201cfea25d60556b8b68b972759",
+      "correction": "这是Z模型仅计算position分支、跳过未消费rotation分支的等价提速适配，不是落点坐标修正器、误报筛查器，也不是当前官方+P1 fallback机制。",
+      "evidence": {
+        "firststage_and_return_none_pos": "position.py:19–37",
+        "source_checkpoint_structure_guard": "position.py:40–71",
+        "install_and_training_fallback": "position.py:74–97"
+      },
+      "applicability": "当前P1链没有此ZModel，直接接入没有对象可优化。只有将来确需该同身份Z模型且旋转输出仍不被使用时，才单独复核前向等价和实际节省；不作为本轮误报方向。"
+    },
+    "ds_threeclass": {
+      "sources": [
+        "ds_unified_v001/gate.py",
+        "ds_unified_v001/solution.py"
+      ],
+      "actual_policy": "仅当z_known<=0且P(hit)>P(landing)时删除；background类不直接触发。z_known表示证据可用性，非真实物理高度。旧运行顺序为TCN一换一后删除，再static末筛。",
+      "evidence": {
+        "deletion": "gate.py:61",
+        "normalization": "gate.py:37–55",
+        "ordering": "solution.py:1–5,26",
+        "uncalibrated_probability": "solution.py中probabilities_are_not_calibrated"
+      },
+      "migration_risks": [
+        "当前缺Z时把z_known全部置0，会把旧按证据缺失局部触发的门改成近乎全局击拍否决；不能沿用旧政策作用范围解释。",
+        "30列和均值方差绑定旧候选链。缺失E03/Z/台框特征不能用零伪装已适配；未校准softmax不等于真实性置信度。",
+        "旧background监督按旧规范帧中距已知接触的帧距离生成；迁移须依据现封存unknown与原生时间定义重新构造，不能把旧未匹配/未知帧直接当背景。"
+      ],
+      "provenance": {
+        "training_code": "deepseek_audit/experiments/20261020_existence_head/code/c1_existence.py",
+        "training_code_sha256": "7c91b762b383bd79e0d8618ae7daece258e057db4043c35f59f6d4766abf016f",
+        "export_code": "deepseek_audit/experiments/20261020_3d_fallback_gate/code/n1_export_and_verify.py",
+        "verified_from_code": "c1代码在特征训练循环排除confirmation，mu/sd仅拟合train；三分类m3tr只含train，m3dv为development，模型为30-64-3。不能据154段措辞推断全154用于训练。",
+        "parser_warning": "该历史训练代码先json.load整个prepared/dataset.json再按角色过滤；按现规则不得直接运行，未来必须改成先ID授权再解码。",
+        "unresolved": "未取得训练checkpoint到导出npz的完整不可变来源绑定；训练脚本写AUD路径而导出脚本读取EXPH路径，复制链和后续规则选型来源未核实。未打开旧成绩来补证。",
+        "reuse_gate": "若权重、归一化、阈值/epoch/结构/规则选择任一环节曾使用现保留33，不得直接进入本轮开发选型；只可先迁移机制。"
+      }
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "H1_static_native_observation_evidence",
+      "priority": 1,
+      "kind": "无新模型、现有缓存可验证",
+      "question": "在严格保持原观测身份与真实PTS的条件下，重复紧簇证据能否识别当前P1及补报候选中的静态伪球输出，而不依赖新球/台模型？",
+      "minimum_structure": "独立轨迹适配器→原PTS窗口/紧簇证据生成→单独冻结的静态删除策略→原坐标事件输出。先生成支持/缺支持/缺测回访诊断，不把无触发当作参数不够激进。",
+      "before_scoring": "冻结输入SHA、原观测映射、PTS与visit定义、沿用旧常数的初始假设、输出范围和失败回退；声明任何不同于旧visit逻辑的结构改动。不得据26FP扫半径/跨度/数量阈值。",
+      "validation_and_cost": "缓存核时钟/身份/边界/去重和输出保持性，随后由根agent授权按同一121封存评价器做一次对照，分别报告父事件损失、新增误报、unknown与逐来源组变化；计CPU墙钟/峰值内存/触发覆盖。GPU前向与新解码应为0；缓存耗时不能冒充整链FPS。",
+      "no_claim": "未实现、未运行、未评分；该假设不是已可采用规则。"
+    },
+    {
+      "id": "H2_native_contact_confirmation_and_unique_selection",
+      "priority": 2,
+      "kind": "需要新模型与数据谱系证据，暂不直接推理旧权重",
+      "question": "用当前P1实际可提供的原生2D观测及缺测信息区分触台、击拍、背景，配合明确的一接触唯一候选约束，能否减少把条件类别分数误当新增事件证据的问题？",
+      "minimum_structure": "先只定义轻量候选确认接口：原生PTS下的位移/转向/观测缺口与真实可用性掩码；不伪造E03/Z/台框列。分类器给出候选证据，选择器单独处理父候选身份、互唯一冲突与证据不足保持，不把parent_selected当作真实性捷径。",
+      "evidence_needed": "在121内部预定来源分组拟合/验证，严格排除封存unknown与重叠待定区间，归一化仅拟合训练组；冻结模型/权重/阈值与选择策略后评价。旧训练角色可作为来源审计线索，旧受保护组结果不得选型。",
+      "cost": "可先由已有轨迹构造CPU特征并训练小模型，是否需要服务器取决于以后明确选择的结构；无需默认恢复完整3D/台框链。当前训练次数为0，训练/推理耗时与收益均未知。",
+      "no_claim": "此项不是本轮立即训练计划，也不与H1同时堆叠评分。"
+    }
+  ],
+  "not_recommended_now": [
+    "完整恢复旧static父链后再逐层删除，以此给当前P1补齐30列。",
+    "为让静态规则命中26个新增FP而逐点改常数。",
+    "把contact_position名称解释成落点修正或把条件分类分数解释成事件存在概率。",
+    "仅凭旧权重哈希固定就宣称数据用途、特征分布和当前场景已适配。"
+  ],
+  "next_stop": "该小审计完成；实现、评分与任何模型训练由根agent按新冻结范围安排。本文件不改变当前运行基线。"
+}

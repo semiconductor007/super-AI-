@@ -1,0 +1,51 @@
+{
+  "schema": "static-internal-refactor-method-v001",
+  "scope": "121 development videos only; frozen native ball observations and source-declared temporal labels",
+  "reason": "Test the old repeated-location false-ball mechanism, with actual-time windows and observed departures rather than missing-frame visit counts.",
+  "candidate_status": "one new combined internal implementation; legacy implementation is a fixed comparator; no per-change attribution",
+  "backbones": ["P1_799", "frozen_release_855"],
+  "filters": ["none", "legacy_static_v001", "static_native_pts_confirmed_visits_v001"],
+  "source_frame_identity": "raw detector input_frame_id-1 is the observed center frame; omit padding. Existing output frame_id is already native and must not be shifted again.",
+  "legacy_fps": "native_average_rate as exact rational converted to float; fixed comparator only",
+  "new_clock": "Actual strictly increasing finite native PTS for +/-2 seconds and >=1 second observed span; no FPS interpolation",
+  "new_visit_definition": "First component observation is visit one; another visit requires an intervening qualified observation outside that spatial component. Missing or low-confidence detections alone do not establish a departure.",
+  "frozen_parameters": {
+    "confidence": 0.75,
+    "reference_width": 1920,
+    "reference_height": 1080,
+    "window_side_sec": 2.0,
+    "max_window_observations": 4096,
+    "link_radius_px": 3.0,
+    "max_centroid_radius_px": 3.0,
+    "minimum_members": 5,
+    "minimum_visits": 3,
+    "minimum_span_sec": 1.0,
+    "coordinate_tolerance_px": 0.0001
+  },
+  "unchanged_requirements": [
+    "Only remove original outputs; never create events or change their frame/XY",
+    "Require original event-observation coordinate identity before deletion",
+    "Unknown metadata or evidence retains original events",
+    "Cap each event window at 4096 observations",
+    "Read no evaluation33 payload; preserve original labels and unknown masks",
+    "No parameter search or post-result correction of the algorithm",
+    "Measure local CPU wall time and process memory without calling these full inference FPS"
+  ],
+  "evaluation": {
+    "primary": "strict original intervals; no extra tolerance",
+    "diagnostic": "fixed 40ms including the existing unknown-partition exclusion",
+    "source": "20261103_annotation_reuse sealed timeline and unchanged evaluator",
+    "baseline_expected": {"P1_799": {"tp": 498, "fp": 247, "fn": 182}, "frozen_release_855": {"tp": 520, "fp": 273, "fn": 160}},
+    "reports": ["TP/FP/FN, precision, recall, F1", "removed original TP/FP/unknown", "camera-family changes", "legacy/new decision changes", "actual local CPU time and memory"],
+    "advance_to_runtime_trial": "For the P1 branch, strict TP unchanged and FP strictly lower, with frame/XY identity and synthetic checks passed. Otherwise do not deploy this filter. The release branch remains a separate unadopted combination diagnostic.",
+    "no_runtime_adoption_this_cache_test": true
+  },
+  "limits": [
+    "A compact recurrent image location is only a false-detection hypothesis, not a perspective-invariant physical rule.",
+    "Reference-pixel geometry and minimum observation counts remain inherited assumptions.",
+    "The filter uses future observations within its window; a runtime adapter must buffer events and include finish latency in timing.",
+    "Development exposure and source-label uncertainty remain; this is not independent generalization or an official score."
+  ],
+  "execution_seal": "Separate input/code SHA seal must be written after implementation checks and before this experiment evaluates any predictions.",
+  "server": "off; no SSH or model inference during this local cache experiment"
+}

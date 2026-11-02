@@ -1,0 +1,372 @@
+{
+  "schema": "sealed_candidate_type_dataset.v1",
+  "status": "frozen_before_training",
+  "rows": 921,
+  "feature_dimensions": 45,
+  "dataset_protocol_sha256": "cca192da87e160b464d98f15307612e98d15bd5cbd009c29aa850c0e9daf79a4",
+  "method_protocol_sha256": "9f5f68c464c71c42a9e17989467372bc9e6c800775601b335ec759d8eb2667b7",
+  "features_sha256": "c0d4302987c9e4ec9a6e5469f24f12098e89812078fe1372c16a3be0c4b1b86b",
+  "build_code_sha256": "a35fa0536668bae59769123208f843b1a122a423c10a9988eacac5f51b67f98c",
+  "classes": {
+    "table_contact": 0,
+    "racket_hit": 1,
+    "background": 2,
+    "excluded": -1
+  },
+  "labels": {
+    "table_contact": 462,
+    "racket_hit": 168,
+    "background": 110,
+    "excluded": 181
+  },
+  "original_qualified_centers": 758,
+  "context_sufficient_all_centers": 876,
+  "original_eligible_lost_to_context": 18,
+  "context_loss_by_original_qualification": {
+    "table_contact": 10,
+    "background_provisional": 7,
+    "racket_hit": 1
+  },
+  "all_center_context_reasons": {
+    "ok": 876,
+    "missing_left_context": 19,
+    "missing_right_context": 26
+  },
+  "by_camera_family": [
+    {
+      "camera_family": "family_00_14_18_23_24",
+      "rows": 267,
+      "labels": {
+        "table_contact": 111,
+        "racket_hit": 60,
+        "background": 37,
+        "excluded": 59
+      },
+      "context_insufficient": 15,
+      "original_eligible_lost_to_context": 7,
+      "p1_members": 219,
+      "release_members": 236
+    },
+    {
+      "camera_family": "family_01_15_16",
+      "rows": 102,
+      "labels": {
+        "table_contact": 47,
+        "racket_hit": 18,
+        "background": 11,
+        "excluded": 26
+      },
+      "context_insufficient": 10,
+      "original_eligible_lost_to_context": 1,
+      "p1_members": 78,
+      "release_members": 88
+    },
+    {
+      "camera_family": "family_05",
+      "rows": 53,
+      "labels": {
+        "table_contact": 31,
+        "racket_hit": 4,
+        "background": 1,
+        "excluded": 17
+      },
+      "context_insufficient": 0,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 51,
+      "release_members": 51
+    },
+    {
+      "camera_family": "family_06_07_08_12",
+      "rows": 160,
+      "labels": {
+        "table_contact": 60,
+        "racket_hit": 21,
+        "background": 36,
+        "excluded": 43
+      },
+      "context_insufficient": 14,
+      "original_eligible_lost_to_context": 10,
+      "p1_members": 128,
+      "release_members": 148
+    },
+    {
+      "camera_family": "family_10",
+      "rows": 46,
+      "labels": {
+        "table_contact": 29,
+        "racket_hit": 8,
+        "background": 6,
+        "excluded": 3
+      },
+      "context_insufficient": 0,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 39,
+      "release_members": 43
+    },
+    {
+      "camera_family": "family_13",
+      "rows": 46,
+      "labels": {
+        "table_contact": 24,
+        "racket_hit": 3,
+        "background": 11,
+        "excluded": 8
+      },
+      "context_insufficient": 0,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 42,
+      "release_members": 45
+    },
+    {
+      "camera_family": "family_17_20",
+      "rows": 120,
+      "labels": {
+        "table_contact": 83,
+        "racket_hit": 29,
+        "background": 3,
+        "excluded": 5
+      },
+      "context_insufficient": 1,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 119,
+      "release_members": 120
+    },
+    {
+      "camera_family": "family_19",
+      "rows": 23,
+      "labels": {
+        "table_contact": 10,
+        "racket_hit": 5,
+        "background": 3,
+        "excluded": 5
+      },
+      "context_insufficient": 2,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 20,
+      "release_members": 21
+    },
+    {
+      "camera_family": "family_21",
+      "rows": 42,
+      "labels": {
+        "table_contact": 22,
+        "racket_hit": 5,
+        "background": 1,
+        "excluded": 14
+      },
+      "context_insufficient": 3,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 41,
+      "release_members": 41
+    },
+    {
+      "camera_family": "family_22",
+      "rows": 62,
+      "labels": {
+        "table_contact": 45,
+        "racket_hit": 15,
+        "background": 1,
+        "excluded": 1
+      },
+      "context_insufficient": 0,
+      "original_eligible_lost_to_context": 0,
+      "p1_members": 62,
+      "release_members": 62
+    }
+  ],
+  "lofo_support": [
+    {
+      "held_out_family": "family_00_14_18_23_24",
+      "train_labels": {
+        "table_contact": 351,
+        "racket_hit": 108,
+        "background": 73,
+        "excluded": 122
+      },
+      "held_out_labels": {
+        "table_contact": 111,
+        "racket_hit": 60,
+        "background": 37,
+        "excluded": 59
+      }
+    },
+    {
+      "held_out_family": "family_01_15_16",
+      "train_labels": {
+        "table_contact": 415,
+        "racket_hit": 150,
+        "background": 99,
+        "excluded": 155
+      },
+      "held_out_labels": {
+        "table_contact": 47,
+        "racket_hit": 18,
+        "background": 11,
+        "excluded": 26
+      }
+    },
+    {
+      "held_out_family": "family_05",
+      "train_labels": {
+        "table_contact": 431,
+        "racket_hit": 164,
+        "background": 109,
+        "excluded": 164
+      },
+      "held_out_labels": {
+        "table_contact": 31,
+        "racket_hit": 4,
+        "background": 1,
+        "excluded": 17
+      }
+    },
+    {
+      "held_out_family": "family_06_07_08_12",
+      "train_labels": {
+        "table_contact": 402,
+        "racket_hit": 147,
+        "background": 74,
+        "excluded": 138
+      },
+      "held_out_labels": {
+        "table_contact": 60,
+        "racket_hit": 21,
+        "background": 36,
+        "excluded": 43
+      }
+    },
+    {
+      "held_out_family": "family_10",
+      "train_labels": {
+        "table_contact": 433,
+        "racket_hit": 160,
+        "background": 104,
+        "excluded": 178
+      },
+      "held_out_labels": {
+        "table_contact": 29,
+        "racket_hit": 8,
+        "background": 6,
+        "excluded": 3
+      }
+    },
+    {
+      "held_out_family": "family_13",
+      "train_labels": {
+        "table_contact": 438,
+        "racket_hit": 165,
+        "background": 99,
+        "excluded": 173
+      },
+      "held_out_labels": {
+        "table_contact": 24,
+        "racket_hit": 3,
+        "background": 11,
+        "excluded": 8
+      }
+    },
+    {
+      "held_out_family": "family_17_20",
+      "train_labels": {
+        "table_contact": 379,
+        "racket_hit": 139,
+        "background": 107,
+        "excluded": 176
+      },
+      "held_out_labels": {
+        "table_contact": 83,
+        "racket_hit": 29,
+        "background": 3,
+        "excluded": 5
+      }
+    },
+    {
+      "held_out_family": "family_19",
+      "train_labels": {
+        "table_contact": 452,
+        "racket_hit": 163,
+        "background": 107,
+        "excluded": 176
+      },
+      "held_out_labels": {
+        "table_contact": 10,
+        "racket_hit": 5,
+        "background": 3,
+        "excluded": 5
+      }
+    },
+    {
+      "held_out_family": "family_21",
+      "train_labels": {
+        "table_contact": 440,
+        "racket_hit": 163,
+        "background": 109,
+        "excluded": 167
+      },
+      "held_out_labels": {
+        "table_contact": 22,
+        "racket_hit": 5,
+        "background": 1,
+        "excluded": 14
+      }
+    },
+    {
+      "held_out_family": "family_22",
+      "train_labels": {
+        "table_contact": 417,
+        "racket_hit": 153,
+        "background": 109,
+        "excluded": 180
+      },
+      "held_out_labels": {
+        "table_contact": 45,
+        "racket_hit": 15,
+        "background": 1,
+        "excluded": 1
+      }
+    }
+  ],
+  "raw_stats": {
+    "input_records": 19778,
+    "padding_records_discarded": 121,
+    "mapped_source_frame_records": 19657,
+    "null_observations": 2349,
+    "finite_nonnull_observations": 17308
+  },
+  "identity_checks": {
+    "candidate_raw_center": 921,
+    "backbone_raw_coordinates": {
+      "P1": 799,
+      "conditional_release": 855
+    },
+    "parent799_preserved": true,
+    "protected_payload_records_read": 0
+  },
+  "metadata_not_features": [
+    "video_id",
+    "camera_family",
+    "native_frame",
+    "native_pts",
+    "p1_member",
+    "release_member",
+    "eligible",
+    "context_sufficient",
+    "y"
+  ],
+  "limitations": [
+    "Provisional labels based on source completion claims, not expert-complete ground truth.",
+    "Fixed candidate selection remains a legacy P1 selection condition; not arbitrary-time contact classification.",
+    "Only prior center qualification and the frozen shared feature-context contract determine eligibility; no new label or temporal exclusion rules.",
+    "All921 rows retained for later inference; excluded targets are -1 and must never enter fitting.",
+    "NPZ and per-candidate JSONL stay local; this aggregate summary is shareable."
+  ],
+  "operations": {
+    "training": 0,
+    "fitted_normalizers": 0,
+    "inference": 0,
+    "scoring": 0,
+    "ssh": 0,
+    "labels_modified": false,
+    "new_features_implemented_here": false
+  }
+}

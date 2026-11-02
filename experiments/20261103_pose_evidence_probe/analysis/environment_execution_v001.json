@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-02T18:09:21.275820+00:00",
+  "reason": "Pre-execution independent review: explicit source version and resolved internal defaults must match the audited recipe. No model calls or outcomes existed when frozen.",
+  "method_protocol_sha256": "451465e0da30c8d36b1591a29413eaed121dd274819987dd2ff3da7ce6c0d27c",
+  "required_torch": "2.1.2",
+  "required_torchvision": "0.16.2",
+  "ignore_version_build_suffix": true,
+  "assert_effective_model_defaults": true,
+  "effective_defaults": {
+    "min_size": [
+      640,
+      672,
+      704,
+      736,
+      768,
+      800
+    ],
+    "max_size": 1333,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "rpn_score_thresh": 0.0,
+    "rpn_nms_thresh": 0.7,
+    "rpn_pre_nms_top_n_test": 1000,
+    "rpn_post_nms_top_n_test": 1000,
+    "box_score_thresh": 0.05,
+    "box_nms_thresh": 0.5,
+    "box_detections_per_img": 100,
+    "frozen_batchnorm_eps": 0.0
+  },
+  "actual_server_torchvision_verified": false,
+  "on_mismatch": "Stop, preserve failure; inspect actual source/environment locally; no package upgrades or automatic retries."
+}

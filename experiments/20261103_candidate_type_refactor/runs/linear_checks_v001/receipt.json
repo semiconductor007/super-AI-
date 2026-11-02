@@ -1,0 +1,43 @@
+{
+  "schema": "candidate-type-linear-synthetic-checks-v001",
+  "created_utc": "2026-11-02T17:32:18.083947+00:00",
+  "passed": false,
+  "tests_run": 16,
+  "tests": [
+    "__main__.LinearChecks.test_analytic_gradient_matches_central_differences",
+    "__main__.LinearChecks.test_constant_small_and_boundary_std",
+    "__main__.LinearChecks.test_deterministic_and_inputs_unchanged",
+    "__main__.LinearChecks.test_exactly_400_updates_and_zero_initialization",
+    "__main__.LinearChecks.test_float64_scores_are_normalized",
+    "__main__.LinearChecks.test_frozen_configuration_and_unknown_keys",
+    "__main__.LinearChecks.test_invalid_training_inputs_rejected",
+    "__main__.LinearChecks.test_inverse_counts_use_training_labels_only",
+    "__main__.LinearChecks.test_json_roundtrip_gives_identical_scores",
+    "__main__.LinearChecks.test_l2_applies_only_to_weights",
+    "__main__.LinearChecks.test_prediction_input_and_model_validation",
+    "__main__.LinearChecks.test_protocol_values_match",
+    "__main__.LinearChecks.test_stable_softmax_extreme_logits_and_empty_batch",
+    "__main__.LinearChecks.test_three_classes_required",
+    "__main__.LinearChecks.test_train_only_standardization_and_predict_no_refit",
+    "__main__.LinearChecks.test_training_has_no_validation_or_file_access"
+  ],
+  "failures": [
+    [
+      "__main__.LinearChecks.test_float64_scores_are_normalized",
+      "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261103_candidate_type_refactor\\code\\linear_checks.py\", line 226, in test_float64_scores_are_normalized\n    np.testing.assert_allclose(scores.sum(axis=1), 1., atol=2e-16, rtol=0.)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1768, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         verbose=verbose, header=header, equal_nan=equal_nan,\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                         strict=strict)\n                         ^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 983, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=0, atol=2e-16\n\nMismatched elements: 1 / 6 (16.7%)\nMismatch at index:\n [2]: 1.0000000000000002 (ACTUAL), 1.0 (DESIRED)\nMax absolute difference among violations: 2.22044605e-16\nMax relative difference among violations: 2.22044605e-16\n ACTUAL: array([1., 1., 1., 1., 1., 1.])\n DESIRED: array(1.)\n"
+    ]
+  ],
+  "errors": [],
+  "linear_sha256": "b247c89761b8309171808276c5ca4ec432aa73c7c2d840814ac2f795b2f54f5e",
+  "test_code_sha256": "34e3d0e5db9fbf16f69b6278f8b4fd529ce9e026233a1ad93007ac610cb127f4",
+  "protocol_sha256": "9f5f68c464c71c42a9e17989467372bc9e6c800775601b335ec759d8eb2667b7",
+  "numerical_version": "float64_softmax_adam_train_only_v001",
+  "python": "3.13.12",
+  "numpy": "2.4.3",
+  "wall_seconds": 0.7096442999900319,
+  "synthetic_only": true,
+  "real_dataset_reads": 0,
+  "real_model_fits": 0,
+  "gpu_calls": 0,
+  "ssh_calls": 0
+}

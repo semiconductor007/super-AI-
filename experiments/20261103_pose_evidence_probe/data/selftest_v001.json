@@ -1,0 +1,30 @@
+{
+  "schema": "pose_input_prepare_selftest.v1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "candidate ID uses unshifted native integer and exact UTF8 selection hash",
+      "passed": true
+    },
+    {
+      "name": "smoke one per family and input-order invariant",
+      "passed": true
+    },
+    {
+      "name": "protected and unauthorized IDs rejected before payload parse",
+      "passed": true
+    },
+    {
+      "name": "center coordinate uses raw[native+1] without shifting image/native frame",
+      "passed": true
+    },
+    {
+      "name": "incorrect lag mapping rejected",
+      "passed": true
+    }
+  ],
+  "script_sha256": "5f03c71ae89faa588b6da4ffa8537cc4c649131e83943ff4184e6ba7640acf33",
+  "real_media_decoded": 0,
+  "labels_read": false,
+  "model_calls": 0
+}

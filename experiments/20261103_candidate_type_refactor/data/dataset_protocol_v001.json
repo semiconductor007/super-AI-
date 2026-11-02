@@ -1,0 +1,173 @@
+{
+  "schema": "candidate_type_dataset_protocol.v1",
+  "frozen_utc": "2026-11-02T17:38:39.134575+00:00",
+  "scope": "Allowed121; fixed921 candidates; no training",
+  "classes": {
+    "table_contact": 0,
+    "racket_hit": 1,
+    "background": 2,
+    "excluded": -1
+  },
+  "row_order": [
+    "video_id ascending",
+    "candidate_native_frame ascending"
+  ],
+  "row_count": 921,
+  "retain_all_rows": true,
+  "train_eligibility": "original758 center qualification AND shared features.eligible",
+  "excluded_target": -1,
+  "prediction_eligibility": "context_sufficient only; GT-derived eligible is never an inference filter",
+  "feature_api": {
+    "callable": "extract_candidate",
+    "signature": "(observations,center_native_frame,pts_seconds,width,height)",
+    "observations": "raw[f] detection mapped once to native f-1 for f>0; {frame_id,x,y,conf,pts}; no decision/label/group metadata passed"
+  },
+  "feature_names": [
+    "slot_00_valid",
+    "slot_00_actual_dt_div_0.16",
+    "slot_00_relative_x_div_width",
+    "slot_00_relative_y_div_height",
+    "slot_00_confidence",
+    "slot_01_valid",
+    "slot_01_actual_dt_div_0.16",
+    "slot_01_relative_x_div_width",
+    "slot_01_relative_y_div_height",
+    "slot_01_confidence",
+    "slot_02_valid",
+    "slot_02_actual_dt_div_0.16",
+    "slot_02_relative_x_div_width",
+    "slot_02_relative_y_div_height",
+    "slot_02_confidence",
+    "slot_03_valid",
+    "slot_03_actual_dt_div_0.16",
+    "slot_03_relative_x_div_width",
+    "slot_03_relative_y_div_height",
+    "slot_03_confidence",
+    "slot_04_valid",
+    "slot_04_actual_dt_div_0.16",
+    "slot_04_relative_x_div_width",
+    "slot_04_relative_y_div_height",
+    "slot_04_confidence",
+    "slot_05_valid",
+    "slot_05_actual_dt_div_0.16",
+    "slot_05_relative_x_div_width",
+    "slot_05_relative_y_div_height",
+    "slot_05_confidence",
+    "slot_06_valid",
+    "slot_06_actual_dt_div_0.16",
+    "slot_06_relative_x_div_width",
+    "slot_06_relative_y_div_height",
+    "slot_06_confidence",
+    "slot_07_valid",
+    "slot_07_actual_dt_div_0.16",
+    "slot_07_relative_x_div_width",
+    "slot_07_relative_y_div_height",
+    "slot_07_confidence",
+    "slot_08_valid",
+    "slot_08_actual_dt_div_0.16",
+    "slot_08_relative_x_div_width",
+    "slot_08_relative_y_div_height",
+    "slot_08_confidence"
+  ],
+  "array_contract": {
+    "X": "float64[921,45]",
+    "y": "int64[921]",
+    "eligible": "bool[921], training only",
+    "context_sufficient": "bool[921], observation-only",
+    "camera_family": "Unicode[921], metadata only",
+    "video_id": "Unicode[921], metadata only",
+    "native_frame": "int64[921], metadata only",
+    "native_pts": "float64[921], identity metadata only",
+    "p1_member": "bool[921], metadata only",
+    "release_member": "bool[921], metadata only",
+    "feature_names": "Unicode[45]"
+  },
+  "input_policy": "Verify all listed hashes; ID sets exactly allowed121; protected33 ID-only exclusion; no mixed154 labels",
+  "build_code_sha256": "a35fa0536668bae59769123208f843b1a122a423c10a9988eacac5f51b67f98c",
+  "sources": {
+    "method_protocol": {
+      "path": "experiments/20261103_candidate_type_refactor/analysis/type_protocol_v001.json",
+      "sha256": "9f5f68c464c71c42a9e17989467372bc9e6c800775601b335ec759d8eb2667b7"
+    },
+    "development_ids": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "protected_ids": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "raw_ball": {
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/probe_raw_ball.jsonl",
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f"
+    },
+    "first_candidates": {
+      "path": "experiments/20261102_p1_time_selection/runs/selection_audit_v001/qualifying_candidates.json",
+      "sha256": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c"
+    },
+    "center_qualification": {
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/candidate_qualification.json",
+      "sha256": "b73938ac561439545657810b26a0ee171db28d6595b3a084408df122168f6e85"
+    },
+    "center_qualification_summary": {
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/summary.json",
+      "sha256": "6dae5cf265dd81fb4969706c5f99e920209c2864a5918fc031177a857173f51e"
+    },
+    "center_qualification_receipt": {
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/run_status.json",
+      "sha256": "bda81428bcd03cd95a3183f64528a160a0195b5c3c616cf220afa9e90eab17eb"
+    },
+    "label_timeline": {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_prepare_v001/timeline.json",
+      "sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c"
+    },
+    "reuse_label_protocol": {
+      "path": "experiments/20261103_annotation_reuse/analysis/protocol_v001.json",
+      "sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0"
+    },
+    "sealed_evaluation_report": {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_evaluation_v001/report.json",
+      "sha256": "819e9ea9a39f8af62d3e032f0af7827ea28b464d36d06aea6bea8ea304ebc833"
+    },
+    "p1_predictions": {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_evaluation_v001/P1/native_predictions.json",
+      "sha256": "a1323bc8e8540f4495b8d089aeddbd295aff6df6e64d1382c91cfca6a6376e47"
+    },
+    "release_predictions": {
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_evaluation_v001/conditional_release/native_predictions.json",
+      "sha256": "80fcb7f6f092ab28b8dda4dd17f85b090d078c0a7b606550aae1551d5c33230f"
+    },
+    "feature_module": {
+      "path": "experiments/20261103_candidate_type_refactor/versions/type_v001/participant/pingpang/participant/candidate_type_v001/features.py",
+      "sha256": "c0d4302987c9e4ec9a6e5469f24f12098e89812078fe1372c16a3be0c4b1b86b"
+    },
+    "feature_checks_receipt": {
+      "path": "experiments/20261103_candidate_type_refactor/runs/feature_checks_v001/receipt.json",
+      "sha256": "82a568a82f8285732c353fedbe61ee052bf5ffc95d896cd0cbf786931691b8f3"
+    },
+    "raw_alignment_reference": {
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/official_reference.py",
+      "sha256": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350"
+    },
+    "raw_alignment_detector": {
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/ball_detector.py",
+      "sha256": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b"
+    }
+  },
+  "local_only_artifacts": [
+    "runs/dataset_v001/dataset.npz",
+    "runs/dataset_v001/candidate_records.jsonl"
+  ],
+  "shareable_artifacts": [
+    "data/dataset_protocol_v001.json",
+    "analysis/dataset_v001_summary.json",
+    "runs/dataset_v001/receipt.json"
+  ],
+  "no_feature_reimplementation": true,
+  "no_new_label_rules": true,
+  "training_runs": 0
+}

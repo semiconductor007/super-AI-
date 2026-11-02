@@ -1,0 +1,80 @@
+{
+  "created_utc": "2026-11-02T17:59:56.145126+00:00",
+  "purpose": "Diagnostic evidence only: whether raw player/wrist locations offer usable information at fixed ball candidates. No event deletion, training or score claim.",
+  "development_videos": 121,
+  "protected_video_content_allowed": false,
+  "public15_used": false,
+  "candidate_count": 921,
+  "candidate_identity": "Frozen first-qualified candidate_native_frame. Already physical observation index, no additional minus one.",
+  "input_sources": {
+    "native_index": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+    "qualifying_candidates": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c",
+    "raw_ball": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f"
+  },
+  "order": "10 smoke centers: one per existing source family, lowest sha256(UTF8(video_id + colon + decimal native_frame)); then remaining 911. Exactly one model call per center; no extra warmup.",
+  "native_timing": "Sequential original media CPU decode; exact frame count, finite strictly increasing native PTS, PTS identity and candidate RGB sha256. No FPS filter, resampling, interpolation or video conversion.",
+  "model": {
+    "identity": "KeypointRCNN_ResNet50_FPN_Weights.COCO_V1",
+    "url": "https://download.pytorch.org/models/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+    "bytes": 237034793,
+    "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "weights_only": true,
+    "strict_state_load": true,
+    "FrozenBatchNorm2d_eps": 0.0,
+    "num_classes": 2,
+    "num_keypoints": 17,
+    "backbone": "resnet50 FPN, trainable_layers=3 as official pretrained construction",
+    "source_reference": "torchvision v0.16.2 source audited; actual server torchvision version not yet checked"
+  },
+  "inference": {
+    "eval": true,
+    "device": "cuda:0",
+    "batch_size": 1,
+    "float32": true,
+    "autocast": false,
+    "gradient": false,
+    "min_size": [
+      640,
+      672,
+      704,
+      736,
+      768,
+      800
+    ],
+    "max_size": 1333,
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "rpn_pre_nms_top_n_test": 1000,
+    "rpn_post_nms_top_n_test": 1000,
+    "rpn_nms_thresh": 0.7,
+    "rpn_score_thresh": 0.0,
+    "box_score_thresh": 0.05,
+    "box_nms_thresh": 0.5,
+    "box_detections_per_img": 100
+  },
+  "output": "All model-returned person boxes/scores/labels/17 keypoints/keypoints_scores; retain native pixel coordinates, input/frame/PTS/RGB identity and timings. No extra score threshold or chosen-person rule.",
+  "wrist_indices_zero_based": [
+    9,
+    10
+  ],
+  "keypoint_v_is_not_verified_visibility": true,
+  "preflight": "User opens server; read server AGENTS/STATUS; inspect tasks/GPU; run both official integrity/environment checks. Verify existing versions, imports, torchvision compiled ops, code/weights/manifest/media identities. Do not upgrade packages.",
+  "gates": "Fail stop on hash/time/shape/nonfinite/missing fields/duplicate candidates/failed model load or official checks. Smoke checks are format/identity gates only; do not select parameter thresholds from smoke outcomes.",
+  "timing": "Record decode, prepare/load, synchronized model time, GPU peak allocation/reservation, process peak RSS, wall total; diagnostic keyframes are not full pipeline FPS.",
+  "server_budget_estimate_minutes": [
+    15,
+    25
+  ],
+  "budget_is_unmeasured_estimate": true,
+  "next_decision": "After server output retrieval, check image/pose reliability and source coverage before defining any filtering rule; stop if no useful evidence. Baseline remains official + P1/AUTO2.",
+  "server_execution_authorized_now": false,
+  "local_model_calls": 0
+}

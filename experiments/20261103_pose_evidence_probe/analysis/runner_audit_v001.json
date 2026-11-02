@@ -1,0 +1,97 @@
+{
+  "schema": "pose-probe-independent-runner-audit-v001",
+  "review_date_local": "2026-11-03",
+  "reviewer": "/root/coverage19_b",
+  "status": "passed_for_local_payload_freeze",
+  "blocking_findings_remaining": 0,
+  "server_execution_performed": false,
+  "verdict": "The reviewed source and packaging recipe have no remaining blocker for a single frozen local payload. Future server execution must still pass the existing official checks, fixed environment and full input gates; this audit does not authorize or claim GPU execution.",
+  "scope": "Read-only review of pose_probe.py, launch_probe.sh, check_payload.py, package_probe.py, code/server_runbook.txt, the frozen pose protocol, input receipt and cached official torchvision 0.16.2 source. Only this audit file is written by the reviewer.",
+  "initial_probe_sha256": "93c9ca6cb19fe300c651aef581ea692c7a79663f78f1a05950fd965a4d434093",
+  "final_probe_sha256": "3d3a2d029ae10e17ab0966eab1500211a6205b4ddc6a680c859e0aa3797451f7",
+  "final_synthetic_receipt": {
+    "path": "runs/pose_checks_v002/receipt.json",
+    "sha256": "d0d3d9cad077d7723b4aa487046a2c7821a8238ae0b21b2675dabc4516b78e6c",
+    "passed": true,
+    "tests_run": 17,
+    "probe_sha256_matches_reviewed_source": true,
+    "protocol_sha256_matches_unchanged_method": true,
+    "reviewer_reran_tests": false
+  },
+  "reviewed_assets": {
+    "code/launch_probe.sh": "3f34789ead76a11c1494881ecb4eaa3e0ba8e9aed332f64a08a250421c580b77",
+    "code/check_payload.py": "f4b1290e0dfcab52153400f28254f406f4db87e97412612b39e5512bb97a63e9",
+    "code/package_probe.py": "7a5709790de824e931bfa4695a93802f15d0a97fc6ad6169aafbd50b5f6c2da7",
+    "code/server_runbook.txt": "322d97fe126129463107b5a4ca207bfb2f8e0b04ebefe243d9b044767d2b41fe",
+    "analysis/pose_protocol_v001.json": "451465e0da30c8d36b1591a29413eaed121dd274819987dd2ff3da7ce6c0d27c",
+    "analysis/environment_execution_v001.json": "0bef5b6565bdca64e956546f1232071c904c8ec69cd106604a4336fc4fd62e56",
+    "analysis/input_receipt_v001.json": "b1aa901d19eb513b7cf3877a1cefdec71bff8c58e559448178dd176522e51bfd",
+    "data/inputs_v001.json": "68caa3269537b5f8e12cdd69fc4b254735b5538054e0b7ef53a142f1997145d4"
+  },
+  "findings": [
+    {
+      "id": "B1",
+      "priority": "must_close_before_payload_freeze",
+      "status": "closed_in_final_source_and_passing_synthetic_receipt",
+      "location": "pose_probe.py run_probe environment and effective-default checks",
+      "issue": "The initial source checks torch 2.1.2 and KeypointRCNN constructor signature defaults, but only records torchvision version and resolved transform/RPN/box values. None-valued constructor defaults can resolve differently without changing the signature.",
+      "minimal_fix": "Before the first model call, require torchvision base version 0.16.2 and assert resolved min_size/max_size/image_mean/image_std and RPN/box parameters against the frozen protocol. If the existing server differs, stop without upgrading. Bind the new source to a new passing synthetic receipt and preserve the original source/receipt.",
+      "owner_decision": "Root accepted both gates and added an append-only environment execution revision; original pose_protocol_v001 remains unchanged.",
+      "closure_evidence": "Final pose source lines 60-70 define exact torchvision base-version and resolved-parameter gates. run_probe lines 428-429 require torchvision 0.16.2 and torch 2.1.2; line 455 validates resolved min_size/max_size/mean/std/RPN/box values before infer is defined or any forward call occurs. FrozenBN eps0 remains independently required at lines 440-442. Launcher line 28 additionally rejects version or compiled-operator mismatch before decode. The 17-test v002 receipt adds version rejection and every resolved-parameter drift rejection, and its probe/protocol SHAs match the reviewed files."
+    }
+  ],
+  "verified_contracts": [
+    {
+      "name": "official_coco_v1_construction_and_input_normalization",
+      "location": "assemble_model and infer; cached official keypoint_rcnn.py constructor/builder",
+      "evidence": "The source constructs resnet50(weights=None,norm_layer=FrozenBatchNorm2d), extracts the FPN with three trainable layers, and constructs KeypointRCNN with two classes and 17 keypoints. It loads the full fixed-SHA local state via torch.load(map_location='cpu',weights_only=True), load_state_dict(strict=True), applies overwrite_eps(model,0.0), then eval and device transfer. It requires FrozenBN layers with eps zero and no ordinary BatchNorm2d. Native RGB uint8 becomes CHW float32 divided by 255 exactly once; the model transform supplies the official mean/std normalization. No autocast or training call is introduced."
+    },
+    {
+      "name": "all_inputs_prechecked_before_model",
+      "location": "run_probe before torch imports; validate_manifest; prevalidate_inputs",
+      "evidence": "The launcher supplies the frozen manifest and weight hashes. Manifest admission checks 121 admitted videos, unique candidates, strict finite native PTS, exact candidate identity and raw=native+1, RGB SHA and the fixed smoke partition. Every admitted media file is SHA checked, then all 121 videos are decoded continuously and all 921 selected RGB byte hashes checked before torch imports/model construction. The input-precheck receipt is persisted before loading the model. During actual phase decoding, frame/PTS/dimension/RGB checks run again before each candidate invocation."
+    },
+    {
+      "name": "data_scope_and_label_blind_smoke",
+      "location": "validate_manifest; launcher frozen manifest hash; package allowlist",
+      "evidence": "The frozen manifest was independently checked against the 121 development IDs and disjoint 33 protected IDs in the preceding input audit. Runtime membership checks reject protected/unadmitted IDs before media access. Default launcher binds that exact manifest SHA, so callers cannot silently replace its ID policy. Smoke is recomputed as the smallest candidate-ID SHA within each of ten camera families. No GT, event label file, evaluation scorer or old mixed-score file is opened; the raw model output field named labels contains COCO class IDs rather than event ground truth."
+    },
+    {
+      "name": "bounded_unique_invocations_and_raw_outputs",
+      "location": "InvocationLedger; process_phase; run_probe smoke/remaining sequence",
+      "evidence": "The 10 smoke and 911 remaining IDs uniquely partition all 921 candidates. Claims are fsynced before infer, duplicate/unplanned claims fail, and completion follows a validated and durably written raw output. A successful run requires claimed==completed==all candidate IDs. Model construction contains no forward call and no warmup is added. Smoke checks only identity, shape and finiteness; zero persons and all model-returned persons pass, without extra confidence/person selection. Repeated CPU decoding for smoke/remaining does not repeat model calls."
+    },
+    {
+      "name": "offline_and_existing_environment_boundary",
+      "location": "assemble_model; launch_probe.sh; code/server_runbook.txt",
+      "evidence": "The model uses weights=None when creating the backbone and loads the named local checkpoint, with no download path. The launcher sources the existing environment, refuses occupied GPU compute tasks, verifies payload hashes, runs both official integrity/environment checks and verifies compiled torchvision operations before the probe. There is no install, package upgrade, training, baseline replacement, SSH command or instance startup in this payload. Server execution remains a future user-arranged step."
+    },
+    {
+      "name": "failure_records_and_timing",
+      "location": "run_probe try/except/finally; main; jsonl_sink; launcher EXIT trap",
+      "evidence": "Existing output directories are refused. PID, command, console and initial running status are written; failures retain partial claims/outputs and record error type/message, call counts, memory, elapsed time and exit code. Claims and output lines are flushed and fsynced. The launcher separately preserves preflight logs, PID, start/end and actual shell exit code. GPU call time is synchronized around batch-one forward; input tensor creation/transfer belongs to prepare and CPU output extraction/serialization to output. decode_seconds is explicitly a subset of prepare_seconds, not an additional disjoint cost."
+    },
+    {
+      "name": "payload_and_server_paths",
+      "location": "package_probe.py; check_payload.py; code/server_runbook.txt",
+      "evidence": "The package uses an explicit file allowlist with no labels/media/old results, refuses existing archive/receipt, then rereads CRC, member uniqueness, byte counts and SHA for every member. check_payload verifies manifest-listed paths stay inside the extracted root and verifies length/SHA. Runbook requires verifying the outer ZIP SHA and safe members before extraction into a new fixed server batch directory. Native media is external at the documented native121 input root and resolved only as videos/<admitted ID>.mp4. The server command, manifest hash, weight hash and CUDA device are explicit."
+    }
+  ],
+  "ordinary_limits": [
+    "The final 17-test receipt covers synthetic contracts and official-source AST checks, not real checkpoint loading, CUDA execution, NMS kernels or compatibility of the existing remote environment. The original v001 source and receipt were preserved by their owner; the v002 receipt binds the revised source.",
+    "RGB byte hashes depend on the decoder implementation; a cross-machine mismatch must stop before model construction, not silently weaken the input gate.",
+    "Raw model outputs already reflect the model's frozen resize/NMS/score/detection-limit defaults. All returned persons are retained, but this is not an unthresholded detector or verified wrist visibility.",
+    "prepare_seconds combines startup, validation, model loading and per-image preparation. It does not isolate pure model-loading time. Failed inference work may be represented only in total elapsed time when no successful per-call duration is returned.",
+    "CPU peak RSS is process lifetime peak; GPU allocation/reservation peaks are PyTorch-tracked process metrics. These diagnostic candidate calls do not measure full-pipeline inference FPS.",
+    "The inner payload verifier trusts the manifest and checks listed members; the documented outer archive SHA and explicit packaging allowlist are therefore part of its trust chain."
+  ],
+  "reviewer_operations": {
+    "gpu_calls": 0,
+    "model_calls": 0,
+    "network_calls": 0,
+    "training": 0,
+    "gt_files_opened": 0,
+    "old_mixed_metric_files_opened": 0,
+    "other_agents_source_files_changed": false
+  }
+}

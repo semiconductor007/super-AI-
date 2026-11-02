@@ -1,0 +1,30 @@
+状态：只完成本地准备。用户已关机，本轮不能SSH探测或自行开机。
+任务：固定121视频的921候选中心，COCO_V1原生人关键点诊断；不训练、不改基线、不评分。
+预算：15–25分钟估计，尚无该姿态模型实机耗时依据。
+
+开机后顺序：
+1. 读/mnt/storage/AGENTS.md与STATUS.md的当前状态和本实验记录。
+2. 查git状态、既有任务PID/命令/日志和GPU占用，保留其他工作；遇到占用先协调，不重复启动。
+3. 上传本地cache/pose_payload_v001.zip到新目录，以analysis/payload_receipt_v001.json的完整SHA核服务器归档。归档路径和每个成员无绝对路径/..再解压；不能覆盖现有目录。
+4. 固定BASE=/mnt/storage/experiments/20261103_pose_evidence_probe/server_batches/pose_v001。
+   如存在，先查历史状态，不覆盖或自动重跑。
+   固定NATIVE=/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/input/native121。
+   复用其原媒体，程序按videos/<video_id>.mp4映射并逐SHA核验；不修改或复制原视频。
+5. 外层完整包SHA和内层code/check_payload.py检查通过后，持久运行：
+
+BASE=/mnt/storage/experiments/20261103_pose_evidence_probe/server_batches/pose_v001
+NATIVE=/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/input/native121
+mkdir "$BASE/runs"
+nohup bash "$BASE/code/launch_probe.sh" "$BASE" "$NATIVE" "$BASE/runs/probe_v001" > "$BASE/runs/launcher_v001.log" 2>&1 < /dev/null &
+printf '%s\n' "$!" > "$BASE/runs/launcher_v001.pid"
+
+launch_probe.sh会先完成双任务官方完整性/环境检查和torchvision算子导入，再执行探针；失败状态与日志保留。不升级或替换任何固定环境。
+实际probe先完整解码/PTS/RGB验证，再装模型，固定10个smoke+余911；每个中心只一次模型调用，无额外warmup。
+既有PyAV版本相同也不预保证跨机器RGB逐字节一致；任何差异必须停下取证，不放宽门或偷偷换输入。
+
+取证：收集runs/launcher*、probe_v001.preflight/、probe_v001/全部收据/日志/状态/退出码/逐帧输出。
+对模型、manifest、代码、媒体及返回文件逐SHA复核，实际stdout/外层exit/内部状态联合判断。
+确认921唯一完成、10+911阶段完整且格式有限；没有人或手腕不可靠属于真实输出，不能按结果调阈值后重跑。
+记录模型加载、CPU解码、prepare、同步GPU前向、总墙钟、CPU/GPU峰值；关键帧诊断不是全链FPS。
+本轮结束或发生需本地长时间修复的阻塞时提醒用户关机。
+未约定第二批，无自动重试、参数扫描、训练、比赛提交或baseline切换。
