@@ -1,0 +1,79 @@
+{
+  "schema": "native_dual_result_verifier_review.v1",
+  "reviewer": "/root/coverage19_c",
+  "date_asia_shanghai": "2026-11-03",
+  "mode": "read_only_source_review",
+  "blocking_findings": [],
+  "source_files": [
+    {
+      "path": "code/verify_smoke_outputs.py",
+      "bytes": 11802,
+      "sha256": "3633c5ca031929344834025008330ea180897444dda1f9fa725be28d27084df9"
+    },
+    {
+      "path": "code/server_evidence_batch.py",
+      "bytes": 17971,
+      "sha256": "2a40b0cba4617b91d27f3226a3a84cf371015a2035a2605e80e228219921d97b"
+    }
+  ],
+  "verified": [
+    {
+      "item": "models_final and count keys",
+      "result": "runner saves models.receipt() into status.models_final before close. Verifier uses table_model_attempts/completed, lifting_model_attempts/completed and lifting_windows_attempted/completed, matching current PublicModels receipt."
+    },
+    {
+      "item": "legacy XYZ array truncation",
+      "result": "Fixed: verifier now requires both legacy_world_xyz_m and legacy_z_bottom_m lengths equal token count before zip iteration; empty/truncated values cannot silently pass."
+    },
+    {
+      "item": "successful batch attempted/completed reconciliation",
+      "result": "Fixed: table completed==attempts; lifting model completed==attempts; lifting windows completed==inferred; table attempts equal reference attempt rows and lifting window attempts equal inferred count under the frozen smoke budget."
+    },
+    {
+      "item": "float32 derived-coordinate rounding",
+      "result": "Fixed: math.isclose(abs_tol=1e-6, rel_tol=5e-7) accommodates float32 arithmetic rather than imposing an absolute-only magnitude-dependent rejection. This checks coordinate conversion consistency, not physical plausibility."
+    },
+    {
+      "item": "native scope and evidence completeness",
+      "result": "Checks completed actual execution, hashes, exact ten-video order, 3080 frames/143 candidates, original center frame/PTS/XY, token order/uniqueness/real-time window, fixed reference attempt prefix, and unavailable rows without invented XYZ."
+    }
+  ],
+  "limits": [
+    "No actual server outputs were read or verified in this review.",
+    "No additional model loading/inference, tests, training, scoring or SSH.",
+    "Finite/inferred remains computation status; geometry accuracy and event effectiveness are not certified."
+  ],
+  "separate_2d_contract_review": {
+    "files": [
+      {
+        "path": "code/build_2d_features.py",
+        "bytes": 16614,
+        "sha256": "3fa786466b64f233f9284e4f3fe5535cd24cf2ff54ffdf4d36e7be8675da46b5"
+      },
+      {
+        "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_features_v001/features.py",
+        "bytes": 12300,
+        "sha256": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159"
+      },
+      {
+        "path": "data/feature_contract_v001.json",
+        "bytes": 5860,
+        "sha256": "d04c4a0feac03f77252d069990ee3bb34011f140b61949d82c9ebab262ff71ee"
+      }
+    ],
+    "blocking_findings": [],
+    "observations": [
+      "The builder passes sealed native_frame directly; input/native+1 check does not perform another shift.",
+      "Previous velocity uses (current-previous)/actual seconds; next uses (next-current)/actual seconds; delta is next minus previous.",
+      "Motion requires immediately adjacent assigned slots and confidence at both ends; missing slots are not bridged.",
+      "Video/family/parent identities and geometry status stay outside numeric feature channels.",
+      "Builder validates raw candidate center/PTS/dimensions, preserves all 921 rows, and rechecks source hashes after build."
+    ],
+    "execution_performed": false
+  },
+  "runtime_frozen_check": {
+    "path": "runs/evidence_checks_v003/receipt.json",
+    "bytes": 10226,
+    "sha256": "c8a1cbc1e1fa7a4aeea64a0025835077a9c13f32d1fb154dde8451e77ac45112"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "result_verifier_synthetic_checks.v2",
+  "created_utc": "2026-11-03T05:33:16.150197+00:00",
+  "checks": [
+    {
+      "name": "complete_synthetic_10_3080_143",
+      "passed": true
+    },
+    {
+      "name": "outer_timeout_not_inner_success",
+      "passed": true,
+      "rejected_with": "Actual outer launcher exit is not zero"
+    },
+    {
+      "name": "missing_outer_receipt",
+      "passed": true,
+      "rejected_with": "[Errno 2] No such file or directory: 'experiments\\\\20261103_native_dual_evidence\\\\runs\\\\result_verifier_checks_v002\\\\checks\\\\fixture\\\\collected\\\\runs\\\\launcher_timing.json'"
+    },
+    {
+      "name": "outer_timing_exit_mismatch",
+      "passed": true,
+      "rejected_with": "Outer timing exit differs"
+    },
+    {
+      "name": "outer_wall_shorter_than_runner",
+      "passed": true,
+      "rejected_with": "Outer full-process wall is shorter than runner wall"
+    },
+    {
+      "name": "missing_official_receipt",
+      "passed": true,
+      "rejected_with": "[Errno 2] No such file or directory: 'experiments\\\\20261103_native_dual_evidence\\\\runs\\\\result_verifier_checks_v002\\\\checks\\\\fixture\\\\collected\\\\runs\\\\smoke_v001\\\\checks\\\\preflight_05.receipt.json'"
+    },
+    {
+      "name": "failed_official_check",
+      "passed": true,
+      "rejected_with": "Preflight failed"
+    },
+    {
+      "name": "changed_official_command",
+      "passed": true,
+      "rejected_with": "Preflight command/PID differs"
+    },
+    {
+      "name": "occupied_gpu_precheck",
+      "passed": true,
+      "rejected_with": "Preflight observed existing GPU work"
+    },
+    {
+      "name": "changed_fixed_environment",
+      "passed": true,
+      "rejected_with": "Fixed torch/numpy/PyAV environment differs"
+    },
+    {
+      "name": "unclosed_model",
+      "passed": true,
+      "rejected_with": "Execution lifecycle differs from frozen plan"
+    },
+    {
+      "name": "changed_batch_size",
+      "passed": true,
+      "rejected_with": "Loaded model execution contract differs"
+    },
+    {
+      "name": "hidden_prevideo_model_calls",
+      "passed": true,
+      "rejected_with": "Model calls occurred before first video"
+    },
+    {
+      "name": "final_counter_discontinuity",
+      "passed": true,
+      "rejected_with": "Final model counter chain differs"
+    },
+    {
+      "name": "per_video_batch16_call_count",
+      "passed": true,
+      "rejected_with": "Per-video model calls/windows disagree with batch16 outputs"
+    },
+    {
+      "name": "positive_restored_after_adversarial_checks",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "verifier_sha256": "b0a4cab42f822033d185095e1efcf9e85b657eef665182ebac6a0c19bc80ea84",
+  "check_source_sha256": "76879758b7c5b2d2cc626ab9afd0d7d8b6ab26b9081c3607cc4791e96abebbb7",
+  "synthetic_only": true,
+  "model_calls": 0,
+  "server_connections": 0,
+  "real_labels_read": false
+}

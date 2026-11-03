@@ -1,0 +1,96 @@
+{
+  "schema": "native_evidence_local_readiness.v1",
+  "created_utc": "2026-11-03T05:20:56.970890+00:00",
+  "status": "local_preparation_complete",
+  "archive": "cache/native_evidence_smoke_v001.zip",
+  "archive_sha256": "de0229f976541b482a082eeef7b9263de1cfa1843b155d18973b11fa8767247e",
+  "archive_bytes": 161435256,
+  "payload_file_count": 82,
+  "fresh_unpack": "runs/plan_packet_v001/fresh_unpack",
+  "fresh_plan_only": "runs/plan_packet_v001/fresh_plan_only",
+  "fresh_plan_only_exit_code": 0,
+  "transport_check": {
+    "local_syntax_valid": true,
+    "sealed_payload_available": true,
+    "archive_sha256": "de0229f976541b482a082eeef7b9263de1cfa1843b155d18973b11fa8767247e",
+    "server_connections": 0,
+    "password_method": "getpass in memory only",
+    "host_key_policy": "RejectPolicy",
+    "pipelined_sftp": true,
+    "generated_template_checks": {
+      "actions": [
+        "preflight",
+        "deploy",
+        "resume",
+        "launch",
+        "poll",
+        "collect",
+        "record",
+        "close"
+      ],
+      "parsed_templates": [
+        "preflight",
+        "upload_prepare",
+        "deploy_verify",
+        "upload_prepare",
+        "deploy_verify",
+        "launch",
+        "launch_TIMING_PY",
+        "poll",
+        "collect_freeze",
+        "record",
+        "close_occupancy"
+      ],
+      "network_calls": 0,
+      "password_reads": 0
+    }
+  },
+  "transport_command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-B",
+    "D:\\mCloudDownload\\experiments\\20261103_native_dual_evidence\\code\\server_transport.py",
+    "--check"
+  ],
+  "transport_exit_code": 0,
+  "sealed_sources": [
+    {
+      "path": "code/build_evidence_plan.py",
+      "sha256": "bd3826490cfc6fa7ccf619a2695991b0a91c8e3298055dec94af04087fe4603c"
+    },
+    {
+      "path": "code/server_evidence_batch.py",
+      "sha256": "2a40b0cba4617b91d27f3226a3a84cf371015a2035a2605e80e228219921d97b"
+    },
+    {
+      "path": "code/package_evidence.py",
+      "sha256": "c67d4eae6ba30ec5fd7d6aab069a7c9fec4e24bdc8bc8f678728dd7d065cdb09"
+    },
+    {
+      "path": "code/server_transport.py",
+      "sha256": "072785d9b65596e00f762a85167aecf2609e606e1f8ecc834142ea9e88d31510"
+    },
+    {
+      "path": "data/evidence_plan_v001.json",
+      "sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08"
+    },
+    {
+      "path": "data/evidence_protocol_v001.json",
+      "sha256": "ec51cc69a624d0219a2b674250062a1155b6c13f4651484a6c3b864681c3710d"
+    },
+    {
+      "path": "cache/payload_receipt_v001.json",
+      "sha256": "7f9d0916eb9b8805ea61534d9ea18237de01e6bfeb69766326c1164cd8567bca"
+    },
+    {
+      "path": "runs/evidence_checks_v004/receipt.json",
+      "sha256": "0b306e2a9d6ba624368fb934bbbf93b916c2f6ddbea00e33037fff96e39a7dc1"
+    },
+    {
+      "path": "runs/plan_packet_v001/plan_only_command.json",
+      "sha256": "04f516ac96c42dbc63a3926aae95cf0cef7f6630d64aecd3fe21254908a88327"
+    }
+  ],
+  "server_connections": 0,
+  "model_calls": 0,
+  "training_or_scoring": false
+}

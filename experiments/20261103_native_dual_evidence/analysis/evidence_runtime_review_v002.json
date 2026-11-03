@@ -1,0 +1,49 @@
+{
+  "schema": "native_dual_evidence.independent_runtime_review.v2",
+  "reviewer": "/root/coverage19_a",
+  "date_asia_shanghai": "2026-11-03",
+  "decision": "no_remaining_blocker_in_reviewed_evidence_runtime",
+  "scope": "Focused read-only verification of the v004 LK execution-error fix and source/receipt hashes. No runtime edit, test rerun, public-model load, inference, training, video or label reads, protected33 content or server connection.",
+  "previous_review": {
+    "path": "analysis/evidence_runtime_review_v001.json",
+    "sha256": "254abb7054dae4b9854ee35e5d24035568ed5fa262e893a8d27fbd7c584f3231",
+    "preserved_unchanged": true,
+    "applicability": "Previous source, native-time/scale/state/budget/resource review and asset verification remain applicable except its now-resolved blocking finding and superseded geometry/checker/receipt hashes."
+  },
+  "resolved_findings": [
+    {
+      "id": "LK_EXECUTION_ERROR_AS_UNKNOWN",
+      "status": "resolved",
+      "source": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/geometry.py:92-97",
+      "verified_change": "After the frozen LK wrapper returns, the new geometry boundary raises RuntimeError if lk_diagnostics.lk_reason is lk_opencv_error. Thus both an accepted and an unknown SIFT fallback after an OpenCV exception now abort extraction. Ordinary missing-feature or quality failures retain their existing fallback semantics.",
+      "source_asset_policy": "The copied vendor LK file is unchanged. The only runtime source SHA change between the v003 and v004 receipts is geometry.py.",
+      "focused_check": "code/check_evidence.py:295-318 mocks LK _attempt to throw cv2.error and separately gives SIFT accepted/unknown outputs; both must raise RuntimeError. Existing featureless-image unknown/SIFT check remains in the 18-test receipt."
+    }
+  ],
+  "blocking_findings": [],
+  "final_hashes": {
+    "geometry.py": "df88339208bcd0cce5549fe9811529c4bfc1963b6971d405a266c15394f5ad67",
+    "evidence.py": "ffe19ebc03e1b3a27829ca2ae1f91626ede9d3bcc593438fb412e15a87b1d8cc",
+    "models.py": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+    "vendor/g1/lk_registration.py": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489",
+    "code/check_evidence.py": "134537c1cc693d82a23bda470d9f2a543cac0a0e429f716a823e30e229600db1",
+    "runs/evidence_checks_v004/receipt.json": "0b306e2a9d6ba624368fb934bbbf93b916c2f6ddbea00e33037fff96e39a7dc1"
+  },
+  "receipt_verification": {
+    "passed": true,
+    "tests_run": 18,
+    "exit_code": 0,
+    "current_runtime_hashes_independently_recomputed": 58,
+    "runtime_hash_mismatches": [],
+    "runtime_changes_from_v003": ["geometry.py"],
+    "new_check": "lk_opencv_execution_error_aborts_despite_successful_or_unknown_sift",
+    "tests_executed_by_this_reviewer": 0
+  },
+  "limits": [
+    "The two public weights were verified only by raw-byte SHA and size in v001. Neither this review nor the cited synthetic checks deserialized or executed them.",
+    "Successful synthetic checks and source review do not establish GPU/model compatibility, actual resource cost, physical 3D accuracy or downstream event performance.",
+    "Final transport/payload hash verification and the explicitly bounded real batch remain separate execution responsibilities.",
+    "Model-input real elapsed seconds retain the author's internal time-rotation quantization; no input-video resampling or fixed-FPS admission is introduced.",
+    "No event selector, old ten-frame fusion, training or baseline adoption is approved by this review."
+  ]
+}

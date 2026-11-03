@@ -1,0 +1,94 @@
+{
+  "schema": "native_dual_evidence.independent_runtime_review.v1",
+  "reviewer": "/root/coverage19_a",
+  "date_asia_shanghai": "2026-11-03",
+  "decision": "blocked_pending_lk_execution_error_guard",
+  "scope": "Read-only source/receipt/asset review. Only this review report is written; no runtime edits, test reruns, model deserialization, inference, training, video reads, labels, protected33 contents or server connections.",
+  "reviewed_runtime": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001",
+  "source_sha256": {
+    "evidence.py": "ffe19ebc03e1b3a27829ca2ae1f91626ede9d3bcc593438fb412e15a87b1d8cc",
+    "models.py": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+    "geometry.py": "a2b5367261cfbeb96bae4cbf206c0ffe8fd368618edaa847379a58b778404f17",
+    "source_assets.json": "e3f3b5c1064fcdde7011bcf02c02794d2c816724d71ef55d89c3019d67a6ccfc",
+    "runtime_dependencies.zip": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+    "vendor/g1/lk_registration.py": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489"
+  },
+  "protocol_sha256": "ec51cc69a624d0219a2b674250062a1155b6c13f4651484a6c3b864681c3710d",
+  "plan_sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08",
+  "existing_check_evidence": {
+    "original_requested_receipt": "runs/evidence_checks_v002/receipt.json",
+    "current_source_receipt": "runs/evidence_checks_v003/receipt.json",
+    "current_source_receipt_sha256": "c8a1cbc1e1fa7a4aeea64a0025835077a9c13f32d1fb154dde8451e77ac45112",
+    "checker_sha256": "5ee977d763b08f06def1547366999bc25114d75811db992508aa2b221f1a826e",
+    "passed": 17,
+    "exit_code": 0,
+    "source_hash_entries_recomputed": 58,
+    "source_hash_mismatches": [],
+    "receipt_version_note": "v002 evidence.py SHA acca546d... is older than the reviewed final ffe19ebc...; v003 binds the reviewed source. Existing tests cover fake model failures and real CPU synthetic registration, not a real public-model GPU execution."
+  },
+  "asset_verification": {
+    "copied_source_files": 53,
+    "copied_bytes_and_sha_verified": true,
+    "original_source_sha_verified": true,
+    "mismatches": [],
+    "public_weights_raw_bytes_hashed_without_loading": [
+      {
+        "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+        "bytes": 99028986,
+        "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df"
+      },
+      {
+        "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/uplifting_ours.pt",
+        "bytes": 8328966,
+        "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77"
+      }
+    ]
+  },
+  "blocking_findings": [
+    {
+      "id": "LK_EXECUTION_ERROR_AS_UNKNOWN",
+      "severity": "blocking_for_current_execution_failure_contract",
+      "source": "vendor/g1/lk_registration.py:105-117",
+      "evidence": "The frozen LK wrapper catches every cv2.error, records lk_opencv_error and runs SIFT fallback. geometry.register_frames currently accepts this result. OpenCV allocation/assertion/execution errors can therefore produce normal unknown or even accepted evidence instead of aborting.",
+      "requested_minimum_change": "Preserve the copied vendor. At the new geometry boundary, raise an execution error when lk_diagnostics.lk_reason is lk_opencv_error. Keep normal missing-feature/matching/QC failure fallback unchanged. Bind a focused synthetic exception check and new source SHA before packaging.",
+      "status": "reported_to_root_c_and_b; awaiting_implementation_and_receipt"
+    }
+  ],
+  "checked_contracts": [
+    {
+      "topic": "Native frame, exact center and clock",
+      "evidence": "evidence.py:47-92 validates dimensions, strictly increasing full PTS, observation/candidate identity, unique native IDs and exact XY/confidence; no second ch1 subtraction. extract_video validates the complete RGB stream, frame count/order, shape and PTS before its first model forward. Runner already-native reservoir rows are passed directly.",
+      "limit": "The extraction API intentionally delegates allowed-ID and media-SHA authorization to its caller. Original-cache RGB equivalence is not asserted without historical per-frame hashes."
+    },
+    {
+      "topic": "Real-time windows and scales",
+      "evidence": "Windows use actual native PTS within +/-0.16 seconds, confidence 0.75 and exact center, with at least five registered observations and two on each side. No gap gate or interpolation is added. Actual frames, PTS, gaps, masks and support remain in output. Registration fits in canonical 1920x1080 units and converts the affine once back to native pixels; geometry rejects non-affine/nonfinite matrices. Lifting normalizes native XY by actual width/height and supplies actual elapsed seconds plus a masked padding token.",
+      "limit": "The public lifting model retains its inherited time-rotation quantization. Computation with real-second inputs does not certify 3D physical accuracy."
+    },
+    {
+      "topic": "State semantics and fallback retention",
+      "evidence": "One window is built per fixed candidate. Missing table geometry, center observation/registration or side context produces unavailable with reasons and masks. Finite model completion yields inferred, explicitly not geometric trust or an event label. Unselected reference attempts remain not_attempted. Table/lifting invalid outputs and ordinary propagated exceptions abort; the listed LK catch is the one blocking exception-path defect.",
+      "limit": "Reference available/registration accepted are local substage vocabulary; final candidate geometry states are not_attempted/inferred/unavailable. No missing-3D row is removed or turned into a blanket hit veto."
+    },
+    {
+      "topic": "Fixed budgets and invocation accounting",
+      "evidence": "Reference order is unique [n//2,n//4,3*n//4,0,n-1], stopping at the first inherited geometry pass. Models load once, warmup zero; lifting batches each ready window once. Counters increment attempts/submitted windows before forward and completed counts only after valid output. The fixed smoke plan is 10 videos, 3080 frames, 143 candidate windows, at most 50 table forwards. Runner postchecks identity and budgets without retry or full121 expansion.",
+      "limit": "On failed inference the per-video result may not be returned; authoritative attempted-call counts remain in the model receipt saved by the runner failure path."
+    },
+    {
+      "topic": "Resources and timing",
+      "evidence": "extract_video retains requested grayscale frames plus at most five RGB references, closes its iterator and clears per-video caches in finally. Models.close releases owned model/scratch references; runner calls it in finally, retains failure status and returns cleanup failure exit status. Fixed one OpenCV/registration worker and two torch threads. GPU forward clocks synchronize the explicit device, preparation and CPU table decoding are separately timed.",
+      "limit": "Dropping tensor references is not a claim that the CUDA caching allocator releases all reserved memory to the driver. These extraction/model clocks and sampled device-wide resource peaks are not full inference FPS or exact process allocation peaks."
+    },
+    {
+      "topic": "No historical event selection restoration",
+      "evidence": "Reviewed runtime exposes table/registration/raw XYZ evidence only. It contains no event emission, parent-selection score, height/valley gate, old ten-frame fusion/cooldown or TCN/DS inference. Legacy coordinate conversion is explicitly saved as a formula and not used for event selection."
+    }
+  ],
+  "unverified": [
+    "Real public-model loading and GPU behavior in the fixed server environment",
+    "Real smoke media decode/inference results and resource cost",
+    "Physical 3D accuracy, event accuracy or downstream head training readiness",
+    "Final transport payload and server-run verification, owned by the runner/packaging task"
+  ]
+}

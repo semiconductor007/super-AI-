@@ -1,0 +1,85 @@
+{
+  "schema": "native_dual_evidence_protocol.v1",
+  "date_asia_shanghai": "2026-11-03",
+  "parent_commit": "ae2bc6efc406d926c7a80ffe19da12adc527553f",
+  "scope": "Native-time 2D fallback feature preparation plus a fixed ten-video public-keypoint/3D evidence smoke batch. No head fitting, event scoring or runtime adoption.",
+  "inputs": {
+    "pool": "Current allowed121 only; original confirmation33 content excluded",
+    "reservoir_manifest": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/manifest.json",
+    "reservoir_manifest_sha256": "18c7105452349dda0cf2400f75b98e8bc625b73055fbdb9874a31c4be15494a2",
+    "fixed_candidates": 921,
+    "parent_members": 799,
+    "candidate_identity": "Native frame, native PTS and exact cached ball observation. Raw middle-frame shift already applied once by reservoir.",
+    "smoke_selection": "One whole video per existing ten source/camera families: lexical minimum video ID within each family, without labels or inference outcomes",
+    "smoke_video_ids": ["00_001", "01_001", "05_001", "06_001", "10_001", "13_001", "17_001", "19_001", "21_001", "22_001"],
+    "smoke_native_frames": 3080,
+    "smoke_candidate_windows_maximum": 143,
+    "media": "Original bytes; complete continuous CPU PyAV RGB decode. No video re-encoding, FPS admission, frame duplication or fixed-FPS resampling.",
+    "old_rgb_limit": "Unless an original per-frame RGB hash is available, original media/PTS/decoder-policy agreement does not establish byte-identical RGB to the earlier ball-cache run. Save new RGB hashes without claiming that missing historical comparison."
+  },
+  "geometry": {
+    "references": "Stable unique sequence [n//2, n//4, 3*n//4, 0, n-1]; select first passing the inherited automatic geometry checks, not best output",
+    "max_reference_forwards_per_video": 5,
+    "registration": "Reuse G1 canonical-to-native coordinate contract, deterministic per-frame seed and inherited registration quality configuration. No old Solution/E06 inheritance.",
+    "registration_workers": 1,
+    "opencv_threads": 1,
+    "torch_threads": 2,
+    "window_radius_seconds": 0.16,
+    "minimum_observation_confidence": 0.75,
+    "minimum_registered_observations": 5,
+    "minimum_registered_before_center": 2,
+    "minimum_registered_after_center": 2,
+    "maximum_gap_hard_gate": null,
+    "gap_policy": "No newly tuned gap threshold in this evidence batch. Preserve actual PTS, missing observations, registration failures, left/right support, actual gaps and maximum gap. Successful inference is not a reliability certificate.",
+    "center_policy": "Original candidate center must have exact valid observation and registration. Do not substitute a nearby center.",
+    "lifting_input": "Variable-length real observations with actual relative seconds and padding mask. No interpolation or duplicated observed frames; preserve at least one masked padding token as required by the frozen backend bridge.",
+    "output": "Raw 3D position and explicit coordinate conversion, frame/PTS mappings and quality/failure metadata; no height/valley event selection or ten-frame fusion"
+  },
+  "models": {
+    "table_public_sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+    "lifting_public_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+    "dependencies_sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+    "device": "cuda:0 on the explicitly selected available physical GPU",
+    "load_once": true,
+    "warmup_forwards": 0,
+    "training": false,
+    "forbidden": "Old team-trained E06 table checkpoint, old TCN/DS checkpoints or normalization, hidden/protected data",
+    "position_branch_optimization": "Not introduced in this first evidence batch; retain the public forward and record the ignored rotation output cost. No spin-based event rule."
+  },
+  "fallback": {
+    "required": "2D fallback is retained for every video and candidate regardless of 3D success",
+    "states": ["not_attempted", "inferred", "unavailable"],
+    "inferred_meaning": "Model computation completed with finite outputs and mapped native identities; physical accuracy and final usability remain unproven",
+    "unavailable": "Record whole-video reference failure or per-window registration/context unavailability; preserve the sample rather than deleting it",
+    "execution_failure": "Unexpected model load, OOM, nonfinite result, decode/provenance mismatch or code error aborts this batch and preserves failed status; do not silently label a software failure as ordinary missing 3D",
+    "no_outcome_resampling": true,
+    "no_blanket_hit_veto": true
+  },
+  "budget": {
+    "real_batch_videos": 10,
+    "maximum_table_forwards": 50,
+    "lifting_windows": "At most one per fixed qualifying candidate in the ten selected videos; exact count from sealed plan",
+    "whole_batch_timeout_seconds": 1200,
+    "termination_grace_seconds": 30,
+    "per_video_timeout_seconds": null,
+    "automatic_retries": 0,
+    "automatic_full121_expansion": false,
+    "opening_time_estimate_minutes": [15, 25],
+    "estimate_limit": "Unmeasured end-to-end extraction on this batch; this is a planning estimate with a hard execution cap, not a runtime promise. Stop and retain evidence at timeout."
+  },
+  "runtime_checks": [
+    "Read actual server AGENTS/STATUS and related task state, inspect existing processes and GPU occupancy before deploying a new isolated directory",
+    "Run both tasks' official integrity and environment checks without modifying protected framework files or fixed environment packages",
+    "Verify payload, public weights, original selected media, PTS, dimensions and exact candidate-to-ball-cache identity before model execution",
+    "Save full command, PID, persistent log, progress, actual exit status, raw evidence hashes and resource samples",
+    "Count table calls, lifting calls, lifting windows and unknown causes separately; count failed attempts too",
+    "Collect evidence and check own process completion before reminding the user to shut down; do not start the remaining121 batch"
+  ],
+  "claims": {
+    "full_inference_fps": false,
+    "accuracy_gain": "not measured in this batch",
+    "all_3d_failures_fixed": false,
+    "head_training_ready": false,
+    "baseline_entry_changed": false
+  }
+}

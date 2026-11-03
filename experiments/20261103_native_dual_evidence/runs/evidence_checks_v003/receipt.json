@@ -1,0 +1,166 @@
+{
+  "schema": "native_dual_evidence.synthetic_checks.v1",
+  "passed": true,
+  "started_utc": "2026-11-03T05:11:21.465529+00:00",
+  "model_loads": 0,
+  "public_model_forwards": 0,
+  "training_runs": 0,
+  "server_connections": 0,
+  "real_video_reads": 0,
+  "real_label_reads": 0,
+  "checks": [
+    {
+      "name": "copied_sources_and_syntax_without_torch_or_model_import",
+      "passed": true,
+      "wall_seconds": 0.24087529999087565
+    },
+    {
+      "name": "exact_center_native_xy_duplicates_and_dimension_identity",
+      "passed": true,
+      "wall_seconds": 0.000242499983869493
+    },
+    {
+      "name": "missing_nonfinite_nonincreasing_and_wrong_observation_pts_rejected",
+      "passed": true,
+      "wall_seconds": 6.359998951666057e-05
+    },
+    {
+      "name": "all_frames_validated_before_any_fake_forward_and_generator_closed",
+      "passed": true,
+      "wall_seconds": 0.06917179998708889
+    },
+    {
+      "name": "constant_25hz_native_identity_two_adjacent_candidates_no_cooldown",
+      "passed": true,
+      "wall_seconds": 0.017234500002814457
+    },
+    {
+      "name": "irregular_absolute_native_pts_not_average_fps",
+      "passed": true,
+      "wall_seconds": 0.01275209998129867
+    },
+    {
+      "name": "long_real_gaps_diagnosed_without_new_gate_or_interpolation",
+      "passed": true,
+      "wall_seconds": 0.009716800006572157
+    },
+    {
+      "name": "missing_low_confidence_and_missing_center_keep_unknown_masks",
+      "passed": true,
+      "wall_seconds": 0.022865000006277114
+    },
+    {
+      "name": "fixed_reference_order_dedup_and_unattempted_distinction",
+      "passed": true,
+      "wall_seconds": 0.01564280001912266
+    },
+    {
+      "name": "no_reference_is_normal_unavailable_not_retry_or_negative",
+      "passed": true,
+      "wall_seconds": 0.015391599998110905
+    },
+    {
+      "name": "empty_candidate_video_validates_without_model_calls",
+      "passed": true,
+      "wall_seconds": 0.005906300008064136
+    },
+    {
+      "name": "execution_and_nonfinite_model_faults_abort_not_unknown",
+      "passed": true,
+      "wall_seconds": 0.03907870000693947
+    },
+    {
+      "name": "registration_failure_keeps_center_unknown",
+      "passed": true,
+      "wall_seconds": 0.009653399989474565
+    },
+    {
+      "name": "public_pack_real_seconds_zero_padding_and_resolution_scale_equivalence",
+      "passed": true,
+      "wall_seconds": 0.0003803999861702323
+    },
+    {
+      "name": "failed_forward_attempts_and_submitted_windows_count_before_call",
+      "passed": true,
+      "wall_seconds": 2.3600005079060793e-05
+    },
+    {
+      "name": "real_cpu_g1_lk_sift_native_scale_and_double_conversion_guard",
+      "passed": true,
+      "wall_seconds": 0.25072790001286194
+    },
+    {
+      "name": "featureless_real_registration_unknown_with_sift_fallback",
+      "passed": true,
+      "wall_seconds": 0.164024600002449
+    }
+  ],
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.3",
+  "opencv": "4.10.0",
+  "exit_code": 0,
+  "source_sha256": {
+    "__init__.py": "d7cdbf1d04a23356bdce8c0caefa5588af8eb88adcd3256b6cb92349dedf7d58",
+    "evidence.py": "ffe19ebc03e1b3a27829ca2ae1f91626ede9d3bcc593438fb412e15a87b1d8cc",
+    "geometry.py": "a2b5367261cfbeb96bae4cbf206c0ffe8fd368618edaa847379a58b778404f17",
+    "models.py": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+    "runtime_dependencies.zip": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+    "source_assets.json": "e3f3b5c1064fcdde7011bcf02c02794d2c816724d71ef55d89c3019d67a6ccfc",
+    "vendor/backend_compat.py": "e002e6d7bf3a12cea2a06c1240266727dc27ff6583975eb15e7d7c163b615604",
+    "vendor/g1/coordinates.py": "d065fef50e585162dc10fee949cd56fd6ae04c1c2f6caf50bf5888d39208583c",
+    "vendor/g1/lk_registration.py": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489",
+    "vendor/g1/motion_config.json": "51098cc8a8937986fae4af4e6e4e9ae6484709ded9316732c950eeed8de86626",
+    "vendor/g1/motion_math.py": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5",
+    "vendor/g1/quality.py": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+    "vendor/public_preprocess.py": "13b37ac5ede95e82239be2a031016102b6017cc18e6050e21e2019670bfe2d7e",
+    "vendor/SEGFORMER_LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "vendor/segformer_plusplus/__init__.py": "da27d94e6762e12a822d01e2f42de65fe53cc94110d7ed45b356e22863615303",
+    "vendor/segformer_plusplus/build_model.py": "44c22040f3585253c0366127dab19f459462688f2105e734063696181d66aa57",
+    "vendor/segformer_plusplus/cityscape_benchmark.py": "52c93105f02280d44573b3d7ef6db9bc8623b38fb8bf19a662aa9807792095ac",
+    "vendor/segformer_plusplus/configs/__init__.py": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+    "vendor/segformer_plusplus/configs/config/config.py": "0a77de0febf314eb7a3fda98757cf1709448577bf9df45d7abe630562cd56389",
+    "vendor/segformer_plusplus/configs/config/lazy.py": "9c48fe750bbdc5a7f758847ba0f5f398fb3a19f64e7b97ab9d0ad2292feb0e1a",
+    "vendor/segformer_plusplus/configs/config/utils.py": "b908b2e72f3ec239fffc2f3532cfc2ef8d7ebf3cf5283900fe856b2a7b229606",
+    "vendor/segformer_plusplus/configs/segformer_mit_b0.py": "fa4907cac60a9a4ee6d3a231a95797ce266e5e6dde7500444662eac98c20c5de",
+    "vendor/segformer_plusplus/configs/segformer_mit_b1.py": "6f4075f93f51a23b41e4b54b010d0b3fe7b68ccb80772022e0bf731bf8cdf324",
+    "vendor/segformer_plusplus/configs/segformer_mit_b2.py": "c7199d514e84cc37242ffe2fc700ecbd06f2c15d127aec14a1c03e19717e0829",
+    "vendor/segformer_plusplus/configs/segformer_mit_b3.py": "28dc44da00492c465bf88bc837370abafdd56c77359f33bdbd2c9f83ea6decc1",
+    "vendor/segformer_plusplus/configs/segformer_mit_b4.py": "6599d7d4139e30fde28d0c501812add5687899ebd789f7a09d010ba4e437c798",
+    "vendor/segformer_plusplus/configs/segformer_mit_b5.py": "03762a466fef51c40e55a359fe878bd73e4098168bba07bd1caae36d415c5ea7",
+    "vendor/segformer_plusplus/model/__init__.py": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+    "vendor/segformer_plusplus/model/backbone/__init__.py": "aa644396284fcec9ac2f8fdca42780a332928d8c14b313bcdd3423212799283d",
+    "vendor/segformer_plusplus/model/backbone/mit.py": "d0e33af9fb0a184ad67e77481a5478570cfe5c7089d69ff5b0898ab98e68611f",
+    "vendor/segformer_plusplus/model/base_module.py": "b4d737e402a27a13aa1fbb86f845f1666d2c590ea2fc0781c58266e4723bec41",
+    "vendor/segformer_plusplus/model/head/__init__.py": "66acfe9cf996546559f0af536f93c304ab639ed5ac557fe34210e492e914224b",
+    "vendor/segformer_plusplus/model/head/segformer_head.py": "3410d79cb6404da5af767d33d17dcbabe6a47fa6a62c6dce0d26ad00e15e405b",
+    "vendor/segformer_plusplus/model/utils.py": "fe438252b0a7b7e5a68d8e88a29adc95c7c4c1b0e73cc601031610e8925c0316",
+    "vendor/segformer_plusplus/model/weight_init.py": "0fcd503dbe10f7e0d4079fdf2acfd6553aa5b4f6fa6f174b71400b15f5701fea",
+    "vendor/segformer_plusplus/random_benchmark.py": "2146eeb9b1bec19590219ca8526c0894b5c38a89dd58b99463746a8126125081",
+    "vendor/segformer_plusplus/Registry/__init__.py": "50cba2fb4c7ef3e7d05d53319b80da7100bae2e4f2ce1f3db9171c63106e79be",
+    "vendor/segformer_plusplus/Registry/default_scope.py": "24bb79bd0f8ada63715d7a07bda28258603003bd83fd38a8f9dbd9e0aa67ad04",
+    "vendor/segformer_plusplus/Registry/registry.py": "1ba01c02c3f8ed02f8b43f53f4eb87eb749ed799a2023145501d1891b8bdb528",
+    "vendor/segformer_plusplus/start_cityscape_benchmark.py": "d8c9b597d19382a8d25e77f409d9bc4b282010fc3b9e63cbb4b9816dfbd55488",
+    "vendor/segformer_plusplus/start_random_benchmark.py": "341b86203c794b602f5cc69666733cdde1ac359d052619ae0b9f260948142031",
+    "vendor/segformer_plusplus/utils/__init__.py": "9a588118dc1321f3cdce05ddce61e8c97543ba23ace923288eda8a3f9fda8df6",
+    "vendor/segformer_plusplus/utils/activation.py": "14321d92f081a15ae54f9de7cc7bd27b3ca5c41e8665a7b64eeb24b40555ffe3",
+    "vendor/segformer_plusplus/utils/benchmark.py": "d93ef2c8fcfc72af5a80a6a0842eac132e6075f49273d0db3741577191449f4a",
+    "vendor/segformer_plusplus/utils/build_functions.py": "95351a9e0d8cd4c5d9f50d5d97a44c3b96dcc6c2c4e62900e79f60dc44ea57f2",
+    "vendor/segformer_plusplus/utils/embed.py": "0cb6894ff09fce71a606e8b36c10a123b4636d4fe891f62a412c7399d675095d",
+    "vendor/segformer_plusplus/utils/imagenet_weights.py": "2882031cfff63770c87471482ba960bf86e4888dde6df6ac4787f910f6e8721f",
+    "vendor/segformer_plusplus/utils/manager.py": "26cc71a9d3d6cddb22fb44a2b12c7b16c7fd2cec6306a109e9517714fc83b264",
+    "vendor/segformer_plusplus/utils/registry.py": "afb86d6a59e254e11af303a29c1a7cefa85020ff3616608c23da776daa59563d",
+    "vendor/segformer_plusplus/utils/shape_convert.py": "73afaae74fae3251ce4c1580daaa3706db32d33699e1c6a3ff6ae8d8843fe4e4",
+    "vendor/segformer_plusplus/utils/tome_presets.py": "a7a5c6b08273e8a85cdca6988bfb3caa40fb1cc37b1448c400c92b2d24edaf74",
+    "vendor/segformer_plusplus/utils/version_utils.py": "4017f287f293203432a28ae603297a25809d3fad04e186bc15701f40a608ba9d",
+    "vendor/segformer_plusplus/utils/wrappers.py": "562b02548540eeb01e74c84f829669f0aca16281a4ce885bbcda70cb49195040",
+    "vendor/table_source/tabledetection/helper_tabledetection.py": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+    "vendor/UPLIFTING_LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "vendor/uplifting_source/tabledetection/helper_tabledetection.py": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+    "vendor/uplifting_source/uplifting/helper.py": "ad5df71c21c75c34d75ad8ba44f0bc4f8d01a6465d48e24c19388be49a2a1e53",
+    "vendor/uplifting_source/uplifting/model.py": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba"
+  },
+  "tests_run": 17,
+  "finished_utc": "2026-11-03T05:11:22.372667+00:00",
+  "wall_seconds": 0.9071569999796338,
+  "checker_sha256": "5ee977d763b08f06def1547366999bc25114d75811db992508aa2b221f1a826e"
+}

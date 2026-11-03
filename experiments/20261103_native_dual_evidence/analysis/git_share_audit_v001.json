@@ -1,0 +1,826 @@
+{
+  "schema": "native_dual_evidence.git_share_audit.v1",
+  "reviewer": "/root/coverage19_a",
+  "created_utc": "2026-11-03T05:28:53.897383+00:00",
+  "status": "precise_local_snapshot_recommendation_for_root_review_not_git_execution",
+  "path_base": "experiments/20261103_native_dual_evidence",
+  "operations": {
+    "git_reads_or_writes": 0,
+    "server_connections": 0,
+    "frozen_source_or_packet_changes": 0,
+    "model_loads": 0,
+    "only_written_file": "analysis/git_share_audit_v001.json"
+  },
+  "summary": {
+    "recommended_file_count": 110,
+    "recommended_total_bytes": 974184,
+    "by_category": {
+      "analysis": 3,
+      "code": 8,
+      "data": 3,
+      "runs": 36,
+      "versions": 59,
+      "experiment_record": 1
+    }
+  },
+  "include": [
+    {
+      "path": "analysis/evidence_runtime_review_v001.json",
+      "bytes": 8140,
+      "sha256": "254abb7054dae4b9854ee35e5d24035568ed5fa262e893a8d27fbd7c584f3231",
+      "category": "analysis"
+    },
+    {
+      "path": "analysis/evidence_runtime_review_v002.json",
+      "bytes": 3603,
+      "sha256": "bd8b4e5538ca5ce07ffcbc18d0f957e59aa8a4a33a067028c8dc143bf5800172",
+      "category": "analysis"
+    },
+    {
+      "path": "analysis/result_verifier_review_v001.json",
+      "bytes": 3959,
+      "sha256": "42132f63f71b4d64d7c78ad1e97073d1bfad4079346d1e124fe35d26361438a0",
+      "category": "analysis"
+    },
+    {
+      "path": "code/build_2d_features.py",
+      "bytes": 16614,
+      "sha256": "3fa786466b64f233f9284e4f3fe5535cd24cf2ff54ffdf4d36e7be8675da46b5",
+      "category": "code"
+    },
+    {
+      "path": "code/build_evidence_plan.py",
+      "bytes": 10428,
+      "sha256": "bd3826490cfc6fa7ccf619a2695991b0a91c8e3298055dec94af04087fe4603c",
+      "category": "code"
+    },
+    {
+      "path": "code/check_evidence.py",
+      "bytes": 18451,
+      "sha256": "134537c1cc693d82a23bda470d9f2a543cac0a0e429f716a823e30e229600db1",
+      "category": "code"
+    },
+    {
+      "path": "code/check_features.py",
+      "bytes": 10141,
+      "sha256": "e847e6b2a1530e1983cca465925b6aa19d363e5a51e185a2b50d782966a86b9b",
+      "category": "code"
+    },
+    {
+      "path": "code/package_evidence.py",
+      "bytes": 9444,
+      "sha256": "c67d4eae6ba30ec5fd7d6aab069a7c9fec4e24bdc8bc8f678728dd7d065cdb09",
+      "category": "code"
+    },
+    {
+      "path": "code/server_evidence_batch.py",
+      "bytes": 17971,
+      "sha256": "2a40b0cba4617b91d27f3226a3a84cf371015a2035a2605e80e228219921d97b",
+      "category": "code"
+    },
+    {
+      "path": "code/server_transport.py",
+      "bytes": 23289,
+      "sha256": "072785d9b65596e00f762a85167aecf2609e606e1f8ecc834142ea9e88d31510",
+      "category": "code"
+    },
+    {
+      "path": "code/verify_smoke_outputs.py",
+      "bytes": 11802,
+      "sha256": "3633c5ca031929344834025008330ea180897444dda1f9fa725be28d27084df9",
+      "category": "code"
+    },
+    {
+      "path": "data/evidence_plan_v001.json",
+      "bytes": 86644,
+      "sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08",
+      "category": "data"
+    },
+    {
+      "path": "data/evidence_protocol_v001.json",
+      "bytes": 6328,
+      "sha256": "ec51cc69a624d0219a2b674250062a1155b6c13f4651484a6c3b864681c3710d",
+      "category": "data"
+    },
+    {
+      "path": "data/feature_contract_v001.json",
+      "bytes": 5860,
+      "sha256": "d04c4a0feac03f77252d069990ee3bb34011f140b61949d82c9ebab262ff71ee",
+      "category": "data"
+    },
+    {
+      "path": "runs/evidence_checks_v001/receipt.json",
+      "bytes": 8690,
+      "sha256": "c67fb3763b1b0098a40862f88fb3dd0c624fc09d2426b42dab7414714552b5f2",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v001/source/check_evidence.py",
+      "bytes": 16851,
+      "sha256": "0a8e9bebc2ecc743f032d80a7819fa83ecbed684e6ef450efb3908542a19f6f3",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v002/receipt.json",
+      "bytes": 10228,
+      "sha256": "988c185427875a3161c242ece177900dfcf2683cd5208fd6dd623ab5713074d2",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v003/receipt.json",
+      "bytes": 10226,
+      "sha256": "c8a1cbc1e1fa7a4aeea64a0025835077a9c13f32d1fb154dde8451e77ac45112",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v003/source/check_evidence.py",
+      "bytes": 16853,
+      "sha256": "5ee977d763b08f06def1547366999bc25114d75811db992508aa2b221f1a826e",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v003/source/geometry.py",
+      "bytes": 4610,
+      "sha256": "a2b5367261cfbeb96bae4cbf206c0ffe8fd368618edaa847379a58b778404f17",
+      "category": "runs"
+    },
+    {
+      "path": "runs/evidence_checks_v004/receipt.json",
+      "bytes": 10399,
+      "sha256": "0b306e2a9d6ba624368fb934bbbf93b916c2f6ddbea00e33037fff96e39a7dc1",
+      "category": "runs"
+    },
+    {
+      "path": "runs/feature_checks_v001/console.json",
+      "bytes": 1270,
+      "sha256": "7c3ceaf4d0e2cf41e105af86388f2211e639ce0215def4880e7b2377402f56a5",
+      "category": "runs"
+    },
+    {
+      "path": "runs/feature_checks_v001/exit_code.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "category": "runs"
+    },
+    {
+      "path": "runs/feature_checks_v001/receipt.json",
+      "bytes": 3530,
+      "sha256": "52e94d860172415c91469a7470a0abb35f511857f46621d19f68d87acb019b5a",
+      "category": "runs"
+    },
+    {
+      "path": "runs/feature_checks_v001/run_status.json",
+      "bytes": 1270,
+      "sha256": "7c3ceaf4d0e2cf41e105af86388f2211e639ce0215def4880e7b2377402f56a5",
+      "category": "runs"
+    },
+    {
+      "path": "runs/feature_checks_v001/start_receipt.json",
+      "bytes": 1038,
+      "sha256": "8678dd31bac218e8ed9a35411449a70b1e78200013ded885d873196e312bb543",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/console.json",
+      "bytes": 1103,
+      "sha256": "d9970def7aa1331b0e09423011789bef698beb18172c4e52f3f6de1e7688dae6",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/exit_code.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/manifest.json",
+      "bytes": 1929,
+      "sha256": "dd52c321bac9394e9798eea4feee7208a89da35f0fd5a5d6c944465d9f8ec5a8",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/run_status.json",
+      "bytes": 1103,
+      "sha256": "d9970def7aa1331b0e09423011789bef698beb18172c4e52f3f6de1e7688dae6",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/source/__init__.py",
+      "bytes": 319,
+      "sha256": "e90c362884921ed65d9cad2dcb23b1dc512a99f58f529b624de3881dfaec412b",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/source/build_2d_features.py",
+      "bytes": 16614,
+      "sha256": "3fa786466b64f233f9284e4f3fe5535cd24cf2ff54ffdf4d36e7be8675da46b5",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/source/feature_contract_v001.json",
+      "bytes": 5860,
+      "sha256": "d04c4a0feac03f77252d069990ee3bb34011f140b61949d82c9ebab262ff71ee",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/source/features.py",
+      "bytes": 12300,
+      "sha256": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/source/input_receipt.json",
+      "bytes": 3582,
+      "sha256": "2f5aa9a0f13bba9139681703e5b73aed9251679142a26e0cd1df0cc5a4d4fa56",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/start_receipt.json",
+      "bytes": 723,
+      "sha256": "60c46d97030cdb3d14b9ebc337d1f3e7a209d7f2b1ca5fb6ecadb43454383edd",
+      "category": "runs"
+    },
+    {
+      "path": "runs/features_2d_v001/summary.json",
+      "bytes": 4201,
+      "sha256": "916aead5928203b929cb7b386acf49962b3cdadd39786c50f867ef47582b4ded",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_packet_v001/fresh_plan_only/batch_status.json",
+      "bytes": 1646,
+      "sha256": "6e576c35d402beebc74cc1381a13d67c2425e080d699a6d2440c20fc53540a3f",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_packet_v001/fresh_plan_only/exit_code.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_packet_v001/fresh_plan_only/plan.json",
+      "bytes": 1964,
+      "sha256": "3e8bce6dfdd07ccb549fc22d212fa5b1333c891b4bf8350221ddcf114d85a8f7",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_packet_v001/plan_only_command.json",
+      "bytes": 535,
+      "sha256": "04f516ac96c42dbc63a3926aae95cf0cef7f6630d64aecd3fe21254908a88327",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_readiness_v001/exit_code.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_readiness_v001/receipt.json",
+      "bytes": 3152,
+      "sha256": "81afca9915c149c8c2b90d65f9c7576c85e292088f0d1b63de552c761b8f3b68",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_transport_v001/receipt.json",
+      "bytes": 342,
+      "sha256": "ebc6a5145d6c4306f7b71e48c3eb79f2d8114f7c387deff69acc643faf6ad117",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_transport_v002/receipt.json",
+      "bytes": 1213,
+      "sha256": "75494316718dc24ed212a3e65c4e1bd5b113c6e09e3bca681fe8242fed023e3c",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_v001/build_evidence_plan.py",
+      "bytes": 10428,
+      "sha256": "bd3826490cfc6fa7ccf619a2695991b0a91c8e3298055dec94af04087fe4603c",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_v001/evidence_plan_v001.json",
+      "bytes": 86644,
+      "sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_v001/exit_code.txt",
+      "bytes": 3,
+      "sha256": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+      "category": "runs"
+    },
+    {
+      "path": "runs/plan_v001/receipt.json",
+      "bytes": 678,
+      "sha256": "d79def5ea2b6d93ee303a82a867c6023cbb7782884075f8ea807a0d735cee1bc",
+      "category": "runs"
+    },
+    {
+      "path": "runs/server_connection_attempt_v001/receipt.json",
+      "bytes": 801,
+      "sha256": "b7b1f81f7ce6b487518dc040dfef468576bd6b1bbf66df5ba41f61bdcf080ea0",
+      "category": "runs"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/__init__.py",
+      "bytes": 69,
+      "sha256": "d7cdbf1d04a23356bdce8c0caefa5588af8eb88adcd3256b6cb92349dedf7d58",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/evidence.py",
+      "bytes": 18314,
+      "sha256": "ffe19ebc03e1b3a27829ca2ae1f91626ede9d3bcc593438fb412e15a87b1d8cc",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/geometry.py",
+      "bytes": 5012,
+      "sha256": "df88339208bcd0cce5549fe9811529c4bfc1963b6971d405a266c15394f5ad67",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/models.py",
+      "bytes": 14790,
+      "sha256": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/source_assets.json",
+      "bytes": 18516,
+      "sha256": "e3f3b5c1064fcdde7011bcf02c02794d2c816724d71ef55d89c3019d67a6ccfc",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/backend_compat.py",
+      "bytes": 1117,
+      "sha256": "e002e6d7bf3a12cea2a06c1240266727dc27ff6583975eb15e7d7c163b615604",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/coordinates.py",
+      "bytes": 2855,
+      "sha256": "d065fef50e585162dc10fee949cd56fd6ae04c1c2f6caf50bf5888d39208583c",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/lk_registration.py",
+      "bytes": 6874,
+      "sha256": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/motion_config.json",
+      "bytes": 415,
+      "sha256": "51098cc8a8937986fae4af4e6e4e9ae6484709ded9316732c950eeed8de86626",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/motion_math.py",
+      "bytes": 2952,
+      "sha256": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/quality.py",
+      "bytes": 1516,
+      "sha256": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/public_preprocess.py",
+      "bytes": 1114,
+      "sha256": "13b37ac5ede95e82239be2a031016102b6017cc18e6050e21e2019670bfe2d7e",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/SEGFORMER_LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/__init__.py",
+      "bytes": 177,
+      "sha256": "da27d94e6762e12a822d01e2f42de65fe53cc94110d7ed45b356e22863615303",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/build_model.py",
+      "bytes": 3142,
+      "sha256": "44c22040f3585253c0366127dab19f459462688f2105e734063696181d66aa57",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/cityscape_benchmark.py",
+      "bytes": 3606,
+      "sha256": "52c93105f02280d44573b3d7ef6db9bc8623b38fb8bf19a662aa9807792095ac",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/__init__.py",
+      "bytes": 12,
+      "sha256": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/config.py",
+      "bytes": 62686,
+      "sha256": "0a77de0febf314eb7a3fda98757cf1709448577bf9df45d7abe630562cd56389",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/lazy.py",
+      "bytes": 9356,
+      "sha256": "9c48fe750bbdc5a7f758847ba0f5f398fb3a19f64e7b97ab9d0ad2292feb0e1a",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/utils.py",
+      "bytes": 25114,
+      "sha256": "b908b2e72f3ec239fffc2f3532cfc2ef8d7ebf3cf5283900fe856b2a7b229606",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b0.py",
+      "bytes": 659,
+      "sha256": "fa4907cac60a9a4ee6d3a231a95797ce266e5e6dde7500444662eac98c20c5de",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b1.py",
+      "bytes": 136,
+      "sha256": "6f4075f93f51a23b41e4b54b010d0b3fe7b68ccb80772022e0bf731bf8cdf324",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b2.py",
+      "bytes": 110,
+      "sha256": "c7199d514e84cc37242ffe2fc700ecbd06f2c15d127aec14a1c03e19717e0829",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b3.py",
+      "bytes": 111,
+      "sha256": "28dc44da00492c465bf88bc837370abafdd56c77359f33bdbd2c9f83ea6decc1",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b4.py",
+      "bytes": 111,
+      "sha256": "6599d7d4139e30fde28d0c501812add5687899ebd789f7a09d010ba4e437c798",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b5.py",
+      "bytes": 111,
+      "sha256": "03762a466fef51c40e55a359fe878bd73e4098168bba07bd1caae36d415c5ea7",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/__init__.py",
+      "bytes": 12,
+      "sha256": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/backbone/__init__.py",
+      "bytes": 73,
+      "sha256": "aa644396284fcec9ac2f8fdca42780a332928d8c14b313bcdd3423212799283d",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/backbone/mit.py",
+      "bytes": 18988,
+      "sha256": "d0e33af9fb0a184ad67e77481a5478570cfe5c7089d69ff5b0898ab98e68611f",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/base_module.py",
+      "bytes": 15577,
+      "sha256": "b4d737e402a27a13aa1fbb86f845f1666d2c590ea2fc0781c58266e4723bec41",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/head/__init__.py",
+      "bytes": 71,
+      "sha256": "66acfe9cf996546559f0af536f93c304ab639ed5ac557fe34210e492e914224b",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/head/segformer_head.py",
+      "bytes": 4007,
+      "sha256": "3410d79cb6404da5af767d33d17dcbabe6a47fa6a62c6dce0d26ad00e15e405b",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/utils.py",
+      "bytes": 770,
+      "sha256": "fe438252b0a7b7e5a68d8e88a29adc95c7c4c1b0e73cc601031610e8925c0316",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/weight_init.py",
+      "bytes": 16856,
+      "sha256": "0fcd503dbe10f7e0d4079fdf2acfd6553aa5b4f6fa6f174b71400b15f5701fea",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/random_benchmark.py",
+      "bytes": 1987,
+      "sha256": "2146eeb9b1bec19590219ca8526c0894b5c38a89dd58b99463746a8126125081",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/__init__.py",
+      "bytes": 55,
+      "sha256": "50cba2fb4c7ef3e7d05d53319b80da7100bae2e4f2ce1f3db9171c63106e79be",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/default_scope.py",
+      "bytes": 3405,
+      "sha256": "24bb79bd0f8ada63715d7a07bda28258603003bd83fd38a8f9dbd9e0aa67ad04",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/registry.py",
+      "bytes": 20758,
+      "sha256": "1ba01c02c3f8ed02f8b43f53f4eb87eb749ed799a2023145501d1891b8bdb528",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/start_cityscape_benchmark.py",
+      "bytes": 2318,
+      "sha256": "d8c9b597d19382a8d25e77f409d9bc4b282010fc3b9e63cbb4b9816dfbd55488",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/start_random_benchmark.py",
+      "bytes": 167,
+      "sha256": "341b86203c794b602f5cc69666733cdde1ac359d052619ae0b9f260948142031",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/__init__.py",
+      "bytes": 658,
+      "sha256": "9a588118dc1321f3cdce05ddce61e8c97543ba23ace923288eda8a3f9fda8df6",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/activation.py",
+      "bytes": 16975,
+      "sha256": "14321d92f081a15ae54f9de7cc7bd27b3ca5c41e8665a7b64eeb24b40555ffe3",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/benchmark.py",
+      "bytes": 2241,
+      "sha256": "d93ef2c8fcfc72af5a80a6a0842eac132e6075f49273d0db3741577191449f4a",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/build_functions.py",
+      "bytes": 5176,
+      "sha256": "95351a9e0d8cd4c5d9f50d5d97a44c3b96dcc6c2c4e62900e79f60dc44ea57f2",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/embed.py",
+      "bytes": 7669,
+      "sha256": "0cb6894ff09fce71a606e8b36c10a123b4636d4fe891f62a412c7399d675095d",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/imagenet_weights.py",
+      "bytes": 693,
+      "sha256": "2882031cfff63770c87471482ba960bf86e4888dde6df6ac4787f910f6e8721f",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/manager.py",
+      "bytes": 5048,
+      "sha256": "26cc71a9d3d6cddb22fb44a2b12c7b16c7fd2cec6306a109e9517714fc83b264",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/registry.py",
+      "bytes": 162,
+      "sha256": "afb86d6a59e254e11af303a29c1a7cefa85020ff3616608c23da776daa59563d",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/shape_convert.py",
+      "bytes": 3589,
+      "sha256": "73afaae74fae3251ce4c1580daaa3706db32d33699e1c6a3ff6ae8d8843fe4e4",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/tome_presets.py",
+      "bytes": 899,
+      "sha256": "a7a5c6b08273e8a85cdca6988bfb3caa40fb1cc37b1448c400c92b2d24edaf74",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/version_utils.py",
+      "bytes": 1975,
+      "sha256": "4017f287f293203432a28ae603297a25809d3fad04e186bc15701f40a608ba9d",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/wrappers.py",
+      "bytes": 3986,
+      "sha256": "562b02548540eeb01e74c84f829669f0aca16281a4ce885bbcda70cb49195040",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py",
+      "bytes": 23974,
+      "sha256": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/UPLIFTING_LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/uplifting_source/tabledetection/helper_tabledetection.py",
+      "bytes": 23974,
+      "sha256": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/uplifting_source/uplifting/helper.py",
+      "bytes": 20694,
+      "sha256": "ad5df71c21c75c34d75ad8ba44f0bc4f8d01a6465d48e24c19388be49a2a1e53",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/uplifting_source/uplifting/model.py",
+      "bytes": 27554,
+      "sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_features_v001/__init__.py",
+      "bytes": 319,
+      "sha256": "e90c362884921ed65d9cad2dcb23b1dc512a99f58f529b624de3881dfaec412b",
+      "category": "versions"
+    },
+    {
+      "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_features_v001/features.py",
+      "bytes": 12300,
+      "sha256": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+      "category": "versions"
+    },
+    {
+      "path": "实验记录.md",
+      "bytes": 9290,
+      "sha256": "0718d37800520df4215b469f35c43d60a6ce645b57790dcae63c99e2b38e398d",
+      "category": "experiment_record"
+    }
+  ],
+  "audit_document_self_share": {
+    "path": "analysis/git_share_audit_v001.json",
+    "recommended": true,
+    "hash_policy": "Root may hash this completed file externally before copying; it is omitted from its own recursive include hash list."
+  },
+  "content_audit": {
+    "text_files_scanned": 110,
+    "manual_review_files": [
+      "analysis/evidence_runtime_review_v001.json",
+      "analysis/evidence_runtime_review_v002.json",
+      "analysis/result_verifier_review_v001.json",
+      "runs/server_connection_attempt_v001/receipt.json"
+    ],
+    "checks": [
+      "Private handoff or memory-path/content-reference markers",
+      "PEM private-key markers",
+      "Common access-token formats",
+      "Literal quoted password/API-key/access-token/authorization assignments"
+    ],
+    "detected_sensitive_matches": [],
+    "reviews_private_handoff_or_credentials_detected": false,
+    "interpretation": "No detected secret/private-context content in this finite snapshot. Algorithmic token names, public source references, absolute reproducibility paths and password-method descriptions are not credentials. Connection host/port metadata in the failure receipt is not an authentication secret; no password value is present."
+  },
+  "preserved_history": [
+    {
+      "path": "runs/evidence_checks_v001/receipt.json",
+      "actual_state": {
+        "passed": false,
+        "tests_run_before_failure": 7,
+        "exit_code": 1,
+        "error": "AssertionError: "
+      },
+      "interpretation": "Preserve failed synthetic check and its check_evidence.py snapshot. Do not rewrite it as passed or call it a failed real-model run."
+    },
+    {
+      "path": "runs/evidence_checks_v002/receipt.json",
+      "actual_state": {
+        "passed": true,
+        "tests_run": 17,
+        "exit_code": 0
+      },
+      "interpretation": "Historical source-bound synthetic check, superseded by later source and checks."
+    },
+    {
+      "path": "runs/evidence_checks_v003/receipt.json",
+      "actual_state": {
+        "passed": true,
+        "tests_run": 17,
+        "exit_code": 0
+      },
+      "interpretation": "Historical pre-LK-error-guard receipt with checker/geometry source snapshot."
+    },
+    {
+      "path": "runs/evidence_checks_v004/receipt.json",
+      "actual_state": {
+        "passed": true,
+        "tests_run": 18,
+        "exit_code": 0
+      },
+      "interpretation": "Current synthetic receipt includes LK execution-error guard; public model loads/forwards remain zero in these checks."
+    },
+    {
+      "path": "analysis/evidence_runtime_review_v001.json",
+      "actual_state": "blocked_pending_lk_execution_error_guard",
+      "interpretation": "Keep the original blocking finding unchanged; resolution is separately recorded by review_v002."
+    },
+    {
+      "path": "analysis/evidence_runtime_review_v002.json",
+      "actual_state": "no_remaining_blocker_in_reviewed_evidence_runtime",
+      "interpretation": "Focused source/receipt fix verification, not real GPU validation."
+    },
+    {
+      "path": "runs/plan_packet_v001/fresh_plan_only/batch_status.json",
+      "actual_state": {
+        "exit_code": 0,
+        "completed": false,
+        "execute_requested": false,
+        "plan_validated": true,
+        "models_loaded": 0
+      },
+      "interpretation": "Successful plan-only gate is not a completed real extraction batch."
+    },
+    {
+      "path": "runs/server_connection_attempt_v001/receipt.json",
+      "actual_state": {
+        "process_exit_code": 1,
+        "actual_phase": "SSH protocol banner negotiation",
+        "error_type": "paramiko.ssh_exception.SSHException",
+        "underlying_error": "EOFError",
+        "error_message": "Error reading SSH protocol banner",
+        "connected": false,
+        "authenticated": false,
+        "payload_uploaded": false,
+        "remote_batch_started": false,
+        "remote_commands_executed": 0,
+        "model_calls": 0,
+        "credential_recorded": false
+      },
+      "interpretation": "This one historical handshake failure precedes any authenticated remote action. Later attempts must use their own records; do not overwrite or infer current server status from it."
+    }
+  ],
+  "exclude": [
+    {
+      "pattern": "cache/**",
+      "reason": "Local caches and transport ZIPs are excluded. The small payload receipt is already linked by SHA in runs/plan_readiness_v001/receipt.json; do not bulk-add the cache directory."
+    },
+    {
+      "pattern": "**/*.zip, **/*.npz, **/*.npy, **/*.pt, **/*.pth, **/*.onnx, **/*.engine, videos and image/audio artifacts",
+      "reason": "Archives, local feature matrices, model weights and media stay external and hash-referenced."
+    },
+    {
+      "pattern": "**/*.jsonl and runs/features_2d_v001/metadata/**",
+      "reason": "Raw observations, candidate/slot records and per-frame/per-candidate outputs are local bulk data."
+    },
+    {
+      "pattern": "runs/plan_packet_v001/fresh_unpack/**",
+      "reason": "Unpacked payload duplicates include raw/media/weights; exclude the entire tree even where source files appear shareable."
+    },
+    {
+      "pattern": "GT, label timelines, training-target tables, protected33 contents, credentials and private handoff material",
+      "reason": "Not part of this sharing task; no such content is authorized by a source-code whitelist."
+    },
+    {
+      "pattern": "**/__pycache__/**, **/*.pyc, ordinary console/resource logs, batch.pid",
+      "reason": "Generated or transient records are unnecessary for Git; selected receipts preserve execution status."
+    },
+    {
+      "pattern": "Any file not explicitly included above",
+      "reason": "Deny by default; root may review new small result summaries and seals separately after actual execution."
+    }
+  ],
+  "root_before_commit": [
+    "Recompute bytes/SHA for the exact include paths; this snapshot does not authorize directory-wide Git add or adding future files automatically.",
+    "Update the unified experiment record with actual later execution or failure status and then refresh its manifest hash; its previous local-preparation text must not be used as a claim about the active server run.",
+    "Keep old failed/blocked/plan-only receipts unchanged when adding successful later evidence.",
+    "After real execution, independently review any new small status/verification/summary/seal for scope and secrets before explicitly extending the list. Do not include returned bulk evidence, RGB hashes or raw predictions by directory glob.",
+    "A clean clone still needs externally supplied public weights and runtime dependency archive at their pinned SHA; sharing Python sources does not embed those excluded assets."
+  ]
+}

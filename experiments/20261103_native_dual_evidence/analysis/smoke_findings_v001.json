@@ -1,0 +1,612 @@
+{
+  "schema": "native_dual_smoke_findings.v1",
+  "created_utc": "2026-11-03T05:42:56.211369+00:00",
+  "author": "/root/coverage19_c",
+  "scope": "固定10段首批3D证据可用性、坐标接线与成本核验；无GT、训练、候选评分、阈值修改或新模型调用。",
+  "sources": {
+    "batch_status": {
+      "path": "runs/server_smoke_v001/collection_20261103T053128630780Z/extracted/runs/smoke_v001/batch_status.json",
+      "sha256": "f86d5adb27eadbda12aa98a63464cf2be294f119b576012086b0fd2035215a83"
+    },
+    "plan": {
+      "path": "data/evidence_plan_v001.json",
+      "sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08"
+    },
+    "independent_verification": {
+      "path": "runs/smoke_review_v001/receipt.json",
+      "sha256": "f989491ba9422f9491fe369ed11037d5f152bdf4a0e8d461b4e81dfe267f1ff4"
+    },
+    "visual_receipt": {
+      "path": "runs/smoke_visual_audit_v001/receipt.json",
+      "sha256": "802aeb308bd6bd2215655c98f27478cf34e3ec3b6471cd68536c384292623766"
+    }
+  },
+  "result": {
+    "completed": true,
+    "inner_exit_code": 0,
+    "videos": 10,
+    "decoded_native_frames": 3080,
+    "candidate_count": 143,
+    "unique_candidate_ids": 143,
+    "statuses": {
+      "unavailable": 136,
+      "inferred": 7
+    },
+    "window_reasons": {
+      "insufficient_registered_context": 2,
+      "finite_model_output": 7,
+      "no_usable_table_reference": 132,
+      "center_registration_unavailable": 2
+    },
+    "reference_attempts": 46,
+    "reference_reasons": {
+      "geometry_supported_not_calibrated": 2,
+      "extra_planar_disagreement": 24,
+      "degenerate_or_crossed_corners": 20
+    },
+    "model_counts": {
+      "table_model_attempts": 46,
+      "table_model_completed": 46,
+      "lifting_model_attempts": 2,
+      "lifting_model_completed": 2,
+      "lifting_windows_attempted": 7,
+      "lifting_windows_completed": 7
+    },
+    "automatic_expansion": false,
+    "automatic_retries": 0,
+    "model_load_attempts": 1,
+    "models_closed": true
+  },
+  "interpretation": [
+    "7/143 inferred仅表示在本批固定参考选择、当前几何门与上下文要求下得到有限模型输出，不能解释为7个物理正确轨迹、精度或全121可用率。",
+    "132个窗口属于8段整段无可用参考，在参考质量门处停止；这些窗口未执行实际配准或lifting，保存的registration unknown占位行不能计作真实配准失败。",
+    "参考46次中20次四角退化/交叉、24次额外共面点不一致、2次通过；本批13点原visibility均为1，未触发四角置信/图内门。heatmap峰值不是存在概率。",
+    "00_001的两窗是两侧支持不足（61左1右2，总4；168左4右1），不是配准失败。06_001两窗中心24/33未通过配准；该段6个配准失败帧均为p75门失败。",
+    "全部143个candidate_id保留且唯一，未知3D不删除对应2D候选。后续可按ID给2D记录关联inferred/unavailable及证据引用；本轮未写入/改变2D数值，不把geometry状态当取舍或数值特征。",
+    "固定首参考图逐张核对未发现一致的整体缩放、XY互换或全局点序接错；实际可见不同图的局部点合并、遮挡或支持点偏差。该目视结论只覆盖10张首参考，不覆盖其余36次参考图，亦不证明通过的3D可靠。"
+  ],
+  "coordinate_contract": {
+    "public_point_semantics": "作者index8=[0,0,TABLE_HEIGHT]是net center bottom，与台面共面；9/10为网顶，未列入额外共面点。G1 plane[8]=[0,0]与作者一致。不能因index8大残差就认定该门假设错误。",
+    "local_source_evidence": [
+      {
+        "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py",
+        "lines": "21-35"
+      },
+      {
+        "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/quality.py",
+        "lines": "3-22"
+      },
+      {
+        "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/models.py",
+        "lines": "237-263"
+      },
+      {
+        "path": "versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/public_preprocess.py",
+        "lines": "10-25"
+      }
+    ],
+    "input_output": "RGB顺序按作者归一化，模型resize到1600x896；Gaussian decode以原生w,h输出XY，并保留13通道顺序。固定10帧实际PTS、媒体SHA、RGB原字节SHA均核合服务器模型输入。",
+    "geometry_gate": "四角0/1/4/5，轮廓0-1-5-4需凸且面积>=1px²；共面额外点2/3/6/7/8/11/12至少3个，最大单点投影残差<=10*h/1080；本批h=720，限值6.6666667px。未改变门。",
+    "01_001_frame81_numeric_only": "该未额外目视参考中index8残差17.48015px，其余额外点约0.2977–2.2777px；只能确认预测点与四角推导的平面不一致，不能据此称门接线bug。固定首图frame54也看到index8偏低。"
+  },
+  "registration_failed_rows": [
+    {
+      "video_id": "06_001",
+      "frame_id": 24,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    },
+    {
+      "video_id": "06_001",
+      "frame_id": 31,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    },
+    {
+      "video_id": "06_001",
+      "frame_id": 32,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    },
+    {
+      "video_id": "06_001",
+      "frame_id": 33,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    },
+    {
+      "video_id": "06_001",
+      "frame_id": 35,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    },
+    {
+      "video_id": "06_001",
+      "frame_id": 37,
+      "failed_gates": [
+        "p75"
+      ],
+      "method": "sift_fallback"
+    }
+  ],
+  "inferred_windows": [
+    {
+      "candidate_id": "00_001:73",
+      "points": 7,
+      "max_observation_gap_seconds": 0.040000000000000036
+    },
+    {
+      "candidate_id": "00_001:84",
+      "points": 8,
+      "max_observation_gap_seconds": 0.08000000000000007
+    },
+    {
+      "candidate_id": "00_001:114",
+      "points": 9,
+      "max_observation_gap_seconds": 0.040000000000000036
+    },
+    {
+      "candidate_id": "00_001:137",
+      "points": 9,
+      "max_observation_gap_seconds": 0.040000000000000036
+    },
+    {
+      "candidate_id": "00_001:160",
+      "points": 9,
+      "max_observation_gap_seconds": 0.040000000000000036
+    },
+    {
+      "candidate_id": "06_001:47",
+      "points": 9,
+      "max_observation_gap_seconds": 0.040000000000000036
+    },
+    {
+      "candidate_id": "06_001:64",
+      "points": 9,
+      "max_observation_gap_seconds": 0.040000000000000036
+    }
+  ],
+  "cost": {
+    "runner_wall_seconds": 49.23369146697223,
+    "outer_process_wall_seconds": 49.79606967,
+    "outer_time_evidence": "独立验收receipt/report；包括外层启动，非新增推理计时。",
+    "per_video_extract_stage_sums_seconds": {
+      "decode_validate_and_cache": 29.05391701310873,
+      "table_reference": 5.586778070777655,
+      "registration": 5.3494012001901865,
+      "lifting": 0.27433077432215214,
+      "extract_total_wall": 40.372862653806806
+    },
+    "model_load_seconds": 1.7528678625822067,
+    "model_stage_seconds": {
+      "table_forward_cuda_sync": 1.5841017682105303,
+      "table_decode_cpu": 2.223866082727909,
+      "table_prepare_and_transfer": 1.7472449876368046,
+      "lifting_forward_cuda_sync": 0.27209499292075634,
+      "lifting_pack_and_transfer": 0.001614125445485115
+    },
+    "resource_observed_peaks": {
+      "VmRSS_mb": 1656.08203125,
+      "VmHWM_mb": 1656.08203125,
+      "device_memory_used_mb": 1648.0,
+      "device_gpu_utilization_percent": 31.0
+    },
+    "resource_sample_count": 42,
+    "resource_scope": "Observed one-second plus query latency; physical GPU0 device-wide, not exact peaks",
+    "limitations": "阶段子计时有嵌套，不相加为另一个总时长。decode_validate_and_cache 29.054s与同步CPU配准5.349s明显高于CUDA前向合计1.856s；本批只有7窗实际lifting，不能将此成本外推为全121完整3D吞吐或完整事件推理FPS。"
+  },
+  "per_video": [
+    {
+      "video_id": "00_001",
+      "native_frames": 193,
+      "candidates": 7,
+      "statuses": {
+        "unavailable": 2,
+        "inferred": 5
+      },
+      "unavailable_reasons": {
+        "insufficient_registered_context": 2
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 96,
+          "reason": "geometry_supported_not_calibrated"
+        }
+      ],
+      "reference_reason_counts": {
+        "geometry_supported_not_calibrated": 1
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "四角、多数台边/网点与实际结构整体吻合，未见整体尺度或XY互换；此目视观察不证明3D准确。",
+      "evidence_sha256": "03722e951de182efa8397c9782e323d1ae2abd9f0504c7184584a749eb3f40f2",
+      "wall_seconds": 3.4520704094320536
+    },
+    {
+      "video_id": "01_001",
+      "native_frames": 109,
+      "candidates": 5,
+      "statuses": {
+        "unavailable": 5
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 5
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 54,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 27,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 81,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 108,
+          "reason": "degenerate_or_crossed_corners"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 3,
+        "degenerate_or_crossed_corners": 2
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "四角整体贴近台沿；8明显低于网底中心，3/7在右侧遮挡附近错位，符合额外共面点不一致。",
+      "evidence_sha256": "a632f15a9049a5f4f87e8ad315d41711037018fdf458b4be6322d79297de3a49",
+      "wall_seconds": 4.019454685971141
+    },
+    {
+      "video_id": "05_001",
+      "native_frames": 839,
+      "candidates": 53,
+      "statuses": {
+        "unavailable": 53
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 53
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 419,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 209,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 629,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 838,
+          "reason": "degenerate_or_crossed_corners"
+        }
+      ],
+      "reference_reason_counts": {
+        "degenerate_or_crossed_corners": 4,
+        "extra_planar_disagreement": 1
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "侧视且近端被人遮挡；0/1几乎重合于同一点，2/3和6/7也接近重合，四角退化与拒绝原因一致。",
+      "evidence_sha256": "2ae63e6dda80d9a07263b9a6eb250fa039117d7a84c90534d8cedbc0c975a1cb",
+      "wall_seconds": 7.419707331806421
+    },
+    {
+      "video_id": "06_001",
+      "native_frames": 74,
+      "candidates": 4,
+      "statuses": {
+        "unavailable": 2,
+        "inferred": 2
+      },
+      "unavailable_reasons": {
+        "center_registration_unavailable": 2
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 37,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 18,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 55,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 73,
+          "reason": "geometry_supported_not_calibrated"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 4,
+        "geometry_supported_not_calibrated": 1
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "前景双打队员遮挡台面；1靠近右网端而非近端角，3近左网边，8落在远处背景，属于明显局部点偏差。",
+      "evidence_sha256": "1d99cee76deb300e3f7665616298cf9a018d21491cdada250add41aa3a242019",
+      "wall_seconds": 5.611172143369913
+    },
+    {
+      "video_id": "10_001",
+      "native_frames": 95,
+      "candidates": 4,
+      "statuses": {
+        "unavailable": 4
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 4
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 47,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 23,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 71,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 0,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 94,
+          "reason": "extra_planar_disagreement"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 2,
+        "degenerate_or_crossed_corners": 3
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "斜侧视下四角整体落在台沿，未见全局尺度/XY错误；局部网/中部点与几何预测不一致，单图不能判定各点精确物理正确。",
+      "evidence_sha256": "aa60de09f00f8d395438d0691bf29cae66c9b53c91734c52724991ed980ae747",
+      "wall_seconds": 1.2486076559871435
+    },
+    {
+      "video_id": "13_001",
+      "native_frames": 136,
+      "candidates": 7,
+      "statuses": {
+        "unavailable": 7
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 7
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 68,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 34,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 102,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 0,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 135,
+          "reason": "degenerate_or_crossed_corners"
+        }
+      ],
+      "reference_reason_counts": {
+        "degenerate_or_crossed_corners": 5
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "0/1/4几乎挤在同一右侧角位置，黄色轮廓退化，与四角退化拒绝一致；8在台网附近。",
+      "evidence_sha256": "71a05b4aac99d435a5fc62aa441e1734f7c538eb91c0e10ee86eab2f3064dbeb",
+      "wall_seconds": 2.001230139285326
+    },
+    {
+      "video_id": "17_001",
+      "native_frames": 693,
+      "candidates": 31,
+      "statuses": {
+        "unavailable": 31
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 31
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 346,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 173,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 519,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 0,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 692,
+          "reason": "degenerate_or_crossed_corners"
+        }
+      ],
+      "reference_reason_counts": {
+        "degenerate_or_crossed_corners": 4,
+        "extra_planar_disagreement": 1
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "0/1重叠在同一右端角而4/5分开，支持四角退化；8在网下边缘附近但偏向一侧。",
+      "evidence_sha256": "38c840c69a81bc952833788da8a989c09ec5fc8bed393b4c338a9df380313afc",
+      "wall_seconds": 6.408129611983895
+    },
+    {
+      "video_id": "19_001",
+      "native_frames": 96,
+      "candidates": 2,
+      "statuses": {
+        "unavailable": 2
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 2
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 48,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 24,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 72,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 95,
+          "reason": "extra_planar_disagreement"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 5
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "四角总体贴台沿、尺度合理；12偏到远角而非远端中点，8在前景遮挡区且明显低于网底，支持额外点不一致。",
+      "evidence_sha256": "ecd69327081ee661125cf92d3f2feb8d5de759dedc9e19a86389a55a85e6db1d",
+      "wall_seconds": 1.304363576695323
+    },
+    {
+      "video_id": "21_001",
+      "native_frames": 143,
+      "candidates": 4,
+      "statuses": {
+        "unavailable": 4
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 4
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 71,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 35,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 107,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "degenerate_or_crossed_corners"
+        },
+        {
+          "frame_id": 142,
+          "reason": "extra_planar_disagreement"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 3,
+        "degenerate_or_crossed_corners": 2
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "四角大致对应四端，但2/3挤在同一近侧网边；8大致位于网底中部，不能把拒绝全归咎8。",
+      "evidence_sha256": "e89219900222bc4936a4b6702b576a614a3134eba7c66979cc7b2bd6df209dfe",
+      "wall_seconds": 2.181958168745041
+    },
+    {
+      "video_id": "22_001",
+      "native_frames": 702,
+      "candidates": 26,
+      "statuses": {
+        "unavailable": 26
+      },
+      "unavailable_reasons": {
+        "no_usable_table_reference": 26
+      },
+      "reference_attempts": [
+        {
+          "frame_id": 351,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 175,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 526,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 0,
+          "reason": "extra_planar_disagreement"
+        },
+        {
+          "frame_id": 701,
+          "reason": "extra_planar_disagreement"
+        }
+      ],
+      "reference_reason_counts": {
+        "extra_planar_disagreement": 5
+      },
+      "reference_raw_visibility_all_ones": true,
+      "first_reference_visual_note": "四角与台沿总体相符；8位于台网纵向区域但偏远端，10有横向偏离；只能确认局部点误差可能，不能给精确点位GT。",
+      "evidence_sha256": "9df6a5ca8a40e62d346e629538ffe9cbce8a9567c18c1abb3f942c854b6f480f",
+      "wall_seconds": 6.847150258719921
+    }
+  ],
+  "next_step_boundary": "保持当前证据及unknown结果封存；可继续共享2D候选接口。若后续研究参考选择/几何稳健性，应另冻结协议区分作者点预测偏差与几何门假设，不由本10段事后放宽阈值，也不因当前成功少改挑更容易视频。",
+  "local_bulk_artifacts": "runs/smoke_visual_audit_v001/*.png及服务器逐帧结果留本地，不进入团队Git；共享本JSON及小收据。",
+  "activity_counts_this_local_audit": {
+    "model_calls": 0,
+    "training_runs": 0,
+    "scoring_runs": 0,
+    "ssh": 0,
+    "label_reads": 0,
+    "fixed_images_viewed": 10
+  }
+}

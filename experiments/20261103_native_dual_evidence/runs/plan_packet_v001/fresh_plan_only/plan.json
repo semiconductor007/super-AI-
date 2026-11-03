@@ -1,0 +1,68 @@
+{
+  "execute": false,
+  "commands": [
+    [
+      "nvidia-smi",
+      "-L"
+    ],
+    [
+      "nvidia-smi",
+      "--query-compute-apps=pid,process_name",
+      "--format=csv,noheader"
+    ],
+    [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "/mnt/storage/participant/pingpang/integrity.py",
+      "--verify"
+    ],
+    [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "/mnt/storage/participant/pingpang/scripts/check_env.py"
+    ],
+    [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "/mnt/storage/participant/basketball/integrity.py",
+      "--verify"
+    ],
+    [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "/mnt/storage/participant/basketball/scripts/check_env.py"
+    ]
+  ],
+  "smoke_video_ids": [
+    "00_001",
+    "01_001",
+    "05_001",
+    "06_001",
+    "10_001",
+    "13_001",
+    "17_001",
+    "19_001",
+    "21_001",
+    "22_001"
+  ],
+  "smoke_bounds": {
+    "videos": 10,
+    "frames": 3080,
+    "reference_attempts": 50,
+    "candidate_windows": 143,
+    "media_bytes": 57941599
+  },
+  "model_api": "participant.native_dual_evidence_v001.models.PublicModels",
+  "fixed_resources": {
+    "device": "cuda:0",
+    "lifting_batch_size": 16,
+    "registration_workers": 1,
+    "cv_threads": 1,
+    "torch_threads": 2,
+    "outer_timeout_seconds": 1200,
+    "kill_grace_seconds": 30
+  },
+  "rules_snapshot_sha256": "b3065b5e4155caf78725d26c5a8d52199f563804dfb9034908db0b753bb1d180",
+  "global_AGENTS_restoration": false,
+  "old_rgb_provenance_limit": "Per-frame RGB hashes are newly recorded. Legacy raw detector probe has no frozen RGB hash; same media/CPU-PyAV decode path/PTS/dimensions links provenance but does not prove old and new decoded RGB byte equality."
+}

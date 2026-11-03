@@ -1,0 +1,61 @@
+{
+  "schema": "native_dual_feature_contract.v1",
+  "state": "root_approved_before_implementation_and_real_data_build",
+  "scope": "Pure 2D fallback evidence and geometry-state references. No fitting, scoring, candidate deletion or finalized head-training dataset.",
+  "pure_api": "extract_candidate(observations, center_native_frame, pts_seconds, width, height, geometry_evidence=None)",
+  "observation_fields": ["frame_id", "x", "y", "conf", "pts(optional)"],
+  "frame_identity": "frame_id is already the native observed frame. The reservoir mapped raw ch1 input f to native f-1 once. This function applies zero frame shift.",
+  "time_grid": {
+    "target_offsets_seconds": [-0.28, -0.24, -0.20, -0.16, -0.12, -0.08, -0.04, 0.0, 0.04, 0.08, 0.12, 0.16, 0.20, 0.24, 0.28],
+    "center_slot": 7,
+    "maximum_assignment_distance_seconds_inclusive": 0.02,
+    "comparison_epsilon_seconds": 1e-12,
+    "assignment": "Each real finite in-image observation maps to its unique nearest target slot (earlier slot on a tie); each slot chooses nearest assigned observation (earlier native frame on a tie). Center slot is reserved for exact native center. No redistribution, duplication or interpolation.",
+    "meaning": "Internal physical-time feature encoding; no video resampling, nominal-FPS admission or media modification. The old TCN has 15-step symmetric receptive field.",
+    "maximum_possible_actual_offset_seconds": 0.30
+  },
+  "sequence_shape": [15, 23],
+  "slot_channels": ["observed", "confident", "confidence", "actual_dt_seconds", "assignment_distance_seconds", "x_div_width", "y_div_height", "relative_position_known", "relative_x_div_width", "relative_y_div_height", "previous_observed", "next_observed", "previous_gap_seconds", "next_gap_seconds", "velocity_prev_known", "vx_prev", "vy_prev", "velocity_next_known", "vx_next", "vy_next", "turn_known", "delta_vx", "delta_vy"],
+  "summary_dimension": 27,
+  "summary_definition": "Center's 23 channels followed by observed_fraction over15, confident_fraction over15, left_observed_fraction over7 and right_observed_fraction over7",
+  "reliability": {
+    "confident_minimum_inclusive": 0.75,
+    "threshold_source": "Existing raw-observation confidence policy, not tuned in this round",
+    "low_confidence": "Keep finite in-image coordinates and raw confidence as observed; set confident/motion masks false as applicable",
+    "velocity": "Only immediately adjacent assigned physical slots; both endpoints must be confident. Normalized displacement divided by their actual positive native PTS difference. Missing slots are not bridged.",
+    "turn": "Next velocity minus previous velocity when both reliable; no acceleration division or contact conclusion",
+    "units": "vx in image widths per second; vy in image heights per second; delta_v has the same units",
+    "missing_values": "Zero payload plus explicit observed/relative-position/velocity/turn masks, never fabricated zero motion",
+    "duplicate_identity": "Identical duplicate observations deduplicate; conflicting duplicates make that native frame unavailable",
+    "center_missing": "status_2d=unavailable. Never substitute a neighboring frame; other slot observations remain inspectable and relative_position_known is false",
+    "invalid_clock_or_identity": "status_2d=unavailable with explicit reason and zero arrays; caller must retain the candidate record"
+  },
+  "geometry_interface": {
+    "allowed_fields": ["status", "source_ref", "reason"],
+    "statuses": ["not_attempted", "inferred", "unavailable"],
+    "default": "not_attempted",
+    "inferred_requires": "Nonempty source_ref object pointing to completed real evidence; completion is not reliability or physical correctness",
+    "unavailable_requires": "An explicit reason after an attempted or established unavailable geometry source",
+    "numeric_feature_use": false,
+    "candidate_filtering_use": false,
+    "note": "Not attempted does not mean model failure. Inferred is not a trusted-input gate. 2D values are unchanged across geometry states; no global hit veto is inferred from missing geometry."
+  },
+  "excluded_feature_fields": ["video_id", "camera_family", "labels", "parent_selected", "p1_parent_member", "candidate_source", "e03_score", "old_model_scores", "geometry_status"],
+  "source_reservoir": {
+    "path": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001",
+    "manifest_sha256": "18c7105452349dda0cf2400f75b98e8bc625b73055fbdb9874a31c4be15494a2",
+    "videos": 121,
+    "candidates": 921,
+    "parent_count_reference_only": 799,
+    "center_eligible_reference_only": 758,
+    "label_use_in_this_build": "No labels parsed, joined or copied; old qualification count is a source summary reference only"
+  },
+  "comparison_with_failed_slot45": {
+    "previous_feature_sha256": "c0d4302987c9e4ec9a6e5469f24f12098e89812078fe1372c16a3be0c4b1b86b",
+    "previous_shape": "9 slots x 5 channels, flattened45; relative positions/time/confidence and validity",
+    "added_information": ["15-step physical context", "absolute normalized image position", "explicit actual-time previous/next velocity and velocity change", "neighbor support/motion masks and actual gaps", "low-confidence observation presence", "coverage summaries"],
+    "limits": "The previous fixed representation and linear classifier failed, including substantial training-side contact loss. That result did not isolate representation, model capacity, class weighting or regularization causes. New evidence makes no promised effect claim."
+  },
+  "not_done": ["No final head input choice or training objective", "No context/interval training eligibility", "No full-timestep supervision or interval-to-logit mapping", "No normalization fitting", "No model training or scoring", "No 3D extraction", "No candidate generation or cooldown change"],
+  "dataset_training_ready": false
+}

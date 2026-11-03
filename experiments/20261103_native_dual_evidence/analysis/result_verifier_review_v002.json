@@ -1,0 +1,120 @@
+{
+  "schema": "native_dual_result_verifier_review.v2",
+  "created_utc": "2026-11-03T05:34:25.172784+00:00",
+  "reviewer": "/root/coverage19_b",
+  "scope": "Local post-collection verifier only; sealed packet, remote runner and runtime unchanged",
+  "prior_review_and_source_preserved": [
+    {
+      "path": "code/verify_smoke_outputs.py",
+      "sha256": "3633c5ca031929344834025008330ea180897444dda1f9fa725be28d27084df9",
+      "snapshot": "runs\\result_verifier_checks_v002\\source_before\\verify_smoke_outputs.py"
+    },
+    {
+      "path": "analysis/result_verifier_review_v001.json",
+      "sha256": "42132f63f71b4d64d7c78ad1e97073d1bfad4079346d1e124fe35d26361438a0",
+      "snapshot": "runs\\result_verifier_checks_v002\\source_before\\result_verifier_review_v001.json"
+    }
+  ],
+  "sources_and_evidence": [
+    {
+      "path": "code/verify_smoke_outputs.py",
+      "sha256": "b0a4cab42f822033d185095e1efcf9e85b657eef665182ebac6a0c19bc80ea84",
+      "bytes": 18229
+    },
+    {
+      "path": "code/check_result_verifier.py",
+      "sha256": "76879758b7c5b2d2cc626ab9afd0d7d8b6ab26b9081c3607cc4791e96abebbb7",
+      "bytes": 13002
+    },
+    {
+      "path": "runs/result_verifier_checks_v002/checks/receipt.json",
+      "sha256": "19d2d22b41c56ea16959fb17eabffce696d108a564a466566da70ee26628cfa0",
+      "bytes": 2993
+    },
+    {
+      "path": "runs/smoke_review_v001/report.json",
+      "sha256": "cb3fa496511f01e53825d5e8f1416b040bc0f8cb804d7b814625de7fc6f287ed",
+      "bytes": 10323
+    },
+    {
+      "path": "runs/smoke_review_v001/receipt.json",
+      "sha256": "f989491ba9422f9491fe369ed11037d5f152bdf4a0e8d461b4e81dfe267f1ff4",
+      "bytes": 866
+    }
+  ],
+  "gates_added": [
+    "Require actual outer launcher exit 0 and outer timing exit 0; positive finite full-process wall no shorter than runner wall",
+    "Require completed inner exit, verified inputs, exactly one model load, models closed and no retry/automatic expansion",
+    "Require six fixed GPU/two-task official preflight commands, PID and exit0 receipts plus console evidence; GPU occupancy log empty",
+    "Require recorded torch base2.1.2/numpy1.26.4/PyAV17.1.0 and GPU0/cv1/torch2, loaded asset SHA/identity and no warmup/download",
+    "Require zero model counters at load, continuous per-video before/after counters and final equality; per-video lifting forwards = ceil(inferred/16) with exact window delta"
+  ],
+  "synthetic_checks": {
+    "passed": true,
+    "count": 16,
+    "full_positive": "10 videos /3080 frames /143 windows;133 synthetic inferred/10 unavailable",
+    "negative_paths": [
+      "outer_timeout_not_inner_success",
+      "missing_outer_receipt",
+      "outer_timing_exit_mismatch",
+      "outer_wall_shorter_than_runner",
+      "missing_official_receipt",
+      "failed_official_check",
+      "changed_official_command",
+      "occupied_gpu_precheck",
+      "changed_fixed_environment",
+      "unclosed_model",
+      "changed_batch_size",
+      "hidden_prevideo_model_calls",
+      "final_counter_discontinuity",
+      "per_video_batch16_call_count"
+    ],
+    "model_calls": 0,
+    "server_connections": 0
+  },
+  "real_collection_verification": {
+    "passed": true,
+    "exit_code": 0,
+    "argv": [
+      "experiments/20261103_native_dual_evidence/code/verify_smoke_outputs.py",
+      "--bundle-root",
+      "experiments/20261103_native_dual_evidence/runs/plan_packet_v001/fresh_unpack",
+      "--run-root",
+      "experiments/20261103_native_dual_evidence/runs/server_smoke_v001/collection_20261103T053128630780Z/extracted/runs/smoke_v001",
+      "--output",
+      "experiments/20261103_native_dual_evidence/runs/smoke_review_v001"
+    ],
+    "videos": 10,
+    "native_frames": 3080,
+    "candidate_windows": 143,
+    "window_statuses": {
+      "unavailable": 136,
+      "inferred": 7
+    },
+    "unavailable_reasons": {
+      "insufficient_registered_context": 2,
+      "no_usable_table_reference": 132,
+      "center_registration_unavailable": 2
+    },
+    "model_counts": {
+      "table_model_attempts": 46,
+      "table_model_completed": 46,
+      "lifting_model_attempts": 2,
+      "lifting_model_completed": 2,
+      "lifting_windows_attempted": 7,
+      "lifting_windows_completed": 7
+    },
+    "outer_process_wall_seconds": 49.79606967,
+    "runner_wall_seconds": 49.23369146697223,
+    "six_preflights_passed": true
+  },
+  "sealed_archive_sha256_verified_unchanged": "de0229f976541b482a082eeef7b9263de1cfa1843b155d18973b11fa8767247e",
+  "sealed_helper_sources_sha_verified_unchanged": true,
+  "blocking_findings": [],
+  "limits": [
+    "Acceptance checks completed evidence and provenance, not physical XYZ accuracy or event classification effectiveness.",
+    "Failed/partial outputs remain collectible; this verifier intentionally refuses to certify them as a completed batch.",
+    "OpenCV/CUDA build versions are recorded and loader/environment compared where available; no new version restriction beyond the sealed producer contract.",
+    "No labels, model inference, training, scoring or SSH performed in this verifier task."
+  ]
+}
