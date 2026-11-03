@@ -1,0 +1,164 @@
+{
+  "schema": "candidate_reservoir_manifest.v1",
+  "files": [
+    {
+      "path": "metadata/candidate_membership.jsonl",
+      "bytes": 1009173,
+      "sha256": "3ef94f5a1a1861d7136afda50fba032cba6f19ebae5b252a54894df93390ac5f"
+    },
+    {
+      "path": "metadata/parent_native_predictions.json",
+      "bytes": 118366,
+      "sha256": "a1323bc8e8540f4495b8d089aeddbd295aff6df6e64d1382c91cfca6a6376e47"
+    },
+    {
+      "path": "metadata/video_groups.json",
+      "bytes": 3958,
+      "sha256": "573693a25851807a3595525327b5335614beaa5c990507b769c45273389fcc02"
+    },
+    {
+      "path": "raw/probe_raw_ball.jsonl",
+      "bytes": 2749432,
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f"
+    },
+    {
+      "path": "runtime/candidates.jsonl",
+      "bytes": 460757,
+      "sha256": "e0dbd1d60404107e3afcc70c255a30fb046daafdbdfc84631dbd31be578c6e43"
+    },
+    {
+      "path": "runtime/observations.jsonl",
+      "bytes": 4857349,
+      "sha256": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb"
+    },
+    {
+      "path": "runtime/videos.json",
+      "bytes": 478254,
+      "sha256": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99"
+    },
+    {
+      "path": "source/build_candidate_reservoir.py",
+      "bytes": 24011,
+      "sha256": "fd88afb2ed329cd9d7a793227f656633d7c444b1338c59b1c68254ff8985223f"
+    },
+    {
+      "path": "source/upstream_dataset_protocol.json",
+      "bytes": 7454,
+      "sha256": "cca192da87e160b464d98f15307612e98d15bd5cbd009c29aa850c0e9daf79a4"
+    },
+    {
+      "path": "source/verified_inputs.json",
+      "bytes": 3275,
+      "sha256": "3c48f5b583fae3056f11b1b293ed0c5596391530a26f1dabd6b8ec0ead18196a"
+    },
+    {
+      "path": "splits/lofo_by_video.json",
+      "bytes": 24796,
+      "sha256": "72e9dc844903ab122960e2d98ed993f8d0503274e1bea96a618733fe0ca98143"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 2161,
+      "sha256": "e4d9942f2ef30d37edd3733be3c14b72ea290b3f1e75349e6a47d34565de7015"
+    },
+    {
+      "path": "synthetic_checks.json",
+      "bytes": 725,
+      "sha256": "e618676f3d9f843f56ccb8fdde880dd2ecb094ab298c2fb3efd4e3f35cf7d0a0"
+    },
+    {
+      "path": "training/center_targets.jsonl",
+      "bytes": 825520,
+      "sha256": "65434e0eae34e95fc311edffffaf592863fa2d096151f844fa97f3cb88e0f826"
+    },
+    {
+      "path": "training/timeline.json",
+      "bytes": 1869067,
+      "sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "development_ids",
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+      "bytes": 7850
+    },
+    {
+      "name": "protected_ids",
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+      "bytes": 2026
+    },
+    {
+      "name": "native_index",
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81",
+      "bytes": 475062
+    },
+    {
+      "name": "raw_ball",
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/probe_raw_ball.jsonl",
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+      "bytes": 2749432
+    },
+    {
+      "name": "first_candidates",
+      "path": "experiments/20261102_p1_time_selection/runs/selection_audit_v001/qualifying_candidates.json",
+      "sha256": "c3a7c5d3d9a77620db55bd9ecb23b3c5fa4915f1692873502284244e44475b3c",
+      "bytes": 1054547
+    },
+    {
+      "name": "center_qualification",
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/candidate_qualification.json",
+      "sha256": "b73938ac561439545657810b26a0ee171db28d6595b3a084408df122168f6e85",
+      "bytes": 737116
+    },
+    {
+      "name": "center_qualification_summary",
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/summary.json",
+      "sha256": "6dae5cf265dd81fb4969706c5f99e920209c2864a5918fc031177a857173f51e",
+      "bytes": 24383
+    },
+    {
+      "name": "center_qualification_receipt",
+      "path": "experiments/20261103_false_positive_refactor/runs/type_inventory_v001/run_status.json",
+      "sha256": "bda81428bcd03cd95a3183f64528a160a0195b5c3c616cf220afa9e90eab17eb",
+      "bytes": 642
+    },
+    {
+      "name": "label_timeline",
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_prepare_v001/timeline.json",
+      "sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+      "bytes": 1869067
+    },
+    {
+      "name": "reuse_label_protocol",
+      "path": "experiments/20261103_annotation_reuse/analysis/protocol_v001.json",
+      "sha256": "266af878dfe328fccbef938d6f1995b83173abf3b679c2d1701106b54d816ad0",
+      "bytes": 3551
+    },
+    {
+      "name": "p1_predictions",
+      "path": "experiments/20261103_annotation_reuse/runs/reuse_evaluation_v001/P1/native_predictions.json",
+      "sha256": "a1323bc8e8540f4495b8d089aeddbd295aff6df6e64d1382c91cfca6a6376e47",
+      "bytes": 118366
+    },
+    {
+      "name": "raw_alignment_reference",
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/official_reference.py",
+      "sha256": "98ea900788f70f8cbbe5e3f115cfd1d2850887d3c36511682c75315517236350",
+      "bytes": 4676
+    },
+    {
+      "name": "raw_alignment_detector",
+      "path": "experiments/20261102_research_foundation/versions/v001/participant/pingpang/participant/ball_detector.py",
+      "sha256": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b",
+      "bytes": 3265
+    }
+  ],
+  "source_dataset_protocol_sha256": "cca192da87e160b464d98f15307612e98d15bd5cbd009c29aa850c0e9daf79a4",
+  "not_in_manifest": [
+    "stdout.log and run_status.json continue until process completion"
+  ]
+}

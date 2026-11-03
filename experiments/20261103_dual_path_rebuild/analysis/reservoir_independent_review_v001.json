@@ -1,0 +1,115 @@
+{
+  "schema": "candidate_reservoir_independent_review.v1",
+  "reviewer": "/root/coverage19_a",
+  "review_date_local": "2026-11-03",
+  "scope": "Read-only source review and independent artifact/hash reload; no feature fitting, scoring, model inference, training, SSH or changes to the producer code/data.",
+  "decision": "passed_for_candidate_evidence_reservoir_not_training_ready",
+  "blocking_items": [],
+  "identities": {
+    "script_path": "experiments/20261103_dual_path_rebuild/code/build_candidate_reservoir.py",
+    "script_sha256": "fd88afb2ed329cd9d7a793227f656633d7c444b1338c59b1c68254ff8985223f",
+    "run_source_path": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/source/build_candidate_reservoir.py",
+    "current_and_executed_snapshot_identical": true,
+    "manifest_path": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/manifest.json",
+    "manifest_sha256": "18c7105452349dda0cf2400f75b98e8bc625b73055fbdb9874a31c4be15494a2",
+    "summary_sha256": "e4d9942f2ef30d37edd3733be3c14b72ea290b3f1e75349e6a47d34565de7015",
+    "run_status_sha256": "b3efe0d134cd2cfc2828fc886d90f5011e4cac7ac0b78d476747a2bca95f24d7",
+    "upstream_dataset_protocol_sha256": "cca192da87e160b464d98f15307612e98d15bd5cbd009c29aa850c0e9daf79a4",
+    "upstream_sources_rehashed": 13,
+    "manifest_payloads_rehashed": 15,
+    "producer_exit_code": 0,
+    "producer_completed": true
+  },
+  "checks": [
+    {
+      "name": "allowed121_and_protected33_boundary",
+      "passed": true,
+      "evidence": "Allowed/protected ID files have 121/33 disjoint IDs. Native video index, copied training timeline and group map each equal the allowed121 set. Observation, candidate, center-target, membership and parent records contain only allowed IDs. Protected list used for IDs only."
+    },
+    {
+      "name": "input_gate_before_payload_use",
+      "passed": true,
+      "evidence": "Producer first pins the upstream dataset protocol SHA and all 13 referenced source SHAs. Structured source files are already dedicated allowed121 artifacts, not mixed154 input. Subsequent ID checks reject extra records. This is not a generic sanitizer permitting future mixed-file reads."
+    },
+    {
+      "name": "raw_ch1_mapping_and_original_pts",
+      "passed": true,
+      "evidence": "Independently rejoined every runtime observation to the raw input row. Input f>0 maps exactly once to source/native f-1 and native PTS[f-1]. Per-video f0 remains explicit padding with null native identity; no guessed PTS."
+    },
+    {
+      "name": "all_921_candidate_center_identity",
+      "passed": true,
+      "evidence": "Candidate IDs are unique video:native_frame pairs. Every center uses raw input=native+1 and exact detection x/y/conf plus PTS. Center qualification's saved raw detection and source identity agree. No second subtraction of already-native candidate frames."
+    },
+    {
+      "name": "all_799_parent_members_preserved",
+      "passed": true,
+      "evidence": "All parent video/native-frame identities occur among the 921 candidates; membership flags, parent XY and native PTS exactly agree. The other 122 anchors retain minimum-gap provenance in separate metadata."
+    },
+    {
+      "name": "runtime_training_metadata_separation",
+      "passed": true,
+      "evidence": "Runtime observation and candidate rows match explicit allowed-key sets and contain no target, camera-family or parent-selected fields. Center labels live under training; first-qualification and parent membership are under metadata. No feature matrix is created."
+    },
+    {
+      "name": "center_qualification_is_not_full_timestep_supervision",
+      "passed": true,
+      "evidence": "Exactly 758 center-qualified anchors retain 472 table/169 hit/117 provisional background targets. Boundary84, unknown68 and opposite-class-overlap11 retain -1. This audit does not promote them to context-sufficient windows."
+    },
+    {
+      "name": "full_native_timeline_is_separate_and_unchanged",
+      "passed": true,
+      "evidence": "training/timeline.json is byte-identical to its fixed allowed121 source. Interval/unknown evidence is available for later target construction, but no per-timestep target array, legal-row mask or logit-axis mapping has been created. The summary explicitly states this remaining work."
+    },
+    {
+      "name": "ten_source_family_lofo",
+      "passed": true,
+      "evidence": "For each of 10 folds, held-out videos equal exactly one family, train/held-out sets are disjoint and union to 121; each video is held out once. Split metadata forbids normalization/weights/selection fitting on the outer held-out family."
+    },
+    {
+      "name": "availability_not_invented",
+      "passed": true,
+      "evidence": "914 process_frame candidates use their recorded first-qualification input time, no earlier than the center input. Seven finish_video candidates have null exact availability time. These are media-time records, not wall latency measurements."
+    }
+  ],
+  "independently_observed_counts": {
+    "videos": 121,
+    "native_frames": 19778,
+    "raw_rows_including_warmup": 19779,
+    "runtime_observation_rows": 19778,
+    "padding_rows": 121,
+    "nonpadding_slots": 19657,
+    "nonpadding_null_detections": 2349,
+    "nonpadding_out_of_bounds_detections": 0,
+    "candidates": 921,
+    "parent_members": 799,
+    "minimum_gap_candidates": 122,
+    "center_eligible": 758,
+    "table_centers": 472,
+    "racket_centers": 169,
+    "provisional_background_centers": 117,
+    "excluded_boundary": 84,
+    "excluded_unknown": 68,
+    "excluded_overlap": 11,
+    "source_families": 10,
+    "folds": 10,
+    "process_frame_availability_records": 914,
+    "finish_exact_time_unknown": 7
+  },
+  "nonblocking_integration_requirements": [
+    "Observation consumers must exclude explicit padding; the last native frame lacks a centered raw detection and must not be silently interpolated or filled.",
+    "Candidate IDs and availability fields are identity/scheduling metadata, not an automatically approved model feature set. The final feature protocol is still unfrozen.",
+    "The 758 count is frozen center eligibility only. New TCN context sufficiency, missing/unknown legal-row masks, interval-to-logit-axis mapping and 3D evidence remain to be built.",
+    "The 921 anchors are the existing 2D candidate subset, not proof of coverage of every true contact or a completed candidate-generation redesign.",
+    "An eventual checkpoint-selection procedure must keep outer held-out families outside model/normalization/selection fitting; no training procedure was implemented here."
+  ],
+  "review_operations": {
+    "producer_code_changed": false,
+    "data_artifacts_changed": false,
+    "new_models_or_weights_loaded": false,
+    "scoring_runs": 0,
+    "training_runs": 0,
+    "ssh_connections": 0,
+    "protected_payloads_read": 0
+  }
+}

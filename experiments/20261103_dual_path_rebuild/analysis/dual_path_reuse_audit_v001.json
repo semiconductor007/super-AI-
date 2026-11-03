@@ -1,0 +1,291 @@
+{
+  "schema": "dual_path_reuse_audit.v1",
+  "reviewer": "/root/coverage19_c",
+  "date_asia_shanghai": "2026-11-03",
+  "scope": "本地只读源码、独立来源回执、资产字节身份及已有纯合成几何检查；新增本审计和stdlib资产核验辅助。未读取保护33内容或旧66混合成绩。",
+  "decision": {
+    "minimum_feasible_path": "现121原始球缓存 + 原native PTS/尺寸 → 独立G1坐标/配准 → 作者公开13台点 + 公开3D lifting → 按原帧保存证据及缺失原因；不恢复旧完整Solution。",
+    "two_heads": "本轮重训对象为known-contact条件触台/击球TCN和触台/击球/背景DS MLP；2D/3D是上游证据，不是各自一个头。两个新头均重新初始化，分类与区间定位/最终候选选择分开冻结。",
+    "can_prepare_without_e06_training": true,
+    "reusable_model_scope": "只允许作者公开table_keypoints_b2和uplifting_ours作为冻结证据模型。公开lifting内部position_head属于公开编码器，不能与旧本方事件头权重混淆。",
+    "not_ready": "尚无本轮native121的公开台点/配准/3D窗口缓存；新evidence接口、质量/缺测契约和GPU执行计划尚未冻结，当前不是可运行完整训练pipeline。"
+  },
+  "operations": {
+    "new_model_loads": 0,
+    "new_model_forwards": 0,
+    "training_runs": 0,
+    "ssh": 0,
+    "network_downloads": 0,
+    "candidate_scores": 0,
+    "protected_payload_reads_this_audit": 0,
+    "old_mixed_metric_reads_this_audit": 0,
+    "original_files_modified": 0
+  },
+  "prior_safety_audits": [
+    {
+      "path": "experiments/20261103_false_positive_refactor/analysis/selection_reuse_audit_v001.json",
+      "bytes": 13847,
+      "sha256": "a40618b479786ee2a0a5454ea5a62a40b4efe2cb19d6aa653f8953fcec3a32e2"
+    },
+    {
+      "path": "experiments/20261103_false_positive_refactor/analysis/table_reuse_audit_v001.json",
+      "bytes": 15242,
+      "sha256": "e970d2a9c7334cd6fe9fab3c45da8d7f80d1d0be67bb3713251aa5ca6aa7d16c"
+    }
+  ],
+  "public_assets": [
+    {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+      "bytes": 99028986,
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "role": "作者公开13台点Segformer++ B2；不是E06轴对齐桌框",
+      "archive_url": "https://mediastore.rz.uni-augsburg.de/get/TL7oQRStHG/",
+      "archive_member": "weights/inference_tabledetection/segformerpp_b2/model.pt",
+      "source_receipt": {
+        "path": "experiments/20261014_z_table_keypoints/analysis/weight_receipt.json",
+        "bytes": 1106,
+        "sha256": "09abdce3901a5ec3a4f5443b7355ccdf1137b625333097c2ebc3c1ed89b28f2d"
+      },
+      "loader_contract": "models.py:21-38；create_model(backbone=b2,tome_strategy=bsm_hq,out_channels=13,pretrained=False)，torch.load(weights_only=True)+strict state_dict；输入RGB归一化与resize读取checkpoint additional_info.image_resolution；未反序列化，不能声称实际resolution或实机load已验证。"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/uplifting_ours.pt",
+      "bytes": 8328966,
+      "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+      "role": "作者公开2D+13台点→3D轨迹/旋转模型；可只消费位置分支",
+      "archive_url": "https://mediastore.rz.uni-augsburg.de/get/TL7oQRStHG/",
+      "archive_member": "weights/inference_uplifting/ours/model.pt",
+      "source_receipt": {
+        "path": "experiments/20261015_z_auto_trial/analysis/weight_receipt.json",
+        "bytes": 909,
+        "sha256": "837bf192d4216e0d1a1f005236b3c4535a2c2f3b2b278e32f7ffbf390683ce70"
+      },
+      "loader_contract": "models.py:42-65；架构由additional_info(name,size,tabletoken_mode,time_rotation)重建并strict load。position.py:55-64对connectstage/large/dynamic/new的dim128、12层firststage、4层secondstage作身份门；本轮仅核源码，没有加载权重。"
+    }
+  ],
+  "public_origin_limits": [
+    "上述公开来源由已保存的作者权重下载回执、archive member、CRC与本轮完整SHA匹配支持；本轮未重新联网认证下载源。",
+    "Segformer++ vendor对应KieDani/SegformerPlusPlus commit 7fb879716c1eef6a8c8114ef519385db872b3e2f；table source对应KieDani/UpliftingTableTennis commit 1a64bf6488f3a142f733e73e8de00bfecf044b23，见20261014_z_table_keypoints/analysis/source_receipt.json。",
+    "lifting model.py追溯为旧包upstream_source_excerpt，同一字节SHA da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba；本轮确认旧包/完整manifest身份，未以网络重新验证该model.py对应的上游commit。",
+    "作者公开预训练的上游数据覆盖未独立核清；不能把公开权重身份写成零数据重叠证明。公开源码许可证文本同时保留。"
+  ],
+  "forbidden_or_nonportable_assets": [
+    {
+      "name": "E06 table_epoch4.pth",
+      "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "decision": "禁止加载/纳入本轮；旧153段训练加checkpoint选择来源不能满足当前121边界。无需用它才能得到公开台点或lifting证据。当前核验工具不打开该文件。"
+    },
+    {
+      "name": "旧contact_pair temporal_best.pth及DS导出头/归一化",
+      "decision": "禁止加载；即使某次训练仅用现121，也不能由此证明后续结构/阈值/epoch/采用未看现33；30列旧特征还依赖E03/来源/parent与旧时钟。本轮两个头从零拟合。"
+    },
+    {
+      "name": "旧Z/e06/融合/冷却硬规则",
+      "decision": "不能借恢复证据而同时恢复。质量统计、支持状态、位置值可以保存；事件存在/类别/选择规则必须本轮另冻。"
+    }
+  ],
+  "cached_2d": {
+    "raw": {
+      "path": "experiments/20261102_research_foundation/cache/server_native121_evidence_v001/S1/probe_raw_ball.jsonl",
+      "bytes": 2749432,
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f"
+    },
+    "native_index": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "bytes": 475062,
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "source_contract": [
+      {
+        "path": "experiments/20261102_research_foundation/code/baseline_inference_probe.py",
+        "bytes": 4059,
+        "sha256": "1091ccd2782968225e77272501135ed06946558fb65f3f7054c13982b421ae8f"
+      },
+      {
+        "path": "experiments/20261102_p1_time_selection/versions/pts_v001/participant/pingpang/participant/ball_detector.py",
+        "bytes": 3265,
+        "sha256": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b"
+      }
+    ],
+    "mapping": "probe input_frame_id是调用当前输入；BallDetector OUT_CHANNEL=1取3帧栈中心，故native=input_frame_id-1只映射一次；input0对应padding，prepare warmup video_id=None均排除。已输出candidate/event frame_id已是native，不能再次减一。末帧若未被中心输出覆盖，保持缺测，不能复制或补出观测。",
+    "requirements": "逐ID允许门先于payload解析；核原media SHA、完整PTS、尺寸、原球XY/置信度和冲突重复。保留全部固定921首次候选及全原轨迹；parent membership只作诊断，不入特征。不重跑球检测。",
+    "audit_limit": "本审计只核当前缓存存在/字节SHA和生产代码；不重复读候选标签、逐点轨迹或重新评分。"
+  },
+  "g1_reuse": {
+    "source_files": [
+      {
+        "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/z_auto_v001/coordinates.py",
+        "bytes": 2855,
+        "sha256": "d065fef50e585162dc10fee949cd56fd6ae04c1c2f6caf50bf5888d39208583c"
+      },
+      {
+        "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/z_auto_v001/streaming.py",
+        "bytes": 11882,
+        "sha256": "a2b143b52c14ac9dc2ea97887f3c067f99968eb58137c8c9a352eb0be55839c3"
+      },
+      {
+        "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/z_auto_v001/lk_registration.py",
+        "bytes": 6874,
+        "sha256": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489"
+      },
+      {
+        "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/z_auto_v001/motion_math.py",
+        "bytes": 2952,
+        "sha256": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5"
+      },
+      {
+        "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/z_auto_v001/engine.py",
+        "bytes": 6104,
+        "sha256": "d12bb11588ecde0ac0165eda1c0422719d0fc62eb27d9dd8d6300581af3a7a5e"
+      }
+    ],
+    "version_relation": "上述5文件v002与v001逐字节相同；本轮实际比较。",
+    "prior_synthetic_receipt": {
+      "path": "experiments/20261026_pipeline_generalization_refactor/runs/20261027_local_geometry_final/geometry_checks.json",
+      "bytes": 5388,
+      "sha256": "89ccb9078691b4a7fddc764b0600becfe96c870e14a88e8fbf2e28226446e29a"
+    },
+    "prior_checks": "55项既有合成CPU图像/观测检查passed（含真实SIFT/LK、1080等价、720/4K/非等比尺寸、native矩阵、fallback、重复转换拒绝）；本轮只读，未重跑；不是121真实几何准确率。",
+    "usable_components": "RegistrationCoordinates、RegistrationKernel、LKRegistrationKernel及RegistrationStream可在独立包显式调用，类初始化不需要旧Solution、E06或事件头。保持各模块相对导入依赖，不能误import generalization_geometry_v001.solution。",
+    "coordinate_contract": "内部灰度网格960×540对应1920×1080规范像素；G1先把原像素台点送规范空间拟合/QC，再以S^-1 H_canonical S输出native矩阵并写coordinate_contract；后续只对原球XY应用一次。残差回native是算子范数上界，并非精确重测残差；同尺寸缩放不解决视角/配准模型失配。",
+    "engine_split": "G1 engine.py evaluate显式接times，校验长度/递增/有限；native_size传注册并拒绝legacy坐标契约，构造按真实秒±0.16窗口并调用z.predict。这些数据路径可提取为新evidence函数。必须在计算/应用valley、height_pass、xy_pass与事件输出前返回原始positions+frame mapping+QC；既不调用fuse的>=10帧补报门，也不调用events的>=10帧硬冷却。",
+    "not_drop_in": "旧evaluate为全部合格raw中心建窗，最后输出规则事件；若当前只取固定921候选，则需显式center allowlist和上下文观测并集，不能直接重跑旧evaluate再把events称作学习证据。G1几何函数可复用，旧config阈值是否直接采纳须协议逐项声明，不能只因源码曾存在就宣称新121已验证。"
+  },
+  "clock_and_mask": {
+    "source_evidence": [
+      "z_auto_v001/solution.py:25-26,48以CAP_PROP_FPS及arange造时钟，必须绕开。",
+      "z_auto_v001/engine.py:48-50,66按传入times校验及切窗；参数本身支持原生PTS。",
+      "vendor/uplifting_source/uplifting/helper.py:26-27 MAX_FPS=500；model.py:53,70-74采用round(times/(1/500))的2ms旋转时间量化。",
+      "models.py:59-65对每窗times减首个真实时刻；padding mask=0、真实token=1，至少保留一个pad；position.py:19-36保持原mask转换。"
+    ],
+    "key_correction": "公开lifting(new时间编码)不要求原视频固定25FPS，也没有源码层面必须均匀输入的限制；MAX_FPS=500是内部旋转编码刻度，不是输入必须500FPS。模型是否对新采样分布可靠仍需新证据。",
+    "minimal_native_contract": "以严格递增原PTS秒切时域窗口；每token保存native frame、PTS、原像素、配准后像素、obs/registration有效mask。真实token只含可用观测时须保留真实时间间隙；长缺口不能因紧凑数组连续就当连续轨迹。定义最小左右支持、最大时间缺口和失败原因后冻结。",
+    "uniform_internal_grid_if_chosen": "若TCN或最终证据接口采用固定9槽/固定秒步长，应另记目标slot时间、nearest真实观测/early tie/每观测不重复/最大偏差及缺口mask；中心固定原candidate。送lifting的time仍须对应实际选中PTS，除非明确另冻插值重采样协议并标synthetic mask。均匀内部网格不等于重新编码输入视频或以平均FPS代替原时钟。",
+    "mask_backend": "模型mask格式分支要求至少0和1或合法加性mask；原wrapper保证len+1且至少50的padding。固定PyTorch2.1.2的全屏蔽query需保留module-local backend_compat桥，避免NaN，不全局patch torch。缺3D只代表unknown/不可用，不是台外、击球或背景。",
+    "units": "2D XY是native像素；归一化按width/height。raw predicted xyz单位米、原点坐标语义由公开table_points约定；旧wrapper输出(.7625-y,x+1.37,z-.76)，旧engine还减球半径.02得z_bottom。保存raw_xyz与显式transform；不要把z=0当触台真值或把这些偏置埋在特征。导数须除真实秒，旧feature fps/(h-g)、2帧支持及10帧距离不可原样移植。"
+  },
+  "dependencies": {
+    "archive": {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/z_auto_v001/runtime_dependencies.zip",
+      "bytes": 2262399,
+      "sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2"
+    },
+    "packages_from_metadata": [
+      {
+        "Name": "addict",
+        "Version": "2.4.0"
+      },
+      {
+        "Name": "antlr4-python3-runtime",
+        "Version": "4.9.3"
+      },
+      {
+        "Name": "einops",
+        "Version": "0.8.1"
+      },
+      {
+        "Name": "markdown-it-py",
+        "Version": "3.0.0"
+      },
+      {
+        "Name": "mdurl",
+        "Version": "0.1.2"
+      },
+      {
+        "Name": "omegaconf",
+        "Version": "2.3.0"
+      },
+      {
+        "Name": "platformdirs",
+        "Version": "4.3.8"
+      },
+      {
+        "Name": "Pygments",
+        "Version": "2.19.2"
+      },
+      {
+        "Name": "rich",
+        "Version": "13.9.4"
+      },
+      {
+        "Name": "tomesd",
+        "Version": "0.1.3"
+      },
+      {
+        "Name": "yapf",
+        "Version": "0.43.0"
+      },
+      {
+        "Name": "packaging",
+        "Version": "26.0"
+      },
+      {
+        "Name": "PyYAML",
+        "Version": "6.0.3"
+      },
+      {
+        "Name": "tqdm",
+        "Version": "4.70.1"
+      },
+      {
+        "Name": "tomli",
+        "Version": "2.5.0"
+      },
+      {
+        "Name": "colorama",
+        "Version": "0.4.6"
+      }
+    ],
+    "native_runtime_needed": [
+      "existing torch (previous server2.1.2+cu118)",
+      "numpy1.26.4 (previous server)",
+      "OpenCV with SIFT/LK",
+      "scipy.optimize.minimize for Gaussian keypoint decoding",
+      "PyAV continuous native decode",
+      "CUDA and model-compatible attention operations"
+    ],
+    "constraints": "复用现有依赖ZIP和vendor，不升级系统torch/numpy/ONNX/TRT；Python环境与真实imports/strict load/CUDA当前本轮未测试。原models.dependencies会读旧config，新独立loader应直接锁依赖SHA/显式构造参数，不通过旧继承链加载权重。",
+    "position_optimization": "contact_position_v001/position.py可作为只算firststage位置的结构来源；其源/权重/配置/eval身份门与full前向等价仍需独立最小验证，不能把它说成接触位置修正。首批可先保留完整公开模型返回值，避免把优化与证据重建混为一因。"
+  },
+  "missing_actual_assets": [
+    "本轮121的原RGB输入身份绑定到台点前向的收据",
+    "原13台点XY/heat峰值/可见性、reference原帧/PTS及geometry QC",
+    "按G1原像素契约生成的逐所需观测注册矩阵、失败原因/残差",
+    "固定候选窗口的token frame/PTS/mask、raw XYZ和坐标转换收据",
+    "以当前两头训练需求冻结的共享特征schema、区间监督/背景资格和fold-local归一化",
+    "当前环境实际加载/首轮/稳定模型、CPU配准与峰值GPU/CPU成本"
+  ],
+  "minimum_next_gpu_batch": {
+    "purpose": "只缓存公开台点+3D上游证据，仍不评分旧规则/不训练旧头；新头训练另冻。",
+    "input_assets": "固定921首次候选与允许121媒体19778原帧、现球raw/native index，原媒体不变；仅打包两作者权重+必需source/vendor/依赖ZIP/新审查后evidence helper，不打包旧E06/TCN/DS权重或GT到取证进程。",
+    "stages": [
+      "本地冻结适配/缺口/coordinate schema与合成边界检查，封包全SHA；服务器再按AGENTS核环境/占用，不安装。",
+      "先固定10个family各一个既有smoke候选，不看输出选样；连续解码核PTS/尺寸/RGB，公开台点加载/推理、G1注册、lifting shape/有限性/native映射核验。",
+      "smoke通过后同一受限进程对其余固定候选取证；按video解码、reference台点和registration结果复用；严禁重复推理同一候选只为挑更好结果。",
+      "以source/runtime/weights/media/PTS/candidate hashes封存原始证据，失败/无台点/注册失败/上下文不足都保存unknown；不应用旧10帧门。"
+    ],
+    "work_budget_basis": "若沿用每video最多5个预定reference，可限定121×5=605次台点前向上界；若每候选一个窗口则最多921个lifting窗口（可batch，不等于921次模型调用）。若最终冻结9个真实观测槽，上下文注册并集最多8289个候选token位置再加reference，实际去重计数执行前给出；若采取变长窗口应另给限额，不能沿用此9槽上界。",
+    "cost_caution": "本轮完整121 GPU/配准墙钟未测，不给无依据分钟承诺。台点Gaussian解码、CPU SIFT fallback和decode可能占主要时间；首批必须分别计decode、台点load/forward/decode、注册、lifting load/forward、序列化、总墙钟及峰值资源，GPU计时同步。旧15完整链耗时若引用只能作输入/模型/CPU链均不同的粗参，本审计未读取或复用其成绩/耗时。",
+    "no_runner_created": true
+  },
+  "asset_validation": {
+    "path": "experiments/20261103_dual_path_rebuild/runs/assets_v001/receipt.json",
+    "bytes": 29155,
+    "sha256": "f0fae1b86ecf02987a528981ce18b285937fbf2df6b84f08aca1b1d18af8adc8",
+    "passed": true,
+    "assets_verified": 61,
+    "source_syntax_checks": 56,
+    "public_weights_verified": 2,
+    "dependency_zip_crc_passed": true,
+    "wall_seconds": 0.6301407999999356,
+    "started_utc": "2026-11-03T04:48:17.685928+00:00",
+    "finished_utc": "2026-11-03T04:48:18.316054+00:00",
+    "checker": {
+      "path": "experiments/20261103_dual_path_rebuild/code/check_reusable_assets.py",
+      "bytes": 9146,
+      "sha256": "10c7e6202c550735e7dcbdce63dad520956f63d9599f20272117d552c54ed588"
+    },
+    "command": "C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe -B experiments/20261103_dual_path_rebuild/code/check_reusable_assets.py --workspace D:/mCloudDownload --output D:/mCloudDownload/experiments/20261103_dual_path_rebuild/runs/assets_v001",
+    "meaning": "仅字节/语法/ZIP CRC通过；不等于模型加载、GPU兼容、3D有效率或训练就绪。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "dual_head_structure_checks_start.v1",
+  "started_at_utc": "2026-11-03T04:48:10.193045+00:00",
+  "source_sha256": {
+    "code/check_heads.py": "08925e04e283c42490defeef6f2745a4435e1b7fbbc7d80074e01b6bc0e8ab8d",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/__init__.py": "953795e30e3c20489b0ade6d744bc2a3eb167e41cc67d2582daebc5f921276dd",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/losses.py": "083c656b20294de2717105c210175df63959d5374f50c5bd9a94314766749b3f"
+  },
+  "command_argv": [
+    "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+    "-B",
+    "D:\\mCloudDownload\\experiments\\20261103_dual_path_rebuild\\code\\check_heads.py",
+    "--output",
+    "experiments/20261103_dual_path_rebuild/runs/head_checks_v001"
+  ],
+  "cwd": "D:\\mCloudDownload",
+  "seed": 20261103,
+  "scope": "Random synthetic CPU forwards and analytic/backward checks only; no fitting or real data.",
+  "old_tcn_classes": [
+    "racket_hit",
+    "landing"
+  ],
+  "new_tcn_classes": [
+    "table_contact",
+    "racket_hit"
+  ],
+  "new_mlp_classes": [
+    "table_contact",
+    "racket_hit",
+    "background"
+  ],
+  "class_order_changed_for_fresh_training": true,
+  "old_weights_loaded": false,
+  "feature_dimensions_and_time_window_frozen": false
+}

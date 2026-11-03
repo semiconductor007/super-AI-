@@ -1,0 +1,111 @@
+{
+  "schema": "dual_head_structure_source_audit.v1",
+  "reviewer": "/root/coverage19_a",
+  "scope": "Read-only source/protocol audit followed by authorized fresh architecture and loss preparation. No old weights, mixed historical scores, protected video/label/feature/output/error contents or real training data loaded.",
+  "new_structure_receipt": "experiments/20261103_dual_path_rebuild/runs/head_checks_v001/receipt.json",
+  "new_structure_receipt_sha256": "60e3990208774b0c3c1ac4bc41d7947fdb72c175e1cc6f661863a6bd02354690",
+  "source_files": [
+    {
+      "path": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/contact_pair_v001/models.py",
+      "sha256": "f0082ed95944806b626c18abea0ece33f441a5d738019eb78b5ee33cb3c7058b",
+      "used_for": "TCN architecture only: projection, residual dilated convolutions and frame logits"
+    },
+    {
+      "path": "experiments/20261016_event_verifier/versions/v001/participant/pingpang/participant/event_verifier_v001/interval_loss.py",
+      "sha256": "177ef2c3b197df32221e5a0eed59ff7ed0ccbb001dbb563375b6f95d01466c98",
+      "used_for": "Uniform marginal likelihood over distinct compatible interval assignments"
+    },
+    {
+      "path": "deepseek_audit/experiments/20261020_existence_head/code/c1_existence.py",
+      "sha256": "7c91b762b383bd79e0d8618ae7daece258e057db4043c35f59f6d4766abf016f",
+      "used_for": "Three-class MLP structure and read-only training-source review; historical script was not run"
+    },
+    {
+      "path": "experiments/20261016_event_verifier/protocol.json",
+      "sha256": "d0ae09a2109298e72ce1db4dff1775dd4a51c537f2ecf2b7865d55e0d8076a20",
+      "used_for": "Original TCN training/sampling protocol, not a newly adopted training plan"
+    }
+  ],
+  "tcn": {
+    "old_structure": "30 -> 32 pointwise Conv1d; three 32 -> 32 kernel-3 convolutions with dilation/padding 1,2,4 and residual SiLU; pointwise 32 -> 2 logits",
+    "parameters_at_input30": 10370,
+    "receptive_field_steps": 15,
+    "causal": false,
+    "old_class_order": ["racket_hit", "landing"],
+    "new_class_order": ["table_contact", "racket_hit"],
+    "class_order_change": "Intentional unified new class IDs. This is fresh initialization/retraining preparation; no old checkpoint is loaded or interpreted under the new order.",
+    "old_task": "Conditional hit-versus-landing classification on annotated contact intervals; no background supervision or standalone event-existence probability",
+    "old_runtime_policy": "Use opposite high conditional classes to perform supported mutually unique one-for-one candidate substitution, preserving output count and other spacing exclusions",
+    "runtime_source": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/contact_pair_v001/runtime.py",
+    "selection_source": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/contact_pair_v001/selection.py",
+    "old_training_source": "experiments/20261016_event_verifier/code/train.py",
+    "old_training": {
+      "roles_loaded_for_feature_training": ["train", "development"],
+      "confirmation_feature_files_loaded_by_pilot": 0,
+      "normalization": "Only supervised training segments, including their full feature timelines; standard deviation floor 0.1",
+      "epochs_in_protocol": 80,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "gradient_clip": 1.0,
+      "device": "cpu",
+      "checkpoint_selection": "Minimum development mean segment conditional NLL; first epoch wins equal values",
+      "source_boundary_warning": "Historical cache index is parsed wholesale before per-record role filtering; do not rerun on a mixed index under the current read boundary. Rebuild an allowed121-only index first."
+    }
+  },
+  "ds_threeclass": {
+    "old_structure": "30 -> 64 Linear/ReLU -> 3 Linear logits",
+    "parameters_at_input30": 2179,
+    "new_structure": "input_dim -> 64 Linear/ReLU -> 3, fresh initialization",
+    "classes": ["table_contact", "racket_hit", "background"],
+    "not_the_same_as": "The historical 30-64-64-1 binary existence MLP, or the new 45-dimensional linear classifier",
+    "old_training": {
+      "split_roles": "88 train, 33 development; confirmation feature files skipped in the feature-loading loop",
+      "normalization": "Training-role feature rows only; standard deviation floor 0.1",
+      "positive_labels": "Eligible, sampling-supported landing/hit canonical frames; overlapping opposite classes excluded",
+      "background_rule": "Observed non-unknown canonical frames outside +/-3-frame neighborhoods of eligible contacts",
+      "epochs": 400,
+      "optimizer": "AdamW",
+      "learning_rate": 0.003,
+      "weight_decay": 0.001,
+      "loss": "Cross entropy with inverse training class-frequency weights",
+      "checkpoint_selection_in_this_script": "Final state after 400 epochs, not best development epoch",
+      "source_boundary_warning": "The script loads the entire mixed prepared/dataset.json before role filtering. It must not be run directly under current restrictions."
+    },
+    "old_runtime_policy": "Delete only when z_known <= 0 and P(racket_hit) > P(landing); background score does not directly trigger this default policy",
+    "runtime_source": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/ds_unified_v001/gate.py",
+    "runtime_order": "TCN one-for-one substitution, then DS deletion, then static final filtering",
+    "weight_lineage_limit": "Training script writes AUD while export script reads EXPH. Checkpoint-to-export copy chain and subsequent rule-selection provenance remain unverified; no old scores were opened to resolve this."
+  },
+  "old_feature_contract": {
+    "source": "experiments/20261026_pipeline_generalization_refactor/versions/v002/participant/pingpang/participant/contact_pair_v001/features.py",
+    "dimension": 30,
+    "dependencies": ["raw ball observations and confidence/missingness", "frame/FPS-based velocity and turn", "E06 table prior", "Z model center and interior-window observations", "E03 score", "candidate-source flags", "parent_selected"],
+    "old_extraction": "25 Hz target sampling by nearest original PTS within 20 ms, cut unsampled gaps; feature velocity/gap calculations still use frame differences and FPS",
+    "migration": "Do not zero-fill unavailable E03/table/Z columns or reuse old normalizers as if semantics matched. Fresh head input_dim is configurable; final new features and time window remain unfrozen."
+  },
+  "new_loss_contract": {
+    "axis": "Inclusive zero-based indices on the actual input/logit row axis; no implicit source-frame shift or nominal-FPS mapping",
+    "mask": "Caller-supplied explicit bool usable-observation AND usable-supervision mask; unknown/missing rows excluded",
+    "intervals": "All legal rows participate in marginalization; no midpoint hard label",
+    "conflicts": "Distinct row assignments for overlapping events. If no compatible assignment exists, exclude the entire connected group; all-excluded loss calls raise",
+    "new_training_implemented": false,
+    "normalization_fit_implemented": false
+  },
+  "minimum_next_steps_not_executed": [
+    "Freeze an allowed121-only native-time feature/label-axis contract and source-family splits. Unknown, missing and overlap exclusions must be explicit before fitting.",
+    "Train heads from scratch with train-only normalization. If using outer held-out families, choose checkpoints only inside the outer training partition or fix epoch count in advance.",
+    "Keep conditional TCN scores distinct from event-existence evidence; evaluate the three-class MLP separately before combining policies.",
+    "A post-hoc deletion alone cannot restore a candidate already suppressed by last_emit. Replaying a pre-emission or buffered decision requires a separately frozen state-transition policy.",
+    "Retain original-frame/XY identity and distinguish one false preceding contact from two genuine close contacts; old one-for-one substitution cannot recover both events by itself."
+  ],
+  "actual_operations": {
+    "old_weights_loaded": 0,
+    "real_model_inference_calls": 0,
+    "optimizer_updates": 0,
+    "training_runs": 0,
+    "ssh_connections": 0,
+    "synthetic_checks_passed": 30,
+    "runtime_integrated": false
+  }
+}

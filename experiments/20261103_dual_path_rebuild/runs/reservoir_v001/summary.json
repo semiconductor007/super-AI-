@@ -1,0 +1,62 @@
+{
+  "schema": "candidate_reservoir_summary.v1",
+  "completed": true,
+  "videos": 121,
+  "native_frames": 19778,
+  "raw_rows_including_warmup": 19779,
+  "runtime_observation_rows": 19778,
+  "padding_rows": 121,
+  "nonpadding_observation_slots": 19657,
+  "candidates": 921,
+  "parent_members": 799,
+  "not_emitted_minimum_gap": 122,
+  "center_qualification_counts": {
+    "reserved_boundary": 84,
+    "table_contact": 472,
+    "racket_hit": 169,
+    "background_provisional": 117,
+    "excluded_unknown_center": 68,
+    "excluded_table_racket_overlap": 11
+  },
+  "center_eligible": 758,
+  "availability": {
+    "process_frame_recorded_media_time": 914,
+    "finish_only_exact_media_time_unknown": 7
+  },
+  "camera_families": 10,
+  "lofo_folds": 10,
+  "source_dataset_protocol_sha256": "cca192da87e160b464d98f15307612e98d15bd5cbd009c29aa850c0e9daf79a4",
+  "code_sha256": "fd88afb2ed329cd9d7a793227f656633d7c444b1338c59b1c68254ff8985223f",
+  "independent_artifact_reload": "passed",
+  "data_leakage_boundary": "Runtime observations/candidates contain no targets, group or parent selection fields; separate metadata and training paths are not model inputs",
+  "training_interfaces": {
+    "center": "training/center_targets.jsonl: frozen center qualification only, no new context eligibility",
+    "full_timestep": "training/timeline.json: unchanged 121 native intervals/unknown; separate target construction remains to be frozen"
+  },
+  "not_done": [
+    "No final two-head input or 45-dimensional feature matrix",
+    "No normalization/model training/scoring",
+    "No 3D evidence or new candidate generation",
+    "No cooldown repair or online latency guarantee",
+    "921 is the current 2D anchor subset, not coverage of all true contacts"
+  ],
+  "model_runs": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh": 0,
+  "protected_payloads_read": 0,
+  "local_only": [
+    "runtime/",
+    "metadata/",
+    "training/",
+    "raw/",
+    "splits/"
+  ],
+  "shareable": [
+    "summary.json",
+    "manifest.json",
+    "run_status.json",
+    "synthetic_checks.json",
+    "source/verified_inputs.json"
+  ]
+}

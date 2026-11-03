@@ -1,0 +1,75 @@
+{
+  "schema": "dual_heads_independent_review.v1",
+  "reviewed_at_utc": "2026-11-03T04:50:43.758419+00:00",
+  "reviewer": "/root/coverage19_b",
+  "method": "Read-only source and saved receipt review; independently recomputed source/receipt/start hashes. No model execution, test rerun, fitting, real data or protected payload reading in this review.",
+  "conclusion": "No blocking issue for the present architecture/loss-interface preparation. This is not approval or readiness for real fitting or runtime deployment.",
+  "blocking_findings": [],
+  "training_ready": false,
+  "runtime_ready": false,
+  "source_sha256": {
+    "code/check_heads.py": "08925e04e283c42490defeef6f2745a4435e1b7fbbc7d80074e01b6bc0e8ab8d",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/__init__.py": "953795e30e3c20489b0ade6d744bc2a3eb167e41cc67d2582daebc5f921276dd",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/losses.py": "083c656b20294de2717105c210175df63959d5374f50c5bd9a94314766749b3f"
+  },
+  "check_receipt_sha256": "60e3990208774b0c3c1ac4bc41d7947fdb72c175e1cc6f661863a6bd02354690",
+  "check_count": 30,
+  "identity_chain": {
+    "current_sources_match_start_and_end": true,
+    "receipt_matches_run_status": true,
+    "start_receipt_hash_matches": true,
+    "exit_code": 0
+  },
+  "reviewed_contracts": [
+    {
+      "topic": "Legal interval supervision",
+      "source": "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/losses.py",
+      "lines": [
+        36,
+        107
+      ],
+      "finding": "Inclusive row-index intervals retain only explicit True legal rows. Ineligible/no-legal events are excluded; they are not background. Overlapping events require distinct legal rows; impossible groups are excluded. Assignment overflow raises without truncation. No midpoint, native-frame shift or FPS conversion."
+    },
+    {
+      "topic": "Loss and gradients",
+      "source": "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/losses.py",
+      "lines": [
+        110,
+        152
+      ],
+      "finding": "Uses class log-softmax and log-sum-exp of complete compatible assignments with uniform assignment prior, divided by event count. Rechecks assignment mask/class/order and refuses no-supervision cases. Saved tests include hand-calculated interval and overlap loss and zero logit gradient for masked/unlabelled rows."
+    },
+    {
+      "topic": "Class order",
+      "source": "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/models.py",
+      "lines": [
+        10,
+        20
+      ],
+      "finding": "New TCN order is table_contact,racket_hit; MLP order is table_contact,racket_hit,background. This intentionally reverses old TCN hit,landing semantics; fresh weights only. Existing new center sidecar 0/1/2 order is compatible, but interval builder must explicitly map names to class indices."
+    },
+    {
+      "topic": "Context and latency",
+      "source": "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/models.py",
+      "lines": [
+        38,
+        69
+      ],
+      "finding": "Symmetric residual k3/dilation1,2,4 TCN has 15 input-step receptive field, up to seven future input steps. Receipt gradient support rows5..19 for center12 confirms noncausal use. No physical time duration or zero-delay/online claim is made. MLP is row-independent but may inherit future context from its eventual input features."
+    }
+  ],
+  "nonblocking_limits_before_future_integration": [
+    "legal_frame_mask is caller-supplied usable-observation AND usable-supervision; current tests do not prove a future native/PTS-grid target builder constructs it correctly. Full-timestep safe timeline and 921-center classification sidecar remain different interfaces.",
+    "Masked-row zero gradient is a statement about loss logits. A symmetric TCN may still use observation features at such rows as context for a legal output; this must not be confused with using unknown labels as targets or claiming zero input gradient.",
+    "Input step duration, missing-observation representation, boundary padding acceptance and final feature schema are not frozen. Do not convert seven steps into seven native frames or a fixed millisecond latency before that protocol is defined.",
+    "At integration, candidate availability must include feature/head future context or finish_video flushing. Existing first-qualification availability alone is insufficient; batches/windows must not mix videos or train/held-out source families.",
+    "The conditional TCN loss provides no event-existence/background supervision outside supplied events. This module does not implement MLP background targets, loss weighting, normalization, optimization, selection or cooldown. Those remain a separate training/runtime protocol."
+  ],
+  "modified_files": [
+    "analysis/heads_independent_review_v001.json"
+  ],
+  "tests_run_by_reviewer": 0,
+  "training_runs": 0,
+  "ssh": 0
+}

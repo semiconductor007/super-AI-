@@ -1,0 +1,215 @@
+{
+  "schema": "dual_head_structure_checks.v1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "explicit_unified_class_order",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "old_architecture_parameter_counts",
+      "passed": true,
+      "evidence": {
+        "tcn_input30": 10370,
+        "mlp_input30": 2179
+      }
+    },
+    {
+      "name": "configurable_input_dimension_counts",
+      "passed": true,
+      "evidence": {
+        "tcn_input5": 9570,
+        "mlp_input45": 3139,
+        "dimensions_are_synthetic_only": true
+      }
+    },
+    {
+      "name": "nonpositive_input_dim_rejected",
+      "passed": true,
+      "rejection": "input_dim must be a positive integer"
+    },
+    {
+      "name": "bool_input_dim_rejected",
+      "passed": true,
+      "rejection": "input_dim must be a positive integer"
+    },
+    {
+      "name": "tcn_frame_axis_preserved",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "tcn_batch_independence",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "transposed_feature_axis_rejected",
+      "passed": true,
+      "rejection": "Empty input or last dimension differs from input_dim"
+    },
+    {
+      "name": "integer_features_rejected",
+      "passed": true,
+      "rejection": "Head input must be finite floating-point features"
+    },
+    {
+      "name": "nonfinite_features_rejected",
+      "passed": true,
+      "rejection": "Head input must be finite floating-point features"
+    },
+    {
+      "name": "tcn_symmetric_fifteen_step_receptive_field",
+      "passed": true,
+      "evidence": {
+        "center_row": 12,
+        "gradient_support_rows": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "future_context_used": true,
+        "causal": false
+      }
+    },
+    {
+      "name": "mlp_leading_axes_preserved",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "mlp_rows_do_not_mix",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "mlp_finite_nonzero_gradients",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "interval_keeps_all_legal_rows_without_midpoint",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "interval_uniform_marginal_probability",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "masked_and_unlabelled_rows_have_zero_logit_gradient",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "masked_row_values_do_not_affect_loss",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "interval_logit_axis_swap_rejected",
+      "passed": true,
+      "rejection": "Logit frame/class axes differ from prepared targets"
+    },
+    {
+      "name": "overlapping_events_use_distinct_compatible_assignments",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "overlap_marginal_matches_joint_hand_calculation",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "conflicting_singleton_events_excluded_not_forced",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "all_conflicting_supervision_refused",
+      "passed": true,
+      "rejection": "No eligible interval supervision or inconsistent mask"
+    },
+    {
+      "name": "unknown_missing_and_ineligible_are_excluded",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "all_excluded_supervision_refused",
+      "passed": true,
+      "rejection": "No eligible interval supervision or inconsistent mask"
+    },
+    {
+      "name": "out_of_axis_interval_rejected",
+      "passed": true,
+      "rejection": "Event interval lies outside the logit frame axis"
+    },
+    {
+      "name": "non_boolean_mask_rejected",
+      "passed": true,
+      "rejection": "legal_frame_mask must contain explicit bool values and be nonempty"
+    },
+    {
+      "name": "assignment_limit_refused_without_truncating",
+      "passed": true,
+      "rejection": "Interval assignment count exceeds the explicit safety limit"
+    },
+    {
+      "name": "illegal_assignment_rejected_at_loss_boundary",
+      "passed": true,
+      "rejection": "Assignment uses an illegal, missing or out-of-interval row"
+    },
+    {
+      "name": "tcn_interval_loss_finite_gradients",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "checks_passed": 30,
+  "environment": {
+    "python": "3.10.20",
+    "executable": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+    "torch": "2.1.2+cpu",
+    "cuda_build": null,
+    "device": "cpu",
+    "threads": 2,
+    "mkldnn_enabled": false
+  },
+  "parameter_counts": {
+    "TCN_D30": 10370,
+    "MLP_D30": 2179,
+    "TCN_D5_synthetic": 9570,
+    "MLP_D45_synthetic": 3139
+  },
+  "source_sha256": {
+    "code/check_heads.py": "08925e04e283c42490defeef6f2745a4435e1b7fbbc7d80074e01b6bc0e8ab8d",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/__init__.py": "953795e30e3c20489b0ade6d744bc2a3eb167e41cc67d2582daebc5f921276dd",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001/losses.py": "083c656b20294de2717105c210175df63959d5374f50c5bd9a94314766749b3f"
+  },
+  "source_hashes_unchanged": true,
+  "start_receipt_sha256": "a018811fd1f39ef6f44e01a01bf54961c2f17947ed8a53e58b8db316992dab3f",
+  "elapsed_seconds": 4.326823299983516,
+  "finished_at_utc": "2026-11-03T04:48:14.510022+00:00",
+  "training_runs": 0,
+  "optimizer_updates": 0,
+  "old_weights_loaded": false,
+  "real_data_read": false,
+  "runtime_integrated": false
+}

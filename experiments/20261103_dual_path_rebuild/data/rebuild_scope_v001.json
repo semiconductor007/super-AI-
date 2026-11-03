@@ -1,0 +1,81 @@
+{
+  "schema": "dual_path_rebuild_scope.v1",
+  "date_asia_shanghai": "2026-11-03",
+  "stage": "local_structures_and_evidence_preparation",
+  "parent_commit": "7624ba91ca0d600695d8427a70ef82aac5d22cda",
+  "parent_entry": "participant.p1_pts_parallel:Solution",
+  "user_direction": "Prioritize rebuilding the historical 2D/3D evidence paths and both learned event heads on the current development pool; interleave new ideas and measured speed work.",
+  "data_roles": {
+    "development": "121 videos: former train88 plus former development33",
+    "protected": "Original confirmation33; IDs only for exclusion, no content or old aggregate results used for development",
+    "public15": "Exposed development regression; not independent evaluation or sole model-selection source",
+    "grouping": "Reuse the current ten approximate source/camera families; preserve whole-video membership. These groups do not prove complete independent source separation."
+  },
+  "this_round": {
+    "candidate_reservoir": "Retain all fixed 921 first qualifying 2D candidates, including 122 not emitted by the parent; preserve all aligned native ball observations separately",
+    "supervision": "Keep labels and unknown intervals separate from observation inputs. Center classification eligibility is not full-sequence interval supervision or an inference gate.",
+    "models": "Reuse the verified TCN and three-class MLP architectures as parameterized structures, with newly initialized weights only for synthetic interface checks",
+    "loss": "Prepare interval supervision without assigning an arbitrary exact contact frame inside the annotation interval",
+    "assets": "Hash and inspect reusable public table-keypoint/3D assets without loading old team-trained table or event-head checkpoints",
+    "training_runs": 0,
+    "gpu_runs": 0,
+    "server_connections": 0,
+    "runtime_adoption": false,
+    "default_entry_changes": false
+  },
+  "implementation_rules": [
+    "Map the raw detector's middle-frame observation to native input_frame-1 exactly once; discard padding. Existing event frames are already native.",
+    "Use native PTS and image dimensions. No fixed-25-FPS or 1080p admission, and no transformed video substituted for the official input.",
+    "If a pretrained 3D model requires a fixed internal time grid, document that separate model-input contract, mappings and gap treatment before implementing it. Do not use average FPS as actual elapsed time.",
+    "Keep candidate generation, evidence extraction, event type decisions, contact localization and final conflict resolution separately inspectable.",
+    "Removing an already-emitted false positive alone does not recover a candidate discarded by the earlier cooldown. Preserve rejected candidates for a separately evaluated selection redesign.",
+    "Do not fill missing old E03/3D/table features with zeros and call that pretrained-weight compatibility. Missing evidence must have explicit validity and quality semantics.",
+    "Keep video IDs, group labels, GT and parent selection out of learned observation features; parent membership belongs to diagnostics/controlled comparisons.",
+    "Do not reuse the old team-trained table_epoch4 asset whose historical training and selection covered the current protected pool.",
+    "A missing 3D result must not automatically become a global racket-hit deletion rule. Reliability and neutral fallback require separate validation."
+  ],
+  "three_dimensional_failure_and_fallback": {
+    "user_clarification": "The old 3D path failed on many videos, earlier attempts did not solve it, and the final chain deliberately used fallback logic. Reliable fallback remains a required part of the rebuild; making 3D succeed everywhere is not a prerequisite.",
+    "historical_layers": [
+      "No usable 3D reference or window: retain the 2D path; old Z-primary fusion was conditional on available evidence.",
+      "Old final three-class head: delete only when candidate z_known<=0 AND P(racket_hit)>P(table_contact); this was not a background veto or an unconditional all-video classifier."
+    ],
+    "required_behavior": [
+      "Retain 2D observations and eligible 2D supervision when 3D is unavailable. Do not restrict training or evaluation to videos with successful geometry.",
+      "Distinguish a whole-video reference failure from per-window registration/context/3D unavailability, recording reasons at the correct granularity.",
+      "Not yet extracted is not the same as an attempted 3D failure. The current reservoir has no actual 3D outcome labels.",
+      "Missing 3D values have explicit availability/quality masks; no numeric placeholder is interpreted as measured zero height, and no legacy checkpoint compatibility is inferred from matching dimensions.",
+      "Evaluate the 2D fallback on every video, then test the conditional benefit and cost of available 3D evidence. Report available/unavailable subsets and source groups, without dropping failed cases.",
+      "2D-only feature and training preparation can proceed independently; do not wait for every 3D case to become successful. The final joint feature contract still must be frozen before fitting joint heads."
+    ],
+    "new_fallback_gate": "Not yet frozen or trained; reuse the old task and missing-evidence safeguards, then validate a newly trained gate on current121. Do not automatically copy old thresholds/weights or claim old fallback effectiveness transfers."
+  },
+  "next_stages": [
+    {
+      "stage": "native_2d_3d_feature_contract",
+      "done_when": "Public asset identities, native-time model-input conversion, spatial mapping, reliability/unknown masks, temporal context and measured evidence-extraction budget are fixed and verified. Final feature dimension is not fixed by this preparation round."
+    },
+    {
+      "stage": "grouped_retraining_and_ablation",
+      "done_when": "Freeze input features, interval and background supervision, fold-local normalization, optimization/checkpoint-selection policy and event-selection rules before fitting. Generate held-out-family predictions for individual heads and their combination, including an all-video 2D fallback arm and a conditional 3D-evidence arm. No checkpoint or normalization is selected using protected33."
+    },
+    {
+      "stage": "complete_runtime_comparison",
+      "done_when": "Only a supported candidate receives an explicit isolated runtime entry. Compare against unchanged P1 with the same inputs; report development event/coordinate changes by source, public15 separately, completeness and actual end-to-end cost. Consider parallelism at this stage's measured bottleneck."
+    }
+  ],
+  "evaluation_decisions_not_yet_frozen": [
+    "Final feature channels and time window",
+    "Reliable geometry acceptance and fallback",
+    "Training epochs, optimizer, checkpoint selection and seeds",
+    "Candidate substitution, deletion and two-real-contact coexistence rules",
+    "Quantitative adoption gate balancing added detections, false positives, lost detections and measured cost"
+  ],
+  "claims": {
+    "accuracy_improvement": "not measured",
+    "generalization_improvement": "not established",
+    "independent_test": false,
+    "complete_training_pipeline_ready": false,
+    "server_batch_ready": false
+  }
+}
