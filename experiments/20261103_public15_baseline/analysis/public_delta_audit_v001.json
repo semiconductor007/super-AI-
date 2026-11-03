@@ -1,0 +1,138 @@
+{
+  "schema": "public15_exact_delta.v1",
+  "common_predictions": 106,
+  "common_prediction_classes": {
+    "tp": 60,
+    "fp": 41,
+    "ignored": 5
+  },
+  "unchanged_videos": 12,
+  "common_matched_frame_xy_and_pairing_identical": true,
+  "previous_gt_hits_preserved": 60,
+  "gt_hits_added": [
+    [
+      "v000095",
+      79
+    ],
+    [
+      "v000095",
+      81
+    ],
+    [
+      "v000106",
+      92
+    ]
+  ],
+  "gt_hits_lost": [
+    [
+      "v000095",
+      82
+    ]
+  ],
+  "changes": [
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "removed": [
+        {
+          "frame_id": 192,
+          "kind": "fp"
+        }
+      ],
+      "added": [
+        {
+          "frame_id": 170,
+          "kind": "fp"
+        },
+        {
+          "frame_id": 185,
+          "kind": "fp"
+        }
+      ],
+      "official": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 2
+      },
+      "p1": {
+        "tp": 4,
+        "fp": 6,
+        "fn": 2
+      }
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "removed": [
+        {
+          "frame_id": 178,
+          "kind": "tp"
+        }
+      ],
+      "added": [
+        {
+          "frame_id": 106,
+          "kind": "fp"
+        },
+        {
+          "frame_id": 141,
+          "kind": "tp"
+        },
+        {
+          "frame_id": 170,
+          "kind": "tp"
+        }
+      ],
+      "official": {
+        "tp": 12,
+        "fp": 2,
+        "fn": 3
+      },
+      "p1": {
+        "tp": 13,
+        "fp": 3,
+        "fn": 2
+      }
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "removed": [
+        {
+          "frame_id": 128,
+          "kind": "fp"
+        }
+      ],
+      "added": [
+        {
+          "frame_id": 119,
+          "kind": "tp"
+        },
+        {
+          "frame_id": 133,
+          "kind": "fp"
+        }
+      ],
+      "official": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 4
+      },
+      "p1": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 3
+      }
+    }
+  ],
+  "interpretation": "Net TP gain does not mean all prior TP survived. Different matched-only averages do not imply common-output coordinate degradation.",
+  "inputs": {
+    "runs\\server_public15_v001\\extracted\\runs\\public15_v001\\S0\\predictions.jsonl": "92e828f0d1e7230d19f35f00e47d2e3f24e5cd69e07f60da5c6299a2bbfd3f8f",
+    "runs\\evaluation_v001\\official_public_score.json": "26d4a71f8fe8aa7e83560044a827ed81d2fcbeeac61f2c2a83a0ef9d95afdc36",
+    "runs\\server_public15_v001\\extracted\\runs\\public15_v001\\S1\\predictions.jsonl": "9e42c0ba8dfc9de5d1fa76c521207507a7e0157e402c33235de6a5f8d43383ff",
+    "runs\\evaluation_v001\\p1_public_score.json": "63074aa368d65f73d187e2dc571338827108863fcdb8ae3403133094ba24f79a"
+  },
+  "script_sha256": "215eb44e94c24ee36a3409f15d08d9a15de55b08bbbb41b88bd04f10f57d34c6",
+  "model_calls": 0,
+  "training_runs": 0
+}

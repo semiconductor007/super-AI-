@@ -1,0 +1,58 @@
+{
+  "commands": {
+    "S0": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\version\\participant\\pingpang\\run.py",
+      "--input",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\input",
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\plan\\S0",
+      "--solution",
+      "participant.solution:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "300"
+    ],
+    "S1": [
+      "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\version\\participant\\pingpang\\run.py",
+      "--input",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\input",
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\plan\\S1",
+      "--solution",
+      "participant.p1_pts_parallel:Solution",
+      "--decoder",
+      "gpu",
+      "--timeout-sec",
+      "300"
+    ]
+  },
+  "arm_order": [
+    "S0",
+    "S1"
+  ],
+  "engine_source": "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\server_only_engine_reference\\8.6.1\\NVIDIA GeForce RTX 4090\\ball-85e496496855.engine",
+  "engine_sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+  "runtime_files_verified": 57,
+  "input_media_verified": 15,
+  "frames": 2109,
+  "execute_requested": false,
+  "decoder": "gpu",
+  "no_automatic_rerun": true,
+  "no_build_intended": true,
+  "cold_build_guaranteed_disabled": false,
+  "fallback_monitor_limit": "Unchanged framework may begin work before asynchronous log-triggered termination",
+  "timing": {
+    "official_infer_fps": "Unchanged runner: all video decode + solution + writing + overhead, excludes entire prepare",
+    "official_total_sec": "Runner start before prepare through video writer close; excludes Python startup/import/manifest and post-run validation",
+    "process_wall_seconds": "External direct run.py subprocess start through exit including startup/import/prepare/validation; observer cleanup excluded",
+    "preflight_seconds": "AUTO2 CPU read, two GPU decodes, engine-deserialize precheck each separately; excluded from per-arm process time",
+    "batch_wall_seconds": "Includes input/hash checks, preflight, engine copies, both arm processes and postchecks",
+    "resources": "Observed one-second sampling plus nvidia-smi latency; process tree RSS and physical GPU device 0 memory/utilization; device-wide GPU, not exact process peaks",
+    "limitations": "S0 then S1 one run each, no statistical speed claim; both cached engine but OS/page/kernel caches and thermal order are not controlled. AUTO2 preflight is verified; unchanged timed S1 does not export receipt and is not instrumented."
+  }
+}

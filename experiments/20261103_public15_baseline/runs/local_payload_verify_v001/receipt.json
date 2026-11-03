@@ -1,0 +1,48 @@
+{
+  "completed": true,
+  "archive_sha256": "9180904bab13b77fb8b44faf3e94db14435b49fa0923fc2a24c1dbe3fd784311",
+  "archive_bytes": 69155394,
+  "zip_crc_and_all_member_sha_verified": true,
+  "members": 84,
+  "fresh_bundle": "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle",
+  "plan_path": "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\plan",
+  "plan_execute_requested": false,
+  "model_calls": 0,
+  "SSH_connections": 0,
+  "GT_file_packaged": false,
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\code\\check_payload.py",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle\\code\\public15_server_batch.py",
+        "--bundle-root",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\bundle",
+        "--output",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\plan",
+        "--engine-cache",
+        "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\runs\\local_payload_verify_v001\\server_only_engine_reference",
+        "--timeout-sec",
+        "300"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "elapsed_seconds": 3.0210071000037715,
+  "transport_check": "--check passed; source and embedded remote Python syntax passed; no connection",
+  "launcher_shell_syntax": {
+    "default_permission_attempt": "MSYS NtCreateDirectoryObject permission error before shell execution",
+    "root_reported_escalated_bash_n_exit_code": 0,
+    "shell_script_executed": false
+  },
+  "engine_reference": "Local plan placeholder only; actual server source remains native121_v001/run_native121/S1/trt_cache"
+}

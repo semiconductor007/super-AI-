@@ -1,0 +1,98 @@
+{
+  "schema": "public15_baseline_protocol.v1",
+  "created_date": "2026-11-03",
+  "purpose": "Official original vs fixed P1/AUTO2 on exposed official public15; full inference development regression only",
+  "arms": {
+    "S0": "participant.solution:Solution",
+    "S1": "participant.p1_pts_parallel:Solution"
+  },
+  "arm_order": [
+    "S0",
+    "S1"
+  ],
+  "model_runs_per_arm": 1,
+  "video_ids": [
+    "v000001",
+    "v000010",
+    "v000019",
+    "v000028",
+    "v000037",
+    "v000038",
+    "v000047",
+    "v000057",
+    "v000066",
+    "v000075",
+    "v000085",
+    "v000094",
+    "v000095",
+    "v000106",
+    "v000117"
+  ],
+  "video_count": 15,
+  "frame_count": 2109,
+  "decoder": "gpu",
+  "not_native15_development_subset": true,
+  "protected33_and_mixed66_used": false,
+  "gt_on_server": false,
+  "GT_read_by_runner": false,
+  "scoring": "Separate local frozen scorer; not part of this runner",
+  "runtime_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "runtime_file_count": 57,
+  "ball_onnx_sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+  "input_manifest_sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+  "native_index_sha256": "c92019b0e875ee300c4b8171833f02b050393a7a1dd612981ffc3e969faad97b",
+  "engine_relative_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+  "engine_sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+  "engine_policy": "Preflight expected path + direct TrtModel deserialization; identical engine copied into each fresh arm cache; no build intended. Unmodified load_or_build can start a rebuild before asynchronous log-triggered process-group termination. Reject rebuild/fallback and require cached backend/build_sec=0 afterward; never claim cold-build path disabled.",
+  "rules_sha256": "b3065b5e4155caf78725d26c5a8d52199f563804dfb9034908db0b753bb1d180",
+  "helper_source_sha256": {
+    "code/public15_server_batch.py": "8a8e1c49ca5d7ae320a2ddb32a30e8aa9be0b810cf24383d7e10d978ea0e8b9d",
+    "code/decode_preflight.py": "34cddb975f2c22d9ebfe68c1fb30845f0e95bcbda6db5f90a9f0082b58910981"
+  },
+  "decode_gate": {
+    "order": "All 15 AUTO2 native-PTS CPU reads, then each video official GPU decode + GPU passthrough",
+    "auto2_threads": 2,
+    "auto2_fallback_allowed": false,
+    "model_calls": 0,
+    "gpu_default": "unchanged core.decoder.decode_video(mode=gpu)",
+    "passthrough": "same hwaccel CUDA/rawvideo RGB24, add -copyts -vf showinfo -vsync 0",
+    "identity": "Exact ordered per-frame RGB SHA256 arrays, each count equal to manifest/native count",
+    "pts": "showinfo integer PTS multiplied by logged filter input time_base must match native index at same zero-based frame",
+    "pts_absolute_tolerance_seconds": 1e-09,
+    "fps_admission_filter": null,
+    "offset_policy": "Do not subtract nonzero first PTS; -copyts is only in independent diagnostic command",
+    "failure": "Stop before any ball inference, no CPU rerun or decoder fallback"
+  },
+  "acceptance": {
+    "exit_codes": 0,
+    "all_videos": "15 OK in manifest order",
+    "frames": 2109,
+    "cpu_fallback": false,
+    "backend": "tensorrt_cached",
+    "engine_build_sec": 0,
+    "schema_errors": 0,
+    "no_partial_acceptance": true,
+    "no_automatic_rerun": true
+  },
+  "timing": {
+    "official_infer_fps": "Unchanged runner: all video decode + solution + writing + overhead, excludes entire prepare",
+    "official_total_sec": "Runner start before prepare through video writer close; excludes Python startup/import/manifest and post-run validation",
+    "process_wall_seconds": "External direct run.py subprocess start through exit including startup/import/prepare/validation; observer cleanup excluded",
+    "preflight_seconds": "AUTO2 CPU read, two GPU decodes, engine-deserialize precheck each separately; excluded from per-arm process time",
+    "batch_wall_seconds": "Includes input/hash checks, preflight, engine copies, both arm processes and postchecks",
+    "resources": "Observed one-second sampling plus nvidia-smi latency; process tree RSS and physical GPU device 0 memory/utilization; device-wide GPU, not exact process peaks",
+    "limitations": "S0 then S1 one run each, no statistical speed claim; both cached engine but OS/page/kernel caches and thermal order are not controlled. AUTO2 preflight is verified; unchanged timed S1 does not export receipt and is not instrumented."
+  },
+  "environment": "Official integrity/check_env for both tasks; record Python/PyAV/numpy/torch/TRT/ffmpeg versions; exact GPU+TRT cache key required, do not upgrade environment",
+  "output_policy": "Reject an existing output directory even if empty; preserve failures; plan-only by default and execute needs --execute",
+  "freeze_boundary": "Source/protocol and input hashes additionally bound by package receipt and transport ZIP SHA before execution",
+  "execution_limits": {
+    "per_arm_runner_timeout_seconds": 300,
+    "per_arm_external_timeout_seconds": 300,
+    "decode_preflight_external_timeout_seconds": 600,
+    "engine_preflight_external_timeout_seconds": 120,
+    "outer_launcher_timeout_seconds": 1500,
+    "outer_kill_grace_seconds": 30,
+    "SIGTERM_policy": "Runner converts SIGTERM to KeyboardInterrupt, command() terminates child process group before recording failure"
+  }
+}

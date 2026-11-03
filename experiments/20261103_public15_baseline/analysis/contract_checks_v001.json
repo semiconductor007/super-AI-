@@ -1,0 +1,55 @@
+{
+  "schema": "public15_contract_checks.v1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "showinfo retains nonzero native start PTS",
+      "passed": true
+    },
+    {
+      "name": "reject origin-shifted PTS",
+      "passed": true
+    },
+    {
+      "name": "reject duplicate/noncontiguous frame order",
+      "passed": true
+    },
+    {
+      "name": "reject missing showinfo frames",
+      "passed": true
+    },
+    {
+      "name": "equal counts do not accept swapped RGB sequence",
+      "passed": true
+    },
+    {
+      "name": "reject count drift",
+      "passed": true
+    },
+    {
+      "name": "reject input path traversal",
+      "passed": true
+    },
+    {
+      "name": "reject hidden per-video CPU fallback even if totals say zero",
+      "passed": true
+    },
+    {
+      "name": "reject built backend even if rounded build time is zero",
+      "passed": true
+    },
+    {
+      "name": "three source files compile",
+      "passed": true
+    }
+  ],
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "real_data_read": false,
+  "model_runs": 0,
+  "GPU_or_network": false,
+  "source_sha256": {
+    "public15_server_batch.py": "bc14ea0f7884d9a93adc2e315a83c8cb02c8878fab248a77411de7030607ef04",
+    "decode_preflight.py": "34cddb975f2c22d9ebfe68c1fb30845f0e95bcbda6db5f90a9f0082b58910981",
+    "contract_checks.py": "712f18f78160f58d75f9b1d7eb5b84c7209b7ceb68dbc80966d782bab48d7855"
+  }
+}

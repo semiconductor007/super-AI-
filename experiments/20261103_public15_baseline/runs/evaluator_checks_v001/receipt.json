@@ -1,0 +1,52 @@
+{
+  "schema": "public15_evaluator_synthetic_checks.v1",
+  "passed": true,
+  "checks_passed": 24,
+  "checks": [
+    "frozen_inclusive_boundaries",
+    "maximum_cardinality_not_greedy",
+    "valid_priority_then_local_ignore",
+    "duplicates_are_not_silently_removed",
+    "wrong_manifest_id_rejected",
+    "wrong_manifest_frame_count_rejected",
+    "synthetic_manifest_rejected_by_official_byte_gate",
+    "synthetic_gt_rejected_by_official_byte_gate",
+    "complete_synthetic_status",
+    "incomplete_video_rejected",
+    "duplicate_status_id_rejected",
+    "cpu_fallback_rejected",
+    "format_report_error_rejected",
+    "count_mismatch_rejected",
+    "nonfinite_time_rejected",
+    "wrong_backend_rejected",
+    "engine_build_rejected",
+    "process_timing_taken_only_from_receipt",
+    "receipt_hash_mismatch_rejected",
+    "wrong_arm_entrypoint_rejected",
+    "failed_receipt_rejected",
+    "missing_process_time_rejected",
+    "frozen_evaluate_integration",
+    "frozen_loader_rejects_out_of_bounds"
+  ],
+  "scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+  "wrapper_sha256": "edf5582409becb72b6b95cc56e5e4eb9bd41de8024c5d3b41f0492dc07e1d74f",
+  "real_gt_read": false,
+  "real_run_outputs_read": false,
+  "models_invoked": 0,
+  "training_runs": 0,
+  "execution_utc": "2026-11-03T03:00:15.3663201Z",
+  "command": "& 'C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe' -B 'experiments/20261103_public15_baseline/code/evaluate_public15.py' --self-test",
+  "prior_attempts": [
+    {
+      "outcome": "failed_before_fixture_validation",
+      "error": "PermissionError WinError 5 from redirected Windows TEMP path",
+      "correction": "Disposable synthetic fixtures now use a TemporaryDirectory under the authorized code directory and are automatically removed"
+    },
+    {
+      "outcome": "passed",
+      "note": "Before root-requested cached-backend and zero-build assertions",
+      "checks_passed": 22,
+      "wrapper_sha256": "11bc8ce51f3ce8b06b98f110bc9656bbacfd5b4bbbd92b219bdb59f5b6fc86cf"
+    }
+  ]
+}
