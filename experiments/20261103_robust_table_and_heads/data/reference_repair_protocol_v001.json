@@ -1,0 +1,33 @@
+{
+  "schema": "robust_table_reference_protocol.v1",
+  "fixed_before_candidate_replay": true,
+  "research_parent_commit": "622dd8872311a828ac0545f1747473e30424d78d",
+  "parent_experiment": "experiments/20261103_native_dual_evidence",
+  "parent_payload_sha256": "de0229f976541b482a082eeef7b9263de1cfa1843b155d18973b11fa8767247e",
+  "change_scope": "Extend only extra_planar_disagreement with independent spatial support and explicit missing point mask",
+  "strict_acceptance_preserved": true,
+  "rejected_corner_geometry_preserved": true,
+  "corner_ids": [0, 1, 4, 5],
+  "corner_convex_order": [0, 1, 5, 4],
+  "homography_refit": false,
+  "residual_threshold": "10 * native_height / 1080, inherited unchanged",
+  "required_independent_inlier_groups": [[11], [12], [2, 6], [3, 7]],
+  "planar_extra_ids": [2, 3, 6, 7, 8, 11, 12],
+  "excluded_planar_point_policy": "preserve raw XY/visibility; set effective lifting visibility to 0; never impute projected observations",
+  "nonplanar_ids_unchanged": [9, 10],
+  "nonfinite_policy": "execution_error",
+  "missing_support_policy": "unavailable",
+  "fixed_cpu_replay": {
+    "video_ids": ["00_001", "01_001", "05_001", "06_001", "10_001", "13_001", "17_001", "19_001", "21_001", "22_001"],
+    "stored_reference_attempts": 46,
+    "source": "experiments/20261103_native_dual_evidence/runs/server_smoke_v001/collection_20261103T053128630780Z/extracted/runs/smoke_v001",
+    "source_selection": "all existing attempts; fixed priority prefix per video; no replacement or result-based resampling",
+    "new_model_calls": 0,
+    "GT_reads": 0,
+    "threshold_search": false
+  },
+  "interpretation": "Reference availability and mask diagnostics only, no physical accuracy claim or new 3D/event score",
+  "protected33_content_allowed": false,
+  "default_entry_change": false,
+  "GPU_execution_requires_separate_prepared_batch": true
+}

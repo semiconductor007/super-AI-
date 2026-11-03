@@ -1,0 +1,29 @@
+{
+  "schema": "candidate_heads_frozen_event_comparison.v1",
+  "frozen_before_training_results": true,
+  "parent": "official fixed P1 plus output-equivalent AUTO2",
+  "parent_predictions": 799,
+  "candidate_rows": 921,
+  "arms": ["parent", "tcn", "mlp", "joint"],
+  "deletion_rules_source": "data/head_training_protocol_v001.json",
+  "only_deletion": true,
+  "refill_suppressed_122": false,
+  "timestamp_or_XY_change": false,
+  "cooldown_recompute": false,
+  "source_evaluation": "experiments/20261103_annotation_reuse",
+  "timeline_sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+  "evaluator_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+  "parent_predictions_sha256": "f86e186a655086a0fa43776b0b27fe2b11e13d44b2068c28f6b5fc069048cf56",
+  "metrics": {"primary": "strict original intervals", "secondary": "fixed 40ms diagnostic", "groups": "existing ten approximate source families"},
+  "advance_to_additional_validation_per_arm": {
+    "micro_f1": "strictly greater than parent",
+    "family_macro_f1": "not lower than parent",
+    "gaining_families": "at least 2 of 10",
+    "claim": "Research screening only, no automatic adoption, full121 refit or heldout33 evaluation"
+  },
+  "all_three_fixed_arms_reported": true,
+  "threshold_or_epoch_search_after_scores": false,
+  "interpretation": "OOF source-group development temporal comparison, source-declared annotation completeness, not independent blind validation or official/hidden score",
+  "public15": "not part of these fits or event comparison",
+  "protected33_payload_access": false
+}

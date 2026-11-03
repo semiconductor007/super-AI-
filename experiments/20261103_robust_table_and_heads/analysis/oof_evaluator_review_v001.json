@@ -1,0 +1,48 @@
+{
+  "schema": "oof_evaluator_static_review.v1",
+  "created_utc": "2026-11-03T06:12:24.780714+00:00",
+  "reviewer": "/root/coverage19_c",
+  "status": "passed_with_execution_pending",
+  "blocking_findings": [],
+  "reviewed_sources": {
+    "code/evaluate_head_oof.py": "242b07ebfe449ad5cb1575e44b671f7bedb39b8f56767c2d30f4df179d1c9abc",
+    "data/event_evaluation_protocol_v001.json": "4f33caa8760a686f40110bc25c34a781665e20fbbbaeb5c2a349f58b7244aa58",
+    "data/head_training_protocol_v001.json": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+    "code/train_2d_heads.py": "186650e60a0ff947a29c49cb2d95c7b7ae64696463f619136fdd5f8f1fb39f6b",
+    "code/build_head_dataset.py": "65306f7886667a3eb85bfc53a9fb73f6d10a141beb8a960412dcb32d00de477d"
+  },
+  "checks": [
+    "AST parse passed for evaluator, dataset builder and actual training producer; protocol JSON parses.",
+    "Frozen annotation_reuse evaluator/timeline/parent SHA and historical strict baseline schema align; strict primary and 40ms diagnostic preserved.",
+    "All921 unique native candidate identities checked against sealed reservoir; parent799 only deleted, same native frame/PTS/XY/order, suppressed122 not released.",
+    "OOF probability dimensions/range/normalization and boolean deletion rules agree with frozen protocol; ties kept; no direct background deletion.",
+    "Dataset_path/manifest/index/folds and all20 unique fold/model receipts match actual train_2d_heads.py field names and directory convention.",
+    "Each fit row_indices.npz train/heldout arrays and heldout_scores.npz row_indices/probabilities match sealed fold membership and OOF; allow_pickle=False and no weights loaded.",
+    "Training protocol is now input_hash tracked; load/JSONL input hashes tracked before/after reads, all inputs sealed before first evaluate and rechecked after scoring.",
+    "Unknown and partial-positive exclusions remain the frozen scorer rules; removed_parent_assessments labels original parent outcomes and is not itself the rematched metric delta.",
+    "Allowed video ID checked before JSONL payload parse; sealed timeline/native source restricted to121; protected file access is IDs only."
+  ],
+  "producer_compatibility": {
+    "dataset_index": "metadata/index.jsonl, row_index/candidate_id/video_id/native_frame/camera_family",
+    "folds": "splits/folds.json, fold_id/held_out_family/train_rows[kind]/held_out_rows",
+    "fit_folder": "folds/{fold_id:02d}_{kind}",
+    "status": "fit_status.json completed/exit_code/epochs/output_sha256",
+    "actual_rows": "row_indices.npz train_rows/held_out_rows",
+    "actual_scores": "heldout_scores.npz row_indices/probabilities",
+    "report": "dataset_path/dataset_manifest_sha256/fit_receipts/oof_predictions_sha256"
+  },
+  "limits": [
+    "Only static review, AST and small allowed121 schema inspection; no evaluation or model training executed by this reviewer.",
+    "Actual completed training artifacts are pending; producer/consumer compatibility is verified from current source, not an already completed real20-fit batch.",
+    "Worker external exit is checked by training supervisor before a completed hashed report; evaluator verifies fit inner exit and completed report, does not separately execute workers.",
+    "Review applies to recorded source hashes; later edits need targeted recheck."
+  ],
+  "activity": {
+    "candidate_score_calls": 0,
+    "model_training": 0,
+    "model_inference": 0,
+    "weight_loads": 0,
+    "ssh": 0,
+    "protected_payload_reads": 0
+  }
+}

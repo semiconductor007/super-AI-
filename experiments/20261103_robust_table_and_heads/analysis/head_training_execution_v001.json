@@ -1,0 +1,1849 @@
+{
+  "schema": "candidate_head_training_execution_audit.v1",
+  "passed": true,
+  "auditor": "/root/coverage19_b",
+  "created_utc": "2026-11-03T06:23:19.671317+00:00",
+  "run": "runs/head_training_v002",
+  "scope": "Fixed candidate center type classification, current allowed121 only",
+  "verified": {
+    "completed_fits": 20,
+    "epochs_each": 80,
+    "total_epochs": 1600,
+    "optimizer_updates": 8560,
+    "outer_exit_code": 0,
+    "supervisor_exit_code": 0,
+    "all_worker_actual_exit_codes": 0,
+    "training_group_overlap": false,
+    "OOF_candidates_each_head": 921,
+    "unique_allowed_videos": 121,
+    "normalization_train_subset_recomputed_matches": true,
+    "heldout_scores_exactly_reproduced_from_final_checkpoints": true,
+    "all_required_artifact_hashes_verified": true,
+    "checkpoint_epoch_selection": "fixed_epoch80",
+    "final_full121_fit": false
+  },
+  "training_process_wall_seconds": 183.53059530002065,
+  "models": {
+    "tcn": {
+      "fits": 10,
+      "total_optimizer_steps": 3920,
+      "training_accuracy_across_fits": {
+        "minimum": 0.998109640831758,
+        "maximum": 1.0,
+        "mean": 0.9998109640831757,
+        "sum": 9.998109640831757
+      },
+      "pooled_training_confusion_repeated_rows": [
+        [
+          4247,
+          1
+        ],
+        [
+          0,
+          1521
+        ]
+      ],
+      "pooled_training_rows_with_repetition": 5769,
+      "pooled_training_accuracy_not_generalization": 0.999826659733056,
+      "OOF_classification": {
+        "rows": 641,
+        "confusion_true_rows_predicted_columns": [
+          [
+            448,
+            24
+          ],
+          [
+            28,
+            141
+          ]
+        ],
+        "class_support": [
+          472,
+          169
+        ],
+        "accuracy": 0.9188767550702028,
+        "class_recall": [
+          0.9491525423728814,
+          0.834319526627219
+        ]
+      },
+      "source_accuracy_range": {
+        "minimum": 0.8148148148148148,
+        "maximum": 1.0,
+        "mean": 0.9266270476270476,
+        "sum": 9.266270476270476
+      },
+      "pure_fit_seconds": {
+        "minimum": 3.478136599995196,
+        "maximum": 9.601343500020448,
+        "mean": 4.738245870004175,
+        "sum": 47.38245870004175
+      },
+      "process_seconds": {
+        "minimum": 4.329559000005247,
+        "maximum": 12.954699199995957,
+        "mean": 5.98405224000453,
+        "sum": 59.8405224000453
+      }
+    },
+    "mlp": {
+      "fits": 10,
+      "total_optimizer_steps": 4640,
+      "training_accuracy_across_fits": {
+        "minimum": 0.7978227060653188,
+        "maximum": 0.8741258741258742,
+        "mean": 0.858417592886414,
+        "sum": 8.58417592886414
+      },
+      "pooled_training_confusion_repeated_rows": [
+        [
+          4139,
+          92,
+          17
+        ],
+        [
+          303,
+          1187,
+          31
+        ],
+        [
+          386,
+          136,
+          531
+        ]
+      ],
+      "pooled_training_rows_with_repetition": 6822,
+      "pooled_training_accuracy_not_generalization": 0.8585458809733216,
+      "OOF_classification": {
+        "rows": 758,
+        "confusion_true_rows_predicted_columns": [
+          [
+            424,
+            20,
+            28
+          ],
+          [
+            47,
+            106,
+            16
+          ],
+          [
+            48,
+            21,
+            48
+          ]
+        ],
+        "class_support": [
+          472,
+          169,
+          117
+        ],
+        "accuracy": 0.762532981530343,
+        "class_recall": [
+          0.8983050847457628,
+          0.6272189349112426,
+          0.41025641025641024
+        ]
+      },
+      "source_accuracy_range": {
+        "minimum": 0.4418604651162791,
+        "maximum": 1.0,
+        "mean": 0.8017267245830343,
+        "sum": 8.017267245830343
+      },
+      "pure_fit_seconds": {
+        "minimum": 0.8568392000161111,
+        "maximum": 1.6570972999907099,
+        "mean": 1.0777750699984607,
+        "sum": 10.777750699984608
+      },
+      "process_seconds": {
+        "minimum": 1.7103163999854587,
+        "maximum": 3.620672100019874,
+        "mean": 2.085585950003588,
+        "sum": 20.855859500035876
+      }
+    }
+  },
+  "fits": [
+    {
+      "fold_id": 0,
+      "held_out_family": "family_00_14_18_23_24",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 320,
+      "training_rows": 466,
+      "heldout_prediction_rows": 267,
+      "heldout_eligible_rows": 175,
+      "training_classification": {
+        "rows": 466,
+        "confusion_true_rows_predicted_columns": [
+          [
+            358,
+            0
+          ],
+          [
+            0,
+            108
+          ]
+        ],
+        "class_support": [
+          358,
+          108
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 175,
+        "confusion_true_rows_predicted_columns": [
+          [
+            106,
+            8
+          ],
+          [
+            20,
+            41
+          ]
+        ],
+        "class_support": [
+          114,
+          61
+        ],
+        "accuracy": 0.84,
+        "class_recall": [
+          0.9298245614035088,
+          0.6721311475409836
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.16000000000000003,
+      "training_ce": 0.004958186764270067,
+      "final_minibatch_gradient_norm": 0.10917039181465434,
+      "pure_fit_wall_seconds": 9.601343500020448,
+      "process_wall_seconds": 12.954699199995957,
+      "fit_directory": "runs/head_training_v002/folds/00_tcn",
+      "artifacts_sha256": {
+        "model.pt": "e693361e476f8b962c5d890f361805389bf4d0979068436349a262855cad702a",
+        "normalization.json": "a6622e1b2c817224610b7d3d26b4ba4751356463095548c25a2fdf090eb7b9af",
+        "heldout_scores.npz": "f8c476aabb484ec1c14c0ce484fde0c8c2ff341d431f7d3df12b411acf416fae",
+        "row_indices.npz": "a631cd500e571b123cdc1d8faad2c1b73b9b3e26d3de6b02ed597fb2911f326d",
+        "fit_diagnostic.json": "725f7c07e7f74a0f72869e9b5238e7be52ccbb6a4e468dfc6e961f2882d596d3",
+        "epochs.jsonl": "51095e1f1c9a90b86b1436807fd0669664d450f70d3a6a27c603aaefb5bb631e",
+        "fit_status.json": "2efe27c2d57fe17fa5bbea8f4079e9b25711a646636c28078b04dad3f22c610b",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "4626ce30419bc9995023d9565c78de99eeab63a0695f0aa459542fa5714b8a31",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 0,
+      "held_out_family": "family_00_14_18_23_24",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 543,
+      "heldout_prediction_rows": 267,
+      "heldout_eligible_rows": 215,
+      "training_classification": {
+        "rows": 543,
+        "confusion_true_rows_predicted_columns": [
+          [
+            345,
+            7,
+            6
+          ],
+          [
+            16,
+            86,
+            6
+          ],
+          [
+            27,
+            7,
+            43
+          ]
+        ],
+        "class_support": [
+          358,
+          108,
+          77
+        ],
+        "accuracy": 0.8729281767955801,
+        "class_recall": [
+          0.9636871508379888,
+          0.7962962962962963,
+          0.5584415584415584
+        ]
+      },
+      "heldout_classification": {
+        "rows": 215,
+        "confusion_true_rows_predicted_columns": [
+          [
+            108,
+            3,
+            3
+          ],
+          [
+            34,
+            22,
+            5
+          ],
+          [
+            14,
+            9,
+            17
+          ]
+        ],
+        "class_support": [
+          114,
+          61,
+          40
+        ],
+        "accuracy": 0.6837209302325581,
+        "class_recall": [
+          0.9473684210526315,
+          0.36065573770491804,
+          0.425
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.189207246563022,
+      "training_ce": 0.3490479290485382,
+      "final_minibatch_gradient_norm": 0.42229138462496035,
+      "pure_fit_wall_seconds": 1.6570972999907099,
+      "process_wall_seconds": 3.620672100019874,
+      "fit_directory": "runs/head_training_v002/folds/00_mlp",
+      "artifacts_sha256": {
+        "model.pt": "7f7527664250676b67d26870cf2457564bbe8de3e3c045faa62a676369ee4680",
+        "normalization.json": "5954e3c8df1bb64c2d297162e28552368ce43d8516e016008d19c90b946f8acb",
+        "heldout_scores.npz": "7b6ba5e4e5ff3b7a4fcc6fa93b84be81881b645c185a20f274e350070b93cb3f",
+        "row_indices.npz": "1b369858978d64cd0cedc57b28bd1f474b1e176ab0014ac7440dc0bf61a38fd4",
+        "fit_diagnostic.json": "c678229bbc9c2d8251a46e26e5620a4c07a0358e852527a333c49aabba520ac8",
+        "epochs.jsonl": "f319ff6c568ba3ee265f783ad4ceba15bb9ce4b20753c42dc7a656725c48a7d0",
+        "fit_status.json": "a258a9c995ca3a318a053a968a2e37a7eb0d11058c1d165ee51d3cf9c6cae62a",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "3d95eb18d91222e7001e3eb974daa5b8e9aa872dc978e89725944bdf9b0fc4d5",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 1,
+      "held_out_family": "family_01_15_16",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 576,
+      "heldout_prediction_rows": 102,
+      "heldout_eligible_rows": 65,
+      "training_classification": {
+        "rows": 576,
+        "confusion_true_rows_predicted_columns": [
+          [
+            425,
+            0
+          ],
+          [
+            0,
+            151
+          ]
+        ],
+        "class_support": [
+          425,
+          151
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 65,
+        "confusion_true_rows_predicted_columns": [
+          [
+            41,
+            6
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "class_support": [
+          47,
+          18
+        ],
+        "accuracy": 0.8769230769230769,
+        "class_recall": [
+          0.8723404255319149,
+          0.8888888888888888
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.12307692307692308,
+      "training_ce": 0.004693717695772648,
+      "final_minibatch_gradient_norm": 0.40701915418986145,
+      "pure_fit_wall_seconds": 6.111523600004148,
+      "process_wall_seconds": 8.006184199999552,
+      "fit_directory": "runs/head_training_v002/folds/01_tcn",
+      "artifacts_sha256": {
+        "model.pt": "4675dd519361ba3e9c6c220137553abb877ecf294647a5c2df288e1c59dabd80",
+        "normalization.json": "b8ed21d010113f85474067854366eaf70debf02a42ee8af2983af8335e00e342",
+        "heldout_scores.npz": "ec0d0f7496488edd83a5a22562445ce9af28850d7a209bb66692c598c560b5d7",
+        "row_indices.npz": "995a25d99d615f083b1c0bc13b165e6880cc36c5d96520afafeb332bbdcfac07",
+        "fit_diagnostic.json": "0cb135a0707780e43e32cd8718ac0e71fa371b783d530b03956e54b88af72104",
+        "epochs.jsonl": "3c7455331dd12517396451ee6b5b154e8038afd5ea095860ae7fc182a3038825",
+        "fit_status.json": "8e04c7aa9100b05df6916fb6314888da1f3fb9f53f50be1deb658ba5b55bd0c2",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "236e461a9419a798f4af15bf2d635100dba9257b532bd9f3e1c94797fd3ca604",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 1,
+      "held_out_family": "family_01_15_16",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 681,
+      "heldout_prediction_rows": 102,
+      "heldout_eligible_rows": 77,
+      "training_classification": {
+        "rows": 681,
+        "confusion_true_rows_predicted_columns": [
+          [
+            413,
+            7,
+            5
+          ],
+          [
+            28,
+            119,
+            4
+          ],
+          [
+            32,
+            15,
+            58
+          ]
+        ],
+        "class_support": [
+          425,
+          151,
+          105
+        ],
+        "accuracy": 0.8663729809104258,
+        "class_recall": [
+          0.971764705882353,
+          0.7880794701986755,
+          0.5523809523809524
+        ]
+      },
+      "heldout_classification": {
+        "rows": 77,
+        "confusion_true_rows_predicted_columns": [
+          [
+            36,
+            3,
+            8
+          ],
+          [
+            4,
+            12,
+            2
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "class_support": [
+          47,
+          18,
+          12
+        ],
+        "accuracy": 0.7142857142857143,
+        "class_recall": [
+          0.7659574468085106,
+          0.6666666666666666,
+          0.5833333333333334
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.1520872666247115,
+      "training_ce": 0.38281410932540894,
+      "final_minibatch_gradient_norm": 0.4941990534160208,
+      "pure_fit_wall_seconds": 0.864119199977722,
+      "process_wall_seconds": 1.7108030000235885,
+      "fit_directory": "runs/head_training_v002/folds/01_mlp",
+      "artifacts_sha256": {
+        "model.pt": "324ae56130a84eac69385059d226ed7a5e919774535296766cbd244259d3f676",
+        "normalization.json": "df11098fc3cce541122c964552a099d51f5411fcbc75d1db40531f5d9b2c2124",
+        "heldout_scores.npz": "b374c71d59d3a7f8ef2be09617f25288b7cfa33ea76b1ef30eb32d4c976c8151",
+        "row_indices.npz": "d8d9889a0a5d983b84006e8cbb4454ccb8eae3d759773c8c57ad334c261b3cf9",
+        "fit_diagnostic.json": "105b1bc90bca31dd7d5856ed4c3ccd92b1d5ef5998e237ba7995b26317bebad5",
+        "epochs.jsonl": "8cef94598e745267065e55e23e5fda8b0df34039fef4b865cfac8fdd01d758c1",
+        "fit_status.json": "fad9d06e0fda58f123583badad3cbe95960b1ddd41e26a277be86f56ca6a457a",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "e6b5786689e7fc5d7af84a257adefc4c97c50d04b46b83d38e923c032c91dea7",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 2,
+      "held_out_family": "family_05",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 606,
+      "heldout_prediction_rows": 53,
+      "heldout_eligible_rows": 35,
+      "training_classification": {
+        "rows": 606,
+        "confusion_true_rows_predicted_columns": [
+          [
+            441,
+            0
+          ],
+          [
+            0,
+            165
+          ]
+        ],
+        "class_support": [
+          441,
+          165
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 35,
+        "confusion_true_rows_predicted_columns": [
+          [
+            30,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "class_support": [
+          31,
+          4
+        ],
+        "accuracy": 0.9714285714285714,
+        "class_recall": [
+          0.967741935483871,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.02857142857142858,
+      "training_ce": 0.006249928381294012,
+      "final_minibatch_gradient_norm": 0.11320093700620272,
+      "pure_fit_wall_seconds": 3.644015700003365,
+      "process_wall_seconds": 4.503860500000883,
+      "fit_directory": "runs/head_training_v002/folds/02_tcn",
+      "artifacts_sha256": {
+        "model.pt": "f62ba7764a4015317b701e4a6a7f684e993ea23d96713ad2504b1c793d3c1e36",
+        "normalization.json": "1df674e15672df9702dfe5b13df7ad2b77a6a246e02391f2fd06a4e95d6d1ce4",
+        "heldout_scores.npz": "bd9a7bb88b3fc011689e4d5ba800a752a29bc512a486b7a7ca9198ba5881beee",
+        "row_indices.npz": "dc8dd389bfe4ab7cb7cb10aad979ac00c33d15bb5c1963df0387e7f3989a33ca",
+        "fit_diagnostic.json": "7fb880c1d393c538f6f94260e36ada0dca6519761f3deb6793369436824e94c8",
+        "epochs.jsonl": "0e10174622425e3eed9115dd440190b63a46764254795b7d234e0522e7e9757d",
+        "fit_status.json": "3edb43a5dff7f4eabcee9ce9f70ed46616aae7b0e7f2629341dddb190bf243b9",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "116124be2947934cf32875949e422c0e2c9ff279a7c6af2a68eec72ea952687b",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 2,
+      "held_out_family": "family_05",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 722,
+      "heldout_prediction_rows": 53,
+      "heldout_eligible_rows": 36,
+      "training_classification": {
+        "rows": 722,
+        "confusion_true_rows_predicted_columns": [
+          [
+            431,
+            10,
+            0
+          ],
+          [
+            26,
+            135,
+            4
+          ],
+          [
+            39,
+            15,
+            62
+          ]
+        ],
+        "class_support": [
+          441,
+          165,
+          116
+        ],
+        "accuracy": 0.8698060941828255,
+        "class_recall": [
+          0.9773242630385488,
+          0.8181818181818182,
+          0.5344827586206896
+        ]
+      },
+      "heldout_classification": {
+        "rows": 36,
+        "confusion_true_rows_predicted_columns": [
+          [
+            28,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "class_support": [
+          31,
+          4,
+          1
+        ],
+        "accuracy": 0.8888888888888888,
+        "class_recall": [
+          0.9032258064516129,
+          1.0,
+          0.0
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.019082794706063333,
+      "training_ce": 0.3785855174064636,
+      "final_minibatch_gradient_norm": 0.6745330599231928,
+      "pure_fit_wall_seconds": 1.1263523999950849,
+      "process_wall_seconds": 1.9889593999832869,
+      "fit_directory": "runs/head_training_v002/folds/02_mlp",
+      "artifacts_sha256": {
+        "model.pt": "be621cc2877c138882b16cd31ece135887d3fe76b1ca8f3a2bceac2469ecb409",
+        "normalization.json": "9c3a98ebe868f7294ed984565a656fe5f39187a327726c2903d7f07f287bdc5f",
+        "heldout_scores.npz": "467c30c889d6408b67375fd7e26cb3ea82f11aa3abd71ec2062c573e4908f4a9",
+        "row_indices.npz": "6a6b6e53cd612707635418fbf2f0a87594ac4c6ed9cf4d1a160af6d502d93dcb",
+        "fit_diagnostic.json": "bc351d4edcabffb660416d702117a7073be8aec3b57d9e63dc4458f92dda2907",
+        "epochs.jsonl": "a112bb49bab421e28e75389f9a96a0ef152f4876555bf3277fb0986e1dc747cc",
+        "fit_status.json": "519754fa95b92eda28133ae23e8ed44f11cb3cb9a8af0d1a7be42b5f833d2312",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "64f119e0894c1a0d1665b2324a80a39735ec08ed4824055070fa82862f5ba774",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 3,
+      "held_out_family": "family_06_07_08_12",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 553,
+      "heldout_prediction_rows": 160,
+      "heldout_eligible_rows": 88,
+      "training_classification": {
+        "rows": 553,
+        "confusion_true_rows_predicted_columns": [
+          [
+            405,
+            0
+          ],
+          [
+            0,
+            148
+          ]
+        ],
+        "class_support": [
+          405,
+          148
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 88,
+        "confusion_true_rows_predicted_columns": [
+          [
+            65,
+            2
+          ],
+          [
+            2,
+            19
+          ]
+        ],
+        "class_support": [
+          67,
+          21
+        ],
+        "accuracy": 0.9545454545454546,
+        "class_recall": [
+          0.9701492537313433,
+          0.9047619047619048
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.045454545454545414,
+      "training_ce": 0.0074301231652498245,
+      "final_minibatch_gradient_norm": 0.3958761253916475,
+      "pure_fit_wall_seconds": 3.711729500006186,
+      "process_wall_seconds": 4.583903700025985,
+      "fit_directory": "runs/head_training_v002/folds/03_tcn",
+      "artifacts_sha256": {
+        "model.pt": "7dd4270c5437c92cad30a1fcd54329ee11e53e3101f54e0f22370e3729be8392",
+        "normalization.json": "2721a03996279859e8fd413ec5082b04d4759a9c1388d87d43bb31649570a0b1",
+        "heldout_scores.npz": "7b07066102caf87035e0a7765991ab9ff27332c44f889c3a632c70083e659a7d",
+        "row_indices.npz": "eb1892099c0e5af2b59f363e300668c45b436f3d6a9baeb69a9748ae64084e6c",
+        "fit_diagnostic.json": "dfe8886621b1871328b4cc3935e46eb82eb87dea363c99f35b06970232470da3",
+        "epochs.jsonl": "b1250c78239d1c0c4a16bbbd187823139bccf0fe0649cf9e08873cfad883ffc7",
+        "fit_status.json": "2aff9eccad538c5b2e8e3e65ec476acda853f106401ee7dc3c9cead08591c578",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "242135d616246dbbd61f850852f8203bcd551da61e7f4333b0b2e18d8d3457df",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 3,
+      "held_out_family": "family_06_07_08_12",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 631,
+      "heldout_prediction_rows": 160,
+      "heldout_eligible_rows": 127,
+      "training_classification": {
+        "rows": 631,
+        "confusion_true_rows_predicted_columns": [
+          [
+            401,
+            3,
+            1
+          ],
+          [
+            35,
+            110,
+            3
+          ],
+          [
+            28,
+            10,
+            40
+          ]
+        ],
+        "class_support": [
+          405,
+          148,
+          78
+        ],
+        "accuracy": 0.873217115689382,
+        "class_recall": [
+          0.9901234567901235,
+          0.7432432432432432,
+          0.5128205128205128
+        ]
+      },
+      "heldout_classification": {
+        "rows": 127,
+        "confusion_true_rows_predicted_columns": [
+          [
+            57,
+            10,
+            0
+          ],
+          [
+            7,
+            12,
+            2
+          ],
+          [
+            26,
+            4,
+            9
+          ]
+        ],
+        "class_support": [
+          67,
+          21,
+          39
+        ],
+        "accuracy": 0.6141732283464567,
+        "class_recall": [
+          0.8507462686567164,
+          0.5714285714285714,
+          0.23076923076923078
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.25904388734292527,
+      "training_ce": 0.3580077588558197,
+      "final_minibatch_gradient_norm": 0.2748723187319888,
+      "pure_fit_wall_seconds": 1.0008940999978222,
+      "process_wall_seconds": 1.9832517000031658,
+      "fit_directory": "runs/head_training_v002/folds/03_mlp",
+      "artifacts_sha256": {
+        "model.pt": "99b2f21557174f8c397c159998e264374bcf0c047c92137a2f9568147ae5c31f",
+        "normalization.json": "af793bac756a88fffe1f45d7d7dc27658166fc126467b3b1ce28fc2e0b7a5b12",
+        "heldout_scores.npz": "380dd91b86f1b1365a73d1325a992a670e28336c68f33c0930480934179de257",
+        "row_indices.npz": "e09365cd5cc28bcfac4310ea4dff44ea4bc726c05951d0ccdfcd49ce0e91619c",
+        "fit_diagnostic.json": "79ed50f27a3d4fa1c48183f5384dd55dbbc839f88d87a40850055b7d37f79fb3",
+        "epochs.jsonl": "46e0c612e3426c25f1958427f00b87901cf66ad141c96a7fd1a32b5bb46bd8ed",
+        "fit_status.json": "5bad94d6ee1c53a1b7242746c994bb0bebadd4b9b106e4ad10b18c5a1c56113a",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "69c91137cfe461fd4691fe311cbc48f65284ad9f3ec5bb1455b0273af99e78dc",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 4,
+      "held_out_family": "family_10",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 604,
+      "heldout_prediction_rows": 46,
+      "heldout_eligible_rows": 37,
+      "training_classification": {
+        "rows": 604,
+        "confusion_true_rows_predicted_columns": [
+          [
+            443,
+            0
+          ],
+          [
+            0,
+            161
+          ]
+        ],
+        "class_support": [
+          443,
+          161
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 37,
+        "confusion_true_rows_predicted_columns": [
+          [
+            28,
+            1
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "class_support": [
+          29,
+          8
+        ],
+        "accuracy": 0.8918918918918919,
+        "class_recall": [
+          0.9655172413793104,
+          0.625
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.10810810810810811,
+      "training_ce": 0.004255004692822695,
+      "final_minibatch_gradient_norm": 0.1856353769960215,
+      "pure_fit_wall_seconds": 4.43494209999335,
+      "process_wall_seconds": 5.386946500017075,
+      "fit_directory": "runs/head_training_v002/folds/04_tcn",
+      "artifacts_sha256": {
+        "model.pt": "c38d33e04a266ab4af42b461b0d8c6b96564c6b174bee3bf527063b0ce26d43e",
+        "normalization.json": "a9745e9fc75aabe57aa8343b8b924f3704e1eeb12ead3ec90a53469e3086c96a",
+        "heldout_scores.npz": "d4fd697cd39635b29fdf0e8bbe8d27b834d615660c1b4ca696768384b8af2d37",
+        "row_indices.npz": "352c9a86b1e07b1a6e8e88210a04c57600d4d8b7bbdfa789ce3a814ed3d55e18",
+        "fit_diagnostic.json": "db87cbb09d575db4887161ed8d284e49231c03087cce7320bc3909323a8fae0a",
+        "epochs.jsonl": "2a8ddfd8efc8b1e2059f3d88ab228a858d6e7a5db02f39d4a39c51e33f9bcbab",
+        "fit_status.json": "376fe9e17f5d6c715be1b3e5a46b7c65462276b05e820fed6cfc497ea15234de",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "eca4a0893e742cae752e3dc1c0ceac268d48ad5159e12a1a587689d53c5ea53a",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 4,
+      "held_out_family": "family_10",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 715,
+      "heldout_prediction_rows": 46,
+      "heldout_eligible_rows": 43,
+      "training_classification": {
+        "rows": 715,
+        "confusion_true_rows_predicted_columns": [
+          [
+            434,
+            9,
+            0
+          ],
+          [
+            30,
+            129,
+            2
+          ],
+          [
+            37,
+            12,
+            62
+          ]
+        ],
+        "class_support": [
+          443,
+          161,
+          111
+        ],
+        "accuracy": 0.8741258741258742,
+        "class_recall": [
+          0.9796839729119639,
+          0.8012422360248447,
+          0.5585585585585585
+        ]
+      },
+      "heldout_classification": {
+        "rows": 43,
+        "confusion_true_rows_predicted_columns": [
+          [
+            13,
+            0,
+            16
+          ],
+          [
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            5
+          ]
+        ],
+        "class_support": [
+          29,
+          8,
+          6
+        ],
+        "accuracy": 0.4418604651162791,
+        "class_recall": [
+          0.4482758620689655,
+          0.125,
+          0.8333333333333334
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.4322654090095951,
+      "training_ce": 0.3660893738269806,
+      "final_minibatch_gradient_norm": 0.30002319053365034,
+      "pure_fit_wall_seconds": 1.0900928000046406,
+      "process_wall_seconds": 2.096856199990725,
+      "fit_directory": "runs/head_training_v002/folds/04_mlp",
+      "artifacts_sha256": {
+        "model.pt": "572a8f4460c540f4cfb735a1d710de71e7ffdb716b203d3c0c18c9525ee2f5f0",
+        "normalization.json": "7452fb0f6c2098257e7d9f30de60e05bef063be9d3c91e5bf298366b2fddc8ad",
+        "heldout_scores.npz": "cf94b9fc2b8cd191686e6059bd5cbbbfe0b17c0c4d5aa5a3d4c566d661fe6d16",
+        "row_indices.npz": "6dd4234d9ef4f2228f82ecf33d420bcb9480c85d66b31818150a0a4457393f1e",
+        "fit_diagnostic.json": "c7b735d034fa2b55adef2ec87d4439dc122ac85e14c6c403799b7e1a4e0bb748",
+        "epochs.jsonl": "26540bac609b8e4d8b744c88c7c2bb34ac860e0d8213c4452a42b637dad5b066",
+        "fit_status.json": "fee673c0419c4718ef946fc43f5fd374e0313de633670f41922d4525f2334bd2",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "20f17bf88e6342d37fad49a99ec5763d987cea3b5163585128da5b3a2c16d09a",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 5,
+      "held_out_family": "family_13",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 614,
+      "heldout_prediction_rows": 46,
+      "heldout_eligible_rows": 27,
+      "training_classification": {
+        "rows": 614,
+        "confusion_true_rows_predicted_columns": [
+          [
+            448,
+            0
+          ],
+          [
+            0,
+            166
+          ]
+        ],
+        "class_support": [
+          448,
+          166
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 27,
+        "confusion_true_rows_predicted_columns": [
+          [
+            20,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "class_support": [
+          24,
+          3
+        ],
+        "accuracy": 0.8148148148148148,
+        "class_recall": [
+          0.8333333333333334,
+          0.6666666666666666
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.18518518518518523,
+      "training_ce": 0.0036887028254568577,
+      "final_minibatch_gradient_norm": 0.05214144098814516,
+      "pure_fit_wall_seconds": 4.266571700019995,
+      "process_wall_seconds": 5.239290299999993,
+      "fit_directory": "runs/head_training_v002/folds/05_tcn",
+      "artifacts_sha256": {
+        "model.pt": "39959b0ac1778ac8bea9a089e2543132aceb7c24db32e57650ec316efa615810",
+        "normalization.json": "238821f7c393c11cce556aa441e8cf88c854e4b13c6dc05e7c8c21298a8b8d3f",
+        "heldout_scores.npz": "660fd657019bf8ed8bd2b0701de70af79f761e748e1a666cfa1ab3dee6c37c0f",
+        "row_indices.npz": "fa77fa2ff9fd1882ecc89cf481402986002da7970078f5bbee59b78ce8e7d5f9",
+        "fit_diagnostic.json": "c9196604095e30395132db35b98d59dfc215dc688f23612dc79e2792c6bc5146",
+        "epochs.jsonl": "2d9e961fe35fefe086a9513bcd9b4ffa2fdeb964d9ae8128ef3bf0d28cafa5a5",
+        "fit_status.json": "56f800ac9cd9cf6258dd61ebf2647be420440e9a868961460ff3fa0abe25b024",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "e4f78f2f151554bfaeb1f4a6aada55f3939b8ace816fb9092dade4d5fe6b754b",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 5,
+      "held_out_family": "family_13",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 720,
+      "heldout_prediction_rows": 46,
+      "heldout_eligible_rows": 38,
+      "training_classification": {
+        "rows": 720,
+        "confusion_true_rows_predicted_columns": [
+          [
+            435,
+            13,
+            0
+          ],
+          [
+            30,
+            135,
+            1
+          ],
+          [
+            41,
+            14,
+            51
+          ]
+        ],
+        "class_support": [
+          448,
+          166,
+          106
+        ],
+        "accuracy": 0.8625,
+        "class_recall": [
+          0.9709821428571429,
+          0.8132530120481928,
+          0.4811320754716981
+        ]
+      },
+      "heldout_classification": {
+        "rows": 38,
+        "confusion_true_rows_predicted_columns": [
+          [
+            24,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            4
+          ]
+        ],
+        "class_support": [
+          24,
+          3,
+          11
+        ],
+        "accuracy": 0.7631578947368421,
+        "class_recall": [
+          1.0,
+          0.3333333333333333,
+          0.36363636363636365
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.0993421052631579,
+      "training_ce": 0.3709346652030945,
+      "final_minibatch_gradient_norm": 0.37664238630930214,
+      "pure_fit_wall_seconds": 1.325683900009608,
+      "process_wall_seconds": 2.2393265000137035,
+      "fit_directory": "runs/head_training_v002/folds/05_mlp",
+      "artifacts_sha256": {
+        "model.pt": "ffb99d9d315e737609156e565a4f4aee926683627fba7a4a75d0d4ce08a67f17",
+        "normalization.json": "ee6e6a2f019e0b70db6e074b93bce86b1811641777625154343752056ba6f863",
+        "heldout_scores.npz": "f869669698ba8268dd72e177bd59bdbe92aa6ae766eb3b08e8efc4af529c5c4e",
+        "row_indices.npz": "29469a8c8f7fb1e6459bf3c6f1e697dc4a9c740d330944a3e778ebf6f0f5562d",
+        "fit_diagnostic.json": "3c7e2a28ce0198c09eb58a645f24bf6c6a085e32683cec845995f35f66a689a6",
+        "epochs.jsonl": "b7c8323dcffd695c19403686514f7db86074abc2312f21bd21a5c4f9e95a73ba",
+        "fit_status.json": "ad56f4d72963c00bf7d268b14118e8962f50c09d62f3b271dde8b94d468d43ac",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "f98d38acc03dc7962524cf679d4796964d406cbeb1a28f425a977e46a75cd8ce",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 6,
+      "held_out_family": "family_17_20",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 529,
+      "heldout_prediction_rows": 120,
+      "heldout_eligible_rows": 112,
+      "training_classification": {
+        "rows": 529,
+        "confusion_true_rows_predicted_columns": [
+          [
+            388,
+            1
+          ],
+          [
+            0,
+            140
+          ]
+        ],
+        "class_support": [
+          389,
+          140
+        ],
+        "accuracy": 0.998109640831758,
+        "class_recall": [
+          0.9974293059125964,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 112,
+        "confusion_true_rows_predicted_columns": [
+          [
+            83,
+            0
+          ],
+          [
+            0,
+            29
+          ]
+        ],
+        "class_support": [
+          83,
+          29
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.001890359168241984,
+      "training_ce": 0.00957831833511591,
+      "final_minibatch_gradient_norm": 0.5702308647797961,
+      "pure_fit_wall_seconds": 4.1654208000109065,
+      "process_wall_seconds": 5.16836880001938,
+      "fit_directory": "runs/head_training_v002/folds/06_tcn",
+      "artifacts_sha256": {
+        "model.pt": "3d13d82fe9d5763091f1a81dddfb0c50a7f65c8bdef19cc59eeaaebddf02fb22",
+        "normalization.json": "4ec6756d81e98e29783e21fe3b036090431d21b2b02d8bc8088dbcadd6c26524",
+        "heldout_scores.npz": "b85579176baa59591d3ab7d3c54daba3f48bba529f040b3e1bab606ca738cfda",
+        "row_indices.npz": "a521cbeb8165b4dbeccfcbde9296e9d5981b6dc208b83ae6e13f26d4ceccdaaa",
+        "fit_diagnostic.json": "ab07c83688a839bcb5928bce4471f746880fc04cd0ed4c874bd80506dfa7b9e9",
+        "epochs.jsonl": "5048c46a7409132ff360a12e7c6e8ba8aa59e5bb219ad3104179a1a405225c7d",
+        "fit_status.json": "0c9c8ba636c6ad6343d34d0b6bd2e26a4d55b739d2972ff87aec9cf293c3736b",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "53ae2aa31b5d55f024ffe5466aea45ad64e81250f379e6b4be8f4159c65ee94a",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 6,
+      "held_out_family": "family_17_20",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 643,
+      "heldout_prediction_rows": 120,
+      "heldout_eligible_rows": 115,
+      "training_classification": {
+        "rows": 643,
+        "confusion_true_rows_predicted_columns": [
+          [
+            376,
+            13,
+            0
+          ],
+          [
+            44,
+            96,
+            0
+          ],
+          [
+            57,
+            16,
+            41
+          ]
+        ],
+        "class_support": [
+          389,
+          140,
+          114
+        ],
+        "accuracy": 0.7978227060653188,
+        "class_recall": [
+          0.9665809768637532,
+          0.6857142857142857,
+          0.35964912280701755
+        ]
+      },
+      "heldout_classification": {
+        "rows": 115,
+        "confusion_true_rows_predicted_columns": [
+          [
+            83,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "class_support": [
+          83,
+          29,
+          3
+        ],
+        "accuracy": 0.9826086956521739,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.3333333333333333
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.1847859895868551,
+      "training_ce": 0.5357887148857117,
+      "final_minibatch_gradient_norm": 3.1092551869642584,
+      "pure_fit_wall_seconds": 1.0631665000109933,
+      "process_wall_seconds": 2.0091459000250325,
+      "fit_directory": "runs/head_training_v002/folds/06_mlp",
+      "artifacts_sha256": {
+        "model.pt": "39d533be981bd9017ad76b45d2c52f018ec63219f9e034adc7673e6438c44995",
+        "normalization.json": "4a5f7d6bde2751d5c62d822bf366939b009c535d35b2cde2163fb21bb3f567f2",
+        "heldout_scores.npz": "c907ef722e16cc2d993b10546da291a4855c38d1a74bff765a6bab2d41610e0f",
+        "row_indices.npz": "46742e8c669c2ebfda37d52f7a115034e60645c0d2ff2377b3daa8b121278b62",
+        "fit_diagnostic.json": "a4b218ca284ead1a217ee1dcf755a6102e15b74a810665a404eaa27b2a214476",
+        "epochs.jsonl": "31fa742c5a67ea942dfa540fa6cb524d1f42212e7e811af9e170928fdcf1b0c4",
+        "fit_status.json": "5eb9a30d4f1cd7d5790ee0c8dfdaea5bf4cdaee9eb54f57c444b69db127465e2",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "25c3ce7df57587aa29c3bd076218925e4c3dfd1d79928fb8fc42c5d3ff2e2eaf",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 7,
+      "held_out_family": "family_19",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 626,
+      "heldout_prediction_rows": 23,
+      "heldout_eligible_rows": 15,
+      "training_classification": {
+        "rows": 626,
+        "confusion_true_rows_predicted_columns": [
+          [
+            462,
+            0
+          ],
+          [
+            0,
+            164
+          ]
+        ],
+        "class_support": [
+          462,
+          164
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 15,
+        "confusion_true_rows_predicted_columns": [
+          [
+            9,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "class_support": [
+          10,
+          5
+        ],
+        "accuracy": 0.9333333333333333,
+        "class_recall": [
+          0.9,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.06666666666666665,
+      "training_ce": 0.005673182662576437,
+      "final_minibatch_gradient_norm": 0.2129129108548141,
+      "pure_fit_wall_seconds": 4.427622299990617,
+      "process_wall_seconds": 5.27136579999933,
+      "fit_directory": "runs/head_training_v002/folds/07_tcn",
+      "artifacts_sha256": {
+        "model.pt": "3a8fdf3253b3ea32488fe91b180f8863ae03f01decb8488c92d0e3ffcbd55098",
+        "normalization.json": "2a370ff013d82e6c42b6fe16814f8d23b4ca8e5237a49733c540d00bfd0a3e37",
+        "heldout_scores.npz": "1115e5c3074daeb8c653f68d05a14d897005ffb772807a0481516e7be10e585a",
+        "row_indices.npz": "81ce8ce8554ef725cc80279c063bb10fa5f9a903b0990073aac361445fd61a24",
+        "fit_diagnostic.json": "e405bdebec0d7bed92c835039c14e14d17df4c73eb5977e95d3aabaf71343f73",
+        "epochs.jsonl": "2857b50b35618ee5dd6e1acf2678b0ce36b2890c35d02828e1859d81b2d83853",
+        "fit_status.json": "1c956814e7a3fc6f265d38f235833e2ff1c9c81c82bce1ab941bd08b824c0612",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "f5eecdb167aa1e58fecb1b4cfc940e2ed537516d9e568bce327af3f5884ea2c5",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 7,
+      "held_out_family": "family_19",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 740,
+      "heldout_prediction_rows": 23,
+      "heldout_eligible_rows": 18,
+      "training_classification": {
+        "rows": 740,
+        "confusion_true_rows_predicted_columns": [
+          [
+            453,
+            8,
+            1
+          ],
+          [
+            31,
+            130,
+            3
+          ],
+          [
+            42,
+            16,
+            56
+          ]
+        ],
+        "class_support": [
+          462,
+          164,
+          114
+        ],
+        "accuracy": 0.8635135135135135,
+        "class_recall": [
+          0.9805194805194806,
+          0.7926829268292683,
+          0.49122807017543857
+        ]
+      },
+      "heldout_classification": {
+        "rows": 18,
+        "confusion_true_rows_predicted_columns": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "class_support": [
+          10,
+          5,
+          3
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.13648648648648654,
+      "training_ce": 0.3802848160266876,
+      "final_minibatch_gradient_norm": 0.41783704838530983,
+      "pure_fit_wall_seconds": 0.9328946000023279,
+      "process_wall_seconds": 1.778507199982414,
+      "fit_directory": "runs/head_training_v002/folds/07_mlp",
+      "artifacts_sha256": {
+        "model.pt": "476ff5a61bbfe09f8c7fbfe918b32a4902c9bd3760e5912b5de7fc078f876ab6",
+        "normalization.json": "826a2f74e916063b362990167b1ed09df7ea332971050a675f247d51e28cdc7f",
+        "heldout_scores.npz": "9825269d759d28b0500496e40010de9bbed2c27a7ee5912060dd14ea83f2a904",
+        "row_indices.npz": "0c5df680cfcd6c3769080f0cfda807d26311dfa042ddef9a2c23375f5d8b88d0",
+        "fit_diagnostic.json": "9fe5a69dcb3d81cb1b6d1ca25076e11aa5aaff24fefbbf817f3dd17404f3b126",
+        "epochs.jsonl": "12d1277da0c74493411be9f0c710418cc8751bde8ff682905aeb51d8ab99eae5",
+        "fit_status.json": "407996c487f910f5a3be39b2b999b49a8a1db197a2ea3b6305fa07100071fba1",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "8a2c491cb3c02939be85ac31bd973e89759f36f45c9016dddb5ca9e9fc1a03fa",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 8,
+      "held_out_family": "family_21",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 614,
+      "heldout_prediction_rows": 42,
+      "heldout_eligible_rows": 27,
+      "training_classification": {
+        "rows": 614,
+        "confusion_true_rows_predicted_columns": [
+          [
+            450,
+            0
+          ],
+          [
+            0,
+            164
+          ]
+        ],
+        "class_support": [
+          450,
+          164
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 27,
+        "confusion_true_rows_predicted_columns": [
+          [
+            22,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "class_support": [
+          22,
+          5
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.0,
+      "training_ce": 0.005067227873951197,
+      "final_minibatch_gradient_norm": 0.053746833781749354,
+      "pure_fit_wall_seconds": 3.5411528999975417,
+      "process_wall_seconds": 4.396344399981899,
+      "fit_directory": "runs/head_training_v002/folds/08_tcn",
+      "artifacts_sha256": {
+        "model.pt": "7c5fcbd06a1b150fb0d557dc5244c69756eef283994f2b0403fcabeabe67b3ef",
+        "normalization.json": "499d1cb4e9cd547b28e30a82627278adccbced7de2beedc1427cd62878b167a2",
+        "heldout_scores.npz": "91acc2d8ec2896d3bb5eb3d8179fe417e05bfb0fa78ae088d4547d152c24bc23",
+        "row_indices.npz": "64943e20b3f348490081b370458a0130f82fdabb44e278567de5104770beae2b",
+        "fit_diagnostic.json": "fd78521eb69dfe24b1d16219d4fe4fb9a40079770e8298c09e351b7fa62e78aa",
+        "epochs.jsonl": "bf51c008459c540090047b734322000723e3c51fc774e22639d1575249092ef8",
+        "fit_status.json": "635f7edaaa57fe82c70d7247f61ef3c7161894caedf4ffe6cf8955dd69708561",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "0e7faabe2950b0cca1cf15c564ae180ff73e013234a02bb7c5f59d9c94d4971b",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 8,
+      "held_out_family": "family_21",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 730,
+      "heldout_prediction_rows": 42,
+      "heldout_eligible_rows": 28,
+      "training_classification": {
+        "rows": 730,
+        "confusion_true_rows_predicted_columns": [
+          [
+            434,
+            13,
+            3
+          ],
+          [
+            27,
+            133,
+            4
+          ],
+          [
+            39,
+            16,
+            61
+          ]
+        ],
+        "class_support": [
+          450,
+          164,
+          116
+        ],
+        "accuracy": 0.8602739726027397,
+        "class_recall": [
+          0.9644444444444444,
+          0.8109756097560976,
+          0.5258620689655172
+        ]
+      },
+      "heldout_classification": {
+        "rows": 28,
+        "confusion_true_rows_predicted_columns": [
+          [
+            20,
+            1,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "class_support": [
+          22,
+          5,
+          1
+        ],
+        "accuracy": 0.9285714285714286,
+        "class_recall": [
+          0.9090909090909091,
+          1.0,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.06829745596868886,
+      "training_ce": 0.38701581954956055,
+      "final_minibatch_gradient_norm": 0.4851800497524619,
+      "pure_fit_wall_seconds": 0.8606106999795884,
+      "process_wall_seconds": 1.7103163999854587,
+      "fit_directory": "runs/head_training_v002/folds/08_mlp",
+      "artifacts_sha256": {
+        "model.pt": "a017eb3cade0ebd28c680e30c79822a0cd90cabd6dc0d195a9c79215aa8a5528",
+        "normalization.json": "244bb183a88501c46b835c44c84a185342fcb49da5c5e756e9728389bdde9ab1",
+        "heldout_scores.npz": "8d00bef51f1d596eb593d9507764b2acf8812c5fd511a933a54b074379970987",
+        "row_indices.npz": "fc9bf37765187d13a70b41a8197753e3aed9b4b82d9584aa3f31662a468fce98",
+        "fit_diagnostic.json": "275de1826354ea8d45bfc10660277ea40c687d6777702f0e803767f04579b5be",
+        "epochs.jsonl": "2aeb266bcd3c9b44f0cc73787ad6491096d3ba5bc2414ae65ec3bbf1dd7d10c8",
+        "fit_status.json": "3b561f4b8b035607915515ca6cc5dad520050c14eaaa0a689d2728b7fcafa1a7",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "970a50a402acda9b080f478f5d11e2744b50c721cd6212abf544603d39a22e25",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 9,
+      "held_out_family": "family_22",
+      "kind": "tcn",
+      "epochs": 80,
+      "optimizer_steps": 400,
+      "training_rows": 581,
+      "heldout_prediction_rows": 62,
+      "heldout_eligible_rows": 60,
+      "training_classification": {
+        "rows": 581,
+        "confusion_true_rows_predicted_columns": [
+          [
+            427,
+            0
+          ],
+          [
+            0,
+            154
+          ]
+        ],
+        "class_support": [
+          427,
+          154
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "heldout_classification": {
+        "rows": 60,
+        "confusion_true_rows_predicted_columns": [
+          [
+            44,
+            1
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "class_support": [
+          45,
+          15
+        ],
+        "accuracy": 0.9833333333333333,
+        "class_recall": [
+          0.9777777777777777,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": 0.01666666666666672,
+      "training_ce": 0.00713625131174922,
+      "final_minibatch_gradient_norm": 0.09464545873617786,
+      "pure_fit_wall_seconds": 3.478136599995196,
+      "process_wall_seconds": 4.329559000005247,
+      "fit_directory": "runs/head_training_v002/folds/09_tcn",
+      "artifacts_sha256": {
+        "model.pt": "b4bf70411217f8717036d528e9e4995be885fa847a0a8b5b5f6e7b6ccbed825a",
+        "normalization.json": "835620052ab94c51da6351569032801a48b053ebbfb411207650a3ff0aae43ef",
+        "heldout_scores.npz": "6c443659b8e14837d94405d82663dc6744c405f5d515d29de795945c782158aa",
+        "row_indices.npz": "de2686221e60657928503fa128cb8f22d58aa0c4dbd35abf7d1521732f4c1432",
+        "fit_diagnostic.json": "567f90e83386ee4b3cd64a40243e988157e644615731c0aacfaf90c4ac0ffe03",
+        "epochs.jsonl": "99c599bb90c69a08174a62363e0e5ce11a96eab42fa490b4a2e42189c45d0f05",
+        "fit_status.json": "77afd38c6b602324b1282d032b566cb3f578e84a65b580e1dfd217c379a5d03d",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "cade77eecab8241b4a8f09734e42f08e710eb02b5a72a5adf4d42a38658a91fe",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    },
+    {
+      "fold_id": 9,
+      "held_out_family": "family_22",
+      "kind": "mlp",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 697,
+      "heldout_prediction_rows": 62,
+      "heldout_eligible_rows": 61,
+      "training_classification": {
+        "rows": 697,
+        "confusion_true_rows_predicted_columns": [
+          [
+            417,
+            9,
+            1
+          ],
+          [
+            36,
+            114,
+            4
+          ],
+          [
+            44,
+            15,
+            57
+          ]
+        ],
+        "class_support": [
+          427,
+          154,
+          116
+        ],
+        "accuracy": 0.8436154949784792,
+        "class_recall": [
+          0.9765807962529274,
+          0.7402597402597403,
+          0.49137931034482757
+        ]
+      },
+      "heldout_classification": {
+        "rows": 61,
+        "confusion_true_rows_predicted_columns": [
+          [
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "class_support": [
+          45,
+          15,
+          1
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "train_minus_heldout_accuracy": -0.1563845050215208,
+      "training_ce": 0.4184116721153259,
+      "final_minibatch_gradient_norm": 0.5542129424576371,
+      "pure_fit_wall_seconds": 0.8568392000161111,
+      "process_wall_seconds": 1.7180211000086274,
+      "fit_directory": "runs/head_training_v002/folds/09_mlp",
+      "artifacts_sha256": {
+        "model.pt": "ea23807e9d38b2bf7c86ae754a1cfe630f1e228cace4394ab437331862e319a6",
+        "normalization.json": "6659bd5b0eec8063c11325fef2a3ab1a6abac4438d1196a83be53a4b4d3bb796",
+        "heldout_scores.npz": "525f1fd712ee3f2674cd10576a5ed86c769833b8b113ed6db766ecc0db875441",
+        "row_indices.npz": "4f4a4daccd08e1e40ded0df4bac32d5a8fc74b7a36de0db598a4efdc0209216e",
+        "fit_diagnostic.json": "8711cd9da6d281f8d3729fe93f6f3b6d570549c5ca59db08591ce7aab56667fb",
+        "epochs.jsonl": "39066518780a99bffe3beb31a32f46e43ced68f6236adf83bd61b9d07ca3f045",
+        "fit_status.json": "5049060feb149ab593b94daabe954c20e935935cc08b07bb193dca9b01f5e54b",
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "job.json": "5262ad66e2357edd7fb44dee049b6fbacd4d107d8dc964edf5cfe63af6dc4638",
+        "actual_process_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+        "worker_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+      }
+    }
+  ],
+  "run_artifacts_sha256": {
+    "report.json": "728c4be4f276f328a15dfceba1b5bdffa90afe7b0e6ecc2ccc1fef62621544dc",
+    "run_status.json": "a17922645223028e9537bdc9174e895be3d6f61c9fa0eacffeb4391c62202afb",
+    "oof_predictions.jsonl": "367f4b2c075fc08b8e4ff6f69c9c7449a43fbbdf2c63e737117d6e5cde7d5368",
+    "supervisor.log": "57012901721cfccfa0e8487b5e0a92939dd68a840a50a4fea2f51d6056a2f5ce",
+    "launch_receipt.json": "f0be7596042be1c5d878ff2ebb12801585e59b792b45532bafe5568bf1263661",
+    "launcher_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "supervisor_exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+  },
+  "protocol_sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+  "dataset_manifest_sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b",
+  "source_sha256": {
+    "data/head_training_protocol_v001.json": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+    "code/train_2d_heads.py": "186650e60a0ff947a29c49cb2d95c7b7ae64696463f619136fdd5f8f1fb39f6b",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/__init__.py": "64031138d3b298168ca10c6dd365506622af18c499249070ff9ef67a52dccaa9",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py": "5fb76f7ee3e70a198ca528627cae3f2b9ac448cbce05389ce001d88929859bdb",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c"
+  },
+  "audit_code_sha256": "cabfcaa6a0522d78cfff6b9630c9b2624308bcf32a46be1b9c2a8391853c9830",
+  "audit_wall_seconds": 0.6463038999936543,
+  "audit_operations": {
+    "checkpoint_loads": 20,
+    "CPU_prediction_passes": 40,
+    "optimizer_updates": 0,
+    "saved_normalizers_modified": false,
+    "training_restarted": false,
+    "event_scoring": false,
+    "SSH": false
+  },
+  "interpretation_limits": [
+    "Training confusion is in-sample; repeated across nine folds and never a generalization score",
+    "OOF source-family classification is development evidence on fixed candidate population, not an unseen independent test",
+    "Train-versus-heldout gaps indicate fitting/source mismatch combined; they do not isolate one causal mechanism",
+    "The candidate TCN has two conditional classes and does not localize a unique event frame or model background",
+    "Provisional background/coverage rely on original completion declarations and frozen uncertainty exclusions",
+    "No additional epochs, thresholds, hyperparameters, final full121 model, default replacement or public/protected evaluation"
+  ]
+}

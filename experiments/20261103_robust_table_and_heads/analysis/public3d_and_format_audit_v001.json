@@ -1,0 +1,372 @@
+{
+  "schema": "robust_table_and_heads.public3d_format_audit.v1",
+  "created_utc": "2026-11-03T06:01:15.491204+00:00",
+  "reviewer": "/root/coverage19_a",
+  "mode": "read_only_local_evidence_audit; only this JSON written",
+  "scope": {
+    "current_AGENTS_read": true,
+    "STATUS_read": "current first eight lines only",
+    "historical_data_selection": "First verify exact official public15 ID/path set, then read only those fifteen v000*_events.json files. No mixed66/154 result file used.",
+    "protected33_content_read": false,
+    "labels_or_GT_read": false,
+    "ssh_connections": 0,
+    "new_model_inference": 0,
+    "training": 0,
+    "code_or_threshold_changes": 0
+  },
+  "core_conclusion": "The verified old complete static public15 run has nonempty inferred 3D windows in 10 of 15 videos, not all 15. This does not establish that no other historical/manual-input version ever reported 100 percent; the remembered version remains unidentified.",
+  "official_format_evidence": {
+    "original_readme_member": "participant.zip::participant/README.md",
+    "readme_matches_original_archive_bytes": true,
+    "exact_readme_quote": "# 双任务联合（与评测形态一致；验证集模拟 /participant/input/{pingpang,basketball}）",
+    "quote_line": 26,
+    "meaning": "The official README establishes input mount/directory and execution shape for self-test versus evaluation. It does not promise identical camera views, scene distribution, occlusion, table geometry or 3D availability.",
+    "original_public_manifest_matches_archive_bytes": true,
+    "public_manifest_videos": 15,
+    "public_manifest_frames": 2109,
+    "public_manifest_formats": [
+      [
+        1920,
+        1080,
+        25
+      ]
+    ],
+    "local_task_description_quote": "输入为一段乒乓球比赛视频片段（mp4，1920×1080，25 fps，CFR）",
+    "local_task_description_line": 9,
+    "local_task_description_provenance": "Local 赛题详情.md contains this statement and distinguishes public validation from hidden test. It is not a member of the preserved original engineering ZIP, and its official webpage origin/version was not authenticated in this audit. Do not present it as a newly verified live official guarantee.",
+    "official_webpage_url_for_format_claim": null,
+    "official_webpage_verification": "No concrete authoritative page URL was established. A bounded discovery search supplied no usable official source; no nonofficial search result is used as evidence.",
+    "not_established": [
+      "Hidden video scene/viewpoint distribution matches public15",
+      "All hidden or public candidates admit reliable 3D",
+      "Public manifest values establish the unseen hidden media bytes or physical correctness"
+    ]
+  },
+  "historical_automatic_reference": {
+    "source": "experiments/20261014_z_table_keypoints/analysis/public_reference_coverage.json",
+    "scope": "public15 only, five fixed reference images per video, 75 images",
+    "supported_videos": 10,
+    "unknown_videos": 5,
+    "geometry_counts": {
+      "geometry_supported_not_calibrated": 30,
+      "extra_planar_disagreement": 23,
+      "degenerate_or_crossed_corners": 22
+    },
+    "interpretation": "At least one reference passed the then-frozen geometry gate for ten videos; table-reference support is not the fraction of candidate windows with computed 3D and not geometric ground truth."
+  },
+  "historical_complete_static_run": {
+    "run_root": "experiments/20261021_static_revisit/runs/full_v001/static_revisit",
+    "run_status": "ok",
+    "started_at_recorded": "2026-10-21T11:26:45",
+    "finished_at_recorded": "2026-10-21T11:27:28",
+    "automatic_table_input": true,
+    "selected_public_video_ids": [
+      "v000001",
+      "v000010",
+      "v000019",
+      "v000028",
+      "v000037",
+      "v000038",
+      "v000047",
+      "v000057",
+      "v000066",
+      "v000075",
+      "v000085",
+      "v000094",
+      "v000095",
+      "v000106",
+      "v000117"
+    ],
+    "selected_file_set_matches_official_public15": true,
+    "videos_with_any_inferred_window": 10,
+    "videos_without_automatic_reference": [
+      "v000047",
+      "v000057",
+      "v000066",
+      "v000075",
+      "v000094"
+    ],
+    "dense_observation_windows_in_reference_supported_videos": 1277,
+    "inferred_windows": 1040,
+    "window_status_counts": {
+      "unknown_observation_support": 175,
+      "inferred": 1040,
+      "unknown_registration": 62
+    },
+    "window_denominator_limit": "The old engine iterates every conf>=0.75 observed center in a supported video. Five no-reference videos return before creating window rows. Therefore 1040/1277 is not an all-public15 candidate availability rate, nor comparable directly with the current fixed 143 candidate-window smoke batch.",
+    "pre_DS_candidate_decisions": 109,
+    "pre_DS_candidates_with_z_known": 63,
+    "candidate_denominator_limit": "These are the 109 events reaching the old DS stage after earlier selection, not the new reservoir921 or the 143 fixed smoke centers. The z_known flag records exact-center inferred evidence, not correctness.",
+    "physical_accuracy": "Not independently established by this audit. Inferred means a saved model-computed window; public XY event labels and output finiteness do not supply metric 3D ground truth.",
+    "line_based_examples": [
+      {
+        "path": "experiments/20261021_static_revisit/runs/full_v001/static_revisit/diagnostics/v000001_events.json",
+        "line": 1,
+        "json_fields": [
+          "automatic_z.status",
+          "automatic_z.inferred_windows",
+          "automatic_z.windows"
+        ],
+        "observation": "81 inferred windows, automatic_reference_evaluated"
+      },
+      {
+        "path": "experiments/20261021_static_revisit/runs/full_v001/static_revisit/diagnostics/v000047_events.json",
+        "line": 1,
+        "json_fields": [
+          "automatic_z.status",
+          "automatic_z.reference_frame",
+          "automatic_z.windows"
+        ],
+        "observation": "unknown_automatic_reference, null reference, empty windows"
+      },
+      {
+        "path": "experiments/20261021_static_revisit/runs/full_v001/static_revisit/diagnostics/v000094_events.json",
+        "line": 1,
+        "json_fields": [
+          "automatic_z.status",
+          "automatic_z.reference_frame",
+          "automatic_z.windows"
+        ],
+        "observation": "unknown_automatic_reference, null reference, empty windows"
+      }
+    ],
+    "public_diagnostic_hashes": [
+      {
+        "video_id": "v000001",
+        "sha256": "2476da1fa20fde825e36330717d736a39c041f7889ffad78caf2e3e49290f453"
+      },
+      {
+        "video_id": "v000010",
+        "sha256": "9c1e37dcb832df7134a784cd24d72d57b77bd0c4843d254b53c0fca31f168e18"
+      },
+      {
+        "video_id": "v000019",
+        "sha256": "2a82a59455c6fbc464012e5442c7f03ca423d58a88dea93da3580ceeba07762d"
+      },
+      {
+        "video_id": "v000028",
+        "sha256": "e5a5979a11183306e769364f8388521cbb575f5f4f47aabb33d06a35655084a4"
+      },
+      {
+        "video_id": "v000037",
+        "sha256": "983b21b58458e5e0eb5d56f067da77d7de17be791060ee7a5a938b71fa8daef5"
+      },
+      {
+        "video_id": "v000038",
+        "sha256": "d5e86f215534330641f380dd5f4592497cc998973cda959b31ba29fcd45e6640"
+      },
+      {
+        "video_id": "v000047",
+        "sha256": "5807ea29770a6e67073daa80d21bda4de9d8099cbdecaf2da39c78878c03c395"
+      },
+      {
+        "video_id": "v000057",
+        "sha256": "fba14fb070cc54d62d2e2efdbc20c408d25e8b5b21c1fad6263948421a5771cf"
+      },
+      {
+        "video_id": "v000066",
+        "sha256": "cc90d98b740c3ee8dac4b0c296d9917a2806c2eb92b291e5eba3fa0757c08ded"
+      },
+      {
+        "video_id": "v000075",
+        "sha256": "b84d0787dfe9c7bbf637ea73c122d77190169b79963f850def78c1cb2eb80303"
+      },
+      {
+        "video_id": "v000085",
+        "sha256": "d03c4d2ba8ee437b84a32fa34979f2c5e0c13e3b6114951f98c9415cb724d01f"
+      },
+      {
+        "video_id": "v000094",
+        "sha256": "d82376c1d47dd64323a34c7bc3f360c83244c0826401561e51c62e5a3008a635"
+      },
+      {
+        "video_id": "v000095",
+        "sha256": "0e05e604648c1fc37c2fe0b44a0bf90e5fbbf24f367b1ba175ea10ce63333235"
+      },
+      {
+        "video_id": "v000106",
+        "sha256": "6b6895f28a0b927d2f7b59e1df68b927261de102ecf8d4e977e42fcbff1cf091"
+      },
+      {
+        "video_id": "v000117",
+        "sha256": "2945e80384354868c6b4f5f68404e05e4b2a3288ece5fc30758956d3b77d78a6"
+      }
+    ],
+    "raw_windows_or_predictions_copied": false
+  },
+  "weight_version_distinction": {
+    "old_public_table_sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+    "old_public_lifting_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+    "same_public_weight_identity_as_current_smoke": true,
+    "old_z_engine": "z_auto_v001 acceleration_v005",
+    "old_runtime_loaders": "TableModel plus ZModel; contact_position adapter skips unused rotation return but retains the same lifting checkpoint",
+    "old_E06_table_sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+    "E06_distinction": "This is a different team-trained table detector in the old composite pipeline, not the public 13-keypoint model used by automatic_z. Its presence does not mean the automatic 3D path had 15/15 geometry; no protected-training provenance contents or old weights were loaded in this audit.",
+    "earlier_manual_pilot": "manual-table-public15-pilot-v1 explicitly uses manually assisted table geometry. Any number from it must be labeled separately from automatic table/3D availability."
+  },
+  "current_comparison_boundary": {
+    "current_smoke_videos": 10,
+    "current_smoke_candidates": 143,
+    "current_inferred": 7,
+    "current_unavailable": 136,
+    "current_remaining_development_videos_not_attempted": 111,
+    "different_video_population_and_window_selection": true,
+    "do_not_infer": "Neither the old public15 run nor current smoke proves hidden generalization, physical 3D correctness or grounds a global rejection of the 3D mechanism."
+  },
+  "sources": [
+    {
+      "path": "participant/README.md",
+      "lines": [
+        16,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bytes": 2844,
+      "sha256": "b277e0708690e80bc927aee43e172ffc5f43f3e8316bebec5589fd76d3541b86",
+      "purpose": "Official archive-identical README describes public self-test mounting/assessment shape"
+    },
+    {
+      "path": "participant/pingpang/public_data/manifest.json",
+      "lines": [
+        1
+      ],
+      "bytes": 5201,
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+      "purpose": "Official archive-identical public15 metadata; only ID/width/height/FPS/frame counts used"
+    },
+    {
+      "path": "赛题详情.md",
+      "lines": [
+        9,
+        11,
+        13,
+        14,
+        15,
+        17
+      ],
+      "bytes": 13532,
+      "sha256": "88b140f00812b08e1747472fed710303ff4e644eec7851e4c9f1d6939a5e5050",
+      "purpose": "Local task-description text; its website/source provenance is not independently established here"
+    },
+    {
+      "path": "experiments/20261014_z_table_keypoints/analysis/public_reference_coverage.json",
+      "lines": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        217,
+        218,
+        219,
+        220
+      ],
+      "bytes": 5433,
+      "sha256": "721776413d2aca2bcd5b0d89230112dc4ca588b31d58f846e91d456483ee66e1",
+      "purpose": "Public15-only historical automatic table-reference coverage, not a 3D physical-accuracy study"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/runtime_manifest.json",
+      "lines": [
+        379,
+        380,
+        381,
+        384,
+        385,
+        386,
+        414,
+        415,
+        416
+      ],
+      "bytes": 28963,
+      "sha256": "4941924442c8156c07504a053e8c5ebc3e00b17eec375720ba936689f3f5ec68",
+      "purpose": "Old complete static runtime public table/lifting weight identity and loader source"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/runs/full_v001/static_revisit/run_status.json",
+      "lines": [
+        1
+      ],
+      "bytes": 7915,
+      "sha256": "8d4f2e9b35fd78dd60b6668a45b0542aa2958f199c42a492f77eda8d7bdafa36",
+      "purpose": "Historical complete public run status and automatic/manual mode identity; no score comparison used"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/z_auto_v001/engine.py",
+      "lines": [
+        45,
+        47,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        72,
+        74,
+        75,
+        76,
+        81
+      ],
+      "bytes": 6434,
+      "sha256": "479a6d696be5c04cf20faffebd991a7078ef731121358197bbf2c880ba707de4",
+      "purpose": "No-reference early return, dense observed-center windows and inferred-window meaning"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/contact_pair_v001/features.py",
+      "lines": [
+        17,
+        18,
+        19,
+        37,
+        38,
+        39,
+        40
+      ],
+      "bytes": 3672,
+      "sha256": "e69f2d9497780d27a0624ba462dd689bf982c824e431c58b420f2b6f1aa870e8",
+      "purpose": "z_known is assigned only at the exact inferred window center"
+    },
+    {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/z_auto_v001/models.py",
+      "lines": [
+        21,
+        22,
+        23,
+        41,
+        53
+      ],
+      "bytes": 5089,
+      "sha256": "58e73c3fef8f47b784642c0adca9038888dbafd92f3e0d6c090c012d7d28fbdf",
+      "purpose": "Public weight SHA gates; separate from old team-trained E06 table detector"
+    },
+    {
+      "path": "experiments/z坐标相关处理汇总-张恒涛10.14/records/public_pilot_protocol.json",
+      "lines": [
+        3,
+        10,
+        13,
+        16,
+        18,
+        23,
+        47,
+        48
+      ],
+      "bytes": 23342,
+      "sha256": "9c95190371f108bf9be3975d8bc24c5f4d6c53ef1736c3863b3fefaeee5254e8",
+      "purpose": "Earlier explicitly manual-table public15 pilot has different geometry provenance; not evidence of automatic 100 percent availability"
+    }
+  ],
+  "unknowns": [
+    "Which historical version or denominator produced the remembered public15 100 percent claim",
+    "Live official wording that directly states public and hidden media format equivalence beyond the archived README execution shape",
+    "Metric 3D accuracy of old inferred windows and current seven inferred smoke windows"
+  ]
+}

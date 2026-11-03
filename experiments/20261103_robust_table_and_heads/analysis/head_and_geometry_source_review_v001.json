@@ -1,0 +1,125 @@
+{
+  "schema": "head_and_geometry_source_review.v1",
+  "review_date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "/root/coverage19_a",
+  "review_stage": "训练完成后的独立源码审阅；不是训练启动前审批，不追溯改写审阅时间",
+  "decision": "在本次固定 CPU 2D 双头训练及纯几何参考回放范围内，未发现实质阻断",
+  "blocking_findings": [],
+  "review_actions": {
+    "source_read": true,
+    "selected_source_and_manifest_hashes_checked": true,
+    "full_dataset_payload_rehash_repeated": false,
+    "training_or_scoring_repeated": false,
+    "model_weights_loaded": false,
+    "server_connected": false,
+    "protected33_payload_or_mixed_history_read": false,
+    "source_or_protocol_modified": false
+  },
+  "heads": {
+    "protocol_path": "data/head_training_protocol_v001.json",
+    "protocol_sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+    "dataset_manifest_path": "runs/head_dataset_v001/manifest.json",
+    "dataset_manifest_sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b",
+    "verified_contracts": [
+      {
+        "topic": "来源与身份",
+        "finding": "builder 固定来源 manifest SHA，逐输入文件核 SHA/字节数并在完成时复核；121 允许 ID 与保护名单无交，timeline/native/group ID 相等。候选、资格、membership 按同一 921 ID 集合连接。native frame 和真实 PTS 与中心槽 7 一致，raw_input=native+1、raw_detection_source=native，不重复减一。",
+        "source": "code/build_head_dataset.py:126-159"
+      },
+      {
+        "topic": "真实训练行与标签边界",
+        "finding": "固定标签计数为 table 472、hit 169、provisional background 117、excluded -1 共 163。合格中心必须落入已有 evaluable 分区、无 boundary_flags，事件区间类别必须对应。TCN 每折只用另一 9 族中标签 0/1 的行；MLP 用标签 0/1/2 的行。163 excluded 不改成背景、不参与拟合。训练调用实际传 xs[kind][tr] 与 y[tr]，不是把整批输入交给 fit 再依赖外部约定。",
+        "sources": ["code/build_head_dataset.py:160-186", "code/train_2d_heads.py:inputs,fit_worker"]
+      },
+      {
+        "topic": "LOFO 和归一化",
+        "finding": "10 族分折核验同源不跨训练/留出，每个视频恰好留出一次；训练器重新推导并核对 row 列表。fit_statistics 仅收到监督训练行；TCN 在这些行的有效时槽拟合连续通道，MLP 在这些中心摘要行拟合。heldout 和 excluded 不拟合统计量。float64 ddof=0、空通道 mean=0/scale=1、低于 1e-6 的标准差用 scale=1；无效连续槽归零，mask/conf/coverage 不被归一化。ID、family、parent、几何状态与标签元数据不进入数值输入。",
+        "sources": ["code/build_head_dataset.py:validate_folds", "code/train_2d_heads.py:inputs,fit_model", "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/normalization.py"]
+      },
+      {
+        "topic": "目标和模型语义",
+        "finding": "TCN 为 15 步对称感受野，只取槽 7 两类 logits，类序 table=0/hit=1；MLP 类序 table/hit/background。无旧权重加载。无 interval NLL、全帧事件监督或事件存在概率主张。CE 单位是候选中心而非去重后的物理事件；TCN 对背景候选的输出仅是条件类型倾向。",
+        "sources": ["versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/models.py", "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py", "code/train_2d_heads.py:fit_model"]
+      },
+      {
+        "topic": "固定训练配置",
+        "finding": "每 fit 新建模型、重置 seed 20261103，CPU 确定性算法、线程 2/interop 1；AdamW lr 0.001、weight_decay 0.0001、batch 128，独立 seeded randperm。固定 80 轮取末轮，无验证集参与 checkpoint/epoch/seed/threshold 选择，无最后全 121 拟合。supervisor 固定 10×2=20 fit，单 fit 120 秒/全批 1200 秒超时停止，不自动缩短或重试。",
+        "source": "code/train_2d_heads.py:fit_model,fit_worker,supervise"
+      },
+      {
+        "topic": "预测和删点范围",
+        "finding": "各头对全部 921 候选恰好一次 OOF，包括 excluded；OOF 行集合和重复均核验。TCN hit>table 才提议删除，MLP hit 同时严格大于 table/background 才提议删除，joint 为 AND，平手保留，无新阈值扫描。OOF 文件中的 flags 是全 921 的类型决策；report 的 parent_deleted 明确与 799 parent mask 取交，不将另外 122 候选发布成事件。本训练器不输出事件指标；root 独立事件评价仍须使用固定父集合及已封覆盖规则。",
+        "sources": ["versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py", "code/train_2d_heads.py:200-227"]
+      }
+    ],
+    "checks_receipt": {
+      "path": "runs/head_pipeline_checks_v001/receipt.json",
+      "sha256": "91eca8df5bf9b6449ac5048213b0eb409dee8fac9c968d87707ad480150f36ec",
+      "recorded_checks_passed": 28,
+      "recorded_optimizer_updates": 0,
+      "reviewed_core_source_hashes_match_receipt": true,
+      "rerun_by_this_review": false
+    },
+    "launch_and_execution": {
+      "initial_launch_receipt": "runs/head_training_v001/launch_failure_receipt.json",
+      "initial_launch_observed": "启动命令退出 0，但 PID 未存活、无 supervisor 首写和 fold，收据记录 fit/optimizer update 均为 0；真实 supervisor 退出码未知，失败原因机制未确定。",
+      "replacement_launcher": "code/launch_head_supervisor.py",
+      "replacement_semantics": "新输出目录、先核输入与协议，再在持久前台承载中直接调用未修改 trainer.supervise；仅改变运行承载，无训练参数/训练行/选择规则改动。",
+      "actual_status_path": "runs/head_training_v002/run_status.json",
+      "observed_completed": true,
+      "observed_exit_code": 0,
+      "observed_fit_entries": 20,
+      "observed_completed_fit_entries": 20,
+      "status_protocol_and_dataset_hashes_match_review": true,
+      "limits": "仅核启动收据和完成状态字段；未再次读取模型预测或复算分类/事件指标。launch_receipt 的 training_completed=false 是启动时快照，以最终 run_status 为完成证据。"
+    }
+  },
+  "geometry": {
+    "scope": "合并本轮此前已完成的只读几何审查；本次不重复 46 次真实缓存回放",
+    "protocol_path": "data/reference_repair_protocol_v001.json",
+    "protocol_sha256": "83ed272755b6c17182a4ac691a3e14861689c7be6f26570ca52fc4ef6b7d2e78",
+    "verified_contracts": [
+      "旧 strict pure function 源字节保留；严格接受分支不追加新支持组门，接受/拒绝及 reason 保持。旧 GPU 记录与本地数值比较采用 abs=1e-6、rel=1e-9，不能称跨平台数值逐位相等。",
+      "仅旧 extra_planar_disagreement 拒绝可进入修复；角点不可见、退化/交叉等原失败不被放宽。四个原始角点 0/1/4/5 定 H，不用额外点重拟合。",
+      "使用既有 10*native_height/1080 支持尺度，要求 11、12、(2或6)、(3或7) 四支持组，避免只凭同一方向的点通过。额外点只提供未参与 H 拟合的一致性检查，并非独立 GT。",
+      "raw XY 和 raw visibility 不覆盖；非 inlier 平面额外点仅在 effective_visibility 置零，不将 H 投影伪造为观测；9/10 非平面点保持。无效数值明确失败。"
+    ],
+    "checks_receipt": {
+      "path": "runs/reference_checks_v001/receipt.json",
+      "sha256": "c8c5de8dec2a21cb9e6720b95f0d713e2570b434879e3a3955fb3ec2bc41f213",
+      "recorded_passed": 12,
+      "model_calls": 0
+    },
+    "replay_receipt": {
+      "path": "runs/reference_replay_v001/receipt.json",
+      "sha256": "1f1f91d56321aba6a6bfb10e72f286b7d0390664c0af1bebf3114db97ee2cfd8",
+      "fixed_reference_attempts": 46,
+      "strict_accepted": 2,
+      "repair_accepted": 3,
+      "repair_rejected": 21,
+      "strict_rejected": 20,
+      "videos_with_reference_before": 2,
+      "videos_with_reference_after": 5,
+      "meaning": "固定 10 视频前缀中参考几何可用性变化；不是新 lifting/3D 输出、物理正确率或事件提分。"
+    },
+    "remaining_integration_condition": "effective_visibility 已到纯函数返回值并由 fake lifting 合成 consumer 检查；尚未接入并验证真实 PublicModels.pack_windows/lifting consumer。后续真实 evidence 必须显式传 effective_visibility，不可用 raw visibility 代替。此项不阻断已完成的纯几何回放或本次独立 2D 训练。"
+  },
+  "reviewed_source_sha256": {
+    "code/build_head_dataset.py": "65306f7886667a3eb85bfc53a9fb73f6d10a141beb8a960412dcb32d00de477d",
+    "code/train_2d_heads.py": "186650e60a0ff947a29c49cb2d95c7b7ae64696463f619136fdd5f8f1fb39f6b",
+    "code/launch_head_supervisor.py": "086dbdab6e606a672c1f0c4addac811f7adc56a3fbf93a5e73a938ead161f44c",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py": "5fb76f7ee3e70a198ca528627cae3f2b9ac448cbce05389ce001d88929859bdb",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "versions/reference_v001/participant/pingpang/participant/robust_table_reference_v001/geometry.py": "3493505c25901ab15bf021f91279a9698f3e2eeb9f6381b3ee6821977e9b7424",
+    "code/check_reference_repair.py": "161694784c8eed433160a8f8f5d832ab2fea3d558028f5e33fc72a0d72267578",
+    "code/replay_reference_repair.py": "7465545d6efdf3340294afe285e459c4b2c3f071e5cc61f7b5be54fbf133516e"
+  },
+  "interpretation_limits": [
+    "候选中心区间成员资格不等于精确事件帧；候选 CE 可重复加权同一物理事件。",
+    "10 camera families 是预先固定的近似来源组，LOFO 不是新的独立测试；已有覆盖依赖来源全片完成声明与固定疑点排除，不是专家无漏保证。",
+    "本审查不据新的分数选择或调整结构、阈值、轮次、种子；不审定默认入口采用，不声称 CPU 训练耗时等于完整视频推理 FPS。"
+  ]
+}

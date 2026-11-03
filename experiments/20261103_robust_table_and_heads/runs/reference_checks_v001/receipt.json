@@ -1,0 +1,74 @@
+{
+  "schema": "reference_repair.synthetic_checks.v1",
+  "passed": true,
+  "started_utc": "2026-11-03T06:02:55.639647+00:00",
+  "tests": [
+    {
+      "name": "strict_acceptance_and_visibility_exactly_preserved",
+      "passed": true
+    },
+    {
+      "name": "legacy_acceptance_not_retroactively_subject_to_new_groups",
+      "passed": true
+    },
+    {
+      "name": "one_local_outlier_masked_without_coordinate_imputation",
+      "passed": true
+    },
+    {
+      "name": "five_collinear_inliers_cannot_supply_two_axis_support",
+      "passed": true
+    },
+    {
+      "name": "either_long_axis_endpoint_missing_rejects",
+      "passed": true
+    },
+    {
+      "name": "either_short_axis_side_missing_rejects",
+      "passed": true
+    },
+    {
+      "name": "four_distributed_heldout_groups_suffice_without_count_sweep",
+      "passed": true
+    },
+    {
+      "name": "collapsed_crossed_invisible_or_offimage_corners_never_repaired",
+      "passed": true
+    },
+    {
+      "name": "uniform_native_scale_preserves_inliers_and_masks",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_shape_visibility_and_size_are_execution_errors",
+      "passed": true
+    },
+    {
+      "name": "out_of_image_extra_cannot_remain_effectively_visible_in_repair",
+      "passed": true
+    },
+    {
+      "name": "effective_mask_reaches_fake_lifting_nonplanar_raw_and_inputs_preserved",
+      "passed": true
+    }
+  ],
+  "source_sha256": {
+    "versions/reference_v001/participant/pingpang/participant/robust_table_reference_v001/__init__.py": "79eb8b612a99109d81ab3bca820cecb49af2d70dce3ed89b2f51aa47dcc08c0f",
+    "versions/reference_v001/participant/pingpang/participant/robust_table_reference_v001/_legacy_quality.py": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+    "versions/reference_v001/participant/pingpang/participant/robust_table_reference_v001/geometry.py": "3493505c25901ab15bf021f91279a9698f3e2eeb9f6381b3ee6821977e9b7424",
+    "code/check_reference_repair.py": "161694784c8eed433160a8f8f5d832ab2fea3d558028f5e33fc72a0d72267578",
+    "data/reference_repair_protocol_v001.json": "83ed272755b6c17182a4ac691a3e14861689c7be6f26570ca52fc4ef6b7d2e78"
+  },
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "model_loads": 0,
+  "model_calls": 0,
+  "GT_reads": 0,
+  "cached_reference_reads": 0,
+  "ssh": 0,
+  "numpy": "2.4.3",
+  "opencv": "4.10.0",
+  "exit_code": 0,
+  "tests_run": 12,
+  "finished_utc": "2026-11-03T06:02:56.078776+00:00",
+  "wall_seconds": 0.43914200001745485
+}

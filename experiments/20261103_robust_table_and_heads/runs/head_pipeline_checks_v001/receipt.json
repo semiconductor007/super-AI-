@@ -1,0 +1,135 @@
+{
+  "schema": "candidate_head_pipeline_synthetic.v1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "training_valid_slots_only_mean_and_std",
+      "passed": true
+    },
+    {
+      "name": "constant_and_empty_channels",
+      "passed": true
+    },
+    {
+      "name": "missing_payload_reset_after_normalization",
+      "passed": true
+    },
+    {
+      "name": "observed_confidence_masks_unchanged",
+      "passed": true
+    },
+    {
+      "name": "float32_transform",
+      "passed": true
+    },
+    {
+      "name": "heldout_transform_cannot_mutate_training_statistics",
+      "passed": true
+    },
+    {
+      "name": "coverage_fractions_not_fitted_or_changed",
+      "passed": true
+    },
+    {
+      "name": "fractional_mask_rejected",
+      "passed": true
+    },
+    {
+      "name": "nonfinite_input_rejected",
+      "passed": true
+    },
+    {
+      "name": "wrong_model_normalizer_rejected",
+      "passed": true
+    },
+    {
+      "name": "strict_hit_only_ties_and_background_retained",
+      "passed": true
+    },
+    {
+      "name": "invalid_probability_rejected",
+      "passed": true
+    },
+    {
+      "name": "excluded_qualifications_never_background",
+      "passed": true
+    },
+    {
+      "name": "whole_source_folds_positive",
+      "passed": true
+    },
+    {
+      "name": "same_source_train_heldout_overlap_rejected",
+      "passed": true
+    },
+    {
+      "name": "duplicate_family_fold_rejected",
+      "passed": true
+    },
+    {
+      "name": "fit_interface_has_no_holdout_or_dataset_access",
+      "passed": true
+    },
+    {
+      "name": "unchanged_model_architecture_bytes",
+      "passed": true
+    },
+    {
+      "name": "frozen_protocol_identity_and_no_search",
+      "passed": true
+    },
+    {
+      "name": "normalizer_mapping_matches_protocol",
+      "passed": true
+    },
+    {
+      "name": "syntax:__init__.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:features.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:inference.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:models.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:normalization.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:build_head_dataset.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:train_2d_heads.py",
+      "passed": true
+    },
+    {
+      "name": "syntax:check_head_pipeline.py",
+      "passed": true
+    }
+  ],
+  "checks_passed": 28,
+  "sources_sha256": {
+    "data/head_training_protocol_v001.json": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/__init__.py": "64031138d3b298168ca10c6dd365506622af18c499249070ff9ef67a52dccaa9",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py": "5fb76f7ee3e70a198ca528627cae3f2b9ac448cbce05389ce001d88929859bdb",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "code/build_head_dataset.py": "65306f7886667a3eb85bfc53a9fb73f6d10a141beb8a960412dcb32d00de477d",
+    "code/train_2d_heads.py": "186650e60a0ff947a29c49cb2d95c7b7ae64696463f619136fdd5f8f1fb39f6b",
+    "code/check_head_pipeline.py": "d55c87777a4f63e262fe1a2818d47ec921673482f7ecc98a85bf5435ea21d805"
+  },
+  "created_utc": "2026-11-03T06:09:40.728225+00:00",
+  "optimizer_updates": 0,
+  "real_features_or_labels_read": false,
+  "torch_model_imports": 0,
+  "server_connections": 0
+}

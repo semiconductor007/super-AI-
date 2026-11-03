@@ -1,0 +1,161 @@
+{
+  "schema": "two_dimensional_head_preparation_review.v1",
+  "created_utc": "2026-11-03T06:14:31.568405+00:00",
+  "reviewer": "/root/coverage19_b",
+  "scope": "Frozen candidate-center two-head classification preparation; interval localization deferred",
+  "source_files": [
+    {
+      "path": "code/build_head_dataset.py",
+      "bytes": 14460,
+      "sha256": "65306f7886667a3eb85bfc53a9fb73f6d10a141beb8a960412dcb32d00de477d"
+    },
+    {
+      "path": "code/train_2d_heads.py",
+      "bytes": 18703,
+      "sha256": "186650e60a0ff947a29c49cb2d95c7b7ae64696463f619136fdd5f8f1fb39f6b"
+    },
+    {
+      "path": "code/check_head_pipeline.py",
+      "bytes": 6863,
+      "sha256": "d55c87777a4f63e262fe1a2818d47ec921673482f7ecc98a85bf5435ea21d805"
+    },
+    {
+      "path": "data/head_training_protocol_v001.json",
+      "bytes": 4852,
+      "sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/__init__.py",
+      "bytes": 40,
+      "sha256": "f6825df7ea3ee532f89c31065a51386d80c00e2d555525ac0ce1e06e232d09fa"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/__init__.py",
+      "bytes": 87,
+      "sha256": "64031138d3b298168ca10c6dd365506622af18c499249070ff9ef67a52dccaa9"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/features.py",
+      "bytes": 12300,
+      "sha256": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/inference.py",
+      "bytes": 1256,
+      "sha256": "5fb76f7ee3e70a198ca528627cae3f2b9ac448cbce05389ce001d88929859bdb"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/models.py",
+      "bytes": 3560,
+      "sha256": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97"
+    },
+    {
+      "path": "versions/heads_2d_v001/participant/pingpang/participant/candidate_heads_2d_v001/normalization.py",
+      "bytes": 2645,
+      "sha256": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c"
+    }
+  ],
+  "shareable_small_receipts": [
+    {
+      "path": "runs/head_pipeline_checks_v001/receipt.json",
+      "sha256": "91eca8df5bf9b6449ac5048213b0eb409dee8fac9c968d87707ad480150f36ec"
+    },
+    {
+      "path": "runs/head_dataset_v001/manifest.json",
+      "sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b"
+    },
+    {
+      "path": "runs/head_dataset_v001/summary.json",
+      "sha256": "f62d75f1667328b5f41d76f300d6322f7596b20b6d33c3081c1b2dda0a032fab"
+    },
+    {
+      "path": "runs/head_dataset_v001/run_status.json",
+      "sha256": "cf1c29093ff951558071c4e00f59342a4976566faaa9c57c5640757164a029a4"
+    },
+    {
+      "path": "runs/head_dataset_v001/input_receipt.json",
+      "sha256": "a80591b06d40091dd4e110e674f0da8a5e2197be2e04240acbcd49bcb94da561"
+    },
+    {
+      "path": "runs/head_training_plan_v001/plan.json",
+      "sha256": "0b31c59f82400a4aa1ff658967610271ad02cb391c1b2ac3b92dd16e8a372453"
+    },
+    {
+      "path": "runs/head_training_plan_v001/run_status.json",
+      "sha256": "0095738e03f46faaff6546ed0a828ca572ff3a9f8b4b511e7e20bd0aad82067f"
+    }
+  ],
+  "checks": {
+    "synthetic_passed": 28,
+    "synthetic_total": 28,
+    "optimizer_updates_by_preparation": 0,
+    "dataset_build_exit_code": 0,
+    "plan_only_exit_code": 0,
+    "candidate_rows": 921,
+    "tcn_eligible": 641,
+    "mlp_eligible": 758,
+    "excluded_retained_for_OOF": 163,
+    "parent_members": 799,
+    "allowed_videos": 121,
+    "source_families": 10,
+    "runtime_npz": [
+      "sequence_2d",
+      "summary_2d"
+    ],
+    "label_or_source_identity_in_numeric_inputs": false,
+    "fold_train_statistics_only": true,
+    "geometry_success_filter": false
+  },
+  "training_contract": {
+    "fits": 20,
+    "epochs": 80,
+    "batch_size": 128,
+    "seed_reset_each_fit": 20261103,
+    "loss": "ordinary unweighted per-candidate CE",
+    "normalization": "float64 valid observation channels over each head-specific training population; unchanged masks/confidence/coverage; invalid continuous payload reset0",
+    "checkpoint": "epoch80 only; no heldout selection",
+    "output": "all921 OOF once per head; only parent799 deletion downstream",
+    "tcn_delete": "hit>table",
+    "mlp_delete": "hit>table and hit>background",
+    "joint_delete": "both delete; all ties keep",
+    "full121_final_fit": false
+  },
+  "commands": {
+    "checks": "Python313 -B code/check_head_pipeline.py --output runs/head_pipeline_checks_v001",
+    "dataset": "Python313 -B code/build_head_dataset.py --checks runs/head_pipeline_checks_v001/receipt.json --output runs/head_dataset_v001",
+    "plan_only": "e06-segmentation-env310/python.exe -B code/train_2d_heads.py --dataset runs/head_dataset_v001 --output runs/head_training_plan_v001",
+    "execution_by_root": "same CPU Python and dataset; new output runs/head_training_v001 --execute; inspect launch_receipt and actual persistent supervisor/worker completion"
+  },
+  "environment_import_only_checked": {
+    "python": "3.10.20",
+    "torch": "2.1.2+cpu",
+    "numpy": "1.26.4",
+    "cuda_available": false
+  },
+  "artifact_boundaries": {
+    "share_code_protocol_small_receipts": true,
+    "do_not_git": [
+      "runtime/features.npz",
+      "training/targets.npz",
+      "training/qualification.jsonl",
+      "metadata/index.jsonl",
+      "splits/folds.json",
+      "bulk per-candidate predictions",
+      "model.pt checkpoints"
+    ],
+    "source_snapshots": "runs/head_dataset_v001/source/"
+  },
+  "observed_startup_followup": {
+    "root_reported_launch_pid": 87216,
+    "single_readonly_observation": "PID not present; supervisor log empty; no run_status or first-fold logs yet; informed root and did not restart",
+    "cause": "not established; root controls execution followup"
+  },
+  "limits": [
+    "Candidate interval-membership label does not identify the unique contact frame",
+    "TCN conditional two-class scores are not event existence probability",
+    "Both full15 TCN and center summary coverage fractions need future observations up to0.30seconds plus detector arrival; no zero-latency claim",
+    "Current labels rely on original full-video completion declarations and frozen exclusions, not independent expert guarantee",
+    "Repeated candidates are candidate-weighted CE; not event-balanced interval loss",
+    "No protected33 payload, SSH or event scoring by this preparation task"
+  ]
+}

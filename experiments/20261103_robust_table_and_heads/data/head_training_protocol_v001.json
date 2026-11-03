@@ -1,0 +1,102 @@
+{
+  "schema": "two_dimensional_candidate_heads_training.v1",
+  "frozen_before_first_fit": true,
+  "parent_commit": "622dd8872311a828ac0545f1747473e30424d78d",
+  "task": "Fixed candidate center type classification; not interval event localization or event existence probability",
+  "input_features": {
+    "source": "experiments/20261103_native_dual_evidence/runs/features_2d_v001",
+    "npz_sha256": "cf46a903bcedfc9ba508930fae9a4a30070899fd0353fd15fa73b39ee44534d3",
+    "tcn_shape": [15, 23],
+    "mlp_shape": [27],
+    "tcn_supervised_slot": 7,
+    "native_center_identity_required": true,
+    "GT_derived_input_mask": false,
+    "source_id_or_fold_as_input": false,
+    "missing_context": "retain observation-derived mask and zero fill; do not exclude based on GT context or geometry availability"
+  },
+  "supervision": {
+    "source": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/center_targets.jsonl",
+    "candidate_count": 921,
+    "tcn_eligible_count": 641,
+    "mlp_eligible_count": 758,
+    "classes": {"table": 0, "hit": 1, "background": 2},
+    "label_counts": {"table": 472, "hit": 169, "background_provisional": 117},
+    "excluded_center_count": 163,
+    "loss": "ordinary unweighted cross entropy on eligible center labels only",
+    "unit_of_weighting": "candidate, not unique physical event",
+    "class_reweighting": false,
+    "interval_nll_used": false,
+    "interval_limit": "Truncated interval mapping and repeated event-window supervision are deferred; center label does not assert a unique exact contact frame",
+    "excluded_centers_predicted_OOF": true
+  },
+  "splits": {
+    "source": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/splits/lofo_by_video.json",
+    "scheme": "leave one of existing ten approximate camera/source families out",
+    "fold_order": "lexicographic camera_family",
+    "fits": 20,
+    "model_order": ["tcn", "mlp"],
+    "fit_members": "eligible centers in other nine source families only",
+    "prediction_members": "all candidates in held-out family",
+    "training_video_split_overlap_allowed": false,
+    "independent_blind_test_claim": false
+  },
+  "normalization": {
+    "fit_only_model_training_rows": true,
+    "statistics_dtype": "float64",
+    "prediction_dtype": "float32",
+    "ddof": 0,
+    "std_floor": 0.000001,
+    "below_floor_scale": 1.0,
+    "empty_channel": {"mean": 0.0, "scale": 1.0},
+    "normalize_channels_with_validity_mask_index": {"3": 0, "4": 0, "5": 0, "6": 0, "8": 7, "9": 7, "12": 10, "13": 11, "15": 14, "16": 14, "18": 17, "19": 17, "21": 20, "22": 20},
+    "all_other_channels": "unchanged masks/confidence/coverage fractions",
+    "invalid_continuous_values_after_transform": 0.0,
+    "heldout_transform_only": true
+  },
+  "models": {
+    "source": "experiments/20261103_dual_path_rebuild/versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001",
+    "architecture_unchanged": true,
+    "old_weights_loaded": false,
+    "tcn": "32 channels, three dilated residual blocks; center two-class logits",
+    "mlp": "64-unit ReLU hidden layer, three classes"
+  },
+  "optimizer": {"name": "AdamW", "learning_rate": 0.001, "betas": [0.9, 0.999], "epsilon": 0.00000001, "weight_decay": 0.0001},
+  "training": {
+    "seed": 20261103,
+    "seed_reset_each_fit": true,
+    "epochs": 80,
+    "batch_size": 128,
+    "shuffle": "local seeded generator, training members only",
+    "checkpoint": "fixed epoch80 only",
+    "early_stopping": false,
+    "validation_checkpoint_selection": false,
+    "parameter_search": false,
+    "final_full121_fit": false,
+    "device": "cpu",
+    "torch_version": "2.1.2+cpu",
+    "torch_threads": 2,
+    "torch_interop_threads": 1,
+    "maximum_seconds_per_fit": 120,
+    "maximum_seconds_batch": 1200,
+    "timeout_policy": "save failure and stop; no shortened/restarted fit"
+  },
+  "frozen_OOF_filters": {
+    "parent_events": 799,
+    "tcn_delete": "p_hit > p_table",
+    "mlp_delete": "p_hit > p_table AND p_hit > p_background",
+    "joint_delete": "both tcn_delete and mlp_delete",
+    "ties": "keep",
+    "background_direct_deletion": false,
+    "new_candidate_release": false,
+    "event_frame_shift": false,
+    "cooldown_recomputation": false,
+    "geometry_condition": "none for these standalone 2D diagnostic arms; not adopted DS fallback integration"
+  },
+  "reporting": {
+    "classification": "OOF confusion on eligible labels, per source and overall; excluded centers not scored as true background",
+    "event_scoring": "reuse frozen annotation_reuse source coverage and matching policy; report parent and three fixed deletion arms by source",
+    "no_full_inference_FPS_claim": true,
+    "public15": "separate exposed regression; not included in fitting or this OOF selection",
+    "protected33": "no content access, fit, thresholds, model selection or evaluation"
+  }
+}

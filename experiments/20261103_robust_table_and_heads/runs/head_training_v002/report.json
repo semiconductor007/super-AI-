@@ -1,0 +1,976 @@
+{
+  "schema": "candidate_heads_fixed_lofo_report.v1",
+  "model_fits": 20,
+  "epochs_per_fit": 80,
+  "final_full121_fit": false,
+  "protocol_sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+  "dataset_path": "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_dataset_v001",
+  "dataset_manifest_sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b",
+  "oof_predictions_sha256": "367f4b2c075fc08b8e4ff6f69c9c7449a43fbbdf2c63e737117d6e5cde7d5368",
+  "candidate_predictions": 921,
+  "parent_events": 799,
+  "parent_deleted": {
+    "tcn_delete": 183,
+    "mlp_delete": 152,
+    "joint_delete": 111
+  },
+  "classification": {
+    "tcn": {
+      "overall": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            448,
+            24
+          ],
+          [
+            28,
+            141
+          ]
+        ],
+        "support": [
+          472,
+          169
+        ],
+        "accuracy": 0.9188767550702028,
+        "class_recall": [
+          0.9491525423728814,
+          0.834319526627219
+        ]
+      },
+      "family_00_14_18_23_24": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            106,
+            8
+          ],
+          [
+            20,
+            41
+          ]
+        ],
+        "support": [
+          114,
+          61
+        ],
+        "accuracy": 0.84,
+        "class_recall": [
+          0.9298245614035088,
+          0.6721311475409836
+        ]
+      },
+      "family_01_15_16": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            41,
+            6
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "support": [
+          47,
+          18
+        ],
+        "accuracy": 0.8769230769230769,
+        "class_recall": [
+          0.8723404255319149,
+          0.8888888888888888
+        ]
+      },
+      "family_05": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            30,
+            1
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "support": [
+          31,
+          4
+        ],
+        "accuracy": 0.9714285714285714,
+        "class_recall": [
+          0.967741935483871,
+          1.0
+        ]
+      },
+      "family_06_07_08_12": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            65,
+            2
+          ],
+          [
+            2,
+            19
+          ]
+        ],
+        "support": [
+          67,
+          21
+        ],
+        "accuracy": 0.9545454545454546,
+        "class_recall": [
+          0.9701492537313433,
+          0.9047619047619048
+        ]
+      },
+      "family_10": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            28,
+            1
+          ],
+          [
+            3,
+            5
+          ]
+        ],
+        "support": [
+          29,
+          8
+        ],
+        "accuracy": 0.8918918918918919,
+        "class_recall": [
+          0.9655172413793104,
+          0.625
+        ]
+      },
+      "family_13": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            20,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "support": [
+          24,
+          3
+        ],
+        "accuracy": 0.8148148148148148,
+        "class_recall": [
+          0.8333333333333334,
+          0.6666666666666666
+        ]
+      },
+      "family_17_20": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            83,
+            0
+          ],
+          [
+            0,
+            29
+          ]
+        ],
+        "support": [
+          83,
+          29
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "family_19": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            9,
+            1
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "support": [
+          10,
+          5
+        ],
+        "accuracy": 0.9333333333333333,
+        "class_recall": [
+          0.9,
+          1.0
+        ]
+      },
+      "family_21": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            22,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "support": [
+          22,
+          5
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0
+        ]
+      },
+      "family_22": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            44,
+            1
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "support": [
+          45,
+          15
+        ],
+        "accuracy": 0.9833333333333333,
+        "class_recall": [
+          0.9777777777777777,
+          1.0
+        ]
+      }
+    },
+    "mlp": {
+      "overall": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            424,
+            20,
+            28
+          ],
+          [
+            47,
+            106,
+            16
+          ],
+          [
+            48,
+            21,
+            48
+          ]
+        ],
+        "support": [
+          472,
+          169,
+          117
+        ],
+        "accuracy": 0.762532981530343,
+        "class_recall": [
+          0.8983050847457628,
+          0.6272189349112426,
+          0.41025641025641024
+        ]
+      },
+      "family_00_14_18_23_24": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            108,
+            3,
+            3
+          ],
+          [
+            34,
+            22,
+            5
+          ],
+          [
+            14,
+            9,
+            17
+          ]
+        ],
+        "support": [
+          114,
+          61,
+          40
+        ],
+        "accuracy": 0.6837209302325581,
+        "class_recall": [
+          0.9473684210526315,
+          0.36065573770491804,
+          0.425
+        ]
+      },
+      "family_01_15_16": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            36,
+            3,
+            8
+          ],
+          [
+            4,
+            12,
+            2
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ],
+        "support": [
+          47,
+          18,
+          12
+        ],
+        "accuracy": 0.7142857142857143,
+        "class_recall": [
+          0.7659574468085106,
+          0.6666666666666666,
+          0.5833333333333334
+        ]
+      },
+      "family_05": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            28,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "support": [
+          31,
+          4,
+          1
+        ],
+        "accuracy": 0.8888888888888888,
+        "class_recall": [
+          0.9032258064516129,
+          1.0,
+          0.0
+        ]
+      },
+      "family_06_07_08_12": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            57,
+            10,
+            0
+          ],
+          [
+            7,
+            12,
+            2
+          ],
+          [
+            26,
+            4,
+            9
+          ]
+        ],
+        "support": [
+          67,
+          21,
+          39
+        ],
+        "accuracy": 0.6141732283464567,
+        "class_recall": [
+          0.8507462686567164,
+          0.5714285714285714,
+          0.23076923076923078
+        ]
+      },
+      "family_10": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            13,
+            0,
+            16
+          ],
+          [
+            0,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            5
+          ]
+        ],
+        "support": [
+          29,
+          8,
+          6
+        ],
+        "accuracy": 0.4418604651162791,
+        "class_recall": [
+          0.4482758620689655,
+          0.125,
+          0.8333333333333334
+        ]
+      },
+      "family_13": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            24,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            2,
+            4
+          ]
+        ],
+        "support": [
+          24,
+          3,
+          11
+        ],
+        "accuracy": 0.7631578947368421,
+        "class_recall": [
+          1.0,
+          0.3333333333333333,
+          0.36363636363636365
+        ]
+      },
+      "family_17_20": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            83,
+            0,
+            0
+          ],
+          [
+            0,
+            29,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "support": [
+          83,
+          29,
+          3
+        ],
+        "accuracy": 0.9826086956521739,
+        "class_recall": [
+          1.0,
+          1.0,
+          0.3333333333333333
+        ]
+      },
+      "family_19": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            3
+          ]
+        ],
+        "support": [
+          10,
+          5,
+          3
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "family_21": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            20,
+            1,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "support": [
+          22,
+          5,
+          1
+        ],
+        "accuracy": 0.9285714285714286,
+        "class_recall": [
+          0.9090909090909091,
+          1.0,
+          1.0
+        ]
+      },
+      "family_22": {
+        "confusion_true_rows_predicted_columns": [
+          [
+            45,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "support": [
+          45,
+          15,
+          1
+        ],
+        "accuracy": 1.0,
+        "class_recall": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "fit_receipts": [
+    {
+      "fold_id": 0,
+      "kind": "tcn",
+      "held_out_family": "family_00_14_18_23_24",
+      "fit_directory": "folds/00_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\00_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 113216,
+      "exit_code": 0,
+      "fit_status_sha256": "2efe27c2d57fe17fa5bbea8f4079e9b25711a646636c28078b04dad3f22c610b",
+      "process_wall_seconds": 12.954699199995957
+    },
+    {
+      "fold_id": 0,
+      "kind": "mlp",
+      "held_out_family": "family_00_14_18_23_24",
+      "fit_directory": "folds/00_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\00_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 71456,
+      "exit_code": 0,
+      "fit_status_sha256": "a258a9c995ca3a318a053a968a2e37a7eb0d11058c1d165ee51d3cf9c6cae62a",
+      "process_wall_seconds": 3.620672100019874
+    },
+    {
+      "fold_id": 1,
+      "kind": "tcn",
+      "held_out_family": "family_01_15_16",
+      "fit_directory": "folds/01_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\01_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 108928,
+      "exit_code": 0,
+      "fit_status_sha256": "8e04c7aa9100b05df6916fb6314888da1f3fb9f53f50be1deb658ba5b55bd0c2",
+      "process_wall_seconds": 8.006184199999552
+    },
+    {
+      "fold_id": 1,
+      "kind": "mlp",
+      "held_out_family": "family_01_15_16",
+      "fit_directory": "folds/01_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\01_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 113444,
+      "exit_code": 0,
+      "fit_status_sha256": "fad9d06e0fda58f123583badad3cbe95960b1ddd41e26a277be86f56ca6a457a",
+      "process_wall_seconds": 1.7108030000235885
+    },
+    {
+      "fold_id": 2,
+      "kind": "tcn",
+      "held_out_family": "family_05",
+      "fit_directory": "folds/02_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\02_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 124148,
+      "exit_code": 0,
+      "fit_status_sha256": "3edb43a5dff7f4eabcee9ce9f70ed46616aae7b0e7f2629341dddb190bf243b9",
+      "process_wall_seconds": 4.503860500000883
+    },
+    {
+      "fold_id": 2,
+      "kind": "mlp",
+      "held_out_family": "family_05",
+      "fit_directory": "folds/02_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\02_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 106032,
+      "exit_code": 0,
+      "fit_status_sha256": "519754fa95b92eda28133ae23e8ed44f11cb3cb9a8af0d1a7be42b5f833d2312",
+      "process_wall_seconds": 1.9889593999832869
+    },
+    {
+      "fold_id": 3,
+      "kind": "tcn",
+      "held_out_family": "family_06_07_08_12",
+      "fit_directory": "folds/03_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\03_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 120188,
+      "exit_code": 0,
+      "fit_status_sha256": "2aff9eccad538c5b2e8e3e65ec476acda853f106401ee7dc3c9cead08591c578",
+      "process_wall_seconds": 4.583903700025985
+    },
+    {
+      "fold_id": 3,
+      "kind": "mlp",
+      "held_out_family": "family_06_07_08_12",
+      "fit_directory": "folds/03_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\03_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 88676,
+      "exit_code": 0,
+      "fit_status_sha256": "5bad94d6ee1c53a1b7242746c994bb0bebadd4b9b106e4ad10b18c5a1c56113a",
+      "process_wall_seconds": 1.9832517000031658
+    },
+    {
+      "fold_id": 4,
+      "kind": "tcn",
+      "held_out_family": "family_10",
+      "fit_directory": "folds/04_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\04_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 114236,
+      "exit_code": 0,
+      "fit_status_sha256": "376fe9e17f5d6c715be1b3e5a46b7c65462276b05e820fed6cfc497ea15234de",
+      "process_wall_seconds": 5.386946500017075
+    },
+    {
+      "fold_id": 4,
+      "kind": "mlp",
+      "held_out_family": "family_10",
+      "fit_directory": "folds/04_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\04_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 101736,
+      "exit_code": 0,
+      "fit_status_sha256": "fee673c0419c4718ef946fc43f5fd374e0313de633670f41922d4525f2334bd2",
+      "process_wall_seconds": 2.096856199990725
+    },
+    {
+      "fold_id": 5,
+      "kind": "tcn",
+      "held_out_family": "family_13",
+      "fit_directory": "folds/05_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\05_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 63968,
+      "exit_code": 0,
+      "fit_status_sha256": "56f800ac9cd9cf6258dd61ebf2647be420440e9a868961460ff3fa0abe25b024",
+      "process_wall_seconds": 5.239290299999993
+    },
+    {
+      "fold_id": 5,
+      "kind": "mlp",
+      "held_out_family": "family_13",
+      "fit_directory": "folds/05_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\05_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 108328,
+      "exit_code": 0,
+      "fit_status_sha256": "ad56f4d72963c00bf7d268b14118e8962f50c09d62f3b271dde8b94d468d43ac",
+      "process_wall_seconds": 2.2393265000137035
+    },
+    {
+      "fold_id": 6,
+      "kind": "tcn",
+      "held_out_family": "family_17_20",
+      "fit_directory": "folds/06_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\06_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 117656,
+      "exit_code": 0,
+      "fit_status_sha256": "0c9c8ba636c6ad6343d34d0b6bd2e26a4d55b739d2972ff87aec9cf293c3736b",
+      "process_wall_seconds": 5.16836880001938
+    },
+    {
+      "fold_id": 6,
+      "kind": "mlp",
+      "held_out_family": "family_17_20",
+      "fit_directory": "folds/06_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\06_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 110044,
+      "exit_code": 0,
+      "fit_status_sha256": "5eb9a30d4f1cd7d5790ee0c8dfdaea5bf4cdaee9eb54f57c444b69db127465e2",
+      "process_wall_seconds": 2.0091459000250325
+    },
+    {
+      "fold_id": 7,
+      "kind": "tcn",
+      "held_out_family": "family_19",
+      "fit_directory": "folds/07_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\07_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 111640,
+      "exit_code": 0,
+      "fit_status_sha256": "1c956814e7a3fc6f265d38f235833e2ff1c9c81c82bce1ab941bd08b824c0612",
+      "process_wall_seconds": 5.27136579999933
+    },
+    {
+      "fold_id": 7,
+      "kind": "mlp",
+      "held_out_family": "family_19",
+      "fit_directory": "folds/07_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\07_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 109888,
+      "exit_code": 0,
+      "fit_status_sha256": "407996c487f910f5a3be39b2b999b49a8a1db197a2ea3b6305fa07100071fba1",
+      "process_wall_seconds": 1.778507199982414
+    },
+    {
+      "fold_id": 8,
+      "kind": "tcn",
+      "held_out_family": "family_21",
+      "fit_directory": "folds/08_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\08_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 115040,
+      "exit_code": 0,
+      "fit_status_sha256": "635f7edaaa57fe82c70d7247f61ef3c7161894caedf4ffe6cf8955dd69708561",
+      "process_wall_seconds": 4.396344399981899
+    },
+    {
+      "fold_id": 8,
+      "kind": "mlp",
+      "held_out_family": "family_21",
+      "fit_directory": "folds/08_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\08_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 115204,
+      "exit_code": 0,
+      "fit_status_sha256": "3b561f4b8b035607915515ca6cc5dad520050c14eaaa0a689d2728b7fcafa1a7",
+      "process_wall_seconds": 1.7103163999854587
+    },
+    {
+      "fold_id": 9,
+      "kind": "tcn",
+      "held_out_family": "family_22",
+      "fit_directory": "folds/09_tcn",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\09_tcn\\job.json"
+      ],
+      "status": "completed",
+      "pid": 101580,
+      "exit_code": 0,
+      "fit_status_sha256": "77afd38c6b602324b1282d032b566cb3f578e84a65b580e1dfd217c379a5d03d",
+      "process_wall_seconds": 4.329559000005247
+    },
+    {
+      "fold_id": 9,
+      "kind": "mlp",
+      "held_out_family": "family_22",
+      "fit_directory": "folds/09_mlp",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\code\\train_2d_heads.py",
+        "--fit-job",
+        "D:\\mCloudDownload\\experiments\\20261103_robust_table_and_heads\\runs\\head_training_v002\\folds\\09_mlp\\job.json"
+      ],
+      "status": "completed",
+      "pid": 112172,
+      "exit_code": 0,
+      "fit_status_sha256": "5049060feb149ab593b94daabe954c20e935935cc08b07bb193dca9b01f5e54b",
+      "process_wall_seconds": 1.7180211000086274
+    }
+  ],
+  "supervised_unit": "candidate, not unique event",
+  "event_scoring_performed": false,
+  "old_weights_loaded": false,
+  "protected_content_read": false,
+  "limits": [
+    "Conditional center type scores are not event localization/existence probability",
+    "No interval_nll, event-frame shift, new release or cooldown recomputation",
+    "Fixed source groups are approximate and not a new independent test",
+    "CPU fit costs are not full video inference FPS"
+  ]
+}
