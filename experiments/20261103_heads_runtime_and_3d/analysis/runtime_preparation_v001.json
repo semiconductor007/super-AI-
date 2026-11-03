@@ -1,0 +1,113 @@
+{
+  "schema": "heads_runtime_preparation.v1",
+  "completed_local_preparation": true,
+  "server_execution_performed": false,
+  "baseline_default_changed": false,
+  "runtime": {
+    "parent_assets_unchanged": 57,
+    "full_runtime_files": 73,
+    "entries": {
+      "P1": "participant.p1_pts_parallel:Solution",
+      "JOINT": "participant.heads_joint:Solution",
+      "TCN": "participant.heads_tcn:Solution"
+    },
+    "decision": "Parent P1 outputs only; frozen strict comparisons delete original Landing instances, cooldown and native frame/XY unchanged",
+    "raw_mapping": "Existing detect input f to observed native f-1 once; f0 padding discarded; no extra calls/EOF detector flush",
+    "feature_readiness": "completed observed-native PTS strictly greater than center+0.30+1e-12, or actual EOF; complete raw observations retain low confidence and missing-slot masks",
+    "feature_sources": "Frozen candidate_heads_2d_v001 features/models/normalization/inference copied byte-for-byte",
+    "thread_lifecycle": "Only temporary torch intraop=2, restore previous value in finally; interop unchanged"
+  },
+  "checks": {
+    "runtime_synthetic_and_allowed121_equivalence": 12,
+    "public_receipt_consumer_synthetic": 6,
+    "syntax_files": 62,
+    "allowed121_parent_feature_rows_exact": 799,
+    "raw_rows_processed": 19778,
+    "final_cpu_head_forwards_on_single_synthetic_feature_per_entry": 3,
+    "real_candidate_head_calls": 0,
+    "ball_gpu_calls": 0,
+    "training_runs_by_this_task": 0,
+    "scoring_runs": 0,
+    "labels_read": false,
+    "threads_20_enter_exit_seconds_local_cpu": 0.08849649998592213,
+    "thread_cost_limit": "Windows CPU observation only, not server/end-to-end inference cost"
+  },
+  "known_preparation_failure": {
+    "path": "runs/runtime_public_checks_v001/receipt.json",
+    "reason": "Local Python default GBK decoding of UTF-8 public index; explicit UTF-8 fixed in checker and pack helper; v002 passed; no media/model run affected"
+  },
+  "artifact": {
+    "archive": "runs/runtime_public_payload_v001/public_heads_payload_v001.zip",
+    "sha256": "23b77053050d609f327ae239a0a66ebd97013416068bc1fd7e6a1adc7d4773b0",
+    "bytes": 69217700,
+    "crc_and_member_sha_verified": true,
+    "fresh_unpack_plan": "runs/runtime_public_plan_v001",
+    "plan_only_exit_code": 0,
+    "public_videos": 15,
+    "native_frames": 2109,
+    "gt_on_server": false,
+    "trt_engine_in_archive": false
+  },
+  "execution_command": "python -B code/public_heads_batch.py --bundle-root <bundle-root> --output <new-run-dir> --engine-cache /mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache --timeout-sec 300 --execute",
+  "limits": {
+    "per_arm_seconds": 300,
+    "decode_preflight_seconds": 600,
+    "engine_preflight_seconds": 120,
+    "outer_launcher_seconds": 1800,
+    "run_order": [
+      "P1",
+      "JOINT",
+      "TCN"
+    ],
+    "model_runs_per_arm": 1,
+    "no_automatic_retry": true,
+    "cold_build_guaranteed_disabled": false,
+    "cache_gate": "Expected engine SHA and deserialize precheck, terminate on rebuild markers; accept only cached/build_sec0. Unchanged framework can begin work before external monitor sees marker."
+  },
+  "interpretation": "Preparation and feature identity only. Public15 exposed regression is pending and is not an independent test. Final fitted development121 heads are not scored here. Actual inference FPS, added delay and resources remain for the fixed three-arm run.",
+  "evidence": [
+    {
+      "path": "runs/runtime_checks_v002/receipt.json",
+      "sha256": "43d35fa3daabd8cc5fac27f6739e90f4ebd021b8d3025991b042242b183e52e6"
+    },
+    {
+      "path": "runs/runtime_public_checks_v002/receipt.json",
+      "sha256": "70e82f8e661725a094b7d6afc809376c8289816f816bf29cb64e3a278ddf136e"
+    },
+    {
+      "path": "runs/runtime_public_payload_v001/receipt.json",
+      "sha256": "ee631003fdfab61664e2379b76aa68b8ea8a90468cac98283dc6036189d8d104"
+    },
+    {
+      "path": "runs/runtime_public_plan_v001/batch_receipt.json",
+      "sha256": "cf6bd8679b698938af604c40e124f42c38937f13e222ab4a10f06382ed132dd4"
+    },
+    {
+      "path": "data/heads_runtime_protocol_v001.json",
+      "sha256": "3a9c60196211f954d77e3f7b70c036cfa45b668a734078e48dc0c1b187ceec85"
+    },
+    {
+      "path": "versions/heads_runtime_v001/runtime_manifest.json",
+      "sha256": "e41bcbb4162099459dbb63ccef83ddec7ee38c361acde361f683dfb8d58eb8e7"
+    }
+  ],
+  "share_source_paths": [
+    "versions/heads_runtime_v001/parent_runtime_manifest.json",
+    "versions/heads_runtime_v001/runtime_manifest.json",
+    "versions/heads_runtime_v001/participant/pingpang/participant/heads_runtime_v001",
+    "versions/heads_runtime_v001/participant/pingpang/participant/heads_joint.py",
+    "versions/heads_runtime_v001/participant/pingpang/participant/heads_tcn.py",
+    "code/check_heads_runtime.py",
+    "code/check_public_runtime.py",
+    "code/package_public_heads.py",
+    "code/check_public_payload.py",
+    "code/public_heads_batch.py",
+    "code/public_decode_preflight.py",
+    "data/heads_runtime_protocol_v001.json"
+  ],
+  "large_local_only": [
+    "runs/runtime_public_payload_v001",
+    "versions/heads_runtime_v001/participant/pingpang/participant/weights",
+    "all copied parent model/media binaries"
+  ]
+}

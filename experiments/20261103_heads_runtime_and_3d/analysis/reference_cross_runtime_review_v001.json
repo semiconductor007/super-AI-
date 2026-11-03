@@ -1,0 +1,77 @@
+{
+  "schema": "heads_runtime_independent_source_review.v1",
+  "date_local": "2026-11-03",
+  "reviewer": "/root/coverage19_a",
+  "decision": "当前二维 runtime 与最终 v002 检查收据未见实质阻断；GPU 三臂完整运行和公开回归仍待执行",
+  "blocking_findings": [],
+  "read_scope": [
+    "versions/heads_runtime_v001/participant/pingpang/participant/heads_runtime_v001/{stream,solution,loader}.py",
+    "同内层 candidate_heads_2d_v001 的特征/归一化/模型/推理与 P1/AUTO2 父生命周期源码",
+    "code/check_heads_runtime.py 与 runs/runtime_checks_v001、v002/receipt.json",
+    "code/public_heads_batch.py 的 verify_assets/validate_heads；code/package_public_heads.py 的 prepare 身份链",
+    "data/final_fit_protocol_v001.json 与 weights/final_v001/manifest.json；仅逐字节哈希权重与归一化，未反序列化模型"
+  ],
+  "verified_contracts": [
+    {
+      "topic": "原生帧与未来水位",
+      "finding": "DetectorObserver 每次原检测调用只旁录一次；input f 的观测写为 native f-1，input0 padding 丢弃，PTS 取已经解析的原生时钟。release 用 pts[-2] 表示最近已完成检测的原生帧水位，必须严格大于 center+.30+1e-12 才释放，覆盖最后 +.28 槽的 .02 匹配边界；未将 input f 的时刻冒充球观测时刻。即使该检测为 None，已经完成的缺测时刻仍可推进水位。",
+      "source": "heads_runtime_v001/stream.py:34-85"
+    },
+    {
+      "topic": "父算法旁录和只删",
+      "finding": "observer 在父 warmup 后安装，不增加球模型调用；detect 返回同一原值，复制观察字段而不改父返回字典。process/finish 先让父算法决定事件，新的 enqueue/release 不写 last_emit、trajectory 或冷却。保留事件返回原 Landing 实例，精确帧与XY逐项核验；不重构坐标、不增点、不回填冷却压掉的候选。",
+      "sources": ["heads_runtime_v001/solution.py:18-54", "heads_runtime_v001/stream.py:56-67", "heads_runtime_v001/stream.py:93-105"]
+    },
+    {
+      "topic": "EOF/reset/关闭语义",
+      "finding": "EOF 要求输入总帧数完整，使用实际已观察内容 flush，不伪造最后 native n-1 球位或未来槽，pending 清空后 closed=True；重复 release/finish 被拒。reset 创建新流并拒绝上一视频未完成，finish 写收据后清理 observation 字典。原官方接口只有 prepare/reset/process_frame/finish_video，没有额外 close 生命周期；这里不宣称新增了框架级 close。",
+      "sources": ["heads_runtime_v001/stream.py:69-110", "heads_runtime_v001/solution.py:38-65", "base_solution.py"]
+    },
+    {
+      "topic": "模型、归一化与线程",
+      "finding": "CPUHeads 核固定路径/模型及归一化 SHA、类序、输入维度、epoch80、seed、旧权重=false、源/最终协议身份和 checkpoint 内 normalization，strict state load 后核有限性，加载后再核字节。仅CPU加载和推理期间临时设 torch intraop=2，并在finally恢复，interop不变；推理只 transform，无拟合。joint 与 TCN 单头按冻结严格大小比较，平手保留。",
+      "sources": ["heads_runtime_v001/loader.py:13-94", "candidate_heads_2d_v001/inference.py"]
+    },
+    {
+      "topic": "运行包与收据消费",
+      "finding": "loader 的顶层 manifest 身份通过外部 runtime_manifest/协议/payload 封存链限定；package prepare 另核 completed=true、2fit 和实际最终协议。public verify_assets 核原57资产未变、全部新增资产、固定public15/2109；validate_heads 与 native_pts、observations、pts_parallel_used/fallback、分头分数、删留旗标和最终权重manifest字段对齐，并从完整实际观测重算特征SHA，最终输出必须严格等于父输出的删除子集。",
+      "sources": ["code/package_public_heads.py:prepare", "code/public_heads_batch.py:verify_assets", "code/public_heads_batch.py:validate_heads"]
+    }
+  ],
+  "checks": {
+    "v001_receipt": "runs/runtime_checks_v001/receipt.json",
+    "v001_meaning": "11项通过，但其 stream SHA 不含随后新增的 native_pts/observations 收据字段，不能单独代表最终源码。原收据保留。",
+    "final_receipt": "runs/runtime_checks_v002/receipt.json",
+    "final_receipt_sha256": "43d35fa3daabd8cc5fac27f6739e90f4ebd021b8d3025991b042242b183e52e6",
+    "final_checks_passed": 12,
+    "current_core_sources_match_v002": true,
+    "recorded_cache_equivalence": "允许121的19,778检测行重放，全部799父事件的sequence与summary逐值等于冻结离线数组；不读标签、不运行真实候选头。",
+    "recorded_synthetic_weight_check": "最终权重经真实CPUHeads严格加载，仅一个合成窗口做joint的2个头及TCN单头共3次forward；TCN数值/判删一致，线程恢复。不是新训练或公开候选效果评价。",
+    "rerun_by_this_reviewer": false
+  },
+  "source_sha256": {
+    "heads_runtime_v001/stream.py": "c428a3628bbae122e051e770d3eae2841db902722db38d3b97f5035a12e018e2",
+    "heads_runtime_v001/solution.py": "55069b0edcf9572e7e85f92b3b223efb9a86a5bf91e8e0c066d35df5b1b96b62",
+    "heads_runtime_v001/loader.py": "42e3df13ce2ffbf7e2b5df7434d5ba93af0f1d51f9b9798d5a8d70470de0978c",
+    "candidate_heads_2d_v001/features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "candidate_heads_2d_v001/inference.py": "5fb76f7ee3e70a198ca528627cae3f2b9ac448cbce05389ce001d88929859bdb",
+    "candidate_heads_2d_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "candidate_heads_2d_v001/models.py": "dfcd7f3aa8267347aae2afba248b3e095193af89ec1fb493fa77e8e1c7961e97",
+    "code/check_heads_runtime.py": "97551cce7068aeffbae9e9a4ee2b7c98e3a2808279edcc67545634636ee1ad20",
+    "code/public_heads_batch.py": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "code/package_public_heads.py": "51f392124fe7bad7ffe3cf7c123e729b3eaab0b41cda750a7ca4cbe71431bff3"
+  },
+  "weights_bytes_verified": {
+    "weights/final_v001/manifest.json": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15",
+    "weights/final_v001/tcn/model.pt": "efb62d54447f06345edb5e2d98bf496623a76607d79cd3af2d718d217866e499",
+    "weights/final_v001/tcn/normalization.json": "764b4cb91390fe8718fe689fa541e032528ffd1bc29bec6e2eb47228620ad4cb",
+    "weights/final_v001/mlp/model.pt": "46bb4c9dfb11f221cf207f38b2839f9fce0fb3056f30a298d4a46ebe510522b7",
+    "weights/final_v001/mlp/normalization.json": "8980b38ae316cd944f4de98ea21e3cc923759e198841027f45a09529bbef2092"
+  },
+  "limits": [
+    "本审查未执行检查、加载模型、训练、推理、评分或SSH，未读protected33内容或混合历史评价。",
+    "799特征一致证明观测/编码接口，不证明实际GPU检测结果跨三臂完全相同或最终模型精度。真实三臂后仍需按收据验证父事件、删留、特征及耗时。",
+    "使用未来观测并增加输出延迟；只删策略保留原冷却，不能恢复已经被父算法压掉的触台。",
+    "实际packet尚在最终封装；本审查记录当前源码快照，封包前仍须绑定最终protocol/runtime/payload SHA。"
+  ]
+}

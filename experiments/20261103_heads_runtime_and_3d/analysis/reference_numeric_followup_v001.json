@@ -1,0 +1,131 @@
+{
+  "schema": "reference_numeric_followup.v1",
+  "created_utc": "2026-11-03T07:34:58.405373+00:00",
+  "reviewer": "/root/coverage19_a",
+  "scope": "Persist already completed read-only comparisons; no verifier/model rerun or expanded analysis.",
+  "main_review": "experiments/20261103_heads_runtime_and_3d/analysis/reference_result_review_v001.json",
+  "sources": [
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/analysis/reference_result_review_v001.json",
+      "bytes": 29247,
+      "sha256": "96329d98d3459cb44cf88c4406553985492218b262338718c135ea9c5c447d68"
+    },
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/code/verify_reference_result.py",
+      "bytes": 28964,
+      "sha256": "d6c7c5bb8d131cc27886d01ae3b66af008ab207dac3de326f13b03146f3d90f2"
+    },
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/strict/videos/00_001/evidence.json",
+      "bytes": 203473,
+      "sha256": "c543faabcf1d9696928594fc1c0435af6f6136c5c867d7fef1eec3801d07b274"
+    },
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/strict/videos/06_001/evidence.json",
+      "bytes": 169529,
+      "sha256": "1bdf045249a712f2e38cc0582dafd9085ce8b15d22824882256fee78d6e450eb"
+    },
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/00_001/evidence.json",
+      "bytes": 207762,
+      "sha256": "3b620669a6d15b356b1b603c77df33e49b7a18945e32b2a05f801726113d0939"
+    },
+    {
+      "path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/06_001/evidence.json",
+      "bytes": 191182,
+      "sha256": "3d8be3e45be9f5991a3b44d4e017f1a2982f236731c235631f4642e816f1af25"
+    },
+    {
+      "path": "experiments/20261103_native_dual_evidence/runs/server_smoke_v001/collection_20261103T053128630780Z/extracted/runs/smoke_v001/videos/00_001/evidence.json",
+      "bytes": 200497,
+      "sha256": "03722e951de182efa8397c9782e323d1ae2abd9f0504c7184584a749eb3f40f2"
+    },
+    {
+      "path": "experiments/20261103_native_dual_evidence/runs/server_smoke_v001/collection_20261103T053128630780Z/extracted/runs/smoke_v001/batch_status.json",
+      "bytes": 45443,
+      "sha256": "f86d5adb27eadbda12aa98a63464cf2be294f119b576012086b0fd2035215a83"
+    }
+  ],
+  "cross_arm": [
+    {
+      "video_id": "00_001",
+      "selected_reference_frame": 96,
+      "same_recorded_model_inputs": false,
+      "table_keypoints_xy_exact": false,
+      "table_keypoints_xy_max_absolute_difference_pixels": 0.001309604811922327,
+      "raw_visibility_exact": true,
+      "effective_visibility_exact": true,
+      "selected_reference_branch_both": "strict",
+      "registration_status_exact": true,
+      "registration_H_source_to_reference_exact": true,
+      "lifting_ball_native_frames_exact": true,
+      "lifting_ball_registered_xy_exact": true,
+      "lifting_ball_pts_seconds_exact": true,
+      "registration_full_record_exact": false,
+      "differing_registration_diagnostic_fields": [
+        "stats.table_centroid_displacement_px",
+        "stats_canonical.table_centroid_displacement_px",
+        "lk_diagnostics.lk_qc.stats.table_centroid_displacement_px"
+      ],
+      "registration_diagnostic_max_absolute_difference_pixels": 4.126725560715805e-07,
+      "interpretation": "The full-input identity flag is false because independently computed table XY differ, not because of timing metadata. Registration matrices, statuses and lifting ball XY/times match exactly; no cause of table numeric variation is asserted."
+    },
+    {
+      "video_id": "06_001",
+      "selected_reference_frame": 73,
+      "same_recorded_model_inputs": false,
+      "table_keypoints_xy_exact": false,
+      "table_keypoints_xy_max_absolute_difference_pixels": 0.0014288105894593173,
+      "raw_visibility_exact": true,
+      "effective_visibility_exact": true,
+      "selected_reference_branch_both": "strict",
+      "registration_status_exact": true,
+      "registration_H_source_to_reference_exact": true,
+      "lifting_ball_native_frames_exact": true,
+      "lifting_ball_registered_xy_exact": true,
+      "lifting_ball_pts_seconds_exact": true,
+      "registration_full_record_exact": false,
+      "differing_registration_diagnostic_fields": [
+        "stats.table_centroid_displacement_px",
+        "stats_canonical.table_centroid_displacement_px",
+        "lk_diagnostics.lk_qc.stats.table_centroid_displacement_px"
+      ],
+      "registration_diagnostic_max_absolute_difference_pixels": 2.560257433392721e-06,
+      "interpretation": "The full-input identity flag is false because independently computed table XY differ, not because of timing metadata. Registration matrices, statuses and lifting ball XY/times match exactly; no cause of table numeric variation is asserted."
+    }
+  ],
+  "prior_strict": {
+    "scope": "Only frozen fixed10/143 outputs from the prior smoke; numerical XYZ comparison uses the same token frames.",
+    "rgb_rows_equal_all10": true,
+    "selected_reference_equal_all10": true,
+    "candidate_statuses_equal_all143": true,
+    "same_token_inferred_windows": 7,
+    "within_predeclared_tolerance": 6,
+    "outside_predeclared_tolerance": [
+      {
+        "candidate_id": "00_001:84",
+        "max_absolute_xyz_difference_m": 2.759695053100586e-05
+      }
+    ],
+    "tolerance": {
+      "absolute_m": 1e-05,
+      "relative": 1e-05,
+      "comparison": "numpy.allclose; elementwise abs(a-b) <= absolute + relative*abs(b)"
+    },
+    "tolerance_changed": false,
+    "repeated_verifier_runs": 0,
+    "conclusion": "Historical strict outputs are not all numerically equivalent under the predeclared tolerance; the one exceedance remains recorded."
+  },
+  "unchanged_strict_cross_arm": {
+    "inferred_windows": 7,
+    "retained": 7,
+    "within_predeclared_combined_xyz_tolerance": 7
+  },
+  "labels_read": false,
+  "event_scoring": false,
+  "model_calls": 0,
+  "limits": [
+    "Finite 3D computation is not a claim of physical accuracy.",
+    "This note records prior completed comparisons and source hashes; it does not replace the sealed primary review."
+  ]
+}

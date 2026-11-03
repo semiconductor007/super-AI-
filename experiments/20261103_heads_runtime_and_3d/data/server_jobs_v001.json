@@ -1,0 +1,67 @@
+{
+  "schema": "heads_and_reference_bounded_jobs.v1",
+  "jobs": {
+    "public": {
+      "archive_local_path": "experiments/20261103_heads_runtime_and_3d/runs/runtime_public_payload_v001/public_heads_payload_v001.zip",
+      "archive_bytes": 69217700,
+      "archive_sha256": "23b77053050d609f327ae239a0a66ebd97013416068bc1fd7e6a1adc7d4773b0",
+      "server_base": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001",
+      "verify_command": [
+        "python",
+        "-B",
+        "code/check_public_payload.py",
+        "."
+      ],
+      "execute_command": [
+        "python",
+        "-u",
+        "-B",
+        "bundle/code/public_heads_batch.py",
+        "--bundle-root",
+        "bundle",
+        "--output",
+        "runs/public_heads_v001",
+        "--engine-cache",
+        "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache",
+        "--timeout-sec",
+        "300",
+        "--execute"
+      ],
+      "status_paths": [
+        "runs/public_heads_v001/batch_receipt.json"
+      ],
+      "timeout_seconds": 1800
+    },
+    "reference": {
+      "archive_local_path": "experiments/20261103_heads_runtime_and_3d/runs/reference_packet_v001/reference_runtime_v001.zip",
+      "archive_bytes": 161433673,
+      "archive_sha256": "ce355b6d24856775a8b602c14b28aa35f098b7936d7e6ec7dcb3e4a62c23f1db",
+      "server_base": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001",
+      "verify_command": [
+        "python",
+        "-B",
+        "code/reference_bundle.py",
+        "--verify",
+        "."
+      ],
+      "execute_command": [
+        "python",
+        "-u",
+        "-B",
+        "bundle/code/server_reference_batch.py",
+        "--bundle-root",
+        "bundle",
+        "--output",
+        "runs/reference_compare_v001",
+        "--execute"
+      ],
+      "status_paths": [
+        "runs/reference_compare_v001/batch_status.json"
+      ],
+      "timeout_seconds": 1200
+    }
+  },
+  "automatic_instance_power_control": false,
+  "GT_or_protected_data_in_payload": false,
+  "automatic_retries": 0
+}

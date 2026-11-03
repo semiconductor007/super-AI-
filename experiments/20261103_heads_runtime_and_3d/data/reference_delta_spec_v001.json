@@ -1,0 +1,550 @@
+{
+  "schema": "reference_delta_deploy.v1",
+  "old_server_root": "/mnt/storage/experiments/20261103_native_dual_evidence/server_batches/smoke_v001",
+  "new_server_root": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001",
+  "old_manifest_sha256": "34fcb422395534ffdca0b7e238b9197de97edf439513e5396d0945e51f920c32",
+  "new_manifest_sha256": "0d8257d8f8fcb00dfcb2e891a13c06fa1d064e8fbbbac4c063b33db69a38ecbe",
+  "new_member_count": 89,
+  "full_archive_sha256": "ce355b6d24856775a8b602c14b28aa35f098b7936d7e6ec7dcb3e4a62c23f1db",
+  "full_archive_bytes": 161433673,
+  "delta_local_path": "experiments/20261103_heads_runtime_and_3d/cache/reference_delta_v001.zip",
+  "delta_sha256": "bdf07df7db13676b920878146bfcf84d5af5c62f036de2c279645098f33e4f43",
+  "delta_bytes": 32576,
+  "reuse": [
+    {
+      "path": "data/candidates.jsonl",
+      "bytes": 460757,
+      "sha256": "e0dbd1d60404107e3afcc70c255a30fb046daafdbdfc84631dbd31be578c6e43",
+      "source_path": "data/candidates.jsonl"
+    },
+    {
+      "path": "data/evidence_plan_v001.json",
+      "bytes": 86644,
+      "sha256": "a5f96b17ae6919c6efaba1fb5643ff876a69e484258a53b03625f55a9243ea08",
+      "source_path": "data/evidence_plan_v001.json"
+    },
+    {
+      "path": "data/evidence_protocol_v001.json",
+      "bytes": 6328,
+      "sha256": "ec51cc69a624d0219a2b674250062a1155b6c13f4651484a6c3b864681c3710d",
+      "source_path": "data/evidence_protocol_v001.json"
+    },
+    {
+      "path": "data/observations.jsonl",
+      "bytes": 4857349,
+      "sha256": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+      "source_path": "data/observations.jsonl"
+    },
+    {
+      "path": "data/probe_raw_ball.jsonl",
+      "bytes": 2749432,
+      "sha256": "24921f813a3b376a937e9d83775fa88798947cd55083f5167caf5bd8e58cad9f",
+      "source_path": "data/probe_raw_ball.jsonl"
+    },
+    {
+      "path": "data/video_groups.json",
+      "bytes": 3958,
+      "sha256": "573693a25851807a3595525327b5335614beaa5c990507b769c45273389fcc02",
+      "source_path": "data/video_groups.json"
+    },
+    {
+      "path": "data/videos.json",
+      "bytes": 478254,
+      "sha256": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+      "source_path": "data/videos.json"
+    },
+    {
+      "path": "input/videos/00_001.mp4",
+      "bytes": 936115,
+      "sha256": "6d0633f8dabf93fa50df7e9d3280fde27cebee858f8af1c10085d5af6fb0e972",
+      "source_path": "input/videos/00_001.mp4"
+    },
+    {
+      "path": "input/videos/01_001.mp4",
+      "bytes": 346093,
+      "sha256": "40ef7a934d64d94c9916d2b0f6961bc9182346306d7643389f0439aaa55ff165",
+      "source_path": "input/videos/01_001.mp4"
+    },
+    {
+      "path": "input/videos/05_001.mp4",
+      "bytes": 9469459,
+      "sha256": "ca778fd94c4f0c19cbff395bdcc30c4e895e8eecf1202940c96fff2a1dd86a9c",
+      "source_path": "input/videos/05_001.mp4"
+    },
+    {
+      "path": "input/videos/06_001.mp4",
+      "bytes": 6365445,
+      "sha256": "7dbcef0145dd06df346f01b52944864ca31ca62b54432b7ec27d5745a081429b",
+      "source_path": "input/videos/06_001.mp4"
+    },
+    {
+      "path": "input/videos/10_001.mp4",
+      "bytes": 1014244,
+      "sha256": "6a50be9205f65260314594bf970ea02ffefeeef85b39250ade26e45d41af2400",
+      "source_path": "input/videos/10_001.mp4"
+    },
+    {
+      "path": "input/videos/13_001.mp4",
+      "bytes": 6123333,
+      "sha256": "c2cee9e897afbb30696db40c13390f1c141fd3603de6b36585f3e1a57628c424",
+      "source_path": "input/videos/13_001.mp4"
+    },
+    {
+      "path": "input/videos/17_001.mp4",
+      "bytes": 9537196,
+      "sha256": "ea82d48ebe59282b1b464d8eca7088eca6e646e4c5d29da2103c2cf26d84d4ff",
+      "source_path": "input/videos/17_001.mp4"
+    },
+    {
+      "path": "input/videos/19_001.mp4",
+      "bytes": 1228558,
+      "sha256": "7ce02ca327544070090f032840143be1395cd896c58d7b9ea6f6b1518d5b1033",
+      "source_path": "input/videos/19_001.mp4"
+    },
+    {
+      "path": "input/videos/21_001.mp4",
+      "bytes": 8008134,
+      "sha256": "0425e51f526c1847df19e9471c1df9102fafee6efdfc7020759a554521340ebd",
+      "source_path": "input/videos/21_001.mp4"
+    },
+    {
+      "path": "input/videos/22_001.mp4",
+      "bytes": 14913022,
+      "sha256": "0a4056993a433b8f6690bbd06afaa0d07b347b437f6fc134bf4ecf84f1ec03e8",
+      "source_path": "input/videos/22_001.mp4"
+    },
+    {
+      "path": "rules/AGENTS.md",
+      "bytes": 12300,
+      "sha256": "b3065b5e4155caf78725d26c5a8d52199f563804dfb9034908db0b753bb1d180",
+      "source_path": "rules/AGENTS.md"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/__init__.py",
+      "bytes": 69,
+      "sha256": "d7cdbf1d04a23356bdce8c0caefa5588af8eb88adcd3256b6cb92349dedf7d58",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/geometry.py",
+      "bytes": 5012,
+      "sha256": "df88339208bcd0cce5549fe9811529c4bfc1963b6971d405a266c15394f5ad67",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/geometry.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/models.py",
+      "bytes": 14790,
+      "sha256": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/models.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/reference_repair/_legacy_quality.py",
+      "bytes": 1516,
+      "sha256": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/quality.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/runtime_dependencies.zip",
+      "bytes": 2262399,
+      "sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/runtime_dependencies.zip"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/SEGFORMER_LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/SEGFORMER_LICENSE.txt"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/UPLIFTING_LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/SEGFORMER_LICENSE.txt"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/backend_compat.py",
+      "bytes": 1117,
+      "sha256": "e002e6d7bf3a12cea2a06c1240266727dc27ff6583975eb15e7d7c163b615604",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/backend_compat.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/g1/coordinates.py",
+      "bytes": 2855,
+      "sha256": "d065fef50e585162dc10fee949cd56fd6ae04c1c2f6caf50bf5888d39208583c",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/coordinates.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/g1/lk_registration.py",
+      "bytes": 6874,
+      "sha256": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/lk_registration.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/g1/motion_config.json",
+      "bytes": 415,
+      "sha256": "51098cc8a8937986fae4af4e6e4e9ae6484709ded9316732c950eeed8de86626",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/motion_config.json"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/g1/motion_math.py",
+      "bytes": 2952,
+      "sha256": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/motion_math.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/g1/quality.py",
+      "bytes": 1516,
+      "sha256": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/quality.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/public_preprocess.py",
+      "bytes": 1114,
+      "sha256": "13b37ac5ede95e82239be2a031016102b6017cc18e6050e21e2019670bfe2d7e",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/public_preprocess.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/Registry/__init__.py",
+      "bytes": 55,
+      "sha256": "50cba2fb4c7ef3e7d05d53319b80da7100bae2e4f2ce1f3db9171c63106e79be",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/Registry/default_scope.py",
+      "bytes": 3405,
+      "sha256": "24bb79bd0f8ada63715d7a07bda28258603003bd83fd38a8f9dbd9e0aa67ad04",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/default_scope.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/Registry/registry.py",
+      "bytes": 20758,
+      "sha256": "1ba01c02c3f8ed02f8b43f53f4eb87eb749ed799a2023145501d1891b8bdb528",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/Registry/registry.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/__init__.py",
+      "bytes": 177,
+      "sha256": "da27d94e6762e12a822d01e2f42de65fe53cc94110d7ed45b356e22863615303",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/build_model.py",
+      "bytes": 3142,
+      "sha256": "44c22040f3585253c0366127dab19f459462688f2105e734063696181d66aa57",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/build_model.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/cityscape_benchmark.py",
+      "bytes": 3606,
+      "sha256": "52c93105f02280d44573b3d7ef6db9bc8623b38fb8bf19a662aa9807792095ac",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/cityscape_benchmark.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/__init__.py",
+      "bytes": 12,
+      "sha256": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/config/config.py",
+      "bytes": 62686,
+      "sha256": "0a77de0febf314eb7a3fda98757cf1709448577bf9df45d7abe630562cd56389",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/config.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/config/lazy.py",
+      "bytes": 9356,
+      "sha256": "9c48fe750bbdc5a7f758847ba0f5f398fb3a19f64e7b97ab9d0ad2292feb0e1a",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/lazy.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/config/utils.py",
+      "bytes": 25114,
+      "sha256": "b908b2e72f3ec239fffc2f3532cfc2ef8d7ebf3cf5283900fe856b2a7b229606",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/config/utils.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b0.py",
+      "bytes": 659,
+      "sha256": "fa4907cac60a9a4ee6d3a231a95797ce266e5e6dde7500444662eac98c20c5de",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b0.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b1.py",
+      "bytes": 136,
+      "sha256": "6f4075f93f51a23b41e4b54b010d0b3fe7b68ccb80772022e0bf731bf8cdf324",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b1.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b2.py",
+      "bytes": 110,
+      "sha256": "c7199d514e84cc37242ffe2fc700ecbd06f2c15d127aec14a1c03e19717e0829",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b2.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b3.py",
+      "bytes": 111,
+      "sha256": "28dc44da00492c465bf88bc837370abafdd56c77359f33bdbd2c9f83ea6decc1",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b3.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b4.py",
+      "bytes": 111,
+      "sha256": "6599d7d4139e30fde28d0c501812add5687899ebd789f7a09d010ba4e437c798",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b4.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b5.py",
+      "bytes": 111,
+      "sha256": "03762a466fef51c40e55a359fe878bd73e4098168bba07bd1caae36d415c5ea7",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/segformer_mit_b5.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/__init__.py",
+      "bytes": 12,
+      "sha256": "778206d0ec545e3d877df7a9cd07188b11e565ebaeb8330015ad3d1ffe8bb665",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/configs/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/backbone/__init__.py",
+      "bytes": 73,
+      "sha256": "aa644396284fcec9ac2f8fdca42780a332928d8c14b313bcdd3423212799283d",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/backbone/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/backbone/mit.py",
+      "bytes": 18988,
+      "sha256": "d0e33af9fb0a184ad67e77481a5478570cfe5c7089d69ff5b0898ab98e68611f",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/backbone/mit.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/base_module.py",
+      "bytes": 15577,
+      "sha256": "b4d737e402a27a13aa1fbb86f845f1666d2c590ea2fc0781c58266e4723bec41",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/base_module.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/head/__init__.py",
+      "bytes": 71,
+      "sha256": "66acfe9cf996546559f0af536f93c304ab639ed5ac557fe34210e492e914224b",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/head/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/head/segformer_head.py",
+      "bytes": 4007,
+      "sha256": "3410d79cb6404da5af767d33d17dcbabe6a47fa6a62c6dce0d26ad00e15e405b",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/head/segformer_head.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/utils.py",
+      "bytes": 770,
+      "sha256": "fe438252b0a7b7e5a68d8e88a29adc95c7c4c1b0e73cc601031610e8925c0316",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/utils.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/model/weight_init.py",
+      "bytes": 16856,
+      "sha256": "0fcd503dbe10f7e0d4079fdf2acfd6553aa5b4f6fa6f174b71400b15f5701fea",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/model/weight_init.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/random_benchmark.py",
+      "bytes": 1987,
+      "sha256": "2146eeb9b1bec19590219ca8526c0894b5c38a89dd58b99463746a8126125081",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/random_benchmark.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/start_cityscape_benchmark.py",
+      "bytes": 2318,
+      "sha256": "d8c9b597d19382a8d25e77f409d9bc4b282010fc3b9e63cbb4b9816dfbd55488",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/start_cityscape_benchmark.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/start_random_benchmark.py",
+      "bytes": 167,
+      "sha256": "341b86203c794b602f5cc69666733cdde1ac359d052619ae0b9f260948142031",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/start_random_benchmark.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/__init__.py",
+      "bytes": 658,
+      "sha256": "9a588118dc1321f3cdce05ddce61e8c97543ba23ace923288eda8a3f9fda8df6",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/__init__.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/activation.py",
+      "bytes": 16975,
+      "sha256": "14321d92f081a15ae54f9de7cc7bd27b3ca5c41e8665a7b64eeb24b40555ffe3",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/activation.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/benchmark.py",
+      "bytes": 2241,
+      "sha256": "d93ef2c8fcfc72af5a80a6a0842eac132e6075f49273d0db3741577191449f4a",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/benchmark.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/build_functions.py",
+      "bytes": 5176,
+      "sha256": "95351a9e0d8cd4c5d9f50d5d97a44c3b96dcc6c2c4e62900e79f60dc44ea57f2",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/build_functions.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/embed.py",
+      "bytes": 7669,
+      "sha256": "0cb6894ff09fce71a606e8b36c10a123b4636d4fe891f62a412c7399d675095d",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/embed.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/imagenet_weights.py",
+      "bytes": 693,
+      "sha256": "2882031cfff63770c87471482ba960bf86e4888dde6df6ac4787f910f6e8721f",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/imagenet_weights.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/manager.py",
+      "bytes": 5048,
+      "sha256": "26cc71a9d3d6cddb22fb44a2b12c7b16c7fd2cec6306a109e9517714fc83b264",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/manager.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/registry.py",
+      "bytes": 162,
+      "sha256": "afb86d6a59e254e11af303a29c1a7cefa85020ff3616608c23da776daa59563d",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/registry.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/shape_convert.py",
+      "bytes": 3589,
+      "sha256": "73afaae74fae3251ce4c1580daaa3706db32d33699e1c6a3ff6ae8d8843fe4e4",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/shape_convert.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/tome_presets.py",
+      "bytes": 899,
+      "sha256": "a7a5c6b08273e8a85cdca6988bfb3caa40fb1cc37b1448c400c92b2d24edaf74",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/tome_presets.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/version_utils.py",
+      "bytes": 1975,
+      "sha256": "4017f287f293203432a28ae603297a25809d3fad04e186bc15701f40a608ba9d",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/version_utils.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/segformer_plusplus/utils/wrappers.py",
+      "bytes": 3986,
+      "sha256": "562b02548540eeb01e74c84f829669f0aca16281a4ce885bbcda70cb49195040",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/segformer_plusplus/utils/wrappers.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py",
+      "bytes": 23974,
+      "sha256": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/uplifting_source/tabledetection/helper_tabledetection.py",
+      "bytes": 23974,
+      "sha256": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/uplifting_source/uplifting/helper.py",
+      "bytes": 20694,
+      "sha256": "ad5df71c21c75c34d75ad8ba44f0bc4f8d01a6465d48e24c19388be49a2a1e53",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/uplifting_source/uplifting/helper.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/vendor/uplifting_source/uplifting/model.py",
+      "bytes": 27554,
+      "sha256": "da83fb2462924168bed4fb6bf98c26507cae8638d7cccac0c5fccb1cb53e3eba",
+      "source_path": "version/participant/pingpang/participant/native_dual_evidence_v001/vendor/uplifting_source/uplifting/model.py"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+      "bytes": 99028986,
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "source_path": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/uplifting_ours.pt",
+      "bytes": 8328966,
+      "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+      "source_path": "version/participant/pingpang/participant/weights/public/uplifting_ours.pt"
+    }
+  ],
+  "upload": [
+    {
+      "path": "code/reference_bundle.py",
+      "bytes": 8671,
+      "sha256": "7c75d3846ac93af81f5e01b7ac326712c5891a2e0333c0c58dd197720c36e46d"
+    },
+    {
+      "path": "code/reference_parent_io.py",
+      "bytes": 7623,
+      "sha256": "84e6ed2da2f0e9f70fe4f87e37b562ba4303f4d26ec9beb0830e231e0859407a"
+    },
+    {
+      "path": "code/server_reference_batch.py",
+      "bytes": 9526,
+      "sha256": "d7ae5f6cb596cfcd0e0664f624c1786366386106e6fe13c345866ac55b62f236"
+    },
+    {
+      "path": "data/development_videos.json",
+      "bytes": 7850,
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    {
+      "path": "data/protected_videos.json",
+      "bytes": 2026,
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    {
+      "path": "data/reference_runtime_protocol_v001.json",
+      "bytes": 3360,
+      "sha256": "a74c83a6d417d35fb7cbcc909696c156fea65fd2f45a452bde4bbdd384046d28"
+    },
+    {
+      "path": "version/participant/pingpang/participant/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/evidence.py",
+      "bytes": 20477,
+      "sha256": "3664a4289e58ba0b419da2e4f85492000f650df1912c26151a227881f7284f8a"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/reference_repair/__init__.py",
+      "bytes": 156,
+      "sha256": "79eb8b612a99109d81ab3bca820cecb49af2d70dce3ed89b2f51aa47dcc08c0f"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/reference_repair/geometry.py",
+      "bytes": 3991,
+      "sha256": "3493505c25901ab15bf021f91279a9698f3e2eeb9f6381b3ee6821977e9b7424"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/reference_repair/source_provenance.json",
+      "bytes": 1278,
+      "sha256": "7b79f27b65bff42cd8946f74827b8f7edaf2603992ef306c1a13147279813cad"
+    },
+    {
+      "path": "version/participant/pingpang/participant/reference_native_evidence_v001/source_assets.json",
+      "bytes": 19531,
+      "sha256": "7741a31c8292adde40cf23c7ea5e3aaad9c45af7af0cd59a961b2a4a41f57ef7"
+    }
+  ],
+  "verify_command": [
+    "python",
+    "-B",
+    "code/reference_bundle.py",
+    "--verify",
+    "."
+  ],
+  "deployment_only": true,
+  "automatic_model_launch": false,
+  "old_payload_writes": false,
+  "overwrite_existing_root": false
+}

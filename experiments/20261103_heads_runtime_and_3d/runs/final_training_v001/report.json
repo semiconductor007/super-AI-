@@ -1,0 +1,99 @@
+{
+  "schema": "candidate_heads_final_fit_report.v1",
+  "model_fits": 2,
+  "epochs_per_fit": 80,
+  "optimizer_updates": 960,
+  "protocol_sha256": "1bd2d769a321882677c4f4744a1c0c542da1714b6f2d12a9bbfd27b1c2f34335",
+  "source_training_protocol_sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033",
+  "dataset_manifest_sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b",
+  "source_seal_sha256": "f61e8f7b151e77e9bdd0826597c297252412d20bd169eef381feb25907ab7f68",
+  "weights_manifest_sha256": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15",
+  "weights_root": "D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\weights\\final_v001",
+  "fits": [
+    {
+      "kind": "tcn",
+      "status": "completed",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\code\\train_final_heads.py",
+        "--execute",
+        "--worker-job",
+        "D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\runs\\final_training_v001\\fits\\tcn\\job.json"
+      ],
+      "fit_directory": "fits/tcn",
+      "pid": 127920,
+      "exit_code": 0,
+      "subprocess_wall_seconds": 11.286249900003895,
+      "fit_status_sha256": "a895690303c61bddb12e52ad97ed5359288b9037150e304d8d2853434f3396ca",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 641,
+      "classes": [
+        "table_contact",
+        "racket_hit"
+      ],
+      "input_dim": 23,
+      "weights": {
+        "model": {
+          "path": "tcn/model.pt",
+          "sha256": "efb62d54447f06345edb5e2d98bf496623a76607d79cd3af2d718d217866e499",
+          "bytes": 45340
+        },
+        "normalization": {
+          "path": "tcn/normalization.json",
+          "sha256": "764b4cb91390fe8718fe689fa541e032528ffd1bc29bec6e2eb47228620ad4cb",
+          "bytes": 1560
+        }
+      }
+    },
+    {
+      "kind": "mlp",
+      "status": "completed",
+      "command": [
+        "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+        "-u",
+        "-B",
+        "D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\code\\train_final_heads.py",
+        "--execute",
+        "--worker-job",
+        "D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\runs\\final_training_v001\\fits\\mlp\\job.json"
+      ],
+      "fit_directory": "fits/mlp",
+      "pid": 126224,
+      "exit_code": 0,
+      "subprocess_wall_seconds": 7.275516499998048,
+      "fit_status_sha256": "d3d3ac80cf4997115725d22dd00a10ed002d86c8bda5dcf58b3f37b7d2121c5e",
+      "epochs": 80,
+      "optimizer_steps": 480,
+      "training_rows": 758,
+      "classes": [
+        "table_contact",
+        "racket_hit",
+        "background"
+      ],
+      "input_dim": 27,
+      "weights": {
+        "model": {
+          "path": "mlp/model.pt",
+          "sha256": "46bb4c9dfb11f221cf207f38b2839f9fce0fb3056f30a298d4a46ebe510522b7",
+          "bytes": 11520
+        },
+        "normalization": {
+          "path": "mlp/normalization.json",
+          "sha256": "8980b38ae316cd944f4de98ea21e3cc923759e198841027f45a09529bbef2092",
+          "bytes": 1517
+        }
+      }
+    }
+  ],
+  "generalization_evaluation": false,
+  "public15_or_protected33_used": false,
+  "event_scoring": false,
+  "threshold_or_epoch_search": false,
+  "limits": [
+    "Fit-in-sample diagnostics are not OOF or generalization",
+    "Final checkpoint alone does not authorize runtime/default adoption"
+  ]
+}

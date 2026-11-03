@@ -1,0 +1,641 @@
+{
+  "schema": "heads_public15_three_arm_reproduction.v1",
+  "created_utc": "2026-11-03T07:26:07.671902+00:00",
+  "scope": "Exposed public15 development regression, local reproduction only; not hidden official score or independent validation",
+  "video_count": 15,
+  "frame_count": 2109,
+  "scoring_calls": 3,
+  "frozen_scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+  "arms": {
+    "P1": {
+      "entrypoint": "participant.p1_pts_parallel:Solution",
+      "aggregate_event_metrics": {
+        "tp": 63,
+        "fp": 45,
+        "fn": 29,
+        "predictions": 113,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.5833333333333334,
+        "recall": 0.6847826086956522,
+        "f1": 0.63
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 10,
+          "fp": 16,
+          "fn": 11,
+          "predictions": 28,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.38461538461538464,
+          "recall": 0.47619047619047616,
+          "f1": 0.425531914893617,
+          "accuracy_points": 10.638297872340425
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 28,
+          "fp": 19,
+          "fn": 10,
+          "predictions": 48,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 1,
+          "n_frames": 904,
+          "precision": 0.5957446808510638,
+          "recall": 0.7368421052631579,
+          "f1": 0.6588235294117647,
+          "accuracy_points": 16.470588235294116
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 10,
+          "fn": 8,
+          "predictions": 37,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.7142857142857143,
+          "recall": 0.7575757575757576,
+          "f1": 0.7352941176470589,
+          "accuracy_points": 18.38235294117647
+        }
+      ],
+      "scores_local_reproduction": {
+        "accuracy_out_of_75": 45.49123904881101,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 70.49123904881101,
+        "conservative_total_including_prepare": 70.49123904881101
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 37.8,
+        "framework_infer_fps": 55.8,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 39.2,
+        "framework_total_fps_including_prepare": 53.80102040816326,
+        "runner_process_wall_seconds": 39.75499787798617,
+        "runner_process_throughput_frames_per_second": 53.0499336579724,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 39,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1273.17578125,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 20.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "matched_error_summary": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 63,
+          "mean": 0.23809523809523808,
+          "median": 0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 48,
+          "1": 15
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 63,
+          "mean": 12.22874056642071,
+          "median": 8.340500149455305,
+          "max": 49.47221632577094
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "warnings": []
+    },
+    "JOINT": {
+      "entrypoint": "participant.heads_joint:Solution",
+      "aggregate_event_metrics": {
+        "tp": 60,
+        "fp": 36,
+        "fn": 32,
+        "predictions": 100,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 4,
+        "precision": 0.625,
+        "recall": 0.6521739130434783,
+        "f1": 0.6382978723404256
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 10,
+          "fp": 13,
+          "fn": 11,
+          "predictions": 25,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.43478260869565216,
+          "recall": 0.47619047619047616,
+          "f1": 0.45454545454545453,
+          "accuracy_points": 11.363636363636363
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 25,
+          "fp": 16,
+          "fn": 13,
+          "predictions": 41,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6097560975609756,
+          "recall": 0.6578947368421053,
+          "f1": 0.6329113924050633,
+          "accuracy_points": 15.822784810126583
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 7,
+          "fn": 8,
+          "predictions": 34,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.78125,
+          "recall": 0.7575757575757576,
+          "f1": 0.7692307692307693,
+          "accuracy_points": 19.230769230769234
+        }
+      ],
+      "scores_local_reproduction": {
+        "accuracy_out_of_75": 46.41719040453218,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 71.41719040453218,
+        "conservative_total_including_prepare": 70.8944383802886
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 41.7,
+        "framework_infer_fps": 50.6,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 43.1,
+        "framework_total_fps_including_prepare": 48.932714617169374,
+        "runner_process_wall_seconds": 43.68182299192995,
+        "runner_process_throughput_frames_per_second": 48.28095201955353,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 43,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1270.265625,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 20.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "matched_error_summary": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 60,
+          "mean": 0.23333333333333334,
+          "median": 0.0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 46,
+          "1": 14
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 60,
+          "mean": 11.907246195732078,
+          "median": 8.379354883280069,
+          "max": 49.47221632577094
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "warnings": []
+    },
+    "TCN": {
+      "entrypoint": "participant.heads_tcn:Solution",
+      "aggregate_event_metrics": {
+        "tp": 58,
+        "fp": 29,
+        "fn": 34,
+        "predictions": 91,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 4,
+        "precision": 0.6666666666666666,
+        "recall": 0.6304347826086957,
+        "f1": 0.6480446927374302
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 9,
+          "fp": 11,
+          "fn": 12,
+          "predictions": 22,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.45,
+          "recall": 0.42857142857142855,
+          "f1": 0.43902439024390244,
+          "accuracy_points": 10.975609756097562
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 25,
+          "fp": 12,
+          "fn": 13,
+          "predictions": 37,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6756756756756757,
+          "recall": 0.6578947368421053,
+          "f1": 0.6666666666666666,
+          "accuracy_points": 16.666666666666664
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 24,
+          "fp": 6,
+          "fn": 9,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.8,
+          "recall": 0.7272727272727273,
+          "f1": 0.7619047619047619,
+          "accuracy_points": 19.047619047619047
+        }
+      ],
+      "scores_local_reproduction": {
+        "accuracy_out_of_75": 46.68989547038328,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 71.68989547038328,
+        "conservative_total_including_prepare": 71.44844677823036
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 41.3,
+        "framework_infer_fps": 51.1,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 42.6,
+        "framework_total_fps_including_prepare": 49.50704225352113,
+        "runner_process_wall_seconds": 43.27219197899103,
+        "runner_process_throughput_frames_per_second": 48.73799785839218,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 42,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1247.26171875,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 18.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "matched_error_summary": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 58,
+          "mean": 0.22413793103448276,
+          "median": 0.0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 45,
+          "1": 13
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 58,
+          "mean": 12.004596521163972,
+          "median": 8.379354883280069,
+          "max": 49.47221632577094
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "warnings": []
+    }
+  },
+  "runtime_contract_audit": {
+    "JOINT": {
+      "videos": [
+        {
+          "video_id": "v000001",
+          "parent": 5,
+          "kept": 4,
+          "deleted": 1,
+          "feature_seconds": 0.002400261117145419,
+          "head_seconds_including_thread_context": 0.029524726909585297
+        },
+        {
+          "video_id": "v000010",
+          "parent": 7,
+          "kept": 7,
+          "deleted": 0,
+          "feature_seconds": 0.0032137689413502812,
+          "head_seconds_including_thread_context": 0.0374440320301801
+        },
+        {
+          "video_id": "v000019",
+          "parent": 6,
+          "kept": 5,
+          "deleted": 1,
+          "feature_seconds": 0.003086643060669303,
+          "head_seconds_including_thread_context": 0.12745221087243408
+        },
+        {
+          "video_id": "v000028",
+          "parent": 5,
+          "kept": 5,
+          "deleted": 0,
+          "feature_seconds": 0.0017916588112711906,
+          "head_seconds_including_thread_context": 0.08232987800147384
+        },
+        {
+          "video_id": "v000037",
+          "parent": 5,
+          "kept": 4,
+          "deleted": 1,
+          "feature_seconds": 0.00201082497369498,
+          "head_seconds_including_thread_context": 0.09387813217472285
+        },
+        {
+          "video_id": "v000038",
+          "parent": 9,
+          "kept": 8,
+          "deleted": 1,
+          "feature_seconds": 0.004551036050543189,
+          "head_seconds_including_thread_context": 0.17764739494305104
+        },
+        {
+          "video_id": "v000047",
+          "parent": 5,
+          "kept": 2,
+          "deleted": 3,
+          "feature_seconds": 0.002174163004383445,
+          "head_seconds_including_thread_context": 0.10972613212652504
+        },
+        {
+          "video_id": "v000057",
+          "parent": 8,
+          "kept": 7,
+          "deleted": 1,
+          "feature_seconds": 0.004070712951943278,
+          "head_seconds_including_thread_context": 0.17725622386205941
+        },
+        {
+          "video_id": "v000066",
+          "parent": 7,
+          "kept": 7,
+          "deleted": 0,
+          "feature_seconds": 0.002814756240695715,
+          "head_seconds_including_thread_context": 0.14453443023376167
+        },
+        {
+          "video_id": "v000075",
+          "parent": 4,
+          "kept": 4,
+          "deleted": 0,
+          "feature_seconds": 0.001728295930661261,
+          "head_seconds_including_thread_context": 0.08340371493250132
+        },
+        {
+          "video_id": "v000085",
+          "parent": 10,
+          "kept": 10,
+          "deleted": 0,
+          "feature_seconds": 0.006026791990734637,
+          "head_seconds_including_thread_context": 0.21386331284884363
+        },
+        {
+          "video_id": "v000094",
+          "parent": 5,
+          "kept": 3,
+          "deleted": 2,
+          "feature_seconds": 0.0021312079625204206,
+          "head_seconds_including_thread_context": 0.11596482689492404
+        },
+        {
+          "video_id": "v000095",
+          "parent": 16,
+          "kept": 16,
+          "deleted": 0,
+          "feature_seconds": 0.011576487333513796,
+          "head_seconds_including_thread_context": 0.2689913890790194
+        },
+        {
+          "video_id": "v000106",
+          "parent": 10,
+          "kept": 10,
+          "deleted": 0,
+          "feature_seconds": 0.00544939108658582,
+          "head_seconds_including_thread_context": 0.16741067788098007
+        },
+        {
+          "video_id": "v000117",
+          "parent": 11,
+          "kept": 8,
+          "deleted": 3,
+          "feature_seconds": 0.00636915594805032,
+          "head_seconds_including_thread_context": 0.22665067401248962
+        }
+      ],
+      "parent_outputs": 113,
+      "retained_outputs": 100,
+      "feature_full_observation_replay_equal": true,
+      "frame_xy_unchanged": true,
+      "deletion_only": true,
+      "maximum_added_wait_seconds": 0.2400000000000002,
+      "maximum_center_to_release_seconds": 0.84,
+      "feature_seconds": 0.059395155403763056,
+      "head_seconds_including_thread_context": 2.0560777568025514
+    },
+    "TCN": {
+      "videos": [
+        {
+          "video_id": "v000001",
+          "parent": 5,
+          "kept": 3,
+          "deleted": 2,
+          "feature_seconds": 0.0022277759853750467,
+          "head_seconds_including_thread_context": 0.02770094503648579
+        },
+        {
+          "video_id": "v000010",
+          "parent": 7,
+          "kept": 6,
+          "deleted": 1,
+          "feature_seconds": 0.0030979549046605825,
+          "head_seconds_including_thread_context": 0.03335893200710416
+        },
+        {
+          "video_id": "v000019",
+          "parent": 6,
+          "kept": 4,
+          "deleted": 2,
+          "feature_seconds": 0.003466731868684292,
+          "head_seconds_including_thread_context": 0.09866333426907659
+        },
+        {
+          "video_id": "v000028",
+          "parent": 5,
+          "kept": 5,
+          "deleted": 0,
+          "feature_seconds": 0.0020382769871503115,
+          "head_seconds_including_thread_context": 0.11734251282177866
+        },
+        {
+          "video_id": "v000037",
+          "parent": 5,
+          "kept": 4,
+          "deleted": 1,
+          "feature_seconds": 0.0021637111203745008,
+          "head_seconds_including_thread_context": 0.08051668806001544
+        },
+        {
+          "video_id": "v000038",
+          "parent": 9,
+          "kept": 7,
+          "deleted": 2,
+          "feature_seconds": 0.004783168900758028,
+          "head_seconds_including_thread_context": 0.1810191700933501
+        },
+        {
+          "video_id": "v000047",
+          "parent": 5,
+          "kept": 2,
+          "deleted": 3,
+          "feature_seconds": 0.0019005192443728447,
+          "head_seconds_including_thread_context": 0.0882643717341125
+        },
+        {
+          "video_id": "v000057",
+          "parent": 8,
+          "kept": 5,
+          "deleted": 3,
+          "feature_seconds": 0.0051647883374243975,
+          "head_seconds_including_thread_context": 0.1521108109736815
+        },
+        {
+          "video_id": "v000066",
+          "parent": 7,
+          "kept": 7,
+          "deleted": 0,
+          "feature_seconds": 0.0030858608661219478,
+          "head_seconds_including_thread_context": 0.1239416248863563
+        },
+        {
+          "video_id": "v000075",
+          "parent": 4,
+          "kept": 4,
+          "deleted": 0,
+          "feature_seconds": 0.0019652957562357187,
+          "head_seconds_including_thread_context": 0.05666174995712936
+        },
+        {
+          "video_id": "v000085",
+          "parent": 10,
+          "kept": 9,
+          "deleted": 1,
+          "feature_seconds": 0.007586468709632754,
+          "head_seconds_including_thread_context": 0.18530327291227877
+        },
+        {
+          "video_id": "v000094",
+          "parent": 5,
+          "kept": 3,
+          "deleted": 2,
+          "feature_seconds": 0.0022903470089659095,
+          "head_seconds_including_thread_context": 0.08287141297478229
+        },
+        {
+          "video_id": "v000095",
+          "parent": 16,
+          "kept": 15,
+          "deleted": 1,
+          "feature_seconds": 0.010463014943525195,
+          "head_seconds_including_thread_context": 0.3182489221217111
+        },
+        {
+          "video_id": "v000106",
+          "parent": 10,
+          "kept": 10,
+          "deleted": 0,
+          "feature_seconds": 0.006645413814112544,
+          "head_seconds_including_thread_context": 0.18431737693026662
+        },
+        {
+          "video_id": "v000117",
+          "parent": 11,
+          "kept": 7,
+          "deleted": 4,
+          "feature_seconds": 0.008067174116149545,
+          "head_seconds_including_thread_context": 0.23109886574093252
+        }
+      ],
+      "parent_outputs": 113,
+      "retained_outputs": 91,
+      "feature_full_observation_replay_equal": true,
+      "frame_xy_unchanged": true,
+      "deletion_only": true,
+      "maximum_added_wait_seconds": 0.2400000000000002,
+      "maximum_center_to_release_seconds": 0.84,
+      "feature_seconds": 0.06494650256354362,
+      "head_seconds_including_thread_context": 1.9614199905190617
+    }
+  },
+  "models_invoked_by_evaluator": 0,
+  "training_runs": 0,
+  "limitations": [
+    "Same frozen frame/XY/ignore policy; not verified hidden scoring rules",
+    "Single sequential pass per arm; no causal speedup or variance guarantee",
+    "Fit uses development candidates; no new121 in-sample event F1 is used as generalization",
+    "3D not integrated in these two-dimensional runs"
+  ]
+}

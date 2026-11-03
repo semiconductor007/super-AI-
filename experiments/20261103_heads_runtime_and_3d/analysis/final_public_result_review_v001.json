@@ -1,0 +1,530 @@
+{
+  "schema": "final_public_three_arm_result_review.v1",
+  "created_utc": "2026-11-03T07:30:33.220766+00:00",
+  "reviewer": "/root/coverage19_b",
+  "passed": true,
+  "blocking_findings": [],
+  "scope": "Independent local inspection of existing collected artifacts and frozen score pairing ledgers; no scorer/model invocation.",
+  "collection": {
+    "manifest_sha256": "7fc1c0b27f02ebf9f64f2ec722b23e9c43a3447f7767bbb6e1eb335d511d5215",
+    "archive_sha256": "e24d56e0cd0c67372eb56c1b7f717b11de28af31b80ac2716a37fc1c2661afa5",
+    "archive_crc_passed": true,
+    "files_verified_size_sha256": 163,
+    "excluded_files_count": 3,
+    "excluded_only_identical_arm_trt_engines": true,
+    "excluded_files": [
+      {
+        "path": "runs/public_heads_v001/JOINT/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      },
+      {
+        "path": "runs/public_heads_v001/P1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      },
+      {
+        "path": "runs/public_heads_v001/TCN/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      }
+    ],
+    "all14_recorded_exit_files_zero": true,
+    "launcher_exit_code": 0,
+    "gpu_after_collection_snapshot": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "gpu_snapshot_is_not_current_state_claim": true
+  },
+  "identity": {
+    "runtime_manifest_sha256": "e41bcbb4162099459dbb63ccef83ddec7ee38c361acde361f683dfb8d58eb8e7",
+    "protocol_sha256": "3a9c60196211f954d77e3f7b70c036cfa45b668a734078e48dc0c1b187ceec85",
+    "head_weight_manifest_sha256": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15",
+    "frozen_scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "evaluation_receipt_sha256": "8a5fe09a8ed8fc304f70e9b1c1a912a455e042bda3491bbb6cb5e928c117cc5e",
+    "evaluation_summary_sha256": "b9d9806e8c182cbbecbd8ee18afbab11c9c1e48051dff93fe49c7f27d048ae91",
+    "all_evaluation_input_and_output_hashes_verified": true,
+    "matched_ledger_counts_aggregations_and_local_score_arithmetic_verified": true
+  },
+  "completion": {
+    "arms": 3,
+    "videos_per_arm": 15,
+    "frames_per_arm": 2109,
+    "all_arm_exit_codes": 0,
+    "all_cached_engine_backend": true,
+    "all_engine_build_seconds": 0,
+    "cpu_fallbacks": 0,
+    "decode_gate_all15_rgb_order_and_native_pts_verified": true,
+    "server_gt_reads": false,
+    "server_training_runs": 0,
+    "server_scoring_runs": 0
+  },
+  "timing": {
+    "outer_process_wall_seconds": 211.082088934,
+    "batch_wall_seconds": 211.03897391306236,
+    "decode_preflight_process_wall_seconds": 74.51423671597149,
+    "engine_preflight_process_wall_seconds": 1.9597164919832721,
+    "fixed_run_order": [
+      "P1",
+      "JOINT",
+      "TCN"
+    ],
+    "measurement_scope": "Single sequential run per arm; fixed GPU0 sampled resource observations include other device work if any."
+  },
+  "arms": {
+    "P1": {
+      "aggregate": {
+        "tp": 63,
+        "fp": 45,
+        "fn": 29,
+        "predictions": 113,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.5833333333333334,
+        "recall": 0.6847826086956522,
+        "f1": 0.63
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 10,
+          "fp": 16,
+          "fn": 11,
+          "predictions": 28,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.38461538461538464,
+          "recall": 0.47619047619047616,
+          "f1": 0.425531914893617,
+          "accuracy_points": 10.638297872340425
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 28,
+          "fp": 19,
+          "fn": 10,
+          "predictions": 48,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 1,
+          "n_frames": 904,
+          "precision": 0.5957446808510638,
+          "recall": 0.7368421052631579,
+          "f1": 0.6588235294117647,
+          "accuracy_points": 16.470588235294116
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 10,
+          "fn": 8,
+          "predictions": 37,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.7142857142857143,
+          "recall": 0.7575757575757576,
+          "f1": 0.7352941176470589,
+          "accuracy_points": 18.38235294117647
+        }
+      ],
+      "local_reproduction_scores": {
+        "accuracy_out_of_75": 45.49123904881101,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 70.49123904881101,
+        "conservative_total_including_prepare": 70.49123904881101
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 37.8,
+        "framework_infer_fps": 55.8,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 39.2,
+        "framework_total_fps_including_prepare": 53.80102040816326,
+        "runner_process_wall_seconds": 39.75499787798617,
+        "runner_process_throughput_frames_per_second": 53.0499336579724,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 39,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1273.17578125,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 20.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "model_identity_verified": true,
+      "predictions_sha256": "0f81ff54ac4b8a7311358cb101862589d953a4eb8729bf0a137dd6b18996b3b8",
+      "status_sha256": "6eb6c20e6d6bce39e1d1f25fab53006f4cbc19d4f4e428c6424c8cdb7c61acb3",
+      "arm_receipt_sha256": "820ad92c0e89ae96eb1ec440d0077bd19b935bdb4854c82185fc16c7474152b3",
+      "score_sha256": "188b410e9624a50a142e9e80ee11009b208b6288d9abc9fd7bf1cb03dde9b123"
+    },
+    "JOINT": {
+      "aggregate": {
+        "tp": 60,
+        "fp": 36,
+        "fn": 32,
+        "predictions": 100,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 4,
+        "precision": 0.625,
+        "recall": 0.6521739130434783,
+        "f1": 0.6382978723404256
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 10,
+          "fp": 13,
+          "fn": 11,
+          "predictions": 25,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.43478260869565216,
+          "recall": 0.47619047619047616,
+          "f1": 0.45454545454545453,
+          "accuracy_points": 11.363636363636363
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 25,
+          "fp": 16,
+          "fn": 13,
+          "predictions": 41,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6097560975609756,
+          "recall": 0.6578947368421053,
+          "f1": 0.6329113924050633,
+          "accuracy_points": 15.822784810126583
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 7,
+          "fn": 8,
+          "predictions": 34,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.78125,
+          "recall": 0.7575757575757576,
+          "f1": 0.7692307692307693,
+          "accuracy_points": 19.230769230769234
+        }
+      ],
+      "local_reproduction_scores": {
+        "accuracy_out_of_75": 46.41719040453218,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 71.41719040453218,
+        "conservative_total_including_prepare": 70.8944383802886
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 41.7,
+        "framework_infer_fps": 50.6,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 43.1,
+        "framework_total_fps_including_prepare": 48.932714617169374,
+        "runner_process_wall_seconds": 43.68182299192995,
+        "runner_process_throughput_frames_per_second": 48.28095201955353,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 43,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1270.265625,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 20.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "model_identity_verified": true,
+      "predictions_sha256": "670795e6f077ba9abcb0aa0c0740343fb1d1b1ad14d5c4e619e8c6efa7889c96",
+      "status_sha256": "2bded7fb239d0ad1fa7c7e9681fb08bd765032779eb7829ba687df803f751907",
+      "arm_receipt_sha256": "2deec198917fe74236c7f97308c366e8c11ccffde58b41730fa194707ed5a8c1",
+      "score_sha256": "c09bfecc9d46ca05b3b1e12f30c07c981d4a780294c04019c498fa1620c82fb8",
+      "deletion_account": {
+        "deleted": 13,
+        "deleted_parent_categories": {
+          "FP": 9,
+          "TP": 3,
+          "ignored": 1
+        },
+        "retained_category_transitions": {
+          "TP->TP": 60,
+          "FP->FP": 36,
+          "ignored->ignored": 4
+        },
+        "retained_tp_gt_pair_changes": 0,
+        "lost_matched_gt": 3,
+        "new_matched_gt": 0,
+        "interpretation": "No matching reassignment in this result; direct parent-category deletion counts equal net TP/FP changes."
+      },
+      "future_context": {
+        "scope": "Seconds on original native PTS, not measured CPU/GPU wall latency",
+        "all113_parent_candidates_added_wait_seconds": {
+          "count": 113,
+          "minimum": 0.0,
+          "mean": 0.20283122128141304,
+          "median": 0.23999999999999977,
+          "p95_nearest_rank": 0.2400000000000002,
+          "maximum": 0.2400000000000002
+        },
+        "all113_parent_candidates_center_to_release_seconds": {
+          "count": 113,
+          "minimum": 0.1599999999999997,
+          "mean": 0.35999885317380015,
+          "median": 0.3599999999999999,
+          "p95_nearest_rank": 0.3600000000000003,
+          "maximum": 0.84
+        },
+        "retained_candidates_added_wait_seconds": {
+          "count": 100,
+          "minimum": 0.0,
+          "mean": 0.20759942403839737,
+          "median": 0.23999999999999977,
+          "p95_nearest_rank": 0.2400000000000002,
+          "maximum": 0.2400000000000002
+        },
+        "retained_candidates_center_to_release_seconds": {
+          "count": 100,
+          "minimum": 0.16000000000000014,
+          "mean": 0.3635989200719952,
+          "median": 0.3599999999999999,
+          "p95_nearest_rank": 0.3600000000000003,
+          "maximum": 0.84
+        },
+        "eof_released_candidates": 5,
+        "future_watermark_and_eof_rules_verified": true,
+        "feature_wall_seconds": 0.059395155403763056,
+        "head_wall_seconds_including_thread_context": 2.0560777568025514
+      },
+      "relative_to_P1": {
+        "micro_f1_change": 0.00829787234042556,
+        "local_total_change": 0.9259513557211676,
+        "infer_seconds_change": 3.9000000000000057,
+        "process_wall_seconds_change": 3.926825113943778,
+        "inference_fps_relative_change": -0.09318996415770597,
+        "margin_above50_infer_fps": 0.6000000000000014,
+        "framework_including_prepare_below50": true,
+        "process_throughput_below50": true
+      }
+    },
+    "TCN": {
+      "aggregate": {
+        "tp": 58,
+        "fp": 29,
+        "fn": 34,
+        "predictions": 91,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 4,
+        "precision": 0.6666666666666666,
+        "recall": 0.6304347826086957,
+        "f1": 0.6480446927374302
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 9,
+          "fp": 11,
+          "fn": 12,
+          "predictions": 22,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.45,
+          "recall": 0.42857142857142855,
+          "f1": 0.43902439024390244,
+          "accuracy_points": 10.975609756097562
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 25,
+          "fp": 12,
+          "fn": 13,
+          "predictions": 37,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6756756756756757,
+          "recall": 0.6578947368421053,
+          "f1": 0.6666666666666666,
+          "accuracy_points": 16.666666666666664
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 24,
+          "fp": 6,
+          "fn": 9,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.8,
+          "recall": 0.7272727272727273,
+          "f1": 0.7619047619047619,
+          "accuracy_points": 19.047619047619047
+        }
+      ],
+      "local_reproduction_scores": {
+        "accuracy_out_of_75": 46.68989547038328,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 71.68989547038328,
+        "conservative_total_including_prepare": 71.44844677823036
+      },
+      "timing_and_resources": {
+        "framework_infer_seconds": 41.3,
+        "framework_infer_fps": 51.1,
+        "framework_prepare_seconds": 1.4,
+        "framework_engine_build_seconds_subset_of_prepare": 0.0,
+        "framework_total_seconds_including_prepare": 42.6,
+        "framework_total_fps_including_prepare": 49.50704225352113,
+        "runner_process_wall_seconds": 43.27219197899103,
+        "runner_process_throughput_frames_per_second": 48.73799785839218,
+        "runner_observed_resources": {
+          "sample_interval_seconds": 1,
+          "samples": 42,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1247.26171875,
+          "device_memory_used_mb_peak": 1169.0,
+          "device_gpu_utilization_percent_peak": 18.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        },
+        "scopes": {
+          "infer": "Official framework inference loop: decode, solution, prediction writes and runner overhead; excludes prepare.",
+          "framework_total": "Framework run() wall time includes prepare/engine build; excludes process startup and later run.py validation.",
+          "process": "Measured by batch runner around this run.py subprocess only; includes startup and validation, excludes outer batch prechecks/packaging.",
+          "resources": "Sampled observations copied from receipt; device GPU memory/utilization is device-wide, not exact per-process peak.",
+          "not_measured_here": "No batch wall time, media preparation cost, model-only FPS or hidden-score timing is inferred."
+        }
+      },
+      "model_identity_verified": true,
+      "predictions_sha256": "f4101c84a5da6afe7310f3283905f0c730fce24750fe0c033c5279c46d52be76",
+      "status_sha256": "56d9cb41548f64027f5ae182065cb53ad28ada9f6873b5b36a18b99b19ece37d",
+      "arm_receipt_sha256": "bb0edee9f46a73687d11d45ac4500e2cbc90699fcf0dc9a5f2aac6e3b7fcdf8f",
+      "score_sha256": "718d369defacfa34aa2aca85d35263b117622975ff304e46e0312478a6f6f396",
+      "deletion_account": {
+        "deleted": 22,
+        "deleted_parent_categories": {
+          "TP": 5,
+          "FP": 16,
+          "ignored": 1
+        },
+        "retained_category_transitions": {
+          "TP->TP": 58,
+          "FP->FP": 29,
+          "ignored->ignored": 4
+        },
+        "retained_tp_gt_pair_changes": 0,
+        "lost_matched_gt": 5,
+        "new_matched_gt": 0,
+        "interpretation": "No matching reassignment in this result; direct parent-category deletion counts equal net TP/FP changes."
+      },
+      "future_context": {
+        "scope": "Seconds on original native PTS, not measured CPU/GPU wall latency",
+        "all113_parent_candidates_added_wait_seconds": {
+          "count": 113,
+          "minimum": 0.0,
+          "mean": 0.20283122128141304,
+          "median": 0.23999999999999977,
+          "p95_nearest_rank": 0.2400000000000002,
+          "maximum": 0.2400000000000002
+        },
+        "all113_parent_candidates_center_to_release_seconds": {
+          "count": 113,
+          "minimum": 0.1599999999999997,
+          "mean": 0.35999885317380015,
+          "median": 0.3599999999999999,
+          "p95_nearest_rank": 0.3600000000000003,
+          "maximum": 0.84
+        },
+        "retained_candidates_added_wait_seconds": {
+          "count": 91,
+          "minimum": 0.0,
+          "mean": 0.20923021542153591,
+          "median": 0.23999999999999977,
+          "p95_nearest_rank": 0.2400000000000002,
+          "maximum": 0.2400000000000002
+        },
+        "retained_candidates_center_to_release_seconds": {
+          "count": 91,
+          "minimum": 0.16000000000000014,
+          "mean": 0.36395509456878694,
+          "median": 0.3599999999999999,
+          "p95_nearest_rank": 0.3600000000000003,
+          "maximum": 0.84
+        },
+        "eof_released_candidates": 5,
+        "future_watermark_and_eof_rules_verified": true,
+        "feature_wall_seconds": 0.06494650256354362,
+        "head_wall_seconds_including_thread_context": 1.9614199905190617
+      },
+      "relative_to_P1": {
+        "micro_f1_change": 0.018044692737430146,
+        "local_total_change": 1.1986564215722666,
+        "infer_seconds_change": 3.5,
+        "process_wall_seconds_change": 3.5171941010048613,
+        "inference_fps_relative_change": -0.08422939068100355,
+        "margin_above50_infer_fps": 1.1000000000000014,
+        "framework_including_prepare_below50": true,
+        "process_throughput_below50": true
+      }
+    }
+  },
+  "operations_in_this_review": {
+    "scorer_calls": 0,
+    "model_forwards": 0,
+    "training_runs": 0,
+    "matching_algorithm_reruns": 0,
+    "raw_gt_events_parsed": 0
+  },
+  "conclusions": [
+    "Both heads slightly improve exposed-public15 pooled F1; JOINT hurts45-degree F1 while improving0/90; TCN improves all three angle F1s with5 fewer matched events overall.",
+    "JOINT infer50.6FPS and TCN51.1FPS leave0.6/1.1FPS above the local50FPS saturation boundary; neither has throughput above50 when preparation or whole-process time is included.",
+    "JOINT deletes3 parent TPs and9 FPs; TCN deletes5 parent TPs and16 FPs. Neither creates or relocates events; one ignored prediction is removed by each.",
+    "Fixed future buffering increases native-time release delay; these are media-time waits, not model execution latency.",
+    "Exposed public15 is development regression, not independent generalization; these measurements alone do not authorize default adoption."
+  ]
+}

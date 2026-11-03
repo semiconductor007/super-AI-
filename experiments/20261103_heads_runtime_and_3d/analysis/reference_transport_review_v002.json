@@ -1,0 +1,68 @@
+{
+  "schema": "round_transport_source_review.v2",
+  "date_local": "2026-11-03",
+  "reviewer": "/root/coverage19_a",
+  "supersedes_for_current_source": "analysis/reference_transport_review_v001.json; original review retained",
+  "decision": "Concrete two-job configuration and base/bundle versus base/runs path loop verified by source reading; no substantive blocker found",
+  "blocking_findings": [],
+  "source_sha256": {
+    "code/round_server_transport.py": "97d4e97cd9d56bd1b190247eab35c3326aa130d8bf056adb436772203638cb8e",
+    "code/check_server_transport.py": "1a197acb9e2156a40bef134e72c9bf237b7f1105148775613a4ab078d245661a",
+    "data/server_jobs_v001.json": "c3ddf461b6de41348dff475ae33087cd3cfcdec4630f43104fd5683757b39ebf"
+  },
+  "resolved_prior_condition": "job() now compares verify_command, execute_command, status_paths and timeout_seconds against fixed COMMANDS for each allowed job. Both actual configurations match these exact values; arbitrary command/status paths are not accepted.",
+  "directory_loop": {
+    "remote_base": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/{public,reference}_v001",
+    "upload": "Exclusive base creation; explicit same-identity partial upload resume remains SHA/prefix checked; payload.zip and upload/deploy receipts remain outside bundle",
+    "extract": "Validated archive members exclusively extracted to base/bundle, with contained paths and exact member SHA/bytes/CRC",
+    "verify": "verify subprocess cwd=base/bundle, command uses code/... and bundle argument '.'; public exact-inventory validation does not see base upload/launch/run files",
+    "launch": "Launcher cwd=base, command uses bundle/code/... and --bundle-root bundle; immediately before launch, every member under bundle is rehashed against bundle/PAYLOAD_MANIFEST.json",
+    "output": "Only fresh base/runs is created by transport; runners then require their new child output paths. Public uses runs/public_heads_v001, reference uses runs/reference_compare_v001",
+    "poll_and_collect": "Both status_paths and actual run output roots are under base/runs; launcher PID/exit/timing/log are also there. Collection walks this same tree and local extraction admits only runs/... members"
+  },
+  "jobs": {
+    "public": {
+      "archive_bytes": 69217700,
+      "configured_archive_sha256": "23b77053050d609f327ae239a0a66ebd97013416068bc1fd7e6a1adc7d4773b0",
+      "verify": "python -B code/check_public_payload.py .",
+      "runner": "bundle/code/public_heads_batch.py",
+      "output": "runs/public_heads_v001",
+      "status": "runs/public_heads_v001/batch_receipt.json",
+      "timeout_seconds": 1800,
+      "per_video_timeout_argument_seconds": 300,
+      "engine_cache": "Fixed existing native121 S1 trt_cache path, with runtime engine identity check; not an output or protected-data path"
+    },
+    "reference": {
+      "archive_bytes": 161433673,
+      "configured_archive_sha256": "ce355b6d24856775a8b602c14b28aa35f098b7936d7e6ec7dcb3e4a62c23f1db",
+      "verify": "python -B code/reference_bundle.py --verify .",
+      "runner": "bundle/code/server_reference_batch.py",
+      "output": "runs/reference_compare_v001",
+      "status": "runs/reference_compare_v001/batch_status.json",
+      "timeout_seconds": 1200
+    },
+    "archive_hash_note": "Root had already rechecked actual archive sizes/hashes; this follow-up verified configured values and path contracts, without repeating full archive hashing. Reference configured SHA matches the package built by this reviewer."
+  },
+  "checks_read": {
+    "receipt": "runs/transport_template_checks_v003/receipt.json",
+    "remote_python_templates_parsed": 6,
+    "nested_launcher_python_parsed": true,
+    "receipt_matches_current_transport_and_checker_sha": true,
+    "shell": "Prior bash -n receipt remains applicable to the unchanged launcher shell structure; concrete command arguments are shell-quoted by shlex.join",
+    "failed_v001_retained": true,
+    "meaning": "Local template/contract evidence, not proof of actual network transfer or execution completion"
+  },
+  "remaining_operational_checks": [
+    "Keep actual remote preflight occupancy/official checks and completed run/outer exit verification; this source review does not claim a launched or successful server run.",
+    "Inspect collection excluded list before claiming all required evidence returned. Cached engines/large binaries are intentionally left remotely; expected JSON/JSONL/log/receipt artifacts are included by suffix.",
+    "Distinguish execution failure from successful collection of failure evidence; no automatic retry or expansion is introduced."
+  ],
+  "actions": {
+    "source_only_review": true,
+    "network_connections": 0,
+    "models_loaded_or_run": 0,
+    "checks_rerun": false,
+    "transport_or_frozen_packet_modified": false,
+    "protected_payload_or_history_read": false
+  }
+}

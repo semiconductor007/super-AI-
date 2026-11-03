@@ -1,0 +1,13 @@
+{
+  "passed": false,
+  "model_calls": 0,
+  "server_connections": 0,
+  "tests": [],
+  "error": "'gbk' codec can't decode byte 0xa6 in position 788: illegal multibyte sequence",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261103_heads_runtime_and_3d\\code\\check_public_runtime.py\", line 30, in main\n    index=json.loads((WORK/\"experiments/20261103_public15_baseline_prepare/data/public15_native_index_v001.json\").read_text())\n                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py\", line 546, in read_text\n    return PathBase.read_text(self, encoding, errors, newline)\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py\", line 633, in read_text\n    return f.read()\n           ~~~~~~^^\nUnicodeDecodeError: 'gbk' codec can't decode byte 0xa6 in position 788: illegal multibyte sequence\n",
+  "source_sha256": {
+    "public_heads_batch.py": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "public_decode_preflight.py": "a36d353f6ff2f5a3ff69713486b04788d3106efa64f9f0c6bc3a146327b2d560",
+    "check_public_runtime.py": "ea2cda35495c93889cf113b7dd30171c428d0d6e42e979a519d562f6057997a5"
+  }
+}

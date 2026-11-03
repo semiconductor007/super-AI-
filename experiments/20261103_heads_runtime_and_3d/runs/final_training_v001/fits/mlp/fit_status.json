@@ -1,0 +1,41 @@
+{
+  "completed": true,
+  "exit_code": 0,
+  "pid": 126224,
+  "kind": "mlp",
+  "started_utc": "2026-11-03T07:00:25.805233+00:00",
+  "fit_attempts": 1,
+  "epochs": 80,
+  "optimizer_steps": 480,
+  "training_rows": 758,
+  "class_counts": [
+    472,
+    169,
+    117
+  ],
+  "weights": {
+    "model": {
+      "path": "mlp/model.pt",
+      "sha256": "46bb4c9dfb11f221cf207f38b2839f9fce0fb3056f30a298d4a46ebe510522b7",
+      "bytes": 11520
+    },
+    "normalization": {
+      "path": "mlp/normalization.json",
+      "sha256": "8980b38ae316cd944f4de98ea21e3cc923759e198841027f45a09529bbef2092",
+      "bytes": 1517
+    }
+  },
+  "classes": [
+    "table_contact",
+    "racket_hit",
+    "background"
+  ],
+  "input_dim": 27,
+  "run_artifacts_sha256": {
+    "epochs.jsonl": "95020d8e6f0230746e0a5cf9fdcb7913642ecfec10361f26ebba1651d1ae1ffc",
+    "training_rows.npz": "b40faf2ed2c6bbd5ccfc66367b811335cba99a0815944c563f52fa9e0e1a7c65",
+    "fit_diagnostic.json": "4f8c1c5691dd2feb7b9677e10ab6cf1ac91e56bc01e67f3546e85a4dac446c9b"
+  },
+  "worker_wall_seconds": 6.4997575000161305,
+  "finished_utc": "2026-11-03T07:00:32.300063+00:00"
+}

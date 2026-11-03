@@ -1,0 +1,47 @@
+{
+  "table_sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+  "lifting_sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+  "dependency_sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+  "copied_sources": {
+    "manifest_sha256": "7741a31c8292adde40cf23c7ea5e3aaad9c45af7af0cd59a961b2a4a41f57ef7",
+    "files_verified": 56
+  },
+  "device": "cuda:0",
+  "torch": "2.1.2+cu118",
+  "numpy": "1.26.4",
+  "opencv": "4.11.0",
+  "batch_size": 16,
+  "torch_threads": 2,
+  "cv_threads": 1,
+  "table_resolution": [
+    1600,
+    896
+  ],
+  "lifting_config": {
+    "name": "connectstage",
+    "size": "large",
+    "tabletoken_mode": "dynamic",
+    "time_rotation": "new"
+  },
+  "model_load_seconds": 1.8300783659797162,
+  "pretrained_backbone_download": false,
+  "strict_load": true,
+  "position_only_optimization": false,
+  "warmup_calls": 0,
+  "counts": {
+    "table_model_attempts": 0,
+    "table_model_completed": 0,
+    "lifting_model_attempts": 0,
+    "lifting_model_completed": 0,
+    "lifting_windows_attempted": 0,
+    "lifting_windows_completed": 0
+  },
+  "timing_seconds": {
+    "table_forward_cuda_sync": 0.0,
+    "table_decode_cpu": 0.0,
+    "table_prepare_and_transfer": 0.0,
+    "lifting_forward_cuda_sync": 0.0,
+    "lifting_pack_and_transfer": 0.0
+  },
+  "timing_scope": "CUDA forward clocks synchronize explicit device; pack/transfer and table CPU decode separate; load excluded from per-video extract wall."
+}

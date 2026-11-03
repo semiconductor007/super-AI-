@@ -1,0 +1,156 @@
+{
+  "schema": "candidate_heads_final_fit.v1",
+  "frozen_before_first_fit": true,
+  "scope": "Two final deployment-weight fits on all legal current121 candidate centers; not new generalization evaluation",
+  "source_dataset": {
+    "path": "experiments/20261103_robust_table_and_heads/runs/head_dataset_v001",
+    "manifest_sha256": "a06ea03754e840c263af722390cd8fddb664c41336f7fe3220e9a1ee2d84a96b",
+    "candidates": 921,
+    "allowed_video_count": 121,
+    "protected33_content_allowed": false,
+    "public15_training_allowed": false
+  },
+  "source_training_protocol": {
+    "path": "experiments/20261103_robust_table_and_heads/data/head_training_protocol_v001.json",
+    "sha256": "3d5ca284176a1c9f652e09da9aeeaf3f1f08bfc4ea4cd5bff29faa908153b033"
+  },
+  "model_order": [
+    "tcn",
+    "mlp"
+  ],
+  "model_fits": 2,
+  "training_populations": {
+    "tcn": {
+      "labels": [
+        0,
+        1
+      ],
+      "rows": 641,
+      "class_counts": [
+        472,
+        169
+      ],
+      "input_shape": [
+        15,
+        23
+      ],
+      "supervised_slot": 7
+    },
+    "mlp": {
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "rows": 758,
+      "class_counts": [
+        472,
+        169,
+        117
+      ],
+      "input_shape": [
+        27
+      ]
+    }
+  },
+  "excluded_centers": 163,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.0001
+  },
+  "training": {
+    "seed": 20261103,
+    "seed_reset_each_fit": true,
+    "epochs": 80,
+    "batch_size": 128,
+    "shuffle": "local seeded generator, training members only",
+    "checkpoint": "fixed epoch80 only",
+    "early_stopping": false,
+    "validation_checkpoint_selection": false,
+    "parameter_search": false,
+    "final_full121_fit": true,
+    "device": "cpu",
+    "torch_version": "2.1.2+cpu",
+    "torch_threads": 2,
+    "torch_interop_threads": 1,
+    "maximum_seconds_per_fit": 120,
+    "maximum_seconds_batch": 300,
+    "timeout_policy": "save failure and stop; no shortened/restarted fit"
+  },
+  "normalization": {
+    "fit_only_model_training_rows": true,
+    "statistics_dtype": "float64",
+    "prediction_dtype": "float32",
+    "ddof": 0,
+    "std_floor": 1e-06,
+    "below_floor_scale": 1.0,
+    "empty_channel": {
+      "mean": 0.0,
+      "scale": 1.0
+    },
+    "normalize_channels_with_validity_mask_index": {
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "8": 7,
+      "9": 7,
+      "12": 10,
+      "13": 11,
+      "15": 14,
+      "16": 14,
+      "18": 17,
+      "19": 17,
+      "21": 20,
+      "22": 20
+    },
+    "all_other_channels": "unchanged masks/confidence/coverage fractions",
+    "invalid_continuous_values_after_transform": 0.0,
+    "heldout_transform_only": true
+  },
+  "models": {
+    "source": "experiments/20261103_dual_path_rebuild/versions/heads_v001/participant/pingpang/participant/dual_event_heads_v001",
+    "architecture_unchanged": true,
+    "old_weights_loaded": false,
+    "tcn": "32 channels, three dilated residual blocks; center two-class logits",
+    "mlp": "64-unit ReLU hidden layer, three classes"
+  },
+  "loss": "ordinary unweighted per-candidate cross entropy, not unique event weighting",
+  "interval_nll_used": false,
+  "folding": "none; exactly one fresh fit per head using all its legal training rows",
+  "in_sample_reporting": "Training diagnostics only; no OOF, public15, protected33 or event-scoring claim",
+  "execution": {
+    "device": "cpu",
+    "mode": "persistent foreground supervisor; one isolated process per head",
+    "default_plan_only": true,
+    "execute_flag_required": true,
+    "per_fit_hard_timeout_seconds": 120,
+    "whole_execution_timeout_seconds": 300,
+    "automatic_retries": 0,
+    "output_reuse": false,
+    "failure": "preserve partial run and partial weights; do not publish completed weights manifest"
+  },
+  "weights": {
+    "root": "weights/final_v001",
+    "per_head": [
+      "model.pt",
+      "normalization.json"
+    ],
+    "completed_manifest": "weights/final_v001/manifest.json",
+    "checkpoint": "state_dict tensors plus JSON-compatible metadata, epoch80, seed20261103, kind/classes/input_dim/normalization and source/final protocol identities",
+    "runtime_dependency": "Deployment loads tensor state and normalization in the inner participant package; no imports from training experiment code are required"
+  },
+  "limits": [
+    "No new thresholds, epochs, seeds, feature search or default entry change",
+    "Source-level OOF result remains from prior20fit; new fit-in-sample scores do not replace it",
+    "Candidate TCN classifies center type; no unique event localization/existence claim",
+    "TCN and MLP require physical future observation context; runtime delay is a separate measured contract"
+  ],
+  "normalization_population_note": "No heldout population in these two final fits; fit each head only on its legal supervised training rows, and transform deployment inputs without refitting."
+}

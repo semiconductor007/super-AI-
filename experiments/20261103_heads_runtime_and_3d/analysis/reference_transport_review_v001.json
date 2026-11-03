@@ -1,0 +1,42 @@
+{
+  "schema": "round_transport_source_review.v1",
+  "date_local": "2026-11-03",
+  "reviewer": "/root/coverage19_a",
+  "decision": "No blocking defect found in current transport source; concrete two-job configuration remains to be sealed and checked",
+  "blocking_findings": [],
+  "sources": {
+    "code/round_server_transport.py": "79a32feab52b631f335310a1b10bd37d8cfe24ea8589a4aaa7ae0e26e50376b1",
+    "code/check_server_transport.py": "1a197acb9e2156a40bef134e72c9bf237b7f1105148775613a4ab078d245661a"
+  },
+  "verified_by_reading": [
+    "Only public/reference job names and exact isolated server_batches/{name}_v001 roots accepted; local archives pinned by SHA/bytes. New deployment uses exist_ok=False, existing runs refuse launch. Existing server data and official files are not rewritten.",
+    "Resume is explicit, requires identical UPLOAD_IDENTITY and checks remote partial length/prefix SHA against the local sealed archive before continuing. IO timeout 120s and progress are present; whole archive and members are verified after transfer. No automatic model restart follows interruption.",
+    "Remote extraction checks duplicate inventory, CRC, member SHA/bytes, regular ZIP types, canonical contained paths and exclusive output creation. Runtime is verified again before launch.",
+    "Preflight checks GPU workloads and related Python processes; STATUS is read only first8lines. Launch uses a new process session, persistent log/PID and timeout TERM followed by30s KILL grace. Launcher rc and nanosecond-derived outer wall are recorded separately from model/runtime timing.",
+    "Collection requires launcher no longer live and an actual exit file. It records every observed run file either as included or excluded, hashes ZIP/receipt and locally validates CRC/inventory/member SHA before exclusive extraction below the local collection directory.",
+    "Password is obtained by getpass, passed only in process memory and cleared; no password/token is placed in commands, configuration, journals or archives. Known-host verification uses existing known_hosts and RejectPolicy. No private handoff path is read."
+  ],
+  "pending_configuration_conditions": [
+    "data/server_jobs_v001.json was not yet present/ready at review. job() validates base/archive/budget but does not itself restrict status_paths or execute/verify command arguments to particular relative names. At configuration seal, independently check both commands, output flags and status paths stay within each prepared bundle and fresh runs directory; this review does not approve unseen configuration.",
+    "Collection intentionally excludes files at least50MB or outside its suffix whitelist. Required JSON/JSONL/log/receipt outputs are admitted, but actual excluded list must be reviewed before claiming complete evidence recovery. A nonzero run can be collected for diagnosis and must not be reported successful merely because collection succeeds."
+  ],
+  "existing_local_checks": {
+    "failed_v001": "runs/transport_template_checks_v001/failure_receipt.json",
+    "failure_meaning": "Broad placeholder replacement corrupted UPLOAD_IDENTITY filename in generated Python; local AST parsing failed before networking. Preserved, not represented as a failed GPU run.",
+    "passed_v002": "runs/transport_template_checks_v002/receipt.json",
+    "parsed_templates": 6,
+    "nested_launcher_python_parsed": true,
+    "current_source_hashes_match_receipt": true,
+    "shell_syntax_receipt": "runs/transport_template_checks_v002/shell_syntax_receipt.json",
+    "bash_n_exit_code": 0,
+    "checks_not_equivalent_to": "Actual SSH/SFTP recovery, timeout process-tree cleanup or live model execution"
+  },
+  "review_actions": {
+    "read_only_except_this_report": true,
+    "tests_rerun": false,
+    "network_connections": 0,
+    "model_calls": 0,
+    "protected33_payload_or_mixed_history_read": false,
+    "transport_or_frozen_packet_modified": false
+  }
+}

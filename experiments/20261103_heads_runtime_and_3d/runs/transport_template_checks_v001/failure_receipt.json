@@ -1,0 +1,10 @@
+{
+  "schema": "server_transport_local_template_failure.v1",
+  "completed": false,
+  "exit_code": 1,
+  "stage": "local generated upload_prepare Python AST parsing",
+  "reason": "Broad IDENTITY placeholder replacement also altered the literal UPLOAD_IDENTITY.json filename, causing SyntaxError before any network action.",
+  "fix": "Use the unique __UPLOAD_SPEC__ placeholder; preserve this failed local run and verify in v002.",
+  "ssh_connections": 0,
+  "model_runs": 0
+}

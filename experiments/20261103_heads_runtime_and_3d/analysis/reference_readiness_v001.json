@@ -1,0 +1,49 @@
+{
+  "schema": "reference_runtime_readiness.v1",
+  "date_local": "2026-11-03",
+  "local_only": true,
+  "status": "Prepared and locally checked; no real GPU run yet",
+  "runtime": "versions/reference_runtime_v001/participant/pingpang/participant/reference_native_evidence_v001",
+  "evidence_sha256": "3664a4289e58ba0b419da2e4f85492000f650df1912c26151a227881f7284f8a",
+  "protocol": "data/reference_runtime_protocol_v001.json",
+  "protocol_sha256": "a74c83a6d417d35fb7cbcc909696c156fea65fd2f45a452bde4bbdd384046d28",
+  "implementation": "New explicit strict/repair policy. Strict calls original quality and retains raw visibility; repair calls the frozen robust helper and passes effective_visibility to real PublicModels.predict_positions -> pack_windows -> table-token visibility. Raw XY and visibility are retained. Public models.py and registration geometry.py remain byte-identical to the previously sealed source; no old Solution/event/10-frame fusion dependency.",
+  "checks": {
+    "receipt": "runs/reference_checks_v001/receipt.json",
+    "receipt_sha256": "fc5fc630a1fbc63b0abcfbf867089b129f089bd80265e5e562a162aafedd96d1",
+    "passed": 25,
+    "synthetic_spy_forwards": 9,
+    "public_model_loads": 0,
+    "public_model_forwards": 0,
+    "scope": "Real PublicModels.predict_positions and pack_windows on CPU torch tensors, synthetic spy replacing only network; strict acceptance tensors equal, repaired invisible table token reaches network call, source XY retained, exact native center/PTS, padding, unavailable/error and cleanup checked. Frozen author dynamic attention mask code inspected; real public network execution remains pending."
+  },
+  "packet": {
+    "archive": "runs/reference_packet_v001/reference_runtime_v001.zip",
+    "bytes": 161433673,
+    "sha256": "ce355b6d24856775a8b602c14b28aa35f098b7936d7e6ec7dcb3e4a62c23f1db",
+    "payload_manifest_sha256": "0d8257d8f8fcb00dfcb2e891a13c06fa1d064e8fbbbac4c063b33db69a38ecbe",
+    "assets_excluding_manifest": 89,
+    "receipt": "runs/reference_packet_v001/receipt.json",
+    "fresh_unpack_plan_only_exit": 0,
+    "plan_only_status": "plan_validated=true, completed=false, model_load_attempts=0",
+    "content": "Original ten media, sealed label-free allowed121 raw/native metadata, only ID lists for authorization, two author-public weights, participant-local runtime/dependencies and three helpers. No labels, protected payload or team-trained historical weights."
+  },
+  "actual_local_commands": [
+    "& 'C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe' -B experiments/20261103_heads_runtime_and_3d/code/prepare_reference_runtime.py",
+    "& 'C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/e06-segmentation-env310/python.exe' -B experiments/20261103_heads_runtime_and_3d/code/check_reference_runtime.py --output experiments/20261103_heads_runtime_and_3d/runs/reference_checks_v001",
+    "& 'C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe' -B experiments/20261103_heads_runtime_and_3d/code/reference_bundle.py --output experiments/20261103_heads_runtime_and_3d/runs/reference_packet_v001"
+  ],
+  "actual_local_exit_codes": [0, 0, 0],
+  "bundle_relative_commands": {
+    "verify": "python -B code/reference_bundle.py --verify .",
+    "plan_only": "python -B code/server_reference_batch.py --bundle-root . --output runs/plan_v001",
+    "execute": "python -u -B code/server_reference_batch.py --bundle-root . --output runs/reference_compare_v001 --execute"
+  },
+  "run_contract": "Strict then repair, each full 10 videos/3080 frames/143 candidates; independent decode/table/registration/lifting, no shared intermediate predictions. Shared model load once, warmup zero. Total table calls <=100, lifting windows <=286, decode frames 6160. Fixed GPU0, 20-minute batch cap, no retry/remaining111 expansion. Root must save outer persistent process wall/exit and 30-second termination grace.",
+  "limits": [
+    "A successful 3D computation is not a physical-accuracy or event-correctness certificate.",
+    "Sequential fixed arm order and shared one-time loading must be disclosed; per-arm costs exclude shared preflight/model load. No full event inference FPS claim.",
+    "Input media/PTS are sealed and each arm RGB identity is compared; old ball-cache execution lacks historical per-frame RGB hashes.",
+    "Not trained or scored; baseline/official files and old frozen packages unchanged; no SSH."
+  ]
+}

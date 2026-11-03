@@ -1,0 +1,82 @@
+{
+  "schema": "final_public_evaluator_static_review.v1",
+  "created_utc": "2026-11-03T07:09:31.187986+00:00",
+  "reviewer": "/root/coverage19_b",
+  "passed": true,
+  "blocking_findings": [],
+  "scope": "Local source/identity/producer compatibility review only; no real predictions/GT loaded, no model forwards, no scoring calls.",
+  "source_sha256": {
+    "wrapper": "8584b8c218f0b974705d337a419cf5e3efb22f1028321f7b5cf54dc65b186eb5",
+    "validated_prior_wrapper": "7a3991bb1fd75a30d75090bf6d17752a16b08c2216e866116cbad4d2822802d7",
+    "frozen_scorer": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "producer": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "runtime_protocol": "3a9c60196211f954d77e3f7b70c036cfa45b668a734078e48dc0c1b187ceec85",
+    "runtime_manifest": "e41bcbb4162099459dbb63ccef83ddec7ee38c361acde361f683dfb8d58eb8e7",
+    "final_weight_manifest": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15"
+  },
+  "ast_parse_passed": true,
+  "runtime_asset_count_verified": 73,
+  "runtime_asset_bytes_and_sha256_verified": true,
+  "checks": [
+    {
+      "name": "loader_line_metadata_exclusion",
+      "passed": true,
+      "wrapper_line": 25,
+      "evidence": "Only frozen scorer synthetic _line is removed from deletion-ledger equality; all actual event fields remain exact. Frozen loader adds _line at scorer line153. Scorer dictionaries passed to matching are not mutated."
+    },
+    {
+      "name": "batch_arm_protocol_and_runtime_identity",
+      "passed": true,
+      "wrapper_line": 82,
+      "evidence": "Batch and each arm must match current sealed protocol and 73-file runtime manifest SHA; each arm receipt SHA must match batch arm link. All current local runtime bytes/size/paths verified in this static audit."
+    },
+    {
+      "name": "diagnostic_to_server_postcheck_binding",
+      "passed": true,
+      "wrapper_line": 115,
+      "evidence": "Requires verified is True, then every video diagnostic SHA equals producer heads_runtime_validation.receipt_sha256[vid], before replaying features/decisions. Producer schema and per-video paths match."
+    },
+    {
+      "name": "frozen_match_semantics",
+      "passed": true,
+      "evidence": "Reuses exact frozen scorer SHA; matches remain absolute native-frame difference <=1 and Euclidean XY <=50px, valid events maximum matching before ignored events. Wrapper only remaps receipt entrypoint names. No conversion to40ms or new GT/ignore interpretation."
+    },
+    {
+      "name": "full_public_completion_and_timing",
+      "passed": true,
+      "evidence": "Reuses prior hash-bound checks for15 IDs/2109 frames, validation counts, no CPU fallback, tensorrt_cached and engine_build_sec0. Process timing comes from linked per-arm receipt; no model-only speed extrapolation."
+    },
+    {
+      "name": "deletion_only_parent_ledger",
+      "passed": true,
+      "wrapper_line": 133,
+      "evidence": "P1 parent processed first; head decisions must match each parent frame/XY in order, full-observation features/slots and frozen score comparisons; retained event payloads exactly equal actual output. Background alone cannot delete and ties retain."
+    },
+    {
+      "name": "head_weight_identity",
+      "passed": true,
+      "evidence": "Runtime mode, CPU device, final weight manifest and actual loaded model/normalization asset SHAs match final manifest; protocol binds final weight manifest SHA."
+    }
+  ],
+  "existing_synthetic_evidence": {
+    "receipt_path": "runs\\public_evaluator_checks_v002\\receipt.json",
+    "receipt_sha256": "5dfda877cc82cac7032e99af6538a2bd38dc38902e9360ba0056daa86f4066b9",
+    "checks_passed": 6,
+    "checked_wrapper_sha256": "d804bfab48964942ea0b18f390df475c41220c3931115a9cb22bd3fe0509c173",
+    "matches_current_full_wrapper": false,
+    "scope": "Six pre-existing targeted checks cover _line normalization, event payload changes and fixed decision rules. They predate added identity gates; this review statically verifies those gates, and does not relabel prior checks as run on the latest full wrapper."
+  },
+  "operations": {
+    "real_gt_files_read": 0,
+    "real_prediction_files_read": 0,
+    "scoring_calls": 0,
+    "model_forward_calls": 0,
+    "training_runs": 0,
+    "sealed_source_modifications": 0
+  },
+  "limitations": [
+    "Static preparation acceptance is not proof of real three-arm completion or successful scoring; those require actual linked outputs.",
+    "Public15 is exposed development regression, not an independent test or hidden official score.",
+    "One sequential run per arm does not establish speed variance or causal acceleration."
+  ]
+}

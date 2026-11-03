@@ -1,0 +1,36 @@
+{
+  "schema": "reference_delta_preparation.v1",
+  "prepared_only": true,
+  "server_connections": 0,
+  "model_calls": 0,
+  "original_new_archive_unchanged": true,
+  "original_archive_sha256": "ce355b6d24856775a8b602c14b28aa35f098b7936d7e6ec7dcb3e4a62c23f1db",
+  "old_manifest_sha256": "34fcb422395534ffdca0b7e238b9197de97edf439513e5396d0945e51f920c32",
+  "new_manifest_sha256": "0d8257d8f8fcb00dfcb2e891a13c06fa1d064e8fbbbac4c063b33db69a38ecbe",
+  "spec_sha256": "5e71110ae6be6b1b0aeb2b5a3cef0020bda31ad9ca152f1d0d05a5a6354fca50",
+  "script_sha256": "10db7ca408382cac6dda0916508873568850e72d88a7fe47f32edaad35cc2949",
+  "delta_path": "cache/reference_delta_v001.zip",
+  "delta_sha256": "bdf07df7db13676b920878146bfcf84d5af5c62f036de2c279645098f33e4f43",
+  "delta_bytes": 32576,
+  "reused_members": 77,
+  "new_upload_members": 12,
+  "full_new_members": 89,
+  "safety": [
+    "old server PAYLOAD_MANIFEST full SHA and per-source SHA/bytes checked before any copy",
+    "copy2 only into exclusively created new base/bundle; no hardlinks, no old payload edits",
+    "source and target SHA checked immediately around every copy and all 89 files rechecked afterward",
+    "delta ZIP exact members, CRC, paths, file types and complete new manifest checked",
+    "original frozen reference_bundle --verify required; deploy_verify.json compatible with existing launch",
+    "known_hosts required, RejectPolicy, getpass memory-only, pipelined exclusive-create upload",
+    "no launch, GPU query, training, GT parsing or retry/resume path"
+  ],
+  "local_checks": [
+    {
+      "path": "analysis/runtime_delta_local_check_20261103T071608924166Z.json",
+      "sha256": "ae0c94e8d7968b07dca66f91fd2a388b395eb04e4f414a2e09701e9b9cad2de6"
+    }
+  ],
+  "preparation_failure": "First synthetic check used the process temporary directory, whose child creation was denied by Windows. Spec/delta ZIP had already been created; neither was overwritten. Test fixture moved to a fresh retained analysis/runtime_delta_fixture_* directory and all 4 checks passed. No server connection occurred.",
+  "command": "python -B experiments/20261103_heads_runtime_and_3d/code/reference_delta_deploy.py --deploy",
+  "next": "Root reviews and may run one deployment-only connection, then uses existing round_server_transport reference launch after its normal resource preflight."
+}
