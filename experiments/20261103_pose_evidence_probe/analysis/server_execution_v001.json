@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-11-03T02:10:37.361789+00:00",
+  "user_opened_server": true,
+  "server_host": "183.222.230.12",
+  "port": 58340,
+  "shared_rules_state": "AGENTS.md tracked deletion pre-existed; .enc present; previous isolated rules lookup also absent; no restoration or decryption",
+  "rules_authority": "Current explicit user instructions, matching workspace AGENTS.md, copied/read back in this batch rules only",
+  "server_preflight": {
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "numpy": "1.26.4",
+    "av": "17.1.0",
+    "gpu_compute_processes": 0,
+    "related_running_tasks": 0,
+    "target_preexisted": false,
+    "native_media_root_exists": true,
+    "server_git_branch": "main",
+    "server_git_head": "f61797c3e069633cac841f69062f830edd01ac0bb",
+    "existing_dirty_state_preserved": true
+  },
+  "adapter": "Only launcher SHA logging source changes from shared AGENTS.md to BASE/rules/AGENTS.md; model/input/call protocol unchanged",
+  "original_payload_sha256": "2208cb7bdf4a1cedb91a97c52dcbd37c514be2e94c37064627daab3ac283807c",
+  "files": [
+    {
+      "path": "code/server_transport.py",
+      "sha256": "a2612fd19bbfa9eb397f03958de35d56b203dfd5342f0387b1a6be554eeec498"
+    },
+    {
+      "path": "code/launch_probe_server_v002.sh",
+      "sha256": "3e061b0724879a665cf382ae77770001d7efc6a86c18dbaff209336a474b8478"
+    },
+    {
+      "path": "code/summarize_pose.py",
+      "sha256": "1cb09a06ea42c7e7bdce977fd13e8e65ea1922bd656bf53d6c4990cf46589d7b"
+    },
+    {
+      "path": "code/pose_probe.py",
+      "sha256": "3d3a2d029ae10e17ab0966eab1500211a6205b4ddc6a680c859e0aa3797451f7"
+    },
+    {
+      "path": "data/inputs_v001.json",
+      "sha256": "68caa3269537b5f8e12cdd69fc4b254735b5538054e0b7ef53a142f1997145d4"
+    },
+    {
+      "path": "analysis/pose_protocol_v001.json",
+      "sha256": "451465e0da30c8d36b1591a29413eaed121dd274819987dd2ff3da7ce6c0d27c"
+    },
+    {
+      "path": "analysis/environment_execution_v001.json",
+      "sha256": "0bef5b6565bdca64e956546f1232071c904c8ec69cd106604a4336fc4fd62e56"
+    }
+  ],
+  "current_rules_sha256": "b3065b5e4155caf78725d26c5a8d52199f563804dfb9034908db0b753bb1d180",
+  "code_review": "Independent exact-byte single replacement confirmed. Summary interface reviewed without real inputs or extra tests."
+}
