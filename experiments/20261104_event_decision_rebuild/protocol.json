@@ -1,0 +1,51 @@
+{
+  "objective": "Implement an event-decision subsystem with proposal recall, learned event existence and latent frame selection, replacing deletion-only permissions.",
+  "data": "Existing 121 development videos only, original native PTS/XY and ten source-family LOFO splits; protected33 excluded; public15 not used in fitting or this first evaluation",
+  "proposals": {
+    "anchors": "All existing 921 P1 pre-cooldown proposals plus frozen G2 E03 R12 pre-cooldown candidates",
+    "localization_radius_seconds": 0.08,
+    "support": "Real confident observations only, within the same continuous observed segment; no fabricated coordinates/frames, no early ten-frame suppression",
+    "confidence_minimum": 0.75,
+    "e03_reference_canvas": [1920, 1080],
+    "e03_scale": "Only motion scoring uses x*1920/width and y*1080/height; candidate/output coordinates remain original detector XY. Fixes inherited G2 resolution-dependent threshold12 before any training or scoring.",
+    "max_support_gap_seconds": 0.08,
+    "optional_3d": "Explicit externally supplied native-frame proposals can enter the same pool; this batch has no new 121-wide 3D evidence and does not claim full 2D/3D chain completion"
+  },
+  "features": "Existing 15x23 native-time sequence plus existing 44-dimensional trajectory summary; no IDs, labels, camera groups or target intervals as model features",
+  "model": {
+    "temporal_channels": 32,
+    "dilations": [1, 2, 4],
+    "mlp_hidden": 64,
+    "classes": ["table_contact", "racket_hit", "background"],
+    "combination": "Average temporal-center and MLP three-class logits, jointly trained from scratch; no conditional-contact probabilities reinterpreted as event existence"
+  },
+  "supervision": {
+    "events": "Each complete unambiguous evaluable contact interval is one bag of real candidate frames; latent exactly one event of its annotated class within the bag, all other bag candidates background",
+    "event_loss": "Negative log of sum over legal single-frame assignments: sum(log P(background)) + logsumexp(log P(class)-log P(background)); mean over physical events",
+    "background_loss": "Mean background cross entropy over source-declared evaluable candidates outside every contact interval",
+    "loss": "0.5 * event_mean + 0.5 * background_mean",
+    "unknown": "No loss on unknown, overlapping/ambiguous contact, excluded event intervals or missing observation rows; events without candidate support recorded, not silently relocated",
+    "normalization": "Only valid feature values in legal training bag/background rows of the current fold",
+    "no_midpoint": true
+  },
+  "training": {"fits": 10, "epochs": 80, "seed": 20261103, "event_batch_size": 64, "device": "cpu", "torch_threads": 2, "torch_interop_threads": 1, "checkpoint": "fixed final epoch80", "early_stopping": false, "search": false},
+  "optimizer": {"name": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001},
+  "selection": {
+    "eligibility": "table probability strictly exceeds both racket and background",
+    "reward": "log P(table) minus max(log P(racket), log P(background))",
+    "method": "Maximum total positive reward under native-time separation, deterministic weighted interval scheduling",
+    "minimum_separation_seconds": 0.08,
+    "coordinates": "The selected real observation's unchanged image coordinates",
+    "scope": "80ms is this first frozen duplicate-resolution hypothesis, not a universal physical bounce interval"
+  },
+  "evaluation": {
+    "primary": "Existing provisional source-declared strict interval event F1 on held-out-source predictions",
+    "diagnostic": "Fixed40ms, per-source and matched event changes",
+    "new_model_arms": ["full_pool", "anchors_only", "parent_outputs_only"],
+    "controls": ["original P1 799 outputs", "previous 2D joint OOF", "previous trajectory-enhanced joint OOF"],
+    "reference": "Prior fixed old-complete-chain native15 results retained as exposed capability reference, not directly subtracted from OOF scores",
+    "advance": "Assess net whole-subsystem recovery, precision/recall tradeoff, source changes and cost. Research continuation is separate from replacing stable P1; no tiny-macro-drop veto",
+    "no_claims": ["new independent generalization test", "official coordinate score", "full video inference FPS", "complete 121-wide table/3D integration"]
+  },
+  "operations": {"ssh": false, "new_ball_table_3d_forwards": 0, "shared_default_changes": false, "full121_deployable_fit": false}
+}
