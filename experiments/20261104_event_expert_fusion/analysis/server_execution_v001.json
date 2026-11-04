@@ -1,0 +1,112 @@
+{
+  "completed": true,
+  "server_batch_root": "/mnt/storage/experiments/20261104_event_expert_fusion/server_batches/public15_v001",
+  "source_commit": "18ece2e857b7f273cc9c5c6f1f4285e07bdd21d2",
+  "packet_sha256": "68fb42fdf4476ed9564baebc4224db42343e3055aec9503b6a4007d6640312f7",
+  "launcher_pid": 304623,
+  "started_at_utc": "2026-11-04T13:10:11.161379+00:00",
+  "finished_at_utc": "2026-11-04T13:12:47.352357+00:00",
+  "launcher": {
+    "process_wall_seconds": 156.235756025,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "arms": [
+    {
+      "arm": "P1",
+      "completed": true,
+      "exit_code": 0,
+      "pid": 304779,
+      "process_wall_seconds": 34.0355297960341,
+      "stop_reason": null,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1311.265625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.0,
+        "total_sec": 33.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.0,
+        "infer_fps": 65.8,
+        "avg_video_fps": 65.2,
+        "p50_video_fps": 65.4,
+        "p90_video_fps": 71.3
+      },
+      "predictions_sha256": "9e42c0ba8dfc9de5d1fa76c521207507a7e0157e402c33235de6a5f8d43383ff",
+      "run_status_sha256": "2f933dbc696bab0628748d74009373ac7e4fc3e7c251e1886d71fae78a4bc261"
+    },
+    {
+      "arm": "SPATIAL",
+      "completed": true,
+      "exit_code": 0,
+      "pid": 307247,
+      "process_wall_seconds": 114.37386883608997,
+      "stop_reason": null,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 111,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2078.890625,
+        "device_memory_used_mb_peak": 2177.0,
+        "device_gpu_utilization_percent_peak": 34.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "timing": {
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 110.6,
+        "total_sec": 113.6
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 110.6,
+        "infer_fps": 19.1,
+        "avg_video_fps": 21.0,
+        "p50_video_fps": 22.4,
+        "p90_video_fps": 28.7
+      },
+      "predictions_sha256": "7a9fa33f863ed137acfd68a3b7f5ed88154e1cc5742250f596f4e9648a03ffc1",
+      "run_status_sha256": "3318eb861545571a25bdd7731dd214c50cdec3261d52cd787ac768c2448ed2d4"
+    }
+  ],
+  "collection_path": "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z",
+  "verified_members": 71,
+  "excluded_runtime_assets": [
+    {
+      "path": "runs/public15_v001/P1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/public15_v001/SPATIAL/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    }
+  ],
+  "collection_receipt_sha256": "de7445d53d46f27046baa2c2f683fa05dc2622ee8a93e09af8e0179dfa94b3ac",
+  "gpu_after": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "ssh_closed": true,
+  "user_notified_can_shutdown": true,
+  "first_transport_attempt": "Python3.10 cryptography ABI import failure before any SSH; switched existing Python3.13, no install or model rerun",
+  "server_rules": "Root AGENTS absent and STATUS old; read available server state and applied current user/local AGENTS without editing legacy server files",
+  "related_jobs_before": [],
+  "new_training_runs_on_server": 0,
+  "protected33_used": false,
+  "official_files_changed": false
+}

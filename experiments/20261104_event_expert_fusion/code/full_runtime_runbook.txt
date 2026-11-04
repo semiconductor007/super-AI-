@@ -10,7 +10,8 @@ SHA256: 68fb42fdf4476ed9564baebc4224db42343e3055aec9503b6a4007d6640312f7
 packet_v001保留为早期准备证据；其清单布局未适配已有transport，不部署它。
 
 用户通知开机后，从 D:\mCloudDownload 启动既有传输流程的本轮配置：
-& 'C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/e06-segmentation-env310/python.exe' -u -B experiments/20261104_event_expert_fusion/code/full_runtime_transport.py --packet experiments/20261104_event_expert_fusion/runs/packet_v002
+python -u -B experiments/20261104_event_expert_fusion/code/full_runtime_transport.py --packet experiments/20261104_event_expert_fusion/runs/packet_v002
+此处使用本机已有Python3.13传输环境；CPU训练的Python3.10不用于SSH，其与既有cryptography扩展ABI不匹配。
 
 只在内存中的密码提示处输入凭据；不保存到文件、命令参数或日志。
 连接成功后逐条输入：

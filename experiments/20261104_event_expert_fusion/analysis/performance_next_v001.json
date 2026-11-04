@@ -1,0 +1,30 @@
+{
+  "status": "Proposed next round; not implemented or benchmarked",
+  "evidence_sha256": "46ea7283ba9d018da1f2440c4fe245c7dca61798be3075be34f4001cc86c0044",
+  "measured_seconds": {
+    "whole_infer": 110.6,
+    "registration": 41.01595564559102,
+    "decode_validate_cache": 29.96488419547677,
+    "lifting": 1.4371805246919394
+  },
+  "execution_block": {
+    "primary": "Bounded two-worker reference-to-frame registration; frame calls use the same immutable reference and no preceding-frame state",
+    "preserve": [
+      "original per-frame RNG seed",
+      "native/canonical transform",
+      "LK and original SIFT fallback",
+      "all quality gates",
+      "frame identity and ordered result assembly"
+    ],
+    "companion": "EOF CPU decoder may request the same AUTO2 codec threading already used for native PTS indexing; prove PTS and RGB byte identity before using it",
+    "not_assumed_equivalent": "Official GPU-decoded RGB versus PyAV CPU RGB; do not silently substitute image sources",
+    "verification": "Actual accepted/unknown status, geometry matrices, spatial model evidence and final frame/XY plus full official timing; keep per-video worker/cache release bounded"
+  },
+  "single_bottleneck_bounds": {
+    "scope": "Counterfactual complete removal, not achievable savings or FPS prediction; uses rounded official infer seconds",
+    "registration_removed_entirely_fps": 30.308672333823175,
+    "extra_decode_cache_removed_entirely_fps": 26.15485795435164
+  },
+  "algorithm_continuation": "Preserve complete current research chain and recover missed event/selected-frame capability, checking both45 and90 views against fixed old complete reference; use121 source-group development, public15 regression, no protected33 or video-specific patches",
+  "server_required_now": false
+}

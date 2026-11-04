@@ -112,6 +112,6 @@ Git文件按原始字节保存，避免检出时自动改变官方文件换行�
 
 ## 完整空间事件推理候选（2026-11-04）
 
-显式入口为 `participant.event_expert_fusion_v001.solution:Solution`，本轮版本及复现见[实验记录](experiments/20261104_event_expert_fusion/实验记录.md)。已完成121开发池一次固定80轮部署拟合和冷却前候选接线，公开15的完整GPU效果/速度尚待运行；稳定入口仍P1/AUTO2，官方默认和保护33不变。
+显式入口为 `participant.event_expert_fusion_v001.solution:Solution`，本轮版本及复现见[实验记录](experiments/20261104_event_expert_fusion/实验记录.md)。已完成121开发池一次固定80轮部署拟合、冷却前候选接线及公开15完整GPU对照：准确性45.49→57.11/75，推理65.8→19.1FPS，本地总分70.49→66.98，保留研究版本；稳定入口仍P1/AUTO2，官方默认和保护33不变。
 
 克隆不包含原视频、完整训练缓存、各折/部署权重、公开桌面/lifting权重、官方ONNX和本地依赖ZIP。按本轮 `analysis/inference_dependencies.json`、`analysis/deployment_fit_v001.json` 及运行包清单的路径/SHA取得这些资产；小模型可按冻结训练计划从合法121数据复现。推理源码全部位于内层participant；新入口会读取原视频真实PTS，并在EOF重新解码计算空间证据，完整成本必须通过官方runner实测。

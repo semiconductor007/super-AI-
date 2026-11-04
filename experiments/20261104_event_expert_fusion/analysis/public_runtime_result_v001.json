@@ -1,0 +1,836 @@
+{
+  "completed": true,
+  "generated_at_utc": "2026-11-04T13:14:24.477401+00:00",
+  "scope": "Exposed official public15 local reproduction; no hidden score or independent generalization claim",
+  "comparison_plan_sha256": "9c6dc0013432bdccf0d520fce009f71925e74d07be78294b116e279729df38ce",
+  "videos": 15,
+  "frames": 2109,
+  "aggregate_delta_spatial_minus_p1": {
+    "tp": 3,
+    "fp": -29,
+    "fn": -3,
+    "predictions": -29,
+    "ignored_predictions": -3,
+    "f1": 0.12862068965517237
+  },
+  "score_delta_spatial_minus_p1": {
+    "accuracy_out_of_75": 11.622287521237304,
+    "performance_out_of_25": -15.134693877551019,
+    "total_out_of_100": -3.5124063563137184,
+    "conservative_total_including_prepare": -3.7743781872996323
+  },
+  "historical_reference": {
+    "counts": {
+      "tp": 78,
+      "fp": 11,
+      "fn": 14
+    },
+    "accuracy_out_of_75": 64.45684523809524,
+    "source": {
+      "path": "D:\\mCloudDownload\\experiments\\20261104_full_chain_rebuild\\runs\\replay_v001\\public15\\full\\public_score.json",
+      "sha256": "2d98b20ad4c9f85f7b026ffb45c285ef919535ef17dc3d77eb8e88fecb7f2579"
+    },
+    "semantics": "Fixed previous complete static public15 outputs; no old weights loaded or rerun; different batch and historical runtime so do not claim same-batch component attribution",
+    "current_spatial_accuracy_minus_historical": -7.343318668046926,
+    "infer_fps": null,
+    "speed_score": null,
+    "total_score": null,
+    "new_inference_runs": 0
+  },
+  "batch_wall_seconds": 156.19099544547498,
+  "cost_boundaries": {
+    "infer": "Official runner: includes all frame processing and EOF spatial decode, SHA, registration, lifting, decisions and receipt writes; excludes prepare",
+    "process": "Actual subprocess wall includes startup and run.py validation; excludes outer preflight and packaging",
+    "batch": "Actual outer batch wall, including checks; no invented model-only FPS",
+    "resources": "One-second sampled process-tree RSS and GPU0 device-wide observations; may miss transients",
+    "spatial_stages": "extract_total_wall includes the other extraction stage clocks; do not add it to them"
+  },
+  "scoring_runs": 2,
+  "training_runs": 0,
+  "model_runs_this_summary": 0,
+  "protected33_used": false,
+  "limitations": [
+    "Frozen scorer uses +/-1 frame and <=50px; public ignore handling remains its documented local assumption",
+    "Per-angle F1 contributions sum to accuracy/75; pooled F1 is a separate diagnostic",
+    "Single fixed-order runs measure cost; they do not establish a repeatable speedup",
+    "The frozen scorer's legacy evaluation_scope text does not make this exposed development set independent"
+  ],
+  "arms": {
+    "P1": {
+      "aggregate_event_metrics": {
+        "tp": 63,
+        "fp": 45,
+        "fn": 29,
+        "predictions": 113,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 5,
+        "precision": 0.5833333333333334,
+        "recall": 0.6847826086956522,
+        "f1": 0.63
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 10,
+          "fp": 16,
+          "fn": 11,
+          "predictions": 28,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 2,
+          "n_frames": 615,
+          "precision": 0.38461538461538464,
+          "recall": 0.47619047619047616,
+          "f1": 0.425531914893617,
+          "accuracy_points": 10.638297872340425
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 28,
+          "fp": 19,
+          "fn": 10,
+          "predictions": 48,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 1,
+          "n_frames": 904,
+          "precision": 0.5957446808510638,
+          "recall": 0.7368421052631579,
+          "f1": 0.6588235294117647,
+          "accuracy_points": 16.470588235294116
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 10,
+          "fn": 8,
+          "predictions": 37,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.7142857142857143,
+          "recall": 0.7575757575757576,
+          "f1": 0.7352941176470589,
+          "accuracy_points": 18.38235294117647
+        }
+      ],
+      "scores_local_reproduction": {
+        "accuracy_out_of_75": 45.49123904881101,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 70.49123904881101,
+        "conservative_total_including_prepare": 70.49123904881101
+      },
+      "actual_official_performance": {
+        "source_status": "ok",
+        "complete_run_verified": true,
+        "expected_frames": 2109,
+        "processed_frames": 2109,
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.0,
+        "total_sec": 33.4,
+        "within_7200_seconds": true,
+        "primary_fps": 65.8,
+        "primary_fps_source": "run_status.performance.infer_fps",
+        "primary_performance_points": 25.0,
+        "recomputed_infer_fps_from_rounded_seconds": 65.90625,
+        "end_to_end_fps_including_prepare": 63.143712574850305,
+        "conservative_end_to_end_performance_points": 25.0,
+        "total_score_eligible": true,
+        "warnings": []
+      },
+      "process_wall_seconds": 34.0355297960341,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1311.265625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "matched_errors": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 63,
+          "mean": 0.23809523809523808,
+          "median": 0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 48,
+          "1": 15
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 63,
+          "mean": 12.24002397016263,
+          "median": 8.341440145530138,
+          "max": 49.87321778399197
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "raw_prediction_source": {
+        "path": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\P1\\predictions.jsonl",
+        "sha256": "9e42c0ba8dfc9de5d1fa76c521207507a7e0157e402c33235de6a5f8d43383ff"
+      },
+      "raw_run_status_source": {
+        "path": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\P1\\run_status.json",
+        "sha256": "2f933dbc696bab0628748d74009373ac7e4fc3e7c251e1886d71fae78a4bc261"
+      }
+    },
+    "SPATIAL": {
+      "aggregate_event_metrics": {
+        "tp": 66,
+        "fp": 16,
+        "fn": 26,
+        "predictions": 84,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.8048780487804879,
+        "recall": 0.717391304347826,
+        "f1": 0.7586206896551724
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 17,
+          "fp": 7,
+          "fn": 4,
+          "predictions": 25,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 1,
+          "n_frames": 615,
+          "precision": 0.7083333333333334,
+          "recall": 0.8095238095238095,
+          "f1": 0.7555555555555555,
+          "accuracy_points": 18.88888888888889
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 24,
+          "fp": 7,
+          "fn": 14,
+          "predictions": 31,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.7741935483870968,
+          "recall": 0.631578947368421,
+          "f1": 0.6956521739130435,
+          "accuracy_points": 17.391304347826086
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 25,
+          "fp": 2,
+          "fn": 8,
+          "predictions": 28,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 1,
+          "n_frames": 590,
+          "precision": 0.9259259259259259,
+          "recall": 0.7575757575757576,
+          "f1": 0.8333333333333334,
+          "accuracy_points": 20.833333333333336
+        }
+      ],
+      "scores_local_reproduction": {
+        "accuracy_out_of_75": 57.113526570048315,
+        "performance_out_of_25": 9.865306122448981,
+        "total_out_of_100": 66.97883269249729,
+        "conservative_total_including_prepare": 66.71686086151138
+      },
+      "actual_official_performance": {
+        "source_status": "ok",
+        "complete_run_verified": true,
+        "expected_frames": 2109,
+        "processed_frames": 2109,
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 110.6,
+        "total_sec": 113.6,
+        "within_7200_seconds": true,
+        "primary_fps": 19.1,
+        "primary_fps_source": "run_status.performance.infer_fps",
+        "primary_performance_points": 9.865306122448981,
+        "recomputed_infer_fps_from_rounded_seconds": 19.06871609403255,
+        "end_to_end_fps_including_prepare": 18.565140845070424,
+        "conservative_end_to_end_performance_points": 9.603334291463065,
+        "total_score_eligible": true,
+        "warnings": []
+      },
+      "process_wall_seconds": 114.37386883608997,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 111,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2078.890625,
+        "device_memory_used_mb_peak": 2177.0,
+        "device_gpu_utilization_percent_peak": 34.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "matched_errors": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 66,
+          "mean": 0.22727272727272727,
+          "median": 0.0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 51,
+          "1": 15
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 66,
+          "mean": 11.015748748637971,
+          "median": 7.9481797721884595,
+          "max": 47.38449581185891
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "raw_prediction_source": {
+        "path": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\predictions.jsonl",
+        "sha256": "7a9fa33f863ed137acfd68a3b7f5ed88154e1cc5742250f596f4e9648a03ffc1"
+      },
+      "raw_run_status_source": {
+        "path": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\run_status.json",
+        "sha256": "3318eb861545571a25bdd7731dd214c50cdec3261d52cd787ac768c2448ed2d4"
+      }
+    }
+  },
+  "spatial": {
+    "videos": 15,
+    "counts": {
+      "raw_observations": 2109,
+      "precooldown_candidates": 144,
+      "parent_outputs": 113,
+      "dense_spatial_centers": 1656,
+      "full_candidates": 969,
+      "selected_events": 84
+    },
+    "reference_branch_video_counts": {
+      "repair": 1,
+      "strict": 9,
+      "unavailable": 5
+    },
+    "table_reference_available_videos": 10,
+    "table_model_calls": 44,
+    "videos_with_inferred_3d": 10,
+    "spatial_window_dispositions": {
+      "unavailable": 616,
+      "inferred": 1040
+    },
+    "spatial_stage_seconds_sum": {
+      "decode_validate_and_cache": 29.96488419547677,
+      "table_reference": 6.219886243343353,
+      "registration": 41.01595564559102,
+      "lifting": 1.4371805246919394,
+      "extract_total_wall": 79.01635388471186
+    },
+    "event_decision_seconds_sum": 1.126158945262432,
+    "native_pts_index_seconds_sum": 6.14281222037971,
+    "all_per_video_spatial_caches_released": true,
+    "peak_retained_gray_bytes": 110419200,
+    "peak_retained_reference_rgb_bytes": 31104000,
+    "interpretation": "Inferred 3D means finite computation, not verified physical accuracy; stage costs are measured diagnostics, not model-only FPS"
+  },
+  "detailed_summary": {
+    "path": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\public_evaluation_v001\\summary.json",
+    "sha256": "d14ebdfb1a83d9aac553f1bce78aa97124fb55b0695f50c403bfbf4821d07b99"
+  },
+  "per_video_deltas": [
+    {
+      "video_id": "v000001",
+      "angle": "0度",
+      "P1": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 4,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.36363636363636365
+      },
+      "SPATIAL": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "predictions": 4,
+        "ignored_predictions": 0,
+        "f1": 0.8
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 2,
+        "fp": -3,
+        "fn": -2,
+        "predictions": -1,
+        "ignored_predictions": 0,
+        "f1": 0.4363636363636364
+      },
+      "official_video_seconds": {
+        "P1": 1.89,
+        "SPATIAL": 7.63
+      }
+    },
+    {
+      "video_id": "v000010",
+      "angle": "0度",
+      "P1": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 1,
+        "predictions": 7,
+        "ignored_predictions": 2,
+        "f1": 0.5
+      },
+      "SPATIAL": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "predictions": 4,
+        "ignored_predictions": 1,
+        "f1": 1.0
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 1,
+        "fp": -3,
+        "fn": -1,
+        "predictions": -3,
+        "ignored_predictions": -1,
+        "f1": 0.5
+      },
+      "official_video_seconds": {
+        "P1": 1.63,
+        "SPATIAL": 11.59
+      }
+    },
+    {
+      "video_id": "v000019",
+      "angle": "0度",
+      "P1": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 3,
+        "predictions": 6,
+        "ignored_predictions": 0,
+        "f1": 0.5
+      },
+      "SPATIAL": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "predictions": 8,
+        "ignored_predictions": 0,
+        "f1": 0.8571428571428571
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 3,
+        "fp": -1,
+        "fn": -3,
+        "predictions": 2,
+        "ignored_predictions": 0,
+        "f1": 0.3571428571428571
+      },
+      "official_video_seconds": {
+        "P1": 2.6,
+        "SPATIAL": 12.51
+      }
+    },
+    {
+      "video_id": "v000028",
+      "angle": "0度",
+      "P1": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 1,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.2857142857142857
+      },
+      "SPATIAL": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 1,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.2857142857142857
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predictions": 0,
+        "ignored_predictions": 0,
+        "f1": 0.0
+      },
+      "official_video_seconds": {
+        "P1": 1.54,
+        "SPATIAL": 7.36
+      }
+    },
+    {
+      "video_id": "v000037",
+      "angle": "0度",
+      "P1": {
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.4444444444444444
+      },
+      "SPATIAL": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "predictions": 4,
+        "ignored_predictions": 0,
+        "f1": 0.75
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 1,
+        "fp": -2,
+        "fn": -1,
+        "predictions": -1,
+        "ignored_predictions": 0,
+        "f1": 0.3055555555555556
+      },
+      "official_video_seconds": {
+        "P1": 1.49,
+        "SPATIAL": 7.19
+      }
+    },
+    {
+      "video_id": "v000038",
+      "angle": "45度",
+      "P1": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 2,
+        "predictions": 9,
+        "ignored_predictions": 0,
+        "f1": 0.5333333333333333
+      },
+      "SPATIAL": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "predictions": 3,
+        "ignored_predictions": 0,
+        "f1": 0.6666666666666666
+      },
+      "delta_spatial_minus_p1": {
+        "tp": -1,
+        "fp": -5,
+        "fn": 1,
+        "predictions": -6,
+        "ignored_predictions": 0,
+        "f1": 0.1333333333333333
+      },
+      "official_video_seconds": {
+        "P1": 3.06,
+        "SPATIAL": 9.68
+      }
+    },
+    {
+      "video_id": "v000047",
+      "angle": "45度",
+      "P1": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "predictions": 5,
+        "ignored_predictions": 1,
+        "f1": 0.8571428571428571
+      },
+      "SPATIAL": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 2,
+        "predictions": 2,
+        "ignored_predictions": 0,
+        "f1": 0.4
+      },
+      "delta_spatial_minus_p1": {
+        "tp": -2,
+        "fp": 0,
+        "fn": 2,
+        "predictions": -3,
+        "ignored_predictions": -1,
+        "f1": -0.4571428571428571
+      },
+      "official_video_seconds": {
+        "P1": 1.36,
+        "SPATIAL": 3.0
+      }
+    },
+    {
+      "video_id": "v000057",
+      "angle": "45度",
+      "P1": {
+        "tp": 5,
+        "fp": 3,
+        "fn": 2,
+        "predictions": 8,
+        "ignored_predictions": 0,
+        "f1": 0.6666666666666666
+      },
+      "SPATIAL": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "predictions": 6,
+        "ignored_predictions": 0,
+        "f1": 0.9230769230769231
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 1,
+        "fp": -3,
+        "fn": -1,
+        "predictions": -2,
+        "ignored_predictions": 0,
+        "f1": 0.2564102564102565
+      },
+      "official_video_seconds": {
+        "P1": 2.15,
+        "SPATIAL": 4.56
+      }
+    },
+    {
+      "video_id": "v000066",
+      "angle": "45度",
+      "P1": {
+        "tp": 5,
+        "fp": 2,
+        "fn": 2,
+        "predictions": 7,
+        "ignored_predictions": 0,
+        "f1": 0.7142857142857143
+      },
+      "SPATIAL": {
+        "tp": 4,
+        "fp": 2,
+        "fn": 3,
+        "predictions": 6,
+        "ignored_predictions": 0,
+        "f1": 0.6153846153846154
+      },
+      "delta_spatial_minus_p1": {
+        "tp": -1,
+        "fp": 0,
+        "fn": 1,
+        "predictions": -1,
+        "ignored_predictions": 0,
+        "f1": -0.09890109890109888
+      },
+      "official_video_seconds": {
+        "P1": 1.96,
+        "SPATIAL": 4.0
+      }
+    },
+    {
+      "video_id": "v000075",
+      "angle": "45度",
+      "P1": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "predictions": 4,
+        "ignored_predictions": 0,
+        "f1": 1.0
+      },
+      "SPATIAL": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.8888888888888888
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "predictions": 1,
+        "ignored_predictions": 0,
+        "f1": -0.11111111111111116
+      },
+      "official_video_seconds": {
+        "P1": 1.26,
+        "SPATIAL": 2.67
+      }
+    },
+    {
+      "video_id": "v000085",
+      "angle": "45度",
+      "P1": {
+        "tp": 4,
+        "fp": 6,
+        "fn": 2,
+        "predictions": 10,
+        "ignored_predictions": 0,
+        "f1": 0.5
+      },
+      "SPATIAL": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 3,
+        "predictions": 6,
+        "ignored_predictions": 0,
+        "f1": 0.5
+      },
+      "delta_spatial_minus_p1": {
+        "tp": -1,
+        "fp": -3,
+        "fn": 1,
+        "predictions": -4,
+        "ignored_predictions": 0,
+        "f1": 0.0
+      },
+      "official_video_seconds": {
+        "P1": 3.24,
+        "SPATIAL": 8.47
+      }
+    },
+    {
+      "video_id": "v000094",
+      "angle": "45度",
+      "P1": {
+        "tp": 3,
+        "fp": 2,
+        "fn": 2,
+        "predictions": 5,
+        "ignored_predictions": 0,
+        "f1": 0.6
+      },
+      "SPATIAL": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "predictions": 3,
+        "ignored_predictions": 0,
+        "f1": 0.75
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 0,
+        "fp": -2,
+        "fn": 0,
+        "predictions": -2,
+        "ignored_predictions": 0,
+        "f1": 0.15000000000000002
+      },
+      "official_video_seconds": {
+        "P1": 1.72,
+        "SPATIAL": 3.63
+      }
+    },
+    {
+      "video_id": "v000095",
+      "angle": "90度",
+      "P1": {
+        "tp": 13,
+        "fp": 3,
+        "fn": 2,
+        "predictions": 16,
+        "ignored_predictions": 0,
+        "f1": 0.8387096774193549
+      },
+      "SPATIAL": {
+        "tp": 11,
+        "fp": 1,
+        "fn": 4,
+        "predictions": 12,
+        "ignored_predictions": 0,
+        "f1": 0.8148148148148148
+      },
+      "delta_spatial_minus_p1": {
+        "tp": -2,
+        "fp": -2,
+        "fn": 2,
+        "predictions": -4,
+        "ignored_predictions": 0,
+        "f1": -0.0238948626045401
+      },
+      "official_video_seconds": {
+        "P1": 3.17,
+        "SPATIAL": 9.86
+      }
+    },
+    {
+      "video_id": "v000106",
+      "angle": "90度",
+      "P1": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 3,
+        "predictions": 10,
+        "ignored_predictions": 0,
+        "f1": 0.7619047619047619
+      },
+      "SPATIAL": {
+        "tp": 8,
+        "fp": 1,
+        "fn": 3,
+        "predictions": 9,
+        "ignored_predictions": 0,
+        "f1": 0.8
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 0,
+        "fp": -1,
+        "fn": 0,
+        "predictions": -1,
+        "ignored_predictions": 0,
+        "f1": 0.03809523809523818
+      },
+      "official_video_seconds": {
+        "P1": 2.68,
+        "SPATIAL": 10.65
+      }
+    },
+    {
+      "video_id": "v000117",
+      "angle": "90度",
+      "P1": {
+        "tp": 4,
+        "fp": 5,
+        "fn": 3,
+        "predictions": 11,
+        "ignored_predictions": 2,
+        "f1": 0.5
+      },
+      "SPATIAL": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1,
+        "predictions": 7,
+        "ignored_predictions": 1,
+        "f1": 0.9230769230769231
+      },
+      "delta_spatial_minus_p1": {
+        "tp": 2,
+        "fp": -5,
+        "fn": -2,
+        "predictions": -4,
+        "ignored_predictions": -1,
+        "f1": 0.42307692307692313
+      },
+      "official_video_seconds": {
+        "P1": 2.29,
+        "SPATIAL": 7.78
+      }
+    }
+  ]
+}
