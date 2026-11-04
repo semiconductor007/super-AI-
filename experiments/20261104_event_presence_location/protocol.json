@@ -1,0 +1,89 @@
+{
+  "schema": "native_event_presence_location.v1",
+  "date": "2026-11-04",
+  "objective": "Separate event existence/class from uncertain native-frame localization in the complete2D chain",
+  "parent": "20261104_event_decision_rebuild dataset_v002 and lofo_v001; current full121 trajectory runtime",
+  "user_direction": "Spatial version deferred; no new table/3D work or prespending future parallel speed gains",
+  "data": {
+    "development": 121,
+    "source_folds": 10,
+    "public15": "exposed regression only after OOF; not in this fit/evaluation",
+    "protected33_used": false
+  },
+  "candidates": {
+    "identity": "Exact existing8466 pool and real original PTS/XY; zero-candidate videos retained",
+    "input_sequence": [
+      15,
+      23
+    ],
+    "summary_dimensions": 44,
+    "new_ball_inference": false
+  },
+  "windows": {
+    "centers": "Every existing candidate; not just anchors",
+    "radius_seconds": 0.08,
+    "confidence_minimum": 0.75,
+    "max_observed_gap_seconds": 0.08,
+    "connectivity": "Full raw observations determine missing/low-confidence gaps; low-confidence existing anchors are singleton windows",
+    "bounds": "Intersection of center+-80ms with reliable segment actual first/last timestamp",
+    "members": "Existing candidate rows in same segment and within bounds",
+    "gt_used_in_construction": false
+  },
+  "supervision": {
+    "positive": "Window fully contains exactly one complete unambiguous event interval and real member(s) inside it; any other touching contact, unknown frame or time gap excludes window",
+    "partial_or_ambiguous": "Excluded, never relabeled background",
+    "background": "Entire window evaluable and intersects no contact",
+    "physical_event_weighting": "Average positive-window losses within physical event, then mean over events",
+    "presence_loss": "Three-class window CE: table/racket/background",
+    "localization_loss": "Negative log conditional location mass on candidate members inside original event interval; no midpoint or invented frame target",
+    "event_loss": "presence CE plus conditional localization NLL",
+    "loss": "0.5*mean physical event loss +0.5*mean pure background window CE",
+    "normalization": "Only candidate rows used in legal training windows, never held-out-source windows"
+  },
+  "model": {
+    "encoder": "ExistingTCN23->32 dilation1/2/4 center embedding + MLP44->64 hidden; concatenate96",
+    "presence": "Window mean+max of96 embeddings,192->64->3",
+    "localization": "Per-candidate96->2 conditional location scores for table/racket; softmax only within actual window",
+    "no_pretrained_contact_weights": true
+  },
+  "decoding": {
+    "presence_gate": "table window probability strictly exceeds racket and background",
+    "frame": "Argmax table conditional location logit, earliest native frame on ties",
+    "window_score": "Only presence class log-margin; never multiplied by conditional location probability",
+    "same_frame": "Keep highest presence margin; deterministic center tie",
+    "final_selection": "Existing80ms maximum positive reward time selection; native XY unchanged"
+  },
+  "training": {
+    "fits": 10,
+    "epochs": 80,
+    "seed": 20261103,
+    "event_batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "threads": 2,
+    "interop_threads": 1,
+    "checkpoint": "Final fixed80, no early stopping or source/public-driven parameter search"
+  },
+  "evaluation": {
+    "primary": "Same provisional source-held-out strict timeline F1 across all121 and680table events",
+    "diagnostic": [
+      "40ms tolerance",
+      "source macro and per-source",
+      "matched recovered/lost events",
+      "candidate/decision cost"
+    ],
+    "controls": [
+      "originalP1",
+      "previous complete2D506TP106FP174FN",
+      "spatial prior fixed OOF reference only"
+    ],
+    "advance": "Whole-system net benefit and source coverage/magnitude plus real cost; no tiny-macro veto, research distinct from replacing stable reference",
+    "speed": "Current complete2D62.8FPS; new complete runtime must be measured, goal>=50FPS with margin, no cached FPS claims"
+  },
+  "operations": {
+    "ssh_this_local_stage": false,
+    "official_default_changes": false,
+    "competition_submission": false
+  }
+}

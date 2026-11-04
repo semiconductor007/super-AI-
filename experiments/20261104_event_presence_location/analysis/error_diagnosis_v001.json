@@ -1,0 +1,46 @@
+{
+  "schema": "complete2d_oof_error_state_diagnosis.v1",
+  "date": "2026-11-04",
+  "execution": {"task": "full_runtime_path/read-only-diagnosis", "python": "3.13", "exit_code": 0, "new_training": 0, "new_scoring": false, "protected33_used": false, "public15_used": false},
+  "scope": {"videos": 121, "candidate_rows": 8466, "eligible_table_events": 680},
+  "strict_metrics": {"tp": 506, "fp": 106, "fn": 174, "f1": 0.7832817337461301},
+  "fn_method": "For each saved strict missed_event_id, inspect candidate native frames within its original complete interval. No rows => no_candidate. Otherwise maximize p_table-max(p_racket,p_background); if positive classify selection/matching loss, else classify the winning competitor of that best row. This is final score-state attribution, not learned causal attribution.",
+  "fn_reason_counts": {"no_candidate": 28, "rejected_background": 118, "rejected_racket": 28, "final_time_selection": 0, "matching_ambiguity": 0},
+  "fn_by_supervision": {"bag": 127, "excluded": 22, "unrepresented": 25},
+  "fn_reason_by_supervision": {
+    "unrepresented": {"no_candidate": 25},
+    "excluded": {"no_candidate": 3, "rejected_background": 15, "rejected_racket": 4},
+    "bag": {"rejected_background": 103, "rejected_racket": 24}
+  },
+  "fp_method": "Use saved strict event_outcomes with assessment=fp_in_evaluable_range. Mutually exclusive priority: inside an eligible table interval (duplicate), inside a racket interval, other contact, outside table but distance <=40ms, remaining evaluable background. Source-declared annotation completeness is inherited.",
+  "fp_mutually_exclusive_reason_counts": {"duplicate_in_table_interval": 1, "inside_racket_interval": 25, "inside_other_contact": 0, "outside_table_within40ms": 20, "other_evaluable_background": 60},
+  "temporal_diagnostic": {
+    "all_fp_outside_table_within40ms_including_racket_overlap": 21,
+    "near40_early": 13,
+    "near40_late": 8,
+    "missed_events_with_near40_fp": 19,
+    "missed_events_near40_by_primary_reason": {"no_candidate": 4, "rejected_background": 15},
+    "existing_tolerance40_metrics": {"tp": 525, "fp": 82, "fn": 155, "f1": 0.8158508158508159},
+    "existing_tolerance40_recovered_FN": 19,
+    "existing_tolerance40_lost_strict_TP_event_ids": 0,
+    "strict_FP_assessment_in_tolerance40": {"tp": 21, "fp_in_evaluable_range": 80, "unknown_excluded": 5},
+    "limitation": "Wrong-frame proximity overlaps FN candidate/class states and must not be added as a disjoint FN bucket. Reassignment and unknown exclusion mean21 former FPs becoming TPs is not21 recovered FNs. This is not spatial/official scoring."
+  },
+  "table_bag_member_count_distribution": {"1": 16, "2": 158, "3": 420, "4": 1},
+  "table_bags_with_candidate_span_at_least80ms": 199,
+  "mechanism": {
+    "old_event_likelihood": "sum_i p_event_i * product_j_not_i p_background_j",
+    "old_decoding_gate": "At least one row must have p_table strictly greater than racket and background",
+    "symmetric_example": "For n indistinguishable candidates with negligible racket probability, exactly-one likelihood is maximized at p_table=1/n. n=2 ties fail strict gate; n>=3 loses to background. This establishes an objective/decoding mismatch risk, not proof that it caused all118 background rejections.",
+    "next_scope": "Separate window event presence/class from conditional native-frame localization, with original candidates/features and source folds fixed."
+  },
+  "inputs": {
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/evaluation/full_pool/strict.json": "80cadcf8b3301ef4112be0365a221a4b698ad9aaf8c4c6fac9e344f515abe29c",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/evaluation/full_pool/tolerance40ms.json": "6bc08887cbfb8f79e1bb55f0f32ce9e2edc08c9998a15a6083949c0d81081975",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/oof_predictions.jsonl": "a32fe8ed8464bcf2eb16f427a3ab8799b86aa525887d37b7dde4630b82b30ae3",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/supervision.json": "339ee7d772eefb87628fb61623f5cd96b56b60e4b756a7792418bd7e6a93720d",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+  }
+}

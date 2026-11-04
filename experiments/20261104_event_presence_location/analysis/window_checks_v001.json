@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Sparse candidate gap retains actual reliable intermediate observations",
+    "Missing raw intermediate detection breaks sparse candidate bridge",
+    "Low-confidence anchor is singleton and breaks high-confidence connectivity",
+    "Native time gap greater than80ms breaks connectivity",
+    "Zero-candidate complete video returns zero windows",
+    "Complete isolated event uses only original interval member rows",
+    "Partial event cannot become positive or background",
+    "Touching other contact at inclusive endpoint excludes window",
+    "Unknown observed frame excludes whole window",
+    "Unknown acquisition interval excludes crossing window",
+    "Fractional window boundary cannot bridge unknown-to-known edge",
+    "Only full known contact-free window is background"
+  ],
+  "passed": 12,
+  "exit_code": 0,
+  "synthetic_only": true,
+  "real_dataset_rebuilt": false,
+  "model_calls": 0
+}

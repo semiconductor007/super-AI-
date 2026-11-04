@@ -1,0 +1,27 @@
+{
+  "schema": "complete2d_late_union.v1",
+  "date": "2026-11-04",
+  "stage": "Additional fixed whole-model combination after first window-model results; does not change original protocol or claim its conditions were predeclared for this comparison",
+  "reason": "Window model has net benefits but loses52 old hits,49 at presence gate; old complete2D remains complementary",
+  "inputs": {
+    "old": {
+      "path": "experiments/20261104_event_decision_rebuild/runs/lofo_v001/evaluation/full_pool/predictions.json",
+      "sha256": "60b0dbb91ac860b37f0b0956e6ef5e2d8c8ee62a443d44f67cc326d393cd5c2c"
+    },
+    "window": {
+      "path": "experiments/20261104_event_presence_location/runs/lofo_v001/evaluation/window_events/predictions.json",
+      "sha256": "4da34ff5633982d977b6e92e74886efe3a74cf92b26e442c404aae88d3d57cef"
+    }
+  },
+  "candidate_rule": "Union of already-selected complete2D and window events; no new proposals, video/source rules or threshold sweep",
+  "same_frame_rule": "Keep event with larger log(table)-max(log(racket),log(background)); exact tie prefers window model",
+  "conflict_rule": "Reapply unchanged80ms maximum positive-reward time selection on union, preserving real candidate frame/PTS/XY",
+  "score_semantics": "Raw class log-margin is a fixed heuristic ranking across two uncalibrated heads, not a fused calibrated probability or independence claim",
+  "evaluation": "Same121 source-held-out OOF outputs, full680 target events, strict primary and40ms diagnostic, per-source and matched gains/losses against window and old",
+  "training_runs": 0,
+  "model_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "decision": "Assess recall versus introduced FP and source changes; do not adopt union solely for family10 recovery, do not discard successful window model if union worsens",
+  "planned_variants": 1
+}

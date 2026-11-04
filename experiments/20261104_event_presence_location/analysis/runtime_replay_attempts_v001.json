@@ -1,0 +1,25 @@
+{
+  "schema": "runtime_replay_attempts.v1",
+  "attempts": [
+    {
+      "attempt": 1,
+      "exit_code": 1,
+      "failure_stage": "Report input provenance serialization after completing replay loop",
+      "error": "Path.relative_to received relative CLI path against absolute ROOT",
+      "report_saved": false,
+      "model_training_runs": 0,
+      "fix": "Resolve the single provenance path before relative_to; no model, candidate, window, weights or thresholds changed"
+    },
+    {
+      "attempt": 2,
+      "exit_code": 0,
+      "report": "analysis/runtime_replay_v001.json",
+      "passed": true,
+      "model_training_runs": 0
+    }
+  ],
+  "total_replay_attempts": 2,
+  "duplicate_training_runs": 0,
+  "ssh_calls": 0,
+  "protected33_used": false
+}
