@@ -1,0 +1,129 @@
+{
+  "schema": "spatial_runtime_decode_research.v1",
+  "utc": "2026-11-04T13:38:43.285926+00:00",
+  "status": "Read-only research complete; first implementation block subsequently authorized; no benchmark result in this research report",
+  "actual_previous_run": {
+    "videos": 15,
+    "frames": 2109,
+    "whole_infer_seconds": 110.6,
+    "decode_validate_gray_cache_seconds": 29.96488419547677,
+    "native_pts_decode_seconds": 6.14281222037971,
+    "registration_seconds": 41.01595564559102,
+    "unavailable_reference_videos": [
+      "v000047",
+      "v000057",
+      "v000066",
+      "v000075",
+      "v000094"
+    ],
+    "unavailable_reference_frames": 499,
+    "unavailable_reference_gray_frames": 392,
+    "unavailable_reference_decode_cache_seconds": 7.153708687052131
+  },
+  "memory_traffic_from_actual_counts": {
+    "all_rgb_bytes_copy": 13119667200,
+    "sequence_rgb_hash_bytes": 13119667200,
+    "second_per_frame_rgb_hash_bytes": 10562918400,
+    "gray_hash_bytes": 880243200,
+    "reference_rgb_copy_bytes": 466560000,
+    "meaning": "Logical bytes read/copied over entire batch, not peakRSS or measured bus traffic. Hash time was not separately instrumented; do not attribute all29.965s to it."
+  },
+  "confirmed_findings": [
+    "Three complete decodes: officialGPU frames, AUTO2 PyAV PTS-only index, EOF PyAV CPU RGB evidence pass. Only the official frame count earns throughput denominator.",
+    "image_identity and source_frames are not consumed by SpatialEvidence features or selection; whole-videoRGB digest is only copied into diagnostic receipt.",
+    "Runtime currently hashes each full RGB frame once globally, hashes1698 retained frames again, hashes their grays and serializes the entire evidence dict solely to audit JSON finiteness.",
+    "Native frame/PTS/count/size checks, actualRGB/gray, table outputs, registration geometry and finite XYZ checks are inference semantics and must remain.",
+    "Allgray/cache preparation occurs before reference selection; five unavailable-reference videos computed392 gray images then discarded them. That is real wasted work, but no-table identification itself requires fixed table attempts.",
+    "ReferenceSIFT and LK reference features are already cached once pervideo; do not propose another reference cache as new optimization."
+  ],
+  "authorized_first_block": {
+    "evidence_signature": "extract_video(..., reference_policy=\"strict\", pixel_audit=True, validate_json=True, registration_workers=1)",
+    "fast_entry": "participant.event_runtime_fast_v001.spatial_solution:Solution",
+    "decoder": "One VideoReformatter pervideo, threads=1 color conversion; codec AUTO with two threads; sameCPU input, exactPTS/display order and original dimensions. Requires actualAPI support.",
+    "runtime_evidence": "Explicitpixel_audit=False, validate_json=False, registration_workers=2; parent defaults unchanged. Missing audit digest reportednull, never forged.",
+    "guard": "No spatial/model/threshold/candidate/gray transform/reference selection changes. Exact image identity checked before GPU work.",
+    "expected_gain": "Unknown until measured; does not promise50FPS."
+  },
+  "larger_followups_not_yet_implemented": [
+    {
+      "idea": "Merge nativePTS and spatialCPU decode into one owned streaming CPU iterator advanced alongside process_frame",
+      "specific_design": "Use actualCPU framePTS as explicit parentPTS, retain one pendingAVFrame until next ch1 result establishes whether nativeprevious frame needs gray, retain fiveCPU referenceRGB frames, build the same gray dictionary and reuse extract-from-cache atEOF. This removes separatePTS-only/fullEOF decode without substituting officialGPU RGB.",
+      "risk": "Larger lifecycle change; must preserve EOF/count/errors/ch1alignment, exactCPU RGB and memoryrelease. Currentround can test audit/reformatter/registration block first."
+    },
+    {
+      "idea": "Choose fixedreference before preparing dense gray caches",
+      "specific_design": "Capture fiveCPU reference images during existingPTS pass, do the identical fixed-priority table attempts atEOF, skip second spatialdecode/gray build when allreferences fail. Keep same unavailable evidence/masks.",
+      "risk": "Source images come from currentAUTO2 PTS decode; prove RGB identity. Cannot claim saving all7.154s without counting reference conversion and setup; useful only if first block leaves meaningful decodecost."
+    }
+  ],
+  "not_equivalent_shortcuts": [
+    "GPU RGB reuse, directYUV luma asgray, changingresize/cvtColor order, reducingtable attempts, dropping3Dcenters, fixed25FPS, replacing nativePTS with packet timestamps"
+  ],
+  "validation_plan": "Public15 original decoder versus fast decoderABBA CPU only; perframePTS/RGB/gray SHA compare, count/order, decoder and checksum costs separately; localPyAV version recorded and anyserver17.1 gap explicit; no scores or modelcalls",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/PyAV-Org/PyAV/v17.1.0/av/video/reformatter.py",
+      "kind": "pinned official source",
+      "finding": "VideoReformatter should be reused for fixed conversion parameters; threads defaults to0(auto CPU count), forwards to SwsContext. Explicit threads=1 is supported in server version17.1.0."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/PyAV-Org/PyAV/v17.1.0/av/video/frame.py",
+      "kind": "pinned official source",
+      "finding": "VideoFrame.reformat allocates its own reformatter on first use. to_ndarray forwards kwargs; a shared external reformatter avoids creating a separate conversion context for every decoded frame."
+    },
+    {
+      "url": "https://github.com/PyAV-Org/PyAV/issues/2200",
+      "kind": "official project issue with maintainer investigation, not our benchmark",
+      "finding": "Linux/Windows reports linked per-frame automatic conversion threads to thread-pool creation overhead. Maintainer tests found shared reformatter avoids this cause. Cross-platform timings vary; no borrowed speedup claim or upgrade proposed."
+    },
+    {
+      "url": "https://pyav.org/docs/stable/cookbook/basics.html#threading",
+      "kind": "official documentation",
+      "finding": "FRAME/AUTO decode threading processes independent frames and can delay output; validation must use decoded display order and truePTS, never packet order or assumedFPS."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n7.1/doc/scaler.texi",
+      "kind": "official documentation source",
+      "finding": "Scaling algorithm, rounding and color-range flags affect pixels. Keep conversion defaults and originalcv2 RGB-to-gray then resize order; directYUV/gray or reordered resizing is not established equivalent."
+    },
+    {
+      "url": "https://docs.nvidia.com/video-technologies/video-codec-sdk/13.0/nvdec-video-decoder-api-prog-guide/index.html",
+      "kind": "NVIDIA official documentation",
+      "finding": "NVDEC decoding and color conversion are separate stages. DecodedYUV can feed GPU processing, but zero-copy GPU preprocessing would change this CPU/OpenCV path and is not a drop-in pixel-equivalent fix."
+    },
+    {
+      "url": "https://numpy.org/doc/1.26/reference/generated/numpy.ndarray.tobytes.html",
+      "kind": "official NumPy1.26 documentation",
+      "finding": "ndarray.tobytes constructs a copy; current RGB auditing allocates a full-resolution bytes object for every frame."
+    }
+  ],
+  "input_source_sha256": {
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\event_expert_fusion_v001\\solution.py": "67d138286a3eb9dc922d20cc68ac64d0c6af4cbf12936814c6b5b121041dfc84",
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\evidence.py": "3664a4289e58ba0b419da2e4f85492000f650df1912c26151a227881f7284f8a",
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\geometry.py": "df88339208bcd0cce5549fe9811529c4bfc1963b6971d405a266c15394f5ad67",
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\spatial_event_context_v001\\features.py": "2cc2b3e8eb2f5c24e5b856b2d3f3c2fa595e27c9b001fd5f5dd32dc31f1a9700",
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\native_time.py": "3d3017e9633c8426e3d164c46f1b34c62aa1bffa146877f32999a8b9e644fe6c",
+    "experiments\\20261104_event_expert_fusion\\versions\\v001\\participant\\pingpang\\participant\\native_time_parallel.py": "f6883560ec244b028b4093d15c583774a0bb98bcf7596e37200e8f36f8e8eb68"
+  },
+  "receipt_sha256": {
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000001.json": "20798a4e6c01969c7793134a8d8f329679b7a0c2e607c607fbdd8b7507eddc02",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000010.json": "4a459af6ac8b1643bb89a4b9a2d5fff1b6d3db5e8bb69043c0e64c96aa17ec56",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000019.json": "7f98ef89050e7b949ac1bca04b4727af49cc36e63d8cc76bbc41dfa52b56b87b",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000028.json": "ed39c97e02c5a2eec5bc67b401cad90c23b047c4c463d2155b5221e1d10c5e5a",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000037.json": "9722dccc279eb599f3d4aa414e7f1374702adc1062a39578627fe8ec86b23cea",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000038.json": "4c1c3dd26ad11265eec2682a173adb40970d1427de25146c437f1a5cd619eeba",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000047.json": "4175949aaf5d2de17b14055f43bef0a1888c151c0e439e340c66c35672d2f8ab",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000057.json": "bb2c9fe6785f10c81f4f70eb0d12e2f123889196ac37c8072f7d80ace1423e66",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000066.json": "89dbfea6b088907607d6c1b1671b1d2adc0e26417b733f531ae2d2429e18b115",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000075.json": "b44e38d4ee094675f1f6b7c10ded22e3fbb198f02843362666c84d7b899018ba",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000085.json": "e121166d49e4d4313f827665438780a08d0996e1e5d48e0591f718e25263b188",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000094.json": "9deee45dd7128fe350b41c7414cb27248ac07dfeb1a216de8fc11657efd4cd2f",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000095.json": "73317ae019a1fc5031f71d505492832f5494a6dc4b30c030e9e51ed53655640e",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000106.json": "7638bfb11615e19e2d6c9f35498396e4f354d40eb8717f8b58d41b21fd45a3e6",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000117.json": "f7a4c5de1d0802804324827b66453f5258c16b7cbac3c1ab9f0b9f20b1c7c875"
+  },
+  "server_connections": 0,
+  "GPU_calls": 0,
+  "training_runs": 0,
+  "protected33_used": false
+}

@@ -1,0 +1,173 @@
+{
+  "schema": "registration_workers_local_result.v1",
+  "date": "2026-11-04",
+  "completed": true,
+  "exit_code": 0,
+  "result": "Fixed two-worker scheduling preserves all tested outputs exactly and approximately halves local registration wall time",
+  "selection": "Shortest and longest public video with previous accepted reference; no GT or score selection",
+  "frame_scope": "All native frames of both videos, a fixed superset of prior confident requested frames; exact prior request IDs were not retained in public receipts",
+  "frames": 316,
+  "registration_runs": 8,
+  "order": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "fixed_absolute_tolerance": 1e-09,
+  "maximum_numeric_difference": 0.0,
+  "all_rows_exact": true,
+  "pair_mean_total_seconds": {
+    "1": 13.382624049991136,
+    "2": 6.703392349998467
+  },
+  "local_registration_speed_ratio_1_over_2": 1.9963957577381246,
+  "timing_scope": "Local CPU registration only; decode/cache outside timed section; reference feature construction and thread pool lifecycle included",
+  "videos": [
+    {
+      "video_id": "v000037",
+      "frame_count": 95,
+      "reference_frame": 71,
+      "registration_seconds_abba": [
+        7.860560400004033,
+        3.8847131000075024,
+        3.8180284000118263,
+        7.545221599983051
+      ],
+      "mean_seconds": {
+        "1": 7.702890999993542,
+        "2": 3.8513707500096643
+      },
+      "local_speed_ratio": 2.0000388173416472,
+      "methods": {
+        "lk": 63,
+        "sift_fallback": 31,
+        "reference_identity": 1
+      },
+      "statuses": {
+        "accepted": 94,
+        "unknown": 1
+      },
+      "mean_cpu_seconds": {
+        "1": 7.453125,
+        "2": 7.3671875
+      },
+      "maximum_sampled_rss_mib": {
+        "1": 227.75390625,
+        "2": 342.4296875
+      },
+      "input": {
+        "media_path": "D:\\mCloudDownload\\experiments\\20261103_public15_baseline_prepare\\cache\\public15\\videos\\0度\\2022_乒超联赛_半决赛_男团_5105033068_[乒乓球超级联赛男团半决赛全场回放-山东鲁能3-山东魏桥·向尚运动]_399976-247431_015__seg01.mp4",
+        "media_sha256": "cff626fe8bac5c1dbdcb8a90a03ac240880fc7615be27104ceb8df2d847bbd27",
+        "frame_count": 95,
+        "rgb_sequence_sha256": "fc1145a40a0e6827e7169d9b1c97a1bdf9d3b408489b50ef61a5d67e6fdf35a3",
+        "gray_sequence_sha256": "9bf7532c748e9deb50756fe648a97fed5d75f0d313be0475ff321670d740c927",
+        "decode_cache_seconds": 2.4210607999993954,
+        "retained_gray_bytes": 49248000
+      }
+    },
+    {
+      "video_id": "v000095",
+      "frame_count": 221,
+      "reference_frame": 110,
+      "registration_seconds_abba": [
+        5.656490399996983,
+        2.8498676999879535,
+        2.854175499989651,
+        5.7029756999982055
+      ],
+      "mean_seconds": {
+        "1": 5.679733049997594,
+        "2": 2.8520215999888023
+      },
+      "local_speed_ratio": 1.9914761690514176,
+      "methods": {
+        "lk": 220,
+        "reference_identity": 1
+      },
+      "statuses": {
+        "accepted": 221
+      },
+      "mean_cpu_seconds": {
+        "1": 5.609375,
+        "2": 5.453125
+      },
+      "maximum_sampled_rss_mib": {
+        "1": 292.25390625,
+        "2": 291.13671875
+      },
+      "input": {
+        "media_path": "D:\\mCloudDownload\\experiments\\20261103_public15_baseline_prepare\\cache\\public15\\videos\\90度\\2021_WTT系列_全场回放_女单_5103358854_[赛季WTT常规挑战赛女子单打第一轮全场回放-皮索特斯卡3-2A-迪亚兹]_25563-40563_003__seg01.mp4",
+        "media_sha256": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8",
+        "frame_count": 221,
+        "rgb_sequence_sha256": "7bd13c7e19ea23148c64c720f1983e2b8e076c089914700be778702d12024c03",
+        "gray_sequence_sha256": "d7b359930b52828790d0d314fd3ff06622edc9c8504e1c73445357590c984495",
+        "decode_cache_seconds": 4.904237200011266,
+        "retained_gray_bytes": 114566400
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+    "opencv": "4.10.0",
+    "numpy": "2.4.3",
+    "pyav": "17.1.0",
+    "parallel_framework": [
+      "Parallel framework:            Concurrency"
+    ],
+    "server_parent_opencv": "4.11.0"
+  },
+  "server_parent_numpy": "1.26 (parent-reported server environment)",
+  "environment_note": "Local CPU/library results do not replace target-server evidence.",
+  "input_rgb_matches_prior_server_receipts": true,
+  "input_grays_unchanged": true,
+  "all_worker_threads_joined": true,
+  "resource_note": "RSS is sampled process working set every 100ms; includes cached grays and retained allocators, not an isolated allocation maximum.",
+  "source_sha256": {
+    "experiments\\20261104_spatial_runtime_cost\\code\\check_registration_workers.py": "99c428bd2d14d6121e2d9b9a8db6b61ae68f2b001c4f0e1d6dd9b432ef394d33",
+    "experiments\\20261104_spatial_runtime_cost\\protocol.json": "800c009c7a7df775a00890edbf954cac16f247de651c6ebf05dbc6b977581f97",
+    "experiments\\20261103_public15_baseline_prepare\\data\\public15_native_index_v001.json": "c92019b0e875ee300c4b8171833f02b050393a7a1dd612981ffc3e969faad97b",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000037.json": "9722dccc279eb599f3d4aa414e7f1374702adc1062a39578627fe8ec86b23cea",
+    "experiments\\20261104_event_expert_fusion\\runs\\server_full_runtime_v001\\collection_20261104T131305199550Z\\extracted\\runs\\public15_v001\\SPATIAL\\event_expert_fusion\\v000095.json": "73317ae019a1fc5031f71d505492832f5494a6dc4b30c030e9e51ed53655640e",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\geometry.py": "846278bcfe17b7aa27df12f315bb20bd07a5ee475a7d333559ebf1f822edf1cc",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\vendor\\g1\\coordinates.py": "d065fef50e585162dc10fee949cd56fd6ae04c1c2f6caf50bf5888d39208583c",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\vendor\\g1\\lk_registration.py": "9a029fc190d8a1bc5d7448953ac1a9a977fa09ea825df5481776c4a1ca3f3489",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\vendor\\g1\\motion_math.py": "f794d559f7c63d6724cf689179775dcda396bf7043334bcd9858e1c2247c6eb5",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\vendor\\g1\\quality.py": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+    "experiments\\20261104_spatial_runtime_cost\\versions\\v001\\participant\\pingpang\\participant\\reference_native_evidence_v001\\vendor\\g1\\motion_config.json": "51098cc8a8937986fae4af4e6e4e9ae6484709ded9316732c950eeed8de86626"
+  },
+  "run_artifacts": {
+    "experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001\\frozen_plan.json": "887cbd8024044373b56f0070e7403cc054c61944602db63531f6fd92d0323ec9",
+    "experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001\\report.json": "99b84c4a73adc56050d1a7acb8fda7d08ef287e146e35c5a6789a0e278e1eb41",
+    "experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001\\run_status.json": "7c685638c4ae1d52087cb951bb9868a94a408b62fe0d360d8a03353af024973c",
+    "experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001\\exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001.console.log": "47d7e6348b0e16f5de3fe63223073692f716a04cfea0533cf49bf4ca279ad8e1"
+  },
+  "pid": 205544,
+  "started_utc": "2026-11-04T13:50:48.276295+00:00",
+  "finished_utc": "2026-11-04T13:51:36.540343+00:00",
+  "whole_script_wall_seconds": 48.26407229999313,
+  "neural_model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh_connections": 0,
+  "protected33_used": false,
+  "full_video_inference_fps": null,
+  "limitations": [
+    "Two fixed public videos and local CPU do not establish server full-chain FPS",
+    "RSS is sampled current-process working set; NumPy/OpenCV allocators may retain memory between ABBA runs",
+    "No spatial evidence, table/3D result or event accuracy is recomputed by this test"
+  ],
+  "invocation": {
+    "python": "python (3.13.12)",
+    "sys_path_append": [
+      "C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/event-pilot-deps",
+      "C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/e06-segmentation-env310/Lib/site-packages"
+    ],
+    "runpy_script": "D:\\mCloudDownload\\experiments\\20261104_spatial_runtime_cost\\code\\check_registration_workers.py",
+    "arguments": [
+      "--output",
+      "D:\\mCloudDownload\\experiments\\20261104_spatial_runtime_cost\\runs\\registration_workers_v001"
+    ]
+  }
+}

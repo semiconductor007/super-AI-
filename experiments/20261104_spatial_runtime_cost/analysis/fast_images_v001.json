@@ -1,0 +1,140 @@
+{
+  "schema": "fast_cpu_images_validation.v1",
+  "completed": true,
+  "exit_code": 0,
+  "pid": 198820,
+  "command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "experiments/20261104_spatial_runtime_cost/code/check_fast_images.py",
+    "--output",
+    "experiments/20261104_spatial_runtime_cost/runs/images_abba_v001"
+  ],
+  "started_utc": "2026-11-04T13:44:01.222909+00:00",
+  "ended_utc": "2026-11-04T13:50:24.414514+00:00",
+  "wall_seconds": 383.19157900000573,
+  "environment": {
+    "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+    "pyav": "17.1.0",
+    "ffmpeg_libraries": {
+      "libavutil": [
+        60,
+        26,
+        101
+      ],
+      "libavcodec": [
+        62,
+        28,
+        101
+      ],
+      "libavformat": [
+        62,
+        12,
+        101
+      ],
+      "libavdevice": [
+        62,
+        3,
+        101
+      ],
+      "libavfilter": [
+        11,
+        14,
+        101
+      ],
+      "libswscale": [
+        9,
+        5,
+        101
+      ],
+      "libswresample": [
+        6,
+        3,
+        101
+      ]
+    },
+    "numpy": "2.4.3",
+    "opencv": "4.10.0"
+  },
+  "order": [
+    "A1",
+    "B1",
+    "B2",
+    "A2"
+  ],
+  "videos_per_arm": 15,
+  "frames_per_arm": 2109,
+  "all_native_pts_rgb_gray_exact": true,
+  "all_previous_server_cpu_rgb_exact": true,
+  "arms": [
+    {
+      "arm": "A1",
+      "frames": 2109,
+      "measured_wall_seconds": 116.66218449998996,
+      "decoder_next_seconds": 53.76343000039924,
+      "cvtcolor_resize_all_frames_seconds": 8.495550000137882,
+      "identity_copy_hash_seconds": 52.397514601267176,
+      "component_wall_seconds": 116.55808270003763
+    },
+    {
+      "arm": "B1",
+      "frames": 2109,
+      "measured_wall_seconds": 77.59525310000754,
+      "decoder_next_seconds": 12.398663400730584,
+      "cvtcolor_resize_all_frames_seconds": 8.286034598422702,
+      "identity_copy_hash_seconds": 55.12275929976022,
+      "component_wall_seconds": 77.47148710000329
+    },
+    {
+      "arm": "B2",
+      "frames": 2109,
+      "measured_wall_seconds": 84.21125550000579,
+      "decoder_next_seconds": 13.358989199914504,
+      "cvtcolor_resize_all_frames_seconds": 8.790943000058178,
+      "identity_copy_hash_seconds": 60.13681139948312,
+      "component_wall_seconds": 84.10168810002506
+    },
+    {
+      "arm": "A2",
+      "frames": 2109,
+      "measured_wall_seconds": 104.42324609999196,
+      "decoder_next_seconds": 47.34731010001269,
+      "cvtcolor_resize_all_frames_seconds": 7.408651100442512,
+      "identity_copy_hash_seconds": 47.77213249905617,
+      "component_wall_seconds": 104.33863920002477
+    }
+  ],
+  "means": {
+    "parent": {
+      "decoder_next_seconds": 50.555370050205966,
+      "cvtcolor_resize_all_frames_seconds": 7.952100550290197,
+      "identity_copy_hash_seconds": 50.08482355016167,
+      "component_wall_seconds": 110.4483609500312
+    },
+    "fast": {
+      "decoder_next_seconds": 12.878826300322544,
+      "cvtcolor_resize_all_frames_seconds": 8.53848879924044,
+      "identity_copy_hash_seconds": 57.62978534962167,
+      "component_wall_seconds": 80.78658760001417
+    }
+  },
+  "relative_decoder_component_speedup": 3.9254640812214254,
+  "limits": [
+    "LocalWindowsPython3.13/PyAV17.1.0/OpenCV4.10/NumPy2.4.3 versusLinuxserverOpenCV4.11/NumPy1.26; actualFFmpeg library versions included.",
+    "Identity test deliberately computes hashes and gray for every frame in everyarm; hash time excluded from decoder-next measurement and does not represent the fast runtime which disables pixel auditing.",
+    "Decoder-next timing can overlap native decoder worker activity with verification; use actual whole official runtime for competitionFPS.",
+    "No spatialmodel, ball detector, event scoring, sourcegroup validation or complete inference executed by this check."
+  ],
+  "report_path": "experiments\\20261104_spatial_runtime_cost\\runs\\images_abba_v001\\report.json",
+  "report_sha256": "f51b1530af33fac070155b6bf5f9e35f835363ec42c65caf757d976183aa17c0",
+  "source_sha256": {
+    "experiments/20261104_spatial_runtime_cost/code/check_fast_images.py": "0818e54b559383ff4b337538a0a6c22134416d49d641f5f7becdac0a1ee6dfa4",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_expert_fusion_v001/solution.py": "67d138286a3eb9dc922d20cc68ac64d0c6af4cbf12936814c6b5b121041dfc84",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_runtime_fast_v001/spatial_solution.py": "f3477654ac9ad0fd071cb37c5d5598c80915c41dfc1b74e1e7a14a6851dc44f4",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/reference_native_evidence_v001/evidence.py": "1e6435abe70fa1891cfcbfa62e2c040ae199a55b32b8e5955c0401c84173c47c"
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh_connections": 0,
+  "protected33_used": false
+}

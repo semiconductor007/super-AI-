@@ -1,0 +1,53 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261104_spatial_runtime_cost\\runs\\packet_v001\\full_runtime_public15_v001.zip",
+  "archive_bytes": 58176737,
+  "archive_sha256": "09cfa00b8b2e8d1bbedd281119915cd803ff3bdb3d6308f554aa5ff4398d447e",
+  "files": 171,
+  "reused_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+      "bytes": 99028986,
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/uplifting_ours.pt",
+      "bytes": 8328966,
+      "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/uplifting_ours.pt"
+    }
+  ],
+  "payload_manifest_sha256": "5a1b34717e7206e02d1bec66f124b6128f79f8010b82be1994edaa83c41f7932",
+  "plan_sha256": "57fd159a076a380d7b7cf024ed2f9ba96c7c723a1c7ed6ac2fac18a907bb686f",
+  "server_base": "/mnt/storage/experiments/20261104_spatial_runtime_cost/server_batches/public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_full_runtime_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "launch_policy": "After user startup and server AGENTS/STATUS/task checks; detached process with PID, log, exit file",
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "local_plan_only_exit_code": 0
+}

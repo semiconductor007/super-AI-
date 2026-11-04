@@ -1,0 +1,113 @@
+{
+  "schema": "full121_trajectory_deployment_fit.v1",
+  "created_utc": "2026-11-04T13:39:03.474641+00:00",
+  "purpose": "Fit the fixed complete2D event model once for the full-runtime cost comparison",
+  "selected_research_model": "event_decision_v001, fixed ten-source OOF configuration",
+  "decision": "Compare full2D cost with the complete spatial chain; no changed architecture or score-based checkpoint",
+  "selection_evidence": [
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/report.json"
+  ],
+  "preserves_oof_comparison": true,
+  "final_full121_fit": true,
+  "protected33_used": false,
+  "public15_used": false,
+  "evaluation_runs": 0,
+  "training_set_score_runs": 0,
+  "output_names": {
+    "model": "model.pt",
+    "normalization": "normalization.json"
+  },
+  "deployment_names": {
+    "model": "weights/event_runtime_fast_v001/trajectory.pt",
+    "normalization": "weights/event_runtime_fast_v001/trajectory_normalization.json"
+  },
+  "interpretation": "Deployment weights are not OOF weights; no independent accuracy is measured in this fit",
+  "dataset": "experiments/20261104_event_decision_rebuild/runs/dataset_v002",
+  "counts": {
+    "development_videos": 121,
+    "candidate_videos": 120,
+    "zero_candidate_video_ids": [
+      "21_004"
+    ],
+    "candidates": 8466,
+    "bags": 1076,
+    "bag_kinds": {
+      "table_contact": 595,
+      "racket_hit": 481
+    },
+    "bag_member_rows": 2745,
+    "background_rows": 5306,
+    "normalization_rows": 8051,
+    "excluded_rows": 415,
+    "normalization_videos": 120,
+    "optimizer_steps": 1360
+  },
+  "membership_sha256": "2b09ce3b62b158cf3f38d3400893dfc4318f2d7f9ecf88f034d1404a41d66284",
+  "input_sha256": {
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/manifest.json": "130087ca0d76f9fa69829ca11f1f225392afd0dd7a6f11c71f69d9e147510f0b",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/features.npz": "8296833fe3a763ace2683af2bed3d8c8603a50048468eb92c437c347fc85d7a4",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/supervision.json": "339ee7d772eefb87628fb61623f5cd96b56b60e4b756a7792418bd7e6a93720d",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/folds.json": "fa500813c4c8caab6bc6bc18de40200f011266fc4fb89e4b3cc59b027989cd80",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261102_research_foundation/data/protected_videos.json": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+  },
+  "source_sha256": {
+    "experiments/20261104_spatial_runtime_cost/code/train_full_trajectory.py": "aa18a1fa7f2b191b8f4d78730008eec0b46cb77d9c722cf8e936d9367dc73861",
+    "experiments/20261104_spatial_runtime_cost/protocol.json": "800c009c7a7df775a00890edbf954cac16f247de651c6ebf05dbc6b977581f97",
+    "experiments/20261104_event_decision_rebuild/protocol.json": "08f79c80bcd4d31ba8e8dc7cbd45adf4e89230377ac47db7267fc429e20b1440",
+    "experiments/20261104_event_decision_rebuild/code/train_event_decisions.py": "ea18b21a910b2afec7e053211be6df96d50059e6f80b97aedf0795d920c8e596",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_decision_v001/model.py": "49d2eaac5cb75f61cbcfd70d6404c56f6f0d6150beb14b81278a3107c9fc395e",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0",
+    "experiments/20261104_spatial_runtime_cost/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159"
+  },
+  "configuration": {
+    "training": {
+      "fits": 1,
+      "epochs": 80,
+      "seed": 20261103,
+      "event_batch_size": 64,
+      "device": "cpu",
+      "torch_threads": 2,
+      "torch_interop_threads": 1,
+      "checkpoint": "fixed final epoch80",
+      "early_stopping": false,
+      "search": false
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001
+    },
+    "model": {
+      "sequence": [
+        15,
+        23
+      ],
+      "temporal_channels": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "trajectory_columns": 44,
+      "summary_input_columns": 44,
+      "mlp_hidden": 64,
+      "classes": [
+        "table_contact",
+        "racket_hit",
+        "background"
+      ],
+      "parameters": 13254,
+      "logits_combination": "mean",
+      "from_scratch": true
+    },
+    "loss": "0.5 * mean whole-event marginal NLL + 0.5 * mean background CE",
+    "normalization": "Existing sequence and trajectory summary rules, fitted only on legal bag/background rows",
+    "checkpoint": "Fixed epoch80; no selection, early stopping, or evaluated checkpoint",
+    "evaluation_runs": 0,
+    "training_set_score_runs": 0,
+    "held_out_split": null
+  }
+}

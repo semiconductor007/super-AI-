@@ -1,0 +1,56 @@
+{
+  "schema": "spatial_runtime_cost_protocol.v1",
+  "date": "2026-11-04",
+  "objective": "Improve complete-chain accuracy/speed tradeoff using measured bottlenecks, not parallelism alone",
+  "fixed_parent": {
+    "commit": "33ef054d74a0d1a963ebfb5bcaa45398db8144fc",
+    "research_solution": "participant.event_expert_fusion_v001.solution:Solution",
+    "stable_control": "participant.p1_pts_parallel:Solution",
+    "spatial_weights_sha256": "1bd8c8f5499d89910b578b3a3e65710fbaeb7e74ced833601dbac21d9988f470",
+    "spatial_normalization_sha256": "2ead7856a3f46cc66bde3eceb43c8a3a765329c3e49e7e88fa3debd7313590b5"
+  },
+  "arms": {
+    "P1": "Fixed stable P1/AUTO2, real full-video cost reference",
+    "SPATIAL_PARENT": "Unchanged previous full spatial solution and frozen full121 weights",
+    "SPATIAL_FAST": "Same observations, candidates, table/3D models, event weights and selection; remove diagnostic pixel hashing/serialization from inference, bounded EOF decode and registration scheduling after local identity checks",
+    "TRAJECTORY": "Prior complete2D event model: precooldown/E03/localization candidates, joint event judgment and final selection, no spatial perception cost; one full121 fit of already fixed ten-source architecture"
+  },
+  "local_engineering": {
+    "diagnostic_work": "Pixel-level SHA and full evidence JSON serialization remain available for experiments but are not required for production event decisions",
+    "decoder": "Evaluate bounded AUTO2 in the existing CPU RGB decoder; preserve exact native PTS/frame order and compare RGB byte identity",
+    "registration": "Investigate actual duplicate computation and bounded two-worker reference-to-frame calls; retain gates, native transforms, seeds and result order",
+    "not_assumed": "GPU-decoded RGB is not assumed byte-identical to CPU RGB; no software version upgrade or new compiled dependency",
+    "no_threshold_or_model_architecture_search": true
+  },
+  "trajectory_deployment_fit": {
+    "source": "20261104_event_decision_rebuild fixed complete2D model and dataset_v002",
+    "fits": 1,
+    "epochs": 80,
+    "seed": 20261103,
+    "event_batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "checkpoint": "Fixed final epoch, no score-based choice",
+    "training_set_score": false,
+    "validation_basis": "Existing ten-source held-out predictions, not this full-development fit"
+  },
+  "data": {
+    "development": "Permitted121; prior source-group validation remains the algorithm evidence",
+    "public15": "Exposed regression and real full-runtime comparison, not independent evaluation",
+    "protected33": "No video, label, feature, output, training or evaluation use",
+    "hidden_fps": "Actual native PTS; no25FPS assumption"
+  },
+  "decision": {
+    "engineering_equivalence": "Preserve spatial evidence and final native frame/XY, with predeclared numeric tolerances where needed; changes in evidence are algorithm changes, not relabeled equivalence",
+    "score": "Use frozen official-compatible public scoring, actual official inference FPS, source-group development evidence and measured resource costs",
+    "keep_research": "A runtime candidate can continue research without replacing stable P1; full2D can be useful if accuracy loss buys sufficient real speed score",
+    "no_predicted_speedup_claim": true
+  },
+  "server": {
+    "local_preparation_first": true,
+    "connect_only_after_user_startup": true,
+    "initial_scope": "Four explicit full-video public15 arms, fixed code/weights, new output directories",
+    "long_job_polling": "About2-3 minutes, not tight repeated polling"
+  }
+}

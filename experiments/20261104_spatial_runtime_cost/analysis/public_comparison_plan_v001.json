@@ -1,0 +1,48 @@
+{
+  "schema": "public_runtime_cost_comparison.v1",
+  "timing": "Score after all four complete actual runs and downloaded evidence pass hashes; no preparation score",
+  "sources": {
+    "scorer": {
+      "path": "experiments/20261103_public15_baseline/code/frozen_scorer.py",
+      "sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5"
+    },
+    "manifest": {
+      "path": "experiments/20261103_public15_baseline_prepare/cache/public15/manifest.json",
+      "sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4"
+    },
+    "public_gt": {
+      "path": "participant/pingpang/public_data/gt_public.jsonl",
+      "sha256": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98"
+    },
+    "historical_predictions": {
+      "path": "experiments/20261104_full_chain_rebuild/runs/replay_v001/public15/full/predictions.jsonl",
+      "sha256": "0209c0ceb6c1f17ddc96532aeff57c0c3ec8aa6cabe5855834d2cfebe0324355"
+    },
+    "historical_public_score": {
+      "path": "experiments/20261104_full_chain_rebuild/runs/replay_v001/public15/full/public_score.json",
+      "sha256": "2d98b20ad4c9f85f7b026ffb45c285ef919535ef17dc3d77eb8e88fecb7f2579"
+    },
+    "historical_original_predictions": {
+      "path": "experiments/20261021_static_revisit/runs/full_v001/static_revisit/predictions.jsonl",
+      "sha256": "f3cbecbed4eafe046adc8af9977424034629866bdf4f3265c300a1b6b057ffd9"
+    }
+  },
+  "current_arms": [
+    "P1",
+    "SPATIAL_PARENT",
+    "SPATIAL_FAST",
+    "TRAJECTORY"
+  ],
+  "historical_reference": "Fixed previous complete static public15 outputs; no old weights loaded or rerun; different batch and historical runtime so do not claim same-batch component attribution",
+  "reported_historical_counts": {
+    "tp": 78,
+    "fp": 11,
+    "fn": 14
+  },
+  "reported_historical_accuracy_out_of75": 64.45684523809524,
+  "scoring_contract": "Frozen scorer.evaluate(manifest_path,gt_path,predictions_path,run_status_path); original GT; match +/-1 frame and <=50 pixels, three-angle F1 score, documented public ignore assumption",
+  "scope": "Exposed development reference, not hidden score or independent generalization",
+  "protected33_used": false,
+  "scoring_runs_this_preparation": 0,
+  "engineering_comparison": "SPATIAL_PARENT uses exact previous server runtime; FAST uses current runtime; compare outputs and reference/dispositions without assuming cross-run detector identity"
+}

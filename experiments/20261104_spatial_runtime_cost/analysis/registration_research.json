@@ -1,0 +1,61 @@
+{
+  "schema": "registration_research.v1",
+  "date": "2026-11-04",
+  "scope": "Current geometry hot path, existing permitted evidence and primary implementation sources; no model/value re-audit",
+  "actual_previous_public15": {
+    "evidence": "experiments/20261104_event_expert_fusion/analysis/public_runtime_result_v001.json",
+    "spatial_official_inference_seconds": 110.6,
+    "spatial_official_inference_fps": 19.1,
+    "registration_seconds": 41.01595564559102,
+    "decode_validate_cache_seconds": 29.96488419547677,
+    "table_seconds": 6.219886243343353,
+    "lifting_seconds": 1.4371805246919394,
+    "available_references": 10,
+    "interpretation": "Registration is a measured bottleneck, about 37.1 percent of this inference time. Halving it alone cannot restore 50 FPS; actual complete runtime must still be measured. Public receipts do not retain per-method timing or exact requested-frame IDs."
+  },
+  "already_cached": [
+    "Each video's reference SIFT keypoints/descriptors, mask and centroid are constructed once per register_frames call",
+    "Deduplicated reference LK points are constructed once per reference",
+    "Required grayscale frames are cached once",
+    "The union of window frame IDs is registered once; overlapping windows reuse the same resulting matrix"
+  ],
+  "remaining_repeated_work": [
+    "The existing forward and backward raw-image LK calls rebuild pyramids; reference imagery repeats across many frame pairs",
+    "Backward LK builds the current-image pyramid again; derivatives are constructed for the previous image of each directional call",
+    "SIFT fallback creates a detector and matcher per frame, but whole-image scale-space construction is the substantive fallback work"
+  ],
+  "permitted121_geometry_metadata": {
+    "source": "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos",
+    "membership": "Directory IDs checked against development121; no protected33",
+    "videos": 121,
+    "references": 79,
+    "registration_rows": 17050,
+    "methods": {"lk": 7227, "sift_fallback": 1996, "reference_identity": 79, "not_attempted": 7748},
+    "reference_point_count": {"minimum": 328, "median": 451, "maximum": 871},
+    "limitation": "These metadata counts are not public15 timing attribution. No GT or event score was read for this inspection."
+  },
+  "selected_action": {
+    "implementation": "Preserve default workers=1; expose explicit workers=2 in register_frames. Construct one immutable reference kernel, set cv2 internal threads=1 before launching two Python workers, preserve sorted output order and join workers before return.",
+    "rationale": "OpenCV Python native calls release the GIL; independent reference-to-frame calls can overlap. Shared reference input is read-only and per-frame outputs, SIFT detector/matcher and RNG are thread-local. This motivates a real equivalence and timing check, not an assumed speedup.",
+    "unchanged": ["LK settings", "SIFT settings", "seeds", "quality gates", "reference choice", "table points", "native coordinate conversion", "frame count and native PTS"],
+    "local_benchmark": "Fixed shortest/longest public video with an available prior reference: v000037 (95 frames, reference 71), v000095 (221 frames, reference 110). All 316 frames are a declared superset of prior requested frames. One-worker/two-worker/two-worker/one-worker for each video; exact statuses/QC identities and fixed 1e-9 absolute numeric tolerance. Decode/cache outside registration timer; reference construction and pool lifecycle included.",
+    "result": "See registration_workers_v001.json after the authorized local run. Local OpenCV4.10/NumPy2.4 differs from server OpenCV4.11/NumPy1.26, and does not establish server inference FPS."
+  },
+  "alternatives": [
+    {"idea": "Reuse LK pyramids/derivatives", "classification": "Potential engineering optimization only after proving numerical equality", "decision": "Do not introduce a compiled dependency. C++ supports prebuilt image pyramids, but Python capability differs; storing SparsePyrLKOpticalFlow itself does not retain calc-local pyramid buffers. Not implemented in this round."},
+    {"idea": "Shrink SIFT mask", "classification": "Feature-selection change, not image cropping", "decision": "OpenCV builds the whole Gaussian/DoG scale space before filtering keypoints by mask, so do not claim crop savings from a smaller mask."},
+    {"idea": "Crop actual ROI", "classification": "Algorithm tradeoff", "decision": "Changes pyramid boundaries and selected keypoints; requires complete-event evidence comparison, not equivalence labeling."},
+    {"idea": "Fewer solved frames, static-camera identity, fewer points/levels or no SIFT fallback", "classification": "Algorithm tradeoffs", "decision": "May reduce substantial cost, but alters evidence availability or geometry. Consider only as an explicit complete-chain cost/accuracy candidate, not this fixed engineering patch."}
+  ],
+  "primary_sources": [
+    {"url": "https://raw.githubusercontent.com/opencv/opencv/4.11.0/modules/video/src/lkpyramid.cpp", "supports": "calc-local pyramid vectors; raw images rebuild pyramids; derivatives are constructed per previous image; keypoint parallel_for implementation"},
+    {"url": "https://docs.opencv.org/4.11.0/dc/d6b/group__video__track.html", "supports": "buildOpticalFlowPyramid and sparse pyramidal LK API contracts, derivatives and padding"},
+    {"url": "https://raw.githubusercontent.com/opencv/opencv/4.11.0/modules/features2d/src/sift.dispatch.cpp", "supports": "Whole-image Gaussian/DoG construction precedes mask filtering"},
+    {"url": "https://docs.opencv.org/4.11.0/db/de0/group__core__utils.html", "supports": "setNumThreads(1) disables internal parallelism; setNumThreads is not thread safe and must precede workers"},
+    {"url": "https://raw.githubusercontent.com/opencv/opencv/4.11.0/modules/python/src2/cv2_util.hpp", "supports": "PyAllowThreads releases the GIL around native calls through ERRWRAP2"},
+    {"url": "https://raw.githubusercontent.com/opencv/opencv/4.11.0/modules/core/src/rand.cpp", "supports": "theRNG accesses thread-local core state"},
+    {"url": "https://raw.githubusercontent.com/opencv/opencv/4.11.0/modules/calib3d/src/ptsetreg.cpp", "supports": "Robust estimator uses a local RNG"},
+    {"url": "https://graphics.stanford.edu/courses/cs448a-00-fall/bouget00.pdf", "supports": "Original pyramidal LK formulation; multiscale work and convergence tradeoffs"}
+  ],
+  "boundary": {"ssh_connections": 0, "gpu_runs": 0, "model_training": 0, "protected33_used": false}
+}
