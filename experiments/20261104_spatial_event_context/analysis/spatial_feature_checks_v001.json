@@ -1,0 +1,217 @@
+{
+  "schema": "spatial_event_feature_checks.v1",
+  "completed": true,
+  "finished_utc": "2026-11-04T11:09:37.277837+00:00",
+  "wall_seconds": 0.053493899991735816,
+  "synthetic": {
+    "coordinate_scales": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        2.0,
+        0.75
+      ]
+    ],
+    "table_survives_lifting_failure": true,
+    "table_requires_registration": true,
+    "gaps_do_not_create_slopes": true,
+    "source_unknown_emission_masked": true,
+    "independent_3d_preserves_observed_center": true,
+    "independent_3d_rejects_nonvalley_discontinuity_and_large_gap": true
+  },
+  "feature_names": [
+    "reference_available",
+    "reference_repaired",
+    "registration_available",
+    "table_ray_u",
+    "table_ray_v",
+    "table_ray_edge_margin",
+    "table_support_fraction",
+    "table_residual_limit_ratio",
+    "registration_error_height_fraction",
+    "model_computed",
+    "model_center_x_normalized",
+    "model_center_y_normalized",
+    "model_bottom_center_m",
+    "model_bottom_min_m",
+    "model_center_above_min_m",
+    "model_pre_slope_mps",
+    "model_post_slope_mps",
+    "model_slope_change_mps",
+    "model_center_valley_depth_m",
+    "model_left_span_seconds",
+    "model_right_span_seconds",
+    "model_segment_max_gap_seconds",
+    "model_window_has_large_gap"
+  ],
+  "feature_units": [
+    "boolean",
+    "boolean",
+    "boolean",
+    "table_half_length",
+    "table_half_width",
+    "normalized_edge_margin",
+    "fraction",
+    "residual/limit",
+    "image_height",
+    "boolean",
+    "table_half_length",
+    "table_half_width",
+    "m",
+    "m",
+    "m",
+    "m/s",
+    "m/s",
+    "m/s",
+    "m",
+    "s",
+    "s",
+    "s",
+    "boolean"
+  ],
+  "totals": {
+    "rows": 143,
+    "table_projection_available": 22,
+    "model_computed": 19,
+    "model_both_slopes_available": 18,
+    "large_gap_windows": 1
+  },
+  "videos": [
+    {
+      "video_id": "00_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/00_001/evidence.json",
+      "evidence_sha256": "3b620669a6d15b356b1b603c77df33e49b7a18945e32b2a05f801726113d0939",
+      "counts": {
+        "rows": 7,
+        "table_projection_available": 7,
+        "model_computed": 5,
+        "model_both_slopes_available": 5,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "01_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/01_001/evidence.json",
+      "evidence_sha256": "caace46a4debed418cd763586fc00923f0a93b9e5f1edaa09523d611cc650b61",
+      "counts": {
+        "rows": 5,
+        "table_projection_available": 5,
+        "model_computed": 4,
+        "model_both_slopes_available": 4,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "05_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/05_001/evidence.json",
+      "evidence_sha256": "857912bc463166540c29aed9ea5ca95645dfc1735595c7d2500cb4b0b86b1a6e",
+      "counts": {
+        "rows": 53,
+        "table_projection_available": 0,
+        "model_computed": 0,
+        "model_both_slopes_available": 0,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "06_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/06_001/evidence.json",
+      "evidence_sha256": "3d8be3e45be9f5991a3b44d4e017f1a2982f236731c235631f4642e816f1af25",
+      "counts": {
+        "rows": 4,
+        "table_projection_available": 2,
+        "model_computed": 2,
+        "model_both_slopes_available": 2,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "10_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/10_001/evidence.json",
+      "evidence_sha256": "02b73ffc2726cf53c2e0650b00eaa77404f6014c4a7260e0a2ef4231a16d24c9",
+      "counts": {
+        "rows": 4,
+        "table_projection_available": 4,
+        "model_computed": 4,
+        "model_both_slopes_available": 3,
+        "large_gap_windows": 1
+      }
+    },
+    {
+      "video_id": "13_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/13_001/evidence.json",
+      "evidence_sha256": "5df4d330c88057c31e73905cdc5b97fe3c6069037343cf041a87fffa8356cfc6",
+      "counts": {
+        "rows": 7,
+        "table_projection_available": 0,
+        "model_computed": 0,
+        "model_both_slopes_available": 0,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "17_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/17_001/evidence.json",
+      "evidence_sha256": "c6b8398b3e1c0c121d49afddf05fabdcb23199422390c88c69fab292b3b191c5",
+      "counts": {
+        "rows": 31,
+        "table_projection_available": 0,
+        "model_computed": 0,
+        "model_both_slopes_available": 0,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "19_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/19_001/evidence.json",
+      "evidence_sha256": "8d1458687f2c73caa7cb664d3c305e90f3180b3f46bf6bcc6c40768395140e96",
+      "counts": {
+        "rows": 2,
+        "table_projection_available": 0,
+        "model_computed": 0,
+        "model_both_slopes_available": 0,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "21_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/21_001/evidence.json",
+      "evidence_sha256": "1cfa8496dd75c64e5bbc15c6d3adbb40226bff9e1f8e03e41c86d898007a4dc3",
+      "counts": {
+        "rows": 4,
+        "table_projection_available": 4,
+        "model_computed": 4,
+        "model_both_slopes_available": 4,
+        "large_gap_windows": 0
+      }
+    },
+    {
+      "video_id": "22_001",
+      "evidence_path": "experiments/20261103_heads_runtime_and_3d/runs/server_reference_v001/collection_20261103T073039079656Z/extracted/runs/reference_compare_v001/arms/repair/videos/22_001/evidence.json",
+      "evidence_sha256": "c422c83b1c51be0df895827113c33d44bf4d0602c0385ee9e32a627da70c20f5",
+      "counts": {
+        "rows": 26,
+        "table_projection_available": 0,
+        "model_computed": 0,
+        "model_both_slopes_available": 0,
+        "large_gap_windows": 0
+      }
+    }
+  ],
+  "GT_read": false,
+  "training_runs": 0,
+  "model_runs": 0,
+  "score_computed": false,
+  "protected33_read": false,
+  "source_sha256": {
+    "experiments/20261104_spatial_event_context/versions/v001/participant/pingpang/participant/spatial_event_context_v001/__init__.py": "d7c710819100990c2e10c55c8edca15e2cafb80f0dcfbac0008531076732fb4d",
+    "experiments/20261104_spatial_event_context/versions/v001/participant/pingpang/participant/spatial_event_context_v001/candidates.py": "39d8d0c3161ca9a5d99a6dff3b70eeed6f7113a8b9d21b69242a10c2b991ea1f",
+    "experiments/20261104_spatial_event_context/versions/v001/participant/pingpang/participant/spatial_event_context_v001/features.py": "2cc2b3e8eb2f5c24e5b856b2d3f3c2fa595e27c9b001fd5f5dd32dc31f1a9700"
+  }
+}

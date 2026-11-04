@@ -1,0 +1,47 @@
+{
+  "schema": "spatial_event_context_protocol.v1",
+  "date": "2026-11-04",
+  "phase": "spatial_evidence_and_event_integration_preparation",
+  "question": "Can clean table and 3D evidence reduce event-model background/racket rejection while preserving new event recall across source groups?",
+  "research_parent": "experiments/20261104_event_decision_rebuild/runs/lofo_v001",
+  "stable_control": "official plus fixed P1/AUTO2",
+  "evidence": {
+    "videos": 121,
+    "native_frames": 19778,
+    "centers": "all 17028 nonpadding original observations with confidence >= 0.75",
+    "reference_policy": "repair",
+    "reuse_clean_public_models": true,
+    "inherit_old_contact_or_E06_weights": false,
+    "max_table_calls": 605,
+    "max_lifting_windows": 17028,
+    "model_loads": 1,
+    "variable_native_pts_and_dimensions": true,
+    "interpolation": false,
+    "training_or_scoring_in_GPU_batch": false,
+    "timeout_seconds": 1800
+  },
+  "integration": {
+    "two_dimensional_path_survives_missing_geometry": true,
+    "independent_3d_proposals": "real observed center at inferred local height minimum, z_center < z_left and z_center <= z_right, at least two continuous observations on each side",
+    "proposal_height_threshold": null,
+    "maximum_adjacent_gap_seconds": 0.08,
+    "maximum_side_span_seconds": 0.16,
+    "geometry": "masked table-plane projection, model-inferred 3D shape/height and quality",
+    "table_projection_is_true_ball_position": false,
+    "finite_3d_is_physical_correctness": false,
+    "candidate_sources": "P1 precooldown, explicit original P1 emitted membership, E03, localization support, spatial_3d_valley",
+    "no_hard_spatial_candidate_veto": true,
+    "old_crossfold_scores_used_as_new_training_features": false,
+    "event_bags": "same exact-one interval marginalization, rebuilt on expanded candidates",
+    "training": "same fixed 10 source leave-one-group-out, 80 epochs, seed 20261103; normalization fitted on each training fold only",
+    "selection": "same class winner and 0.08 second final weighted selection",
+    "comparisons": "frozen preceding event-decision OOF and P1, full spatial model, same model with 3D-only added outputs excluded as diagnostic",
+    "public15": "exposed regression after viable complete runtime; not sole model selection",
+    "protected33": "excluded from all development and this batch"
+  },
+  "decision": {
+    "research_progress": "whole-chain net effect, coverage, per-source magnitude, mechanisms and measured cost; minor isolated decline does not automatically discard complementary work",
+    "stable_adoption": "separate later decision requiring complete runtime, per-source assessment, native frame/XY and measured full inference",
+    "no_claimed_gain_before_actual_evaluation": true
+  }
+}
