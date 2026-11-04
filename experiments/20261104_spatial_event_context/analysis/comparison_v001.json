@@ -1,0 +1,752 @@
+{
+  "schema": "spatial_event_comparison.v1",
+  "summarized_utc": "2026-11-04T12:33:55.163392+00:00",
+  "current": {
+    "tp": 520,
+    "fp": 95,
+    "fn": 160,
+    "precision": 0.8455284552845529,
+    "recall": 0.7647058823529411,
+    "f1": 0.803088803088803,
+    "source_macro_f1": 0.8031773586667643,
+    "total_predictions": 660,
+    "excluded": 45
+  },
+  "previous_event": {
+    "tp": 506,
+    "fp": 106,
+    "fn": 174,
+    "precision": 0.826797385620915,
+    "recall": 0.7441176470588236,
+    "f1": 0.7832817337461301,
+    "source_macro_f1": 0.7623410929547221,
+    "total_predictions": 656,
+    "excluded": 44
+  },
+  "parent": {
+    "tp": 498,
+    "fp": 247,
+    "fn": 182,
+    "precision": 0.6684563758389261,
+    "recall": 0.7323529411764705,
+    "f1": 0.6989473684210527,
+    "source_macro_f1": 0.7221296346761824,
+    "total_predictions": 799,
+    "excluded": 54
+  },
+  "trajectory_reference": {
+    "tp": 488,
+    "fp": 147,
+    "fn": 192,
+    "precision": 0.768503937007874,
+    "recall": 0.7176470588235294,
+    "f1": 0.7422053231939163,
+    "source_macro_f1": 0.7671858044110372,
+    "total_predictions": 682,
+    "excluded": 47
+  },
+  "previous_positions_only": {
+    "tp": 520,
+    "fp": 94,
+    "fn": 160,
+    "precision": 0.8469055374592834,
+    "recall": 0.7647058823529411,
+    "f1": 0.80370942812983,
+    "source_macro_f1": 0.8034947572935295,
+    "total_predictions": 659,
+    "excluded": 45
+  },
+  "delta": {
+    "tp": 14,
+    "fp": -11,
+    "f1_pp": 1.9807069342672956,
+    "source_macro_f1_pp": 4.083626571204224,
+    "source_up": 7,
+    "source_down": 3
+  },
+  "matched_event_changes": {
+    "recovered_event_ids": 53,
+    "lost_event_ids": 39
+  },
+  "lost_event_reasons": {
+    "classified_background": 34,
+    "classified_racket": 5
+  },
+  "prior90": {
+    "total": 90,
+    "recovered": 42,
+    "still_missed": 48,
+    "by_previous_reason": {
+      "classified_background": {
+        "previous_lost": 78,
+        "recovered_now": 37
+      },
+      "classified_racket": {
+        "previous_lost": 12,
+        "recovered_now": 5
+      }
+    },
+    "recovered_event_ids": [
+      "REUSE_01_001_E0004_B03",
+      "REUSE_01_002_E0004_B03",
+      "REUSE_01_002_E0008_B05",
+      "REUSE_01_003_E0002_B02",
+      "REUSE_05_001_E0008_B05",
+      "REUSE_05_001_E0026_B14",
+      "REUSE_05_001_E0042_B22",
+      "REUSE_05_001_E0046_B24",
+      "REUSE_05_001_E0048_B25",
+      "REUSE_05_001_E0076_B39",
+      "REUSE_05_001_E0078_B40",
+      "REUSE_05_001_E0084_B43",
+      "REUSE_05_001_E0088_B45",
+      "REUSE_10_004_E0002_B02",
+      "REUSE_10_005_E0001_B01",
+      "REUSE_10_007_E0016_B09",
+      "REUSE_13_004_E0002_B02",
+      "REUSE_13_007_E0008_B05",
+      "REUSE_13_007_E0010_B06",
+      "REUSE_15_003_E0002_B02",
+      "REUSE_16_001_E0002_B02",
+      "REUSE_17_001_E0016_B08",
+      "REUSE_17_001_E0022_B11",
+      "REUSE_17_001_E0040_B20",
+      "REUSE_17_002_E0002_B02",
+      "REUSE_17_002_E0006_B04",
+      "REUSE_18_007_E0004_B03",
+      "REUSE_19_006_E0002_B02",
+      "REUSE_21_003_E0010_B06",
+      "REUSE_22_001_E0002_B02",
+      "REUSE_22_001_E0020_B11",
+      "REUSE_22_002_E0001_B01",
+      "REUSE_22_002_E0002_B02",
+      "REUSE_22_002_E0010_B06",
+      "REUSE_22_002_E0014_B08",
+      "REUSE_22_002_E0022_B12",
+      "REUSE_22_002_E0024_B13",
+      "REUSE_22_003_E0001_B01",
+      "REUSE_22_003_E0002_B02",
+      "REUSE_22_004_E0001_B01",
+      "REUSE_22_004_E0010_B06",
+      "REUSE_23_007_E0008_B05"
+    ]
+  },
+  "source_changes": [
+    {
+      "camera_family": "family_00_14_18_23_24",
+      "videos": 35,
+      "previous": {
+        "tp": 140,
+        "fp": 29,
+        "fn": 35,
+        "f1": 0.813953488372093
+      },
+      "current": {
+        "tp": 126,
+        "fp": 23,
+        "fn": 49,
+        "f1": 0.7777777777777778
+      },
+      "trajectory": {
+        "tp": 125,
+        "fp": 55,
+        "fn": 50,
+        "f1": 0.704225352112676
+      },
+      "delta_tp": -14,
+      "delta_fp": -6,
+      "delta_f1_pp": -3.6175710594315236,
+      "previous_delta_vs_trajectory_pp": 10.972813625941702,
+      "current_delta_vs_trajectory_pp": 7.355242566510178,
+      "previously_declined": false,
+      "recovered_events": 5,
+      "lost_events": 19,
+      "lost_reasons": {
+        "classified_background": 19
+      },
+      "repaired_prior90": 2,
+      "spatial_evidence": {
+        "family": "family_00_14_18_23_24",
+        "videos": 35,
+        "native_frames": 5525,
+        "windows": 4824,
+        "table_reference_available_videos": 34,
+        "strict_reference_videos": 29,
+        "repaired_reference_videos": 5,
+        "lifting_available_videos": 34,
+        "lifting_inferred_windows": 4353,
+        "lifting_unavailable_windows": 471,
+        "inferred_window_fraction": 0.902363184079602
+      }
+    },
+    {
+      "camera_family": "family_01_15_16",
+      "videos": 18,
+      "previous": {
+        "tp": 55,
+        "fp": 22,
+        "fn": 39,
+        "f1": 0.6432748538011696
+      },
+      "current": {
+        "tp": 62,
+        "fp": 16,
+        "fn": 32,
+        "f1": 0.7209302325581395
+      },
+      "trajectory": {
+        "tp": 45,
+        "fp": 16,
+        "fn": 49,
+        "f1": 0.5806451612903226
+      },
+      "delta_tp": 7,
+      "delta_fp": -6,
+      "delta_f1_pp": 7.765537875696992,
+      "previous_delta_vs_trajectory_pp": 6.2629692510846935,
+      "current_delta_vs_trajectory_pp": 14.028507126781687,
+      "previously_declined": false,
+      "recovered_events": 10,
+      "lost_events": 3,
+      "lost_reasons": {
+        "classified_racket": 1,
+        "classified_background": 2
+      },
+      "repaired_prior90": 6,
+      "spatial_evidence": {
+        "family": "family_01_15_16",
+        "videos": 18,
+        "native_frames": 2092,
+        "windows": 1738,
+        "table_reference_available_videos": 17,
+        "strict_reference_videos": 4,
+        "repaired_reference_videos": 13,
+        "lifting_available_videos": 17,
+        "lifting_inferred_windows": 1442,
+        "lifting_unavailable_windows": 296,
+        "inferred_window_fraction": 0.8296892980437284
+      }
+    },
+    {
+      "camera_family": "family_05",
+      "videos": 1,
+      "previous": {
+        "tp": 25,
+        "fp": 1,
+        "fn": 19,
+        "f1": 0.7142857142857143
+      },
+      "current": {
+        "tp": 31,
+        "fp": 2,
+        "fn": 13,
+        "f1": 0.8051948051948052
+      },
+      "trajectory": {
+        "tp": 38,
+        "fp": 0,
+        "fn": 6,
+        "f1": 0.926829268292683
+      },
+      "delta_tp": 6,
+      "delta_fp": 1,
+      "delta_f1_pp": 9.090909090909093,
+      "previous_delta_vs_trajectory_pp": -21.254355400696866,
+      "current_delta_vs_trajectory_pp": -12.163446309787773,
+      "previously_declined": true,
+      "recovered_events": 10,
+      "lost_events": 4,
+      "lost_reasons": {
+        "classified_background": 3,
+        "classified_racket": 1
+      },
+      "repaired_prior90": 9,
+      "spatial_evidence": {
+        "family": "family_05",
+        "videos": 1,
+        "native_frames": 839,
+        "windows": 768,
+        "table_reference_available_videos": 0,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 0,
+        "lifting_available_videos": 0,
+        "lifting_inferred_windows": 0,
+        "lifting_unavailable_windows": 768,
+        "inferred_window_fraction": 0.0
+      }
+    },
+    {
+      "camera_family": "family_06_07_08_12",
+      "videos": 29,
+      "previous": {
+        "tp": 106,
+        "fp": 28,
+        "fn": 16,
+        "f1": 0.828125
+      },
+      "current": {
+        "tp": 98,
+        "fp": 29,
+        "fn": 24,
+        "f1": 0.7871485943775101
+      },
+      "trajectory": {
+        "tp": 66,
+        "fp": 39,
+        "fn": 56,
+        "f1": 0.5814977973568282
+      },
+      "delta_tp": -8,
+      "delta_fp": 1,
+      "delta_f1_pp": -4.097640562248994,
+      "previous_delta_vs_trajectory_pp": 24.662720264317183,
+      "current_delta_vs_trajectory_pp": 20.56507970206819,
+      "previously_declined": false,
+      "recovered_events": 1,
+      "lost_events": 9,
+      "lost_reasons": {
+        "classified_racket": 3,
+        "classified_background": 6
+      },
+      "repaired_prior90": 0,
+      "spatial_evidence": {
+        "family": "family_06_07_08_12",
+        "videos": 29,
+        "native_frames": 3107,
+        "windows": 2544,
+        "table_reference_available_videos": 21,
+        "strict_reference_videos": 20,
+        "repaired_reference_videos": 1,
+        "lifting_available_videos": 19,
+        "lifting_inferred_windows": 830,
+        "lifting_unavailable_windows": 1714,
+        "inferred_window_fraction": 0.32625786163522014
+      }
+    },
+    {
+      "camera_family": "family_10",
+      "videos": 7,
+      "previous": {
+        "tp": 22,
+        "fp": 6,
+        "fn": 13,
+        "f1": 0.6984126984126984
+      },
+      "current": {
+        "tp": 24,
+        "fp": 5,
+        "fn": 11,
+        "f1": 0.75
+      },
+      "trajectory": {
+        "tp": 27,
+        "fp": 12,
+        "fn": 8,
+        "f1": 0.7297297297297297
+      },
+      "delta_tp": 2,
+      "delta_fp": -1,
+      "delta_f1_pp": 5.158730158730163,
+      "previous_delta_vs_trajectory_pp": -3.131703131703134,
+      "current_delta_vs_trajectory_pp": 2.0270270270270285,
+      "previously_declined": true,
+      "recovered_events": 4,
+      "lost_events": 2,
+      "lost_reasons": {
+        "classified_background": 2
+      },
+      "repaired_prior90": 3,
+      "spatial_evidence": {
+        "family": "family_10",
+        "videos": 7,
+        "native_frames": 857,
+        "windows": 620,
+        "table_reference_available_videos": 2,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 2,
+        "lifting_available_videos": 2,
+        "lifting_inferred_windows": 165,
+        "lifting_unavailable_windows": 455,
+        "inferred_window_fraction": 0.2661290322580645
+      }
+    },
+    {
+      "camera_family": "family_13",
+      "videos": 7,
+      "previous": {
+        "tp": 24,
+        "fp": 10,
+        "fn": 5,
+        "f1": 0.7619047619047619
+      },
+      "current": {
+        "tp": 27,
+        "fp": 8,
+        "fn": 2,
+        "f1": 0.84375
+      },
+      "trajectory": {
+        "tp": 27,
+        "fp": 12,
+        "fn": 2,
+        "f1": 0.7941176470588235
+      },
+      "delta_tp": 3,
+      "delta_fp": -2,
+      "delta_f1_pp": 8.184523809523814,
+      "previous_delta_vs_trajectory_pp": -3.221288515406162,
+      "current_delta_vs_trajectory_pp": 4.963235294117652,
+      "previously_declined": true,
+      "recovered_events": 3,
+      "lost_events": 0,
+      "lost_reasons": {},
+      "repaired_prior90": 3,
+      "spatial_evidence": {
+        "family": "family_13",
+        "videos": 7,
+        "native_frames": 820,
+        "windows": 744,
+        "table_reference_available_videos": 0,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 0,
+        "lifting_available_videos": 0,
+        "lifting_inferred_windows": 0,
+        "lifting_unavailable_windows": 744,
+        "inferred_window_fraction": 0.0
+      }
+    },
+    {
+      "camera_family": "family_17_20",
+      "videos": 6,
+      "previous": {
+        "tp": 72,
+        "fp": 7,
+        "fn": 15,
+        "f1": 0.8674698795180723
+      },
+      "current": {
+        "tp": 76,
+        "fp": 5,
+        "fn": 11,
+        "f1": 0.9047619047619048
+      },
+      "trajectory": {
+        "tp": 83,
+        "fp": 5,
+        "fn": 4,
+        "f1": 0.9485714285714286
+      },
+      "delta_tp": 4,
+      "delta_fp": -2,
+      "delta_f1_pp": 3.729202524383246,
+      "previous_delta_vs_trajectory_pp": -8.110154905335632,
+      "current_delta_vs_trajectory_pp": -4.380952380952385,
+      "previously_declined": true,
+      "recovered_events": 5,
+      "lost_events": 1,
+      "lost_reasons": {
+        "classified_background": 1
+      },
+      "repaired_prior90": 5,
+      "spatial_evidence": {
+        "family": "family_17_20",
+        "videos": 6,
+        "native_frames": 2613,
+        "windows": 2392,
+        "table_reference_available_videos": 0,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 0,
+        "lifting_available_videos": 0,
+        "lifting_inferred_windows": 0,
+        "lifting_unavailable_windows": 2392,
+        "inferred_window_fraction": 0.0
+      }
+    },
+    {
+      "camera_family": "family_19",
+      "videos": 7,
+      "previous": {
+        "tp": 12,
+        "fp": 3,
+        "fn": 10,
+        "f1": 0.6486486486486487
+      },
+      "current": {
+        "tp": 13,
+        "fp": 4,
+        "fn": 9,
+        "f1": 0.6666666666666666
+      },
+      "trajectory": {
+        "tp": 10,
+        "fp": 5,
+        "fn": 12,
+        "f1": 0.5405405405405406
+      },
+      "delta_tp": 1,
+      "delta_fp": 1,
+      "delta_f1_pp": 1.8018018018017945,
+      "previous_delta_vs_trajectory_pp": 10.81081081081081,
+      "current_delta_vs_trajectory_pp": 12.612612612612606,
+      "previously_declined": false,
+      "recovered_events": 2,
+      "lost_events": 1,
+      "lost_reasons": {
+        "classified_background": 1
+      },
+      "repaired_prior90": 1,
+      "spatial_evidence": {
+        "family": "family_19",
+        "videos": 7,
+        "native_frames": 735,
+        "windows": 614,
+        "table_reference_available_videos": 2,
+        "strict_reference_videos": 2,
+        "repaired_reference_videos": 0,
+        "lifting_available_videos": 2,
+        "lifting_inferred_windows": 147,
+        "lifting_unavailable_windows": 467,
+        "inferred_window_fraction": 0.23941368078175895
+      }
+    },
+    {
+      "camera_family": "family_21",
+      "videos": 7,
+      "previous": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 7,
+        "f1": 0.8372093023255814
+      },
+      "current": {
+        "tp": 19,
+        "fp": 3,
+        "fn": 6,
+        "f1": 0.8085106382978723
+      },
+      "trajectory": {
+        "tp": 22,
+        "fp": 2,
+        "fn": 3,
+        "f1": 0.8979591836734694
+      },
+      "delta_tp": 1,
+      "delta_fp": 3,
+      "delta_f1_pp": -2.8698664027709153,
+      "previous_delta_vs_trajectory_pp": -6.074988134788795,
+      "current_delta_vs_trajectory_pp": -8.94485453755971,
+      "previously_declined": true,
+      "recovered_events": 1,
+      "lost_events": 0,
+      "lost_reasons": {},
+      "repaired_prior90": 1,
+      "spatial_evidence": {
+        "family": "family_21",
+        "videos": 7,
+        "native_frames": 1464,
+        "windows": 1109,
+        "table_reference_available_videos": 3,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 3,
+        "lifting_available_videos": 3,
+        "lifting_inferred_windows": 637,
+        "lifting_unavailable_windows": 472,
+        "inferred_window_fraction": 0.5743913435527502
+      }
+    },
+    {
+      "camera_family": "family_22",
+      "videos": 4,
+      "previous": {
+        "tp": 32,
+        "fp": 0,
+        "fn": 15,
+        "f1": 0.810126582278481
+      },
+      "current": {
+        "tp": 44,
+        "fp": 0,
+        "fn": 3,
+        "f1": 0.967032967032967
+      },
+      "trajectory": {
+        "tp": 45,
+        "fp": 1,
+        "fn": 2,
+        "f1": 0.967741935483871
+      },
+      "delta_tp": 12,
+      "delta_fp": 0,
+      "delta_f1_pp": 15.690638475448605,
+      "previous_delta_vs_trajectory_pp": -15.761535320539,
+      "current_delta_vs_trajectory_pp": -0.07089684509039573,
+      "previously_declined": true,
+      "recovered_events": 12,
+      "lost_events": 0,
+      "lost_reasons": {},
+      "repaired_prior90": 12,
+      "spatial_evidence": {
+        "family": "family_22",
+        "videos": 4,
+        "native_frames": 1726,
+        "windows": 1675,
+        "table_reference_available_videos": 0,
+        "strict_reference_videos": 0,
+        "repaired_reference_videos": 0,
+        "lifting_available_videos": 0,
+        "lifting_inferred_windows": 0,
+        "lifting_unavailable_windows": 1675,
+        "inferred_window_fraction": 0.0
+      }
+    }
+  ],
+  "previously_declining_six": [
+    {
+      "camera_family": "family_05",
+      "delta_tp": 6,
+      "delta_fp": 1,
+      "delta_f1_pp": 9.090909090909093,
+      "current_delta_vs_trajectory_pp": -12.163446309787773,
+      "repaired_prior90": 9
+    },
+    {
+      "camera_family": "family_10",
+      "delta_tp": 2,
+      "delta_fp": -1,
+      "delta_f1_pp": 5.158730158730163,
+      "current_delta_vs_trajectory_pp": 2.0270270270270285,
+      "repaired_prior90": 3
+    },
+    {
+      "camera_family": "family_13",
+      "delta_tp": 3,
+      "delta_fp": -2,
+      "delta_f1_pp": 8.184523809523814,
+      "current_delta_vs_trajectory_pp": 4.963235294117652,
+      "repaired_prior90": 3
+    },
+    {
+      "camera_family": "family_17_20",
+      "delta_tp": 4,
+      "delta_fp": -2,
+      "delta_f1_pp": 3.729202524383246,
+      "current_delta_vs_trajectory_pp": -4.380952380952385,
+      "repaired_prior90": 5
+    },
+    {
+      "camera_family": "family_21",
+      "delta_tp": 1,
+      "delta_fp": 3,
+      "delta_f1_pp": -2.8698664027709153,
+      "current_delta_vs_trajectory_pp": -8.94485453755971,
+      "repaired_prior90": 1
+    },
+    {
+      "camera_family": "family_22",
+      "delta_tp": 12,
+      "delta_fp": 0,
+      "delta_f1_pp": 15.690638475448605,
+      "current_delta_vs_trajectory_pp": -0.07089684509039573,
+      "repaired_prior90": 12
+    }
+  ],
+  "added_position_diagnostic": {
+    "newly_selected": [
+      "07_006:19"
+    ],
+    "displaced_selected": [],
+    "newly_matched_events": [],
+    "displaced_matched_events": [],
+    "new_selected_rows": [
+      {
+        "clip_id": "07_006",
+        "native_frame_id": 19,
+        "x": 705.2140152204786,
+        "y": 400.90494483486873,
+        "pts_seconds": 0.813984375,
+        "candidate_id": "07_006:19",
+        "probabilities": [
+          0.7028977274894714,
+          0.002699846401810646,
+          0.2944023609161377
+        ],
+        "sources": [
+          "spatial_3d_valley"
+        ]
+      }
+    ],
+    "meaning": "Same trained model/probabilities; no separately trained no-3D ablation. Expanded training pool can still alter learning."
+  },
+  "dataset_counts": {
+    "videos": 121,
+    "zero_candidate_video_ids": [
+      "21_004"
+    ],
+    "source_families": 10,
+    "candidates": 9046,
+    "original_candidates": 921,
+    "previous_2d_candidates": 8466,
+    "previous_2d_candidates_preserved": true,
+    "added_by_spatial": 580,
+    "independent_3d_nominations": 528,
+    "bags": 1080,
+    "bag_kinds": {
+      "table_contact": 597,
+      "racket_hit": 483
+    },
+    "bag_member_rows": 2753,
+    "background_rows": 5874,
+    "excluded_rows": 419,
+    "unrepresented_events": 121,
+    "unrepresented_kinds": {
+      "racket_hit": 98,
+      "table_contact": 23
+    },
+    "excluded_events": 120,
+    "folds": 10,
+    "training_runs": 0,
+    "model_inference_calls": 0
+  },
+  "training": {
+    "fits": 10,
+    "epochs_per_fit": 80,
+    "run_wall_seconds": 397.84463650002726,
+    "fit_seconds": 388.78188820002833
+  },
+  "evidence_collection": {
+    "counts": {
+      "videos": 121,
+      "native_frames": 19778,
+      "windows": 17028,
+      "table_reference_available_videos": 79,
+      "strict_reference_videos": 55,
+      "repaired_reference_videos": 24,
+      "lifting_available_videos": 77,
+      "lifting_inferred_windows": 7574,
+      "lifting_unavailable_windows": 9454
+    },
+    "outer_wall_seconds": 718.435308016,
+    "runner_wall_seconds": 717.8185964357108,
+    "timing_scope": "Coverage of finite public-model computation, not physical or event accuracy. Decode/table/registration/lifting only; no ball detector/event classifier."
+  },
+  "source_sha256": {
+    "experiments/20261104_spatial_event_context/runs/lofo_v001/report.json": "d9baafdfeb722d73a46f69b73640a9d4658789b031ec68754e678d65267152ad",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/manifest.json": "d97e9313e0473ab60a58fe41358898196cff1c6cfaaf5ff2f6243c79cbdde65b",
+    "experiments/20261104_spatial_event_context/runs/lofo_v001/oof_probabilities.npy": "76f8f6dbd5f525fa15f09d60a6f2086879c210aaaa05f1c11602bb0dc91a7b19",
+    "experiments/20261104_spatial_event_context/analysis/server_execution_v001.json": "2033ad2d5ab6f209a79d8478c082cba68907e27b4c04d16be53e8c55f2126c50",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/report.json": "6242278397f8826c48cb11571b71e4c4d6c7b48fc72b9a203642920770814617",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/evaluation/lost_event_decisions.json": "a36881ea331916778ca215ebc2b5d539a36dbd7d8a62b261af954c4c04860282",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c"
+  },
+  "limitations": [
+    "Final model state explains a lost event, not proven feature/loss causation.",
+    "Spatial evidence, source flags and expanded-pool retraining changed together; this run does not isolate their causal contributions.",
+    "Some families improve despite no table/3D evidence at inference; cannot attribute all gains directly to 3D.",
+    "Provisional source-declared121 development OOF; not official coordinate score or independent blind test.",
+    "Evidence-only GPU cost plus cached event runtime is not complete competition inference FPS."
+  ],
+  "new_fits": 0,
+  "new_score_runs": 0,
+  "protected33_used": false,
+  "public15_used": false
+}
