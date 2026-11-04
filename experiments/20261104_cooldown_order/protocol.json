@@ -1,0 +1,20 @@
+{
+  "question": "Does applying the already fixed OOF joint hit veto before the unchanged cooldown recover contacts blocked by rejected candidates?",
+  "scope": "development121, existing 921 first-qualified candidates, existing ten-source OOF scores",
+  "arms": ["parent", "joint_after_cooldown", "joint_before_cooldown"],
+  "veto": "TCN hit > table AND MLP hit > table AND MLP hit > background; ties kept",
+  "cooldown_input_frames": 10,
+  "initial_last_emit_input_frame": -10000,
+  "order": "per video, first qualification process_frame before finish_video, recorded input frame then native center frame",
+  "unchanged": ["candidate reservoir", "OOF probabilities", "native PTS", "native frame and XY", "timeline labels and unknown exclusions", "10-frame cooldown"],
+  "primary": "strict original intervals",
+  "diagnostic": "fixed 40ms tolerance",
+  "comparison_target": "joint_after_cooldown",
+  "advance_to_runtime_feasibility": "strict micro F1 increases, source macro F1 does not decrease, at least two source families improve",
+  "no_tuning_after_result": true,
+  "training": 0,
+  "new_model_inference": 0,
+  "public15": false,
+  "protected33_payloads": false,
+  "claim": "New cached selection-order experiment using the existing provisional development evaluator; not the previous deletion-only experiment, independent validation, full inference speed or runtime adoption"
+}
