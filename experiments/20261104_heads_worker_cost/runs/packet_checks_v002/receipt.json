@@ -1,0 +1,26 @@
+{
+  "completed": false,
+  "network_calls": 0,
+  "model_calls": 0,
+  "checks": [
+    "actual_full_delta_reconstruction_73_copies_sha_crc_exact_inventory",
+    "fresh_reconstruction_actual_plan_only_zero_models",
+    "remote_assembly_template_AST",
+    "launch_poll_collect_templates_AST_nested_timing_and_bash_n"
+  ],
+  "sources": {
+    "code/worker_cost_batch.py": "52d43f1a6559d42d7f3a1fcdf94772bc7a34d6b860d8481e19749052f6485575",
+    "code/worker_cost_transport.py": "7cf68ea4a738730a2a487403143d5b9974a3444317688c84eefa2025d361390a",
+    "code/prepare_worker_packet.py": "5ba87546f2164031337e7f5ce33a4fb4b35bfc05236f3ff8c78f0a82b2bf8f93",
+    "code/check_worker_packet.py": "0e08721bf56df55ab90ac020d7527009870d5251a70233d067f26d94ebd9bc13"
+  },
+  "assembly": {
+    "reconstructed": true,
+    "members": 81,
+    "copied_files": 73,
+    "uploaded_files": 8,
+    "new_manifest_sha256": "e29b66d42fedb4cb89a62f556e1de368ac4fe5ce3aba0277123e628e70b22692"
+  },
+  "error": "ValueError: 'experiments\\\\20261104_heads_worker_cost\\\\runs\\\\packet_v002\\\\delta_spec_v001.json' is not in the subpath of 'D:\\\\mCloudDownload\\\\experiments\\\\20261104_heads_worker_cost'",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_packet.py\", line 87, in main\n    report[\"sources\"][path.relative_to(EXP).as_posix()] = module.sha(path)\n                      ~~~~~~~~~~~~~~~~^^^^^\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py\", line 385, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: 'experiments\\\\20261104_heads_worker_cost\\\\runs\\\\packet_v002\\\\delta_spec_v001.json' is not in the subpath of 'D:\\\\mCloudDownload\\\\experiments\\\\20261104_heads_worker_cost'\n"
+}

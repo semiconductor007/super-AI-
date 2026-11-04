@@ -1,0 +1,212 @@
+{
+  "schema": "heads_worker_checks.v1",
+  "passed": true,
+  "started_utc": "2026-11-04T06:12:27.368278+00:00",
+  "python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "gpu_calls": 0,
+  "labels_read": false,
+  "real_head_forwards": 3212,
+  "faults": [
+    {
+      "mode": "startup_fail",
+      "elapsed_seconds": 0.25260829998296686,
+      "receipt": {
+        "pid": 189224,
+        "proc_start_ticks": null,
+        "worker_identity": "e033fe345b644833a7dd1fa028e55fc2",
+        "started": true,
+        "closed": true,
+        "exit_code": 1,
+        "requests": 0,
+        "close_seconds": 0.009149400022579357,
+        "child_close": null,
+        "reader_alive": false,
+        "writer_alive": false
+      },
+      "scope": "synthetic worker"
+    },
+    {
+      "mode": "crash",
+      "elapsed_seconds": 0.19624630000907928,
+      "receipt": {
+        "pid": 198592,
+        "proc_start_ticks": null,
+        "worker_identity": "7701e6de2d8a4760bef454dc3e224f6e",
+        "started": true,
+        "closed": true,
+        "exit_code": 7,
+        "requests": 0,
+        "close_seconds": 0.0016030000115279108,
+        "child_close": null,
+        "reader_alive": false,
+        "writer_alive": false
+      },
+      "scope": "synthetic worker"
+    },
+    {
+      "mode": "hang",
+      "elapsed_seconds": 0.6346538999932818,
+      "receipt": {
+        "pid": 186440,
+        "proc_start_ticks": null,
+        "worker_identity": "d408a560562a44f5a2d65f48be33b7ad",
+        "started": true,
+        "closed": true,
+        "exit_code": 1,
+        "requests": 0,
+        "close_seconds": 0.006079800019506365,
+        "child_close": null,
+        "reader_alive": false,
+        "writer_alive": false
+      },
+      "scope": "synthetic worker"
+    },
+    {
+      "mode": "hang_large",
+      "elapsed_seconds": 0.6444131000025664,
+      "receipt": {
+        "pid": 183856,
+        "proc_start_ticks": null,
+        "worker_identity": "2b6c79764a0749e2b9478ef1b62c2b25",
+        "started": true,
+        "closed": true,
+        "exit_code": 1,
+        "requests": 0,
+        "close_seconds": 0.009388100006617606,
+        "child_close": null,
+        "reader_alive": false,
+        "writer_alive": false
+      },
+      "scope": "transport-only oversized synthetic shape, no model"
+    },
+    {
+      "mode": "wrong_id",
+      "elapsed_seconds": 0.23769189999438822,
+      "receipt": {
+        "pid": 198556,
+        "proc_start_ticks": null,
+        "worker_identity": "1a3d03570fbe47a2b9799b3d037e9fd1",
+        "started": true,
+        "closed": true,
+        "exit_code": 1,
+        "requests": 0,
+        "close_seconds": 0.004729500011308119,
+        "child_close": null,
+        "reader_alive": false,
+        "writer_alive": false
+      },
+      "scope": "synthetic worker"
+    }
+  ],
+  "parent_exits": [
+    {
+      "mode": "normal",
+      "parent_exit": 0,
+      "child_pid": 193188,
+      "child_gone": true
+    },
+    {
+      "mode": "exception",
+      "parent_exit": 1,
+      "child_pid": 185244,
+      "child_gone": true
+    },
+    {
+      "mode": "hard_exit",
+      "parent_exit": 11,
+      "child_pid": 185616,
+      "child_gone": true
+    }
+  ],
+  "runtime_manifest_sha256": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be",
+  "checker_sha256": "92fe9879c9aefdff34437243239d6703bdbf468aa025d26b3943480112b3e01b",
+  "weight_manifest_sha256": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15",
+  "source_sha256": {
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/__init__.py": "78d89b98c39f1f26786b269adbdfdf50dbeb2056beec8d3fbd2964beb2431ed3",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/client.py": "81359122fc6c51d78e89094b8cb928e69e6062b5f41381b3097ce7fcb4a15599",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/solution.py": "5ebe8c2102649ee6aa2d6f736b1c9181499249539cf375b810119dc4b56f0c9a",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/worker.py": "25407ada34599c761b24e5a20a3ec70dd4a80e7168cf05300eca39001fc8a5ce"
+  },
+  "equivalence": {
+    "rows": 799,
+    "max_probability_difference": 0.0,
+    "flags_exact": true,
+    "atol": 1e-07,
+    "rtol": 1e-06,
+    "reference_forward_seconds": 35.66253290028544,
+    "worker_roundtrip_seconds": 9.661819400236709,
+    "worker_startup_and_load_seconds": 10.368975899997167,
+    "parent_threads": [
+      16,
+      12
+    ],
+    "worker": {
+      "pid": 177000,
+      "requests": 799,
+      "starts": 1,
+      "threads": 2,
+      "cpu_only": true,
+      "worker_identity": "f288a0f700cf4a1ea5788315ed0f9109",
+      "proc_start_ticks": null,
+      "elapsed_forward_seconds": 7.654548099555541,
+      "ipc_roundtrip_seconds": 9.144240199995693,
+      "alive": true,
+      "parent_thread_counts": {
+        "intra": 16,
+        "interop": 12
+      },
+      "closed": false,
+      "exit_code": null
+    },
+    "close": {
+      "pid": 177000,
+      "proc_start_ticks": null,
+      "worker_identity": "f288a0f700cf4a1ea5788315ed0f9109",
+      "started": true,
+      "closed": true,
+      "exit_code": 0,
+      "requests": 799,
+      "close_seconds": 0.6271296000049915,
+      "child_close": {
+        "kind": "closed",
+        "pid": 177000,
+        "worker_identity": "f288a0f700cf4a1ea5788315ed0f9109",
+        "requests": 799,
+        "process_cpu_seconds": 15.5625
+      },
+      "reader_alive": false,
+      "writer_alive": false
+    }
+  },
+  "stream_lifecycle": {
+    "videos": 2,
+    "parent_centers": 4,
+    "worker": {
+      "pid": 189180,
+      "requests": 4,
+      "starts": 1,
+      "threads": 2,
+      "cpu_only": true,
+      "worker_identity": "47fee5dcedbe48ae938991876830740b",
+      "proc_start_ticks": null,
+      "elapsed_forward_seconds": 0.025684600055683404,
+      "ipc_roundtrip_seconds": 0.03062039997894317,
+      "alive": true,
+      "parent_thread_counts": {
+        "intra": 16,
+        "interop": 12
+      },
+      "closed": false,
+      "exit_code": null
+    },
+    "releases_equal_each_native_frame": true,
+    "decisions_equal": true,
+    "cooldown_equal": true,
+    "one_worker": true,
+    "incomplete_video_reset_closes_worker": true
+  },
+  "elapsed_seconds": 91.26981759999762,
+  "finished_utc": "2026-11-04T06:13:58.635514+00:00"
+}

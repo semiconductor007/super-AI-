@@ -1,0 +1,41 @@
+{
+  "completed": false,
+  "model_calls": 0,
+  "GT_read": false,
+  "network_calls": 0,
+  "checks": [
+    "four_source_AST_and_snapshots",
+    "prior_public15_113_parent_events_full_features_and_delete_ledger_no_model_or_GT",
+    "exact_release_and_flags_probability_tolerance_accept_reject"
+  ],
+  "prior_readonly_reconstruction": {
+    "verified": true,
+    "parent_events": 113,
+    "kept": 100,
+    "deleted": 13,
+    "complete_video_feature_hashes_equal": true,
+    "raw_frame_shift_applied_once": true,
+    "added_wait_seconds_max": 0.2400000000000002,
+    "added_wait_seconds_mean": 0.20283122128141304,
+    "receipt_sha256": {
+      "v000001": "7cc1da67dc6b71366be6eccae6f6812ee4668452e77b69967cedcf8b58db06cb",
+      "v000010": "61337f447ac37dcc72fc4cf4d9ad1736fcafac59c2bb5c7562b59c9f8d7dd374",
+      "v000019": "56ae33ad79bcbe97202bd3726040bc1ff48801526a570b4c57a7cbd8fb064182",
+      "v000028": "957855241459c7d61933e112741f32541392f242321ce9525789fff506745a24",
+      "v000037": "ae76bf17f060e65fc100dac25fdc90a3b2161216af6726610547f2e2f0782213",
+      "v000038": "f48f1bbf671d0bd3d47c9f3b402c6450da978d85df70d95175deb56346c7e0e7",
+      "v000047": "8a5158d5249dd75ae32181a80e379c71bba1f106b78e55f0d4336570716fb256",
+      "v000057": "2c542c3522fd417a57350636e25e959a4d924ba253e74d11abb6790df6fd9748",
+      "v000066": "ec4ae54e9c46b02a5f3b6ed6a781119576c4654e3f49e46d3c7a04dd25c94d42",
+      "v000075": "6a89dd6403832ba41ec4a9933f7cca6a717be658ae87e5d94d3a3c525f1ec78c",
+      "v000085": "11d1d601893cc46129c1658d6474ecacf014f1ec909a4fbb2137f43f3a149806",
+      "v000094": "70be40f5c199bbba9f65e83ea51f733b26226d689903ef984973f3fdda8a2be3",
+      "v000095": "fbdc709723c7d5a9d2a6425deb33704e99bb8d45e4def480ce5f81b35145171e",
+      "v000106": "d453b5fb0865a7175a6f6df70a3db2aada98434fc8469ff36e9516d084052b74",
+      "v000117": "36a31eab9d8e239c3ef6b049299135ad107da277d3ef65ac10ac33db0ced0abe"
+    },
+    "parent_ledger_source": "same-arm diagnostics; no separate P1 inference"
+  },
+  "error": "AssertionError: ",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_batch.py\", line 112, in main\n    assert len(signals) == 1 and owned[\"actions\"] and owned[\"errors\"] and owned[\"identity_after_cleanup\"] is None\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

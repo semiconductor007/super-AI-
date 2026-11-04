@@ -1,0 +1,40 @@
+{
+  "completed": true,
+  "checks": [
+    "new_source_exact_97_original_members_and_manifest_original_rules_byte_identity",
+    "only_source_path_and_creation_timestamp_change_no_runtime_weights_batch_or_identity_gate_change",
+    "actual_plan_only_against_fully_restored_source_exit_zero",
+    "restoration_cost_remote_AST_and_new_base_launcher_bash_n_nested_python"
+  ],
+  "model_runs": 0,
+  "network_calls": 0,
+  "GT_read": false,
+  "source_assembly": {
+    "reconstructed": true,
+    "members": 97,
+    "copied_files": 96,
+    "uploaded_files": 1,
+    "new_manifest_sha256": "6f4a879831f46ef6c7be38bf782e5722597e55283c1cd165e8b00e4110632c22"
+  },
+  "cost_assembly": {
+    "reconstructed": true,
+    "members": 81,
+    "copied_files": 73,
+    "uploaded_files": 8,
+    "new_manifest_sha256": "307d5f49f64debf3b331428e56b5e98411990d382c89bfdc8b9ba3f9806e07df"
+  },
+  "protocol_changed_keys": [
+    "created_at_utc",
+    "source_server_bundle"
+  ],
+  "source_sha256": {
+    "code/worker_cost_batch.py": "52d43f1a6559d42d7f3a1fcdf94772bc7a34d6b860d8481e19749052f6485575",
+    "code/worker_cost_transport.py": "f2aa1f69153d0bf80bc29d9b0f055799334d2675e330f015fd330cb0508c25cc",
+    "code/worker_cost_recovery_transport.py": "760d5fa4666c54e5c1d378804f46bc9d120f625f802b67e7ef1b4e05a33d0c2a",
+    "code/prepare_worker_recovery_packet.py": "a0ab966bc3415adb12a17579d51ae879a020e7d6b3e8596d841e8d57e5be7192",
+    "code/check_worker_recovery_packet.py": "de405c40b27d82f14f6ed81305d47db474e1cfcc8ee7232e354203944534c4b4",
+    "runs/packet_v003/bundle/data/worker_cost_protocol_v001.json": "684fbc959fd2dd9e2011965a09672eeb479f19c1b72d9b84fa95e58b2ae915a1",
+    "runs/packet_v003/delta_spec_v001.json": "0bdd092bbedb3f2ccde6d500ee9871e24f6fd03cf4d029c63553c44c552745b3",
+    "runs/source_restore_packet_v001/restore_spec_v001.json": "f37b131c718f445a81cc3b4aac8f168292edf553e225ff9a871a5054e5f946d9"
+  }
+}

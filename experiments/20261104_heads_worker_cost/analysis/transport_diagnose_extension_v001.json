@@ -1,0 +1,26 @@
+{
+  "schema": "worker_cost_transport_diagnostic_extension.v1",
+  "date": "2026-11-04",
+  "reason": "Remote pure deployment plan returned exit 1 after exact 81-member assembly; its batch error is recorded in the plan receipt rather than console stderr",
+  "old_transport_sha256": "7cf68ea4a738730a2a487403143d5b9974a3444317688c84eefa2025d361390a",
+  "new_transport_sha256": "5c356f69b1501a62c8880a0d0d6a39588a2dcc3e9e22dc48bdc29818e6a84131",
+  "new_action": "diagnose",
+  "scope": [
+    "deploy_verify.json",
+    "deploy_plan_only/batch_receipt.json",
+    "deploy_plan_only/plan.json"
+  ],
+  "server_base": "/mnt/storage/experiments/20261104_heads_worker_cost/server_batches/cost_v001",
+  "read_only": true,
+  "max_bytes_per_file": 200000,
+  "local_AST_check_exit_code": 0,
+  "source_and_generated_diagnostic_AST_passed": true,
+  "runtime_changed": false,
+  "bundle_changed": false,
+  "protocol_changed": false,
+  "delta_changed": false,
+  "automatic_retries": 0,
+  "network_calls_by_preparing_agent": 0,
+  "model_runs_by_preparing_agent": 0,
+  "actual_remote_failure_cause": "Pending read-only diagnostic retrieval"
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "heads_worker_independent_recovery_review.v1",
+  "reviewer": "/root/score_lineage",
+  "reviewed_at_utc": "2026-11-04T06:55:19.159066+00:00",
+  "status": "ready_for_isolated_source_restore_then_new_bounded_ABBA_preflight",
+  "blocking_findings": [],
+  "reviewer_model_calls": 0,
+  "reviewer_training_runs": 0,
+  "reviewer_scoring_runs": 0,
+  "reviewer_network_calls": 0,
+  "protected33_used": false,
+  "identities": {
+    "code/worker_cost_batch.py": "52d43f1a6559d42d7f3a1fcdf94772bc7a34d6b860d8481e19749052f6485575",
+    "code/worker_cost_transport.py": "f2aa1f69153d0bf80bc29d9b0f055799334d2675e330f015fd330cb0508c25cc",
+    "code/worker_cost_recovery_transport.py": "760d5fa4666c54e5c1d378804f46bc9d120f625f802b67e7ef1b4e05a33d0c2a",
+    "code/prepare_worker_recovery_packet.py": "a0ab966bc3415adb12a17579d51ae879a020e7d6b3e8596d841e8d57e5be7192",
+    "code/check_worker_recovery_packet.py": "de405c40b27d82f14f6ed81305d47db474e1cfcc8ee7232e354203944534c4b4",
+    "runs/packet_v003/bundle/data/worker_cost_protocol_v001.json": "684fbc959fd2dd9e2011965a09672eeb479f19c1b72d9b84fa95e58b2ae915a1",
+    "runs/packet_v003/delta_spec_v001.json": "0bdd092bbedb3f2ccde6d500ee9871e24f6fd03cf4d029c63553c44c552745b3",
+    "runs/source_restore_packet_v001/restore_spec_v001.json": "f37b131c718f445a81cc3b4aac8f168292edf553e225ff9a871a5054e5f946d9",
+    "runs/recovery_checks_v001/receipt.json": "7cb0264cba8169235b1f2d5b4da0585c6a157c5510adc2dcb6c331983139749a",
+    "runs/source_restore_packet_v001/preparation_receipt.json": "5d1e65b8189471db92199d5b524ba540d8d007416a7c3e053819e429504bd257",
+    "runs/packet_v003/preparation_receipt.json": "985fc311ab6f77f780e5387f402fbf3e7fa2b3336fd9a260f628710242867264",
+    "analysis/independent_review_v001.json": "02030c647bf7521adec81af49b1ff1594ae4d26fc65e81cc4162e6b6b416cdb8"
+  },
+  "observed_failure": {
+    "original_manifest_members": 97,
+    "verified_existing_members": 96,
+    "only_missing_member": "rules/AGENTS.md",
+    "source_audit_sha256": "eb430fa94efc0c9a3ddc71e57176df3d004b1c7e2a34831086edf1da39fe189a",
+    "no_model_started": true
+  },
+  "recovery": {
+    "new_source": "/mnt/storage/experiments/20261104_heads_worker_cost/server_batches/source_restore_v001/bundle",
+    "new_batch": "/mnt/storage/experiments/20261104_heads_worker_cost/server_batches/cost_v002",
+    "copied_exact_members": 96,
+    "restored_original_rules_bytes": 12300,
+    "restored_rules_sha256": "b3065b5e4155caf78725d26c5a8d52199f563804dfb9034908db0b753bb1d180",
+    "restored_manifest_sha256": "6f4a879831f46ef6c7be38bf782e5722597e55283c1cd165e8b00e4110632c22",
+    "restoration_delta_sha256": "589ba4fe3ed0e9ac47ad1ac06acf3c01b30118cf6a9c0964e9ffdc3ffbf961b8",
+    "cost_delta_sha256": "4afb1bec179eba5fc9a16e4538fe278bedf7e7400e2d9c36c0e8544ded2fa3d5",
+    "protocol_sha256": "684fbc959fd2dd9e2011965a09672eeb479f19c1b72d9b84fa95e58b2ae915a1",
+    "protocol_changed_keys": [
+      "created_at_utc",
+      "source_server_bundle"
+    ],
+    "runtime_manifest_sha256": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be",
+    "runtime_assets_unchanged": true,
+    "batch_helper_unchanged": true,
+    "original_source_writes": false,
+    "failed_cost_v001_writes": false,
+    "identity_gate_relaxation": false
+  },
+  "review_conclusions": [
+    "Original frozen ZIP supplies exactly the old rules and old manifest; no new rule text replaces them",
+    "Assembler validates all reused members before creating the bundle and verifies source and destination around each copy; exact final inventory and hashes remain mandatory",
+    "Restoration uses a new exclusive source_restore_v001 directory; new cost_v002 references it, preserving failed cost_v001 and original public_v001",
+    "Retargeting is confined to wrapper module memory and new protocol source path; original transport/batch/runtime files and checkpoints remain untouched by recovery",
+    "Local actual full source/cost reconstruction, unchanged public-helper verify_assets, fresh plan-only exit zero, and new remote/bash template gates are evidenced"
+  ],
+  "limitations": [
+    "No SSH or server restoration was performed by this reviewer; actual remote restoration/plan and official runtime checks remain required",
+    "Local restoration check used the complete frozen local source; static review confirms assembler never reads the excluded old rules member, which is the missing server file",
+    "The reason the server rules file disappeared and operator identity remain unknown",
+    "Earlier preparation review still governs runtime/equivalence/cost scope; this recovery provides no speed or accuracy result"
+  ]
+}

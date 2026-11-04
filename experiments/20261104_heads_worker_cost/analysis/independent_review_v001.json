@@ -1,0 +1,77 @@
+{
+  "schema": "heads_worker_independent_preparation_review.v1",
+  "reviewer": "/root/score_lineage",
+  "reviewed_at_utc": "2026-11-04T06:40:41.515792+00:00",
+  "status": "ready_for_bounded_server_preflight_and_ABBA",
+  "blocking_findings": [],
+  "review_scope": "Static source review and independent identity/receipt verification; no repeated model calls, training, scoring, SSH, or protected33 access",
+  "reviewer_model_calls": 0,
+  "reviewer_training_runs": 0,
+  "reviewer_scoring_runs": 0,
+  "reviewer_network_calls": 0,
+  "protected33_used": false,
+  "identities": {
+    "code/worker_cost_batch.py": "52d43f1a6559d42d7f3a1fcdf94772bc7a34d6b860d8481e19749052f6485575",
+    "code/worker_cost_transport.py": "7cf68ea4a738730a2a487403143d5b9974a3444317688c84eefa2025d361390a",
+    "code/prepare_worker_packet.py": "5ba87546f2164031337e7f5ce33a4fb4b35bfc05236f3ff8c78f0a82b2bf8f93",
+    "code/check_worker_runtime.py": "92fe9879c9aefdff34437243239d6703bdbf468aa025d26b3943480112b3e01b",
+    "code/check_worker_batch.py": "e1297d80bfdb32bb82bf993b61c43d47fa84834227f767a7fcb851d5c3eba97b",
+    "code/summarize_worker_cost.py": "4000de4203b1d381008e2da4f700e4e15880ec6186eeb04b88508787117cee5d",
+    "runs/worker_checks_v002/receipt.json": "43381c5438ac9de68b151e60626808ba1c9f73ca4de43915fad95aaa103944a1",
+    "runs/close_edges_v001/receipt.json": "70302ae899de90d8a31625495ee3ea71f5ac43e972e10a68d53a50ad63860e5b",
+    "runs/batch_checks_v003/receipt.json": "1ddbccb8237c7c0831bea93acd64c44e05293865b1e09627a3bbc74df01a5fba",
+    "runs/packet_checks_v003/receipt.json": "dc47fb39c597f94b6219477a94fb815eec2702e4f30615f47663328b865e6600",
+    "runs/packet_v002/preparation_receipt.json": "9b7baa2149eba8ae3e67e0942f745359fa834adcabb1fe273da38c56247c169b",
+    "runs/packet_v002/delta_spec_v001.json": "cd8545c5d396f7490a97ffe13008647ed5325e93b8a979c2dfa6fefbd5bb0ce5",
+    "runs/packet_v002/bundle/data/worker_cost_protocol_v001.json": "2c44579b56f361411f85b062c59a397af04726c89f8abd6d68f81fbc51f86bd8",
+    "versions/heads_worker_v001/runtime_manifest.json": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be"
+  },
+  "verified": {
+    "runtime_files": 78,
+    "unchanged_prior_assets": 73,
+    "original_parent_assets": 57,
+    "exact_packet_members": 81,
+    "delta_bytes": 23351,
+    "development_candidate_rows": 799,
+    "max_probability_difference": 0.0,
+    "flags_exact": true,
+    "synthetic_fault_cases": 5,
+    "parent_exit_cases": 3,
+    "synthetic_stream_videos": 2,
+    "packet_reconstruction_and_plan_only_passed": true,
+    "batch_comparison_and_cleanup_fixture_checks_passed": true
+  },
+  "resolved_findings": [
+    {
+      "issue": "Blocking pipe writes preceded the response timeout",
+      "resolution": "Persistent bounded writer queue, complete short-write loop, request timeout covers send/response, inflight failure terminates and reaps child before pipe close; fake no-read and >64KiB backpressure checks passed"
+    },
+    {
+      "issue": "Worker cleanup was skipped after failed arm validation",
+      "resolution": "Every arm finally audits exact PID/start ticks/UUID/group, cleans only verified owned workers, rejects surviving or unclean workers; source and pure fixtures reviewed"
+    },
+    {
+      "issue": "Official Runner has no finalize hook and framework timing excludes atexit cleanup",
+      "resolution": "Worker normal atexit/EOF and failure cleanup receipts retained; primary comparison is full run.py process wall including startup and shutdown; worker CPU time is separate"
+    },
+    {
+      "issue": "Continuation summary had a 65-character old payload digest",
+      "resolution": "Failed packet_v001 preserved; actual unchanged old ZIP/fresh payload 64-character identity bound in packet_v002 and rechecked here"
+    }
+  ],
+  "source_review_conclusions": [
+    "Fresh interpreter worker hides CUDA and keeps Torch intraop at two; parent thread counts asserted unchanged at preparation and each request",
+    "Frozen parent loader, features, StreamFilter, event/cooldown rules and all 73 prior assets preserved; synchronous call keeps release watermark and EOF semantics",
+    "ABBA uses four independent output directories, fixed order, bounded processes, official checks, complete input/exit validation, exact event/raw/PTS/flags/release comparisons and predeclared score tolerance",
+    "Failure is retained and rejected without automatic retry or silent fallback; per-video diagnostic SHA values bind to arm and batch receipts",
+    "Summary accepts completed four-arm results with hash-bound arm outputs, calculates full-process mean time and combined throughput, and limits inference to descriptive ABBA measurements"
+  ],
+  "limitations": [
+    "No server/GPU execution or full-pipeline speed benefit is established by this preparation review",
+    "Local CPU and lifecycle checks ran on Windows; Linux identity and actual GPU pipeline gates still must pass",
+    "Worker shutdown is outside official infer/total but included in complete run.py process wall; do not base adoption on infer FPS alone",
+    "Memory sampling is not an exact peak; GPU is device-wide; whole-parent CPU consumption is not measured",
+    "Two runs per arm do not establish statistical significance or cross-environment performance",
+    "Explicit __del__ invocation was checked; automatic garbage collection is not claimed"
+  ]
+}

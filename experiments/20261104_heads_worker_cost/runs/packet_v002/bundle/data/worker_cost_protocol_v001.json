@@ -1,0 +1,49 @@
+{
+  "schema": "heads_worker_cost_protocol.v1",
+  "created_at_utc": "2026-11-04T06:17:20.566931+00:00",
+  "purpose": "Engineering-equivalent cost comparison only; no new model/accuracy claim",
+  "arm_order": [
+    "A1",
+    "B1",
+    "B2",
+    "A2"
+  ],
+  "entries": {
+    "A": "participant.heads_joint:Solution",
+    "B": "participant.heads_worker_joint:Solution"
+  },
+  "runs_per_arm": 2,
+  "score_atol": 1e-07,
+  "score_rtol": 1e-06,
+  "GT_read": false,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "source_payload_manifest_sha256": "6f4a879831f46ef6c7be38bf782e5722597e55283c1cd165e8b00e4110632c22",
+  "source_server_bundle": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle",
+  "runtime_manifest_sha256": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be",
+  "helper_source_sha256": {
+    "code/worker_cost_batch.py": "52d43f1a6559d42d7f3a1fcdf94772bc7a34d6b860d8481e19749052f6485575"
+  },
+  "protected33_used": false,
+  "official_files_changed": false,
+  "new_event_rules": false,
+  "inputs": "Same exposed public15 / 2109 native frames in previous immutable bundle, no GT",
+  "equivalence": "A1 reference; A2/B1/B2 must preserve full events/raw observations/native PTS/features/all flags/release frames exactly; probability absolute+relative tolerance fixed before GPU execution",
+  "timing": {
+    "primary": "Direct complete run.py process wall including startup, prepare, worker startup, all frames and atexit worker cleanup",
+    "secondary": "Official infer, prepare, total and per-video decode/solution/write; worker forward and IPC/startup/shutdown/CPU self-receipts where available",
+    "resources": "Same one-second process-tree RSS (including worker) and device-wide GPU sampler; worker CPU counters separate; no claim exact peak/whole-parent CPU cost",
+    "comparison": "Two matched runs per arm in ABBA order; descriptive paired measurements, not statistical significance or stable cross-environment speed guarantee",
+    "preflight": "One shared complete native-RGB/PTS decoder preflight and one cached-engine deserialize preflight, excluded from each arm but included in batch wall",
+    "diagnostics": "Both arms retain actual raw/decision receipts inside timed run; extra worker diagnostics and cleanup counted"
+  },
+  "budgets": {
+    "per_arm_seconds": 300,
+    "whole_launcher_seconds": 1800,
+    "kill_grace_seconds": 30,
+    "decode_preflight_seconds": 600,
+    "engine_preflight_seconds": 120
+  },
+  "failure": "Reject first failed identity/exit/format/coverage/equivalence/worker-cleanup gate, preserve run, no automatic retry or silent fallback",
+  "engine_policy": "Identical existing TRT cache copied per arm. Unchanged framework can begin rebuilding before asynchronous log-triggered rejection; build/fallback results are never accepted."
+}

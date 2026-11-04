@@ -1,0 +1,44 @@
+{
+  "schema": "heads_worker_preparation.v1",
+  "created_utc": "2026-11-04T06:16:02.696721+00:00",
+  "runtime_manifest_sha256": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be",
+  "files": 78,
+  "previous_files_unchanged": 73,
+  "original_parent_files_unchanged": 57,
+  "editable_source_and_inner_runtime_exact_equal": true,
+  "receipts": {
+    "thread_profile_v001": {
+      "sha256": "5b6c3d01187fc89a586ce944d40e127eefdf0c8f5813e84a6081f379262f3c27",
+      "passed": true,
+      "started_utc": "2026-11-04T06:03:12.994889+00:00",
+      "finished_utc": "2026-11-04T06:03:36.984436+00:00"
+    },
+    "worker_checks_v001": {
+      "sha256": "edee1ff020ca221b41e40b99badb31fcd8332f29ec226d29719b10c1365ec688",
+      "passed": false,
+      "started_utc": "2026-11-04T06:10:40.499552+00:00",
+      "finished_utc": "2026-11-04T06:10:40.816832+00:00"
+    },
+    "worker_checks_v002": {
+      "sha256": "43381c5438ac9de68b151e60626808ba1c9f73ca4de43915fad95aaa103944a1",
+      "passed": true,
+      "started_utc": "2026-11-04T06:12:27.368278+00:00",
+      "finished_utc": "2026-11-04T06:13:58.635514+00:00"
+    },
+    "close_edges_v001": {
+      "sha256": "70302ae899de90d8a31625495ee3ea71f5ac43e972e10a68d53a50ad63860e5b",
+      "passed": true,
+      "started_utc": "2026-11-04T06:15:30.262428+00:00",
+      "finished_utc": "2026-11-04T06:15:30.671981+00:00"
+    }
+  },
+  "training_runs": 0,
+  "gpu_calls": 0,
+  "scoring_runs": 0,
+  "total_real_head_forwards": 3724,
+  "limitations": [
+    "Windows CPU microprofile only; no complete pipeline speed claim",
+    "Worker startup/shutdown must count in process and total costs",
+    "Direct destructor method tested; automatic GC not claimed; atexit and abrupt EOF tested via separate parent processes"
+  ]
+}

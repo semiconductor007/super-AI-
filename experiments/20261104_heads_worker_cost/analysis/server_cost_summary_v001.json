@@ -1,0 +1,281 @@
+{
+  "schema": "heads_worker_cost_summary.v1",
+  "created_at_utc": "2026-11-04T07:02:20.576543+00:00",
+  "batch_receipt_sha256": "ebb2c6f55e9c85fad0c9d52cbba29795781049f3674b72f84da95f63be7a6f55",
+  "protocol_sha256": "684fbc959fd2dd9e2011965a09672eeb479f19c1b72d9b84fa95e58b2ae915a1",
+  "model_runs_in_summary": 0,
+  "training_runs": 0,
+  "GT_read": false,
+  "scoring_runs": 0,
+  "source_complete_inference_runs": 4,
+  "exposed_public_videos": 15,
+  "native_frames_per_run": 2109,
+  "all_outputs_equal": true,
+  "outputs_per_run": 98,
+  "arms": [
+    {
+      "arm": "A1",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.9,
+        "total_sec": 34.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.9,
+        "infer_fps": 64.1,
+        "avg_video_fps": 63.6,
+        "p50_video_fps": 64.3,
+        "p90_video_fps": 69.6
+      },
+      "process_wall_seconds": 35.06415666395333,
+      "head_seconds_including_thread_or_ipc": 2.189308939850889,
+      "feature_seconds": 0.05491156526841223,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 35,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1300.07421875,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 24.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "worker_exit": {
+        "worker_expected": false,
+        "normal_close_verified": true,
+        "actions": [],
+        "errors": []
+      },
+      "worker_preparation": null,
+      "probability_max_abs_difference": 0.0
+    },
+    {
+      "arm": "B1",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 30.7,
+        "total_sec": 33.0
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 30.7,
+        "infer_fps": 68.7,
+        "avg_video_fps": 67.7,
+        "p50_video_fps": 66.5,
+        "p90_video_fps": 77.0
+      },
+      "process_wall_seconds": 33.912554658949375,
+      "head_seconds_including_thread_or_ipc": 0.28470857674255967,
+      "feature_seconds": 0.05211049923673272,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1746.59765625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "worker_exit": {
+        "worker_expected": true,
+        "normal_close_verified": true,
+        "actions": [],
+        "errors": [],
+        "lifecycle": {
+          "pid": 17170,
+          "proc_start_ticks": 76521921,
+          "worker_identity": "26735e19d3494059a6975bb30cfbe0ed",
+          "started": true,
+          "closed": true,
+          "exit_code": 0,
+          "requests": 113,
+          "close_seconds": 0.21592690097168088,
+          "child_close": {
+            "kind": "closed",
+            "pid": 17170,
+            "worker_identity": "26735e19d3494059a6975bb30cfbe0ed",
+            "requests": 113,
+            "process_cpu_seconds": 8.140136901
+          },
+          "reader_alive": false,
+          "writer_alive": false
+        },
+        "lifecycle_sha256": "c274da0f232f19219716ff903932845732585ba971974a01483fdd4e38bbb702",
+        "identity_after_parent_exit": null,
+        "worker_process_cpu_seconds": 8.140136901,
+        "shutdown_seconds_in_process_wall_only": 0.21592690097168088
+      },
+      "worker_preparation": {
+        "pid": 17170,
+        "startup_and_load_seconds": 0.9684896660037339,
+        "worker_identity": "26735e19d3494059a6975bb30cfbe0ed",
+        "proc_start_ticks": 76521921,
+        "reported_startup_seconds": 0.9452541840728372,
+        "threads": 2,
+        "interop_threads": 64,
+        "starts": 1,
+        "cpu_only": true,
+        "parent_threads_before": {
+          "intra": 64,
+          "interop": 64
+        },
+        "parent_threads_after": {
+          "intra": 64,
+          "interop": 64
+        },
+        "synchronous": true
+      },
+      "probability_max_abs_difference": 0.0
+    },
+    {
+      "arm": "B2",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 2.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.1,
+        "total_sec": 34.5
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.1,
+        "infer_fps": 65.8,
+        "avg_video_fps": 64.8,
+        "p50_video_fps": 65.4,
+        "p90_video_fps": 70.0
+      },
+      "process_wall_seconds": 35.57965527998749,
+      "head_seconds_including_thread_or_ipc": 0.3256366529967636,
+      "feature_seconds": 0.05272523208986968,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 35,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1794.5,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 26.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "worker_exit": {
+        "worker_expected": true,
+        "normal_close_verified": true,
+        "actions": [],
+        "errors": [],
+        "lifecycle": {
+          "pid": 19786,
+          "proc_start_ticks": 76525394,
+          "worker_identity": "bb0214d65f7b4d4b8b05e563cb455612",
+          "started": true,
+          "closed": true,
+          "exit_code": 0,
+          "requests": 113,
+          "close_seconds": 0.21755633398424834,
+          "child_close": {
+            "kind": "closed",
+            "pid": 19786,
+            "worker_identity": "bb0214d65f7b4d4b8b05e563cb455612",
+            "requests": 113,
+            "process_cpu_seconds": 6.481969707
+          },
+          "reader_alive": false,
+          "writer_alive": false
+        },
+        "lifecycle_sha256": "826c223b4909b25d955264440ca4c120c9d4f2e4606158e450f61474e304e598",
+        "identity_after_parent_exit": null,
+        "worker_process_cpu_seconds": 6.481969707,
+        "shutdown_seconds_in_process_wall_only": 0.21755633398424834
+      },
+      "worker_preparation": {
+        "pid": 19786,
+        "startup_and_load_seconds": 1.0070372440386564,
+        "worker_identity": "bb0214d65f7b4d4b8b05e563cb455612",
+        "proc_start_ticks": 76525394,
+        "reported_startup_seconds": 0.9837005549343303,
+        "threads": 2,
+        "interop_threads": 64,
+        "starts": 1,
+        "cpu_only": true,
+        "parent_threads_before": {
+          "intra": 64,
+          "interop": 64
+        },
+        "parent_threads_after": {
+          "intra": 64,
+          "interop": 64
+        },
+        "synchronous": true
+      },
+      "probability_max_abs_difference": 0.0
+    },
+    {
+      "arm": "A2",
+      "frames": 2109,
+      "timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.2,
+        "total_sec": 33.6
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.2,
+        "infer_fps": 65.5,
+        "avg_video_fps": 64.7,
+        "p50_video_fps": 65.9,
+        "p90_video_fps": 70.4
+      },
+      "process_wall_seconds": 34.19955195602961,
+      "head_seconds_including_thread_or_ipc": 2.178295860765502,
+      "feature_seconds": 0.05321963969618082,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 34,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1300.1171875,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 22.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "worker_exit": {
+        "worker_expected": false,
+        "normal_close_verified": true,
+        "actions": [],
+        "errors": []
+      },
+      "worker_preparation": null,
+      "probability_max_abs_difference": 0.0
+    }
+  ],
+  "averages": {
+    "A": {
+      "mean_process_wall_seconds": 34.63185430999147,
+      "combined_process_throughput_fps": 60.89769208204201,
+      "mean_head_seconds": 2.1838024003081955
+    },
+    "B": {
+      "mean_process_wall_seconds": 34.74610496946843,
+      "combined_process_throughput_fps": 60.69745088991092,
+      "mean_head_seconds": 0.30517261486966163
+    }
+  },
+  "pairs": [
+    {
+      "reference": "A1",
+      "candidate": "B1",
+      "process_seconds_saved": 1.1516020050039515
+    },
+    {
+      "reference": "A2",
+      "candidate": "B2",
+      "process_seconds_saved": -1.3801033239578828
+    }
+  ],
+  "relative_mean_full_process_time_reduction": -0.0032990049696530743,
+  "both_pairs_faster": false,
+  "limits": "Two runs per arm, ABBA descriptive comparison only. No hidden score, independent generalization, significance or stable cross-environment speed claim. Full process wall includes worker startup and atexit close. RSS is sampled process-tree memory; GPU is device-wide.",
+  "summarizer_sha256": "4000de4203b1d381008e2da4f700e4e15880ec6186eeb04b88508787117cee5d"
+}

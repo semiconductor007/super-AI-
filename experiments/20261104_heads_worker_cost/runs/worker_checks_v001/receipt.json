@@ -1,0 +1,26 @@
+{
+  "schema": "heads_worker_checks.v1",
+  "passed": false,
+  "started_utc": "2026-11-04T06:10:40.499552+00:00",
+  "python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "gpu_calls": 0,
+  "labels_read": false,
+  "real_head_forwards": 0,
+  "faults": [],
+  "parent_exits": [],
+  "runtime_manifest_sha256": "52b0f0762c20e386f12b808a514624737aa19be2333fb683cb2936f3267511be",
+  "checker_sha256": "962c409f8fa1e637103ac2f2fbdc80960733e4ca4b534c2ca2cda1c3983a3960",
+  "weight_manifest_sha256": "f64b3b6baa9fbb1631d74976040d5ab6bb1e167a98757d189079f2c1d6faac15",
+  "source_sha256": {
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/__init__.py": "78d89b98c39f1f26786b269adbdfdf50dbeb2056beec8d3fbd2964beb2431ed3",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/client.py": "81359122fc6c51d78e89094b8cb928e69e6062b5f41381b3097ce7fcb4a15599",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/solution.py": "5ebe8c2102649ee6aa2d6f736b1c9181499249539cf375b810119dc4b56f0c9a",
+    "versions/heads_worker_v001/participant/pingpang/participant/heads_worker_v001/worker.py": "25407ada34599c761b24e5a20a3ec70dd4a80e7168cf05300eca39001fc8a5ce"
+  },
+  "error": "No module named 'psutil'",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_runtime.py\", line 212, in main\n    faults(args.output,doc)\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_runtime.py\", line 77, in faults\n    wait_gone(receipt[\"pid\"])\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_runtime.py\", line 34, in wait_gone\n    while alive(pid) and time.perf_counter() < deadline:\n  File \"D:\\mCloudDownload\\experiments\\20261104_heads_worker_cost\\code\\check_worker_runtime.py\", line 25, in alive\n    import psutil\nModuleNotFoundError: No module named 'psutil'\n",
+  "elapsed_seconds": 0.31768090001423843,
+  "finished_utc": "2026-11-04T06:10:40.816832+00:00"
+}
