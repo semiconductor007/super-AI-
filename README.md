@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-2026-11-04当前已接通[完整事件链并完成公开实机](experiments/20261104_event_expert_fusion/实验记录.md)：准确性提高但速度不足，尚未替换稳定P1/AUTO2。[本轮空间执行提速与完整二维对照](experiments/20261104_spatial_runtime_cost/实验记录.md)已实现并完成本地组件验证，完整四臂待用户开机。新源码位于该实验`versions/v001/participant`；运行依赖原官方/P1快照、公开视频、ball/player/table/lifting既有资产，以及记录中带SHA的空间和二维部署权重。权重、媒体与运行包不在Git，封包及运行说明见该实验`code/prepare_full_runtime_batch.py`和`运行说明.md`。以下条目保留各阶段当时状态，以STATUS首条及上述新记录为当前进展。
+2026-11-04[完整事件链空间提速与二维取舍](experiments/20261104_spatial_runtime_cost/实验记录.md)已完成四臂真实公开15对照。完整二维为下一轮主研发候选（本地总分81.8074，62.8FPS），加速空间保留互补研究（72.5625，30.5FPS），P1/AUTO2保持固定稳定对照；未改官方默认或提交比赛。新源码位于该实验`versions/v001/participant`；依赖原官方/P1快照、公开视频、ball/player/table/lifting及带SHA的空间/二维部署权重，详细资产与命令见[运行说明](experiments/20261104_spatial_runtime_cost/运行说明.md)。媒体、权重和运行包不在Git。以下条目保留各阶段当时状态，以STATUS首条及上述新记录为当前进展。
 
 2026-11-04[桌面/3D事件上下文](experiments/20261104_spatial_event_context/实验记录.md)完成121取证、十来源训练与独立Runtime复现，严格时间F1 80.3089%，保留研究版本。外部媒体、公开权重、每折模型、依赖与运行包SHA及复现命令见记录；尚未形成完整比赛Solution或全121部署权重，稳定对照不变。
 

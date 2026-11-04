@@ -1,0 +1,774 @@
+{
+  "completed": true,
+  "scope": "Exposed official public15 local reproduction; not hidden official result or independent generalization",
+  "videos_per_arm": 15,
+  "frames_per_arm": 2109,
+  "arms": {
+    "P1": {
+      "accuracy_out_of_75": 45.49123904881101,
+      "speed_out_of_25": 25.0,
+      "total_out_of_100": 70.49123904881101,
+      "counts": {
+        "tp": 63,
+        "fp": 45,
+        "fn": 29,
+        "f1": 0.63
+      },
+      "infer_fps": 69.8,
+      "official_timing_seconds": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 30.2,
+        "total_sec": 31.6
+      },
+      "child_wall_seconds": 32.19135312177241,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 31,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1291.9453125,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 10,
+          "fp": 16,
+          "fn": 11,
+          "f1": 0.425531914893617,
+          "accuracy_points": 10.638297872340425
+        },
+        {
+          "angle": "45度",
+          "tp": 28,
+          "fp": 19,
+          "fn": 10,
+          "f1": 0.6588235294117647,
+          "accuracy_points": 16.470588235294116
+        },
+        {
+          "angle": "90度",
+          "tp": 25,
+          "fp": 10,
+          "fn": 8,
+          "f1": 0.7352941176470589,
+          "accuracy_points": 18.38235294117647
+        }
+      ]
+    },
+    "SPATIAL_PARENT": {
+      "accuracy_out_of_75": 57.11352657004831,
+      "speed_out_of_25": 9.914285714285713,
+      "total_out_of_100": 67.02781228433402,
+      "counts": {
+        "tp": 66,
+        "fp": 16,
+        "fn": 26,
+        "f1": 0.7586206896551724
+      },
+      "infer_fps": 19.2,
+      "official_timing_seconds": {
+        "prepare_sec": 2.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 109.9,
+        "total_sec": 112.7
+      },
+      "child_wall_seconds": 113.49589201249182,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 110,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2064.1328125,
+        "device_memory_used_mb_peak": 2177.0,
+        "device_gpu_utilization_percent_peak": 83.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 17,
+          "fp": 7,
+          "fn": 4,
+          "f1": 0.7555555555555555,
+          "accuracy_points": 18.88888888888889
+        },
+        {
+          "angle": "45度",
+          "tp": 24,
+          "fp": 7,
+          "fn": 14,
+          "f1": 0.6956521739130435,
+          "accuracy_points": 17.391304347826086
+        },
+        {
+          "angle": "90度",
+          "tp": 25,
+          "fp": 2,
+          "fn": 8,
+          "f1": 0.8333333333333334,
+          "accuracy_points": 20.833333333333336
+        }
+      ]
+    },
+    "SPATIAL_FAST": {
+      "accuracy_out_of_75": 57.11352657004831,
+      "speed_out_of_25": 15.448979591836734,
+      "total_out_of_100": 72.56250616188504,
+      "counts": {
+        "tp": 66,
+        "fp": 16,
+        "fn": 26,
+        "f1": 0.7586206896551724
+      },
+      "infer_fps": 30.5,
+      "official_timing_seconds": {
+        "prepare_sec": 3.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 69.1,
+        "total_sec": 72.1
+      },
+      "child_wall_seconds": 72.8866541609168,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 71,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2350.48046875,
+        "device_memory_used_mb_peak": 2177.0,
+        "device_gpu_utilization_percent_peak": 28.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 17,
+          "fp": 7,
+          "fn": 4,
+          "f1": 0.7555555555555555,
+          "accuracy_points": 18.88888888888889
+        },
+        {
+          "angle": "45度",
+          "tp": 24,
+          "fp": 7,
+          "fn": 14,
+          "f1": 0.6956521739130435,
+          "accuracy_points": 17.391304347826086
+        },
+        {
+          "angle": "90度",
+          "tp": 25,
+          "fp": 2,
+          "fn": 8,
+          "f1": 0.8333333333333334,
+          "accuracy_points": 20.833333333333336
+        }
+      ]
+    },
+    "TRAJECTORY": {
+      "accuracy_out_of_75": 56.80740103747677,
+      "speed_out_of_25": 25.0,
+      "total_out_of_100": 81.80740103747678,
+      "counts": {
+        "tp": 70,
+        "fp": 22,
+        "fn": 22,
+        "f1": 0.7608695652173914
+      },
+      "infer_fps": 62.8,
+      "official_timing_seconds": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.6,
+        "total_sec": 34.9
+      },
+      "child_wall_seconds": 35.54642219468951,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 35,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1319.2890625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 21.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "tp": 17,
+          "fp": 9,
+          "fn": 4,
+          "f1": 0.723404255319149,
+          "accuracy_points": 18.085106382978726
+        },
+        {
+          "angle": "45度",
+          "tp": 30,
+          "fp": 10,
+          "fn": 8,
+          "f1": 0.7692307692307693,
+          "accuracy_points": 19.230769230769234
+        },
+        {
+          "angle": "90度",
+          "tp": 23,
+          "fp": 3,
+          "fn": 10,
+          "f1": 0.7796610169491526,
+          "accuracy_points": 19.491525423728813
+        }
+      ]
+    }
+  },
+  "spatial": {
+    "SPATIAL_PARENT": {
+      "counts": {
+        "raw_observations": 2109,
+        "precooldown_candidates": 144,
+        "parent_outputs": 113,
+        "dense_spatial_centers": 1656,
+        "full_candidates": 969,
+        "selected_events": 84
+      },
+      "reference_branch_video_counts": {
+        "repair": 1,
+        "strict": 9,
+        "unavailable": 5
+      },
+      "table_reference_available_videos": 10,
+      "table_model_calls": 44,
+      "videos_with_inferred_3d": 10,
+      "spatial_window_dispositions": {
+        "unavailable": 616,
+        "inferred": 1040
+      },
+      "spatial_stage_seconds_sum": {
+        "decode_validate_and_cache": 30.02494092285633,
+        "table_reference": 5.661079730838537,
+        "registration": 41.23277366347611,
+        "lifting": 1.3379093650728464,
+        "extract_total_wall": 78.62174237519503
+      },
+      "event_decision_seconds_sum": 1.0551059506833553,
+      "native_pts_index_seconds_sum": 6.102138575166464
+    },
+    "SPATIAL_FAST": {
+      "counts": {
+        "raw_observations": 2109,
+        "precooldown_candidates": 144,
+        "parent_outputs": 113,
+        "dense_spatial_centers": 1656,
+        "full_candidates": 969,
+        "selected_events": 84
+      },
+      "reference_branch_video_counts": {
+        "repair": 1,
+        "strict": 9,
+        "unavailable": 5
+      },
+      "table_reference_available_videos": 10,
+      "table_model_calls": 44,
+      "videos_with_inferred_3d": 10,
+      "spatial_window_dispositions": {
+        "unavailable": 616,
+        "inferred": 1040
+      },
+      "spatial_stage_seconds_sum": {
+        "decode_validate_and_cache": 8.066957322880626,
+        "table_reference": 5.676149222999811,
+        "registration": 21.264602053910494,
+        "lifting": 1.3314512521028519,
+        "extract_total_wall": 36.604173101484776
+      },
+      "event_decision_seconds_sum": 1.0752292834222317,
+      "native_pts_index_seconds_sum": 6.070348396897316
+    }
+  },
+  "trajectory": {
+    "counts": {
+      "raw_observations": 2109,
+      "precooldown_candidates": 144,
+      "parent_outputs": 113,
+      "full_candidates": 915,
+      "selected_events": 95
+    },
+    "event_decision_seconds_sum": 0.7944717090576887,
+    "native_pts_index_seconds_sum": 6.176443250849843,
+    "table_model_calls": 0,
+    "lifting_model_calls": 0,
+    "spatial_redecode": false
+  },
+  "parent_fast_identity": {
+    "same_selected_frame_xy": true,
+    "same_frame_order": true,
+    "changed_xy_events": 0,
+    "removed_frames": 0,
+    "added_frames": 0,
+    "exact_reference_videos": 0,
+    "reference_numeric_change_count": 4200,
+    "reference_structural_change_count": 0,
+    "max_reference_numeric_difference": 0.14630801091072954,
+    "same_disposition_count_videos": 15,
+    "source": {
+      "path": "D:\\mCloudDownload\\experiments\\20261104_spatial_runtime_cost\\runs\\server_full_runtime_v001\\collection_20261104T140833760890Z\\extracted\\runs\\public15_v001\\spatial_identity_comparison.json",
+      "sha256": "39772e22a3f604b86a4594a5a19fbb82a8247d6e29ac0251d064b9af0cdccd62"
+    }
+  },
+  "parent_fast_identity_scope": "Per-video disposition counts from existing receipts, not per-window array identity",
+  "spatial_stage_seconds_delta_fast_minus_parent": {
+    "decode_validate_and_cache": -21.957983599975705,
+    "extract_total_wall": -42.01756927371025,
+    "lifting": -0.006458112969994545,
+    "registration": -19.968171609565616,
+    "table_reference": 0.015069492161273956
+  },
+  "comparisons": {
+    "SPATIAL_PARENT_minus_P1": {
+      "after": "SPATIAL_PARENT",
+      "before": "P1",
+      "aggregate_delta": {
+        "tp": 3,
+        "fp": -29,
+        "fn": -3,
+        "predictions": -29,
+        "ignored_predictions": -3,
+        "f1": 0.12862068965517237
+      },
+      "score_delta": {
+        "accuracy_out_of_75": 11.622287521237297,
+        "performance_out_of_25": -15.085714285714287,
+        "total_out_of_100": -3.463426764476992,
+        "conservative_total_including_prepare": -3.7017622406372794
+      },
+      "per_angle_delta": [
+        {
+          "angle": "0度",
+          "tp": 7,
+          "fp": -9,
+          "fn": -7,
+          "f1": 0.3300236406619385,
+          "accuracy_points": 8.250591016548464
+        },
+        {
+          "angle": "45度",
+          "tp": -4,
+          "fp": -12,
+          "fn": 4,
+          "f1": 0.03682864450127876,
+          "accuracy_points": 0.92071611253197
+        },
+        {
+          "angle": "90度",
+          "tp": 0,
+          "fp": -8,
+          "fn": 0,
+          "f1": 0.0980392156862745,
+          "accuracy_points": 2.4509803921568647
+        }
+      ],
+      "official_timing_seconds_delta": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 79.7,
+        "total_sec": 81.1
+      },
+      "infer_fps_delta": -50.599999999999994,
+      "child_process_wall_seconds_delta": 81.30453889071941,
+      "observed_infer_time_ratio_before_over_after": 0.2747952684258417,
+      "interpretation": "Single fixed-order measured comparison; time ratio is not a repeatability claim"
+    },
+    "SPATIAL_FAST_minus_P1": {
+      "after": "SPATIAL_FAST",
+      "before": "P1",
+      "aggregate_delta": {
+        "tp": 3,
+        "fp": -29,
+        "fn": -3,
+        "predictions": -29,
+        "ignored_predictions": -3,
+        "f1": 0.12862068965517237
+      },
+      "score_delta": {
+        "accuracy_out_of_75": 11.622287521237297,
+        "performance_out_of_25": -9.551020408163266,
+        "total_out_of_100": 2.071267113074029,
+        "conservative_total_including_prepare": 1.4595317115625193
+      },
+      "per_angle_delta": [
+        {
+          "angle": "0度",
+          "tp": 7,
+          "fp": -9,
+          "fn": -7,
+          "f1": 0.3300236406619385,
+          "accuracy_points": 8.250591016548464
+        },
+        {
+          "angle": "45度",
+          "tp": -4,
+          "fp": -12,
+          "fn": 4,
+          "f1": 0.03682864450127876,
+          "accuracy_points": 0.92071611253197
+        },
+        {
+          "angle": "90度",
+          "tp": 0,
+          "fp": -8,
+          "fn": 0,
+          "f1": 0.0980392156862745,
+          "accuracy_points": 2.4509803921568647
+        }
+      ],
+      "official_timing_seconds_delta": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 38.89999999999999,
+        "total_sec": 40.49999999999999
+      },
+      "infer_fps_delta": -39.3,
+      "child_process_wall_seconds_delta": 40.6953010391444,
+      "observed_infer_time_ratio_before_over_after": 0.4370477568740955,
+      "interpretation": "Single fixed-order measured comparison; time ratio is not a repeatability claim"
+    },
+    "TRAJECTORY_minus_P1": {
+      "after": "TRAJECTORY",
+      "before": "P1",
+      "aggregate_delta": {
+        "tp": 7,
+        "fp": -23,
+        "fn": -7,
+        "predictions": -18,
+        "ignored_predictions": -2,
+        "f1": 0.13086956521739135
+      },
+      "score_delta": {
+        "accuracy_out_of_75": 11.316161988665762,
+        "performance_out_of_25": 0.0,
+        "total_out_of_100": 11.316161988665769,
+        "conservative_total_including_prepare": 11.316161988665769
+      },
+      "per_angle_delta": [
+        {
+          "angle": "0度",
+          "tp": 7,
+          "fp": -7,
+          "fn": -7,
+          "f1": 0.29787234042553196,
+          "accuracy_points": 7.4468085106383
+        },
+        {
+          "angle": "45度",
+          "tp": 2,
+          "fp": -9,
+          "fn": -2,
+          "f1": 0.11040723981900458,
+          "accuracy_points": 2.7601809954751175
+        },
+        {
+          "angle": "90度",
+          "tp": -2,
+          "fp": -7,
+          "fn": 2,
+          "f1": 0.0443668993020937,
+          "accuracy_points": 1.1091724825523421
+        }
+      ],
+      "official_timing_seconds_delta": {
+        "prepare_sec": -0.09999999999999987,
+        "engine_build_sec": 0.0,
+        "infer_sec": 3.400000000000002,
+        "total_sec": 3.299999999999997
+      },
+      "infer_fps_delta": -7.0,
+      "child_process_wall_seconds_delta": 3.3550690729171038,
+      "observed_infer_time_ratio_before_over_after": 0.8988095238095237,
+      "interpretation": "Single fixed-order measured comparison; time ratio is not a repeatability claim"
+    },
+    "SPATIAL_FAST_minus_SPATIAL_PARENT": {
+      "after": "SPATIAL_FAST",
+      "before": "SPATIAL_PARENT",
+      "aggregate_delta": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "predictions": 0,
+        "ignored_predictions": 0,
+        "f1": 0.0
+      },
+      "score_delta": {
+        "accuracy_out_of_75": 0.0,
+        "performance_out_of_25": 5.534693877551021,
+        "total_out_of_100": 5.534693877551021,
+        "conservative_total_including_prepare": 5.161293952199799
+      },
+      "per_angle_delta": [
+        {
+          "angle": "0度",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "accuracy_points": 0.0
+        },
+        {
+          "angle": "45度",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "accuracy_points": 0.0
+        },
+        {
+          "angle": "90度",
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "f1": 0.0,
+          "accuracy_points": 0.0
+        }
+      ],
+      "official_timing_seconds_delta": {
+        "prepare_sec": 0.20000000000000018,
+        "engine_build_sec": 0.0,
+        "infer_sec": -40.80000000000001,
+        "total_sec": -40.60000000000001
+      },
+      "infer_fps_delta": 11.3,
+      "child_process_wall_seconds_delta": -40.60923785157502,
+      "observed_infer_time_ratio_before_over_after": 1.5904486251808974,
+      "interpretation": "Single fixed-order measured comparison; time ratio is not a repeatability claim"
+    },
+    "TRAJECTORY_minus_SPATIAL_FAST": {
+      "after": "TRAJECTORY",
+      "before": "SPATIAL_FAST",
+      "aggregate_delta": {
+        "tp": 4,
+        "fp": 6,
+        "fn": -4,
+        "predictions": 11,
+        "ignored_predictions": 1,
+        "f1": 0.002248875562218977
+      },
+      "score_delta": {
+        "accuracy_out_of_75": -0.3061255325715351,
+        "performance_out_of_25": 9.551020408163266,
+        "total_out_of_100": 9.24489487559174,
+        "conservative_total_including_prepare": 9.85663027710325
+      },
+      "per_angle_delta": [
+        {
+          "angle": "0度",
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "f1": -0.032151300236406555,
+          "accuracy_points": -0.8037825059101635
+        },
+        {
+          "angle": "45度",
+          "tp": 6,
+          "fp": 3,
+          "fn": -6,
+          "f1": 0.07357859531772581,
+          "accuracy_points": 1.8394648829431475
+        },
+        {
+          "angle": "90度",
+          "tp": -2,
+          "fp": 1,
+          "fn": 2,
+          "f1": -0.053672316384180796,
+          "accuracy_points": -1.3418079096045226
+        }
+      ],
+      "official_timing_seconds_delta": {
+        "prepare_sec": -1.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": -35.49999999999999,
+        "total_sec": -37.199999999999996
+      },
+      "infer_fps_delta": 32.3,
+      "child_process_wall_seconds_delta": -37.34023196622729,
+      "observed_infer_time_ratio_before_over_after": 2.0565476190476186,
+      "interpretation": "Single fixed-order measured comparison; time ratio is not a repeatability claim"
+    }
+  },
+  "historical_reference": {
+    "counts": {
+      "tp": 78,
+      "fp": 11,
+      "fn": 14
+    },
+    "accuracy_out_of_75": 64.45684523809524,
+    "source": {
+      "path": "D:\\mCloudDownload\\experiments\\20261104_full_chain_rebuild\\runs\\replay_v001\\public15\\full\\public_score.json",
+      "sha256": "2d98b20ad4c9f85f7b026ffb45c285ef919535ef17dc3d77eb8e88fecb7f2579"
+    },
+    "semantics": "Fixed previous complete static public15 outputs; no old weights loaded or rerun; different batch and historical runtime so do not claim same-batch component attribution",
+    "current_accuracy_minus_historical": {
+      "P1": -18.96560618928423,
+      "SPATIAL_PARENT": -7.343318668046933,
+      "SPATIAL_FAST": -7.343318668046933,
+      "TRAJECTORY": -7.649444200618468
+    },
+    "infer_fps": null,
+    "speed_score": null,
+    "total_score": null,
+    "new_inference_runs": 0
+  },
+  "batch_wall_seconds": 259.9067354928702,
+  "source": {
+    "path": "experiments/20261104_spatial_runtime_cost/runs/public_evaluation_v001/summary.json",
+    "sha256": "514541b84e22710eb424e903acbcf5c8cf6e2b3b960b1903b6215fd8ec57179a"
+  },
+  "scoring_runs": 4,
+  "new_model_runs": 0,
+  "training_runs": 0,
+  "network_calls": 0,
+  "protected33_used": false,
+  "interpretation": [
+    "Public15 is exposed development regression, not hidden official result or independent validation.",
+    "Trajectory is the complete 2D event chain, not P1 or a deletion-only filter.",
+    "Single fixed-order runs; measured speed improvement is not a repeatability guarantee.",
+    "Spatial pipeline uses the same event weights; output/reference equality does not assert saved full3D array identity.",
+    "Historical static accuracy and counts only; no historical speed or total-score substitution."
+  ],
+  "parent_fast_reference_detail": {
+    "keypoint_xy_max_difference_pixels": 0.14630801091072954,
+    "reference_status_equal_videos": 15,
+    "selected_reference_frame_equal_videos": 15,
+    "selected_event_frame_xy_and_order_equal": true,
+    "numeric_fields": {
+      "H_plane_to_image": {
+        "comparison_entries": 576,
+        "maximum_absolute_difference": 0.020877055960056623
+      },
+      "extra_residuals_px": {
+        "comparison_entries": 504,
+        "maximum_absolute_difference": 0.032479851325820874
+      },
+      "keypoints_xy": {
+        "comparison_entries": 1404,
+        "maximum_absolute_difference": 0.14630801091072954
+      },
+      "raw_peak": {
+        "comparison_entries": 572,
+        "maximum_absolute_difference": 0.000244140625
+      },
+      "raw_keypoints_xy": {
+        "comparison_entries": 1144,
+        "maximum_absolute_difference": 0.14630801091072954
+      }
+    },
+    "per_video_reference": [
+      {
+        "video_id": "v000001",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 31
+      },
+      {
+        "video_id": "v000010",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 115
+      },
+      {
+        "video_id": "v000019",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 89
+      },
+      {
+        "video_id": "v000028",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 75
+      },
+      {
+        "video_id": "v000037",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 71
+      },
+      {
+        "video_id": "v000038",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 98
+      },
+      {
+        "video_id": "v000047",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "unavailable",
+        "selected_frame": null
+      },
+      {
+        "video_id": "v000057",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "unavailable",
+        "selected_frame": null
+      },
+      {
+        "video_id": "v000066",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "unavailable",
+        "selected_frame": null
+      },
+      {
+        "video_id": "v000075",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "unavailable",
+        "selected_frame": null
+      },
+      {
+        "video_id": "v000085",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 104
+      },
+      {
+        "video_id": "v000094",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "unavailable",
+        "selected_frame": null
+      },
+      {
+        "video_id": "v000095",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 110
+      },
+      {
+        "video_id": "v000106",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 95
+      },
+      {
+        "video_id": "v000117",
+        "status_equal": true,
+        "selected_frame_equal": true,
+        "status": "available",
+        "selected_frame": 89
+      }
+    ],
+    "interpretation": "Final selected frame/XY/order and reference choice/status agree; table keypoint and geometry numerics differ. This supports measured output equivalence on this batch, not strict internal numerical equivalence or a causal account of GPU drift."
+  }
+}
