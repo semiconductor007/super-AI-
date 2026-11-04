@@ -1,0 +1,53 @@
+本批固定范围
+公开15段/2109原生帧，P1/AUTO2一次、空间事件完整Solution一次；两臂用原官方GPU解码/runner。
+候选在EOF额外CPU读取原视频取桌面/3D证据；这部分计入实际推理耗时。
+不训练、不运行保护33、不改默认入口、不提交比赛。本批预计开机10–15分钟，仅估计。
+
+最终包
+experiments/20261104_event_expert_fusion/runs/packet_v002/full_runtime_public15_v001.zip
+SHA256: 68fb42fdf4476ed9564baebc4224db42343e3055aec9503b6a4007d6640312f7
+58103532字节。160个归档成员加4项明确复用权重；完整运行资产164项。
+packet_v001保留为早期准备证据；其清单布局未适配已有transport，不部署它。
+
+用户通知开机后，从 D:\mCloudDownload 启动既有传输流程的本轮配置：
+& 'C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/e06-segmentation-env310/python.exe' -u -B experiments/20261104_event_expert_fusion/code/full_runtime_transport.py --packet experiments/20261104_event_expert_fusion/runs/packet_v002
+
+只在内存中的密码提示处输入凭据；不保存到文件、命令参数或日志。
+连接成功后逐条输入：
+preflight
+检查已取回的服务器AGENTS、STATUS当前活动、git和GPU/相关PID；存在新活动先协调。
+deploy
+必须看到deployed:true；仅上传已封装文件、核验SHA并运行无模型计划检查。
+launch
+必须看到实际后台PID。既有launcher保留日志、PID、退出码，1800秒上限；各臂600秒上限。
+本轮实际运行前只执行一次两任务官方完整性/环境检查；明确复用的4个权重和engine逐SHA核对。
+约2–3分钟后再输入poll，避免短间隔重复检查；未完成时按实际进度延长间隔。
+poll
+看到实际launcher_exit_code且进程退出后输入：
+collect
+必须看到collection_verified；证据归档及所有回收成员SHA验证通过后输入：
+close
+检查无遗留GPU工作并提醒用户可关机。不会自行关闭实例。
+
+固定服务器工作目录
+/mnt/storage/experiments/20261104_event_expert_fusion/server_batches/public15_v001
+执行命令由packet_v002/job.json固定：
+python -u -B bundle/code/server_full_runtime_batch.py --bundle-root bundle --output runs/public15_v001 --execute
+
+资产来源、SHA和待实机核验项
+packet_v002/job.json、receipt.json及bundle/data/full_runtime_plan.json列出所有路径。
+大权重只从旧public_v001中的ball/player与旧reference_v001中的table/lifting明确路径复制。
+缺失时报告具体文件；不得另找替代模型、重建环境或自动重跑。
+
+回收后才评分
+比较口径已冻结在analysis/public_comparison_plan_v001.json，随最终包带一份副本。
+评分器：experiments/20261103_public15_baseline/code/frozen_scorer.py
+SHA256: 2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5
+使用现有公开manifest/GT及实际收回的两臂predictions.jsonl、run_status.json，分别运行评分器。
+实际回收目录由collect返回，形如：
+experiments/20261104_event_expert_fusion/runs/server_full_runtime_v001/collection_<实际时间>/extracted/runs/public15_v001/P1
+另一路将P1替换为SPATIAL；新评分写入本实验新的独立评估目录。
+评分CLI参数依次为 --manifest <冻结manifest> --gt <冻结公开GT> --predictions <实际预测> --run-status <实际状态> --output <新评分JSON>。
+报告三角度准确性、真实推理FPS/准备/总耗时、资源与空间分阶段耗时。
+旧完整static只引用已有public15固定输出和记录：78TP/11FP/14FN，准确性64.456845/75。
+旧记录是不同批次能力参照，不重跑受限旧权重，不把它当成本批同流模块收益。

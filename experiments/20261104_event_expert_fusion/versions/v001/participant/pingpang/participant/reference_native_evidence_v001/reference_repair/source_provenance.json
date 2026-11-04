@@ -1,0 +1,22 @@
+{
+  "schema": "reference_repair_source_provenance.v1",
+  "legacy_source": {
+    "path": "experiments/20261103_native_dual_evidence/versions/evidence_v001/participant/pingpang/participant/native_dual_evidence_v001/vendor/g1/quality.py",
+    "copied_to": "_legacy_quality.py",
+    "sha256": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+    "copy_mode": "exact bytes, unchanged"
+  },
+  "protocol_path": "data/reference_repair_protocol_v001.json",
+  "protocol_sha256": "83ed272755b6c17182a4ac691a3e14861689c7be6f26570ca52fc4ef6b7d2e78",
+  "runtime_python_files": {
+    "__init__.py": "79eb8b612a99109d81ab3bca820cecb49af2d70dce3ed89b2f51aa47dcc08c0f",
+    "_legacy_quality.py": "5b3879480982e753d1ecc88fdcd2b746d926d203a767c6167eeebf2366573e6c",
+    "geometry.py": "3493505c25901ab15bf021f91279a9698f3e2eeb9f6381b3ee6821977e9b7424"
+  },
+  "external_runtime_dependencies": [
+    "numpy",
+    "opencv-python"
+  ],
+  "no_model_or_old_solution_import": true,
+  "next_integration": "A later standalone evidence entry may package the already-frozen native_dual_evidence_v001 sibling plus this small module. It must explicitly pass effective_visibility to lifting only after usable=True; no experiments/ external runtime import is required."
+}

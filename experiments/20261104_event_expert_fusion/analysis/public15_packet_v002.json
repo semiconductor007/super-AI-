@@ -1,0 +1,204 @@
+{
+  "schema": "public15_runtime_packet_preparation.v2",
+  "completed": true,
+  "previous_packet": "packet_v001 retained; manifest layout was adjusted before any deployment to match unchanged transport",
+  "receipt": {
+    "completed": true,
+    "archive": "D:\\mCloudDownload\\experiments\\20261104_event_expert_fusion\\runs\\packet_v002\\full_runtime_public15_v001.zip",
+    "archive_bytes": 58103532,
+    "archive_sha256": "68fb42fdf4476ed9564baebc4224db42343e3055aec9503b6a4007d6640312f7",
+    "files": 164,
+    "reused_assets": [
+      {
+        "path": "version/participant/basketball/participant/weights/player.onnx",
+        "bytes": 10151850,
+        "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+      },
+      {
+        "path": "version/participant/pingpang/participant/weights/ball.onnx",
+        "bytes": 5318190,
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+      },
+      {
+        "path": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+        "bytes": 99028986,
+        "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt"
+      },
+      {
+        "path": "version/participant/pingpang/participant/weights/public/uplifting_ours.pt",
+        "bytes": 8328966,
+        "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/uplifting_ours.pt"
+      }
+    ],
+    "payload_manifest_sha256": "aa01e8489d85fea51e8e25435479b65faa6825573227dc7abeb24968229dd8a8",
+    "plan_sha256": "616673b4a13780e8270703677e966a356b67fc0f3146d6cf55464ec092af7400",
+    "server_base": "/mnt/storage/experiments/20261104_event_expert_fusion/server_batches/public15_v001",
+    "execute_command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/server_full_runtime_batch.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/public15_v001",
+      "--execute"
+    ],
+    "launcher_timeout_seconds": 1800,
+    "launch_policy": "After user startup and server AGENTS/STATUS/task checks; detached process with PID, log, exit file",
+    "server_connections": 0,
+    "model_calls": 0,
+    "scoring_runs": 0,
+    "local_plan_only_exit_code": 0
+  },
+  "job": {
+    "server_base": "/mnt/storage/experiments/20261104_event_expert_fusion/server_batches/public15_v001",
+    "archive_local_path": "experiments/20261104_event_expert_fusion/runs/packet_v002/full_runtime_public15_v001.zip",
+    "archive_bytes": 58103532,
+    "archive_sha256": "68fb42fdf4476ed9564baebc4224db42343e3055aec9503b6a4007d6640312f7",
+    "verify_command": [
+      "python",
+      "-B",
+      "code/server_full_runtime_batch.py",
+      "--bundle-root",
+      ".",
+      "--output",
+      "../deploy_plan_only"
+    ],
+    "execute_command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/server_full_runtime_batch.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/public15_v001",
+      "--execute"
+    ],
+    "status_paths": [
+      "runs/public15_v001/batch_receipt.json"
+    ],
+    "timeout_seconds": 1800
+  },
+  "plan": {
+    "schema": "spatial_full_runtime_public15.v1",
+    "created_at_utc": "2026-11-04T13:02:10.799242+00:00",
+    "arms": {
+      "P1": "participant.p1_pts_parallel:Solution",
+      "SPATIAL": "participant.event_expert_fusion_v001.solution:Solution"
+    },
+    "arm_order": [
+      "P1",
+      "SPATIAL"
+    ],
+    "decoder": "gpu",
+    "runs_per_arm": 1,
+    "video_ids": [
+      "v000001",
+      "v000010",
+      "v000019",
+      "v000028",
+      "v000037",
+      "v000038",
+      "v000047",
+      "v000057",
+      "v000066",
+      "v000075",
+      "v000085",
+      "v000094",
+      "v000095",
+      "v000106",
+      "v000117"
+    ],
+    "expected": {
+      "videos": 15,
+      "frames": 2109
+    },
+    "head_assets": {
+      "spatial.pt": "1bd8c8f5499d89910b578b3a3e65710fbaeb7e74ced833601dbac21d9988f470",
+      "spatial_normalization.json": "2ead7856a3f46cc66bde3eceb43c8a3a765329c3e49e7e88fa3debd7313590b5"
+    },
+    "engine": {
+      "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a"
+    },
+    "per_arm_seconds": 600,
+    "launcher_seconds": 1800,
+    "estimated_open_minutes": [
+      10,
+      15
+    ],
+    "estimate_basis": "First complete spatial runtime; extrapolation from dense121 evidence, not a measured guarantee",
+    "model_runs": 2,
+    "training_runs": 0,
+    "GT_read": false,
+    "protected33_used": false,
+    "inputs": "Exposed official public15 regression; no independent generalization claim",
+    "runtime": "Original official runner; stable P1/AUTO2 vs spatial/source model with clean 3D and full 2D fallback",
+    "spatial_rgb": "One explicit original-video CPU RGB24 re-decode at EOF; this work counts in official inference",
+    "timing": {
+      "primary": "Official inference FPS/prepare/infer/total, plus complete child process wall",
+      "stages": "Spatial decode-validation-cache, table, registration, lifting, event decisions per video",
+      "resources": "Existing one-second process-tree RSS and GPU0 device-wide samples, not exact allocation peak",
+      "comparison": "P1 then SPATIAL once; descriptive cost observation, no engineering speedup claim"
+    },
+    "failure": "Stop first failed source/exit/integrity/format/coverage gate; retain output; no automatic retry",
+    "engine_policy": "Reuse exact existing engine; log monitor rejects rebuild/decoder fallback; unchanged framework can begin work before termination",
+    "official_parent_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+    "official_parent_files": 57,
+    "dependency_manifest_sha256": "db14d51d9ea83419148075f8dd4d8b8ad65b151ab56c72beb83e3e5ea5111fe8",
+    "deployment_fit_receipt_sha256": "bf5f579e5f851cddfae182d3281496184488cead3be418423279b9e67f8ba140"
+  },
+  "local_validation": {
+    "archive_crc_and_packed_member_hashes": "passed",
+    "assembled164_files_hashes": "passed",
+    "fresh_unpack160_files_plus4_declared_external_assets": "passed",
+    "assembled_plan_only": {
+      "completed": false,
+      "execute_requested": false,
+      "model_runs_started": 0,
+      "started_at_utc": "2026-11-04T13:02:16.555696+00:00",
+      "arms": [],
+      "GT_read": false,
+      "protected33_used": false,
+      "training_runs": 0,
+      "scoring_runs": 0,
+      "plan_validated": true,
+      "exit_code": 0,
+      "finished_at_utc": "2026-11-04T13:02:17.515715+00:00",
+      "batch_wall_seconds": 0.9594020000076853
+    },
+    "fresh_unpack_plan_only": {
+      "completed": false,
+      "execute_requested": false,
+      "model_runs_started": 0,
+      "started_at_utc": "2026-11-04T13:02:28.857337+00:00",
+      "arms": [],
+      "GT_read": false,
+      "protected33_used": false,
+      "training_runs": 0,
+      "scoring_runs": 0,
+      "plan_validated": true,
+      "exit_code": 0,
+      "finished_at_utc": "2026-11-04T13:02:29.759973+00:00",
+      "batch_wall_seconds": 0.9020359000132885
+    },
+    "transport_configuration_and_archive_check_exit_code": 0,
+    "official_integrity": "Both tasks passed in packet_v001; original57 assets unchanged in final packet, no repeated check required",
+    "model_calls": 0,
+    "network_calls": 0
+  },
+  "source_sha256": {
+    "code/prepare_full_runtime_batch.py": "9a1976483e727a2a957beb9b5176053942897762e9aae7d7f07d64561b7d8df2",
+    "code/server_full_runtime_batch.py": "c13c8b7ee39ccfba0876982421c9e06671503aa0f957b95be2eb9804b12e24f3",
+    "code/full_runtime_transport.py": "77e89e56864d3376d996ce432ff3b4a10c88bde6034a66f47bc4c7c94eb83651",
+    "code/full_runtime_runbook.txt": "a14bdb692eb76bd7b415b7e9b5d322a8f1fc7771da7d0968ab1a5ef2245107ba",
+    "analysis/public_comparison_plan_v001.json": "9c6dc0013432bdccf0d520fce009f71925e74d07be78294b116e279729df38ce"
+  }
+}

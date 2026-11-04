@@ -1,0 +1,49 @@
+{
+  "schema": "event_expert_fusion_protocol.v1",
+  "date": "2026-11-04",
+  "question": "Can the preserved trajectory-only event model and the spatial/source model recover complementary contacts on one shared candidate pool?",
+  "data": {
+    "dataset": "experiments/20261104_spatial_event_context/runs/dataset_v001",
+    "videos": 121,
+    "candidate_rows": 9046,
+    "source_folds": 10,
+    "protected33": false,
+    "public15_scored_or_fitted": false,
+    "annotation_scope": "Existing source-declared full-video timeline with frozen exclusions; provisional development evaluation, not independent testing"
+  },
+  "experts": {
+    "trajectory": "experiments/20261104_event_decision_rebuild/runs/lofo_v001",
+    "spatial": "experiments/20261104_spatial_event_context/runs/lofo_v001",
+    "weights": "Original fixed epoch80 checkpoint and normalization for the same held-out family in each expert",
+    "fit_runs": 0,
+    "shared_pool": "Both experts evaluate all9046 real observed positions; the trajectory expert receives only its original15x23 and44-dimensional features",
+    "extra580": "Evaluated by the original held-out-family trajectory checkpoint without fitting or relabeling",
+    "missing_geometry": "Trajectory inference remains active; spatial model consumes its normal missing masks and source features, including when all geometry is absent"
+  },
+  "fusion": {
+    "operation": "Arithmetic mean of corresponding three-class softmax probabilities before any event selection",
+    "weights": [0.5, 0.5],
+    "classes": ["table_contact", "racket_hit", "background"],
+    "calibration": "No temperature fitting or calibrated-probability claim",
+    "source_specific_rules": false,
+    "parameter_or_threshold_search": false,
+    "final_selection": "Same strict table-class winner, log probability margin and0.08-second weighted interval selection",
+    "native_coordinates": "Selected original detector frame, actual PTS and XY unchanged"
+  },
+  "evaluation": {
+    "new_primary": "equal_probability_fusion",
+    "same_pool_controls": ["trajectory_expanded_pool", "spatial_expanded_pool"],
+    "fixed_controls": ["P1", "previous trajectory-only full pool8466", "previous spatial full pool9046"],
+    "primary_metric": "Strict time interval F1 across complete121 timeline, plus per-source changes",
+    "secondary": "40ms diagnostic, matched event recovery/loss, inference component cost",
+    "no_score_driven_followup_variants_in_this_round": true,
+    "continuation": "Assess whole-chain net gain, source changes and costs; preserve both components even if this fixed fusion needs redesign",
+    "stable_adoption": "Separate full-video runtime, coordinate regression and measured official timing decision"
+  },
+  "next_integration": {
+    "local_first": true,
+    "official_files_or_default_modified": false,
+    "server_use": "Only after concrete runtime batch preparation and user startup notification",
+    "full121_deployment_fit": "Only after choosing a research runtime from this fixed comparison, with no train-set score claim"
+  }
+}

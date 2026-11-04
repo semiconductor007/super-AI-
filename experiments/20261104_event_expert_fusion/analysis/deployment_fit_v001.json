@@ -1,0 +1,54 @@
+{
+  "fit": {
+    "training_events": 1080,
+    "training_background_rows": 5874,
+    "normalization_rows": 8627,
+    "permitted_training_videos": 121,
+    "videos_with_normalization_rows": 120,
+    "training_fits": 1,
+    "final_full121_fit": true,
+    "epochs": 80,
+    "seed": 20261103,
+    "optimizer_steps": 1360,
+    "fit_seconds": 43.94110409999848,
+    "parameters": 16838,
+    "evaluation_runs": 0,
+    "training_set_score_runs": 0,
+    "protected33_used": false,
+    "model_sha256": "1bd8c8f5499d89910b578b3a3e65710fbaeb7e74ced833601dbac21d9988f470",
+    "normalization_sha256": "2ead7856a3f46cc66bde3eceb43c8a3a765329c3e49e7e88fa3debd7313590b5",
+    "membership_sha256": "30ebf718565df848a6079e91aad6e6e05c5bb0467ef669f3e283732725cd428c",
+    "epoch_log_sha256": "c507a1c93eecc69a24791559bb3b9889d2709fd20b651d3b9a3aab8b609f0f69"
+  },
+  "run_status": {
+    "started_utc": "2026-11-04T12:54:03.861867+00:00",
+    "pid": 180368,
+    "command": [
+      "experiments/20261104_event_expert_fusion/code/train_full_spatial.py",
+      "--output",
+      "experiments/20261104_event_expert_fusion/runs/full121_spatial_v001"
+    ],
+    "completed": true,
+    "exit_code": 0,
+    "fits_completed": 1,
+    "evaluation_runs": 0,
+    "fit_seconds": 43.94110409999848,
+    "finished_utc": "2026-11-04T12:54:53.288298+00:00",
+    "wall_seconds": 49.426312399999006
+  },
+  "assets": [
+    {
+      "path": "versions/v001/participant/pingpang/participant/weights/event_expert_final_v001/spatial.pt",
+      "source": "experiments/20261104_event_expert_fusion/runs/full121_spatial_v001/model.pt",
+      "bytes": 72392,
+      "sha256": "1bd8c8f5499d89910b578b3a3e65710fbaeb7e74ced833601dbac21d9988f470"
+    },
+    {
+      "path": "versions/v001/participant/pingpang/participant/weights/event_expert_final_v001/spatial_normalization.json",
+      "source": "experiments/20261104_event_expert_fusion/runs/full121_spatial_v001/normalization.json",
+      "bytes": 8347,
+      "sha256": "2ead7856a3f46cc66bde3eceb43c8a3a765329c3e49e7e88fa3debd7313590b5"
+    }
+  ],
+  "interpretation": "One fixed full-development deployment fit; no evaluation, distinct from held-out-source OOF weights"
+}

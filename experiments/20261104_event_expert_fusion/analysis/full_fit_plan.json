@@ -1,0 +1,148 @@
+{
+  "schema": "full121_spatial_deployment_fit.v1",
+  "created_utc": "2026-11-04T12:53:34.045483+00:00",
+  "purpose": "Fit the already selected spatial event model once for the full runtime bridge",
+  "selected_research_model": "spatial_event_context_v001, prior ten-source OOF configuration",
+  "decision": "Fixed equal-probability fusion did not improve the selected spatial model; no new fusion variant",
+  "selection_evidence": [
+    "experiments/20261104_event_expert_fusion/runs/oof_v001/report.json",
+    "experiments/20261104_spatial_event_context/runs/lofo_v001/report.json"
+  ],
+  "preserves_oof_comparison": true,
+  "final_full121_fit": true,
+  "protected33_used": false,
+  "public15_used": false,
+  "evaluation_runs": 0,
+  "training_set_score_runs": 0,
+  "output_names": {
+    "model": "model.pt",
+    "normalization": "normalization.json"
+  },
+  "deployment_names": {
+    "model": "weights/event_expert_final_v001/spatial.pt",
+    "normalization": "weights/event_expert_final_v001/spatial_normalization.json"
+  },
+  "interpretation": "Deployment weights are not OOF weights; no independent accuracy is measured in this fit",
+  "dataset": "experiments/20261104_spatial_event_context/runs/dataset_v001",
+  "counts": {
+    "development_videos": 121,
+    "candidate_videos": 120,
+    "zero_candidate_video_ids": [
+      "21_004"
+    ],
+    "candidates": 9046,
+    "bags": 1080,
+    "bag_kinds": {
+      "table_contact": 597,
+      "racket_hit": 483
+    },
+    "bag_member_rows": 2753,
+    "background_rows": 5874,
+    "normalization_rows": 8627,
+    "excluded_rows": 419,
+    "normalization_videos": 120,
+    "optimizer_steps": 1360
+  },
+  "input_sha256": {
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/manifest.json": "d97e9313e0473ab60a58fe41358898196cff1c6cfaaf5ff2f6243c79cbdde65b",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/features.npz": "d44380fb08bf58ea27def5fb5c7ee837a83ec865e34b1cc429328d3e005113ea",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/index.jsonl": "4ab85d3d832f72c1af07c854bd385bfe67a0c032ccf33ea9ef9e2e8845b81e68",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/supervision.json": "d9fdb23e2f0e9080d967447d29dd86d30dacea2e469dc900cb1a345e7e78b991",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/folds.json": "c27d3bfcd41df52eaa1d58d74dd232a104315fcfafd83658c07cc1a49fd2c745",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261102_research_foundation/data/protected_videos.json": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+  },
+  "source_sha256": {
+    "experiments/20261104_event_expert_fusion/code/train_full_spatial.py": "c0128e12bd92eda99c3c7f1521df0013952fd645addfce26f1fb007d29b8bd93",
+    "experiments/20261104_event_expert_fusion/protocol.json": "6f9cb31b84ebb5c8d0efedd3ebfc33a18fb2b5195dfe76563d3fe34a8cb381e6",
+    "experiments/20261104_event_decision_rebuild/protocol.json": "08f79c80bcd4d31ba8e8dc7cbd45adf4e89230377ac47db7267fc429e20b1440",
+    "experiments/20261104_spatial_event_context/protocol.json": "316b6713ce80c644fb9c0698d06811ec19930f1d9c408bd86826b9d256bfb098",
+    "experiments/20261104_spatial_event_context/code/train_spatial_events.py": "b73d6c130b787d9f83bae270ce93610bed4d4dee3960df04178d7592dc8135ae",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/spatial_event_context_v001/model.py": "4c3598702508088f17ec3fbd3ea8b60a328a0456204fb14064b1170b0d552eb5",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/spatial_event_context_v001/normalization.py": "764631a7f43bf4a87bdc17d8f49ea7b334724fde32c44636226eae8769781db3",
+    "experiments/20261104_event_expert_fusion/versions/v001/participant/pingpang/participant/spatial_event_context_v001/features.py": "2cc2b3e8eb2f5c24e5b856b2d3f3c2fa595e27c9b001fd5f5dd32dc31f1a9700"
+  },
+  "configuration": {
+    "training": {
+      "fits": 1,
+      "epochs": 80,
+      "seed": 20261103,
+      "event_batch_size": 64,
+      "device": "cpu",
+      "torch_threads": 2,
+      "torch_interop_threads": 1,
+      "checkpoint": "fixed final epoch80",
+      "early_stopping": false,
+      "search": false
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001
+    },
+    "model": {
+      "sequence": [
+        15,
+        23
+      ],
+      "temporal_channels": 32,
+      "dilations": [
+        1,
+        2,
+        4
+      ],
+      "trajectory_columns": 44,
+      "context_columns": 28,
+      "context_masks": 28,
+      "summary_input_columns": 100,
+      "mlp_hidden": 64,
+      "classes": [
+        "table_contact",
+        "racket_hit",
+        "background"
+      ],
+      "parameters": 16838,
+      "logits_combination": "mean",
+      "from_scratch": true
+    },
+    "context_names": [
+      "reference_available",
+      "reference_repaired",
+      "registration_available",
+      "table_ray_u",
+      "table_ray_v",
+      "table_ray_edge_margin",
+      "table_support_fraction",
+      "table_residual_limit_ratio",
+      "registration_error_height_fraction",
+      "model_computed",
+      "model_center_x_normalized",
+      "model_center_y_normalized",
+      "model_bottom_center_m",
+      "model_bottom_min_m",
+      "model_center_above_min_m",
+      "model_pre_slope_mps",
+      "model_post_slope_mps",
+      "model_slope_change_mps",
+      "model_center_valley_depth_m",
+      "model_left_span_seconds",
+      "model_right_span_seconds",
+      "model_segment_max_gap_seconds",
+      "model_window_has_large_gap",
+      "source_p1_precooldown",
+      "source_p1_emitted",
+      "source_e03",
+      "source_localization",
+      "source_3d"
+    ],
+    "loss": "0.5 * mean whole-event marginal NLL + 0.5 * mean background CE",
+    "normalization": "Existing sequence/summary rules and masked context moments, fitted only on legal bag/background rows",
+    "checkpoint": "Fixed epoch80; no selection, early stopping, or evaluated checkpoint",
+    "evaluation_runs": 0,
+    "training_set_score_runs": 0,
+    "held_out_split": null
+  }
+}
