@@ -1,0 +1,33 @@
+{
+  "schema": "union_event_diagnosis_and_runtime.v1",
+  "date": "2026-11-05",
+  "objective": "Explain gains and false-positive cost of the fixed full2D union, then prepare the unchanged controls for real-video accuracy and runtime measurement",
+  "parent_commit": "89c77c051282b7254e7bb6deae2a5e2664b1c04a",
+  "data": {"development": 121, "source_folds": 10, "public15": "Exposed regression for the later real-video batch, not this diagnostic or fit", "protected33_used": false},
+  "diagnosis": {
+    "scope": "One pass over changes between existing window and union strict evaluations, with old complete2D and original timeline/observations/scores as evidence",
+    "identity": "Join predictions by video/native frame and matched events by event_id; reconcile added/removed/outcome transitions rather than treating net46FP as46new output frames",
+    "categories": "Report overlaps with labeled racket contact; duplicate within a matched table interval; near table interval boundary within40ms with signed offset; remaining evaluable background. Ambiguous/excluded stays excluded. Categories describe evidence, not proven visual causation",
+    "comparisons": "Recovered true contacts versus introduced FP: native observation continuity, window support, both models' table/racket/background scores and localization choices",
+    "constraints": "No new scoring, model inference, threshold sweep, fitted combiner, source-specific conditions or GT changes; inspect a bounded set of representative development samples only if needed",
+    "next_decision": "Use the diagnosis to decide whether a specific fusion change is justified; record any new hypothesis separately before evaluating it; do not require eliminating all FP before real-video comparison"
+  },
+  "deployment_fit": {
+    "count": 1, "model": "Unchanged event_window_v001", "dataset": "20261104_event_presence_location/runs/dataset_v001",
+    "epochs": 80, "seed": 20261103, "event_batch_size": 64, "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001,
+    "threads": 2, "interop_threads": 1, "normalization": "Only candidate rows used by legal training windows within development121",
+    "selection": "Fixed final epoch; no score-based checkpoint selection", "training_set_score": "Not reported as validation",
+    "old_model": "Reuse accepted full121 trajectory deployment weights; do not refit"
+  },
+  "runtime": {
+    "arms": ["previous complete2D", "new window model", "fixed late union"],
+    "reuse": "One detector stream, one candidate pool and one raw feature extraction; branch-specific normalization and small CPU models",
+    "unchanged_union": "Same prior protocol: union of already selected events, same-frame max raw log-margin with window tie preference, unchanged80ms selection",
+    "verification": "Reproduce fixed old/window/union OOF frame/PTS/XY on cached121 using matching held-out weights; no new scoring and no fullFPS claim from cache",
+    "official_files": "Unmodified; explicit candidate entries only"
+  },
+  "server": {"connect_now": false, "request_when": "Local preparation, weights, runtime verification and batch package complete", "budget": "Estimate after batch scope is ready"},
+  "spatial_work": "Paused by user",
+  "stable_reference": "Official plus P1/AUTO2 unchanged",
+  "submission": false
+}

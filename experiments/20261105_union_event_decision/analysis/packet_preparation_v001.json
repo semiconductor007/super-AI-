@@ -1,0 +1,40 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261105_union_event_decision\\runs\\packet_v001\\union_public15_v001.zip",
+  "archive_bytes": 58230793,
+  "archive_sha256": "ef6bc31d41b5b0d91204e0ed218a5492ccaf6ac536da2a50ece37b594c394d05",
+  "files": 179,
+  "reused_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    }
+  ],
+  "payload_manifest_sha256": "43d1220fb80360fd8ba8ce2d8437aa2267611755d81df840d27320e4cd4fcb20",
+  "plan_sha256": "9e68853d9b87463a985deb58ac3e9788960f12e1dbce79137e686e132bd59d51",
+  "server_base": "/mnt/storage/experiments/20261105_union_event_decision/server_batches/public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_union_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "local_plan_only_exit_code": 0
+}

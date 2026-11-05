@@ -1,0 +1,581 @@
+{
+  "schema": "fixed_union_change_diagnosis.v1",
+  "completed": true,
+  "generated_utc": "2026-11-05T02:03:55.264204+00:00",
+  "command": [
+    "experiments/20261105_union_event_decision/code/diagnose_union_changes.py"
+  ],
+  "counts": {
+    "added_frames": 117,
+    "removed_frames": 5,
+    "common_frames": 661,
+    "added_outcomes": {
+      "tp": 55,
+      "fp_in_evaluable_range": 47,
+      "unknown_excluded": 15
+    },
+    "removed_outcomes": {
+      "tp": 4,
+      "fp_in_evaluable_range": 1
+    },
+    "common_outcome_transitions": {
+      "fp_in_evaluable_range->fp_in_evaluable_range": 94,
+      "tp->tp": 531,
+      "unknown_excluded->unknown_excluded": 36
+    },
+    "recovered_events": 51,
+    "lost_events": 0,
+    "introduced_false_positive_frames": 47,
+    "removed_false_positive_frames": 1,
+    "net_false_positives": 46
+  },
+  "unchanged_saved_metrics": {
+    "union": {
+      "tp": 586,
+      "fp": 141,
+      "fn": 94,
+      "precision": 0.8060522696011004,
+      "recall": 0.861764705882353,
+      "f1": 0.8329779673063256
+    },
+    "window": {
+      "tp": 535,
+      "fp": 95,
+      "fn": 145,
+      "precision": 0.8492063492063492,
+      "recall": 0.7867647058823529,
+      "f1": 0.816793893129771
+    },
+    "old": {
+      "tp": 506,
+      "fp": 106,
+      "fn": 174,
+      "precision": 0.826797385620915,
+      "recall": 0.7441176470588236,
+      "f1": 0.7832817337461301
+    }
+  },
+  "introduced_fp": {
+    "count": 47,
+    "families": {
+      "family_00_14_18_23_24": 8,
+      "family_01_15_16": 14,
+      "family_05": 1,
+      "family_06_07_08_12": 9,
+      "family_10": 4,
+      "family_13": 7,
+      "family_19": 3,
+      "family_17_20": 1
+    },
+    "categories": {
+      "remaining_evaluable_background": 32,
+      "overlaps_labeled_racket": 8,
+      "duplicate_inside_table_interval": 1,
+      "near_table_interval_early": 4,
+      "near_table_interval_late": 2
+    },
+    "window_absence_reasons": {
+      "presence_rejected_background": 37,
+      "location_selects_another_frame": 3,
+      "presence_rejected_racket": 7
+    },
+    "old_output_assessments": {
+      "fp_in_evaluable_range": 47
+    },
+    "old_winning_classes": {
+      "table": 47
+    },
+    "center_window_winning_classes": {
+      "background": 36,
+      "table": 2,
+      "racket": 9
+    },
+    "best_support_window_winning_classes": {
+      "background": 37,
+      "table": 3,
+      "racket": 7
+    },
+    "native_80ms_reliability_break_count": 25,
+    "full_160ms_support_window_count": 35,
+    "old_table_log_margin": {
+      "count": 47,
+      "minimum": 0.011585703255119428,
+      "median": 1.9368334444891513,
+      "maximum": 9.169677743369771
+    },
+    "best_support_table_log_margin": {
+      "count": 47,
+      "minimum": -32.618774397351466,
+      "median": -8.389668466051898,
+      "maximum": 16.564113580796366
+    },
+    "center_detection_confidence": {
+      "count": 47,
+      "minimum": 0.7734375,
+      "median": 0.9052734375,
+      "maximum": 0.98828125
+    },
+    "maximum_window_span_ms": {
+      "count": 47,
+      "minimum": 0.0,
+      "median": 160.00000000000014,
+      "maximum": 160.00000000000014
+    }
+  },
+  "recovered_events": {
+    "count": 51,
+    "families": {
+      "family_00_14_18_23_24": 7,
+      "family_01_15_16": 6,
+      "family_05": 3,
+      "family_06_07_08_12": 14,
+      "family_10": 16,
+      "family_17_20": 1,
+      "family_19": 4
+    },
+    "categories": {
+      "recovered_table": 51
+    },
+    "window_absence_reasons": {
+      "presence_rejected_background": 47,
+      "location_selects_another_frame": 1,
+      "presence_rejected_racket": 3
+    },
+    "old_output_assessments": {
+      "tp": 51
+    },
+    "old_winning_classes": {
+      "table": 51
+    },
+    "center_window_winning_classes": {
+      "background": 48,
+      "table": 1,
+      "racket": 2
+    },
+    "best_support_window_winning_classes": {
+      "background": 47,
+      "table": 1,
+      "racket": 3
+    },
+    "native_80ms_reliability_break_count": 31,
+    "full_160ms_support_window_count": 42,
+    "old_table_log_margin": {
+      "count": 51,
+      "minimum": 0.024192320976224813,
+      "median": 2.240942230687574,
+      "maximum": 11.13157844451649
+    },
+    "best_support_table_log_margin": {
+      "count": 51,
+      "minimum": -28.772632626901835,
+      "median": -6.044974295662746,
+      "maximum": 29.26267051845362
+    },
+    "center_detection_confidence": {
+      "count": 51,
+      "minimum": 0.75439453125,
+      "median": 0.89306640625,
+      "maximum": 0.96923828125
+    },
+    "maximum_window_span_ms": {
+      "count": 51,
+      "minimum": 40.000000000000036,
+      "median": 160.00000000000014,
+      "maximum": 160.00000000000014
+    }
+  },
+  "fp_by_category": {
+    "duplicate_inside_table_interval": {
+      "count": 1,
+      "families": {
+        "family_05": 1
+      },
+      "categories": {
+        "duplicate_inside_table_interval": 1
+      },
+      "window_absence_reasons": {
+        "presence_rejected_background": 1
+      },
+      "old_output_assessments": {
+        "fp_in_evaluable_range": 1
+      },
+      "old_winning_classes": {
+        "table": 1
+      },
+      "center_window_winning_classes": {
+        "background": 1
+      },
+      "best_support_window_winning_classes": {
+        "background": 1
+      },
+      "native_80ms_reliability_break_count": 1,
+      "full_160ms_support_window_count": 1,
+      "old_table_log_margin": {
+        "count": 1,
+        "minimum": 5.6810417239383,
+        "median": 5.6810417239383,
+        "maximum": 5.6810417239383
+      },
+      "best_support_table_log_margin": {
+        "count": 1,
+        "minimum": -6.612416706377264,
+        "median": -6.612416706377264,
+        "maximum": -6.612416706377264
+      },
+      "center_detection_confidence": {
+        "count": 1,
+        "minimum": 0.96826171875,
+        "median": 0.96826171875,
+        "maximum": 0.96826171875
+      },
+      "maximum_window_span_ms": {
+        "count": 1,
+        "minimum": 159.9999999999966,
+        "median": 159.9999999999966,
+        "maximum": 159.9999999999966
+      }
+    },
+    "near_table_interval_early": {
+      "count": 4,
+      "families": {
+        "family_06_07_08_12": 3,
+        "family_01_15_16": 1
+      },
+      "categories": {
+        "near_table_interval_early": 4
+      },
+      "window_absence_reasons": {
+        "location_selects_another_frame": 1,
+        "presence_rejected_background": 3
+      },
+      "old_output_assessments": {
+        "fp_in_evaluable_range": 4
+      },
+      "old_winning_classes": {
+        "table": 4
+      },
+      "center_window_winning_classes": {
+        "table": 1,
+        "background": 3
+      },
+      "best_support_window_winning_classes": {
+        "table": 1,
+        "background": 3
+      },
+      "native_80ms_reliability_break_count": 4,
+      "full_160ms_support_window_count": 4,
+      "old_table_log_margin": {
+        "count": 4,
+        "minimum": 0.35773381004074645,
+        "median": 1.9295281595656815,
+        "maximum": 4.774097868363479
+      },
+      "best_support_table_log_margin": {
+        "count": 4,
+        "minimum": -10.989929193570838,
+        "median": -3.996569787408868,
+        "maximum": 16.564113580796366
+      },
+      "center_detection_confidence": {
+        "count": 4,
+        "minimum": 0.8525390625,
+        "median": 0.89501953125,
+        "maximum": 0.9345703125
+      },
+      "maximum_window_span_ms": {
+        "count": 4,
+        "minimum": 159.99999999999991,
+        "median": 160.00000000000003,
+        "maximum": 160.00000000000014
+      }
+    },
+    "near_table_interval_late": {
+      "count": 2,
+      "families": {
+        "family_13": 1,
+        "family_00_14_18_23_24": 1
+      },
+      "categories": {
+        "near_table_interval_late": 2
+      },
+      "window_absence_reasons": {
+        "presence_rejected_racket": 2
+      },
+      "old_output_assessments": {
+        "fp_in_evaluable_range": 2
+      },
+      "old_winning_classes": {
+        "table": 2
+      },
+      "center_window_winning_classes": {
+        "racket": 2
+      },
+      "best_support_window_winning_classes": {
+        "racket": 2
+      },
+      "native_80ms_reliability_break_count": 1,
+      "full_160ms_support_window_count": 1,
+      "old_table_log_margin": {
+        "count": 2,
+        "minimum": 3.293219069742836,
+        "median": 3.7134215404093807,
+        "maximum": 4.133624011075925
+      },
+      "best_support_table_log_margin": {
+        "count": 2,
+        "minimum": -10.681498528379102,
+        "median": -9.368445876569172,
+        "maximum": -8.055393224759241
+      },
+      "center_detection_confidence": {
+        "count": 2,
+        "minimum": 0.90576171875,
+        "median": 0.9130859375,
+        "maximum": 0.92041015625
+      },
+      "maximum_window_span_ms": {
+        "count": 2,
+        "minimum": 146.7333333333336,
+        "median": 153.36666666666687,
+        "maximum": 160.00000000000014
+      }
+    },
+    "overlaps_labeled_racket": {
+      "count": 8,
+      "families": {
+        "family_01_15_16": 2,
+        "family_10": 2,
+        "family_13": 1,
+        "family_00_14_18_23_24": 2,
+        "family_19": 1
+      },
+      "categories": {
+        "overlaps_labeled_racket": 8
+      },
+      "window_absence_reasons": {
+        "presence_rejected_background": 7,
+        "presence_rejected_racket": 1
+      },
+      "old_output_assessments": {
+        "fp_in_evaluable_range": 8
+      },
+      "old_winning_classes": {
+        "table": 8
+      },
+      "center_window_winning_classes": {
+        "background": 7,
+        "racket": 1
+      },
+      "best_support_window_winning_classes": {
+        "background": 7,
+        "racket": 1
+      },
+      "native_80ms_reliability_break_count": 6,
+      "full_160ms_support_window_count": 4,
+      "old_table_log_margin": {
+        "count": 8,
+        "minimum": 0.0999001479794791,
+        "median": 1.2016053739160162,
+        "maximum": 4.3359465720004176
+      },
+      "best_support_table_log_margin": {
+        "count": 8,
+        "minimum": -24.798797644756696,
+        "median": -11.85484165892376,
+        "maximum": -3.1757535762755174
+      },
+      "center_detection_confidence": {
+        "count": 8,
+        "minimum": 0.8134765625,
+        "median": 0.905029296875,
+        "maximum": 0.92431640625
+      },
+      "maximum_window_span_ms": {
+        "count": 8,
+        "minimum": 0.0,
+        "median": 153.36666666666676,
+        "maximum": 160.00000000000014
+      }
+    },
+    "remaining_evaluable_background": {
+      "count": 32,
+      "families": {
+        "family_00_14_18_23_24": 5,
+        "family_01_15_16": 11,
+        "family_06_07_08_12": 6,
+        "family_10": 2,
+        "family_13": 5,
+        "family_19": 2,
+        "family_17_20": 1
+      },
+      "categories": {
+        "remaining_evaluable_background": 32
+      },
+      "window_absence_reasons": {
+        "presence_rejected_background": 26,
+        "presence_rejected_racket": 4,
+        "location_selects_another_frame": 2
+      },
+      "old_output_assessments": {
+        "fp_in_evaluable_range": 32
+      },
+      "old_winning_classes": {
+        "table": 32
+      },
+      "center_window_winning_classes": {
+        "background": 25,
+        "racket": 6,
+        "table": 1
+      },
+      "best_support_window_winning_classes": {
+        "background": 26,
+        "racket": 4,
+        "table": 2
+      },
+      "native_80ms_reliability_break_count": 13,
+      "full_160ms_support_window_count": 25,
+      "old_table_log_margin": {
+        "count": 32,
+        "minimum": 0.011585703255119428,
+        "median": 1.8094887970320186,
+        "maximum": 9.169677743369771
+      },
+      "best_support_table_log_margin": {
+        "count": 32,
+        "minimum": -32.618774397351466,
+        "median": -7.629968411123,
+        "maximum": 9.80994033680214
+      },
+      "center_detection_confidence": {
+        "count": 32,
+        "minimum": 0.7734375,
+        "median": 0.90283203125,
+        "maximum": 0.98828125
+      },
+      "maximum_window_span_ms": {
+        "count": 32,
+        "minimum": 0.0,
+        "median": 160.00000000000014,
+        "maximum": 160.00000000000014
+      }
+    }
+  },
+  "recovered_prior_event_reasons": {
+    "presence_rejected_background": 43,
+    "location_chose_outside_interval": 2,
+    "presence_rejected_racket": 6
+  },
+  "recovered_legal_positive_windows": 29,
+  "recovered_full_reliable_interval": 29,
+  "representative_selection": "First two lexical FP identities per category and first four recovered events; a queue only, no visual adjudication performed",
+  "representative_queue": {
+    "duplicate_inside_table_interval": [
+      {
+        "video_id": "05_001",
+        "frame_id": 616,
+        "category": "duplicate_inside_table_interval"
+      }
+    ],
+    "near_table_interval_early": [
+      {
+        "video_id": "06_002",
+        "frame_id": 29,
+        "category": "near_table_interval_early"
+      },
+      {
+        "video_id": "07_004",
+        "frame_id": 187,
+        "category": "near_table_interval_early"
+      }
+    ],
+    "near_table_interval_late": [
+      {
+        "video_id": "13_004",
+        "frame_id": 69,
+        "category": "near_table_interval_late"
+      },
+      {
+        "video_id": "14_007",
+        "frame_id": 51,
+        "category": "near_table_interval_late"
+      }
+    ],
+    "overlaps_labeled_racket": [
+      {
+        "video_id": "01_007",
+        "frame_id": 43,
+        "category": "overlaps_labeled_racket"
+      },
+      {
+        "video_id": "10_003",
+        "frame_id": 82,
+        "category": "overlaps_labeled_racket"
+      }
+    ],
+    "remaining_evaluable_background": [
+      {
+        "video_id": "00_001",
+        "frame_id": 168,
+        "category": "remaining_evaluable_background"
+      },
+      {
+        "video_id": "01_004",
+        "frame_id": 71,
+        "category": "remaining_evaluable_background"
+      }
+    ],
+    "recovered_table": [
+      {
+        "video_id": "00_001",
+        "frame_id": 61,
+        "event_id": "REUSE_00_001_E0001_B01"
+      },
+      {
+        "video_id": "00_001",
+        "frame_id": 159,
+        "event_id": "REUSE_00_001_E0016_B09"
+      },
+      {
+        "video_id": "00_002",
+        "frame_id": 45,
+        "event_id": "REUSE_00_002_E0001_B01"
+      },
+      {
+        "video_id": "00_005",
+        "frame_id": 39,
+        "event_id": "REUSE_00_005_E0004_B03"
+      }
+    ]
+  },
+  "input_sha256": {
+    "experiments/20261105_union_event_decision/protocol.json": "d7ebd3488787b8c930fead48c63b3043246dfa3720588878a11676c7cdae22ce",
+    "experiments/20261104_event_presence_location/runs/complete_union_v001/strict.json": "b9355d67f8d3c33dbf3a15314f8ac1763173e1ed4e526180b5c46aed5086a437",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/evaluation/window_events/strict.json": "1eeaef34dfb426b6463c105eed5b19600f80465d2d8dfa8bcb4fd547d7558375",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/evaluation/full_pool/strict.json": "80cadcf8b3301ef4112be0365a221a4b698ad9aaf8c4c6fac9e344f515abe29c",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/oof_window_presence.jsonl": "f5cd66fb7060ff9b18013d86151cef3fff55db4f8412e673ab72dda4ccbf3242",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/oof_candidate_location.jsonl": "b2feb597888f0a7fc1a188fdb6f67e3cc5113c85887d0471572bd602218cbe39",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/oof_predictions.jsonl": "a32fe8ed8464bcf2eb16f427a3ab8799b86aa525887d37b7dde4630b82b30ae3",
+    "experiments/20261104_event_presence_location/runs/dataset_v001/windows.json": "722c7a52282dcc35b9e2fffd54850db2e912a78d60018ed4379c8e698792955a",
+    "experiments/20261104_event_presence_location/analysis/lost_event_diagnosis_v001.json": "24b45bdd59cc04a714740b7ff2e8dfb643093f56502a44df2c6394bedf979232",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+  },
+  "source_sha256": "2113c494b4aaea33eb0f418d037c21c68ee1e4711bca3c4cb936ebbc3c2956bf",
+  "changes_sha256": "60470508d3f3a5ade73041ac54f41ab44a2fa38f8ae75de2b77724731f0b5c9b",
+  "new_training": 0,
+  "new_model_calls": 0,
+  "new_scoring": 0,
+  "variants_evaluated": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh_calls": 0,
+  "limits": [
+    "Net46FP is reconciled from added/removed/common matching outcomes, not assumed to equal added frames",
+    "Categories are relative to existing labels and observed trajectories, not independent visual truth",
+    "Presence probabilities across heads are uncalibrated; summaries do not establish a useful threshold",
+    "No fusion classifier was fitted or selected; any learned fusion requires outer-source-safe training and validation",
+    "Representative queue has not been visually reviewed and must not be reported as such"
+  ]
+}
