@@ -1,0 +1,173 @@
+{
+  "completed": true,
+  "task": "joint_context_public15_v001",
+  "prepared_source_git_commit": "24127d01c6b80b306a8231630a9038244c3dc586",
+  "server_base": "/mnt/storage/experiments/20261105_joint_event_context/server_batches/public15_v001",
+  "preflight": {
+    "ready": true,
+    "gpu_empty": true,
+    "related": [],
+    "server_git_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+    "server_AGENTS_exists": false,
+    "server_STATUS_copy": "runs/server_full_runtime_v001/STATUS.md_20261105T044840586121Z.txt",
+    "server_STATUS_sha256": "e449235c6a21c003fbca9a1f10630f60dd7249324a28938a40ab4f3c88ea34ba",
+    "note": "Existing missing AGENTS and historical dirty worktree preserved; used current user rules and sealed local package, no checkout restoration"
+  },
+  "launcher": {
+    "pid": 15848,
+    "launcher_sha256": "c60381dddce7cf91351982770693ae7f09a089503836d218f51fd58b79df16c4"
+  },
+  "official_checks": {
+    "basketball_environment": 0,
+    "basketball_integrity": 0,
+    "gpu_busy": 0,
+    "gpu_inventory": 0,
+    "pingpang_environment": 0,
+    "pingpang_integrity": 0
+  },
+  "started_utc": "2026-11-05T04:48:42.513177+00:00",
+  "finished_utc": "2026-11-05T04:50:30.609485+00:00",
+  "batch_wall_seconds": 108.09632120840251,
+  "outer_launcher": {
+    "process_wall_seconds": 108.141293421,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "arms": [
+    {
+      "arm": "WINDOW",
+      "completed": true,
+      "exit_code": 0,
+      "pid": 16001,
+      "process_wall_seconds": 34.52071419171989,
+      "stop_reason": null,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 34,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1321.9140625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.6,
+        "total_sec": 33.9
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 32.6,
+        "infer_fps": 64.8,
+        "avg_video_fps": 64.3,
+        "p50_video_fps": 63.6,
+        "p90_video_fps": 71.5
+      },
+      "predictions_sha256": "faf1381973b57d9684e491cbdbe10ab047d53cb07c389273e019db9a4352c4d6",
+      "run_status_sha256": "329213cddd7891e793ca9eab508cb74bf0104e2f9ec0ffbd4d23bbd99f754a55"
+    },
+    {
+      "arm": "UNION",
+      "completed": true,
+      "exit_code": 0,
+      "pid": 18536,
+      "process_wall_seconds": 35.511185720562935,
+      "stop_reason": null,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 35,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1328.79296875,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.6,
+        "total_sec": 34.9
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 33.6,
+        "infer_fps": 62.8,
+        "avg_video_fps": 62.2,
+        "p50_video_fps": 62.3,
+        "p90_video_fps": 70.9
+      },
+      "predictions_sha256": "c1f76eeea8e3392014b2e838ee448ff67cfd0614514b88b98b48b214ea318af4",
+      "run_status_sha256": "7c764766c07c07cbac6cbe499b3b1040bd919ce12eb1feab8ee4a332d41cac55"
+    },
+    {
+      "arm": "JOINT",
+      "completed": true,
+      "exit_code": 0,
+      "pid": 21075,
+      "process_wall_seconds": 33.30542376637459,
+      "stop_reason": null,
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1295.68359375,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 22.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.3,
+        "total_sec": 32.7
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 31.3,
+        "infer_fps": 67.4,
+        "avg_video_fps": 66.2,
+        "p50_video_fps": 66.5,
+        "p90_video_fps": 74.9
+      },
+      "predictions_sha256": "a17a698a980b2ff07eb289f87d6f8f30a8c4f5f9504f05feac3b5f069a554532",
+      "run_status_sha256": "668232556808c0f527274894c636fdf3dcf72f3fecfbaf6bb24c3736e08e5098"
+    }
+  ],
+  "collection": "experiments/20261105_joint_event_context/runs/server_full_runtime_v001/collection_20261105T045149733246Z",
+  "verified_members": 111,
+  "excluded_runtime_binaries": 3,
+  "evidence_archive": "evidence_20261105T045149733246Z.zip",
+  "evidence_archive_sha256": "c935bbd86b94ad447cdbd90eb3a458df802f122131a8c5d907bf599ec06b6efc",
+  "collection_manifest": "collection_20261105T045149733246Z.json",
+  "collection_manifest_sha256": "f80ce5a5d5b48e28306cbdb76549bd24420b866c4f956a6ab46b67e0e33fb3ac",
+  "gpu_after": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "ssh_closed": true,
+  "shutdown_reminder_sent": true,
+  "evaluation_status": {
+    "started_utc": "2026-11-05T04:52:28.436406+00:00",
+    "command": [
+      "experiments/20261105_joint_event_context/code/summarize_joint_batch.py",
+      "--run-root",
+      "experiments/20261105_joint_event_context/runs/server_full_runtime_v001/collection_20261105T045149733246Z/extracted/runs/public15_v001",
+      "--output",
+      "experiments/20261105_joint_event_context/runs/public_evaluation_v001"
+    ],
+    "completed": true,
+    "exit_code": 0,
+    "finished_utc": "2026-11-05T04:52:28.856857+00:00",
+    "wall_seconds": 0.4204680000548251
+  },
+  "training_runs": 0,
+  "model_runs": 3,
+  "protected33_used": false,
+  "source_receipts": {
+    "experiments/20261105_joint_event_context/runs/server_full_runtime_v001/collection_20261105T045149733246Z/extracted/runs/public15_v001/batch_receipt.json": "62eb496a451937c95baad69aa5a946627ed29e1cf95228237f7019244e91c157",
+    "experiments/20261105_joint_event_context/analysis/packet_preparation_v001.json": "db15e289fcbbca3dc7b9fc328b0fa87e576c6e415b0dbf5181bd3572f4f9e428",
+    "experiments/20261105_joint_event_context/runs/server_full_runtime_v001/collection_verified_20261105T045159855008Z.json": "c274cab0fafd381b3bf80e02592a4357a2eff7115f82596378a2b1a6665b189e"
+  }
+}
