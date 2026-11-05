@@ -1,0 +1,774 @@
+{
+  "completed": true,
+  "generated_utc": "2026-11-05T11:37:56.245094+00:00",
+  "run_root": "experiments\\20261105_current_frame_table\\runs\\server_table_probe_cpu_v001\\collection_20261105T113604344683Z\\extracted\\runs\\probe10_cpu_v001",
+  "packet_archive_sha256": "5c174e35376c830934275f20eee5a8737b55dd42077ef434d887b077de4b0d39",
+  "actual_decoder": "cpu",
+  "original_packet_decoder": "gpu",
+  "decoder_change": {
+    "original": "gpu",
+    "current": "cpu",
+    "both_arms_same": true,
+    "official_decoder_unmodified": true,
+    "reason": "GPU decoder emitted extra frame IDs beyond native PyAV PTS on seven fixed development clips; explicit native CPU decode for this cost/coverage comparison",
+    "original_failure_path": "/mnt/storage/experiments/20261105_current_frame_table/server_batches/probe10_v001/runs/probe10_v001/batch_receipt.json",
+    "original_failure_sha256": "398e1983660029658b8cea65758c9e0058e62ba9b0cbaf65d7979d4a1b0a6abe",
+    "source_sha256": "ef211d1c6f6015d501fb6eb43cd80265cb0196851e164b4ff570309872adb342",
+    "frozen_payload_sha256": "8d6d09d5af453eba38a8415eeaa4af7d6f9a05cd63fb7c5064e817d83b5e8e1c"
+  },
+  "timing_scope": "Official runner with explicit CPU decoding and unchanged GPU/TensorRT inference; same-batch two-arm cost only",
+  "standard_gpu_decoder_competition_fps": null,
+  "prior_gpu_failure": {
+    "path": "experiments/20261105_current_frame_table/runs/server_table_probe_v001/collection_20261105T112352158557Z/extracted/runs/probe10_v001",
+    "included_in_metrics": false,
+    "read_for_this_summary": false,
+    "note": "Parent-confirmed separate failed GPU-decoding batch; its partial videos and times are not merged into this completed pair"
+  },
+  "batch_wall_seconds": 127.6105886735022,
+  "output_equivalence": {
+    "final_frame_xy_and_order_exact": true,
+    "baseline_rows": 125,
+    "probe_rows": 125,
+    "compared_fields": [
+      "video_id",
+      "frame_id",
+      "x",
+      "y"
+    ],
+    "per_video": {
+      "00_001": true,
+      "01_001": true,
+      "05_001": true,
+      "06_001": true,
+      "10_001": true,
+      "13_001": true,
+      "17_001": true,
+      "19_001": true,
+      "21_001": true,
+      "22_001": true
+    },
+    "native_pts": "Verified against the packet native index in actual probe receipts; official predictions do not contain PTS"
+  },
+  "arms": {
+    "DENSE_UNION": {
+      "predictions": 125,
+      "complete_videos": 10,
+      "complete_frames": 3080,
+      "actual_decoder": "cpu",
+      "model_backend": "tensorrt_cached",
+      "official_timing": {
+        "prepare_sec": 0.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 44.5,
+        "total_sec": 45.0
+      },
+      "official_performance": {
+        "total_frames": 3080,
+        "infer_sec": 44.5,
+        "infer_fps": 69.3,
+        "avg_video_fps": 71.9,
+        "p50_video_fps": 72.3,
+        "p90_video_fps": 90.8
+      },
+      "process_wall_seconds": 46.712549762800336,
+      "prepare_inclusive_fps_from_rounded_total": 68.44444444444444,
+      "resources": {
+        "samples": 45,
+        "process_tree_rss_mb_peak": 991.23828125,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 23.0
+      },
+      "resource_scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak",
+      "event_decision_seconds": 6.796006295830011,
+      "native_pts_index_seconds": 4.436220126226544
+    },
+    "CURRENT_FRAME_TABLE": {
+      "predictions": 125,
+      "complete_videos": 10,
+      "complete_frames": 3080,
+      "actual_decoder": "cpu",
+      "model_backend": "tensorrt_cached",
+      "official_timing": {
+        "prepare_sec": 2.1,
+        "engine_build_sec": 0.0,
+        "infer_sec": 69.6,
+        "total_sec": 71.7
+      },
+      "official_performance": {
+        "total_frames": 3080,
+        "infer_sec": 69.6,
+        "infer_fps": 44.3,
+        "avg_video_fps": 45.4,
+        "p50_video_fps": 46.6,
+        "p90_video_fps": 60.4
+      },
+      "process_wall_seconds": 73.4957504235208,
+      "prepare_inclusive_fps_from_rounded_total": 42.95676429567643,
+      "resources": {
+        "samples": 71,
+        "process_tree_rss_mb_peak": 4805.9375,
+        "device_memory_used_mb_peak": 4860.0,
+        "device_gpu_utilization_percent_peak": 100.0
+      },
+      "resource_scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak",
+      "event_decision_seconds": 6.744572792202234,
+      "native_pts_index_seconds": 4.386957217007875
+    }
+  },
+  "added_cost": {
+    "official_timing_seconds": {
+      "prepare_sec": 1.5,
+      "infer_sec": 25.099999999999994,
+      "total_sec": 26.700000000000003
+    },
+    "official_infer_fps": -25.0,
+    "process_wall_seconds": 26.783200660720468,
+    "inference_time_ratio": 1.5640449438202246
+  },
+  "probe_phase_seconds": {
+    "capture_timing_seconds.resize": 5.5183872152119875,
+    "capture_timing_seconds.copy": 0.6399692445993423,
+    "table_timing_seconds.prepare_and_transfer": 5.395558029413223,
+    "table_timing_seconds.forward_cuda_sync": 4.522169275209308,
+    "table_timing_seconds.decode_cpu": 6.6390406005084515,
+    "table_timing_seconds.geometry": 0.037715647369623184,
+    "table_timing_seconds.collection_total": 16.651663405820727,
+    "known_added_capture_and_collection_seconds": 22.810019865632057
+  },
+  "phase_accounting": "collection_total already includes model prepare/transfer, forward, CPU decode and geometry; do not add both total and its subparts. Capture copy/resize is outside collection_total. Official inference includes full lifecycle and receipt I/O",
+  "geometry": {
+    "target_frames": 134,
+    "available": 6,
+    "unavailable": 128,
+    "accepted_branches": {
+      "strict": 6
+    },
+    "unavailable_reasons": {
+      "required_independent_support_unavailable": 67,
+      "degenerate_or_crossed_corners": 61
+    },
+    "unavailable_branches": {
+      "repair": 67,
+      "strict": 61
+    },
+    "available_descriptive_plane_bounds": {
+      "inside_or_boundary": 6
+    }
+  },
+  "actual_table_batches": 37,
+  "videos_with_current_geometry": 1,
+  "max_video_cache_bytes": 3354624000,
+  "max_owned_image_bytes": 3360153600,
+  "per_video_and_source": [
+    {
+      "video_id": "00_001",
+      "camera_family": "family_00_14_18_23_24",
+      "native_frames": 193,
+      "original_dense_events": 10,
+      "original_window_events": 8,
+      "probe_dense_events": 10,
+      "probe_window_events": 8,
+      "final_events": 10,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 12,
+        "available": 6,
+        "unavailable": 6,
+        "accepted_branches": {
+          "strict": 6
+        },
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 6
+        },
+        "unavailable_branches": {
+          "repair": 6
+        },
+        "available_descriptive_plane_bounds": {
+          "inside_or_boundary": 6
+        }
+      },
+      "table_model_batches": 3,
+      "cache": {
+        "cached_frames": 178,
+        "peak_cached_bytes": 765542400,
+        "peak_owned_image_bytes": 771072000
+      },
+      "capture_timing_seconds": {
+        "resize": 0.3473274204879999,
+        "copy": 0.04099739529192448
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.45460194535553455,
+        "forward_cuda_sync": 1.0922918450087309,
+        "decode_cpu": 0.7063534110784531,
+        "geometry": 0.012096455320715904,
+        "collection_total": 2.306036863476038
+      },
+      "control_video_wall_seconds": 2.6704805716872215,
+      "probe_video_wall_seconds": 5.182811584323645,
+      "old_reference_available": true,
+      "old_reference_branch": "strict",
+      "old_current_same_frame_availability": {
+        "old_available_to_current_unavailable": 6,
+        "old_available_to_current_available": 6
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 12
+    },
+    {
+      "video_id": "01_001",
+      "camera_family": "family_01_15_16",
+      "native_frames": 109,
+      "original_dense_events": 4,
+      "original_window_events": 3,
+      "probe_dense_events": 4,
+      "probe_window_events": 3,
+      "final_events": 4,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 4,
+        "available": 0,
+        "unavailable": 4,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 3,
+          "degenerate_or_crossed_corners": 1
+        },
+        "unavailable_branches": {
+          "repair": 3,
+          "strict": 1
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 1,
+      "cache": {
+        "cached_frames": 91,
+        "peak_cached_bytes": 391372800,
+        "peak_owned_image_bytes": 396841920
+      },
+      "capture_timing_seconds": {
+        "resize": 0.17890034429728985,
+        "copy": 0.029048893600702286
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.16737166419625282,
+        "forward_cuda_sync": 0.1077406257390976,
+        "decode_cpu": 0.25662082992494106,
+        "geometry": 0.0008451305329799652,
+        "collection_total": 0.533565578982234
+      },
+      "control_video_wall_seconds": 1.1998032629489899,
+      "probe_video_wall_seconds": 1.914574833586812,
+      "old_reference_available": true,
+      "old_reference_branch": "repair",
+      "old_current_same_frame_availability": {
+        "old_available_to_current_unavailable": 4
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 4
+    },
+    {
+      "video_id": "05_001",
+      "camera_family": "family_05",
+      "native_frames": 839,
+      "original_dense_events": 47,
+      "original_window_events": 42,
+      "probe_dense_events": 47,
+      "probe_window_events": 42,
+      "final_events": 49,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 54,
+        "available": 0,
+        "unavailable": 54,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "degenerate_or_crossed_corners": 32,
+          "required_independent_support_unavailable": 22
+        },
+        "unavailable_branches": {
+          "strict": 32,
+          "repair": 22
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 14,
+      "cache": {
+        "cached_frames": 780,
+        "peak_cached_bytes": 3354624000,
+        "peak_owned_image_bytes": 3360153600
+      },
+      "capture_timing_seconds": {
+        "resize": 1.5206298977136612,
+        "copy": 0.22062737122178078
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 2.1328576169908047,
+        "forward_cuda_sync": 1.4657980557531118,
+        "decode_cpu": 2.422740926966071,
+        "geometry": 0.009251562878489494,
+        "collection_total": 6.038458805531263
+      },
+      "control_video_wall_seconds": 12.415966404601932,
+      "probe_video_wall_seconds": 20.813606483861804,
+      "old_reference_available": false,
+      "old_reference_branch": null,
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 54
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 54
+    },
+    {
+      "video_id": "06_001",
+      "camera_family": "family_06_07_08_12",
+      "native_frames": 74,
+      "original_dense_events": 3,
+      "original_window_events": 3,
+      "probe_dense_events": 3,
+      "probe_window_events": 3,
+      "final_events": 3,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 4,
+        "available": 0,
+        "unavailable": 4,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 3,
+          "degenerate_or_crossed_corners": 1
+        },
+        "unavailable_branches": {
+          "repair": 3,
+          "strict": 1
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 1,
+      "cache": {
+        "cached_frames": 65,
+        "peak_cached_bytes": 279552000,
+        "peak_owned_image_bytes": 285081600
+      },
+      "capture_timing_seconds": {
+        "resize": 0.12615869008004665,
+        "copy": 0.01658078283071518
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.1832567136734724,
+        "forward_cuda_sync": 0.10893547348678112,
+        "decode_cpu": 0.22777392342686653,
+        "geometry": 0.0008402056992053986,
+        "collection_total": 0.5211405381560326
+      },
+      "control_video_wall_seconds": 1.4850661233067513,
+      "probe_video_wall_seconds": 2.3119280003011227,
+      "old_reference_available": true,
+      "old_reference_branch": "strict",
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 2,
+        "old_available_to_current_unavailable": 2
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 4
+    },
+    {
+      "video_id": "10_001",
+      "camera_family": "family_10",
+      "native_frames": 95,
+      "original_dense_events": 4,
+      "original_window_events": 4,
+      "probe_dense_events": 4,
+      "probe_window_events": 4,
+      "final_events": 5,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 5,
+        "available": 0,
+        "unavailable": 5,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "degenerate_or_crossed_corners": 2,
+          "required_independent_support_unavailable": 3
+        },
+        "unavailable_branches": {
+          "strict": 2,
+          "repair": 3
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 2,
+      "cache": {
+        "cached_frames": 61,
+        "peak_cached_bytes": 262348800,
+        "peak_owned_image_bytes": 267878400
+      },
+      "capture_timing_seconds": {
+        "resize": 0.11794378235936165,
+        "copy": 0.03238489665091038
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.21758902817964554,
+        "forward_cuda_sync": 0.24883235059678555,
+        "decode_cpu": 0.24118728935718536,
+        "geometry": 0.002301514148712158,
+        "collection_total": 0.7111483830958605
+      },
+      "control_video_wall_seconds": 1.1144758332520723,
+      "probe_video_wall_seconds": 1.9518786706030369,
+      "old_reference_available": true,
+      "old_reference_branch": "repair",
+      "old_current_same_frame_availability": {
+        "old_available_to_current_unavailable": 5
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 5
+    },
+    {
+      "video_id": "13_001",
+      "camera_family": "family_13",
+      "native_frames": 136,
+      "original_dense_events": 5,
+      "original_window_events": 5,
+      "probe_dense_events": 5,
+      "probe_window_events": 5,
+      "final_events": 5,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 5,
+        "available": 0,
+        "unavailable": 5,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "degenerate_or_crossed_corners": 5
+        },
+        "unavailable_branches": {
+          "strict": 5
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 2,
+      "cache": {
+        "cached_frames": 133,
+        "peak_cached_bytes": 572006400,
+        "peak_owned_image_bytes": 577536000
+      },
+      "capture_timing_seconds": {
+        "resize": 0.2602813132107258,
+        "copy": 0.05642673000693321
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.22737407870590687,
+        "forward_cuda_sync": 0.13826165348291397,
+        "decode_cpu": 0.24094797484576702,
+        "geometry": 0.0007397644221782684,
+        "collection_total": 0.6080054920166731
+      },
+      "control_video_wall_seconds": 2.149176364764571,
+      "probe_video_wall_seconds": 3.3990538232028484,
+      "old_reference_available": false,
+      "old_reference_branch": null,
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 5
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 5
+    },
+    {
+      "video_id": "17_001",
+      "camera_family": "family_17_20",
+      "native_frames": 693,
+      "original_dense_events": 22,
+      "original_window_events": 23,
+      "probe_dense_events": 22,
+      "probe_window_events": 23,
+      "final_events": 23,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 23,
+        "available": 0,
+        "unavailable": 23,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 6,
+          "degenerate_or_crossed_corners": 17
+        },
+        "unavailable_branches": {
+          "repair": 6,
+          "strict": 17
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 6,
+      "cache": {
+        "cached_frames": 641,
+        "peak_cached_bytes": 2756812800,
+        "peak_owned_image_bytes": 2762342400
+      },
+      "capture_timing_seconds": {
+        "resize": 1.246950214728713,
+        "copy": 0.10996867343783379
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.9550198707729578,
+        "forward_cuda_sync": 0.6273507699370384,
+        "decode_cpu": 1.1876577716320753,
+        "geometry": 0.004519741982221603,
+        "collection_total": 2.777093367651105
+      },
+      "control_video_wall_seconds": 9.484925156459212,
+      "probe_video_wall_seconds": 14.065066492184997,
+      "old_reference_available": false,
+      "old_reference_branch": null,
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 23
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 23
+    },
+    {
+      "video_id": "19_001",
+      "camera_family": "family_19",
+      "native_frames": 96,
+      "original_dense_events": 2,
+      "original_window_events": 3,
+      "probe_dense_events": 2,
+      "probe_window_events": 3,
+      "final_events": 3,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 3,
+        "available": 0,
+        "unavailable": 3,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 3
+        },
+        "unavailable_branches": {
+          "repair": 3
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 1,
+      "cache": {
+        "cached_frames": 54,
+        "peak_cached_bytes": 232243200,
+        "peak_owned_image_bytes": 237772800
+      },
+      "capture_timing_seconds": {
+        "resize": 0.11841139197349548,
+        "copy": 0.01472567580640316
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.11857409961521626,
+        "forward_cuda_sync": 0.08141018636524677,
+        "decode_cpu": 0.16535864025354385,
+        "geometry": 0.0011143125593662262,
+        "collection_total": 0.3667286951094866
+      },
+      "control_video_wall_seconds": 1.0661590229719877,
+      "probe_video_wall_seconds": 1.5898856297135353,
+      "old_reference_available": false,
+      "old_reference_branch": null,
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 3
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 3
+    },
+    {
+      "video_id": "21_001",
+      "camera_family": "family_21",
+      "native_frames": 143,
+      "original_dense_events": 3,
+      "original_window_events": 3,
+      "probe_dense_events": 3,
+      "probe_window_events": 3,
+      "final_events": 3,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 3,
+        "available": 0,
+        "unavailable": 3,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "degenerate_or_crossed_corners": 3
+        },
+        "unavailable_branches": {
+          "strict": 3
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 1,
+      "cache": {
+        "cached_frames": 130,
+        "peak_cached_bytes": 559104000,
+        "peak_owned_image_bytes": 564633600
+      },
+      "capture_timing_seconds": {
+        "resize": 0.25322640873491764,
+        "copy": 0.022602980956435204
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.13305733166635036,
+        "forward_cuda_sync": 0.08302118442952633,
+        "decode_cpu": 0.1521800495684147,
+        "geometry": 0.00042113661766052246,
+        "collection_total": 0.3689825050532818
+      },
+      "control_video_wall_seconds": 2.358021330088377,
+      "probe_video_wall_seconds": 3.0639295242726803,
+      "old_reference_available": true,
+      "old_reference_branch": "repair",
+      "old_current_same_frame_availability": {
+        "old_available_to_current_unavailable": 3
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 3
+    },
+    {
+      "video_id": "22_001",
+      "camera_family": "family_22",
+      "native_frames": 702,
+      "original_dense_events": 20,
+      "original_window_events": 19,
+      "probe_dense_events": 20,
+      "probe_window_events": 19,
+      "final_events": 20,
+      "outputs_exact": true,
+      "geometry": {
+        "target_frames": 21,
+        "available": 0,
+        "unavailable": 21,
+        "accepted_branches": {},
+        "unavailable_reasons": {
+          "required_independent_support_unavailable": 21
+        },
+        "unavailable_branches": {
+          "repair": 21
+        },
+        "available_descriptive_plane_bounds": {}
+      },
+      "table_model_batches": 6,
+      "cache": {
+        "cached_frames": 693,
+        "peak_cached_bytes": 2980454400,
+        "peak_owned_image_bytes": 2985984000
+      },
+      "capture_timing_seconds": {
+        "resize": 1.3485577516257763,
+        "copy": 0.09660584479570389
+      },
+      "table_timing_seconds": {
+        "prepare_and_transfer": 0.805855680257082,
+        "forward_cuda_sync": 0.5685271304100752,
+        "decode_cpu": 1.0382197834551334,
+        "geometry": 0.005585823208093643,
+        "collection_total": 2.4205031767487526
+      },
+      "control_video_wall_seconds": 10.333705564960837,
+      "probe_video_wall_seconds": 14.940852111205459,
+      "old_reference_available": false,
+      "old_reference_branch": null,
+      "old_current_same_frame_availability": {
+        "old_unavailable_to_current_unavailable": 21
+      },
+      "comparison_excluded": {},
+      "old_ball_xy_exact_on_comparable_frames": 21
+    }
+  ],
+  "same_frame_historical_comparison": {
+    "comparable_frames": 134,
+    "transitions": {
+      "old_available_to_current_unavailable": 20,
+      "old_available_to_current_available": 6,
+      "old_unavailable_to_current_unavailable": 108
+    },
+    "exclusions": {},
+    "old_ball_xy_exact_on_comparable_frames": 134,
+    "projection_definition": "Evaluate saved old reference/registration geometry at the actual current ballXY on the same media, native frame and PTS; no oldframe interpolation or OOF140 target matching",
+    "limitation": "Old reference+registration and current-frame table detection are different evidence methods; supported projection is not visual or physical accuracy"
+  },
+  "table_asset_sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+  "head_assets": {
+    "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+    "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+    "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  },
+  "sources": {
+    "experiments/20261105_current_frame_table/code/summarize_table_probe.py": "e2635f4df5f8b259b1a9a18cc7de4704380ad1ff17b0468da6d481ae3e283b53",
+    "experiments/20261105_current_frame_table/runs/packet_v003/receipt.json": "c5f4dde879d33ce30850161e6782d43cf66affcfb17206bb1bc066225acb835e",
+    "experiments/20261105_current_frame_table/runs/packet_v003/bundle/PAYLOAD_MANIFEST.json": "8d6d09d5af453eba38a8415eeaa4af7d6f9a05cd63fb7c5064e817d83b5e8e1c",
+    "experiments/20261105_current_frame_table/runs/packet_v003/bundle/data/full_runtime_plan.json": "150e78c09ab17d18a866e94c9ffe095461301ccf04475c8347b2597d4bcc3f45",
+    "experiments/20261105_current_frame_table/runs/packet_v003/bundle/data/native_index.json": "47828c2683cc50df8092a638d21c04b83d6c603756ca78a01d8b50e76023c3b0",
+    "experiments/20261105_current_frame_table/runs/packet_v003/bundle/code/server_table_probe.py": "dbe4dd5c8726cc1654714344828d4d696b8137300a07753eb1daf72a779e82eb",
+    "experiments/20261105_current_frame_table/runs/packet_v003/bundle/code/public_heads_batch.py": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/batch_receipt.json": "59bc1f346a5c83a84ba190b75cce9130054e3579139a343f62425d6c0e2fdf32",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/run_status.json": "59bc1f346a5c83a84ba190b75cce9130054e3579139a343f62425d6c0e2fdf32",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/plan.json": "018441b7604642294d149fde7ccc2a637dafac3e88589438f44244e04f04db07",
+    "experiments/20261105_current_frame_table/analysis/probe_scope_v001.json": "651661b54ed2ba7337732f3d6cac95d5b99c0c012bfe578d4050392a0e2406c5",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/manifest.json": "d97e9313e0473ab60a58fe41358898196cff1c6cfaaf5ff2f6243c79cbdde65b",
+    "experiments/20261104_spatial_event_context/versions/v001/participant/pingpang/participant/spatial_event_context_v001/features.py": "2cc2b3e8eb2f5c24e5b856b2d3f3c2fa595e27c9b001fd5f5dd32dc31f1a9700",
+    "experiments/20261105_current_frame_table/code/server_table_probe_cpu.py": "ef211d1c6f6015d501fb6eb43cd80265cb0196851e164b4ff570309872adb342",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/arm_receipt.json": "20074671adefbc01b42f3a85c8d4c1172f242a7db8f67349ba040ab0766eabbf",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/run_status.json": "9ce8887e1da4750cc5b380a5ec0996c5f8eef226472a7941b45863dc413b8a2c",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/predictions.jsonl": "2d29c96da9e77e1fa9ef403f4d18c2d49b782b28ae50fdb84b0ebc8e9ab202f1",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/resource_samples.jsonl": "97ff7b1fbdc88f6a35f7364e50328de08e87a3131e7b6804d11e6a1b584b07a8",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/runtime_threads.json": "5e4b4a35dae0f0aeaab46177bd9fb615bb7dfb44008e9dfe73e5cc1edad7fdf7",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/console.exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/00_001.json": "468c0d235d3e0000e5711fb1b3eab8e7547dec83499f738cebeea1d5c8c9ca21",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/01_001.json": "b52cbdf443c1cd1ef68860ccf391e2c8e3baf0d6b3998f6a5b1eec41b87502d3",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/05_001.json": "969212809437f4c132c0534be0007826c00b95642582bfa2aabc61468f31998a",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/06_001.json": "6e086ba6e889ea5991ed13d8301d55df68b7ac613deae5b743896beb7c5dfc7d",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/10_001.json": "8da6cb80b98713a0465736cf995da074d7785be8f728b85ed07ef05c365956ae",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/13_001.json": "215802e1321a15db94b0696b7f38ef15ad3ccd9dff1c1c708fb1f230f71a7b60",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/17_001.json": "693f49307226f2abb8d4ef9dee9f10b4bfe459874266d4673b4e68a951e750b0",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/19_001.json": "0cc8903e6db5b267e43deb139b9d1a4dbbf9a3dc28b79b14c421b357241a4cf2",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/21_001.json": "5aa66061a0305c81ab20561eec6101d732689acd4fb669e889f11ddc697c711c",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/DENSE_UNION/dense_context_union/22_001.json": "65f8c918dc1a73e1b4da610858367a01c04592168ffaa9a0c5eed1eafa17c390",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/arm_receipt.json": "0d43c34deb2efd1ec3cfc10efd74dd1f460351eb6ce846462cbbce26d75d4703",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/run_status.json": "c54658b8a0547dbd969b01f96e53c4cbe048ce0f081f075af3aecc19ab1db275",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/predictions.jsonl": "2d29c96da9e77e1fa9ef403f4d18c2d49b782b28ae50fdb84b0ebc8e9ab202f1",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/resource_samples.jsonl": "a50a98c51183710e501e692e61adb4f1f9f73eb49ad535027d7f6ca16aa1d114",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/runtime_threads.json": "5e4b4a35dae0f0aeaab46177bd9fb615bb7dfb44008e9dfe73e5cc1edad7fdf7",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/console.exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/00_001.json": "db15590bdbde71c411e2ded78d6e2e8653f6e0531555df5ec6f985f37cdcf9e8",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/01_001.json": "19250df64d275e6e745a7da60d6afd38de580940858ab6006ea6e76c5e7a34c7",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/05_001.json": "08b1fb6fba9c957067b1669307de51da234f396110ddbcbe7dfbf968b881db30",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/06_001.json": "046bcdfee3d67eec2bbf32274d4dfb05bdbc89cc53a57b272bf0309316242d4c",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/10_001.json": "91a908e6d7ff02b83bb667cfaf8b21f5dcb40a47b283e861b73d287f2606e7d8",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/13_001.json": "3b3b1222b825da76a302e2e4fd34f5112816eae7863f242536b6447eb5b48710",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/17_001.json": "d31c0c081ef206352bc6ba75358c7dcdf6cc377cafc0cb2e8b68eea9bb797233",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/19_001.json": "9104a78b18a1804f4514f2a750b7650a870d7cb9203ef5d3606b3fa16160b6ef",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/21_001.json": "554a388f04cf9c2efdf73cb247618b13db920d094c5ce727a2cc4a298b157e70",
+    "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001/CURRENT_FRAME_TABLE/current_frame_table/22_001.json": "7cd891ac9d692af6448694be82c43ef7a30197b6bb435cb09398dfddf7d649a9",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_001/evidence.json": "029d0903aa04d843c405a2aeb0c70698d0ac67e24d061f18ce74ccabc64edc8a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_001/evidence.json": "2bf2d617281cc96f92a668afed6f8a5704bef4d48d5465906a410aded04f802b",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/05_001/evidence.json": "3a75692c18771f7818ae24b41508967e12c007619a1228cdf471af19e4919aba",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_001/evidence.json": "23f4a31feea6ae3e44987cbdcdeff67040001b51123c917687304504961d4fc3",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_001/evidence.json": "0db6380a20d1f681a6a4223e12ef72924182389a33311f306cdd37a42ce0f467",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_001/evidence.json": "ada1d719c5b7f686f2d511c7c2c229144f644063b93d64ee9cb53aff5dc0f97c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/17_001/evidence.json": "ea5feace8404a286219d568e17a311d656c3281d2f6ff0c76a1d9f3c72806900",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_001/evidence.json": "d8a7064469e0ad8e3b6889cc4fca169bcc481472b6068cb3f575497678ca9d84",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_001/evidence.json": "977507f67d4e3812d3e8599a794d970335a55e902a2dddcbab8aa6f3f4545973",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/22_001/evidence.json": "455c1e6a13215a2dc9ab52ac134c0710b28c124a6cd90c96d8704fd73dc3f3b7"
+  },
+  "GT_read": false,
+  "scoring_runs": 0,
+  "training_runs": 0,
+  "model_calls": 0,
+  "new_image_decodes": 0,
+  "new_registration_calls": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh": false,
+  "limitations": [
+    "Fixed10 exposed development runtime/coverage probe; no event accuracy or generalization ranking",
+    "CPU-decoder throughput is not standard GPU-decoder competitionFPS and is not directly compared with historical64.6FPS",
+    "Each arm ran once in fixed order; timing and sampled peaks do not establish repeatability",
+    "No-event changes support output preservation, not a new precision gain",
+    "Geometry failures remain unknown evidence, never background labels; outside rays do not prove false positives",
+    "Table availability gains/losses use actual same-frame support only; historicalOOF140 count is not an execution gate"
+  ]
+}

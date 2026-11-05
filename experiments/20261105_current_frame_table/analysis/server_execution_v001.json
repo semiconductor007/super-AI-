@@ -1,0 +1,80 @@
+{
+  "prepared_commit": "766624fa6a6921a076c151dbf3be90f9faa83644",
+  "server_git_head_observed": "f61797c3e06963cac841f69062f830edd01ac0bb",
+  "server_agents_present": false,
+  "server_status_scope": "first8lines; older records",
+  "server_worktree_preserved": true,
+  "batches": [
+    {
+      "name": "gpu_failed",
+      "run_root": "experiments/20261105_current_frame_table/runs/server_table_probe_v001/collection_20261105T112352158557Z/extracted/runs/probe10_v001",
+      "batch_receipt_sha256": "398e1983660029658b8cea65758c9e0058e62ba9b0cbaf65d7979d4a1b0a6abe",
+      "completed": false,
+      "exit_code": 1,
+      "model_runs_started": 1,
+      "arms": [
+        {
+          "arm": "DENSE_UNION",
+          "exit_code": 2,
+          "completed": false
+        }
+      ],
+      "collection_receipt": "experiments/20261105_current_frame_table/runs/server_table_probe_v001/collection_20261105T112352158557Z/collection_20261105T112352158557Z.json",
+      "collection_receipt_sha256": "2ed6a5dcc0433e4e6ca8efbebaaf5c31e15a0e347f3fa7fde0de0727c776d510",
+      "verified_members": 51,
+      "excluded_files": 1,
+      "evidence_archive_sha256": "f3a1ffab47dec7634e9f12d6bcf963e200f42cc83b9634043808bb0e89ff38b7",
+      "evidence_archive_bytes": 23965,
+      "gpu_after": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "cpu_completed",
+      "run_root": "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/extracted/runs/probe10_cpu_v001",
+      "batch_receipt_sha256": "59bc1f346a5c83a84ba190b75cce9130054e3579139a343f62425d6c0e2fdf32",
+      "completed": true,
+      "exit_code": 0,
+      "model_runs_started": 2,
+      "arms": [
+        {
+          "arm": "DENSE_UNION",
+          "exit_code": 0,
+          "completed": true
+        },
+        {
+          "arm": "CURRENT_FRAME_TABLE",
+          "exit_code": 0,
+          "completed": true
+        }
+      ],
+      "collection_receipt": "experiments/20261105_current_frame_table/runs/server_table_probe_cpu_v001/collection_20261105T113604344683Z/collection_20261105T113604344683Z.json",
+      "collection_receipt_sha256": "721f0b68262a7a6823fed2f0f1d3771d1de4134aada760844ff533a2f922f764",
+      "verified_members": 80,
+      "excluded_files": 2,
+      "evidence_archive_sha256": "a94f781682f7e27ed74a1482989dff9254239fbd62cd898712cda712f65b9f53",
+      "evidence_archive_bytes": 149090,
+      "gpu_after": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    }
+  ],
+  "total_inference_arm_processes_started": 3,
+  "completed_controlled_pair_decoder": "cpu",
+  "detector_backend": "original cached TensorRT GPU",
+  "official_framework_changed": false,
+  "participant_inference_changed_after_preparation": false,
+  "models_or_weights_changed": false,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh_closed": true,
+  "user_notified_server_can_shutdown": true,
+  "result_summary": "experiments/20261105_current_frame_table/analysis/table_probe_result_v001.json",
+  "result_summary_sha256": "5696b7274dcf4e67fe0cecd5a70f8f3ac5474c5008acaa1aa85e9ca4ed17cd01"
+}
