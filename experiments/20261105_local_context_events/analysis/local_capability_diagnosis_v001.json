@@ -1,0 +1,814 @@
+{
+  "schema": "preserved_local_capability_from_saved121_matching.v1",
+  "started_utc": "2026-11-05T09:32:45.885408+00:00",
+  "scope": "Original25 old-union lost events, plus finite saved local-expert complement and FP frame exposure; no new event scoring or oracle output construction",
+  "original25": {
+    "events": 25,
+    "saved_local_hits": 25,
+    "saved_window_hits": 0,
+    "saved_dense_hits": 0,
+    "original_union_selected_models": {
+      "old": 25
+    },
+    "old_union_frames_in_local_outputs": 25,
+    "old_union_frames_in_window_outputs": 0,
+    "old_union_frames_still_current": 0,
+    "saved_dense_failure_states": {
+      "no_table_winner_inside_GT_interval": 23,
+      "dense_final_80ms_selection": 2
+    }
+  },
+  "available_local_complement": {
+    "events": 25,
+    "among_original25": 25,
+    "outside_original25": 0,
+    "event_ids": [
+      "REUSE_00_001_E0001_B01",
+      "REUSE_00_002_E0001_B01",
+      "REUSE_00_005_E0004_B03",
+      "REUSE_01_007_E0002_B02",
+      "REUSE_01_007_E0012_B07",
+      "REUSE_05_001_E0060_B31",
+      "REUSE_05_001_E0066_B34",
+      "REUSE_07_001_E0004_B03",
+      "REUSE_07_004_E0010_B06",
+      "REUSE_07_005_E0004_B03",
+      "REUSE_07_006_E0004_B03",
+      "REUSE_07_007_E0000_B01",
+      "REUSE_07_007_E0016_B09",
+      "REUSE_08_002_E0004_B03",
+      "REUSE_08_003_E0006_B04",
+      "REUSE_08_004_E0002_B02",
+      "REUSE_10_001_E0001_B01",
+      "REUSE_10_006_E0006_B04",
+      "REUSE_12_004_E0002_B02",
+      "REUSE_12_005_E0002_B02",
+      "REUSE_15_006_E0004_B03",
+      "REUSE_19_003_E0004_B03",
+      "REUSE_19_007_E0005_B04",
+      "REUSE_23_002_E0008_B05",
+      "REUSE_23_005_E0016_B09"
+    ],
+    "interpretation": "Events already matched by the frozen local expert but missed by current dense+window. This is available complementary capability, not an achievable extra-TP score; accepting all correct choices would use GT and ignores conflicts/FP."
+  },
+  "false_positive_exposure": {
+    "original_local_fp_frames": 106,
+    "original_local_fp_frames_already_current": 62,
+    "current_assessment_of_retained_local_fp_frames": {
+      "fp_in_evaluable_range": 61,
+      "tp": 1
+    },
+    "original_local_fp_frames_absent_current": 44,
+    "all_local_output_frames_absent_current": 143,
+    "original_assessments_of_absent_local_output_frames": {
+      "fp_in_evaluable_range": 44,
+      "tp": 84,
+      "unknown_excluded": 15
+    },
+    "interpretation": "Absent old FP frames are exposure if local outputs are indiscriminately restored. Not a predicted netFP increase; final conflict selection and one-to-one matching can change assessments."
+  },
+  "per_family": [
+    {
+      "family": "family_00_14_18_23_24",
+      "original_union_lost_events": 5,
+      "local_matches_lost_events": 5,
+      "selected_local_in_original_union": 5,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 5,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 29,
+      "original_local_fp_frames_absent_current": 8
+    },
+    {
+      "family": "family_01_15_16",
+      "original_union_lost_events": 3,
+      "local_matches_lost_events": 3,
+      "selected_local_in_original_union": 3,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 3,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 22,
+      "original_local_fp_frames_absent_current": 10
+    },
+    {
+      "family": "family_05",
+      "original_union_lost_events": 2,
+      "local_matches_lost_events": 2,
+      "selected_local_in_original_union": 2,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 2,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 1,
+      "original_local_fp_frames_absent_current": 0
+    },
+    {
+      "family": "family_06_07_08_12",
+      "original_union_lost_events": 11,
+      "local_matches_lost_events": 11,
+      "selected_local_in_original_union": 11,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 11,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 28,
+      "original_local_fp_frames_absent_current": 9
+    },
+    {
+      "family": "family_10",
+      "original_union_lost_events": 2,
+      "local_matches_lost_events": 2,
+      "selected_local_in_original_union": 2,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 2,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 6,
+      "original_local_fp_frames_absent_current": 4
+    },
+    {
+      "family": "family_13",
+      "original_union_lost_events": 0,
+      "local_matches_lost_events": 0,
+      "selected_local_in_original_union": 0,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 0,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 10,
+      "original_local_fp_frames_absent_current": 6
+    },
+    {
+      "family": "family_17_20",
+      "original_union_lost_events": 0,
+      "local_matches_lost_events": 0,
+      "selected_local_in_original_union": 0,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 0,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 7,
+      "original_local_fp_frames_absent_current": 5
+    },
+    {
+      "family": "family_19",
+      "original_union_lost_events": 2,
+      "local_matches_lost_events": 2,
+      "selected_local_in_original_union": 2,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 2,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 3,
+      "original_local_fp_frames_absent_current": 2
+    },
+    {
+      "family": "family_21",
+      "original_union_lost_events": 0,
+      "local_matches_lost_events": 0,
+      "selected_local_in_original_union": 0,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 0,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 0,
+      "original_local_fp_frames_absent_current": 0
+    },
+    {
+      "family": "family_22",
+      "original_union_lost_events": 0,
+      "local_matches_lost_events": 0,
+      "selected_local_in_original_union": 0,
+      "window_matches_lost_events": 0,
+      "local_correct_event_complement": 0,
+      "complement_outside_original25": 0,
+      "original_local_fp_frames": 0,
+      "original_local_fp_frames_absent_current": 0
+    }
+  ],
+  "lost25_event_details": [
+    {
+      "event_id": "REUSE_00_001_E0001_B01",
+      "video_id": "00_001",
+      "family": "family_00_14_18_23_24",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 61,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 61,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_00_002_E0001_B01",
+      "video_id": "00_002",
+      "family": "family_00_14_18_23_24",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 45,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 45,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_00_005_E0004_B03",
+      "video_id": "00_005",
+      "family": "family_00_14_18_23_24",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 39,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 39,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "dense_final_80ms_selection",
+      "saved_dense_best_class": "table"
+    },
+    {
+      "event_id": "REUSE_01_007_E0002_B02",
+      "video_id": "01_007",
+      "family": "family_01_15_16",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 39,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 39,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_01_007_E0012_B07",
+      "video_id": "01_007",
+      "family": "family_01_15_16",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 108,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 108,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_05_001_E0060_B31",
+      "video_id": "05_001",
+      "family": "family_05",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 541,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 541,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_05_001_E0066_B34",
+      "video_id": "05_001",
+      "family": "family_05",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 583,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 583,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_001_E0004_B03",
+      "video_id": "07_001",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 196,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 196,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_004_E0010_B06",
+      "video_id": "07_004",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 209,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 209,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_005_E0004_B03",
+      "video_id": "07_005",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 114,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 114,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_006_E0004_B03",
+      "video_id": "07_006",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 116,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 116,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_007_E0000_B01",
+      "video_id": "07_007",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 9,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 9,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_07_007_E0016_B09",
+      "video_id": "07_007",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 102,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 102,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_08_002_E0004_B03",
+      "video_id": "08_002",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 48,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 48,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_08_003_E0006_B04",
+      "video_id": "08_003",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 40,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 40,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_08_004_E0002_B02",
+      "video_id": "08_004",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 61,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 61,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "racket"
+    },
+    {
+      "event_id": "REUSE_10_001_E0001_B01",
+      "video_id": "10_001",
+      "family": "family_10",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 34,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 34,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_10_006_E0006_B04",
+      "video_id": "10_006",
+      "family": "family_10",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 71,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 71,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "dense_final_80ms_selection",
+      "saved_dense_best_class": "table"
+    },
+    {
+      "event_id": "REUSE_12_004_E0002_B02",
+      "video_id": "12_004",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 35,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 35,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_12_005_E0002_B02",
+      "video_id": "12_005",
+      "family": "family_06_07_08_12",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 25,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 25,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_15_006_E0004_B03",
+      "video_id": "15_006",
+      "family": "family_01_15_16",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 29,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 29,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_19_003_E0004_B03",
+      "video_id": "19_003",
+      "family": "family_19",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 37,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 37,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_19_007_E0005_B04",
+      "video_id": "19_007",
+      "family": "family_19",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 63,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 63,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_23_002_E0008_B05",
+      "video_id": "23_002",
+      "family": "family_00_14_18_23_24",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 76,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 76,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "background"
+    },
+    {
+      "event_id": "REUSE_23_005_E0016_B09",
+      "video_id": "23_005",
+      "family": "family_00_14_18_23_24",
+      "saved_hits": {
+        "local": true,
+        "window": false,
+        "old_union": true,
+        "dense": false,
+        "dense_union": false
+      },
+      "old_union_matched_frame": 170,
+      "old_union_selected_model": "old",
+      "old_union_available_models": [
+        "old"
+      ],
+      "original_local_matched_frame": 170,
+      "old_union_frame_is_local_output": true,
+      "old_union_frame_is_window_output": false,
+      "old_union_frame_still_dense_union_output": false,
+      "current_assessment_of_same_frame": null,
+      "saved_dense_first_failure": "no_table_winner_inside_GT_interval",
+      "saved_dense_best_class": "racket"
+    }
+  ],
+  "extra_local_complement_event_details": [],
+  "input_sha256": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/previous_complete_2d/strict.json": "80cadcf8b3301ef4112be0365a221a4b698ad9aaf8c4c6fac9e344f515abe29c",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/window/strict.json": "1eeaef34dfb426b6463c105eed5b19600f80465d2d8dfa8bcb4fd547d7558375",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/union/strict.json": "b9355d67f8d3c33dbf3a15314f8ac1763173e1ed4e526180b5c46aed5086a437",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/dense_context/strict.json": "5221d86f4a8af26b4a3409bbdd9dca48f459d8d4777f8758a19c82824656df90",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261105_coverage_aware_events/analysis/outcome_review_v001.json": "b77f1e8a49ee40dd12b6f971e157cb02a0e5fa42fbaac3b7c83d31baa6ad2bca",
+    "experiments/20261105_coverage_aware_events/analysis/comparison_v001.json": "5bce040933ce5eddfe497dd2334b0006897a468b125317e13b514ab7076df9b9",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/matched_event_changes.json": "7ee52655311cfcfdb4ac42aaa6b10a2309b92b1a009964d39c287ea9151af493"
+  },
+  "source_sha256": "5f24a8714eb43b2ff2ff26bff43c25a04dcf86465a42cfac990d1fbef9c0c826",
+  "command": [
+    "experiments/20261105_local_context_events/code/diagnose_local_capability.py"
+  ],
+  "new_model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh": false,
+  "limitations": [
+    "Existing repeated-development source-LOFO matching, not independent generalization or official XY score.",
+    "Branch attribution uses recorded selected_model and native frame membership, not an inferred causal training explanation.",
+    "Old local model may contain usable decisions without being uniformly stronger; no thresholds or ideal merger are evaluated."
+  ],
+  "ended_utc": "2026-11-05T09:32:45.985045+00:00",
+  "elapsed_seconds": 0.09913809999125078,
+  "exit_code": 0
+}

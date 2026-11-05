@@ -1,0 +1,3033 @@
+{
+  "schema": "saved121_table_geometry_direction_feasibility.v1",
+  "completed_utc": "2026-11-05T10:12:35.649358+00:00",
+  "elapsed_seconds": 7.649237500037998,
+  "scope": "Existing17028 candidates and prior dense+window763 outputs; cached pure table projection only",
+  "fixed_geometry_definition": "Existing table_ray_edge_margin=min(1-abs(u),1-abs(v)); outside iff<0, no fitted threshold",
+  "available_fields": {
+    "table": [
+      "reference_available",
+      "reference_repaired",
+      "registration_available",
+      "table_ray_u",
+      "table_ray_v",
+      "table_ray_edge_margin",
+      "table_support_fraction",
+      "table_residual_limit_ratio",
+      "registration_error_height_fraction"
+    ],
+    "lifting_not_used": [
+      "model_computed",
+      "model_center_x_normalized",
+      "model_center_y_normalized",
+      "model_bottom_center_m",
+      "model_bottom_min_m",
+      "model_center_above_min_m",
+      "model_pre_slope_mps",
+      "model_post_slope_mps",
+      "model_slope_change_mps",
+      "model_center_valley_depth_m",
+      "model_left_span_seconds",
+      "model_right_span_seconds",
+      "model_segment_max_gap_seconds",
+      "model_window_has_large_gap"
+    ],
+    "per_video": [
+      "reference attempts and chosen frame",
+      "plane-to-image homography",
+      "reference geometry support/residual quality"
+    ],
+    "per_frame": [
+      "source-to-reference registration homography",
+      "registration status/reason/quality",
+      "native time/XY"
+    ]
+  },
+  "candidates": {
+    "candidates": 17028,
+    "videos": 120,
+    "reference_available": 9280,
+    "registration_available": 8475,
+    "table_projection_available": 8475,
+    "geometry_state": {
+      "inside_table_plane": 3759,
+      "outside_table_plane": 4716,
+      "missing_reference": 7748,
+      "missing_registration": 805
+    },
+    "reference_branch": {
+      "strict": 6802,
+      "repair": 2478,
+      "unavailable": 7748
+    },
+    "reference_identity_rows": 57
+  },
+  "reference_videos": 79,
+  "prior_output_metrics": {
+    "tp": 580,
+    "fp": 136,
+    "fn": 100,
+    "precision": 0.8100558659217877,
+    "recall": 0.8529411764705882,
+    "f1": 0.830945558739255
+  },
+  "output_assessments": {
+    "fp_in_evaluable_range": {
+      "candidates": 136,
+      "videos": 76,
+      "reference_available": 104,
+      "registration_available": 93,
+      "table_projection_available": 93,
+      "geometry_state": {
+        "inside_table_plane": 39,
+        "outside_table_plane": 54,
+        "missing_reference": 32,
+        "missing_registration": 11
+      },
+      "reference_branch": {
+        "strict": 82,
+        "repair": 22,
+        "unavailable": 32
+      },
+      "reference_identity_rows": 0
+    },
+    "tp": {
+      "candidates": 580,
+      "videos": 117,
+      "reference_available": 319,
+      "registration_available": 281,
+      "table_projection_available": 281,
+      "geometry_state": {
+        "inside_table_plane": 267,
+        "outside_table_plane": 14,
+        "missing_reference": 261,
+        "missing_registration": 38
+      },
+      "reference_branch": {
+        "strict": 242,
+        "repair": 77,
+        "unavailable": 261
+      },
+      "reference_identity_rows": 2
+    },
+    "unknown_excluded": {
+      "candidates": 47,
+      "videos": 32,
+      "reference_available": 33,
+      "registration_available": 28,
+      "table_projection_available": 28,
+      "geometry_state": {
+        "inside_table_plane": 25,
+        "missing_reference": 14,
+        "missing_registration": 5,
+        "outside_table_plane": 3
+      },
+      "reference_branch": {
+        "repair": 10,
+        "unavailable": 14,
+        "strict": 23
+      },
+      "reference_identity_rows": 0
+    }
+  },
+  "per_source": {
+    "family_00_14_18_23_24": {
+      "videos": 35,
+      "reference_videos": 34,
+      "candidates": {
+        "candidates": 4824,
+        "videos": 35,
+        "reference_available": 4764,
+        "registration_available": 4719,
+        "table_projection_available": 4719,
+        "geometry_state": {
+          "inside_table_plane": 2067,
+          "outside_table_plane": 2652,
+          "missing_reference": 60,
+          "missing_registration": 45
+        },
+        "reference_branch": {
+          "strict": 4213,
+          "repair": 551,
+          "unavailable": 60
+        },
+        "reference_identity_rows": 21
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 53,
+          "videos": 27,
+          "reference_available": 52,
+          "registration_available": 50,
+          "table_projection_available": 50,
+          "geometry_state": {
+            "inside_table_plane": 20,
+            "outside_table_plane": 30,
+            "missing_reference": 1,
+            "missing_registration": 2
+          },
+          "reference_branch": {
+            "strict": 46,
+            "repair": 6,
+            "unavailable": 1
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 153,
+          "videos": 34,
+          "reference_available": 150,
+          "registration_available": 149,
+          "table_projection_available": 149,
+          "geometry_state": {
+            "inside_table_plane": 142,
+            "outside_table_plane": 7,
+            "missing_reference": 3,
+            "missing_registration": 1
+          },
+          "reference_branch": {
+            "strict": 134,
+            "repair": 16,
+            "unavailable": 3
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 11,
+          "videos": 8,
+          "reference_available": 11,
+          "registration_available": 11,
+          "table_projection_available": 11,
+          "geometry_state": {
+            "inside_table_plane": 10,
+            "outside_table_plane": 1
+          },
+          "reference_branch": {
+            "repair": 1,
+            "strict": 10
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_01_15_16": {
+      "videos": 18,
+      "reference_videos": 17,
+      "candidates": {
+        "candidates": 1738,
+        "videos": 18,
+        "reference_available": 1683,
+        "registration_available": 1670,
+        "table_projection_available": 1670,
+        "geometry_state": {
+          "inside_table_plane": 821,
+          "outside_table_plane": 849,
+          "missing_reference": 55,
+          "missing_registration": 13
+        },
+        "reference_branch": {
+          "repair": 1028,
+          "unavailable": 55,
+          "strict": 655
+        },
+        "reference_identity_rows": 14
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 23,
+          "videos": 13,
+          "reference_available": 22,
+          "registration_available": 22,
+          "table_projection_available": 22,
+          "geometry_state": {
+            "outside_table_plane": 13,
+            "missing_reference": 1,
+            "inside_table_plane": 9
+          },
+          "reference_branch": {
+            "repair": 13,
+            "unavailable": 1,
+            "strict": 9
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 72,
+          "videos": 18,
+          "reference_available": 70,
+          "registration_available": 69,
+          "table_projection_available": 69,
+          "geometry_state": {
+            "inside_table_plane": 66,
+            "missing_reference": 2,
+            "outside_table_plane": 3,
+            "missing_registration": 1
+          },
+          "reference_branch": {
+            "repair": 38,
+            "unavailable": 2,
+            "strict": 32
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 4,
+          "videos": 3,
+          "reference_available": 4,
+          "registration_available": 4,
+          "table_projection_available": 4,
+          "geometry_state": {
+            "inside_table_plane": 4
+          },
+          "reference_branch": {
+            "repair": 4
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_05": {
+      "videos": 1,
+      "reference_videos": 0,
+      "candidates": {
+        "candidates": 768,
+        "videos": 1,
+        "reference_available": 0,
+        "registration_available": 0,
+        "table_projection_available": 0,
+        "geometry_state": {
+          "missing_reference": 768
+        },
+        "reference_branch": {
+          "unavailable": 768
+        },
+        "reference_identity_rows": 0
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 1,
+          "videos": 1,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 1
+          },
+          "reference_branch": {
+            "unavailable": 1
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 38,
+          "videos": 1,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 38
+          },
+          "reference_branch": {
+            "unavailable": 38
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 4,
+          "videos": 1,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 4
+          },
+          "reference_branch": {
+            "unavailable": 4
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_06_07_08_12": {
+      "videos": 29,
+      "reference_videos": 21,
+      "candidates": {
+        "candidates": 2544,
+        "videos": 29,
+        "reference_available": 1833,
+        "registration_available": 1087,
+        "table_projection_available": 1087,
+        "geometry_state": {
+          "missing_registration": 746,
+          "outside_table_plane": 537,
+          "inside_table_plane": 550,
+          "missing_reference": 711
+        },
+        "reference_branch": {
+          "strict": 1769,
+          "repair": 64,
+          "unavailable": 711
+        },
+        "reference_identity_rows": 17
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 32,
+          "videos": 18,
+          "reference_available": 27,
+          "registration_available": 18,
+          "table_projection_available": 18,
+          "geometry_state": {
+            "inside_table_plane": 10,
+            "missing_registration": 9,
+            "outside_table_plane": 8,
+            "missing_reference": 5
+          },
+          "reference_branch": {
+            "repair": 2,
+            "strict": 25,
+            "unavailable": 5
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 101,
+          "videos": 28,
+          "reference_available": 76,
+          "registration_available": 40,
+          "table_projection_available": 40,
+          "geometry_state": {
+            "missing_registration": 36,
+            "inside_table_plane": 39,
+            "missing_reference": 25,
+            "outside_table_plane": 1
+          },
+          "reference_branch": {
+            "strict": 73,
+            "repair": 3,
+            "unavailable": 25
+          },
+          "reference_identity_rows": 2
+        },
+        "unknown_excluded": {
+          "candidates": 16,
+          "videos": 10,
+          "reference_available": 12,
+          "registration_available": 7,
+          "table_projection_available": 7,
+          "geometry_state": {
+            "inside_table_plane": 5,
+            "missing_registration": 5,
+            "missing_reference": 4,
+            "outside_table_plane": 2
+          },
+          "reference_branch": {
+            "repair": 1,
+            "strict": 11,
+            "unavailable": 4
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_10": {
+      "videos": 7,
+      "reference_videos": 2,
+      "candidates": {
+        "candidates": 620,
+        "videos": 7,
+        "reference_available": 181,
+        "registration_available": 181,
+        "table_projection_available": 181,
+        "geometry_state": {
+          "outside_table_plane": 147,
+          "inside_table_plane": 34,
+          "missing_reference": 439
+        },
+        "reference_branch": {
+          "repair": 181,
+          "unavailable": 439
+        },
+        "reference_identity_rows": 2
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 7,
+          "videos": 4,
+          "reference_available": 1,
+          "registration_available": 1,
+          "table_projection_available": 1,
+          "geometry_state": {
+            "missing_reference": 6,
+            "outside_table_plane": 1
+          },
+          "reference_branch": {
+            "unavailable": 6,
+            "repair": 1
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 21,
+          "videos": 7,
+          "reference_available": 7,
+          "registration_available": 7,
+          "table_projection_available": 7,
+          "geometry_state": {
+            "inside_table_plane": 4,
+            "outside_table_plane": 3,
+            "missing_reference": 14
+          },
+          "reference_branch": {
+            "repair": 7,
+            "unavailable": 14
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 0,
+          "videos": 0,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {},
+          "reference_branch": {},
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_13": {
+      "videos": 7,
+      "reference_videos": 0,
+      "candidates": {
+        "candidates": 744,
+        "videos": 7,
+        "reference_available": 0,
+        "registration_available": 0,
+        "table_projection_available": 0,
+        "geometry_state": {
+          "missing_reference": 744
+        },
+        "reference_branch": {
+          "unavailable": 744
+        },
+        "reference_identity_rows": 0
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 8,
+          "videos": 4,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 8
+          },
+          "reference_branch": {
+            "unavailable": 8
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 28,
+          "videos": 7,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 28
+          },
+          "reference_branch": {
+            "unavailable": 28
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 3,
+          "videos": 3,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 3
+          },
+          "reference_branch": {
+            "unavailable": 3
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_17_20": {
+      "videos": 6,
+      "reference_videos": 0,
+      "candidates": {
+        "candidates": 2392,
+        "videos": 6,
+        "reference_available": 0,
+        "registration_available": 0,
+        "table_projection_available": 0,
+        "geometry_state": {
+          "missing_reference": 2392
+        },
+        "reference_branch": {
+          "unavailable": 2392
+        },
+        "reference_identity_rows": 0
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 5,
+          "videos": 4,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 5
+          },
+          "reference_branch": {
+            "unavailable": 5
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 83,
+          "videos": 6,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 83
+          },
+          "reference_branch": {
+            "unavailable": 83
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 1,
+          "videos": 1,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 1
+          },
+          "reference_branch": {
+            "unavailable": 1
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_19": {
+      "videos": 7,
+      "reference_videos": 2,
+      "candidates": {
+        "candidates": 614,
+        "videos": 7,
+        "reference_available": 165,
+        "registration_available": 165,
+        "table_projection_available": 165,
+        "geometry_state": {
+          "missing_reference": 449,
+          "outside_table_plane": 112,
+          "inside_table_plane": 53
+        },
+        "reference_branch": {
+          "unavailable": 449,
+          "strict": 165
+        },
+        "reference_identity_rows": 1
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 2,
+          "videos": 2,
+          "reference_available": 2,
+          "registration_available": 2,
+          "table_projection_available": 2,
+          "geometry_state": {
+            "outside_table_plane": 2
+          },
+          "reference_branch": {
+            "strict": 2
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 17,
+          "videos": 6,
+          "reference_available": 3,
+          "registration_available": 3,
+          "table_projection_available": 3,
+          "geometry_state": {
+            "missing_reference": 14,
+            "inside_table_plane": 3
+          },
+          "reference_branch": {
+            "unavailable": 14,
+            "strict": 3
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 3,
+          "videos": 3,
+          "reference_available": 2,
+          "registration_available": 2,
+          "table_projection_available": 2,
+          "geometry_state": {
+            "missing_reference": 1,
+            "inside_table_plane": 2
+          },
+          "reference_branch": {
+            "unavailable": 1,
+            "strict": 2
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_21": {
+      "videos": 7,
+      "reference_videos": 3,
+      "candidates": {
+        "candidates": 1109,
+        "videos": 6,
+        "reference_available": 654,
+        "registration_available": 653,
+        "table_projection_available": 653,
+        "geometry_state": {
+          "outside_table_plane": 419,
+          "inside_table_plane": 234,
+          "missing_reference": 455,
+          "missing_registration": 1
+        },
+        "reference_branch": {
+          "repair": 654,
+          "unavailable": 455
+        },
+        "reference_identity_rows": 2
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 1,
+          "videos": 1,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 1
+          },
+          "reference_branch": {
+            "unavailable": 1
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 21,
+          "videos": 6,
+          "reference_available": 13,
+          "registration_available": 13,
+          "table_projection_available": 13,
+          "geometry_state": {
+            "inside_table_plane": 13,
+            "missing_reference": 8
+          },
+          "reference_branch": {
+            "repair": 13,
+            "unavailable": 8
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 5,
+          "videos": 3,
+          "reference_available": 4,
+          "registration_available": 4,
+          "table_projection_available": 4,
+          "geometry_state": {
+            "inside_table_plane": 4,
+            "missing_reference": 1
+          },
+          "reference_branch": {
+            "repair": 4,
+            "unavailable": 1
+          },
+          "reference_identity_rows": 0
+        }
+      }
+    },
+    "family_22": {
+      "videos": 4,
+      "reference_videos": 0,
+      "candidates": {
+        "candidates": 1675,
+        "videos": 4,
+        "reference_available": 0,
+        "registration_available": 0,
+        "table_projection_available": 0,
+        "geometry_state": {
+          "missing_reference": 1675
+        },
+        "reference_branch": {
+          "unavailable": 1675
+        },
+        "reference_identity_rows": 0
+      },
+      "output_assessments": {
+        "fp_in_evaluable_range": {
+          "candidates": 4,
+          "videos": 2,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 4
+          },
+          "reference_branch": {
+            "unavailable": 4
+          },
+          "reference_identity_rows": 0
+        },
+        "tp": {
+          "candidates": 46,
+          "videos": 4,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {
+            "missing_reference": 46
+          },
+          "reference_branch": {
+            "unavailable": 46
+          },
+          "reference_identity_rows": 0
+        },
+        "unknown_excluded": {
+          "candidates": 0,
+          "videos": 0,
+          "reference_available": 0,
+          "registration_available": 0,
+          "table_projection_available": 0,
+          "geometry_state": {},
+          "reference_branch": {},
+          "reference_identity_rows": 0
+        }
+      }
+    }
+  },
+  "per_video": {
+    "00_001": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 177,
+      "videos": 1,
+      "reference_available": 177,
+      "registration_available": 177,
+      "table_projection_available": 177,
+      "geometry_state": {
+        "inside_table_plane": 110,
+        "outside_table_plane": 67
+      },
+      "reference_branch": {
+        "strict": 177
+      },
+      "reference_identity_rows": 1
+    },
+    "00_002": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 97,
+      "videos": 1,
+      "reference_available": 97,
+      "registration_available": 97,
+      "table_projection_available": 97,
+      "geometry_state": {
+        "inside_table_plane": 82,
+        "outside_table_plane": 15
+      },
+      "reference_branch": {
+        "repair": 97
+      },
+      "reference_identity_rows": 1
+    },
+    "00_003": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 49,
+      "videos": 1,
+      "reference_available": 49,
+      "registration_available": 49,
+      "table_projection_available": 49,
+      "geometry_state": {
+        "inside_table_plane": 39,
+        "outside_table_plane": 10
+      },
+      "reference_branch": {
+        "strict": 49
+      },
+      "reference_identity_rows": 1
+    },
+    "00_004": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 62,
+      "videos": 1,
+      "reference_available": 62,
+      "registration_available": 62,
+      "table_projection_available": 62,
+      "geometry_state": {
+        "outside_table_plane": 32,
+        "inside_table_plane": 30
+      },
+      "reference_branch": {
+        "strict": 62
+      },
+      "reference_identity_rows": 0
+    },
+    "00_005": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": false,
+      "candidates": 60,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 60
+      },
+      "reference_branch": {
+        "unavailable": 60
+      },
+      "reference_identity_rows": 0
+    },
+    "00_006": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 70,
+      "videos": 1,
+      "reference_available": 70,
+      "registration_available": 70,
+      "table_projection_available": 70,
+      "geometry_state": {
+        "inside_table_plane": 38,
+        "outside_table_plane": 32
+      },
+      "reference_branch": {
+        "strict": 70
+      },
+      "reference_identity_rows": 1
+    },
+    "00_007": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 68,
+      "videos": 1,
+      "reference_available": 68,
+      "registration_available": 68,
+      "table_projection_available": 68,
+      "geometry_state": {
+        "inside_table_plane": 43,
+        "outside_table_plane": 25
+      },
+      "reference_branch": {
+        "strict": 68
+      },
+      "reference_identity_rows": 1
+    },
+    "01_001": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 88,
+      "videos": 1,
+      "reference_available": 88,
+      "registration_available": 88,
+      "table_projection_available": 88,
+      "geometry_state": {
+        "inside_table_plane": 60,
+        "outside_table_plane": 28
+      },
+      "reference_branch": {
+        "repair": 88
+      },
+      "reference_identity_rows": 1
+    },
+    "01_002": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 113,
+      "videos": 1,
+      "reference_available": 113,
+      "registration_available": 113,
+      "table_projection_available": 113,
+      "geometry_state": {
+        "inside_table_plane": 75,
+        "outside_table_plane": 38
+      },
+      "reference_branch": {
+        "repair": 113
+      },
+      "reference_identity_rows": 0
+    },
+    "01_003": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 61,
+      "videos": 1,
+      "reference_available": 61,
+      "registration_available": 61,
+      "table_projection_available": 61,
+      "geometry_state": {
+        "outside_table_plane": 29,
+        "inside_table_plane": 32
+      },
+      "reference_branch": {
+        "repair": 61
+      },
+      "reference_identity_rows": 1
+    },
+    "01_004": {
+      "source": "family_01_15_16",
+      "has_reference": false,
+      "candidates": 55,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 55
+      },
+      "reference_branch": {
+        "unavailable": 55
+      },
+      "reference_identity_rows": 0
+    },
+    "01_005": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 71,
+      "videos": 1,
+      "reference_available": 71,
+      "registration_available": 71,
+      "table_projection_available": 71,
+      "geometry_state": {
+        "outside_table_plane": 8,
+        "inside_table_plane": 63
+      },
+      "reference_branch": {
+        "repair": 71
+      },
+      "reference_identity_rows": 1
+    },
+    "01_006": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 55,
+      "videos": 1,
+      "reference_available": 55,
+      "registration_available": 55,
+      "table_projection_available": 55,
+      "geometry_state": {
+        "outside_table_plane": 17,
+        "inside_table_plane": 38
+      },
+      "reference_branch": {
+        "repair": 55
+      },
+      "reference_identity_rows": 0
+    },
+    "01_007": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 112,
+      "videos": 1,
+      "reference_available": 112,
+      "registration_available": 112,
+      "table_projection_available": 112,
+      "geometry_state": {
+        "outside_table_plane": 40,
+        "inside_table_plane": 72
+      },
+      "reference_branch": {
+        "repair": 112
+      },
+      "reference_identity_rows": 1
+    },
+    "05_001": {
+      "source": "family_05",
+      "has_reference": false,
+      "candidates": 768,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 768
+      },
+      "reference_branch": {
+        "unavailable": 768
+      },
+      "reference_identity_rows": 0
+    },
+    "06_001": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 65,
+      "videos": 1,
+      "reference_available": 65,
+      "registration_available": 45,
+      "table_projection_available": 45,
+      "geometry_state": {
+        "missing_registration": 20,
+        "outside_table_plane": 36,
+        "inside_table_plane": 9
+      },
+      "reference_branch": {
+        "strict": 65
+      },
+      "reference_identity_rows": 0
+    },
+    "06_002": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 64,
+      "videos": 1,
+      "reference_available": 64,
+      "registration_available": 31,
+      "table_projection_available": 31,
+      "geometry_state": {
+        "outside_table_plane": 9,
+        "inside_table_plane": 22,
+        "missing_registration": 33
+      },
+      "reference_branch": {
+        "repair": 64
+      },
+      "reference_identity_rows": 1
+    },
+    "06_003": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 49,
+      "videos": 1,
+      "reference_available": 49,
+      "registration_available": 19,
+      "table_projection_available": 19,
+      "geometry_state": {
+        "inside_table_plane": 14,
+        "missing_registration": 30,
+        "outside_table_plane": 5
+      },
+      "reference_branch": {
+        "strict": 49
+      },
+      "reference_identity_rows": 0
+    },
+    "06_004": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 105,
+      "videos": 1,
+      "reference_available": 105,
+      "registration_available": 29,
+      "table_projection_available": 29,
+      "geometry_state": {
+        "missing_registration": 76,
+        "inside_table_plane": 9,
+        "outside_table_plane": 20
+      },
+      "reference_branch": {
+        "strict": 105
+      },
+      "reference_identity_rows": 1
+    },
+    "06_005": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 37,
+      "videos": 1,
+      "reference_available": 37,
+      "registration_available": 26,
+      "table_projection_available": 26,
+      "geometry_state": {
+        "outside_table_plane": 19,
+        "inside_table_plane": 7,
+        "missing_registration": 11
+      },
+      "reference_branch": {
+        "strict": 37
+      },
+      "reference_identity_rows": 0
+    },
+    "06_006": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 75,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 75
+      },
+      "reference_branch": {
+        "unavailable": 75
+      },
+      "reference_identity_rows": 0
+    },
+    "06_007": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 57,
+      "videos": 1,
+      "reference_available": 57,
+      "registration_available": 39,
+      "table_projection_available": 39,
+      "geometry_state": {
+        "inside_table_plane": 22,
+        "outside_table_plane": 17,
+        "missing_registration": 18
+      },
+      "reference_branch": {
+        "strict": 57
+      },
+      "reference_identity_rows": 1
+    },
+    "07_001": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 238,
+      "videos": 1,
+      "reference_available": 238,
+      "registration_available": 233,
+      "table_projection_available": 233,
+      "geometry_state": {
+        "outside_table_plane": 94,
+        "inside_table_plane": 139,
+        "missing_registration": 5
+      },
+      "reference_branch": {
+        "strict": 238
+      },
+      "reference_identity_rows": 1
+    },
+    "07_002": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 46,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 46
+      },
+      "reference_branch": {
+        "unavailable": 46
+      },
+      "reference_identity_rows": 0
+    },
+    "07_003": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 70,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 70
+      },
+      "reference_branch": {
+        "unavailable": 70
+      },
+      "reference_identity_rows": 0
+    },
+    "07_004": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 119,
+      "videos": 1,
+      "reference_available": 119,
+      "registration_available": 115,
+      "table_projection_available": 115,
+      "geometry_state": {
+        "outside_table_plane": 82,
+        "missing_registration": 4,
+        "inside_table_plane": 33
+      },
+      "reference_branch": {
+        "strict": 119
+      },
+      "reference_identity_rows": 1
+    },
+    "07_005": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 163,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 163
+      },
+      "reference_branch": {
+        "unavailable": 163
+      },
+      "reference_identity_rows": 0
+    },
+    "07_006": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 138,
+      "videos": 1,
+      "reference_available": 138,
+      "registration_available": 137,
+      "table_projection_available": 137,
+      "geometry_state": {
+        "inside_table_plane": 86,
+        "outside_table_plane": 51,
+        "missing_registration": 1
+      },
+      "reference_branch": {
+        "strict": 138
+      },
+      "reference_identity_rows": 1
+    },
+    "07_007": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 143,
+      "videos": 1,
+      "reference_available": 143,
+      "registration_available": 140,
+      "table_projection_available": 140,
+      "geometry_state": {
+        "inside_table_plane": 92,
+        "outside_table_plane": 48,
+        "missing_registration": 3
+      },
+      "reference_branch": {
+        "strict": 143
+      },
+      "reference_identity_rows": 1
+    },
+    "08_001": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 157,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 157
+      },
+      "reference_branch": {
+        "unavailable": 157
+      },
+      "reference_identity_rows": 0
+    },
+    "08_002": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 136,
+      "videos": 1,
+      "reference_available": 136,
+      "registration_available": 81,
+      "table_projection_available": 81,
+      "geometry_state": {
+        "inside_table_plane": 43,
+        "outside_table_plane": 38,
+        "missing_registration": 55
+      },
+      "reference_branch": {
+        "strict": 136
+      },
+      "reference_identity_rows": 1
+    },
+    "08_003": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 53,
+      "videos": 1,
+      "reference_available": 53,
+      "registration_available": 21,
+      "table_projection_available": 21,
+      "geometry_state": {
+        "missing_registration": 32,
+        "outside_table_plane": 9,
+        "inside_table_plane": 12
+      },
+      "reference_branch": {
+        "strict": 53
+      },
+      "reference_identity_rows": 1
+    },
+    "08_004": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 87,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 87
+      },
+      "reference_branch": {
+        "unavailable": 87
+      },
+      "reference_identity_rows": 0
+    },
+    "08_005": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 42,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 42
+      },
+      "reference_branch": {
+        "unavailable": 42
+      },
+      "reference_identity_rows": 0
+    },
+    "08_006": {
+      "source": "family_06_07_08_12",
+      "has_reference": false,
+      "candidates": 71,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 71
+      },
+      "reference_branch": {
+        "unavailable": 71
+      },
+      "reference_identity_rows": 0
+    },
+    "08_007": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 65,
+      "videos": 1,
+      "reference_available": 65,
+      "registration_available": 50,
+      "table_projection_available": 50,
+      "geometry_state": {
+        "outside_table_plane": 29,
+        "missing_registration": 15,
+        "inside_table_plane": 21
+      },
+      "reference_branch": {
+        "strict": 65
+      },
+      "reference_identity_rows": 0
+    },
+    "10_001": {
+      "source": "family_10",
+      "has_reference": true,
+      "candidates": 60,
+      "videos": 1,
+      "reference_available": 60,
+      "registration_available": 60,
+      "table_projection_available": 60,
+      "geometry_state": {
+        "outside_table_plane": 45,
+        "inside_table_plane": 15
+      },
+      "reference_branch": {
+        "repair": 60
+      },
+      "reference_identity_rows": 1
+    },
+    "10_002": {
+      "source": "family_10",
+      "has_reference": false,
+      "candidates": 46,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 46
+      },
+      "reference_branch": {
+        "unavailable": 46
+      },
+      "reference_identity_rows": 0
+    },
+    "10_003": {
+      "source": "family_10",
+      "has_reference": true,
+      "candidates": 121,
+      "videos": 1,
+      "reference_available": 121,
+      "registration_available": 121,
+      "table_projection_available": 121,
+      "geometry_state": {
+        "inside_table_plane": 19,
+        "outside_table_plane": 102
+      },
+      "reference_branch": {
+        "repair": 121
+      },
+      "reference_identity_rows": 1
+    },
+    "10_004": {
+      "source": "family_10",
+      "has_reference": false,
+      "candidates": 65,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 65
+      },
+      "reference_branch": {
+        "unavailable": 65
+      },
+      "reference_identity_rows": 0
+    },
+    "10_005": {
+      "source": "family_10",
+      "has_reference": false,
+      "candidates": 72,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 72
+      },
+      "reference_branch": {
+        "unavailable": 72
+      },
+      "reference_identity_rows": 0
+    },
+    "10_006": {
+      "source": "family_10",
+      "has_reference": false,
+      "candidates": 77,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 77
+      },
+      "reference_branch": {
+        "unavailable": 77
+      },
+      "reference_identity_rows": 0
+    },
+    "10_007": {
+      "source": "family_10",
+      "has_reference": false,
+      "candidates": 179,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 179
+      },
+      "reference_branch": {
+        "unavailable": 179
+      },
+      "reference_identity_rows": 0
+    },
+    "12_001": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 76,
+      "videos": 1,
+      "reference_available": 76,
+      "registration_available": 17,
+      "table_projection_available": 17,
+      "geometry_state": {
+        "missing_registration": 59,
+        "inside_table_plane": 8,
+        "outside_table_plane": 9
+      },
+      "reference_branch": {
+        "strict": 76
+      },
+      "reference_identity_rows": 1
+    },
+    "12_002": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 40,
+      "videos": 1,
+      "reference_available": 40,
+      "registration_available": 7,
+      "table_projection_available": 7,
+      "geometry_state": {
+        "missing_registration": 33,
+        "inside_table_plane": 2,
+        "outside_table_plane": 5
+      },
+      "reference_branch": {
+        "strict": 40
+      },
+      "reference_identity_rows": 1
+    },
+    "12_003": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 109,
+      "videos": 1,
+      "reference_available": 109,
+      "registration_available": 52,
+      "table_projection_available": 52,
+      "geometry_state": {
+        "missing_registration": 57,
+        "outside_table_plane": 34,
+        "inside_table_plane": 18
+      },
+      "reference_branch": {
+        "strict": 109
+      },
+      "reference_identity_rows": 1
+    },
+    "12_004": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 86,
+      "videos": 1,
+      "reference_available": 86,
+      "registration_available": 2,
+      "table_projection_available": 2,
+      "geometry_state": {
+        "missing_registration": 84,
+        "inside_table_plane": 1,
+        "outside_table_plane": 1
+      },
+      "reference_branch": {
+        "strict": 86
+      },
+      "reference_identity_rows": 1
+    },
+    "12_005": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 58,
+      "videos": 1,
+      "reference_available": 58,
+      "registration_available": 8,
+      "table_projection_available": 8,
+      "geometry_state": {
+        "missing_registration": 50,
+        "inside_table_plane": 1,
+        "outside_table_plane": 7
+      },
+      "reference_branch": {
+        "strict": 58
+      },
+      "reference_identity_rows": 1
+    },
+    "12_006": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 81,
+      "videos": 1,
+      "reference_available": 81,
+      "registration_available": 16,
+      "table_projection_available": 16,
+      "geometry_state": {
+        "missing_registration": 65,
+        "inside_table_plane": 5,
+        "outside_table_plane": 11
+      },
+      "reference_branch": {
+        "strict": 81
+      },
+      "reference_identity_rows": 1
+    },
+    "12_007": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 55,
+      "videos": 1,
+      "reference_available": 55,
+      "registration_available": 13,
+      "table_projection_available": 13,
+      "geometry_state": {
+        "missing_registration": 42,
+        "inside_table_plane": 6,
+        "outside_table_plane": 7
+      },
+      "reference_branch": {
+        "strict": 55
+      },
+      "reference_identity_rows": 1
+    },
+    "12_008": {
+      "source": "family_06_07_08_12",
+      "has_reference": true,
+      "candidates": 59,
+      "videos": 1,
+      "reference_available": 59,
+      "registration_available": 6,
+      "table_projection_available": 6,
+      "geometry_state": {
+        "missing_registration": 53,
+        "outside_table_plane": 6
+      },
+      "reference_branch": {
+        "strict": 59
+      },
+      "reference_identity_rows": 1
+    },
+    "13_001": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 132,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 132
+      },
+      "reference_branch": {
+        "unavailable": 132
+      },
+      "reference_identity_rows": 0
+    },
+    "13_002": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 95,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 95
+      },
+      "reference_branch": {
+        "unavailable": 95
+      },
+      "reference_identity_rows": 0
+    },
+    "13_003": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 69,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 69
+      },
+      "reference_branch": {
+        "unavailable": 69
+      },
+      "reference_identity_rows": 0
+    },
+    "13_004": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 107,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 107
+      },
+      "reference_branch": {
+        "unavailable": 107
+      },
+      "reference_identity_rows": 0
+    },
+    "13_005": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 123,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 123
+      },
+      "reference_branch": {
+        "unavailable": 123
+      },
+      "reference_identity_rows": 0
+    },
+    "13_006": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 67,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 67
+      },
+      "reference_branch": {
+        "unavailable": 67
+      },
+      "reference_identity_rows": 0
+    },
+    "13_007": {
+      "source": "family_13",
+      "has_reference": false,
+      "candidates": 151,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 151
+      },
+      "reference_branch": {
+        "unavailable": 151
+      },
+      "reference_identity_rows": 0
+    },
+    "14_001": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 88,
+      "videos": 1,
+      "reference_available": 88,
+      "registration_available": 88,
+      "table_projection_available": 88,
+      "geometry_state": {
+        "inside_table_plane": 43,
+        "outside_table_plane": 45
+      },
+      "reference_branch": {
+        "strict": 88
+      },
+      "reference_identity_rows": 1
+    },
+    "14_002": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 87,
+      "videos": 1,
+      "reference_available": 87,
+      "registration_available": 87,
+      "table_projection_available": 87,
+      "geometry_state": {
+        "inside_table_plane": 36,
+        "outside_table_plane": 51
+      },
+      "reference_branch": {
+        "strict": 87
+      },
+      "reference_identity_rows": 0
+    },
+    "14_003": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 71,
+      "videos": 1,
+      "reference_available": 71,
+      "registration_available": 71,
+      "table_projection_available": 71,
+      "geometry_state": {
+        "outside_table_plane": 48,
+        "inside_table_plane": 23
+      },
+      "reference_branch": {
+        "strict": 71
+      },
+      "reference_identity_rows": 1
+    },
+    "14_004": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 69,
+      "videos": 1,
+      "reference_available": 69,
+      "registration_available": 69,
+      "table_projection_available": 69,
+      "geometry_state": {
+        "outside_table_plane": 38,
+        "inside_table_plane": 31
+      },
+      "reference_branch": {
+        "strict": 69
+      },
+      "reference_identity_rows": 0
+    },
+    "14_005": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 93,
+      "videos": 1,
+      "reference_available": 93,
+      "registration_available": 93,
+      "table_projection_available": 93,
+      "geometry_state": {
+        "outside_table_plane": 59,
+        "inside_table_plane": 34
+      },
+      "reference_branch": {
+        "strict": 93
+      },
+      "reference_identity_rows": 0
+    },
+    "14_006": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 105,
+      "videos": 1,
+      "reference_available": 105,
+      "registration_available": 105,
+      "table_projection_available": 105,
+      "geometry_state": {
+        "inside_table_plane": 59,
+        "outside_table_plane": 46
+      },
+      "reference_branch": {
+        "strict": 105
+      },
+      "reference_identity_rows": 1
+    },
+    "14_007": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 88,
+      "videos": 1,
+      "reference_available": 88,
+      "registration_available": 88,
+      "table_projection_available": 88,
+      "geometry_state": {
+        "outside_table_plane": 53,
+        "inside_table_plane": 35
+      },
+      "reference_branch": {
+        "strict": 88
+      },
+      "reference_identity_rows": 0
+    },
+    "15_001": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 212,
+      "videos": 1,
+      "reference_available": 212,
+      "registration_available": 212,
+      "table_projection_available": 212,
+      "geometry_state": {
+        "inside_table_plane": 131,
+        "outside_table_plane": 81
+      },
+      "reference_branch": {
+        "repair": 212
+      },
+      "reference_identity_rows": 1
+    },
+    "15_002": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 59,
+      "videos": 1,
+      "reference_available": 59,
+      "registration_available": 58,
+      "table_projection_available": 58,
+      "geometry_state": {
+        "outside_table_plane": 15,
+        "inside_table_plane": 43,
+        "missing_registration": 1
+      },
+      "reference_branch": {
+        "repair": 59
+      },
+      "reference_identity_rows": 1
+    },
+    "15_003": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 70,
+      "videos": 1,
+      "reference_available": 70,
+      "registration_available": 70,
+      "table_projection_available": 70,
+      "geometry_state": {
+        "outside_table_plane": 30,
+        "inside_table_plane": 40
+      },
+      "reference_branch": {
+        "repair": 70
+      },
+      "reference_identity_rows": 1
+    },
+    "15_004": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 53,
+      "videos": 1,
+      "reference_available": 53,
+      "registration_available": 53,
+      "table_projection_available": 53,
+      "geometry_state": {
+        "outside_table_plane": 35,
+        "inside_table_plane": 18
+      },
+      "reference_branch": {
+        "repair": 53
+      },
+      "reference_identity_rows": 0
+    },
+    "15_005": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 51,
+      "videos": 1,
+      "reference_available": 51,
+      "registration_available": 51,
+      "table_projection_available": 51,
+      "geometry_state": {
+        "outside_table_plane": 29,
+        "inside_table_plane": 22
+      },
+      "reference_branch": {
+        "repair": 51
+      },
+      "reference_identity_rows": 1
+    },
+    "15_006": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 46,
+      "videos": 1,
+      "reference_available": 46,
+      "registration_available": 34,
+      "table_projection_available": 34,
+      "geometry_state": {
+        "inside_table_plane": 19,
+        "missing_registration": 12,
+        "outside_table_plane": 15
+      },
+      "reference_branch": {
+        "repair": 46
+      },
+      "reference_identity_rows": 1
+    },
+    "15_007": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 37,
+      "videos": 1,
+      "reference_available": 37,
+      "registration_available": 37,
+      "table_projection_available": 37,
+      "geometry_state": {
+        "inside_table_plane": 16,
+        "outside_table_plane": 21
+      },
+      "reference_branch": {
+        "repair": 37
+      },
+      "reference_identity_rows": 1
+    },
+    "16_001": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 276,
+      "videos": 1,
+      "reference_available": 276,
+      "registration_available": 276,
+      "table_projection_available": 276,
+      "geometry_state": {
+        "inside_table_plane": 86,
+        "outside_table_plane": 190
+      },
+      "reference_branch": {
+        "strict": 276
+      },
+      "reference_identity_rows": 1
+    },
+    "16_002": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 163,
+      "videos": 1,
+      "reference_available": 163,
+      "registration_available": 163,
+      "table_projection_available": 163,
+      "geometry_state": {
+        "outside_table_plane": 118,
+        "inside_table_plane": 45
+      },
+      "reference_branch": {
+        "strict": 163
+      },
+      "reference_identity_rows": 1
+    },
+    "16_003": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 145,
+      "videos": 1,
+      "reference_available": 145,
+      "registration_available": 145,
+      "table_projection_available": 145,
+      "geometry_state": {
+        "inside_table_plane": 24,
+        "outside_table_plane": 121
+      },
+      "reference_branch": {
+        "strict": 145
+      },
+      "reference_identity_rows": 1
+    },
+    "16_004": {
+      "source": "family_01_15_16",
+      "has_reference": true,
+      "candidates": 71,
+      "videos": 1,
+      "reference_available": 71,
+      "registration_available": 71,
+      "table_projection_available": 71,
+      "geometry_state": {
+        "inside_table_plane": 37,
+        "outside_table_plane": 34
+      },
+      "reference_branch": {
+        "strict": 71
+      },
+      "reference_identity_rows": 1
+    },
+    "17_001": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 635,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 635
+      },
+      "reference_branch": {
+        "unavailable": 635
+      },
+      "reference_identity_rows": 0
+    },
+    "17_002": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 387,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 387
+      },
+      "reference_branch": {
+        "unavailable": 387
+      },
+      "reference_identity_rows": 0
+    },
+    "18_001": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 165,
+      "videos": 1,
+      "reference_available": 165,
+      "registration_available": 161,
+      "table_projection_available": 161,
+      "geometry_state": {
+        "inside_table_plane": 69,
+        "outside_table_plane": 92,
+        "missing_registration": 4
+      },
+      "reference_branch": {
+        "repair": 165
+      },
+      "reference_identity_rows": 1
+    },
+    "18_002": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 289,
+      "videos": 1,
+      "reference_available": 289,
+      "registration_available": 289,
+      "table_projection_available": 289,
+      "geometry_state": {
+        "inside_table_plane": 184,
+        "outside_table_plane": 105
+      },
+      "reference_branch": {
+        "strict": 289
+      },
+      "reference_identity_rows": 1
+    },
+    "18_003": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 171,
+      "videos": 1,
+      "reference_available": 171,
+      "registration_available": 171,
+      "table_projection_available": 171,
+      "geometry_state": {
+        "outside_table_plane": 124,
+        "inside_table_plane": 47
+      },
+      "reference_branch": {
+        "strict": 171
+      },
+      "reference_identity_rows": 0
+    },
+    "18_004": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 158,
+      "videos": 1,
+      "reference_available": 158,
+      "registration_available": 158,
+      "table_projection_available": 158,
+      "geometry_state": {
+        "outside_table_plane": 115,
+        "inside_table_plane": 43
+      },
+      "reference_branch": {
+        "strict": 158
+      },
+      "reference_identity_rows": 0
+    },
+    "18_005": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 149,
+      "videos": 1,
+      "reference_available": 149,
+      "registration_available": 145,
+      "table_projection_available": 145,
+      "geometry_state": {
+        "inside_table_plane": 53,
+        "outside_table_plane": 92,
+        "missing_registration": 4
+      },
+      "reference_branch": {
+        "strict": 149
+      },
+      "reference_identity_rows": 1
+    },
+    "18_006": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 210,
+      "videos": 1,
+      "reference_available": 210,
+      "registration_available": 210,
+      "table_projection_available": 210,
+      "geometry_state": {
+        "inside_table_plane": 128,
+        "outside_table_plane": 82
+      },
+      "reference_branch": {
+        "strict": 210
+      },
+      "reference_identity_rows": 0
+    },
+    "18_007": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 432,
+      "videos": 1,
+      "reference_available": 432,
+      "registration_available": 432,
+      "table_projection_available": 432,
+      "geometry_state": {
+        "outside_table_plane": 282,
+        "inside_table_plane": 150
+      },
+      "reference_branch": {
+        "strict": 432
+      },
+      "reference_identity_rows": 1
+    },
+    "19_001": {
+      "source": "family_19",
+      "has_reference": false,
+      "candidates": 51,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 51
+      },
+      "reference_branch": {
+        "unavailable": 51
+      },
+      "reference_identity_rows": 0
+    },
+    "19_002": {
+      "source": "family_19",
+      "has_reference": false,
+      "candidates": 123,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 123
+      },
+      "reference_branch": {
+        "unavailable": 123
+      },
+      "reference_identity_rows": 0
+    },
+    "19_003": {
+      "source": "family_19",
+      "has_reference": true,
+      "candidates": 65,
+      "videos": 1,
+      "reference_available": 65,
+      "registration_available": 65,
+      "table_projection_available": 65,
+      "geometry_state": {
+        "outside_table_plane": 42,
+        "inside_table_plane": 23
+      },
+      "reference_branch": {
+        "strict": 65
+      },
+      "reference_identity_rows": 0
+    },
+    "19_004": {
+      "source": "family_19",
+      "has_reference": false,
+      "candidates": 70,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 70
+      },
+      "reference_branch": {
+        "unavailable": 70
+      },
+      "reference_identity_rows": 0
+    },
+    "19_005": {
+      "source": "family_19",
+      "has_reference": false,
+      "candidates": 75,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 75
+      },
+      "reference_branch": {
+        "unavailable": 75
+      },
+      "reference_identity_rows": 0
+    },
+    "19_006": {
+      "source": "family_19",
+      "has_reference": false,
+      "candidates": 130,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 130
+      },
+      "reference_branch": {
+        "unavailable": 130
+      },
+      "reference_identity_rows": 0
+    },
+    "19_007": {
+      "source": "family_19",
+      "has_reference": true,
+      "candidates": 100,
+      "videos": 1,
+      "reference_available": 100,
+      "registration_available": 100,
+      "table_projection_available": 100,
+      "geometry_state": {
+        "outside_table_plane": 70,
+        "inside_table_plane": 30
+      },
+      "reference_branch": {
+        "strict": 100
+      },
+      "reference_identity_rows": 1
+    },
+    "20_001": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 706,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 706
+      },
+      "reference_branch": {
+        "unavailable": 706
+      },
+      "reference_identity_rows": 0
+    },
+    "20_002": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 300,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 300
+      },
+      "reference_branch": {
+        "unavailable": 300
+      },
+      "reference_identity_rows": 0
+    },
+    "20_003": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 242,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 242
+      },
+      "reference_branch": {
+        "unavailable": 242
+      },
+      "reference_identity_rows": 0
+    },
+    "20_004": {
+      "source": "family_17_20",
+      "has_reference": false,
+      "candidates": 122,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 122
+      },
+      "reference_branch": {
+        "unavailable": 122
+      },
+      "reference_identity_rows": 0
+    },
+    "21_001": {
+      "source": "family_21",
+      "has_reference": true,
+      "candidates": 128,
+      "videos": 1,
+      "reference_available": 128,
+      "registration_available": 128,
+      "table_projection_available": 128,
+      "geometry_state": {
+        "outside_table_plane": 67,
+        "inside_table_plane": 61
+      },
+      "reference_branch": {
+        "repair": 128
+      },
+      "reference_identity_rows": 0
+    },
+    "21_002": {
+      "source": "family_21",
+      "has_reference": false,
+      "candidates": 124,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 124
+      },
+      "reference_branch": {
+        "unavailable": 124
+      },
+      "reference_identity_rows": 0
+    },
+    "21_003": {
+      "source": "family_21",
+      "has_reference": true,
+      "candidates": 239,
+      "videos": 1,
+      "reference_available": 239,
+      "registration_available": 239,
+      "table_projection_available": 239,
+      "geometry_state": {
+        "outside_table_plane": 183,
+        "inside_table_plane": 56
+      },
+      "reference_branch": {
+        "repair": 239
+      },
+      "reference_identity_rows": 1
+    },
+    "21_004": {
+      "source": "family_21",
+      "has_reference": false,
+      "candidates": 0,
+      "videos": 0,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {},
+      "reference_branch": {},
+      "reference_identity_rows": 0
+    },
+    "21_005": {
+      "source": "family_21",
+      "has_reference": false,
+      "candidates": 161,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 161
+      },
+      "reference_branch": {
+        "unavailable": 161
+      },
+      "reference_identity_rows": 0
+    },
+    "21_006": {
+      "source": "family_21",
+      "has_reference": false,
+      "candidates": 170,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 170
+      },
+      "reference_branch": {
+        "unavailable": 170
+      },
+      "reference_identity_rows": 0
+    },
+    "21_007": {
+      "source": "family_21",
+      "has_reference": true,
+      "candidates": 287,
+      "videos": 1,
+      "reference_available": 287,
+      "registration_available": 286,
+      "table_projection_available": 286,
+      "geometry_state": {
+        "outside_table_plane": 169,
+        "inside_table_plane": 117,
+        "missing_registration": 1
+      },
+      "reference_branch": {
+        "repair": 287
+      },
+      "reference_identity_rows": 1
+    },
+    "22_001": {
+      "source": "family_22",
+      "has_reference": false,
+      "candidates": 693,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 693
+      },
+      "reference_branch": {
+        "unavailable": 693
+      },
+      "reference_identity_rows": 0
+    },
+    "22_002": {
+      "source": "family_22",
+      "has_reference": false,
+      "candidates": 428,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 428
+      },
+      "reference_branch": {
+        "unavailable": 428
+      },
+      "reference_identity_rows": 0
+    },
+    "22_003": {
+      "source": "family_22",
+      "has_reference": false,
+      "candidates": 258,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 258
+      },
+      "reference_branch": {
+        "unavailable": 258
+      },
+      "reference_identity_rows": 0
+    },
+    "22_004": {
+      "source": "family_22",
+      "has_reference": false,
+      "candidates": 296,
+      "videos": 1,
+      "reference_available": 0,
+      "registration_available": 0,
+      "table_projection_available": 0,
+      "geometry_state": {
+        "missing_reference": 296
+      },
+      "reference_branch": {
+        "unavailable": 296
+      },
+      "reference_identity_rows": 0
+    },
+    "23_001": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 61,
+      "videos": 1,
+      "reference_available": 61,
+      "registration_available": 61,
+      "table_projection_available": 61,
+      "geometry_state": {
+        "inside_table_plane": 27,
+        "outside_table_plane": 34
+      },
+      "reference_branch": {
+        "repair": 61
+      },
+      "reference_identity_rows": 1
+    },
+    "23_002": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 223,
+      "videos": 1,
+      "reference_available": 223,
+      "registration_available": 223,
+      "table_projection_available": 223,
+      "geometry_state": {
+        "outside_table_plane": 139,
+        "inside_table_plane": 84
+      },
+      "reference_branch": {
+        "strict": 223
+      },
+      "reference_identity_rows": 1
+    },
+    "23_003": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 138,
+      "videos": 1,
+      "reference_available": 138,
+      "registration_available": 135,
+      "table_projection_available": 135,
+      "geometry_state": {
+        "outside_table_plane": 92,
+        "inside_table_plane": 43,
+        "missing_registration": 3
+      },
+      "reference_branch": {
+        "strict": 138
+      },
+      "reference_identity_rows": 0
+    },
+    "23_004": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 92,
+      "videos": 1,
+      "reference_available": 92,
+      "registration_available": 92,
+      "table_projection_available": 92,
+      "geometry_state": {
+        "outside_table_plane": 43,
+        "inside_table_plane": 49
+      },
+      "reference_branch": {
+        "strict": 92
+      },
+      "reference_identity_rows": 1
+    },
+    "23_005": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 441,
+      "videos": 1,
+      "reference_available": 441,
+      "registration_available": 418,
+      "table_projection_available": 418,
+      "geometry_state": {
+        "outside_table_plane": 273,
+        "inside_table_plane": 145,
+        "missing_registration": 23
+      },
+      "reference_branch": {
+        "strict": 441
+      },
+      "reference_identity_rows": 1
+    },
+    "23_006": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 89,
+      "videos": 1,
+      "reference_available": 89,
+      "registration_available": 89,
+      "table_projection_available": 89,
+      "geometry_state": {
+        "outside_table_plane": 53,
+        "inside_table_plane": 36
+      },
+      "reference_branch": {
+        "repair": 89
+      },
+      "reference_identity_rows": 1
+    },
+    "23_007": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 139,
+      "videos": 1,
+      "reference_available": 139,
+      "registration_available": 128,
+      "table_projection_available": 128,
+      "geometry_state": {
+        "missing_registration": 11,
+        "outside_table_plane": 90,
+        "inside_table_plane": 38
+      },
+      "reference_branch": {
+        "repair": 139
+      },
+      "reference_identity_rows": 0
+    },
+    "24_001": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 158,
+      "videos": 1,
+      "reference_available": 158,
+      "registration_available": 158,
+      "table_projection_available": 158,
+      "geometry_state": {
+        "outside_table_plane": 93,
+        "inside_table_plane": 65
+      },
+      "reference_branch": {
+        "strict": 158
+      },
+      "reference_identity_rows": 1
+    },
+    "24_002": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 119,
+      "videos": 1,
+      "reference_available": 119,
+      "registration_available": 119,
+      "table_projection_available": 119,
+      "geometry_state": {
+        "outside_table_plane": 59,
+        "inside_table_plane": 60
+      },
+      "reference_branch": {
+        "strict": 119
+      },
+      "reference_identity_rows": 1
+    },
+    "24_003": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 215,
+      "videos": 1,
+      "reference_available": 215,
+      "registration_available": 215,
+      "table_projection_available": 215,
+      "geometry_state": {
+        "outside_table_plane": 136,
+        "inside_table_plane": 79
+      },
+      "reference_branch": {
+        "strict": 215
+      },
+      "reference_identity_rows": 0
+    },
+    "24_004": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 59,
+      "videos": 1,
+      "reference_available": 59,
+      "registration_available": 59,
+      "table_projection_available": 59,
+      "geometry_state": {
+        "outside_table_plane": 44,
+        "inside_table_plane": 15
+      },
+      "reference_branch": {
+        "strict": 59
+      },
+      "reference_identity_rows": 0
+    },
+    "24_005": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 124,
+      "videos": 1,
+      "reference_available": 124,
+      "registration_available": 124,
+      "table_projection_available": 124,
+      "geometry_state": {
+        "inside_table_plane": 40,
+        "outside_table_plane": 84
+      },
+      "reference_branch": {
+        "strict": 124
+      },
+      "reference_identity_rows": 1
+    },
+    "24_006": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 101,
+      "videos": 1,
+      "reference_available": 101,
+      "registration_available": 101,
+      "table_projection_available": 101,
+      "geometry_state": {
+        "outside_table_plane": 38,
+        "inside_table_plane": 63
+      },
+      "reference_branch": {
+        "strict": 101
+      },
+      "reference_identity_rows": 0
+    },
+    "24_007": {
+      "source": "family_00_14_18_23_24",
+      "has_reference": true,
+      "candidates": 107,
+      "videos": 1,
+      "reference_available": 107,
+      "registration_available": 107,
+      "table_projection_available": 107,
+      "geometry_state": {
+        "outside_table_plane": 61,
+        "inside_table_plane": 46
+      },
+      "reference_branch": {
+        "strict": 107
+      },
+      "reference_identity_rows": 1
+    }
+  },
+  "existing_collection_seconds": {
+    "decode_validate_and_cache": 246.97788763046265,
+    "table_reference": 44.21904890052974,
+    "registration": 398.1032187305391,
+    "lifting": 8.386524133384228,
+    "extract_total_wall": 700.6161216814071
+  },
+  "existing_model_counts": {
+    "table_model_attempts": 368,
+    "table_model_completed": 368,
+    "lifting_model_attempts": 513,
+    "lifting_model_completed": 513,
+    "lifting_windows_attempted": 7574,
+    "lifting_windows_completed": 7574
+  },
+  "cost_interpretation": {
+    "table_reference": "Existing table-reference phase includes table inference and geometry acceptance; not total new-runtime overhead",
+    "registration": "Separate expensive image alignment; current table-plane projection depends on it away from the selected reference frame",
+    "decode_validate_and_cache": "Combined image preparation/audit cost; not wholly intrinsic to lightweight table-only inference",
+    "lifting": "Not used by these table statistics; omitting lifting alone does not remove registration cost",
+    "new_images_now": "No new image decoding or inference needed to reuse this cached121 evidence",
+    "deployment": "Unseen videos need table evidence; reusing a single reference without registration requires a separately justified camera-motion strategy, not validated here"
+  },
+  "interpretation_limits": [
+    "Plane ray intersection is not measured ballXYZ; outside may reflect a ball above the table or geometric error, not confirmed non-contact",
+    "Existing TP/FP labels are saved one-to-one matches; no model or geometry cause is inferred from labels",
+    "This join does not measure a filtered detector score, causal module gain, or future full-pipelineFPS",
+    "Public pretrained table assets were used by the original collection; restricted oldE06 weights are not used",
+    "Four source groups lacked table evidence in the original collection; absence must preserve the2D path"
+  ],
+  "input_sha256": {
+    "experiments/20261105_local_context_events/code/check_spatial_direction_feasibility.py": "b1a02851e93dd16e204900e5248dc0321f3522a1502adb974f2aae11dc665456",
+    "experiments/20261104_spatial_event_context/versions/v001/participant/pingpang/participant/spatial_event_context_v001/features.py": "2cc2b3e8eb2f5c24e5b856b2d3f3c2fa595e27c9b001fd5f5dd32dc31f1a9700",
+    "experiments/20261104_spatial_event_context/runs/dataset_v001/manifest.json": "d97e9313e0473ab60a58fe41358898196cff1c6cfaaf5ff2f6243c79cbdde65b",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/metadata/video_groups.json": "573693a25851807a3595525327b5335614beaa5c990507b769c45273389fcc02"
+  },
+  "evidence_sha256": {
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_001/evidence.json": "029d0903aa04d843c405a2aeb0c70698d0ac67e24d061f18ce74ccabc64edc8a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_002/evidence.json": "4ae0218feca3039de712d710d5a8a9102118a3f73564fb1de06acd00fc4d0caa",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_003/evidence.json": "ba2c1020f8cd366c4e4d55a0ffb212931c247c3e3f3cb344ef0f7691824eec42",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_004/evidence.json": "7e1373e4f19c5e905af403db744ef4c20c2d6f1da981651e650d74bea2e0e199",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_005/evidence.json": "9ef0d4d8092e18fb997c56ebb2cd2db42253aed815dc0b65992e12a0697d1666",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_006/evidence.json": "e354a33c348b756d87177bd7c6dd1072f1f7f2cd3fe152688c1fac00dc71e044",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/00_007/evidence.json": "d07e3e51a470d2cb661fcd35c810b9d1bba71f7df8b6ee7e1b6e8bdce0ef0044",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_001/evidence.json": "2bf2d617281cc96f92a668afed6f8a5704bef4d48d5465906a410aded04f802b",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_002/evidence.json": "aa680eb8c72c879a25b83d0c800c33c9c43e9b71c5d68a5fd1794acb855edd88",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_003/evidence.json": "39da65846f1cbd3563998f385093343211ec749aaba6bbada137633c086402ef",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_004/evidence.json": "5f84a23c941aaf0bf4cb9e28a65648c51683e3fd77e41343cdf7b9cb9678ef60",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_005/evidence.json": "88550494e25dd7bbf41abf7e1f3b54cc813b2c3cf83b59ec4436dc1f27cf4f97",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_006/evidence.json": "332a8316509208837e76ad8faf0fa90072136699329bbca57c3e460f9576183b",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/01_007/evidence.json": "70f33a905a72274c97af648508618fbc69ec5b9908b7730f30098c339c65ae0a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/05_001/evidence.json": "3a75692c18771f7818ae24b41508967e12c007619a1228cdf471af19e4919aba",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_001/evidence.json": "23f4a31feea6ae3e44987cbdcdeff67040001b51123c917687304504961d4fc3",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_002/evidence.json": "b0c0c59463d3c1244b6c4dc8e3a3d3f109d5b179c47d87235a93acd4da4e59cb",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_003/evidence.json": "1a26f7e95965249ca3652c472fa73f6603fb89854aa234506519dd42ebfaf693",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_004/evidence.json": "5989ca6908f8e3fd6e2a73bf9b49cb6d9a1a4bbe95c586123983771a6e0b2ad4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_005/evidence.json": "de6cfacd724ea37993f196e14a1a5edd9887bc0939e77650c86f9999ffaf45ba",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_006/evidence.json": "fe71eb8c3ab29ef9e914a8e78b12d083a86a88853e58117cc907b1f0b66ec039",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/06_007/evidence.json": "574da5ca5cdf2336c8040b2fbb80d36e63f84a34567388af236b27da522f952c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_001/evidence.json": "a2b6d41226ed95c9216a0a138e30d16fb1e5aaf2e62a88cad81355f72dd4bf64",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_002/evidence.json": "ca38c2f17e629bcc4f3a65bfb98d9fb176c76dfe536028c256f4f89dc8e0144c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_003/evidence.json": "1574d0e8e488934ac45fdfe64b9a1e86c94c1ae3c7bd8d9ef8783d833dfceecc",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_004/evidence.json": "6b194ea50f47828a6915f29693db4b89fcd134d9d884c59cc340b4ee94d66d3a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_005/evidence.json": "7d736f0b21f6ab4e31692973cad5d97268051369bcdd42db9a2255c3aa7ca4e3",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_006/evidence.json": "17c5426c5559d46670bd1dab19fcbca42c63f1763d1f35402e3f03de0a74231f",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/07_007/evidence.json": "e1bff2d840a5300dc81e19b11055d5b1bd91be279b6ab9654b6814bb841297f2",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_001/evidence.json": "742cf057b91ab589b594e68066c632ee0d55565dec89348c9fd6ba8f91d98fae",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_002/evidence.json": "5e90c40fcfd095c964ca3433515a8bfe7af5b7f1a66d24498903d2869ac19f47",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_003/evidence.json": "2d6cc8ab0ac665c4750e5b4b34a57422eede534402c5062e3df484cea06d9c1f",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_004/evidence.json": "74d96737ce59c3b7df0e45e68e82c956d75df6de94c88d9a560690c2efb45cb7",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_005/evidence.json": "d6a9367052e37a2e307d4e10c27eadafe48d69aa8af86f0aee12aa79c1add433",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_006/evidence.json": "1a07395ce7fd324694767a1c9cd2fe004479bde03f11e5a94bb8ef9588efc3db",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/08_007/evidence.json": "8db6ba294d8439926438d0f28682adf613d00e1b83e278c7f810b9d1264a84b0",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_001/evidence.json": "0db6380a20d1f681a6a4223e12ef72924182389a33311f306cdd37a42ce0f467",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_002/evidence.json": "17863e94651e849f667c4054cef4e6d164bf05ee637a783745d65bc6e3c81623",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_003/evidence.json": "d4e2b41df20aa1e858dbdf406f3249bfa072ef717d509a3f5ebdf6b95fe2fe85",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_004/evidence.json": "7398c54841cbbd327eb937ff89e34a9b2fa4434f2e042a9c030d300fa489b5cf",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_005/evidence.json": "18b025bdb9fd67c39552d7a6d640d0b9836fe9a5470982578591975e8d57aa82",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_006/evidence.json": "9f5bf3f6137aa32804d9b44480537a14740889098c1bba04ee7f8657efe74003",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/10_007/evidence.json": "eef94d2c56e1e29da383a9e2cafb81a8d9a2c15eb49eeb6bc264802548544633",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_001/evidence.json": "58eb55fa181b049c1d9570d76498adafb93816e6570e0a91378cc40a8f79db6d",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_002/evidence.json": "1f49c24612b11d15ec002fe65a449eba39401485a7e56409e0f11b99151e3153",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_003/evidence.json": "7009cc9bc1776cb0684cf4790cc24ad9e5cb1f4842a970502a73e857e525a3a6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_004/evidence.json": "6f88ff2e54273797fff2217a28dbfea1ce6baace2717533b4173afbff45a4044",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_005/evidence.json": "d1ec109367650ed6193d2bafa34849d68a29ba40dadf74637dbfbedad0d55e26",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_006/evidence.json": "915f999de802e36f7ebc0e7127384f7427899dc8051f46dcd87ea3842d4f79c5",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_007/evidence.json": "1edd6490f97e562ab60331114f271a3aca5bbd4e1a8c18b76f303f2ab7633180",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/12_008/evidence.json": "607fb61f5006ad7553feedca793ae35edc25447a06f8dcf82e3f362a9634b087",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_001/evidence.json": "ada1d719c5b7f686f2d511c7c2c229144f644063b93d64ee9cb53aff5dc0f97c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_002/evidence.json": "5f3898822efc4aa7525964c4e1c2bd9cc80c99cf401915bb78b95d4ea77bfae4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_003/evidence.json": "84e8dd60e1a07512a17ca5608a0574543556994d369702f2103dd2458c99e010",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_004/evidence.json": "971e5cd248719cbb6627a73a9ed8d7d02d91c791e1824abb1b9de8264ed2230f",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_005/evidence.json": "ab64fa5b5725c39459a49142de7d286ce748df9f17a46c473508c6b71e26b27b",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_006/evidence.json": "ad5345aad863dd2c49a20b919b27087782f09793da9c533206013dc0447465d3",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/13_007/evidence.json": "e93f92f3226409824bc8b118e2f8a8b83014ad5fe9e44174fc7643663a1d95fa",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_001/evidence.json": "e4c740fc1da09fc6977cbf627891633b47b8613c6dc7453f39cf9293b3c20609",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_002/evidence.json": "8beabfada44467d12f7a7bd1109b0ea3c9195f93cd4f177fce117b0f5d822532",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_003/evidence.json": "39090123276dc1758c8f3571629e38d8b0cb5e0e13eb00c29bed4c53d5c5a731",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_004/evidence.json": "f70f52ed848f1c193e6ff70908a77c1c3d1cf7ca742824cc346bce0a0342cda3",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_005/evidence.json": "51bd37206205af640549cff6f6d267bd10096f60aa6d8ee2de236cda5e24db80",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_006/evidence.json": "1e933df7c0ef6b10d159a835619c7a732a9a747fcfcef51006e028e5d030b185",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/14_007/evidence.json": "ede87d75754d1b4bc65884eed0ed9e745994210874c30992757c87c9ca6dc8db",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_001/evidence.json": "b94b423da295e7f8f84622f941e572da884210207d3f649f436ad2caecd537a6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_002/evidence.json": "a5e77ba256996bc9dbe937583b53aa4e777e00d9180b64d9d95a0fe923e278fc",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_003/evidence.json": "068e83f98f9e40323007c5a1f4668661116abb41397f23ebecbd176f3b2b9c45",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_004/evidence.json": "c4e00df925263fbe7f0fca5ebeb3100bfee7c828c23de61c1f5cc8b8f72af43f",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_005/evidence.json": "0d8ec572dbe86eebc6658c95ce916b05558334bde8e19c2d46f2b8be2af1b80c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_006/evidence.json": "f44904550c841de043fa065ff80018d4f230f00449d6924dd965b27d8f1e9a32",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/15_007/evidence.json": "c596497fb8cc77918069439632934ddd84116f9a2a0aaf991d46627a8c79a919",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/16_001/evidence.json": "a6f7481531a5fb6dc0060146ba306ef52a3dfdb8af403112a2ddf7f3d1e65acb",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/16_002/evidence.json": "2ee5c8a6dc910cf719d705bd36e80bad0ed6218506fd1341d5e5dea04fee8624",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/16_003/evidence.json": "d26a606346e18989e5c83beeb2c46658bc6efbd76a3240e1fbb06c80d8d29aed",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/16_004/evidence.json": "abfdb090bd1bc43239c78d74faca3468363224e115b6b0a01296cd0c324371ce",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/17_001/evidence.json": "ea5feace8404a286219d568e17a311d656c3281d2f6ff0c76a1d9f3c72806900",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/17_002/evidence.json": "e4eb0e5bee2ca2cff07be97998baa452091809a025f7c713c1744eb5d289d118",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_001/evidence.json": "5547bcbf7aeea723c4555f3e2a3fb2a0ee69072f00501784f623a45c4990dba8",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_002/evidence.json": "10230e3e3b2346de8326c856f774c83369cb54256f55654ec57745c2491eab1d",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_003/evidence.json": "42f11c66ce810dc6b24f18d7e38c159fb7668e29dee208255d7e71f74d195ac8",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_004/evidence.json": "57cc4bee120527a30677a135616c5a52599a5fbd78048abd2b2a7dc56d999f21",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_005/evidence.json": "3ea6d23724e3a3e0828ca4a6f8e763f9c4eb30305f664aa10d636ca4aabe428c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_006/evidence.json": "7e277d2401d508ada33d03bf827fb971bb7f74609853dcaffc004993aa27ded6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/18_007/evidence.json": "0e8ca5332d83787c8308eb08d37540d809f532ef74f56f5bce0ff3ec13df1fde",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_001/evidence.json": "d8a7064469e0ad8e3b6889cc4fca169bcc481472b6068cb3f575497678ca9d84",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_002/evidence.json": "4c880b1506236e14f2bc3b31f410563e829b5535f1b3802213073258fa6004d4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_003/evidence.json": "5c83f71675b8bbccee0237749fd9c0d8ce8f82cb7ce35cfcde8bce634771d849",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_004/evidence.json": "258d170216e79fc0384595314f9f0d42eb70557543638cfee8dc391ef885fd58",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_005/evidence.json": "5a525970dc5b8adf7c1b4f991efea3d9760e0ce16dd999508ed2a4db9d9a75a6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_006/evidence.json": "d24994b81f545b84a8ce3c01cafc52f2d2653fc8e5c2239b2d0b5525edf4795c",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/19_007/evidence.json": "9e9094963d36ed2269cc917884c341cf4672ecdc1747fe27439af720973cb3ac",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/20_001/evidence.json": "62c25c462c27f027fe89b4305b49d225dc866a022c394861b78ab5ccefacffec",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/20_002/evidence.json": "443702fb1146bb69abee1bfd7fa384152f03385940b53cedbfc8062ee02e4751",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/20_003/evidence.json": "08c94973ea094aa7a2ec456abb6552d95a8458a285feeb8987ad6b9de7aafb0b",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/20_004/evidence.json": "368682e4d0d53fd4fa34b0f3660a734a6bacc7f1d0951a7d6fa2507206dfd711",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_001/evidence.json": "977507f67d4e3812d3e8599a794d970335a55e902a2dddcbab8aa6f3f4545973",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_002/evidence.json": "5566ff793194b72c2cdc9d8b6bde534fae26ffd68fa7e64ec6c2e2019367cab6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_003/evidence.json": "048eb1ad69cfceb381322346a22fbae47baade79084e44b872f03bcd1492b5f1",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_004/evidence.json": "31c2515d68da47ea043ebdfcfbd8a81de5940c32d3be06764b76e6ebf35e203a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_005/evidence.json": "82a5eb87be2cc3c544046977b31dceca359d202a06ab4fdd2cad58416a33e68d",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_006/evidence.json": "47b4bf77dede431fd4a886a907f1e0a005a29a1f44f06dacdcf41f665a3ee0a9",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/21_007/evidence.json": "2e812f0986b9dad25e17701be3e71ef3686e579661b76a22eee5b1768308f1d9",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/22_001/evidence.json": "455c1e6a13215a2dc9ab52ac134c0710b28c124a6cd90c96d8704fd73dc3f3b7",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/22_002/evidence.json": "81adc9651b72344f9c035430b816231788291b3aacc8720cddfcacab6f3da8de",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/22_003/evidence.json": "314f8401ae348df732eafdb6824f72245a2fcb1fb37bc9ba75d87a73903e2bac",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/22_004/evidence.json": "1392ea191cecda7f5372176cae2b4b864d3c926f818f43ef53a485977c6e9ee5",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_001/evidence.json": "b2774e1022cd7ba0cbca06ecb45c0fee3262d9bd8728de556b72afe8a1f4436d",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_002/evidence.json": "227e3f356a6bc0d55bd2a2578ed8d0fd484d41d5186a8e81b2d4e579d9313b50",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_003/evidence.json": "ff6a00c13f54e2f7faf38975459628b5c3322744d912167f5bcee99017d0f60d",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_004/evidence.json": "437f145f7d5e481b6e10a1c06fefbcbcd29a56e7cddc6a848aa7cdf54d9c66d7",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_005/evidence.json": "468035124824bc3aa9ff7d92be3cce3515ce82b213e2a4941fbd2d627345af84",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_006/evidence.json": "80fda3e69604903866bb45eda5e82e3d16842407c468ee0c81638518dd965e9e",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/23_007/evidence.json": "a9583a70f521f0a492044dd6dfc3a0450a9474182ba919394c6c7060748983ed",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_001/evidence.json": "cfee0600cd4aa21539070a25906ad64b02e15f4383f69707d86d1c6f363b7cb4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_002/evidence.json": "46ce904a9231a07382de585632b211705f74f2652ff8c291cb09b7b18bcb88f6",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_003/evidence.json": "baba5cb052a7a3f824a8867fda47ed325483efa0f8e2034ee1928317d42f18eb",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_004/evidence.json": "809bcefa88b9c8976474e8a6cdbd94eeefa102ffa0c23769588fb9e67d9389f4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_005/evidence.json": "4ae1125bfc3a9764de8cd4a6200bce298668afc01056374c904dea0a331a00e4",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_006/evidence.json": "ea6149fe0704ba7e312007192dade7b73453b53048a3a1f43542b2cc6bb0da4a",
+    "experiments/20261104_spatial_event_context/runs/server_spatial_v001/collection_20261104T122136070848Z/extracted/runs/spatial_v001/videos/24_007/evidence.json": "dfa74ec284dfaaf1e7b9e885a192790103cc8ea2442c97c1e650dde41f1fd55e"
+  },
+  "new_model_calls": 0,
+  "new_image_decodes": 0,
+  "new_registration_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "threshold_searches": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh": false
+}
