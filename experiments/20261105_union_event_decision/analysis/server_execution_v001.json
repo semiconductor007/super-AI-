@@ -1,0 +1,169 @@
+{
+  "schema": "union_server_execution.v1",
+  "completed": true,
+  "preparation_commit": "f27d128d591df80d2e05353eae485fb256a33f9d",
+  "server_base": "/mnt/storage/experiments/20261105_union_event_decision/server_batches/public15_v001",
+  "started_at_utc": "2026-11-05T02:20:47.962535+00:00",
+  "finished_at_utc": "2026-11-05T02:22:35.889573+00:00",
+  "batch_seconds": 107.92705615609884,
+  "launcher_pid": 483,
+  "launcher_exit_code": 0,
+  "launcher_timing": {
+    "process_wall_seconds": 107.972271965,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "official_checks": {
+    "basketball_environment": 0,
+    "basketball_integrity": 0,
+    "gpu_busy": 0,
+    "gpu_inventory": 0,
+    "pingpang_environment": 0,
+    "pingpang_integrity": 0
+  },
+  "arms": [
+    {
+      "arm": "TRAJECTORY",
+      "pid": 634,
+      "exit_code": 0,
+      "process_wall_seconds": 35.65008309110999,
+      "timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.6,
+        "total_sec": 35.0
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 33.6,
+        "infer_fps": 62.8,
+        "avg_video_fps": 62.2,
+        "p50_video_fps": 61.0,
+        "p90_video_fps": 72.0
+      },
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 35,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1327.33203125,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "predictions_sha256": "1eb6366a124a27f36e9e8881c2d7045132b09c58d7318bebca34d92744a6808c",
+      "run_status_sha256": "aa6e9a193f9bd219cc048500fa3ba24bd0775ef3e18c7bc6244eb14e99aea683"
+    },
+    {
+      "arm": "WINDOW",
+      "pid": 3154,
+      "exit_code": 0,
+      "process_wall_seconds": 33.046759540215135,
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.1,
+        "total_sec": 32.5
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 31.1,
+        "infer_fps": 67.7,
+        "avg_video_fps": 66.8,
+        "p50_video_fps": 65.4,
+        "p90_video_fps": 74.0
+      },
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1322.46484375,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 24.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "predictions_sha256": "faf1381973b57d9684e491cbdbe10ab047d53cb07c389273e019db9a4352c4d6",
+      "run_status_sha256": "8f5a8892e398274c77f444e6deb4e6c7d5a69c38a5dcefb8151dc00d628078c5"
+    },
+    {
+      "arm": "UNION",
+      "pid": 5669,
+      "exit_code": 0,
+      "process_wall_seconds": 33.01210813969374,
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.1,
+        "total_sec": 32.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 31.1,
+        "infer_fps": 67.9,
+        "avg_video_fps": 67.1,
+        "p50_video_fps": 67.4,
+        "p90_video_fps": 73.5
+      },
+      "resource_observed_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 32,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1331.09375,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "predictions_sha256": "c1f76eeea8e3392014b2e838ee448ff67cfd0614514b88b98b48b214ea318af4",
+      "run_status_sha256": "48d40243f474875a209d9b554ec5b695e9e8697e26f24a18d3e7d60d2c5c6998"
+    }
+  ],
+  "collection": {
+    "path": "experiments/20261105_union_event_decision/runs/server_full_runtime_v001/collection_20261105T022340242996Z",
+    "verified_members": 111,
+    "excluded_remote_files": [
+      {
+        "path": "runs/public15_v001/TRAJECTORY/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      },
+      {
+        "path": "runs/public15_v001/UNION/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      },
+      {
+        "path": "runs/public15_v001/WINDOW/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "bytes": 5118852,
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "reason": "large or runtime binary asset retained remotely"
+      }
+    ],
+    "archive_sha256": "7165a29251d3cae9a4cf846eaecc0643087dafc1dda5fe4f014de6585a7d37ed",
+    "receipt_sha256": "f4a88c37d08495160e1737cd9349c55b5e24de5f1d639d84b1a8d02f5fb6e63a",
+    "batch_receipt_sha256": "34170431e208856206c91226dcc0f5001cd74259c6f77bc92fb470b2b63af393"
+  },
+  "server_preflight": {
+    "ready": true,
+    "gpu_empty": true,
+    "related_tasks": [],
+    "git_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+    "existing_worktree_changes_preserved": true,
+    "server_agents_missing": true,
+    "rules_used": "User supplied/current local AGENTS and frozen bundle/rules/AGENTS.md; server root was not restored or changed",
+    "status_scope": "Existing transport reads first8lines; current run rules/source come from prepared isolated bundle"
+  },
+  "gpu_after": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "ssh_closed": true,
+  "user_notified_server_can_stop": true,
+  "scoring_runs": 3,
+  "training_runs": 0,
+  "real_video_runs": 3,
+  "protected33_used": false,
+  "official_default_changed": false,
+  "competition_submission": false
+}
