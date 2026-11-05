@@ -1,0 +1,172 @@
+{
+  "schema": "dense_public15_server_execution.v1",
+  "recorded_utc": "2026-11-05T07:40:22.405413+00:00",
+  "authorization": {
+    "user_confirmed_server_started": true,
+    "source": "Root agent confirmation of user startup authorization"
+  },
+  "local_transport": {
+    "python": "C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe",
+    "source": "Root agent connection confirmation; existing paramiko/_rust matched Python313",
+    "prior_python310_import_failure": {
+      "server_connected": false,
+      "model_runs": 0,
+      "task_started": false
+    }
+  },
+  "server_base": "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001",
+  "preflight": {
+    "gpu_idle": true,
+    "related_tasks": [],
+    "server_AGENTS_missing": true,
+    "AGENTS_evidence": "Existing preflight git status shows D AGENTS.md; absence confirmed by root, not restored",
+    "server_STATUS_read": "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/STATUS.md_20261105T073205346991Z.txt",
+    "server_STATUS_heading": "2026-11-03 public15 S0/S1",
+    "server_git_head": "f61797c3e06963cac841f69062f830edd01ac0bb",
+    "existing_git_dirty": true,
+    "existing_git_changes_preserved": true,
+    "preserved_confirmation": "Root operation report; no cleanup or repository reset"
+  },
+  "launcher_pid": 494,
+  "launcher_sha256": "8319886a270b3f6418137cc9c9bac2e46e6f4e1a7a8bed0c55178c72fe5b9f36",
+  "arms": {
+    "WINDOW": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "-B",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/version/participant/pingpang/run.py",
+        "--input",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/input",
+        "--output",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/runs/public15_v001/WINDOW",
+        "--solution",
+        "participant.event_window_v001.solution:Solution",
+        "--decoder",
+        "gpu",
+        "--timeout-sec",
+        "600"
+      ],
+      "videos": 15,
+      "frames": 2109,
+      "exit_code": 0,
+      "completed": true,
+      "official_timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.5,
+        "total_sec": 32.9
+      },
+      "official_infer_fps": 66.9
+    },
+    "OLD_UNION": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "-B",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/version/participant/pingpang/run.py",
+        "--input",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/input",
+        "--output",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/runs/public15_v001/OLD_UNION",
+        "--solution",
+        "participant.event_union_v001.solution:Solution",
+        "--decoder",
+        "gpu",
+        "--timeout-sec",
+        "600"
+      ],
+      "videos": 15,
+      "frames": 2109,
+      "exit_code": 0,
+      "completed": true,
+      "official_timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.7,
+        "total_sec": 33.0
+      },
+      "official_infer_fps": 66.6
+    },
+    "DENSE_UNION": {
+      "command": [
+        "/opt/conda/envs/conda_env/bin/python",
+        "-B",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/version/participant/pingpang/run.py",
+        "--input",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/bundle/input",
+        "--output",
+        "/mnt/storage/experiments/20261105_coverage_aware_events/server_batches/public15_v001/runs/public15_v001/DENSE_UNION",
+        "--solution",
+        "participant.dense_context_v001.union_solution:Solution",
+        "--decoder",
+        "gpu",
+        "--timeout-sec",
+        "600"
+      ],
+      "videos": 15,
+      "frames": 2109,
+      "exit_code": 0,
+      "completed": true,
+      "official_timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.6,
+        "total_sec": 34.0
+      },
+      "official_infer_fps": 64.6
+    }
+  },
+  "batch_exit_code": 0,
+  "batch_wall_seconds": 108.00567677407525,
+  "launcher_timing": {
+    "process_wall_seconds": 108.052299025,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "collection": {
+    "path": "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z",
+    "run_root": "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z/extracted/runs/public15_v001",
+    "verified_evidence_members": 111,
+    "excluded_remote_files": 3,
+    "launcher_exit_code": 0,
+    "evidence_archive": "evidence_20261105T073550404809Z.zip",
+    "evidence_archive_bytes": 73268,
+    "evidence_archive_sha256": "a3a333c2afe466fa2b58b84c66775ce60aed3c1d6909339140ab0cce322ed1a0",
+    "verification_receipt": "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_verified_20261105T073608036321Z.json"
+  },
+  "packet": {
+    "archive_sha256": "12c01832595f2d908ea677b168f67d3828310dad83bc8ee1a217a41bd896a139",
+    "payload_manifest_sha256": "af9a6a0d474d7352409c50a13901575fb38248a254571fb5c01a59b0bcb573bb",
+    "plan_sha256": "bde375e60fba9208c6d6f81baf47f0d3c2861f85628ad85be604280c565eb2b7"
+  },
+  "gpu_after_idle": true,
+  "ssh_closed": true,
+  "ssh_closed_source": "Explicit root agent confirmation after collection; no new connection by this review",
+  "official_files_changed": false,
+  "protected33_used": false,
+  "server_training_runs": 0,
+  "server_scoring_runs": 0,
+  "server_GT_read": false,
+  "local_public_scoring": {
+    "completed": true,
+    "exit_code": 0,
+    "status_path": "experiments/20261105_coverage_aware_events/runs/public_evaluation_v001/run_status.json",
+    "result_path": "experiments/20261105_coverage_aware_events/analysis/public_runtime_result_v001.json"
+  },
+  "this_review": {
+    "new_ssh": 0,
+    "new_model_calls": 0,
+    "new_scoring": 0,
+    "new_unpack": 0
+  },
+  "sources_sha256": {
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/preflight_20261105T073207171948Z.json": "dbe4cd083c713a6b80389445b936b77a0828ba4492314bcfb15ea0d53e78967c",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/launch_20261105T073208282135Z.json": "77b0bf1545d24bad16b37edf86f72a2bf77f04545069909d92fe8bcde6fe6771",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_verified_20261105T073608036321Z.json": "b01fc3e37dbcee33818ea5ef18d7ee77a717732ac7e55deb3528834023681685",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z/extracted/runs/public15_v001/batch_receipt.json": "706b10e84fcd1282e3d93c6b55353458e896148055390c95bd641a827f1a3f2a",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z/extracted/runs/public15_v001/plan.json": "82e6427d58c69d8cf06aef225912ec23c60d9f16d51411eeb5f00be7c7aef44f",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z/extracted/runs/launcher_timing.json": "931f956d1bdab340f0f481681c93310ae7130897663ddaa4846bc6a22109a3c8",
+    "experiments/20261105_coverage_aware_events/runs/packet_v001/receipt.json": "5f42ac7ab8e045be2f9a57f2022ff9f4519f1e87c98e41c019ecba23d0c39b4c",
+    "experiments/20261105_coverage_aware_events/runs/server_full_runtime_v001/collection_20261105T073550404809Z/collection_20261105T073550404809Z.json": "9d901a3b1ed54ae28f03e17a61279c61449dec0bcf752f3dcbaf2246718d0f52",
+    "experiments/20261105_coverage_aware_events/runs/public_evaluation_v001/run_status.json": "eb021bda3ffc250ca3db4c55fa66f4391460c4b8926436cb527ba6cb34612fe9"
+  }
+}
