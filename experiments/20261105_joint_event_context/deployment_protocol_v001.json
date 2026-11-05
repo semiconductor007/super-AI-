@@ -1,0 +1,23 @@
+{
+  "schema": "joint_event_full121_deployment.v1",
+  "date": "2026-11-05",
+  "purpose": "One fixed deployment fit after source-held-out research; not an additional validation fold",
+  "research_protocol": "protocol.json",
+  "research_protocol_sha256": "e5b0c86728d1f36f099a33b08e7eb1580f28067df0fa9480e2ea520f1fb1e84a",
+  "trainer": "code/train_joint_events.py",
+  "trainer_sha256": "f5167c79aefd175ac4d5c9cdb4cbaf66313b57fa304e91796ca08d321b0b42c5",
+  "model": "Unchanged JointEventModel, from scratch,26379parameters, local evidence and window context with independent localization",
+  "model_sha256": "cc72bdd1ea2b105ccb8409778325715162a3eb4036cacc400c62923298e88ece",
+  "dataset": "runs/dataset_v001",
+  "dataset_manifest_sha256": "292670471964c8e2fab3369cb37a543ff0b4450893084383ae13856d6de19b7f",
+  "data": {"development_videos":121,"local_events":1076,"window_events":886,"local_background_rows":5306,"background_windows":1748,"normalization_legal_rows":8051,"public15_used":false,"protected33_used":false},
+  "training": {"fits":1,"epochs":80,"seed":20261103,"event_batch_size":64,"optimizer":"AdamW","learning_rate":0.001,"weight_decay":0.0001,"threads":2,"interop_threads":1,"checkpoint":"Fixed final80; no checkpoint selection or sweep"},
+  "loss": "Unchanged research joint_loss +0.5*local_loss; local maxMIL and complete-window interval localization, physical-event means; both backgrounds independently shuffled",
+  "normalization": "Union of legal local bag/background rows and joint window supervision members;8051rows,415excluded candidates do not fit statistics",
+  "verification": "Training body and batch_losses reused from frozen research source; save final model and normalization hashes",
+  "model_evaluation_runs":0,
+  "scoring_runs":0,
+  "new_ball_table_3d_calls":false,
+  "ssh":false,
+  "competition_submission":false
+}

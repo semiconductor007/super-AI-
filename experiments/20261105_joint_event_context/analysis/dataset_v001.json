@@ -1,0 +1,180 @@
+{
+  "completed": true,
+  "manifest": {
+    "path": "experiments/20261105_joint_event_context/runs/dataset_v001/manifest.json",
+    "sha256": "292670471964c8e2fab3369cb37a543ff0b4450893084383ae13856d6de19b7f"
+  },
+  "counts": {
+    "videos": 121,
+    "candidates": 8466,
+    "windows": 8466,
+    "physical_events": 1076,
+    "local_events_by_class": {
+      "0": 595,
+      "1": 481
+    },
+    "joint_events": 886,
+    "joint_events_by_class": {
+      "0": 547,
+      "1": 339
+    },
+    "local_only_events": 190,
+    "local_only_events_by_class": {
+      "0": 48,
+      "1": 142
+    },
+    "local_positive_candidate_rows": 2745,
+    "local_background_rows": 5306,
+    "joint_positive_windows": 3292,
+    "joint_background_windows": 1748,
+    "joint_supervised_member_rows": 7281,
+    "normalization_full_development_union": 8051,
+    "excluded_rows": 415,
+    "cross_segment_local_bags": 32,
+    "cross_segment_classes": {
+      "1": 23,
+      "0": 9
+    },
+    "cross_segment_with_joint_windows": 0,
+    "folds": 10,
+    "source_folds_unchanged": true,
+    "zero_candidate_video_ids": [
+      "21_004"
+    ]
+  },
+  "interface": {
+    "events": "Top-level list indexed in original local bag order; event_id joins physical labels",
+    "window_positive_indices": "Indices into window_supervision.positive_windows, not global windows",
+    "window_indices": "Actual indices into windows.json, from each positive target's window_index",
+    "train_joint_event_indices": "Indices into events.json; original train_bag_indices retained",
+    "train_window_event_indices": "Indices into window_supervision.events; original window-source fold membership",
+    "normalization_rows": "Precomputed union for each outer training fold; recompute before fitting",
+    "source_paths": "All manifest path fields relative to workspace ROOT; parent features/index are referenced, not copied"
+  },
+  "inputs": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/features.npz": "8296833fe3a763ace2683af2bed3d8c8603a50048468eb92c437c347fc85d7a4",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/folds.json": "fa500813c4c8caab6bc6bc18de40200f011266fc4fb89e4b3cc59b027989cd80",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/manifest.json": "130087ca0d76f9fa69829ca11f1f225392afd0dd7a6f11c71f69d9e147510f0b",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/supervision.json": "339ee7d772eefb87628fb61623f5cd96b56b60e4b756a7792418bd7e6a93720d",
+    "experiments/20261104_event_presence_location/runs/dataset_v001/folds.json": "6d42fc355d335ab179516cd0cbacc56d6f6526f6138d01c747b74f3b10694550",
+    "experiments/20261104_event_presence_location/runs/dataset_v001/manifest.json": "58f9119028c4cc3097bf1e16fde5ed63b72f3771f6fc61e45f6d7eee55dae50c",
+    "experiments/20261104_event_presence_location/runs/dataset_v001/supervision.json": "147024f559bca0e2e5a19e275108e5be3ff7e6ce562b10430e85456c587e6d98",
+    "experiments/20261104_event_presence_location/runs/dataset_v001/windows.json": "722c7a52282dcc35b9e2fffd54850db2e912a78d60018ed4379c8e698792955a",
+    "experiments/20261105_joint_event_context/protocol.json": "e5b0c86728d1f36f099a33b08e7eb1580f28067df0fa9480e2ea520f1fb1e84a"
+  },
+  "source_sha256": {
+    "experiments/20261105_joint_event_context/code/build_joint_dataset.py": "991b9a9e19d221f16a9a1ed27fb0ba26f062f9bc7a45c21d9c3f3dd071a11b5d"
+  },
+  "folds": [
+    {
+      "fold_id": 0,
+      "held_out_family": "family_00_14_18_23_24",
+      "local_events": 796,
+      "joint_events": 654,
+      "local_background": 4095,
+      "joint_background": 1306,
+      "normalization_rows": 6109,
+      "normalization_membership_sha256": "fe531854762e3674ce7d20f3c8da2dee7739d00ed5b26db76d68b736b88590a7"
+    },
+    {
+      "fold_id": 1,
+      "held_out_family": "family_01_15_16",
+      "local_events": 937,
+      "joint_events": 772,
+      "local_background": 4855,
+      "joint_background": 1562,
+      "normalization_rows": 7319,
+      "normalization_membership_sha256": "ad47b8dc29168c65e455a101efa64fefce3ab043dac74afa6d90b5f49525ee78"
+    },
+    {
+      "fold_id": 2,
+      "held_out_family": "family_05",
+      "local_events": 1022,
+      "joint_events": 842,
+      "local_background": 5127,
+      "joint_background": 1707,
+      "normalization_rows": 7722,
+      "normalization_membership_sha256": "95e6e0ea5a4118116ec647e9885eeb8bf02623fc987f927d29b25da4238a8cd3"
+    },
+    {
+      "fold_id": 3,
+      "held_out_family": "family_06_07_08_12",
+      "local_events": 894,
+      "joint_events": 735,
+      "local_background": 4633,
+      "joint_background": 1473,
+      "normalization_rows": 6880,
+      "normalization_membership_sha256": "0daaffcca026b01e44a5b213dbbf639eaaaf78efb7786ad293690395985d508c"
+    },
+    {
+      "fold_id": 4,
+      "held_out_family": "family_10",
+      "local_events": 1022,
+      "joint_events": 852,
+      "local_background": 5158,
+      "joint_background": 1698,
+      "normalization_rows": 7772,
+      "normalization_membership_sha256": "b58ddaaf16c309f61ac0e64c26c6ed4583bf40798622a6087e391e4f3f6b6526"
+    },
+    {
+      "fold_id": 5,
+      "held_out_family": "family_13",
+      "local_events": 1034,
+      "joint_events": 851,
+      "local_background": 5132,
+      "joint_background": 1657,
+      "normalization_rows": 7762,
+      "normalization_membership_sha256": "544396db7be0206ae3c0ed62e113ca7ee0f9cc18aa44056e76a9502f87a01189"
+    },
+    {
+      "fold_id": 6,
+      "held_out_family": "family_17_20",
+      "local_events": 914,
+      "joint_events": 748,
+      "local_background": 3951,
+      "joint_background": 1349,
+      "normalization_rows": 6315,
+      "normalization_membership_sha256": "d47a9f665b76cc836071dfc7de905f2665d6f5cc8eee77c7e31c895ba7eafb43"
+    },
+    {
+      "fold_id": 7,
+      "held_out_family": "family_19",
+      "local_events": 1045,
+      "joint_events": 859,
+      "local_background": 5164,
+      "joint_background": 1691,
+      "normalization_rows": 7828,
+      "normalization_membership_sha256": "aa2e320675047791157339885ea060cb037eb5a17c64772bab9bb840c22a7795"
+    },
+    {
+      "fold_id": 8,
+      "held_out_family": "family_21",
+      "local_events": 1034,
+      "joint_events": 858,
+      "local_background": 4959,
+      "joint_background": 1652,
+      "normalization_rows": 7596,
+      "normalization_membership_sha256": "ac78ea0b60a71eff1fcbb96da1b4a3ed74d55a2e27cde495dd5ace45ef4e0c2b"
+    },
+    {
+      "fold_id": 9,
+      "held_out_family": "family_22",
+      "local_events": 986,
+      "joint_events": 803,
+      "local_background": 4680,
+      "joint_background": 1637,
+      "normalization_rows": 7156,
+      "normalization_membership_sha256": "0bbcbe07093c87b9c813aeb0d0d9f1766c06a7ab28bc272168e5f009297f0ac0"
+    }
+  ],
+  "public15_used": false,
+  "protected33_used": false,
+  "training_runs": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "GT_modified": false,
+  "windows_modified": false,
+  "candidate_features_recomputed": false
+}

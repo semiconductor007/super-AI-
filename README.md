@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-05[局部与窗口联合事件判断](experiments/20261105_joint_event_context/实验记录.md)在121来源留出中得到553TP/104FP/127FN、严格时间F1 82.7225%，高于窗口81.6794%，低于固定合并83.2978%；保留为完整视频回归候选。源码位于`experiments/20261105_joint_event_context/versions/v001/participant/pingpang/participant/event_joint_v001`，显式入口`participant.event_joint_v001.solution:Solution`。121原生重放695个最终帧/PTS/XY一致，但1段概率差略超固定数值门，不能写全数值验证通过。外部121观测/特征、依赖ZIP和权重不入Git，路径/SHA、原训练中断与续接及实际命令见该记录和analysis。固定全121部署权重与公开15窗口/合并/联合三臂包已就绪，恢复资产及运行命令见[运行说明](experiments/20261105_joint_event_context/运行说明.md)，等待用户开机；尚无本轮真实视频成绩或FPS。空间暂停，稳定P1/AUTO2与官方默认不变。以下条目保留历史状态，以本节首条及STATUS为当前进展。
+
 2026-11-05[合并误报归因与完整视频对照](experiments/20261105_union_event_decision/实验记录.md)已完成三臂公开15实机：旧完整二维81.8074分/62.8FPS、新窗口86.4594分/67.7FPS、固定合并84.1441分/67.9FPS，均为已曝光公开集本地复算。新窗口作为主研发候选，显式入口`participant.event_window_v001.solution:Solution`；固定合并`participant.event_union_v001.solution:Solution`保留研究，稳定P1/AUTO2及官方默认不变。源码在本实验`versions/v001/participant`，原旧/新小头、原生缓存、公开视频、依赖ZIP及原ball/player资产不在Git，路径/SHA与实际命令见该记录、`analysis/deployment_fit_v001.json`及`analysis/packet_preparation_v001.json`；服务器原始运行/回收路径见`analysis/server_execution_v001.json`。三臂均完成，GPU空闲并提醒关机。下列条目保留各轮当时状态，以本节最新记录及STATUS首条为当前进展。
 
 2026-11-04[完整二维事件存在/定位重构](experiments/20261104_event_presence_location/实验记录.md)完成121十来源各80轮训练及独立Runtime重放。严格时间F1旧完整二维78.3282%、新窗口81.6794%、固定两路合并83.2978%；单模型与合并保留研究候选，完整视频速度尚未测量。新源码在该实验`versions/v001/participant/pingpang/participant/event_window_v001`；原生观测、原标注、父候选特征及十折checkpoint不在Git，路径、SHA和命令见记录与`analysis/comparison_v001.json`。全121部署权重及合并Runtime尚未完成，不能直接运行新Solution作为比赛交付。下一步集中准备完整视频准确性与速度对照；空间版暂停，P1/AUTO2稳定对照不变。

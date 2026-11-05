@@ -1,0 +1,49 @@
+{
+  "schema": "joint_local_window_event.v1",
+  "date": "2026-11-05",
+  "objective": "Learn event existence from explicit local classification and window context before any candidate gate; localize independently then select final events",
+  "parent_commit": "12d95b33f182ab3ddc473b1bd834b4c985e34d66",
+  "inputs": {"candidates": 8466, "sequence_shape": [15,23], "summary_dimensions":44,
+    "candidate_dataset": "experiments/20261104_event_decision_rebuild/runs/dataset_v002",
+    "window_dataset": "experiments/20261104_event_presence_location/runs/dataset_v001",
+    "window_definition": "Unchanged reliable native segments and radius80ms; no GT in construction"},
+  "model": {
+    "name": "JointEventModel", "initialization": "From scratch in each source fold, no inherited contact weights or priorOOF scores as training features",
+    "encoder": "ExistingTCN32 center embedding plus MLP64 hidden concatenate96",
+    "local_logits": "TCN32->3 and MLP64->3, arithmetic mean as explicit local classification branch",
+    "joint_presence": "Window mean/max embedding192 plus mean/max local softmax probabilities6 ->198->64->3",
+    "location": "Independent96->2 conditional native-candidate location logits",
+    "gradient": "Joint presence and local auxiliary losses both update shared encoder and local heads; no detach",
+    "interpretation": "Preserves two evidence mechanisms, not a guarantee that old model hits are retained"
+  },
+  "supervision": {
+    "local_events": "Original1076 disjoint complete event bags:595table481racket; includes190without complete positive windows",
+    "local_positive_loss": "For each event bag: negative log of max local probability of annotated event class; no other bag member forced background, no GT midpoint",
+    "local_negative_loss": "CE on original5306 known background candidate rows only",
+    "local_loss": "0.5*mean_event_maxMIL +0.5*mean_backgroundCE",
+    "joint_positive_loss": "Unchanged complete-window presenceCE plus conditional location interval massNLL; average windows per physical event then mean over represented events",
+    "joint_negative_loss": "CE on original1748 complete background windows only",
+    "joint_loss": "0.5*mean_represented_event_loss +0.5*mean_complete_background_windowCE",
+    "total_loss": "joint_loss +0.5*local_loss",
+    "batching": "Original1076 physical events shuffled once per epoch,64perbatch; corresponding legal positive windows join by event_id; both background lists separately shuffled and split over the same batches; encode candidate union once per batch",
+    "missing_window": "No joint positive target; still local event loss, never relabeled background",
+    "cross_segment_bags": "May aggregate independent candidate scalar probabilities; never create a continuous observation/window across gaps",
+    "normalization": "Fit only union of legal local bag/background rows and joint window supervision members in outer-training sources; full121 union8051rows;415excluded rows have no supervised label"
+  },
+  "inference": {
+    "local_gate": false, "all_candidates_and_windows": true,
+    "final_presence_gate": "Joint table presence strictly above racket/background; no prior local table>background requirement",
+    "frame": "Highest independent table location logit among actual window members; original frame/PTS/XY",
+    "score": "Joint presence class log-margin only, no location probability multiplier",
+    "selection": "Existing same-frame merge then80ms maximum-weight event selection; no standalone local branch output or late union"
+  },
+  "training": {"fits":10,"epochs":80,"seed":20261103,"event_batch_size":64,"optimizer":"AdamW","learning_rate":0.001,"weight_decay":0.0001,"threads":2,"interop_threads":1,"checkpoint":"Fixed final80; one candidate, no sweep/early stop"},
+  "data": {"development":121,"source_folds":10,"public15_used":false,"protected33_used":false},
+  "evaluation": {"primary":"All121 and680evaluable table events, strict timeF1 andsource groups",
+    "controls":["P1","previous complete2D","window535/95/145","fixed union586/141/94"],
+    "diagnostics":["40ms","Recovered/lost against window and union","Retained51union-recovered events","Accepted47union-introduced FP frames with identity caveat","source macro","CPU cost"],
+    "decision":"Whole-chain net benefit, recall versus FP and source changes; do not mechanically reject small subgroup variation or claim superiority from only precision",
+    "limits":"Provisional historically exposed development evaluation; no official coordinate score or complete-videoFPS from cached inference"},
+  "risks": ["maxMIL auxiliary can concentrate gradients on a single plausible candidate; fixed first experiment, not claimed optimal", "Final joint window supervision retains prior coverage limits; auxiliary local coverage is not proof of recall restoration"],
+  "operations": {"ssh":false,"new_ball_table_3d_calls":false,"official_default_changes":false,"competition_submission":false,"spatial_work":"Paused"}
+}
