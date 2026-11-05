@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-05[可靠观测全覆盖与中心事件重构](experiments/20261105_coverage_aware_events/实验记录.md)完成十来源研究与一次全121部署拟合。新组合补回9个原无候选触台，但严格时间F1 83.0946%仍略低于旧合并83.2978%；6来源改善4下降，保留研究，窗口仍为当前实测运行候选。新模块在`experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001`，组合入口`participant.dense_context_v001.union_solution:Solution`。原生与两支缓存集成输出复现，真实部署权重兼容通过，固定WINDOW/OLD_UNION/DENSE_UNION公开15运行包已准备，待用户开机；尚无本轮公开成绩或完整FPS。克隆后仍需原官方框架/环境、媒体、ball/player资产、已有原生缓存及旧/新权重，具体路径、SHA与命令见[运行说明](experiments/20261105_coverage_aware_events/运行说明.md)及analysis/packet_preparation_v001.json。媒体、权重、数组和运行ZIP不入Git；保护33不参与，空间暂停。以下为各轮历史状态，以本条和STATUS为最新进展。
+
 2026-11-05[保留独立专家的分歧融合](experiments/20261105_disagreement_fusion/实验记录.md)完成24次来源隔离专家交叉训练、10次融合训练和121原生重放。新版583TP/184FP/97FN、严格F1 80.5805%，保住原合并45/51个额外命中，但新增误报过多，暂不做部署拟合或服务器运行。候选模块在`experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001`；现有权重是各来源折的研究权重，尚无全121部署融合权重，不能把Solution入口当作现成比赛交付。输入复用父实验的121原生轨迹、8466特征/窗口及原局部监督；模型、数组、媒体、依赖ZIP和批量输出不在Git，完整命令、外部路径/SHA与数值门边界见实验记录和analysis。下一步复用交叉预测，将原输出过滤与新增/换帧判断分开；当前窗口运行候选、稳定P1/AUTO2、空间暂停和数据用途不变。
 
 2026-11-05[局部与窗口联合事件判断](experiments/20261105_joint_event_context/实验记录.md)完成121来源留出、固定部署及公开15三臂实机。新联合开发F1 82.7225%高于窗口81.6794%，但公开同批窗口/合并/联合本地总分86.4594/84.1441/83.5487，FPS64.8/62.8/67.4；新联合未保住召回，保留研究，窗口仍为当前实测运行候选。下一步保留两条独立分支研究分歧判断。新源码位于`experiments/20261105_joint_event_context/versions/v001/participant/pingpang/participant/event_joint_v001`，入口`participant.event_joint_v001.solution:Solution`，资产恢复与命令见[运行说明](experiments/20261105_joint_event_context/运行说明.md)。外部观测/特征、依赖ZIP和权重不入Git，路径/SHA、完整记录及数值门边界见实验记录和analysis。111证据已取回，GPU空闲、SSH已关闭并提醒关机；空间暂停，稳定P1/AUTO2与官方默认不变。以下条目保留历史状态，以本节首条及STATUS为当前进展。

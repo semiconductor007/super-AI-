@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "source_sha256": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99",
+  "protocol_sha256": "152d9bf67e59197bc0c9d4dc3478ce6bcfe2ef8b8b7e9a63595d42e5ee2b6668",
+  "checks": {
+    "hand_calculated_max_mil_plus_other_contact": true,
+    "nonwinning_target_background_reallocation_not_penalized": true,
+    "other_contact_at_nonwinning_position_penalized": true,
+    "table_racket_symmetric": true,
+    "physical_events_equal_weight_despite_bag_length": true,
+    "extreme_logits_finite_loss_and_gradient": true
+  },
+  "numerical_example": {
+    "mil": 0.3566749439387324,
+    "other_contact": 0.10536051565782623,
+    "total": 0.4620354595965586,
+    "expected": 0.46203545959655873,
+    "changed_other_contact_total": 1.2140741579846956,
+    "extreme_total": 500.0
+  },
+  "model_forwards": 0,
+  "training_fits": 0,
+  "scoring_runs": 0
+}

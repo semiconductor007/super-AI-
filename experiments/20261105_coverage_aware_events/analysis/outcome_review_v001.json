@@ -1,0 +1,985 @@
+{
+  "schema": "dense_outcome_review.v1",
+  "generated_utc": "2026-11-05T07:04:32.038008+00:00",
+  "combined_vs_old_union": {
+    "recovered": 19,
+    "lost": 25,
+    "recovered_event_ids": [
+      "REUSE_06_002_E0002_B02",
+      "REUSE_08_005_E0002_B02",
+      "REUSE_12_001_E0000_B01",
+      "REUSE_12_005_E0000_B01",
+      "REUSE_14_001_E0001_B01",
+      "REUSE_14_001_E0002_B02",
+      "REUSE_14_002_E0006_B04",
+      "REUSE_14_006_E0010_B06",
+      "REUSE_15_007_E0002_B02",
+      "REUSE_16_002_E0006_B04",
+      "REUSE_16_004_E0002_B02",
+      "REUSE_17_002_E0026_B14",
+      "REUSE_19_002_E0001_B01",
+      "REUSE_19_002_E0002_B02",
+      "REUSE_19_002_E0006_B04",
+      "REUSE_19_005_E0000_B01",
+      "REUSE_21_005_E0002_B02",
+      "REUSE_22_002_E0001_B01",
+      "REUSE_22_003_E0001_B01"
+    ],
+    "lost_event_ids": [
+      "REUSE_00_001_E0001_B01",
+      "REUSE_00_002_E0001_B01",
+      "REUSE_00_005_E0004_B03",
+      "REUSE_01_007_E0002_B02",
+      "REUSE_01_007_E0012_B07",
+      "REUSE_05_001_E0060_B31",
+      "REUSE_05_001_E0066_B34",
+      "REUSE_07_001_E0004_B03",
+      "REUSE_07_004_E0010_B06",
+      "REUSE_07_005_E0004_B03",
+      "REUSE_07_006_E0004_B03",
+      "REUSE_07_007_E0000_B01",
+      "REUSE_07_007_E0016_B09",
+      "REUSE_08_002_E0004_B03",
+      "REUSE_08_003_E0006_B04",
+      "REUSE_08_004_E0002_B02",
+      "REUSE_10_001_E0001_B01",
+      "REUSE_10_006_E0006_B04",
+      "REUSE_12_004_E0002_B02",
+      "REUSE_12_005_E0002_B02",
+      "REUSE_15_006_E0004_B03",
+      "REUSE_19_003_E0004_B03",
+      "REUSE_19_007_E0005_B04",
+      "REUSE_23_002_E0008_B05",
+      "REUSE_23_005_E0016_B09"
+    ]
+  },
+  "no_positive_window133": {
+    "size": 133,
+    "old_hits": 71,
+    "new_hits": 66,
+    "recovered_event_ids": [
+      "REUSE_06_002_E0002_B02",
+      "REUSE_08_005_E0002_B02",
+      "REUSE_12_001_E0000_B01",
+      "REUSE_12_005_E0000_B01",
+      "REUSE_14_001_E0001_B01",
+      "REUSE_14_001_E0002_B02",
+      "REUSE_14_002_E0006_B04",
+      "REUSE_15_007_E0002_B02",
+      "REUSE_16_002_E0006_B04",
+      "REUSE_16_004_E0002_B02",
+      "REUSE_19_002_E0001_B01",
+      "REUSE_19_002_E0002_B02",
+      "REUSE_19_005_E0000_B01"
+    ],
+    "lost_event_ids": [
+      "REUSE_00_001_E0001_B01",
+      "REUSE_00_002_E0001_B01",
+      "REUSE_05_001_E0060_B31",
+      "REUSE_05_001_E0066_B34",
+      "REUSE_07_001_E0004_B03",
+      "REUSE_07_004_E0010_B06",
+      "REUSE_07_005_E0004_B03",
+      "REUSE_07_006_E0004_B03",
+      "REUSE_07_007_E0000_B01",
+      "REUSE_07_007_E0016_B09",
+      "REUSE_08_002_E0004_B03",
+      "REUSE_08_003_E0006_B04",
+      "REUSE_08_004_E0002_B02",
+      "REUSE_10_006_E0006_B04",
+      "REUSE_12_004_E0002_B02",
+      "REUSE_12_005_E0002_B02",
+      "REUSE_19_003_E0004_B03",
+      "REUSE_23_005_E0016_B09"
+    ],
+    "recovered_from_original_no_candidate": [
+      "REUSE_08_005_E0002_B02",
+      "REUSE_12_001_E0000_B01",
+      "REUSE_12_005_E0000_B01",
+      "REUSE_14_002_E0006_B04",
+      "REUSE_15_007_E0002_B02",
+      "REUSE_16_002_E0006_B04",
+      "REUSE_16_004_E0002_B02",
+      "REUSE_19_002_E0001_B01",
+      "REUSE_19_005_E0000_B01"
+    ],
+    "recovered_with_original_candidate": [
+      "REUSE_06_002_E0002_B02",
+      "REUSE_14_001_E0001_B01",
+      "REUSE_14_001_E0002_B02",
+      "REUSE_19_002_E0002_B02"
+    ]
+  },
+  "support_contribution": {
+    "dense": {
+      "new_support_outcomes": {
+        "fp_in_evaluable_range": 23,
+        "tp": 13,
+        "unknown_excluded": 2
+      },
+      "original_support_outcomes": {
+        "tp": 515,
+        "unknown_excluded": 42,
+        "fp_in_evaluable_range": 85
+      },
+      "new_support_tp_events_previously_old_union_hit": [
+        "REUSE_05_001_E0008_B05",
+        "REUSE_12_001_E0002_B02"
+      ],
+      "new_support_tp_events_recovered_vs_old_union": [
+        "REUSE_08_005_E0002_B02",
+        "REUSE_12_001_E0000_B01",
+        "REUSE_12_005_E0000_B01",
+        "REUSE_14_002_E0006_B04",
+        "REUSE_15_007_E0002_B02",
+        "REUSE_16_002_E0006_B04",
+        "REUSE_16_004_E0002_B02",
+        "REUSE_19_002_E0001_B01",
+        "REUSE_19_002_E0002_B02",
+        "REUSE_19_002_E0006_B04",
+        "REUSE_19_005_E0000_B01"
+      ]
+    },
+    "combined": {
+      "new_support_outcomes": {
+        "fp_in_evaluable_range": 23,
+        "unknown_excluded": 2,
+        "tp": 12
+      },
+      "original_support_outcomes": {
+        "fp_in_evaluable_range": 113,
+        "tp": 568,
+        "unknown_excluded": 45
+      },
+      "new_support_tp_events_previously_old_union_hit": [
+        "REUSE_12_001_E0002_B02"
+      ],
+      "new_support_tp_events_recovered_vs_old_union": [
+        "REUSE_08_005_E0002_B02",
+        "REUSE_12_001_E0000_B01",
+        "REUSE_12_005_E0000_B01",
+        "REUSE_14_002_E0006_B04",
+        "REUSE_15_007_E0002_B02",
+        "REUSE_16_002_E0006_B04",
+        "REUSE_16_004_E0002_B02",
+        "REUSE_19_002_E0001_B01",
+        "REUSE_19_002_E0002_B02",
+        "REUSE_19_002_E0006_B04",
+        "REUSE_19_005_E0000_B01"
+      ]
+    }
+  },
+  "family05": {
+    "old_union": {
+      "camera_family": "family_05",
+      "clips": [
+        "05_001"
+      ],
+      "tp": 40,
+      "fp": 1,
+      "fn": 4,
+      "precision": 0.975609756097561,
+      "recall": 0.9090909090909091,
+      "f1": 0.9411764705882353
+    },
+    "window": {
+      "camera_family": "family_05",
+      "clips": [
+        "05_001"
+      ],
+      "tp": 37,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.8409090909090909,
+      "f1": 0.9135802469135802
+    },
+    "dense": {
+      "camera_family": "family_05",
+      "clips": [
+        "05_001"
+      ],
+      "tp": 21,
+      "fp": 0,
+      "fn": 23,
+      "precision": 1.0,
+      "recall": 0.4772727272727273,
+      "f1": 0.6461538461538462
+    },
+    "combined": {
+      "camera_family": "family_05",
+      "clips": [
+        "05_001"
+      ],
+      "tp": 38,
+      "fp": 1,
+      "fn": 6,
+      "precision": 0.9743589743589743,
+      "recall": 0.8636363636363636,
+      "f1": 0.9156626506024096
+    },
+    "union_recovers_vs_dense": [
+      "REUSE_05_001_E0020_B11",
+      "REUSE_05_001_E0022_B12",
+      "REUSE_05_001_E0024_B13",
+      "REUSE_05_001_E0028_B15",
+      "REUSE_05_001_E0032_B17",
+      "REUSE_05_001_E0040_B21",
+      "REUSE_05_001_E0044_B23",
+      "REUSE_05_001_E0048_B25",
+      "REUSE_05_001_E0056_B29",
+      "REUSE_05_001_E0064_B33",
+      "REUSE_05_001_E0068_B35",
+      "REUSE_05_001_E0074_B38",
+      "REUSE_05_001_E0080_B41",
+      "REUSE_05_001_E0082_B42",
+      "REUSE_05_001_E0084_B43",
+      "REUSE_05_001_E0090_B46",
+      "REUSE_05_001_E0092_B47"
+    ],
+    "union_loses_vs_dense": []
+  },
+  "lost25_stage_counts": {
+    "no_table_winner_inside_GT_interval": 23,
+    "dense_final_80ms_selection": 2
+  },
+  "lost25_rejected_best_classes": {
+    "background": 21,
+    "racket": 2
+  },
+  "lost25_diagnostics": [
+    {
+      "event_id": "REUSE_00_001_E0001_B01",
+      "video_id": "00_001",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        60,
+        62
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        61,
+        62
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 61,
+      "best_probabilities": [
+        0.1598491668701172,
+        0.07039670646190643,
+        0.7697541117668152
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_00_002_E0001_B01",
+      "video_id": "00_002",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        45,
+        47
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        45,
+        46
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 45,
+      "best_probabilities": [
+        6.78097057971172e-06,
+        0.20524272322654724,
+        0.7947505712509155
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_00_005_E0004_B03",
+      "video_id": "00_005",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        38,
+        40
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "dense_final_80ms_selection",
+      "candidate_frames": [
+        38,
+        39,
+        40
+      ],
+      "table_winner_frames": [
+        38
+      ],
+      "best_class": "table",
+      "best_frame": 38,
+      "best_probabilities": [
+        0.9462580680847168,
+        8.850116215906925e-18,
+        0.05374189838767052
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": [
+        {
+          "frame_id": 38,
+          "pts_seconds": 1.52,
+          "probabilities": [
+            0.9462580680847168,
+            8.850116215906925e-18,
+            0.05374189838767052
+          ],
+          "selected_conflicts": [
+            {
+              "frame_id": 37,
+              "pts_seconds": 1.48,
+              "reward": 7.0641789269153925
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "REUSE_01_007_E0002_B02",
+      "video_id": "01_007",
+      "family": "family_01_15_16",
+      "frame_interval": [
+        38,
+        40
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        38,
+        39,
+        40
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 39,
+      "best_probabilities": [
+        0.38020381331443787,
+        0.008335648104548454,
+        0.6114605069160461
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_01_007_E0012_B07",
+      "video_id": "01_007",
+      "family": "family_01_15_16",
+      "frame_interval": [
+        107,
+        109
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        107,
+        108,
+        109
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 108,
+      "best_probabilities": [
+        0.10467012971639633,
+        3.157394758090959e-06,
+        0.8953267335891724
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_05_001_E0060_B31",
+      "video_id": "05_001",
+      "family": "family_05",
+      "frame_interval": [
+        541,
+        543
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        541,
+        542
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 541,
+      "best_probabilities": [
+        0.005500161554664373,
+        0.0025560276117175817,
+        0.9919438362121582
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_05_001_E0066_B34",
+      "video_id": "05_001",
+      "family": "family_05",
+      "frame_interval": [
+        583,
+        585
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        583,
+        585
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 583,
+      "best_probabilities": [
+        0.14878974854946136,
+        4.3114718169072735e-15,
+        0.8512102365493774
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_001_E0004_B03",
+      "video_id": "07_001",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        196,
+        199
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        196
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 196,
+      "best_probabilities": [
+        0.005509236827492714,
+        0.026154091581702232,
+        0.9683367013931274
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_004_E0010_B06",
+      "video_id": "07_004",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        209,
+        212
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        209
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 209,
+      "best_probabilities": [
+        0.0010385682107880712,
+        2.1800781530500676e-14,
+        0.9989614486694336
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_005_E0004_B03",
+      "video_id": "07_005",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        114,
+        116
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        114
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 114,
+      "best_probabilities": [
+        0.012935775332152843,
+        3.609318000030726e-08,
+        0.9870641231536865
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_006_E0004_B03",
+      "video_id": "07_006",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        116,
+        118
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        116
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 116,
+      "best_probabilities": [
+        0.041824083775281906,
+        1.1037750482500996e-06,
+        0.9581748247146606
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_007_E0000_B01",
+      "video_id": "07_007",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        9,
+        11
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        9
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 9,
+      "best_probabilities": [
+        0.08679759502410889,
+        0.008089344948530197,
+        0.9051131010055542
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_07_007_E0016_B09",
+      "video_id": "07_007",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        102,
+        104
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        102
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 102,
+      "best_probabilities": [
+        0.043269287794828415,
+        5.491005170310172e-23,
+        0.9567306637763977
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_08_002_E0004_B03",
+      "video_id": "08_002",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        48,
+        50
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        48
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 48,
+      "best_probabilities": [
+        0.09977877140045166,
+        0.07415816932916641,
+        0.8260630965232849
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_08_003_E0006_B04",
+      "video_id": "08_003",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        40,
+        42
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        40
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 40,
+      "best_probabilities": [
+        0.0007774411933496594,
+        9.153349736154559e-14,
+        0.9992225170135498
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_08_004_E0002_B02",
+      "video_id": "08_004",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        61,
+        63
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        61
+      ],
+      "table_winner_frames": [],
+      "best_class": "racket",
+      "best_frame": 61,
+      "best_probabilities": [
+        0.29971060156822205,
+        0.6542900204658508,
+        0.04599935933947563
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_10_001_E0001_B01",
+      "video_id": "10_001",
+      "family": "family_10",
+      "frame_interval": [
+        33,
+        35
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        33,
+        34,
+        35
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 34,
+      "best_probabilities": [
+        0.4585087299346924,
+        0.013226713985204697,
+        0.5282645225524902
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_10_006_E0006_B04",
+      "video_id": "10_006",
+      "family": "family_10",
+      "frame_interval": [
+        70,
+        72
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "dense_final_80ms_selection",
+      "candidate_frames": [
+        71,
+        72
+      ],
+      "table_winner_frames": [
+        71
+      ],
+      "best_class": "table",
+      "best_frame": 71,
+      "best_probabilities": [
+        0.8845418095588684,
+        3.289706640430268e-08,
+        0.11545822769403458
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": [
+        {
+          "frame_id": 71,
+          "pts_seconds": 2.442141854402032,
+          "probabilities": [
+            0.8845418095588684,
+            3.289706640430268e-08,
+            0.11545822769403458
+          ],
+          "selected_conflicts": [
+            {
+              "frame_id": 69,
+              "pts_seconds": 2.3752924660739354,
+              "reward": 3.7369380035984414
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "REUSE_12_004_E0002_B02",
+      "video_id": "12_004",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        34,
+        36
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        35,
+        36
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 35,
+      "best_probabilities": [
+        0.09392978996038437,
+        0.08390109986066818,
+        0.8221691250801086
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_12_005_E0002_B02",
+      "video_id": "12_005",
+      "family": "family_06_07_08_12",
+      "frame_interval": [
+        24,
+        26
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        24,
+        25
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 25,
+      "best_probabilities": [
+        0.04399421438574791,
+        0.22671715915203094,
+        0.7292886972427368
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_15_006_E0004_B03",
+      "video_id": "15_006",
+      "family": "family_01_15_16",
+      "frame_interval": [
+        29,
+        30
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        29,
+        30
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 29,
+      "best_probabilities": [
+        9.565848557713252e-08,
+        6.492940586298496e-16,
+        0.9999998807907104
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_19_003_E0004_B03",
+      "video_id": "19_003",
+      "family": "family_19",
+      "frame_interval": [
+        36,
+        37
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        37
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 37,
+      "best_probabilities": [
+        3.7366748983913567e-07,
+        2.4186384450786136e-08,
+        0.9999996423721313
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_19_007_E0005_B04",
+      "video_id": "19_007",
+      "family": "family_19",
+      "frame_interval": [
+        63,
+        64
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        63,
+        64
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 63,
+      "best_probabilities": [
+        0.12124449014663696,
+        1.1566673840945896e-08,
+        0.878755509853363
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_23_002_E0008_B05",
+      "video_id": "23_002",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        75,
+        77
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        75,
+        76,
+        77
+      ],
+      "table_winner_frames": [],
+      "best_class": "background",
+      "best_frame": 76,
+      "best_probabilities": [
+        0.10019401460886002,
+        0.2370181381702423,
+        0.662787914276123
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    },
+    {
+      "event_id": "REUSE_23_005_E0016_B09",
+      "video_id": "23_005",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        169,
+        171
+      ],
+      "original_window_hit": false,
+      "dense_hit": false,
+      "first_observable_failure": "no_table_winner_inside_GT_interval",
+      "candidate_frames": [
+        170,
+        171
+      ],
+      "table_winner_frames": [],
+      "best_class": "racket",
+      "best_frame": 170,
+      "best_probabilities": [
+        4.940696089761332e-05,
+        0.9347983002662659,
+        0.0651523545384407
+      ],
+      "dense_inside": [],
+      "combined_inside": [],
+      "conflicts": []
+    }
+  ],
+  "inputs": {
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/union/strict.json": "b9355d67f8d3c33dbf3a15314f8ac1763173e1ed4e526180b5c46aed5086a437",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/window/strict.json": "1eeaef34dfb426b6463c105eed5b19600f80465d2d8dfa8bcb4fd547d7558375",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/dense_context/strict.json": "5221d86f4a8af26b4a3409bbdd9dca48f459d8d4777f8758a19c82824656df90",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261105_coverage_aware_events/analysis/coverage_diagnosis_v001.json": "ccab7373531789f53c12f378041d5475d2e930ce888923b079d2d0dac7c41a25",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/oof_probabilities.npy": "e9154a9eb4f8769ca103d2a4441e9fafe3bd5df243091bdcfb6b37795a971556",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+  },
+  "source_sha256": "f4f78f2042e3b2da25295662498b8443dbc2fbf2d5dee64cd17b9cbe70e485d4",
+  "new_model_forward": 0,
+  "scoring_runs": 0,
+  "training_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh": false,
+  "interpretation": [
+    "This architecture has center-class scores, no independent window-existence gate or location head; no table winner in the legal interval cannot be split into existence versus localization causation.",
+    "A legal winning candidate absent from dense final output is traced to the fixed final selector, with saved conflicting output evidence; no threshold or rerun.",
+    "New-support TP counts are prediction identities; some replace old-support matches of the same physical event and are not new recovered events.",
+    "Single-source-video degradation and compensation are development evidence, not hidden generalization or a reason for a source-specific patch."
+  ]
+}

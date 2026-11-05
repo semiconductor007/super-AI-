@@ -1,0 +1,15 @@
+{
+  "schema":"dense_context_public_runtime_preparation.v1",
+  "date":"2026-11-05",
+  "decision":"Prepare a frozen realvideo comparison without adopting the candidate; new union trades6TP and5FP versus old union, improves6of10sources and recovers9formerly unreachable events, while whole effect and coordinate/runtime cost remain unresolved",
+  "research_protocol":"protocol_v001.json",
+  "full_fit":{"fits":1,"data":"All authorized121 development videos only","legal_normalization":"All16524local-bag/background rows, not504excluded rows","epochs":80,"seed":20261103,"optimizer":"AdamW","learning_rate":0.001,"weight_decay":0.0001,"event_batch_size":64,"threads":2,"interop_threads":1,"loss":"Exact frozen training event_loss_terms/batch_losses","checkpoint":"Fixed last epoch; no train evaluation used for selection"},
+  "runtime":"Reuse one dense build_inputs call; original window gets only original sparse parent centers/features and original window membership, its own unchanged normalization/weights. Combine completed outputs with frozen combine_events, tie original window, last0.08second conflict handling.",
+  "local_acceptance":"Already completed121 native dense replay. New combined runtime checks on cached native inputs across121 compare frozen window, dense and combined frame/PTS/XY with existing OOF; state scope accurately and do not count this as another rawvideo run.",
+  "public_arms":[{"name":"WINDOW","module":"participant.event_window_v001.solution:Solution"},{"name":"OLD_UNION","module":"participant.event_union_v001.solution:Solution"},{"name":"DENSE_UNION","module":"participant.dense_context_v001.union_solution:Solution"}],
+  "public_scope":"Official exposed15videos/2109frames once per arm, same framework/assets/engine and GPU decoder; no tuning from this round's public results before freeze",
+  "purpose":"Measure actual native coordinates, per-view official-local score and inference/preparation cost; not independent hidden generalization",
+  "resource":"Local preparation and fit first; server connection only after user confirms startup; estimated10-15minutes for preflight/transfer/threearms/collection, not a guarantee",
+  "safety":{"protected33":false,"official_default_changed":false,"new_spatial_or3d":false,"training_video_upload":false,"credentials_in_files":false,"server_started_by_agent":false},
+  "no_extra_search":"No third fusion formula, new threshold, seed or epoch search; WINDOW remains measured running candidate until results reviewed"
+}

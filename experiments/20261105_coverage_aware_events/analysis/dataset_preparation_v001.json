@@ -1,0 +1,569 @@
+{
+  "schema": "dense_native121_center_events.v1",
+  "counts": {
+    "videos": 121,
+    "source_families": 10,
+    "candidates": 17028,
+    "windows": 17028,
+    "original_p1_candidates": 921,
+    "preserved_parent_candidates": 8466,
+    "new_candidates": 8562,
+    "maximum_candidates_per_video": 768,
+    "bags": 1152,
+    "bag_kinds": {
+      "table_contact": 612,
+      "racket_hit": 540
+    },
+    "bag_member_rows": 2953,
+    "background_rows": 13571,
+    "excluded_rows": 504,
+    "normalization_legal_rows": 16524,
+    "excluded_reasons": {
+      "contact_without_eligible_complete_bag": 196,
+      "unknown_frame": 308
+    },
+    "excluded_events": 120,
+    "excluded_event_reasons": {
+      "event_interval_overlaps_other_contact": 120
+    },
+    "unrepresented_events": 49,
+    "unrepresented_kinds": {
+      "racket_hit": 41,
+      "table_contact": 8
+    },
+    "original28_now_candidate_covered": 18,
+    "original28_now_legal_bags": 17,
+    "folds": 10,
+    "training_runs": 0,
+    "model_inference_calls": 0,
+    "scoring_runs": 0
+  },
+  "protocol_sha256": "152d9bf67e59197bc0c9d4dc3478ce6bcfe2ef8b8b7e9a63595d42e5ee2b6668",
+  "input_sha256": {
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/candidates.jsonl": "e0dbd1d60404107e3afcc70c255a30fb046daafdbdfc84631dbd31be578c6e43",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/metadata/video_groups.json": "573693a25851807a3595525327b5335614beaa5c990507b769c45273389fcc02",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/splits/lofo_by_video.json": "72e9dc844903ab122960e2d98ed993f8d0503274e1bea96a618733fe0ca98143",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/folds.json": "fa500813c4c8caab6bc6bc18de40200f011266fc4fb89e4b3cc59b027989cd80",
+    "experiments/20261105_coverage_aware_events/analysis/coverage_diagnosis_v001.json": "ccab7373531789f53c12f378041d5475d2e930ce888923b079d2d0dac7c41a25",
+    "experiments/20261105_coverage_aware_events/protocol_v001.json": "152d9bf67e59197bc0c9d4dc3478ce6bcfe2ef8b8b7e9a63595d42e5ee2b6668"
+  },
+  "source_sha256": {
+    "experiments/20261105_coverage_aware_events/code/build_dense_dataset.py": "7d47549435f60d056ba5b326f20d79385a8b852fd4ed856decd73a1070cc601d",
+    "experiments/20261104_event_decision_rebuild/code/build_event_dataset.py": "2e3a044a5285cc3509a0ff126cd7342efb819e1c6fdb3b19068a327b3c3e9bc2",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/__init__.py": "b29d3ae70f7666dfdff585cf70a14dfaa5f000bd5a0e36cf9ad47f3cb781b797",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/candidates.py": "72340e4658a067d945a7151ded61122e1922abaf4212c2ea0492a21affe00d32",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/model.py": "6ecab75e8b5e7146421221565e7d9f07fb821115ad96352f79d0902e1d9c21f4",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/runtime.py": "c4105ab3f07cc8dc3004e1b9c094ed9c285830594f9216b9307aabe4642c0866",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/solution.py": "6e92c0b904229a819cf50ac43e0801f63e9564774e4a9a07847168815e4c185e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/__init__.py": "68577498f97fa87ed57d42328f0f4ef3439e8ab02c8c3f3a7e374dd58e769e55",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/candidates.py": "606d2d761f24314aed0219c064711f5de074f0d6c6c7dfef7181bf72e05ff2f8",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/model.py": "49d2eaac5cb75f61cbcfd70d6404c56f6f0d6150beb14b81278a3107c9fc395e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/runtime.py": "89226bd599cb243f970c32540c3f9868ba3b08b48e26ff8d6cfe9f866acd2701",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/__init__.py": "39ac2a3349a177dfd8f02ca314fe24a9958842ee53c0fcda4ce08d01e3f48e9e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/model.py": "072a095730f1b0d5af44a8e4514f864382567feede559b767d2fb0bedcaf68d5",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/runtime.py": "26b084e99fbbe8cf05ac4f099b50ba5ed0ec9391f58476781c9fc73399377ddf",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/selection.py": "bc1d4945c532a3bee5d30545e72f3a707ede8e76e0a55cd8344d5ea9fc0125a2",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/solution.py": "e327f917f14c7243f490d39f85dd5e5ba5179a296df753e6c915d837bcc10301",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_window_v001/windows.py": "613d71a648ca187d6af792bce652fd4e32295325f2493cb969e9e35db4acaf0f"
+  },
+  "output_sha256": {
+    "features.npz": "b8a2b08770ab9529b37333f401aa820b9970f70e57e58179ee7a8373cdb85ace",
+    "index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "windows.json": "d999943992482f0b995f40cc1abfaa7c81c5106e08b0589b3517712b442dbded",
+    "supervision.json": "f1b847f7f5ac2f6f400b173980f30208fcf5e8f05761e79b173f33014402621f",
+    "folds.json": "1d7204bce58cdb5f44cb2b60ba83de66bdf14146df476462169566968fe33fc5"
+  },
+  "feature_method": "Full build_inputs121; no cached sparse window or feature substitution",
+  "original28_coverage": [
+    {
+      "event_id": "REUSE_00_006_E0001_B01",
+      "video_id": "00_006",
+      "frame_interval": [
+        30,
+        32
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_01_002_E0002_B02",
+      "video_id": "01_002",
+      "frame_interval": [
+        47,
+        49
+      ],
+      "candidate_rows": [
+        707,
+        708,
+        709
+      ],
+      "candidate_frames": [
+        47,
+        48,
+        49
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_01_002_E0010_B06",
+      "video_id": "01_002",
+      "frame_interval": [
+        108,
+        110
+      ],
+      "candidate_rows": [
+        757,
+        758,
+        759
+      ],
+      "candidate_frames": [
+        108,
+        109,
+        110
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_01_006_E0001_B01",
+      "video_id": "01_006",
+      "frame_interval": [
+        36,
+        38
+      ],
+      "candidate_rows": [
+        1001
+      ],
+      "candidate_frames": [
+        38
+      ],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_01_007_E0001_B01",
+      "video_id": "01_007",
+      "frame_interval": [
+        27,
+        29
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_01_007_E0016_B09",
+      "video_id": "01_007",
+      "frame_interval": [
+        144,
+        146
+      ],
+      "candidate_rows": [
+        1127
+      ],
+      "candidate_frames": [
+        145
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_07_004_E0006_B04",
+      "video_id": "07_004",
+      "frame_interval": [
+        188,
+        191
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_08_003_E0004_B03",
+      "video_id": "08_003",
+      "frame_interval": [
+        28,
+        31
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_08_005_E0002_B02",
+      "video_id": "08_005",
+      "frame_interval": [
+        19,
+        23
+      ],
+      "candidate_rows": [
+        3719
+      ],
+      "candidate_frames": [
+        23
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_08_006_E0002_B02",
+      "video_id": "08_006",
+      "frame_interval": [
+        23,
+        26
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_08_007_E0002_B02",
+      "video_id": "08_007",
+      "frame_interval": [
+        24,
+        27
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_12_001_E0000_B01",
+      "video_id": "12_001",
+      "frame_interval": [
+        7,
+        9
+      ],
+      "candidate_rows": [
+        4513,
+        4514,
+        4515
+      ],
+      "candidate_frames": [
+        7,
+        8,
+        9
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_12_005_E0000_B01",
+      "video_id": "12_005",
+      "frame_interval": [
+        12,
+        14
+      ],
+      "candidate_rows": [
+        4827,
+        4828,
+        4829
+      ],
+      "candidate_frames": [
+        12,
+        13,
+        14
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_13_004_E0004_B03",
+      "video_id": "13_004",
+      "frame_interval": [
+        66,
+        68
+      ],
+      "candidate_rows": [
+        5422,
+        5423
+      ],
+      "candidate_frames": [
+        66,
+        67
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_14_002_E0006_B04",
+      "video_id": "14_002",
+      "frame_interval": [
+        86,
+        87
+      ],
+      "candidate_rows": [
+        5961
+      ],
+      "candidate_frames": [
+        87
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_14_007_E0004_B03",
+      "video_id": "14_007",
+      "frame_interval": [
+        49,
+        50
+      ],
+      "candidate_rows": [
+        6369,
+        6370
+      ],
+      "candidate_frames": [
+        49,
+        50
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_15_007_E0002_B02",
+      "video_id": "15_007",
+      "frame_interval": [
+        15,
+        16
+      ],
+      "candidate_rows": [
+        6915,
+        6916
+      ],
+      "candidate_frames": [
+        15,
+        16
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_16_002_E0006_B04",
+      "video_id": "16_002",
+      "frame_interval": [
+        57,
+        58
+      ],
+      "candidate_rows": [
+        7261,
+        7262
+      ],
+      "candidate_frames": [
+        57,
+        58
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_16_004_E0002_B02",
+      "video_id": "16_004",
+      "frame_interval": [
+        21,
+        22
+      ],
+      "candidate_rows": [
+        7547,
+        7548
+      ],
+      "candidate_frames": [
+        21,
+        22
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_18_006_E0006_B04",
+      "video_id": "18_006",
+      "frame_interval": [
+        237,
+        239
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_19_002_E0001_B01",
+      "video_id": "19_002",
+      "frame_interval": [
+        12,
+        14
+      ],
+      "candidate_rows": [
+        10255,
+        10256,
+        10257
+      ],
+      "candidate_frames": [
+        12,
+        13,
+        14
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_19_004_E0001_B01",
+      "video_id": "19_004",
+      "frame_interval": [
+        19,
+        21
+      ],
+      "candidate_rows": [
+        10451,
+        10452,
+        10453
+      ],
+      "candidate_frames": [
+        19,
+        20,
+        21
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_19_004_E0002_B02",
+      "video_id": "19_004",
+      "frame_interval": [
+        29,
+        31
+      ],
+      "candidate_rows": [
+        10461,
+        10462,
+        10463
+      ],
+      "candidate_frames": [
+        29,
+        30,
+        31
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_19_005_E0000_B01",
+      "video_id": "19_005",
+      "frame_interval": [
+        1,
+        2
+      ],
+      "candidate_rows": [
+        10503
+      ],
+      "candidate_frames": [
+        1
+      ],
+      "local_bag_present": true
+    },
+    {
+      "event_id": "REUSE_21_004_E0001_B01",
+      "video_id": "21_004",
+      "frame_interval": [
+        61,
+        63
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_21_004_E0002_B02",
+      "video_id": "21_004",
+      "frame_interval": [
+        89,
+        91
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_21_004_E0004_B03",
+      "video_id": "21_004",
+      "frame_interval": [
+        119,
+        121
+      ],
+      "candidate_rows": [],
+      "candidate_frames": [],
+      "local_bag_present": false
+    },
+    {
+      "event_id": "REUSE_22_001_E0038_B20",
+      "video_id": "22_001",
+      "frame_interval": [
+        697,
+        699
+      ],
+      "candidate_rows": [
+        13976,
+        13977,
+        13978
+      ],
+      "candidate_frames": [
+        697,
+        698,
+        699
+      ],
+      "local_bag_present": true
+    }
+  ],
+  "limitations": "Availability and supervision counts only, not model recovery, accuracy or FPS.",
+  "protected33_used": false,
+  "public15_used": false,
+  "dataset_directory": "experiments/20261105_coverage_aware_events/runs/dataset_v001",
+  "manifest_sha256": "e025f1319ae01e2a654fe26df9e7c6d256924411ad8e3733798a236ba98a8ec6",
+  "run_status": {
+    "started_utc": "2026-11-05T06:24:57.689077+00:00",
+    "pid": 237224,
+    "command": [
+      "experiments/20261105_coverage_aware_events/code/build_dense_dataset.py"
+    ],
+    "completed": true,
+    "exit_code": 0,
+    "training_runs": 0,
+    "model_inference_calls": 0,
+    "scoring_runs": 0,
+    "counts": {
+      "videos": 121,
+      "source_families": 10,
+      "candidates": 17028,
+      "windows": 17028,
+      "original_p1_candidates": 921,
+      "preserved_parent_candidates": 8466,
+      "new_candidates": 8562,
+      "maximum_candidates_per_video": 768,
+      "bags": 1152,
+      "bag_kinds": {
+        "table_contact": 612,
+        "racket_hit": 540
+      },
+      "bag_member_rows": 2953,
+      "background_rows": 13571,
+      "excluded_rows": 504,
+      "normalization_legal_rows": 16524,
+      "excluded_reasons": {
+        "contact_without_eligible_complete_bag": 196,
+        "unknown_frame": 308
+      },
+      "excluded_events": 120,
+      "excluded_event_reasons": {
+        "event_interval_overlaps_other_contact": 120
+      },
+      "unrepresented_events": 49,
+      "unrepresented_kinds": {
+        "racket_hit": 41,
+        "table_contact": 8
+      },
+      "original28_now_candidate_covered": 18,
+      "original28_now_legal_bags": 17,
+      "folds": 10,
+      "training_runs": 0,
+      "model_inference_calls": 0,
+      "scoring_runs": 0
+    },
+    "ended_utc": "2026-11-05T06:25:40.161988+00:00",
+    "wall_seconds": 42.473318699980155
+  }
+}
