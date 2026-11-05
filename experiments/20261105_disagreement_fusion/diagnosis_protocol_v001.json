@@ -1,0 +1,21 @@
+{
+  "schema": "independent_expert_disagreement_stage_diagnosis.v1",
+  "date": "2026-11-05",
+  "parent_commit": "ae41ca8d0d3aa291ec6fc166a91d8de977387dd5",
+  "objective": "Trace first failing decision stage for previously matched events lost by the joint model, using saved source-held-out predictions",
+  "development_videos": 121,
+  "source_folds": 10,
+  "targets": {"window_matched_joint_missed":18,"union_recovered_vs_window_joint_missed":24},
+  "stages": ["candidate_in_GT_interval", "overlapping_window_table_presence", "selected_native_member_in_GT_interval", "same_frame_merge", "final_80ms_selection", "matching_competition_if_output_exists"],
+  "label_semantics": "Use original annotated native frame and PTS intervals and existing evaluable event identities; do not infer causal rejection from final FN alone",
+  "verification": "Replay existing joint outputs for all121, compare actual frame/PTS/XY identities before stage attribution",
+  "outputs": "New runs/diagnosis_v001 and analysis/loss_stage_diagnosis_v001.json with source SHA and execution status",
+  "training_runs":0,
+  "scoring_runs":0,
+  "model_forward_runs":0,
+  "public15_used":false,
+  "protected33_used":false,
+  "ssh":false,
+  "spatial_branch":"Preserved and paused",
+  "next_step":"Freeze one evidence-preserving fusion and source-isolated training protocol before any new fitting; not a threshold sweep"
+}

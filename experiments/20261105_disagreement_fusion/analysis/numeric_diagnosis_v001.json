@@ -1,0 +1,201 @@
+{
+  "video_id": "01_005",
+  "fold_id": 1,
+  "selection_reason": "Maximum fusion probability difference in original121 replay; maximum feature difference was a different video21_001 and was not replayed",
+  "single_video_predict_calls": 1,
+  "maximum_differences": {
+    "old": 6.536993168992922E-13,
+    "presence": 2.980232238769531E-07,
+    "location": 0.0,
+    "features": 0.5000000000000004,
+    "fusion": 0.05767170854041104,
+    "base": 9.386392729737736E-07
+  },
+  "changed_feature_columns": [
+    "cover_center_delta_80ms"
+  ],
+  "original_full_replay_frame_pts_xy_reproduced": true,
+  "original_full_replay_max_fusion_difference": 0.05767170854041104,
+  "local_predict_seconds": 0.047769199998583645,
+  "raw_arrays_sha256": "8597f55692f922b995524953cca664544f26b0201fc897cbe352967d23ae809c",
+  "weight_sha256": {
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/folds/01/model.pt": "d43df28085d95f15b69518dd476e9d7f61d0efc2f8a0c442d2a219026abb2d65",
+    "experiments/20261104_event_decision_rebuild/runs/lofo_v001/folds/01/normalization.json": "edbb79c3af4125af920745d5573b898300c95482c04bf5c996147e7d2a357df7",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/folds/01/model.pt": "2cdcc90d422eb5e3843790a182296b53c59dee554177e7fb7e85be848a1c8456",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/folds/01/normalization.json": "7558bd3d91cf31c8507722b61a6d2bb18c9d4fec03335a7a0bef864bfc5c416c",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/folds/01/model.pt": "7d91d8817c1c8f09c34598ba0e82db58e4b61f3565e1122559e8d5a24f091a6a",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/folds/01/normalization.json": "59dbce20495b0a12e95d12b1fae4d27661848a668a01d123f02dbadbebdf6a90"
+  },
+  "runtime_source_sha256": {
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/features.py": "7e2f408adb188793beb1e05d7f87f34f697cb9b3a92c41d63ed7b084c5e285ce",
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/model.py": "b24a26a4ab52277f5f858049e3365852ca89bed2a4a2f1a55570d22366f784bf",
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/runtime.py": "9a97568f56cd377a804dff2eaf0916a8f460eceb261ce6993bfe0591eee535c5",
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/solution.py": "5fc19687b0927bb64c09ef3109404efbeafd14c1e244a4e4630b32cdd8d0c6b3",
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/__init__.py": "ca9119737aa8ee8a6fc4f759924b9b5f936a81464d6830dd35a0aa5eaf385385"
+  },
+  "GT_read": false,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "full121_replays": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "changed_rows_above_absolute_difference_1e_minus_5": [
+    {
+      "candidate_id": "01_005:77",
+      "frame": 77,
+      "row_index": 351,
+      "columns": [
+        {
+          "index": 13,
+          "name": "cover_center_delta_80ms",
+          "reference": 1.0000000000000009,
+          "actual": 0.5000000000000004,
+          "difference": -0.5000000000000004
+        }
+      ],
+      "reference_strongest": {
+        "window_id": "01_005:w75",
+        "center_frame": 75,
+        "member_frames": [
+          74,
+          75,
+          76,
+          77
+        ],
+        "presence": [
+          0.04343671724200249,
+          0.05166890472173691,
+          0.9048943519592285
+        ],
+        "table_log_margin": -3.036513095884255,
+        "table_argmax_frame": 75,
+        "location_table_values": [
+          -8.19567584991455,
+          -7.488378524780273,
+          -8.21065902709961,
+          -10.972082138061523
+        ]
+      },
+      "actual_strongest": {
+        "window_id": "01_005:w76",
+        "center_frame": 76,
+        "member_frames": [
+          74,
+          75,
+          76,
+          77
+        ],
+        "presence": [
+          0.043436747044324875,
+          0.051669005304574966,
+          0.9048942923545837
+        ],
+        "table_log_margin": -3.0365123439063186,
+        "table_argmax_frame": 75,
+        "location_table_values": [
+          -8.19567584991455,
+          -7.488378524780273,
+          -8.21065902709961,
+          -10.972082138061523
+        ]
+      },
+      "covering_windows": [
+        {
+          "window_id": "01_005:w75",
+          "center_frame": 75,
+          "member_frames": [
+            74,
+            75,
+            76,
+            77
+          ],
+          "reference_presence": [
+            0.04343671724200249,
+            0.05166890472173691,
+            0.9048943519592285
+          ],
+          "actual_presence": [
+            0.04343671724200249,
+            0.05166890472173691,
+            0.9048943519592285
+          ],
+          "reference_margin": -3.036513095884255,
+          "actual_margin": -3.036513095884255
+        },
+        {
+          "window_id": "01_005:w76",
+          "center_frame": 76,
+          "member_frames": [
+            74,
+            75,
+            76,
+            77
+          ],
+          "reference_presence": [
+            0.04343671724200249,
+            0.05166890472173691,
+            0.9048943519592285
+          ],
+          "actual_presence": [
+            0.043436747044324875,
+            0.051669005304574966,
+            0.9048942923545837
+          ],
+          "reference_margin": -3.036513095884255,
+          "actual_margin": -3.0365123439063186
+        },
+        {
+          "window_id": "01_005:w77",
+          "center_frame": 77,
+          "member_frames": [
+            75,
+            76,
+            77
+          ],
+          "reference_presence": [
+            0.029513275250792503,
+            0.03214089944958687,
+            0.9383457899093628
+          ],
+          "actual_presence": [
+            0.029513265937566757,
+            0.03214099258184433,
+            0.938345730304718
+          ],
+          "reference_margin": -3.4592783564080514,
+          "actual_margin": -3.4592786084476814
+        }
+      ],
+      "reference_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reference_fusion": [
+        0.04191792780974376,
+        0.16414886468423814,
+        0.793933207506018
+      ],
+      "actual_fusion": [
+        0.05195980982138897,
+        0.21177869121300405,
+        0.736261498965607
+      ]
+    }
+  ],
+  "findings": {
+    "candidate": "01_005:77",
+    "observed_mechanism": "Windows centered75/76 contain exactly the same native members74,75,76,77. Original OOF margins are exactly tied and earliest center75 wins; runtime margin76 exceeds75 by7.519779365e-7, so the hard strongest-window choice changes to76.",
+    "affected_feature": "Only feature13 cover_center_delta_80ms differs above1e-5:1.0000000000000009 ->0.5000000000000004.",
+    "location_and_base": "Table location argmax remains frame75, all location logits are equal, and candidate base logits remain[0,0,0].",
+    "probability_effect": "Fused background probability0.793933207506018 ->0.736261498965607; absolute difference0.05767170854041104. Table probability0.04191792780974376 ->0.05195980982138897. Candidate remains background and is not selected.",
+    "output_effect": "The one-video replay exactly reproduces original121 replay frames/PTS/XY; all121817 outputs were already exact in original report.",
+    "boundary": "This establishes the amplification mechanism for the largest probability difference. Numerical source of the small expert arithmetic difference itself was not traced. The separate maximum feature-difference video21_001 was not rerun and is not attributed by this diagnosis.",
+    "changes": "No model/runtime/features/protocol/threshold changes, no new fit, scoring, full121 replay or server action."
+  }
+}

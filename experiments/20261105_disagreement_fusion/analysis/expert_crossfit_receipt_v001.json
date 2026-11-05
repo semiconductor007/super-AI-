@@ -1,0 +1,1612 @@
+{
+  "completed": true,
+  "plan_sha256": "156c0101c516db1d8853aceaf74b67b3716aa42d641ce26f8ecc51e8b35febcd",
+  "protocol_sha256": "f0bc337443ad5adcc5b9f8ca7fdb798009b8f1ac235c8ff3c4d6ec0e611c27d2",
+  "fits": [
+    {
+      "set_id": "A",
+      "expert": "old",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:18:16.319076+00:00",
+      "finished_utc": "2026-11-05T05:18:40.650254+00:00",
+      "membership_sha256": "4670085a3a98386508ecb454ee675a0631395446d2bec3006411623212c15b36",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A/old",
+      "fit": {
+        "fold_id": "A",
+        "held_out_family": "complement_of_A",
+        "training_events": 592,
+        "training_background_rows": 3240,
+        "normalization_rows": 4741,
+        "held_out_rows": 3490,
+        "epochs": 80,
+        "optimizer_steps": 800,
+        "fit_seconds": 22.968693999981042,
+        "held_out_model_seconds": 0.06500399997457862,
+        "model_sha256": "448d095e7336e797f490095bcd7f4739b68d4ce060f69cad1d99e9b9589728dd",
+        "normalization_sha256": "62001d87a2ecb609cea4ee9d1ee1d3b8611d3425dd8afca0b939facf1b951222",
+        "membership_sha256": "c72060a5bcfe2bfea51f843ea784cd44e6ebcb3271adb6ec06a90162f82b4b4d",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "88551a4a9bb62d7da4946514985437eb4b73ad98234a5e370264a67de173d623",
+        "fit_result.json": "6c733a821ec18e7e95378fdebb11b54d0fcbef53615fea660f08077dcaf867e3",
+        "held_rows.npy": "36d0a9d773435c49b51fb2d5aa587aa9a5ce43fde8935578645cdded52039e84",
+        "membership.json": "c72060a5bcfe2bfea51f843ea784cd44e6ebcb3271adb6ec06a90162f82b4b4d",
+        "model.pt": "448d095e7336e797f490095bcd7f4739b68d4ce060f69cad1d99e9b9589728dd",
+        "normalization.json": "62001d87a2ecb609cea4ee9d1ee1d3b8611d3425dd8afca0b939facf1b951222",
+        "probabilities.npy": "b057d95b314e990471a526c45551d58b00a6a50baa4166611db98a2024e0f9f7"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A",
+      "expert": "window",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:18:40.659424+00:00",
+      "finished_utc": "2026-11-05T05:19:07.621156+00:00",
+      "membership_sha256": "4670085a3a98386508ecb454ee675a0631395446d2bec3006411623212c15b36",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A/window",
+      "fit": {
+        "fold_id": "A",
+        "held_out_family": "complement_of_A",
+        "training_events": 476,
+        "training_positive_windows": 1954,
+        "training_background_windows": 1028,
+        "normalization_rows": 4256,
+        "normalization_membership_sha256": "a325904d0bb43c802916c08400b4d6d67eea9ee7b93f95aa0bbdc58b5802b9cc",
+        "held_out_rows": 3490,
+        "held_out_windows": 3490,
+        "epochs": 80,
+        "optimizer_steps": 640,
+        "encoded_training_rows_across_batches": 652193,
+        "fit_seconds": 26.775750899978448,
+        "held_out_encode_seconds": 0.040054199984297156,
+        "held_out_location_seconds": 0.00016579998191446066,
+        "held_out_presence_seconds": 0.018928000004962087,
+        "held_out_model_seconds": 0.059147999971173704,
+        "model_sha256": "582a64f07e84ad689587b0f9a0ac7c4b59506309076e82e8f5f3f331658ff8db",
+        "normalization_sha256": "6b12e0b9a7d30ae284f5e3785843e7c6cd4440afc00a8ef69d6f299ec17699d7",
+        "membership_sha256": "6569161c3d9d0fd6ba39e5d5eb203d6a3cdbfb87e17dbd5ef8066f1b3e4c7498",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "24c9a7cc6cd32e6768bd0b53b3c2a9a30e3e659981ca12a64ca78a7b193fbdd6",
+        "fit_result.json": "db78ff9b1e8b181e86e7b79ec17949bcd3dee2692f38f49fb4d3d1b766f541fe",
+        "held_out_location_logits.npy": "21eeddd2ee2bfefb9266c9f76515b0113d63e6d19fbdc841b29cbc1f7b26420d",
+        "held_out_presence_probabilities.npy": "2cca7c82f1a95f459a9b236fe9ab1af5728a1c1b1a78085c3b5d377778f67e18",
+        "held_rows.npy": "36d0a9d773435c49b51fb2d5aa587aa9a5ce43fde8935578645cdded52039e84",
+        "held_window_indices.npy": "36d0a9d773435c49b51fb2d5aa587aa9a5ce43fde8935578645cdded52039e84",
+        "membership.json": "6569161c3d9d0fd6ba39e5d5eb203d6a3cdbfb87e17dbd5ef8066f1b3e4c7498",
+        "model.pt": "582a64f07e84ad689587b0f9a0ac7c4b59506309076e82e8f5f3f331658ff8db",
+        "normalization.json": "6b12e0b9a7d30ae284f5e3785843e7c6cd4440afc00a8ef69d6f299ec17699d7"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B",
+      "expert": "old",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:19:07.634154+00:00",
+      "finished_utc": "2026-11-05T05:19:23.366873+00:00",
+      "membership_sha256": "38602484d67b5bb43f5bfb92c2b1320c8dc5913cefbc506a163199af302c1f52",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B/old",
+      "fit": {
+        "fold_id": "B",
+        "held_out_family": "complement_of_B",
+        "training_events": 484,
+        "training_background_rows": 2066,
+        "normalization_rows": 3310,
+        "held_out_rows": 4976,
+        "epochs": 80,
+        "optimizer_steps": 640,
+        "fit_seconds": 15.57793909998145,
+        "held_out_model_seconds": 0.05618650000542402,
+        "model_sha256": "71390d87a019c8c48c99c7b2f4e19ecbee80565ce1990127034a77735f79aea3",
+        "normalization_sha256": "c584284882ac109cd8d928583bea4b7a36c988d57a5e853fa625e55a5d1b37e6",
+        "membership_sha256": "499f380ac405b416811e17319249328c65a04d7d94a3f7a67c62f3f2d2ee20ee",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "079ce08ef3f65c6010f580864d625e1ca693508b8a52c7d6743da97818982c2e",
+        "fit_result.json": "3e6422a45eeafa5534d02dfaeae5d8894b331bdc82a67ab11ff4b221fefeb418",
+        "held_rows.npy": "9c22431a66d6864028dfeb95390341ca541fbc389e216118f8860d7bb14f645d",
+        "membership.json": "499f380ac405b416811e17319249328c65a04d7d94a3f7a67c62f3f2d2ee20ee",
+        "model.pt": "71390d87a019c8c48c99c7b2f4e19ecbee80565ce1990127034a77735f79aea3",
+        "normalization.json": "c584284882ac109cd8d928583bea4b7a36c988d57a5e853fa625e55a5d1b37e6",
+        "probabilities.npy": "306df1eae2f31a4bb1f98803243fcc763b3f1a80e0c2984db3173b1c21e7ae7f"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B",
+      "expert": "window",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:19:23.374998+00:00",
+      "finished_utc": "2026-11-05T05:19:46.530520+00:00",
+      "membership_sha256": "38602484d67b5bb43f5bfb92c2b1320c8dc5913cefbc506a163199af302c1f52",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B/window",
+      "fit": {
+        "fold_id": "B",
+        "held_out_family": "complement_of_B",
+        "training_events": 410,
+        "training_positive_windows": 1338,
+        "training_background_windows": 720,
+        "normalization_rows": 3025,
+        "normalization_membership_sha256": "b90006aa1c85cd29aadcf8ba5a4c6ef5ebccdcd76df02c2ab094897a97e3e0f7",
+        "held_out_rows": 4976,
+        "held_out_windows": 4976,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "encoded_training_rows_across_batches": 389773,
+        "fit_seconds": 24.1625355000142,
+        "held_out_encode_seconds": 0.05048690002877265,
+        "held_out_location_seconds": 0.0002041999832727015,
+        "held_out_presence_seconds": 0.029779499978758395,
+        "held_out_model_seconds": 0.08047059999080375,
+        "model_sha256": "1538ecdd8abd1100077c4f73e2cfe347de6f24e1f4fc41602321d167f0460f71",
+        "normalization_sha256": "ca6f3a7befd60bed56bc230bbbe6bafe4b507c3aa80d8354fca1d0e5e490a86e",
+        "membership_sha256": "437dc0bf5f72fbc7395001bd4c961e8cd10aa8189ec625a0f49a1ec99c7aec7f",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "10a4e45889579720f830750bf1005bc71842780ce8b2439ff3a6183cdc6e12eb",
+        "fit_result.json": "722aa3fe45baa209dee1dd0c26d9cf6f0aff82a0150bedf79c088eacc3f6ace9",
+        "held_out_location_logits.npy": "794989a9dcd0f8b68469da643541f15e61500406ded2e61add82056a4ae12e0e",
+        "held_out_presence_probabilities.npy": "c5e1875141a8acf18e6c6644c450b9191e78998eba8fb1d853cc6983ea393180",
+        "held_rows.npy": "9c22431a66d6864028dfeb95390341ca541fbc389e216118f8860d7bb14f645d",
+        "held_window_indices.npy": "9c22431a66d6864028dfeb95390341ca541fbc389e216118f8860d7bb14f645d",
+        "membership.json": "437dc0bf5f72fbc7395001bd4c961e8cd10aa8189ec625a0f49a1ec99c7aec7f",
+        "model.pt": "1538ecdd8abd1100077c4f73e2cfe347de6f24e1f4fc41602321d167f0460f71",
+        "normalization.json": "ca6f3a7befd60bed56bc230bbbe6bafe4b507c3aa80d8354fca1d0e5e490a86e"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_00",
+      "expert": "old",
+      "training_source_fold_ids": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:19:46.542258+00:00",
+      "finished_utc": "2026-11-05T05:19:58.220441+00:00",
+      "membership_sha256": "3432f86adb6b7cd8d43bd0b7ac70f30cab5e9ebab82d0b9d0edaeb343a81d596",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_00/old",
+      "fit": {
+        "fold_id": "A_without_00",
+        "held_out_family": "complement_of_A_without_00",
+        "training_events": 312,
+        "training_background_rows": 2029,
+        "normalization_rows": 2799,
+        "held_out_rows": 5540,
+        "epochs": 80,
+        "optimizer_steps": 400,
+        "fit_seconds": 11.52355650003301,
+        "held_out_model_seconds": 0.06287179997889325,
+        "model_sha256": "8aeb76ed1ae1129c00863d1daeeb1a1e7070f1396f94fd7071fb88070bf22e5f",
+        "normalization_sha256": "7b3404f9bbec426a0e0456103332757089523ba6179383578ab0996b5afe2bdb",
+        "membership_sha256": "b47065d5400faaed7ed9c3179fa26ca148d7abf99f998c6eeb6cd7cb63583dbb",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "478aac1e281c216bb4e6ea4859a837298eb5a5f03bbc8708964769f347d79135",
+        "fit_result.json": "f12d79f8fe883706b6f7ca6dbdeb6c13332e38b0d5e03a072640f75b1ab76cd9",
+        "held_rows.npy": "925d68718df788788ee03235080f20dc0ec1db88c1e6563560442ccf00f0c754",
+        "membership.json": "b47065d5400faaed7ed9c3179fa26ca148d7abf99f998c6eeb6cd7cb63583dbb",
+        "model.pt": "8aeb76ed1ae1129c00863d1daeeb1a1e7070f1396f94fd7071fb88070bf22e5f",
+        "normalization.json": "7b3404f9bbec426a0e0456103332757089523ba6179383578ab0996b5afe2bdb",
+        "probabilities.npy": "00fc8293d97cfb1dfbc4e35dcb23d66cb54ae01e621c99e07ebc6f071e65bee4"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_00",
+      "expert": "window",
+      "training_source_fold_ids": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:19:58.227445+00:00",
+      "finished_utc": "2026-11-05T05:20:12.610050+00:00",
+      "membership_sha256": "3432f86adb6b7cd8d43bd0b7ac70f30cab5e9ebab82d0b9d0edaeb343a81d596",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_00/window",
+      "fit": {
+        "fold_id": "A_without_00",
+        "held_out_family": "complement_of_A_without_00",
+        "training_events": 244,
+        "training_positive_windows": 1209,
+        "training_background_windows": 586,
+        "normalization_rows": 2492,
+        "normalization_membership_sha256": "201173d145814b06fe4afb878a6b3165f89fc1009daff8692d8f00871c9e7427",
+        "held_out_rows": 5540,
+        "held_out_windows": 5540,
+        "epochs": 80,
+        "optimizer_steps": 320,
+        "encoded_training_rows_across_batches": 349471,
+        "fit_seconds": 14.186406399996486,
+        "held_out_encode_seconds": 0.062927299994044,
+        "held_out_location_seconds": 0.00019560003420338035,
+        "held_out_presence_seconds": 0.03408459998900071,
+        "held_out_model_seconds": 0.0972075000172481,
+        "model_sha256": "2115f3f24965b79f1d4ef79fe1791a7364ff666426a32e61614c940283accb6f",
+        "normalization_sha256": "9e2d754e30a6fe13806b6e2308dad16085beff557633c7061d46254365acb580",
+        "membership_sha256": "10fd6ec0514fd348f7502e822771e56e4b6164b832c05efada277f758edc836d",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "76ec5cca8139138d9b8ce699bb01c1a33a96c30debac79715c9845fcf585bef3",
+        "fit_result.json": "6d3ab965fbf39e63d8f2da8b6e2e795264eda23bd855cb5c35ca7eff3e36dc3b",
+        "held_out_location_logits.npy": "82f1db85ab5bc7cc7bccd48bca2804f80b128f14b6ae68bdec2b48e9ed8ce18e",
+        "held_out_presence_probabilities.npy": "b402f25f960dfb595f3b9f7ff16d490160d834f3f076e0448e8387565b76f4b0",
+        "held_rows.npy": "925d68718df788788ee03235080f20dc0ec1db88c1e6563560442ccf00f0c754",
+        "held_window_indices.npy": "925d68718df788788ee03235080f20dc0ec1db88c1e6563560442ccf00f0c754",
+        "membership.json": "10fd6ec0514fd348f7502e822771e56e4b6164b832c05efada277f758edc836d",
+        "model.pt": "2115f3f24965b79f1d4ef79fe1791a7364ff666426a32e61614c940283accb6f",
+        "normalization.json": "9e2d754e30a6fe13806b6e2308dad16085beff557633c7061d46254365acb580"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_02",
+      "expert": "old",
+      "training_source_fold_ids": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:20:12.622918+00:00",
+      "finished_utc": "2026-11-05T05:20:32.822496+00:00",
+      "membership_sha256": "5033905d60b9d77954887bdb91a07801cf7aa5518978d08a2ec2cfe22fdf9182",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_02/old",
+      "fit": {
+        "fold_id": "A_without_02",
+        "held_out_family": "complement_of_A_without_02",
+        "training_events": 538,
+        "training_background_rows": 3061,
+        "normalization_rows": 4412,
+        "held_out_rows": 3900,
+        "epochs": 80,
+        "optimizer_steps": 720,
+        "fit_seconds": 20.046705000044312,
+        "held_out_model_seconds": 0.04768649995094165,
+        "model_sha256": "c5afa6c58cd6ca8b2e9694fdf0dc811599134511114023a6fab6bb8b14ccb48e",
+        "normalization_sha256": "e9e0e084a32f9e31aa4f55e4b49bbc8ab6c28afdd056010319c6f207d1becc26",
+        "membership_sha256": "30fb7c19de7a613216ff277d96acc43cb675cf7787dac4e4b7193d4e7f300fb4",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "8759c950864a179a2799716fe6973a88368eb84e5e5c298a575d69260e1544cf",
+        "fit_result.json": "29b5ff220402fc4c49153c4fd35364a1bbc8d37144a8dd9e637732cfd4327393",
+        "held_rows.npy": "f4fe669c8557b45e3fb920e0e1532b8ddded3219f5a962a76584e66060ebd0f5",
+        "membership.json": "30fb7c19de7a613216ff277d96acc43cb675cf7787dac4e4b7193d4e7f300fb4",
+        "model.pt": "c5afa6c58cd6ca8b2e9694fdf0dc811599134511114023a6fab6bb8b14ccb48e",
+        "normalization.json": "e9e0e084a32f9e31aa4f55e4b49bbc8ab6c28afdd056010319c6f207d1becc26",
+        "probabilities.npy": "286ed015c125f651effd08b2521409f7659edc22ee1d1ba34b64dba94880aba2"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_02",
+      "expert": "window",
+      "training_source_fold_ids": [
+        0,
+        4,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:20:32.829772+00:00",
+      "finished_utc": "2026-11-05T05:20:57.759019+00:00",
+      "membership_sha256": "5033905d60b9d77954887bdb91a07801cf7aa5518978d08a2ec2cfe22fdf9182",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_02/window",
+      "fit": {
+        "fold_id": "A_without_02",
+        "held_out_family": "complement_of_A_without_02",
+        "training_events": 432,
+        "training_positive_windows": 1860,
+        "training_background_windows": 987,
+        "normalization_rows": 3984,
+        "normalization_membership_sha256": "bb86144b0db5cb5ba058e9094d85b962e1c18c09e2232929cd93126be62a9eb8",
+        "held_out_rows": 3900,
+        "held_out_windows": 3900,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "encoded_training_rows_across_batches": 609457,
+        "fit_seconds": 24.76316799997585,
+        "held_out_encode_seconds": 0.044262100011110306,
+        "held_out_location_seconds": 0.00028469995595514774,
+        "held_out_presence_seconds": 0.020990899996832013,
+        "held_out_model_seconds": 0.06553769996389747,
+        "model_sha256": "586d9cbc955f47d45cba041dfa3fc0a1efa1a82d739cbdda60dfdb0e941cdb12",
+        "normalization_sha256": "236fe66af3125153238286306963223628eec5d352e7669d392dc279c7d1b165",
+        "membership_sha256": "a1e8877d481d0f24da16eaf2d19b34dddc5326a2a1359bce7135db7fabab995f",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "7cae30c257b7a55a69ea88e94d433abfd8cc97ddf6d4744396cd2bba09ddc494",
+        "fit_result.json": "b899663e9a5abf1edcb2b6023d0fc7d768882e048deab57f305bbebb83f32993",
+        "held_out_location_logits.npy": "9119d38031093d90e934ba90556d540f30646cd2922d10d7d0a29920df9de18b",
+        "held_out_presence_probabilities.npy": "2334ac8763203f041dcb8a0193283f02cbb023b1a9172e419e20849147b199cd",
+        "held_rows.npy": "f4fe669c8557b45e3fb920e0e1532b8ddded3219f5a962a76584e66060ebd0f5",
+        "held_window_indices.npy": "f4fe669c8557b45e3fb920e0e1532b8ddded3219f5a962a76584e66060ebd0f5",
+        "membership.json": "a1e8877d481d0f24da16eaf2d19b34dddc5326a2a1359bce7135db7fabab995f",
+        "model.pt": "586d9cbc955f47d45cba041dfa3fc0a1efa1a82d739cbdda60dfdb0e941cdb12",
+        "normalization.json": "236fe66af3125153238286306963223628eec5d352e7669d392dc279c7d1b165"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_04",
+      "expert": "old",
+      "training_source_fold_ids": [
+        0,
+        2,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:20:57.772867+00:00",
+      "finished_utc": "2026-11-05T05:21:17.116859+00:00",
+      "membership_sha256": "da03ff48c3918e74601d61325bcaf9a037c5467ac8618d28c40b0046bd039634",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_04/old",
+      "fit": {
+        "fold_id": "A_without_04",
+        "held_out_family": "complement_of_A_without_04",
+        "training_events": 538,
+        "training_background_rows": 3092,
+        "normalization_rows": 4462,
+        "held_out_rows": 3777,
+        "epochs": 80,
+        "optimizer_steps": 720,
+        "fit_seconds": 19.18943639995996,
+        "held_out_model_seconds": 0.04681160004111007,
+        "model_sha256": "de84a79ed78df9c95885cb9977d5960f5cc4b5617b4b729fd9cb0e516c6ab7c7",
+        "normalization_sha256": "9b5952005bc9dab65888534e9063975824b25d0f8c1c03d76ce423b383bad794",
+        "membership_sha256": "22c580f3bd501b078c49c643b5ea24ed859f895f18cec8a483616d1174b3b7a4",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "7e74b50f3e618a4fa72361dc109b3b558a960f0626b83c06d3f7b70f4fc2c057",
+        "fit_result.json": "66e255cf6ab80b85074f068835013499913a0c6eb4e8f44b803c4710c33fb6ef",
+        "held_rows.npy": "ed97f4978eb8e2ee4138f15f22a1fa207eb6e458b014af85f78bf595eb322fc7",
+        "membership.json": "22c580f3bd501b078c49c643b5ea24ed859f895f18cec8a483616d1174b3b7a4",
+        "model.pt": "de84a79ed78df9c95885cb9977d5960f5cc4b5617b4b729fd9cb0e516c6ab7c7",
+        "normalization.json": "9b5952005bc9dab65888534e9063975824b25d0f8c1c03d76ce423b383bad794",
+        "probabilities.npy": "504fa6aa72b6f56a26eb99cbcd9efb94627950c42b2e224404a5ef4fb79daadd"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_04",
+      "expert": "window",
+      "training_source_fold_ids": [
+        0,
+        2,
+        6,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:21:17.123856+00:00",
+      "finished_utc": "2026-11-05T05:21:41.486246+00:00",
+      "membership_sha256": "da03ff48c3918e74601d61325bcaf9a037c5467ac8618d28c40b0046bd039634",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_04/window",
+      "fit": {
+        "fold_id": "A_without_04",
+        "held_out_family": "complement_of_A_without_04",
+        "training_events": 442,
+        "training_positive_windows": 1861,
+        "training_background_windows": 978,
+        "normalization_rows": 4033,
+        "normalization_membership_sha256": "5b483e771e84f49d78c8c2f9fc6a7b4af78dc054b7f3ac7f5a3221488f8d1d45",
+        "held_out_rows": 3777,
+        "held_out_windows": 3777,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "encoded_training_rows_across_batches": 613179,
+        "fit_seconds": 24.194477099983487,
+        "held_out_encode_seconds": 0.040318000013940036,
+        "held_out_location_seconds": 0.00014839996583759785,
+        "held_out_presence_seconds": 0.019867599999997765,
+        "held_out_model_seconds": 0.0603339999797754,
+        "model_sha256": "e8220a6e1d1623b6ca3856363cd521ef09d262e097f47221aa364b3073bce886",
+        "normalization_sha256": "846e0a3b9c9f3d84a7c67a5ea3638e5ea293a41c970da80215d48c0f0d85c9df",
+        "membership_sha256": "5f2f0988bd3b9b74ce243a758d96612bb360f528dd13f9c245724ce56441d80e",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "75530b02534b9a498fb3f911475511886e8a3a30aad65a0ec97dff5e98aca8f6",
+        "fit_result.json": "da9e262eb97713db9e6c1b7c8eb6779b290c27c96d99f460fc1f26d0867494e8",
+        "held_out_location_logits.npy": "82ac772ae55ad5c6869f2690f900bdbdee2391e0eec25aa4dab827deea854e7c",
+        "held_out_presence_probabilities.npy": "d5d1ea33d2264fc82a80b2670bb6d562a0539c355cbb901952ddec4c84c5c75b",
+        "held_rows.npy": "ed97f4978eb8e2ee4138f15f22a1fa207eb6e458b014af85f78bf595eb322fc7",
+        "held_window_indices.npy": "ed97f4978eb8e2ee4138f15f22a1fa207eb6e458b014af85f78bf595eb322fc7",
+        "membership.json": "5f2f0988bd3b9b74ce243a758d96612bb360f528dd13f9c245724ce56441d80e",
+        "model.pt": "e8220a6e1d1623b6ca3856363cd521ef09d262e097f47221aa364b3073bce886",
+        "normalization.json": "846e0a3b9c9f3d84a7c67a5ea3638e5ea293a41c970da80215d48c0f0d85c9df"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_06",
+      "expert": "old",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:21:41.497786+00:00",
+      "finished_utc": "2026-11-05T05:21:55.592383+00:00",
+      "membership_sha256": "fb1317636520db798461428f79cc4b1cfa35c23408a8e1b048e13b94bb8f49a7",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_06/old",
+      "fit": {
+        "fold_id": "A_without_06",
+        "held_out_family": "complement_of_A_without_06",
+        "training_events": 430,
+        "training_background_rows": 1885,
+        "normalization_rows": 3005,
+        "held_out_rows": 5234,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "fit_seconds": 13.931777300022077,
+        "held_out_model_seconds": 0.06809590000193566,
+        "model_sha256": "f45c213f09eb387f4b38026411b5f654b3c8da4f7c17074a9a6720784adcf65a",
+        "normalization_sha256": "1cd534e02679295c2e41beb0c73cf9fade64a304e003d2bd1a392bcd6cdf132f",
+        "membership_sha256": "ffdb7a066b90b82082ad0d0005ecd595ffe524a9686646701d0bbf481013d6e5",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "2eaf08edc7faa67747f8812acfe3d0aef44f4de4f503be21192ab8ccd6f781fc",
+        "fit_result.json": "ecc551a226049383894558cedabb6f4ca85799b2b6521a83123828bf38a05c9c",
+        "held_rows.npy": "c2cf84e28ef68f5f901f58a3da4f7d4d5c267f2ad6c01f4e6c3506000b846222",
+        "membership.json": "ffdb7a066b90b82082ad0d0005ecd595ffe524a9686646701d0bbf481013d6e5",
+        "model.pt": "f45c213f09eb387f4b38026411b5f654b3c8da4f7c17074a9a6720784adcf65a",
+        "normalization.json": "1cd534e02679295c2e41beb0c73cf9fade64a304e003d2bd1a392bcd6cdf132f",
+        "probabilities.npy": "e8b2039346d558ab7b0767b0571f38471a9a1e9e935cf4477d7d1cd444df5383"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_06",
+      "expert": "window",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        9
+      ],
+      "started_utc": "2026-11-05T05:21:55.598728+00:00",
+      "finished_utc": "2026-11-05T05:22:10.978315+00:00",
+      "membership_sha256": "fb1317636520db798461428f79cc4b1cfa35c23408a8e1b048e13b94bb8f49a7",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_06/window",
+      "fit": {
+        "fold_id": "A_without_06",
+        "held_out_family": "complement_of_A_without_06",
+        "training_events": 338,
+        "training_positive_windows": 1100,
+        "training_background_windows": 629,
+        "normalization_rows": 2617,
+        "normalization_membership_sha256": "d124b10df913ea3831502f1ced04ee3a3e5a02a05318e696b4cefb8becb0daa8",
+        "held_out_rows": 5234,
+        "held_out_windows": 5234,
+        "epochs": 80,
+        "optimizer_steps": 480,
+        "encoded_training_rows_across_batches": 344325,
+        "fit_seconds": 15.188564899959601,
+        "held_out_encode_seconds": 0.061315300001297146,
+        "held_out_location_seconds": 0.0001881999778561294,
+        "held_out_presence_seconds": 0.030625300016254187,
+        "held_out_model_seconds": 0.09212879999540746,
+        "model_sha256": "adb3822449365b58d18eb895674bc1beb1a6db74b6f662c764387b642a271207",
+        "normalization_sha256": "451b107c2f00579e0455d354b302705f1ede03b750e5693c2b918a00d7f2dc17",
+        "membership_sha256": "d5198121d9a0b55ace0d94755d521861de717cccda99776cb4d7cd89e24921ab",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "7208543f30a92de64d9e42b79f3cc45a16069c501a6e33fe020e18eed9b9d5f6",
+        "fit_result.json": "3b842318c554b45cfe6e8c93ceffad4b75fde62202bdb5bf672f27db593542e9",
+        "held_out_location_logits.npy": "b0728dcbe9019545bdc152dbf4614bf31e0c41f1b45977be09aead8e3cf9de3e",
+        "held_out_presence_probabilities.npy": "db7c9f2eb6ace91f2ad15dbf28067840f7d424feacd8a3afac2e3822e495dbc6",
+        "held_rows.npy": "c2cf84e28ef68f5f901f58a3da4f7d4d5c267f2ad6c01f4e6c3506000b846222",
+        "held_window_indices.npy": "c2cf84e28ef68f5f901f58a3da4f7d4d5c267f2ad6c01f4e6c3506000b846222",
+        "membership.json": "d5198121d9a0b55ace0d94755d521861de717cccda99776cb4d7cd89e24921ab",
+        "model.pt": "adb3822449365b58d18eb895674bc1beb1a6db74b6f662c764387b642a271207",
+        "normalization.json": "451b107c2f00579e0455d354b302705f1ede03b750e5693c2b918a00d7f2dc17"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_08",
+      "expert": "old",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "started_utc": "2026-11-05T05:22:10.990309+00:00",
+      "finished_utc": "2026-11-05T05:22:30.149462+00:00",
+      "membership_sha256": "df007afb121cb1adcc349c6e7d6dc502f87d2fdcf31b3117de4b8824e3587178",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_08/old",
+      "fit": {
+        "fold_id": "A_without_08",
+        "held_out_family": "complement_of_A_without_08",
+        "training_events": 550,
+        "training_background_rows": 2893,
+        "normalization_rows": 4286,
+        "held_out_rows": 3975,
+        "epochs": 80,
+        "optimizer_steps": 720,
+        "fit_seconds": 19.014508199994452,
+        "held_out_model_seconds": 0.04813589999685064,
+        "model_sha256": "3db251a9818b7913f9c94e06cff74aa3d91a41318c65e4c6aab335b356064887",
+        "normalization_sha256": "71821a10d9ba13b88d2f08176ac3c4fcf9875da263a258065eb0df700c8d9b61",
+        "membership_sha256": "b6271dc9b4a6c4f4ea9e54d0907dfed106448927a246e7ee387f56553608aa7d",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "f976dbf9d4fe18283bb9ac59d94a36fac95d682c0e7c998f5d296dd5c376719f",
+        "fit_result.json": "311a62769bc0563f8cf46b8c49dab92143e72e83ff3fbd1c23005cfbf6b035f0",
+        "held_rows.npy": "cc82ecad767ad615e3409978fa2db9b5776d8f4262b97b1a9354209961963b24",
+        "membership.json": "b6271dc9b4a6c4f4ea9e54d0907dfed106448927a246e7ee387f56553608aa7d",
+        "model.pt": "3db251a9818b7913f9c94e06cff74aa3d91a41318c65e4c6aab335b356064887",
+        "normalization.json": "71821a10d9ba13b88d2f08176ac3c4fcf9875da263a258065eb0df700c8d9b61",
+        "probabilities.npy": "0de511a33d24082b2f05fb84b55c810dec5aa1b4fca6743f6fa82cc69d156e7a"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "A_without_08",
+      "expert": "window",
+      "training_source_fold_ids": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "prediction_source_fold_ids": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9
+      ],
+      "started_utc": "2026-11-05T05:22:30.156638+00:00",
+      "finished_utc": "2026-11-05T05:22:53.746028+00:00",
+      "membership_sha256": "df007afb121cb1adcc349c6e7d6dc502f87d2fdcf31b3117de4b8824e3587178",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/A_without_08/window",
+      "fit": {
+        "fold_id": "A_without_08",
+        "held_out_family": "complement_of_A_without_08",
+        "training_events": 448,
+        "training_positive_windows": 1786,
+        "training_background_windows": 932,
+        "normalization_rows": 3898,
+        "normalization_membership_sha256": "343635c3a607cd0baa533affaa98b791df4b99d798bb4a3afe73d32e4a7e36ce",
+        "held_out_rows": 3975,
+        "held_out_windows": 3975,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "encoded_training_rows_across_batches": 580905,
+        "fit_seconds": 23.41449160000775,
+        "held_out_encode_seconds": 0.045585200015921146,
+        "held_out_location_seconds": 0.00018540001474320889,
+        "held_out_presence_seconds": 0.02322139998432249,
+        "held_out_model_seconds": 0.06899200001498684,
+        "model_sha256": "cf06690db275f74aa825df7eb6a5c57d57d47c91ef94dfb823b4fe6fb02b9146",
+        "normalization_sha256": "a3cfc557aacfe373b81c33fb3d941834a2cdc3033569690fa7f2251d0d1a5726",
+        "membership_sha256": "4c57f49ffd8a30e7bdf4a60d9fea68d2552ae89a98b6e852e97d259eed09c15c",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "14a32288fe036f25589e18a4de9a4433fdf2c4f5445a226e52d8e6c0f9db56f2",
+        "fit_result.json": "3bcb91033a07c48260c6dd0df66a68582273ffb33a4a8a6f4df2d6c070b9e9fe",
+        "held_out_location_logits.npy": "5651eee4d4b521985cc4e462e4ecf21b78f4f0fd24f35317843a61cb6badd5c5",
+        "held_out_presence_probabilities.npy": "16973fe5166013045c63fb441e221ba88612ae5821704b58484488019175016e",
+        "held_rows.npy": "cc82ecad767ad615e3409978fa2db9b5776d8f4262b97b1a9354209961963b24",
+        "held_window_indices.npy": "cc82ecad767ad615e3409978fa2db9b5776d8f4262b97b1a9354209961963b24",
+        "membership.json": "4c57f49ffd8a30e7bdf4a60d9fea68d2552ae89a98b6e852e97d259eed09c15c",
+        "model.pt": "cf06690db275f74aa825df7eb6a5c57d57d47c91ef94dfb823b4fe6fb02b9146",
+        "normalization.json": "a3cfc557aacfe373b81c33fb3d941834a2cdc3033569690fa7f2251d0d1a5726"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_01",
+      "expert": "old",
+      "training_source_fold_ids": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:22:53.758527+00:00",
+      "finished_utc": "2026-11-05T05:23:05.748192+00:00",
+      "membership_sha256": "d36188f4512ef8d00d8aea9796c48e2b693ee9ef0432e4ee6ef45a6e8a9c5d10",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_01/old",
+      "fit": {
+        "fold_id": "B_without_01",
+        "held_out_family": "complement_of_B_without_01",
+        "training_events": 345,
+        "training_background_rows": 1615,
+        "normalization_rows": 2578,
+        "held_out_rows": 5755,
+        "epochs": 80,
+        "optimizer_steps": 480,
+        "fit_seconds": 11.832967700029258,
+        "held_out_model_seconds": 0.06445819995133206,
+        "model_sha256": "5b42a894a33910a7f1066fdd997685ec869e7bcd4262a0b7ac981cad6608f006",
+        "normalization_sha256": "9db8eba12fb9ac31b6e31ec74e57f2e5b91b1e1b4f98279f1691aa2f492bfb05",
+        "membership_sha256": "201153ddbcf93826992f30cdb8c179b0895e446317406e1773d083cda11e6d16",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "74c57380d08a50cd15d386c6a4ff1b02456369aa43d6cee0972f9122e65d69f8",
+        "fit_result.json": "8c545a8806f7d6c76208081586e5937628b9b2a75ab49d3e66f5d273f7613e01",
+        "held_rows.npy": "3cc84d9897a8e87c6bc86873134fd179f18f0ca42dcff97c5ce4720d481c2b30",
+        "membership.json": "201153ddbcf93826992f30cdb8c179b0895e446317406e1773d083cda11e6d16",
+        "model.pt": "5b42a894a33910a7f1066fdd997685ec869e7bcd4262a0b7ac981cad6608f006",
+        "normalization.json": "9db8eba12fb9ac31b6e31ec74e57f2e5b91b1e1b4f98279f1691aa2f492bfb05",
+        "probabilities.npy": "3f4e2c6aecf8fde863111118e68449a2b5d9a111c4e8b7f3835332e46ef17d39"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_01",
+      "expert": "window",
+      "training_source_fold_ids": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:23:05.755902+00:00",
+      "finished_utc": "2026-11-05T05:23:19.647938+00:00",
+      "membership_sha256": "d36188f4512ef8d00d8aea9796c48e2b693ee9ef0432e4ee6ef45a6e8a9c5d10",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_01/window",
+      "fit": {
+        "fold_id": "B_without_01",
+        "held_out_family": "complement_of_B_without_01",
+        "training_events": 296,
+        "training_positive_windows": 1042,
+        "training_background_windows": 534,
+        "normalization_rows": 2368,
+        "normalization_membership_sha256": "8f91ebc59a952cd97ee53a278762b471337eacdc6e2605b49f5bf07b8f20d2cd",
+        "held_out_rows": 5755,
+        "held_out_windows": 5755,
+        "epochs": 80,
+        "optimizer_steps": 400,
+        "encoded_training_rows_across_batches": 295427,
+        "fit_seconds": 13.686217700014822,
+        "held_out_encode_seconds": 0.07207049999851733,
+        "held_out_location_seconds": 0.0001900999923236668,
+        "held_out_presence_seconds": 0.03486189997056499,
+        "held_out_model_seconds": 0.10712249996140599,
+        "model_sha256": "45fc3936f481e286d8a534e0e3e12a47f6e96352758008e23701178b1ba8a2b6",
+        "normalization_sha256": "62a393ef5d573b826629cb8941faf3b916cdebf8e665c85a8d16b9b71b3b6cfb",
+        "membership_sha256": "5a2811f6985d2795641dc2218994afaf5ee97bdd79b68a08729c538b4981233d",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "c4fad73701c7544027cf3277b489f29fe43f95f4e6708b3581446e1d9151a3ab",
+        "fit_result.json": "e0611b88d1edec384671bd0e648628a533b2a317a947de20485416e7390aad8d",
+        "held_out_location_logits.npy": "e4176ea56ebf4f26ccdcea62e9f07e0a941ddfc21fa0194c1de569b703ecfad7",
+        "held_out_presence_probabilities.npy": "d7c1d4b7c1eebc3f98f2dd1ec1431621b31d8895d4ab7d23a72510c578ace6e8",
+        "held_rows.npy": "3cc84d9897a8e87c6bc86873134fd179f18f0ca42dcff97c5ce4720d481c2b30",
+        "held_window_indices.npy": "3cc84d9897a8e87c6bc86873134fd179f18f0ca42dcff97c5ce4720d481c2b30",
+        "membership.json": "5a2811f6985d2795641dc2218994afaf5ee97bdd79b68a08729c538b4981233d",
+        "model.pt": "45fc3936f481e286d8a534e0e3e12a47f6e96352758008e23701178b1ba8a2b6",
+        "normalization.json": "62a393ef5d573b826629cb8941faf3b916cdebf8e665c85a8d16b9b71b3b6cfb"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_03",
+      "expert": "old",
+      "training_source_fold_ids": [
+        1,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:23:19.660941+00:00",
+      "finished_utc": "2026-11-05T05:23:30.364056+00:00",
+      "membership_sha256": "8025f778509c5c443c64efc26ab9d5a7d85255ee405cabeb84443ae448b474d1",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_03/old",
+      "fit": {
+        "fold_id": "B_without_03",
+        "held_out_family": "complement_of_B_without_03",
+        "training_events": 302,
+        "training_background_rows": 1393,
+        "normalization_rows": 2139,
+        "held_out_rows": 6239,
+        "epochs": 80,
+        "optimizer_steps": 400,
+        "fit_seconds": 10.550807200022973,
+        "held_out_model_seconds": 0.06578220002120361,
+        "model_sha256": "c3b9827036ca36af7bef08128296deda4e9fbeb3b66eab1dc7e7924d34895655",
+        "normalization_sha256": "9db7d8783fffaeef7bef109cd436446fd9322dad2c00de9c9db01665df194b01",
+        "membership_sha256": "a674eef18994a05062e8ca0c50b1b25ae5247d31d4446caa1101a57026cc5343",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "fffae36ed043fe1a8281d938b6e751c4f2df4035dde355fb9cb5a72e1e9ad7d1",
+        "fit_result.json": "ae4090ec0d8b340494916b07e2a5e584461acd9ae9bdb3036f622ff0cba4401b",
+        "held_rows.npy": "176e8cbeeb2e1cda2d2ff175262274916e12fc3132698c25290660fe6ea5e639",
+        "membership.json": "a674eef18994a05062e8ca0c50b1b25ae5247d31d4446caa1101a57026cc5343",
+        "model.pt": "c3b9827036ca36af7bef08128296deda4e9fbeb3b66eab1dc7e7924d34895655",
+        "normalization.json": "9db7d8783fffaeef7bef109cd436446fd9322dad2c00de9c9db01665df194b01",
+        "probabilities.npy": "4c2c19304a3c552446cc5458d96b0c58c5aedcb7a0b4348ee13e022c783c0a9f"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_03",
+      "expert": "window",
+      "training_source_fold_ids": [
+        1,
+        5,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:23:30.371135+00:00",
+      "finished_utc": "2026-11-05T05:23:42.595472+00:00",
+      "membership_sha256": "8025f778509c5c443c64efc26ab9d5a7d85255ee405cabeb84443ae448b474d1",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_03/window",
+      "fit": {
+        "fold_id": "B_without_03",
+        "held_out_family": "complement_of_B_without_03",
+        "training_events": 259,
+        "training_positive_windows": 990,
+        "training_background_windows": 445,
+        "normalization_rows": 1987,
+        "normalization_membership_sha256": "a5ee327231914230f44b0a71384632e59d5a902379b452c049cef43c5356d1bd",
+        "held_out_rows": 6239,
+        "held_out_windows": 6239,
+        "epochs": 80,
+        "optimizer_steps": 400,
+        "encoded_training_rows_across_batches": 243199,
+        "fit_seconds": 12.024345299985725,
+        "held_out_encode_seconds": 0.07201609999174252,
+        "held_out_location_seconds": 0.0004484999808482826,
+        "held_out_presence_seconds": 0.03534820000641048,
+        "held_out_model_seconds": 0.10781279997900128,
+        "model_sha256": "cfb73e2960d68141421829e4ce532269db348aaf9b52bcb0d925f104b124447a",
+        "normalization_sha256": "ca3f3a2d4daf823994ffd56cee386c6285f5e5d359e5da393cfc782563fa1341",
+        "membership_sha256": "29e9fbeb1dc0eee099ca1432d084390273499fb4b33b1c999fdcdc54fd55f2a2",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "070279b048b13e1c5cdd167bb108cdb0f8db48eaaebb1290ef74547c2f761dc5",
+        "fit_result.json": "74a136b400fbdc07a1f0e57b27268f6ddd20c3d47795d032b3d68ea16f03e179",
+        "held_out_location_logits.npy": "269a14041a8993a4990d2b40c1ff16458f861e5b50059a37feb657cb2d91f90e",
+        "held_out_presence_probabilities.npy": "0cda377ce82d70bea18dcb3226350870020bdf2981f0eea96a4d184715c648cf",
+        "held_rows.npy": "176e8cbeeb2e1cda2d2ff175262274916e12fc3132698c25290660fe6ea5e639",
+        "held_window_indices.npy": "176e8cbeeb2e1cda2d2ff175262274916e12fc3132698c25290660fe6ea5e639",
+        "membership.json": "29e9fbeb1dc0eee099ca1432d084390273499fb4b33b1c999fdcdc54fd55f2a2",
+        "model.pt": "cfb73e2960d68141421829e4ce532269db348aaf9b52bcb0d925f104b124447a",
+        "normalization.json": "ca3f3a2d4daf823994ffd56cee386c6285f5e5d359e5da393cfc782563fa1341"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_05",
+      "expert": "old",
+      "training_source_fold_ids": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:23:42.611849+00:00",
+      "finished_utc": "2026-11-05T05:23:58.323555+00:00",
+      "membership_sha256": "d6a039feab1de10d2a876d9bf54fb0d73bc2240e59cbaf59da04507e67779569",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_05/old",
+      "fit": {
+        "fold_id": "B_without_05",
+        "held_out_family": "complement_of_B_without_05",
+        "training_events": 442,
+        "training_background_rows": 1892,
+        "normalization_rows": 3021,
+        "held_out_rows": 5286,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "fit_seconds": 15.539211499970406,
+        "held_out_model_seconds": 0.07052780000958592,
+        "model_sha256": "50bb478a0a6b9c4f2b8c9bb31492b9abfea5dae1e5419a4493a9d2f99526abd6",
+        "normalization_sha256": "ae567acd24eb9aec7fbba73193e88c43a90f4b63f1ac958fd520ddf70e42f60e",
+        "membership_sha256": "537e652867ca2db55b83bc9f58b9636c29390e3e52c803d6debfe4f528cf82fb",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "4fdbd1b138f7bd6cb6f9fdb49c3b2ed5c9a47f13e29bfcd816a6b2cd3208d202",
+        "fit_result.json": "1c4b6bc26c4bb52e7e5a81d176066da0c4e72a8518fe5b2751adc2b70fd4055b",
+        "held_rows.npy": "7427b414fc5a2cc342c293702bdc59365c2d3d33ca06769430eb77f88cce71dc",
+        "membership.json": "537e652867ca2db55b83bc9f58b9636c29390e3e52c803d6debfe4f528cf82fb",
+        "model.pt": "50bb478a0a6b9c4f2b8c9bb31492b9abfea5dae1e5419a4493a9d2f99526abd6",
+        "normalization.json": "ae567acd24eb9aec7fbba73193e88c43a90f4b63f1ac958fd520ddf70e42f60e",
+        "probabilities.npy": "3b9d3faecdfdf5dc5ed8c6f8ea074d74b775e183475ab2f81a26bd0ef9fe6cf6"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_05",
+      "expert": "window",
+      "training_source_fold_ids": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "started_utc": "2026-11-05T05:23:58.331959+00:00",
+      "finished_utc": "2026-11-05T05:24:14.853462+00:00",
+      "membership_sha256": "d6a039feab1de10d2a876d9bf54fb0d73bc2240e59cbaf59da04507e67779569",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_05/window",
+      "fit": {
+        "fold_id": "B_without_05",
+        "held_out_family": "complement_of_B_without_05",
+        "training_events": 375,
+        "training_positive_windows": 1239,
+        "training_background_windows": 629,
+        "normalization_rows": 2760,
+        "normalization_membership_sha256": "6e5af3b01e8d84a3a42bd07bea7b66ab869a8c7ed4a89de38fbc33ca7f986692",
+        "held_out_rows": 5286,
+        "held_out_windows": 5286,
+        "epochs": 80,
+        "optimizer_steps": 480,
+        "encoded_training_rows_across_batches": 344705,
+        "fit_seconds": 16.326929899980314,
+        "held_out_encode_seconds": 0.06342739996034652,
+        "held_out_location_seconds": 0.00023710000095888972,
+        "held_out_presence_seconds": 0.031217899988405406,
+        "held_out_model_seconds": 0.09488239994971082,
+        "model_sha256": "2005420c823ff1949caa1797778c26cc1f21def379ba340d8cf020a58dda17d7",
+        "normalization_sha256": "610c9646303dc34c78248a3df8836d636f4b2255d189c9c640e5d4c266a0e4b2",
+        "membership_sha256": "ab27aec8325babaa34d4467aaa241d95cdab9f6fb3456b0def6037c7154b38d7",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "0e8f1a19378275fecc87d96f96d91f6b057b2bb71cbd3e67f4ff29efca0053c3",
+        "fit_result.json": "e34914b8d60d2b57048d2e0074f6ee42e4b32415558dd28bace0d35c3b7db92a",
+        "held_out_location_logits.npy": "2046435a5d10eace9f4c4ef7c2d260c6834c299d5fc179074883109f055ea316",
+        "held_out_presence_probabilities.npy": "47f8eb47ebade16ab1ab001183edcad750b59c60731dbea6820cbb3792e2f591",
+        "held_rows.npy": "7427b414fc5a2cc342c293702bdc59365c2d3d33ca06769430eb77f88cce71dc",
+        "held_window_indices.npy": "7427b414fc5a2cc342c293702bdc59365c2d3d33ca06769430eb77f88cce71dc",
+        "membership.json": "ab27aec8325babaa34d4467aaa241d95cdab9f6fb3456b0def6037c7154b38d7",
+        "model.pt": "2005420c823ff1949caa1797778c26cc1f21def379ba340d8cf020a58dda17d7",
+        "normalization.json": "610c9646303dc34c78248a3df8836d636f4b2255d189c9c640e5d4c266a0e4b2"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_07",
+      "expert": "old",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "started_utc": "2026-11-05T05:24:14.865764+00:00",
+      "finished_utc": "2026-11-05T05:24:29.908435+00:00",
+      "membership_sha256": "d7d5adda1b42ba54ebc3cfdc41a382ca64ef75db6d84780a9ae420da5f494f04",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_07/old",
+      "fit": {
+        "fold_id": "B_without_07",
+        "held_out_family": "complement_of_B_without_07",
+        "training_events": 453,
+        "training_background_rows": 1924,
+        "normalization_rows": 3087,
+        "held_out_rows": 5219,
+        "epochs": 80,
+        "optimizer_steps": 640,
+        "fit_seconds": 14.890024700027425,
+        "held_out_model_seconds": 0.06020050001097843,
+        "model_sha256": "b44dd0885953f10fa9ce46d371b604f90527a48c3a9c6e14b417f46b794193a9",
+        "normalization_sha256": "ee313391696a805d3bb598e1ed7d3cd4a0b4b2b962851e82513a1fb326557188",
+        "membership_sha256": "182ced4e97dba0b0a0cdb7645ffa2c9b51949799fb3b2093e50e39017e54867f",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "612c74a9a943d3633aa6aaa3ac12a0f231fe5ccc35252de3ce2a7b916b7e0bf4",
+        "fit_result.json": "59c538a8c64fed5d263b7367e45543a82732b3a3bb1148701339ab2f61a2b610",
+        "held_rows.npy": "58c0982f5ef1186542cb4c76c9758d4d8066702878b9b270bc061d45e56e1d65",
+        "membership.json": "182ced4e97dba0b0a0cdb7645ffa2c9b51949799fb3b2093e50e39017e54867f",
+        "model.pt": "b44dd0885953f10fa9ce46d371b604f90527a48c3a9c6e14b417f46b794193a9",
+        "normalization.json": "ee313391696a805d3bb598e1ed7d3cd4a0b4b2b962851e82513a1fb326557188",
+        "probabilities.npy": "bc135f9028c1d4610ee5ced32cf78922a7a6e79d5a7bfe3b1db3e6f519ed7c8f"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_07",
+      "expert": "window",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        9
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "started_utc": "2026-11-05T05:24:29.915070+00:00",
+      "finished_utc": "2026-11-05T05:24:46.178841+00:00",
+      "membership_sha256": "d7d5adda1b42ba54ebc3cfdc41a382ca64ef75db6d84780a9ae420da5f494f04",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_07/window",
+      "fit": {
+        "fold_id": "B_without_07",
+        "held_out_family": "complement_of_B_without_07",
+        "training_events": 383,
+        "training_positive_windows": 1265,
+        "training_background_windows": 663,
+        "normalization_rows": 2831,
+        "normalization_membership_sha256": "37e51063889668682636da875b18812c1ad684e151f96bb408a59f9fabc2e6cf",
+        "held_out_rows": 5219,
+        "held_out_windows": 5219,
+        "epochs": 80,
+        "optimizer_steps": 480,
+        "encoded_training_rows_across_batches": 357460,
+        "fit_seconds": 16.07935900002485,
+        "held_out_encode_seconds": 0.056386300013400614,
+        "held_out_location_seconds": 0.00017059996025636792,
+        "held_out_presence_seconds": 0.030819700041320175,
+        "held_out_model_seconds": 0.08737660001497716,
+        "model_sha256": "70e5be9766490fddb92f6b7b08f8e58a6ab6d2735eb7904901c719423e058b8f",
+        "normalization_sha256": "b83c5d4e3f7964a29d41372504950154ec80eee313d0db68360965e358bce5df",
+        "membership_sha256": "cc1334b1c9439fd90d973931e489351ae398d91318a237d1fb4b96b6bfa0717c",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "479e163844a8665557585a4815775987f348d495c323abce5e9f30163b2f626a",
+        "fit_result.json": "a158a91384fa3ecf55a4865fe3f53066c335e016a7f15ed03d536017626b46d6",
+        "held_out_location_logits.npy": "498566d1763632a25f48e9fb104f2e44d16565a79e1aac89414fc6ad2faf338d",
+        "held_out_presence_probabilities.npy": "00ff062570dd2e99812c349019fb9c14c4afb45ad30b92e1515c57318090ad64",
+        "held_rows.npy": "58c0982f5ef1186542cb4c76c9758d4d8066702878b9b270bc061d45e56e1d65",
+        "held_window_indices.npy": "58c0982f5ef1186542cb4c76c9758d4d8066702878b9b270bc061d45e56e1d65",
+        "membership.json": "cc1334b1c9439fd90d973931e489351ae398d91318a237d1fb4b96b6bfa0717c",
+        "model.pt": "70e5be9766490fddb92f6b7b08f8e58a6ab6d2735eb7904901c719423e058b8f",
+        "normalization.json": "b83c5d4e3f7964a29d41372504950154ec80eee313d0db68360965e358bce5df"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_09",
+      "expert": "old",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "started_utc": "2026-11-05T05:24:46.190840+00:00",
+      "finished_utc": "2026-11-05T05:24:58.770890+00:00",
+      "membership_sha256": "2f0a47113f443492e61283bf328020d403ba4fc0fd0eff9fa2fc8fbae0504be4",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_09/old",
+      "fit": {
+        "fold_id": "B_without_09",
+        "held_out_family": "complement_of_B_without_09",
+        "training_events": 394,
+        "training_background_rows": 1440,
+        "normalization_rows": 2415,
+        "held_out_rows": 5871,
+        "epochs": 80,
+        "optimizer_steps": 560,
+        "fit_seconds": 12.430873600009363,
+        "held_out_model_seconds": 0.0674396000104025,
+        "model_sha256": "6d06affe47a6b4fcbe2e9b40697b5ec52a1761c2a80f2bc2b26df5917b245254",
+        "normalization_sha256": "9b1adfe0eb8e26647d1c8bec7703a1db29bd342428455005c32e9b561c9c3bb2",
+        "membership_sha256": "f52a5642abf88228db1cdb92fabaaa454b372f18b2da9e9740d3bce18550b9a2",
+        "parameters": 13254
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "85419bcf643b0bb51e25fbec0ecb89f18b3b46147ae5703311669e736eb3520e",
+        "fit_result.json": "b1d4a55eb48c7caca16bc545ede13e7235df53fefdfefa4ad76b4afe272a9c37",
+        "held_rows.npy": "f3346b7e98bfd88da7fe374e02775833b7e312169dad55bcb82349e16dea0362",
+        "membership.json": "f52a5642abf88228db1cdb92fabaaa454b372f18b2da9e9740d3bce18550b9a2",
+        "model.pt": "6d06affe47a6b4fcbe2e9b40697b5ec52a1761c2a80f2bc2b26df5917b245254",
+        "normalization.json": "9b1adfe0eb8e26647d1c8bec7703a1db29bd342428455005c32e9b561c9c3bb2",
+        "probabilities.npy": "7130598737d7dc694138485990ecf78ae1b896990e9054dd703dcb69955e31df"
+      },
+      "completed": true
+    },
+    {
+      "set_id": "B_without_09",
+      "expert": "window",
+      "training_source_fold_ids": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "prediction_source_fold_ids": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        9
+      ],
+      "started_utc": "2026-11-05T05:24:58.780185+00:00",
+      "finished_utc": "2026-11-05T05:25:11.092690+00:00",
+      "membership_sha256": "2f0a47113f443492e61283bf328020d403ba4fc0fd0eff9fa2fc8fbae0504be4",
+      "asset_path": "experiments/20261105_disagreement_fusion/runs/expert_crossfit_v001/sets/B_without_09/window",
+      "fit": {
+        "fold_id": "B_without_09",
+        "held_out_family": "complement_of_B_without_09",
+        "training_events": 327,
+        "training_positive_windows": 816,
+        "training_background_windows": 609,
+        "normalization_rows": 2154,
+        "normalization_membership_sha256": "fc4e03672efc93d411a2ae3bc4f3f424a105106ec0fb0789e0464207043dde38",
+        "held_out_rows": 5871,
+        "held_out_windows": 5871,
+        "epochs": 80,
+        "optimizer_steps": 480,
+        "encoded_training_rows_across_batches": 271821,
+        "fit_seconds": 12.117510300013237,
+        "held_out_encode_seconds": 0.06463589996565133,
+        "held_out_location_seconds": 0.0003017000271938741,
+        "held_out_presence_seconds": 0.03638830001000315,
+        "held_out_model_seconds": 0.10132590000284836,
+        "model_sha256": "388a4e17af38ea48488e8078d7a7a9d11b23d4499fb25b51a4fc8c2b55e0318f",
+        "normalization_sha256": "9f18768bcd451c4b561b9367bf52444ecac57646ba20827e10a7d62934480441",
+        "membership_sha256": "28cd6b50e1ab93b9cdb408672960f01b85f576c7b1b54683255c216415984025",
+        "parameters": 25701
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "scoring_runs": 0,
+      "output_sha256": {
+        "epochs.jsonl": "c8b349e68586b47c0e6e9727c8399dd884a3b1209ba119902e227dcb3bf9dfe9",
+        "fit_result.json": "63ae9e612a0244c1fbfc13b4013854d161020468394e2eb2131f337dfcece338",
+        "held_out_location_logits.npy": "d10fbb9c08f4ec0d931e5d2bcbabf0607ff043ef531f8e13c5309a78434c46e1",
+        "held_out_presence_probabilities.npy": "eba2d1a450e90ae1d630a838ac1cff09778f06fffd4f66d91311a5bc814cc27a",
+        "held_rows.npy": "f3346b7e98bfd88da7fe374e02775833b7e312169dad55bcb82349e16dea0362",
+        "held_window_indices.npy": "f3346b7e98bfd88da7fe374e02775833b7e312169dad55bcb82349e16dea0362",
+        "membership.json": "28cd6b50e1ab93b9cdb408672960f01b85f576c7b1b54683255c216415984025",
+        "model.pt": "388a4e17af38ea48488e8078d7a7a9d11b23d4499fb25b51a4fc8c2b55e0318f",
+        "normalization.json": "9f18768bcd451c4b561b9367bf52444ecac57646ba20827e10a7d62934480441"
+      },
+      "completed": true
+    }
+  ],
+  "completed_fits": 24,
+  "new_fits_completed": 24,
+  "reused_fits": 0,
+  "training_seconds": 410.4162578000105,
+  "score_scope": "Every expert scores only complement sources; per-outer training slices must follow outer_assemblies",
+  "outer_assemblies": [
+    {
+      "outer_held_out_fold_id": 0,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "A_without_00",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "expert_set": "B",
+          "score_source_fold_ids": [
+            2,
+            4,
+            6,
+            8
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 1,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "B_without_01",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "expert_set": "A",
+          "score_source_fold_ids": [
+            3,
+            5,
+            7,
+            9
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 2,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "A_without_02",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "expert_set": "B",
+          "score_source_fold_ids": [
+            0,
+            4,
+            6,
+            8
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 3,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "B_without_03",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "expert_set": "A",
+          "score_source_fold_ids": [
+            1,
+            5,
+            7,
+            9
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 4,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "A_without_04",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "expert_set": "B",
+          "score_source_fold_ids": [
+            0,
+            2,
+            6,
+            8
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 5,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "B_without_05",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "expert_set": "A",
+          "score_source_fold_ids": [
+            1,
+            3,
+            7,
+            9
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 6,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "A_without_06",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "expert_set": "B",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            8
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 7,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "B_without_07",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "expert_set": "A",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            9
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 8,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "A_without_08",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "expert_set": "B",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    },
+    {
+      "outer_held_out_fold_id": 9,
+      "arbiter_training_parts": [
+        {
+          "expert_set": "B_without_09",
+          "score_source_fold_ids": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "expert_set": "A",
+          "score_source_fold_ids": [
+            1,
+            3,
+            5,
+            7
+          ]
+        }
+      ],
+      "outer_test_experts": "Existing original old/window fold models trained on the other9sources",
+      "excludes_outer_source_from_every_feature_expert": true
+    }
+  ],
+  "source_seal_sha256": "5105077720359311bc3e3dac2f15df4b02393a8948a6c7d184165692e03199eb",
+  "scoring_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "full_video_inference_fps": null,
+  "network_calls": 0
+}

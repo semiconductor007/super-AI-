@@ -1,0 +1,1072 @@
+{
+  "created_utc": "2026-11-05T05:36:15.152860+00:00",
+  "scope": "Saved 121-source-LOFO strict outcomes and zero-residual features only; no model forward, scoring or threshold search",
+  "definitions": {
+    "frame_identity": [
+      "clip_id",
+      "native_frame_id"
+    ],
+    "added_fp_frames": "Residual FP frame keys absent from the original union FP frame set",
+    "removed_fp_frames": "Original union FP frame keys absent from the residual FP frame set",
+    "expert_category": "Original expert final selected native frame, not a claim that its probability or nearby window rejected the event",
+    "boundary": "A newly output FP frame is not necessarily a new physical false event; disappearance of an FP frame is not proof the physical error disappeared. Existing one-to-one matching may change the assessment of a retained frame.",
+    "matching": "Uses saved matching only, with no reassessment or rematching"
+  },
+  "feature_flag_checks": {
+    "old_selected": {
+      "column": 14,
+      "selected_frames": 656,
+      "matches_saved_control_frames": true
+    },
+    "window_selected": {
+      "column": 15,
+      "selected_frames": 666,
+      "matches_saved_control_frames": true
+    },
+    "union_selected": {
+      "column": 16,
+      "selected_frames": 778,
+      "matches_saved_control_frames": true
+    }
+  },
+  "all_frames": {
+    "union": 778,
+    "residual": 817,
+    "common": 724,
+    "introduced": 93,
+    "removed": 54,
+    "introduced_assessments": {
+      "fp_in_evaluable_range": 70,
+      "tp": 15,
+      "unknown_excluded": 8
+    },
+    "removed_assessments": {
+      "fp_in_evaluable_range": 26,
+      "tp": 19,
+      "unknown_excluded": 9
+    },
+    "common_status_transitions": {
+      "fp_in_evaluable_range -> fp_in_evaluable_range": 114,
+      "fp_in_evaluable_range -> tp": 1,
+      "tp -> tp": 567,
+      "unknown_excluded -> unknown_excluded": 42
+    }
+  },
+  "fp_difference": {
+    "union": 141,
+    "residual": 184,
+    "net": 43,
+    "retained_fp_frames": 114,
+    "added_fp_frames": 70,
+    "removed_fp_frames": 27,
+    "new_output_fp": 70,
+    "removed_output_fp": 26,
+    "common_frames_into_fp": 0,
+    "common_frames_out_of_fp": 1,
+    "added_fp_categories": {
+      "neither": 70,
+      "old_only": 0,
+      "window_only": 0,
+      "both": 0
+    },
+    "new_output_fp_categories": {
+      "neither": 70,
+      "old_only": 0,
+      "window_only": 0,
+      "both": 0
+    }
+  },
+  "matched_event_ids": {
+    "union": 586,
+    "residual": 583,
+    "retained": 570,
+    "added": 13,
+    "lost": 16
+  },
+  "per_family": [
+    {
+      "camera_family": "family_00_14_18_23_24",
+      "union_fp": 48,
+      "residual_fp": 86,
+      "fp_net": 38,
+      "added_fp_frames": 50,
+      "removed_fp_frames": 12,
+      "added_fp_categories": {
+        "neither": 50,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 50,
+      "removed_output_fp": 12,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 215,
+      "union_output_frames_retained": 190,
+      "new_output_frames": 64,
+      "removed_output_frames": 25
+    },
+    {
+      "camera_family": "family_01_15_16",
+      "union_fp": 29,
+      "residual_fp": 30,
+      "fp_net": 1,
+      "added_fp_frames": 6,
+      "removed_fp_frames": 5,
+      "added_fp_categories": {
+        "neither": 6,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 6,
+      "removed_output_fp": 5,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 106,
+      "union_output_frames_retained": 95,
+      "new_output_frames": 10,
+      "removed_output_frames": 11
+    },
+    {
+      "camera_family": "family_05",
+      "union_fp": 1,
+      "residual_fp": 2,
+      "fp_net": 1,
+      "added_fp_frames": 2,
+      "removed_fp_frames": 1,
+      "added_fp_categories": {
+        "neither": 2,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 2,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 1,
+      "union_output_frames": 45,
+      "union_output_frames_retained": 42,
+      "new_output_frames": 2,
+      "removed_output_frames": 3
+    },
+    {
+      "camera_family": "family_06_07_08_12",
+      "union_fp": 34,
+      "residual_fp": 30,
+      "fp_net": -4,
+      "added_fp_frames": 1,
+      "removed_fp_frames": 5,
+      "added_fp_categories": {
+        "neither": 1,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 1,
+      "removed_output_fp": 5,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 159,
+      "union_output_frames_retained": 151,
+      "new_output_frames": 3,
+      "removed_output_frames": 8
+    },
+    {
+      "camera_family": "family_10",
+      "union_fp": 6,
+      "residual_fp": 7,
+      "fp_net": 1,
+      "added_fp_frames": 1,
+      "removed_fp_frames": 0,
+      "added_fp_categories": {
+        "neither": 1,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 1,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 29,
+      "union_output_frames_retained": 29,
+      "new_output_frames": 2,
+      "removed_output_frames": 0
+    },
+    {
+      "camera_family": "family_13",
+      "union_fp": 10,
+      "residual_fp": 14,
+      "fp_net": 4,
+      "added_fp_frames": 4,
+      "removed_fp_frames": 0,
+      "added_fp_categories": {
+        "neither": 4,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 4,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 41,
+      "union_output_frames_retained": 40,
+      "new_output_frames": 4,
+      "removed_output_frames": 1
+    },
+    {
+      "camera_family": "family_17_20",
+      "union_fp": 5,
+      "residual_fp": 8,
+      "fp_net": 3,
+      "added_fp_frames": 3,
+      "removed_fp_frames": 0,
+      "added_fp_categories": {
+        "neither": 3,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 3,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 88,
+      "union_output_frames_retained": 88,
+      "new_output_frames": 3,
+      "removed_output_frames": 0
+    },
+    {
+      "camera_family": "family_19",
+      "union_fp": 3,
+      "residual_fp": 3,
+      "fp_net": 0,
+      "added_fp_frames": 0,
+      "removed_fp_frames": 0,
+      "added_fp_categories": {
+        "neither": 0,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 0,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 21,
+      "union_output_frames_retained": 21,
+      "new_output_frames": 0,
+      "removed_output_frames": 0
+    },
+    {
+      "camera_family": "family_21",
+      "union_fp": 1,
+      "residual_fp": 4,
+      "fp_net": 3,
+      "added_fp_frames": 3,
+      "removed_fp_frames": 0,
+      "added_fp_categories": {
+        "neither": 3,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 3,
+      "removed_output_fp": 0,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 26,
+      "union_output_frames_retained": 24,
+      "new_output_frames": 5,
+      "removed_output_frames": 2
+    },
+    {
+      "camera_family": "family_22",
+      "union_fp": 4,
+      "residual_fp": 0,
+      "fp_net": -4,
+      "added_fp_frames": 0,
+      "removed_fp_frames": 4,
+      "added_fp_categories": {
+        "neither": 0,
+        "old_only": 0,
+        "window_only": 0,
+        "both": 0
+      },
+      "new_output_fp": 0,
+      "removed_output_fp": 4,
+      "retained_frames_into_fp": 0,
+      "retained_frames_out_of_fp": 0,
+      "union_output_frames": 48,
+      "union_output_frames_retained": 44,
+      "new_output_frames": 0,
+      "removed_output_frames": 4
+    }
+  ],
+  "input_sha256": {
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/residual_fusion/strict.json": "9cffce5e3febd39b2dc21a99f5c66d1363328c7acf525a336bd20039603ed6f2",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/union/strict.json": "b9355d67f8d3c33dbf3a15314f8ac1763173e1ed4e526180b5c46aed5086a437",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/previous_complete_2d/strict.json": "80cadcf8b3301ef4112be0365a221a4b698ad9aaf8c4c6fac9e344f515abe29c",
+    "experiments/20261105_disagreement_fusion/runs/fusion_lofo_v001/evaluation/window/strict.json": "1eeaef34dfb426b6463c105eed5b19600f80465d2d8dfa8bcb4fd547d7558375",
+    "experiments/20261104_event_decision_rebuild/runs/dataset_v002/index.jsonl": "7aadbfdddf6747b7cdf10aa744a34f07ed0b273b000a493ff2efe55f07222d7c",
+    "experiments/20261105_disagreement_fusion/analysis/zero_residual_v001.json": "d259488006ada528e934918070446afe12c8e5e5b0d532e577e86e3835141966",
+    "experiments/20261105_disagreement_fusion/runs/zero_residual_v001/features.npz": "b81627fb18a2030968672d5849c5f9fa371a11efd049e5bfc092f63c6e7ce6c1",
+    "experiments/20261105_disagreement_fusion/code/compare_fp_frames.py": "47343a4bf438e6557380d1b5420969505efaccf370778fec5dd8bec5a37f812c",
+    "experiments/20261105_disagreement_fusion/versions/v001/participant/pingpang/participant/event_disagreement_v001/features.py": "7e2f408adb188793beb1e05d7f87f34f697cb9b3a92c41d63ed7b084c5e285ce"
+  },
+  "added_fp_frame_details": [
+    {
+      "clip_id": "00_001",
+      "native_frame_id": 115,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_001",
+      "native_frame_id": 149,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_002",
+      "native_frame_id": 38,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_003",
+      "native_frame_id": 43,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_004",
+      "native_frame_id": 51,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_007",
+      "native_frame_id": 48,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "00_007",
+      "native_frame_id": 65,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "01_005",
+      "native_frame_id": 76,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "01_007",
+      "native_frame_id": 160,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "05_001",
+      "native_frame_id": 60,
+      "camera_family": "family_05",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "05_001",
+      "native_frame_id": 670,
+      "camera_family": "family_05",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "07_003",
+      "native_frame_id": 79,
+      "camera_family": "family_06_07_08_12",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "10_007",
+      "native_frame_id": 209,
+      "camera_family": "family_10",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "13_004",
+      "native_frame_id": 10,
+      "camera_family": "family_13",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "13_004",
+      "native_frame_id": 117,
+      "camera_family": "family_13",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "13_005",
+      "native_frame_id": 25,
+      "camera_family": "family_13",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "13_005",
+      "native_frame_id": 119,
+      "camera_family": "family_13",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_001",
+      "native_frame_id": 5,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_001",
+      "native_frame_id": 69,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_002",
+      "native_frame_id": 14,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_002",
+      "native_frame_id": 17,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_002",
+      "native_frame_id": 45,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_004",
+      "native_frame_id": 4,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_005",
+      "native_frame_id": 5,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_005",
+      "native_frame_id": 21,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_005",
+      "native_frame_id": 23,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_005",
+      "native_frame_id": 25,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_005",
+      "native_frame_id": 55,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_006",
+      "native_frame_id": 7,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "14_007",
+      "native_frame_id": 4,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "15_001",
+      "native_frame_id": 131,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "15_001",
+      "native_frame_id": 190,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "15_002",
+      "native_frame_id": 71,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "16_003",
+      "native_frame_id": 53,
+      "camera_family": "family_01_15_16",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "17_001",
+      "native_frame_id": 686,
+      "camera_family": "family_17_20",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "18_003",
+      "native_frame_id": 107,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "18_004",
+      "native_frame_id": 84,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "18_004",
+      "native_frame_id": 126,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "18_006",
+      "native_frame_id": 236,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "18_007",
+      "native_frame_id": 147,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "20_002",
+      "native_frame_id": 288,
+      "camera_family": "family_17_20",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "20_003",
+      "native_frame_id": 77,
+      "camera_family": "family_17_20",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "21_002",
+      "native_frame_id": 102,
+      "camera_family": "family_21",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "21_002",
+      "native_frame_id": 137,
+      "camera_family": "family_21",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "21_003",
+      "native_frame_id": 156,
+      "camera_family": "family_21",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_002",
+      "native_frame_id": 42,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_002",
+      "native_frame_id": 214,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_002",
+      "native_frame_id": 225,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_003",
+      "native_frame_id": 86,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_005",
+      "native_frame_id": 333,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_005",
+      "native_frame_id": 426,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_005",
+      "native_frame_id": 444,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_006",
+      "native_frame_id": 32,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_007",
+      "native_frame_id": 46,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_007",
+      "native_frame_id": 48,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "23_007",
+      "native_frame_id": 116,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_001",
+      "native_frame_id": 62,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_001",
+      "native_frame_id": 65,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_001",
+      "native_frame_id": 83,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_001",
+      "native_frame_id": 134,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_002",
+      "native_frame_id": 36,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_003",
+      "native_frame_id": 74,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_003",
+      "native_frame_id": 154,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_003",
+      "native_frame_id": 157,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_003",
+      "native_frame_id": 205,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_005",
+      "native_frame_id": 72,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_005",
+      "native_frame_id": 95,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_006",
+      "native_frame_id": 36,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_006",
+      "native_frame_id": 84,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    },
+    {
+      "clip_id": "24_007",
+      "native_frame_id": 70,
+      "camera_family": "family_00_14_18_23_24",
+      "expert_final_selection": "neither",
+      "was_union_output": false,
+      "old_union_assessment": null
+    }
+  ],
+  "removed_fp_frame_details": [
+    {
+      "clip_id": "00_001",
+      "native_frame_id": 44,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "00_001",
+      "native_frame_id": 168,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "01_007",
+      "native_frame_id": 43,
+      "camera_family": "family_01_15_16",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "05_001",
+      "native_frame_id": 616,
+      "camera_family": "family_05",
+      "still_output": true,
+      "new_assessment": "tp"
+    },
+    {
+      "clip_id": "06_002",
+      "native_frame_id": 29,
+      "camera_family": "family_06_07_08_12",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "06_004",
+      "native_frame_id": 51,
+      "camera_family": "family_06_07_08_12",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "07_002",
+      "native_frame_id": 101,
+      "camera_family": "family_06_07_08_12",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "07_002",
+      "native_frame_id": 113,
+      "camera_family": "family_06_07_08_12",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "07_005",
+      "native_frame_id": 142,
+      "camera_family": "family_06_07_08_12",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "14_001",
+      "native_frame_id": 48,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "14_002",
+      "native_frame_id": 39,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "14_006",
+      "native_frame_id": 125,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "15_001",
+      "native_frame_id": 22,
+      "camera_family": "family_01_15_16",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "15_001",
+      "native_frame_id": 43,
+      "camera_family": "family_01_15_16",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "15_001",
+      "native_frame_id": 60,
+      "camera_family": "family_01_15_16",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "15_005",
+      "native_frame_id": 3,
+      "camera_family": "family_01_15_16",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "18_007",
+      "native_frame_id": 390,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "22_001",
+      "native_frame_id": 154,
+      "camera_family": "family_22",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "22_001",
+      "native_frame_id": 253,
+      "camera_family": "family_22",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "22_001",
+      "native_frame_id": 668,
+      "camera_family": "family_22",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "22_003",
+      "native_frame_id": 233,
+      "camera_family": "family_22",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "23_003",
+      "native_frame_id": 122,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "23_004",
+      "native_frame_id": 43,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "23_006",
+      "native_frame_id": 19,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "23_006",
+      "native_frame_id": 66,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "23_007",
+      "native_frame_id": 101,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    },
+    {
+      "clip_id": "24_005",
+      "native_frame_id": 130,
+      "camera_family": "family_00_14_18_23_24",
+      "still_output": false,
+      "new_assessment": null
+    }
+  ]
+}
