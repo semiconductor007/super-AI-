@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-05[当前帧桌面取证原型](experiments/20261105_current_frame_table/实验记录.md)已完成实现、22项合成核验及最终运行包准备，尚未真实推理。入口`participant.current_frame_table_v001.solution:Solution`位于该实验`versions/v001/participant/pingpang/participant/`；它保持当前密集＋窗口输出，只记录事件帧台点、固定strict＋repair几何和成本。固定原10段两臂包为`runs/packet_v003`，具体命令见[运行说明](experiments/20261105_current_frame_table/运行说明.md)。克隆后需既有官方框架/环境、原台点与ball/player模型、上一轮密集/窗口部署权重和10段媒体；路径/SHA由analysis/packet_preparation_v001.json及包清单关联，原数据/大权重/ZIP不入Git。当前主研究候选仍是密集＋窗口，取证版未被采用，待用户开机核对完整速度、覆盖及输出保持。
+
 2026-11-05[保留局部判别的上下文修正](experiments/20261105_local_context_events/实验记录.md)完成固定十来源80轮与8次预定时间评分。新组合586TP/203FP/94FN、严格F1 79.7822%，旧合并同586TP而仅141FP，故保留研究证据、不部署；没有全121部署权重或新的公开完整FPS。新源码在该实验`versions/v001/participant/pingpang/participant/local_context_v001`，训练复用上轮17028候选缓存及11月4日各来源折旧局部权重/原归一化；外部输入、源码及模型SHA见analysis/training_plan_v001.json和analysis/comparison_v001.json，原始数组/折权重/逐条输出不入Git。模型初始及冻结机制已核验，准备好的121 Runtime脚本未运行。下一阶段转向轻量可靠桌面取证，依据现成121空间投影的有限统计，尚未实现新取证原型；当前主研究版本仍是下条密集组合，窗口固定实测对照，3D保留暂停，保护33未用。
 
 2026-11-05[可靠观测全覆盖与中心事件重构](experiments/20261105_coverage_aware_events/实验记录.md)完成十来源研究、一次全121部署拟合及公开15三臂实机。新组合补回9个原无候选触台，但121严格时间F1 83.0946%仍略低于旧合并83.2978%；公开窗口/旧合并/新合并总分86.4594/84.1441/86.5052、FPS66.9/66.6/64.6，新组合79TP/24FP/13FN。继续保留新组合作主研究候选、原窗口作固定实测对照，不宣称泛化已胜出。新模块在`experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001`，组合入口`participant.dense_context_v001.union_solution:Solution`。下一步保留覆盖并研究旧二维局部判断与上下文的直接协同。克隆后仍需原官方框架/环境、媒体、ball/player资产、已有原生缓存及旧/新权重，具体路径、SHA与命令见[运行说明](experiments/20261105_coverage_aware_events/运行说明.md)、analysis/packet_preparation_v001.json及analysis/server_execution_v001.json。111证据已取回、GPU空闲、SSH关闭并提醒关机；媒体、权重、数组和运行ZIP不入Git，保护33未用、空间暂停。以下为各轮历史状态，以本条和STATUS为最新进展。

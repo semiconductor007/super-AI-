@@ -1,0 +1,44 @@
+{
+  "schema": "current_frame_table_mechanism_summary.v1",
+  "passed": true,
+  "accepted_run": "runs/mechanisms_v003",
+  "accepted_report": "analysis/mechanisms_v003.json",
+  "accepted_report_sha256": "624f1b1e8123b89e56a91526e8e6402db46711b5cd2af410b8f1abf55a3f44b6",
+  "checks_count": 22,
+  "gaussian_batch_single_max_abs_difference": 0.0,
+  "preprocessing_max_abs_difference": 0.0,
+  "previous_attempts": [
+    {
+      "run": "runs/mechanisms_v001",
+      "exit_code": 1,
+      "reason": "Existing CPU310 SciPy was not yet on the import path; Gaussian decoder did not run",
+      "run_status_sha256": "16c6dab54884e946c363f3407b299ba7b490c41e8e55a48dbb4562addaae3dc7"
+    },
+    {
+      "run": "runs/mechanisms_v002",
+      "exit_code": 1,
+      "reason": "Checker source-receipt writer used relative __file__ from runpy; fixed only by Path.resolve",
+      "run_status_sha256": "ddefda591073c0ccf4bcc3c59f46988277625ae0183dc9ebccd22886a26139cb"
+    }
+  ],
+  "dependency_context": "Imported existing numpy and torch first; appended existing cp310 SciPy1.15.2 at C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/z-keypoints-deps; no installation or environment upgrade",
+  "source_sha256": {
+    "experiments/20261105_current_frame_table/code/check_current_frame_table.py": "ba0edffd34311788226c2634f21c42efdc49fb06fd435c71f533391958505c89",
+    "experiments/20261105_current_frame_table/versions/v001/participant/pingpang/participant/current_frame_table_v001/evidence.py": "4bbd7673564bf6d5538b4ba43cda96f984d02503174b499092ffaf94edda5e6c",
+    "experiments/20261105_current_frame_table/versions/v001/participant/pingpang/participant/current_frame_table_v001/models.py": "eef1cbd8986a7643f6d357ea5b34b0aabf1750d07822a66cb66b6814435890f7",
+    "experiments/20261105_current_frame_table/versions/v001/participant/pingpang/participant/current_frame_table_v001/solution.py": "ed4babc5679bc0599d2ab5a9f67b07e34ff88e92b99030afddb6525172b92e41",
+    "experiments/20261105_current_frame_table/versions/v001/participant/pingpang/participant/current_frame_table_v001/__init__.py": "7fd5a9da270b13e3a0ba71dad76e3fa37918d482bce73bc9340182a5632be0e6"
+  },
+  "mock_network": true,
+  "actual_public_gaussian_decoder": true,
+  "actual_public_preprocessing": true,
+  "real_model_loads": 0,
+  "gpu_calls": 0,
+  "real_videos_read": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "public15_used": false,
+  "protected33_used": false,
+  "ssh": false,
+  "scope": "One synthetic integration and real CPU Gaussian batch decoding check; not real public-model inference, timing benchmark or accuracy evidence"
+}

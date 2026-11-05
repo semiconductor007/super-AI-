@@ -1,0 +1,79 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261105_current_frame_table\\runs\\packet_v003\\table_probe10_v001.zip",
+  "archive_bytes": 60726099,
+  "archive_sha256": "5c174e35376c830934275f20eee5a8737b55dd42077ef434d887b077de4b0d39",
+  "payload_manifest_sha256": "8d6d09d5af453eba38a8415eeaa4af7d6f9a05cd63fb7c5064e817d83b5e8e1c",
+  "plan_sha256": "150e78c09ab17d18a866e94c9ffe095461301ccf04475c8347b2597d4bcc3f45",
+  "files": 191,
+  "external_assets": [
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+      "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+      "current_server_exists_verified": false
+    },
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+      "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+      "current_server_exists_verified": false
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+      "bytes": 99028986,
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+      "local_identity_source": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+      "current_server_exists_verified": false
+    }
+  ],
+  "server_base": "/mnt/storage/experiments/20261105_current_frame_table/server_batches/probe10_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_table_probe.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/probe10_v001",
+    "--execute"
+  ],
+  "local_plan_only_exit_code": 0,
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "training_runs": 0,
+  "source_sha256": {
+    "experiments/20261105_current_frame_table/code/prepare_table_probe.py": "77a8be2cffed44f75608c4c71b86bbe35363f5fe1c1e095bf54cc1e41e15201d",
+    "experiments/20261105_current_frame_table/code/server_table_probe.py": "dbe4dd5c8726cc1654714344828d4d696b8137300a07753eb1daf72a779e82eb",
+    "experiments/20261105_current_frame_table/code/table_probe_transport.py": "ea6cfa232ed71a75f86dc2660a1534e8d8dd072a6aa36d356a5f1e81c2621089",
+    "experiments/20261103_heads_runtime_and_3d/code/public_heads_batch.py": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "experiments/20261103_heads_runtime_and_3d/code/round_server_transport.py": "97d4e97cd9d56bd1b190247eab35c3326aa130d8bf056adb436772203638cb8e",
+    "experiments/20261105_current_frame_table/protocol_v001.json": "a0d29b1a08ee27c0d1ace50e463d47a6d9bbe03f727ebb207796dc568dcf61e6"
+  },
+  "media_sha256": {
+    "00_001": "6d0633f8dabf93fa50df7e9d3280fde27cebee858f8af1c10085d5af6fb0e972",
+    "01_001": "40ef7a934d64d94c9916d2b0f6961bc9182346306d7643389f0439aaa55ff165",
+    "05_001": "ca778fd94c4f0c19cbff395bdcc30c4e895e8eecf1202940c96fff2a1dd86a9c",
+    "06_001": "7dbcef0145dd06df346f01b52944864ca31ca62b54432b7ec27d5745a081429b",
+    "10_001": "6a50be9205f65260314594bf970ea02ffefeeef85b39250ade26e45d41af2400",
+    "13_001": "c2cee9e897afbb30696db40c13390f1c141fd3603de6b36585f3e1a57628c424",
+    "17_001": "ea82d48ebe59282b1b464d8eca7088eca6e646e4c5d29da2103c2cf26d84d4ff",
+    "19_001": "7ce02ca327544070090f032840143be1395cd896c58d7b9ea6f6b1518d5b1033",
+    "21_001": "0425e51f526c1847df19e9471c1df9102fafee6efdfc7020759a554521340ebd",
+    "22_001": "0a4056993a433b8f6690bbd06afaa0d07b347b437f6fc134bf4ecf84f1ec03e8"
+  },
+  "head_assets": {
+    "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+    "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+    "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  },
+  "external_server_presence": "Unverified this round; verify exact paths and SHA after authorized startup"
+}
