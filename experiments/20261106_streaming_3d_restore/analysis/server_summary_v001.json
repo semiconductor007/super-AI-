@@ -1,0 +1,3405 @@
+{
+  "schema": "streaming_3d.full_runtime_summary.v1",
+  "completed": true,
+  "generated_utc": "2026-11-06T02:52:14.055078+00:00",
+  "run_root": "D:\\mCloudDownload\\experiments\\20261106_streaming_3d_restore\\runs\\server_streaming_3d_v001\\collection_20261106T024942390190Z\\extracted\\runs\\dual_scope_v001",
+  "scopes": {
+    "public15": {
+      "arms": {
+        "DENSE_UNION": {
+          "decoder": "gpu",
+          "timing": {
+            "prepare_sec": 0.4,
+            "engine_build_sec": 0.0,
+            "infer_sec": 32.8,
+            "total_sec": 33.2
+          },
+          "performance": {
+            "total_frames": 2109,
+            "infer_sec": 32.8,
+            "infer_fps": 64.3,
+            "avg_video_fps": 64.2,
+            "p50_video_fps": 64.2,
+            "p90_video_fps": 67.9
+          },
+          "process_wall_seconds": 34.745471116155386,
+          "official_video_stage_seconds": {
+            "decode_sec": 7.14,
+            "solution_sec": 24.6,
+            "write_sec": 0.0
+          },
+          "resources": {
+            "sample_interval_seconds": 1,
+            "samples": 34,
+            "physical_gpu_device": 0,
+            "process_tree_rss_mb_peak": 1261.328125,
+            "device_memory_used_mb_peak": 945.0,
+            "device_gpu_utilization_percent_peak": 21.0,
+            "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+          },
+          "server_decision_validation": {
+            "complete": true,
+            "videos": 15,
+            "predictions": 105,
+            "receipt_directory": "dense_context_union",
+            "receipt_sha256": {
+              "v000019.json": "20dba4104ccf63c2c9ea1d82c69a64425e6a5793408e2a3411f126e6da7602ae",
+              "v000057.json": "9f0ead4f6621811c9db0430a7078d85aafd1d915729195758b0d0b6e271f7ed2",
+              "v000085.json": "9275de87c8cfd17abd7fce48e6bab2e3084242ebc43dde17d9f76ce927f5af3b",
+              "v000028.json": "14de1c3560c17138bee485c2baab2f3af36fb7dc99915d27387e75adc4086b88",
+              "v000094.json": "4fd01356df613b2dd2d188f3ed2deba92beb872200ae66b0034329204a7dd73a",
+              "v000047.json": "a6e0d3bc2c34e33fc522cbdfd2ce5a051af2e8dadbad96daff975d33b63d140e",
+              "v000066.json": "628b49368d98a001b8ab68a683ac6c47d7434764867b54b5490375ab295e9bd3",
+              "v000001.json": "2c9593a02cc2e2231ef2d3071b65e5f29238e5ba9a38a6c9592916dd2e06ee3b",
+              "v000038.json": "e64c76543a0c22e0fa282c5726d3e6375422bbb682fc92621b965850fde2e315",
+              "v000095.json": "d8db4743f214bde05f884f15f9fae1b898dbdca535586a608611dfddb80b55df",
+              "v000010.json": "18afb2e4917d558ea23ac055dc62ff98b52c20a680532a5ca2945215189ef4e6",
+              "v000117.json": "fcc5581ee7f4eecd52cd0ca5f0db2dda0ef0dd5789e6d388e9a24345ea0730a2",
+              "v000037.json": "bd2c5cca630f4b4f603c0959b3694d50b65837f563f1298208a48e0bcb87c1ea",
+              "v000106.json": "0ffb8ec7f175678202a92671f9e6e7dfb0ab29605523e36705723f001f8e0f5c",
+              "v000075.json": "cb718ef96faef19daf6d4ae7798ca33a2d0b639b252bb086a0a67a208f62bd1a"
+            },
+            "reference_model_calls": 0,
+            "inferred_windows": 0,
+            "unavailable_windows": 0,
+            "registration_attempts": 0,
+            "registration_accepted": 0,
+            "three_d_events": 0,
+            "exact_2d_fallback_videos": 0
+          },
+          "predictions_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+          "run_status_sha256": "dbfb5d05851b9c7b9bf6d7d7484dbe81bc3bdfb67835ad28c7c64a15992cfe84"
+        },
+        "STREAMING_3D": {
+          "decoder": "gpu",
+          "timing": {
+            "prepare_sec": 2.0,
+            "engine_build_sec": 0.0,
+            "infer_sec": 45.5,
+            "total_sec": 47.5
+          },
+          "performance": {
+            "total_frames": 2109,
+            "infer_sec": 45.5,
+            "infer_fps": 46.4,
+            "avg_video_fps": 45.5,
+            "p50_video_fps": 45.4,
+            "p90_video_fps": 55.2
+          },
+          "process_wall_seconds": 49.317883940413594,
+          "official_video_stage_seconds": {
+            "decode_sec": 7.51,
+            "solution_sec": 37.199999999999996,
+            "write_sec": 0.0
+          },
+          "resources": {
+            "sample_interval_seconds": 1,
+            "samples": 48,
+            "physical_gpu_device": 0,
+            "process_tree_rss_mb_peak": 3815.046875,
+            "device_memory_used_mb_peak": 2177.0,
+            "device_gpu_utilization_percent_peak": 34.0,
+            "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+          },
+          "server_decision_validation": {
+            "complete": true,
+            "videos": 15,
+            "predictions": 113,
+            "receipt_directory": "streaming_3d",
+            "receipt_sha256": {
+              "v000019.json": "8e929778a32e47c82128b8adb33de27f9021cdba5753c47db4301f545721c572",
+              "v000057.json": "0b939b558bb900ca74ed6d3e2ea3c313d6c46e6f6f10e33a22e91fc182f1e67c",
+              "v000085_evidence.json": "0b6ed901b731cf6fa3e4bcee08896788cb16e69ded95798dec0244d3a3e6cd18",
+              "v000085.json": "ed7bcc43114a1a118c1dd3692cc2e1ad32102508ef145e664a0a3e7bd63de123",
+              "v000066_evidence.json": "a00b22dfa58fa64881c23702f3cd2ace8d22edca3b9515106e1c5c52c5b9d49f",
+              "v000019_evidence.json": "879436b0214354839429f27eaf65b2cb1f4c86d334cb742a2b590bdc8f1372f2",
+              "v000028.json": "067884ccc4e20c87f85108d080afea9d2a430a506efc51f30cdb55c2bb89e1a9",
+              "v000094.json": "22b405ccbbcd1424d07f4003a91c3b01581446b4fc6644908813101e7ebef9cd",
+              "v000001_evidence.json": "f6c2f5f2efaa642f6c97de262015ce1d55c6ca1cd14607afc40ebb4a83569835",
+              "v000057_evidence.json": "09177759ac1f0a3d88ddf9f526c789871f37c5455372e1889a89676ea29c4f83",
+              "v000094_evidence.json": "b4ecc0500e21a75275cb97ecc2e00062c0b76b4299ba7e7e7514f694eaeb6f6d",
+              "v000047.json": "ad417291960636243b6da17e413822be5a1c8f108fddfc8cd9a7b8c591c0b797",
+              "v000028_evidence.json": "434d95869edb5569c233b23b8e762fe9f778d5aa6dfd4ecaa1e3f69d27709406",
+              "v000066.json": "5846c3244bd09d543473034ff4f31922a0880c2b3722b950fa75880577d4a940",
+              "v000001.json": "66ec47e2f3240ef71feec1be48a7f151f202671ca42f9631f85f3dfab3c70092",
+              "v000038.json": "11d840a2efc3dca2841c4d4299ae09a3400385759fa46319b4b1eca456b1261c",
+              "v000095.json": "8cb4209924e487db4c82fdfe8967ea6f3cf00dd7f72ec3140bb7b1d12750f413",
+              "v000037_evidence.json": "89873e5e63f6ad03fea0c76cdab7b21439b563b19fd7a3925f1cf97fd78cbca3",
+              "v000075_evidence.json": "f2ee3112f683e9ae3b61b62bdb2b220f4328072850f52e5d55aa462c75dcc89b",
+              "v000010.json": "921ffbfe6336d12661fcafecbde696f692a4e16cf72726ad8e36af27322ff090",
+              "v000117.json": "6f37945f622a0be76581a4da7733c290af44cacb91afa90a9b586be260629b48",
+              "v000106_evidence.json": "aa18184f10ca90258f4f01124d2474e3ac7e67cc99cd51c664df5fce0dc80f96",
+              "v000047_evidence.json": "88825f90828fd2c599e2086a9190f7e948dc6bfc1aef406f5888feda19fbb584",
+              "v000037.json": "a3aac16814481a9b468d9fdad96c1b8ee57fca26c11ef01493053d3efbdb6d9a",
+              "v000106.json": "c3952cf1787f51da60634ae99c2432998c86795a3b848d9bdf1af3f3d10f536b",
+              "v000038_evidence.json": "fd1c0a59ca6a41fabc04809c24066fd1cb423e193dea3d9e85511d2e0c49dd24",
+              "v000117_evidence.json": "be09a875ad239d7b4ff858896908c72abd3f20237231eaba6121bfcf427b26a1",
+              "v000095_evidence.json": "7f38979cb5bf9852293c65f1dfe482af5403999d5833906e206338a56cecf6d9",
+              "v000075.json": "ab77a8bd333abcd5ef0835e2f3f0624dac1e332b26df14f6e031cd75c9d66d32",
+              "v000010_evidence.json": "d76759a507dc8a8be33b1718360fa0defee940443bbf4142e8d21d9f6d51cc4e"
+            },
+            "reference_model_calls": 44,
+            "inferred_windows": 1040,
+            "unavailable_windows": 616,
+            "registration_attempts": 1279,
+            "registration_accepted": 1217,
+            "three_d_events": 55,
+            "exact_2d_fallback_videos": 5
+          },
+          "predictions_sha256": "472b0cd2aa987bb4498edc542ac011697c23ac9ea0862bbab80b98fe89dc2c7c",
+          "run_status_sha256": "b00cc22c43ad58a759fcf8a481cb4137271f38a31b06b997b807c6d5717a75be"
+        }
+      },
+      "spatial": {
+        "videos": [
+          {
+            "video_id": "v000001",
+            "frames": 125,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 97,
+              "reference_model_calls": 2,
+              "registration_attempts": 97,
+              "registration_accepted": 97,
+              "inferred_windows": 81,
+              "unavailable_windows": 16
+            },
+            "model_calls": {
+              "table_model_attempts": 2,
+              "table_model_completed": 2,
+              "lifting_model_attempts": 6,
+              "lifting_model_completed": 6,
+              "lifting_windows_attempted": 81,
+              "lifting_windows_completed": 81
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.27067841961979866,
+              "table_decode_cpu": 0.13900782354176044,
+              "table_prepare_and_transfer": 0.08394036814570427,
+              "lifting_forward_cuda_sync": 0.33123859763145447,
+              "lifting_pack_and_transfer": 0.004160230979323387
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.12946629896759987,
+              "table_reference": 0.5053073484450579,
+              "main_add_frame": 0.8280845750123262,
+              "registration": 1.100194115191698,
+              "lifting": 0.3367062658071518,
+              "finish_wall": 0.34594214521348476,
+              "extract_total_wall": 2.5485732927918434
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.8280845750123262,
+              "spatial_finish": 0.34602100029587746,
+              "fusion": 0.0044165365397930145
+            },
+            "native_pts_index_seconds": 0.2528847586363554,
+            "current_2d_decision_seconds": 0.09184406325221062,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 154,
+              "worker_sum_sec": 3.0706763099879026,
+              "reference_features_sec": 0.1359603088349104,
+              "finish_wait_sec": 6.987527012825012e-05,
+              "registration_lifetime_sec": 1.100194115191698,
+              "first_submit_after_reference_sec": 0.13660394214093685,
+              "last_complete_after_reference_sec": 0.9640646856278181,
+              "completed_frames": 97,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 62,
+              "first_submission_input_frame": 62,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 0.8274607434868813,
+              "summed_task_duration_over_task_span": 3.710963129257607,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.1001242399215698
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 125,
+              "retained_gray_bytes": 64800000,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 6,
+              "three_d": 2,
+              "final": 6,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000010",
+            "frames": 116,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 96,
+              "reference_model_calls": 5,
+              "registration_attempts": 97,
+              "registration_accepted": 69,
+              "inferred_windows": 55,
+              "unavailable_windows": 41
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 4,
+              "lifting_model_completed": 4,
+              "lifting_windows_attempted": 55,
+              "lifting_windows_completed": 55
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15294734574854374,
+              "table_decode_cpu": 0.3028863165527582,
+              "table_prepare_and_transfer": 0.2041879165917635,
+              "lifting_forward_cuda_sync": 0.060545261949300766,
+              "lifting_pack_and_transfer": 0.003239855170249939
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.11449443735182285,
+              "table_reference": 0.6654015984386206,
+              "main_add_frame": 0.8948409762233496,
+              "registration": 1.1247006617486477,
+              "lifting": 0.06476109474897385,
+              "finish_wall": 0.9319801442325115,
+              "extract_total_wall": 3.0158425495028496
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.8948409762233496,
+              "spatial_finish": 0.9321668595075607,
+              "fusion": 0.0029790401458740234
+            },
+            "native_pts_index_seconds": 0.31421202793717384,
+            "current_2d_decision_seconds": 0.14768896996974945,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 16,
+              "worker_sum_sec": 15.700846038758755,
+              "reference_features_sec": 0.0831302423030138,
+              "finish_wait_sec": 0.6250359285622835,
+              "registration_lifetime_sec": 1.1247006617486477,
+              "first_submit_after_reference_sec": 0.08396752178668976,
+              "last_complete_after_reference_sec": 1.1231509130448103,
+              "completed_frames": 97,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 115,
+              "first_submission_input_frame": 115,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": 1.0391833912581205,
+              "summed_task_duration_over_task_span": 15.108830809689929,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.4996647331863642
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 116,
+              "retained_gray_bytes": 60134400,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 3,
+              "three_d": 3,
+              "final": 3,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000019",
+            "frames": 178,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 135,
+              "reference_model_calls": 1,
+              "registration_attempts": 135,
+              "registration_accepted": 105,
+              "inferred_windows": 77,
+              "unavailable_windows": 58
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 5,
+              "lifting_model_completed": 5,
+              "lifting_windows_attempted": 77,
+              "lifting_windows_completed": 77
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.03040456771850586,
+              "table_decode_cpu": 0.05748307332396507,
+              "table_prepare_and_transfer": 0.04115164466202259,
+              "lifting_forward_cuda_sync": 0.07526444084942341,
+              "lifting_pack_and_transfer": 0.0033096522092819214
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.2583646196871996,
+              "table_reference": 0.1298221480101347,
+              "main_add_frame": 0.5325605515390635,
+              "registration": 1.7810499593615532,
+              "lifting": 0.0796144399791956,
+              "finish_wall": 0.08869433589279652,
+              "extract_total_wall": 3.005308574065566
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.5325605515390635,
+              "spatial_finish": 0.0887363962829113,
+              "fusion": 0.004069101065397263
+            },
+            "native_pts_index_seconds": 0.550639420747757,
+            "current_2d_decision_seconds": 0.11659488081932068,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 152,
+              "worker_sum_sec": 13.315342092886567,
+              "reference_features_sec": 0.08200651407241821,
+              "finish_wait_sec": 7.914379239082336e-05,
+              "registration_lifetime_sec": 1.7810499593615532,
+              "first_submit_after_reference_sec": 0.08226461708545685,
+              "last_complete_after_reference_sec": 1.573542507365346,
+              "completed_frames": 135,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 89,
+              "first_submission_input_frame": 89,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.491277890279889,
+              "summed_task_duration_over_task_span": 8.928813455678263,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.7809708155691624
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 178,
+              "retained_gray_bytes": 92275200,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 7,
+              "three_d": 4,
+              "final": 7,
+              "added_frames": [
+                66
+              ],
+              "removed_2d_frames": [
+                67
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000028",
+            "frames": 101,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 66,
+              "reference_model_calls": 3,
+              "registration_attempts": 66,
+              "registration_accepted": 63,
+              "inferred_windows": 43,
+              "unavailable_windows": 23
+            },
+            "model_calls": {
+              "table_model_attempts": 3,
+              "table_model_completed": 3,
+              "lifting_model_attempts": 3,
+              "lifting_model_completed": 3,
+              "lifting_windows_attempted": 43,
+              "lifting_windows_completed": 43
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.10215379670262337,
+              "table_decode_cpu": 0.17282555624842644,
+              "table_prepare_and_transfer": 0.15747296810150146,
+              "lifting_forward_cuda_sync": 0.04904659651219845,
+              "lifting_pack_and_transfer": 0.0020541250705718994
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.14746540039777756,
+              "table_reference": 0.4374639969319105,
+              "main_add_frame": 0.7212693877518177,
+              "registration": 0.7556356471031904,
+              "lifting": 0.051775332540273666,
+              "finish_wall": 0.058486947789788246,
+              "extract_total_wall": 2.042945008724928
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7212693877518177,
+              "spatial_finish": 0.05854545161128044,
+              "fusion": 0.0024006329476833344
+            },
+            "native_pts_index_seconds": 0.30926050804555416,
+            "current_2d_decision_seconds": 0.04662802256643772,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 17,
+              "worker_sum_sec": 8.268011139705777,
+              "reference_features_sec": 0.11053730361163616,
+              "finish_wait_sec": 0.00022716447710990906,
+              "registration_lifetime_sec": 0.7556356471031904,
+              "first_submit_after_reference_sec": 0.11096228286623955,
+              "last_complete_after_reference_sec": 0.6749548632651567,
+              "completed_frames": 66,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 75,
+              "first_submission_input_frame": 75,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 0.5639925803989172,
+              "summed_task_duration_over_task_span": 14.659787073542237,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.7554084826260805
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 101,
+              "retained_gray_bytes": 52358400,
+              "retained_reference_rgb_frames": 4,
+              "retained_reference_rgb_bytes": 24883200,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 3,
+              "three_d": 1,
+              "final": 3,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000037",
+            "frames": 95,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 79,
+              "reference_model_calls": 3,
+              "registration_attempts": 79,
+              "registration_accepted": 78,
+              "inferred_windows": 66,
+              "unavailable_windows": 13
+            },
+            "model_calls": {
+              "table_model_attempts": 3,
+              "table_model_completed": 3,
+              "lifting_model_attempts": 5,
+              "lifting_model_completed": 5,
+              "lifting_windows_attempted": 66,
+              "lifting_windows_completed": 66
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.0924302376806736,
+              "table_decode_cpu": 0.16784496791660786,
+              "table_prepare_and_transfer": 0.1164019014686346,
+              "lifting_forward_cuda_sync": 0.076218755915761,
+              "lifting_pack_and_transfer": 0.004047926515340805
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.1315923109650612,
+              "table_reference": 0.37943234480917454,
+              "main_add_frame": 0.6161322239786386,
+              "registration": 0.7121556159108877,
+              "lifting": 0.08128532953560352,
+              "finish_wall": 0.08765420690178871,
+              "extract_total_wall": 1.9468681812286377
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.6161322239786386,
+              "spatial_finish": 0.08769212104380131,
+              "fusion": 0.003675835207104683
+            },
+            "native_pts_index_seconds": 0.27816043607890606,
+            "current_2d_decision_seconds": 0.05312698520720005,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 16,
+              "worker_sum_sec": 7.659219473600388,
+              "reference_features_sec": 0.09120318852365017,
+              "finish_wait_sec": 4.1287392377853394e-05,
+              "registration_lifetime_sec": 0.7121556159108877,
+              "first_submit_after_reference_sec": 0.09156185574829578,
+              "last_complete_after_reference_sec": 0.6142495572566986,
+              "completed_frames": 79,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 71,
+              "first_submission_input_frame": 71,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 0.5226877015084028,
+              "summed_task_duration_over_task_span": 14.653529156123174,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.7121143285185099
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 95,
+              "retained_gray_bytes": 49248000,
+              "retained_reference_rgb_frames": 4,
+              "retained_reference_rgb_bytes": 24883200,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 5,
+              "three_d": 3,
+              "final": 5,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000038",
+            "frames": 197,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 134,
+              "reference_model_calls": 1,
+              "registration_attempts": 134,
+              "registration_accepted": 134,
+              "inferred_windows": 101,
+              "unavailable_windows": 33
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 7,
+              "lifting_model_completed": 7,
+              "lifting_windows_attempted": 101,
+              "lifting_windows_completed": 101
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.030749769881367683,
+              "table_decode_cpu": 0.05087706446647644,
+              "table_prepare_and_transfer": 0.05952530726790428,
+              "lifting_forward_cuda_sync": 0.10523172095417976,
+              "lifting_pack_and_transfer": 0.00431150384247303
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.21485761925578117,
+              "table_reference": 0.14207623712718487,
+              "main_add_frame": 0.4833418559283018,
+              "registration": 1.4001390654593706,
+              "lifting": 0.11093896813690662,
+              "finish_wall": 0.12086670473217964,
+              "extract_total_wall": 2.7348576970398426
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.4833418559283018,
+              "spatial_finish": 0.12090957909822464,
+              "fusion": 0.005302222445607185
+            },
+            "native_pts_index_seconds": 0.6041909176856279,
+            "current_2d_decision_seconds": 0.11440238170325756,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 162,
+              "worker_sum_sec": 5.0433108024299145,
+              "reference_features_sec": 0.08899015001952648,
+              "finish_wait_sec": 5.1898881793022156e-05,
+              "registration_lifetime_sec": 1.4001390654593706,
+              "first_submit_after_reference_sec": 0.08931170590221882,
+              "last_complete_after_reference_sec": 1.2040068879723549,
+              "completed_frames": 134,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 98,
+              "first_submission_input_frame": 98,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.114695182070136,
+              "summed_task_duration_over_task_span": 4.52438557513438,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.4000871665775776
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 197,
+              "retained_gray_bytes": 102124800,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 8,
+              "three_d": 6,
+              "final": 8,
+              "added_frames": [
+                112
+              ],
+              "removed_2d_frames": [
+                113
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000047",
+            "frames": 89,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 49,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 49
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.1514848656952381,
+              "table_decode_cpu": 0.23925760574638844,
+              "table_prepare_and_transfer": 0.1972086951136589,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.10176724754273891,
+              "table_reference": 0.5907139107584953,
+              "main_add_frame": 0.6947362814098597,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.0013822708278894424,
+              "extract_total_wall": 1.5691232718527317
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.6947362814098597,
+              "spatial_finish": 0.0014114882797002792,
+              "fusion": 1.9701197743415833e-05
+            },
+            "native_pts_index_seconds": 0.2313494272530079,
+            "current_2d_decision_seconds": 0.03140083700418472,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 89,
+              "retained_gray_bytes": 46137600,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 1,
+              "three_d": 0,
+              "final": 1,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "v000057",
+            "frames": 131,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 123,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 123
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15092825144529343,
+              "table_decode_cpu": 0.2510782368481159,
+              "table_prepare_and_transfer": 0.20175763964653015,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.14375481382012367,
+              "table_reference": 0.6063016373664141,
+              "main_add_frame": 0.7537965383380651,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.0026536155492067337,
+              "extract_total_wall": 2.0950940009206533
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7537965383380651,
+              "spatial_finish": 0.002678433433175087,
+              "fusion": 2.031959593296051e-05
+            },
+            "native_pts_index_seconds": 0.3840309679508209,
+            "current_2d_decision_seconds": 0.10226770117878914,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 131,
+              "retained_gray_bytes": 67910400,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 8,
+              "three_d": 0,
+              "final": 8,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "v000066",
+            "frames": 113,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 80,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 80
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15111762285232544,
+              "table_decode_cpu": 0.2448233850300312,
+              "table_prepare_and_transfer": 0.19417204335331917,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.1217640470713377,
+              "table_reference": 0.592664485797286,
+              "main_add_frame": 0.7172298524528742,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.0020164959132671356,
+              "extract_total_wall": 1.867483027279377
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7172298524528742,
+              "spatial_finish": 0.002042848616838455,
+              "fusion": 1.9509345293045044e-05
+            },
+            "native_pts_index_seconds": 0.3902461249381304,
+            "current_2d_decision_seconds": 0.05276200920343399,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 113,
+              "retained_gray_bytes": 58579200,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 9,
+              "three_d": 0,
+              "final": 9,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "v000075",
+            "frames": 68,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 64,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 64
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.1510538775473833,
+              "table_decode_cpu": 0.2476085778325796,
+              "table_prepare_and_transfer": 0.19180014729499817,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.07366716302931309,
+              "table_reference": 0.59294019266963,
+              "main_add_frame": 0.6684539839625359,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.00141039676964283,
+              "extract_total_wall": 1.4453475419431925
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.6684539839625359,
+              "spatial_finish": 0.0014325901865959167,
+              "fusion": 2.199411392211914e-05
+            },
+            "native_pts_index_seconds": 0.18143474496901035,
+            "current_2d_decision_seconds": 0.04094693809747696,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 68,
+              "retained_gray_bytes": 35251200,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 5,
+              "three_d": 0,
+              "final": 5,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "v000085",
+            "frames": 208,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 160,
+              "reference_model_calls": 1,
+              "registration_attempts": 161,
+              "registration_accepted": 161,
+              "inferred_windows": 143,
+              "unavailable_windows": 17
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 9,
+              "lifting_model_completed": 9,
+              "lifting_windows_attempted": 143,
+              "lifting_windows_completed": 143
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.030726740136742592,
+              "table_decode_cpu": 0.05462773144245148,
+              "table_prepare_and_transfer": 0.042119408026337624,
+              "lifting_forward_cuda_sync": 0.1324735227972269,
+              "lifting_pack_and_transfer": 0.007864924147725105
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.23653781786561012,
+              "table_reference": 0.12838776409626007,
+              "main_add_frame": 0.5083057694137096,
+              "registration": 1.5990406591445208,
+              "lifting": 0.14227567985653877,
+              "finish_wall": 0.15683208033442497,
+              "extract_total_wall": 2.9369753655046225
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.5083057694137096,
+              "spatial_finish": 0.15699739195406437,
+              "fusion": 0.007599866017699242
+            },
+            "native_pts_index_seconds": 0.6056097224354744,
+            "current_2d_decision_seconds": 0.15403886139392853,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 270,
+              "worker_sum_sec": 2.900568537414074,
+              "reference_features_sec": 0.08805934712290764,
+              "finish_wait_sec": 0.0006790515035390854,
+              "registration_lifetime_sec": 1.5990406591445208,
+              "first_submit_after_reference_sec": 0.08844606205821037,
+              "last_complete_after_reference_sec": 1.365680230781436,
+              "completed_frames": 161,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 104,
+              "first_submission_input_frame": 104,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.2772341687232256,
+              "summed_task_duration_over_task_span": 2.270976308372331,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.5983616076409817
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 208,
+              "retained_gray_bytes": 107827200,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 14,
+              "three_d": 3,
+              "final": 16,
+              "added_frames": [
+                27,
+                185
+              ],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000094",
+            "frames": 98,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 63,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 63
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15427147969603539,
+              "table_decode_cpu": 0.24951649270951748,
+              "table_prepare_and_transfer": 0.207847086712718,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.10304387658834457,
+              "table_reference": 0.6166464779525995,
+              "main_add_frame": 0.722467940300703,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.0015207696706056595,
+              "extract_total_wall": 1.6142606232315302
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.722467940300703,
+              "spatial_finish": 0.0015427805483341217,
+              "fusion": 2.3916363716125488e-05
+            },
+            "native_pts_index_seconds": 0.3330851085484028,
+            "current_2d_decision_seconds": 0.039431337267160416,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 98,
+              "retained_gray_bytes": 50803200,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 31104000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 4,
+              "three_d": 0,
+              "final": 4,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "v000095",
+            "frames": 221,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 210,
+              "reference_model_calls": 1,
+              "registration_attempts": 210,
+              "registration_accepted": 210,
+              "inferred_windows": 198,
+              "unavailable_windows": 12
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 13,
+              "lifting_model_completed": 13,
+              "lifting_windows_attempted": 198,
+              "lifting_windows_completed": 198
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.031249448657035828,
+              "table_decode_cpu": 0.055861275643110275,
+              "table_prepare_and_transfer": 0.04935472644865513,
+              "lifting_forward_cuda_sync": 0.19258306175470352,
+              "lifting_pack_and_transfer": 0.008102413266897202
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.24180703982710838,
+              "table_reference": 0.13847769610583782,
+              "main_add_frame": 0.5321298334747553,
+              "registration": 1.6875466089695692,
+              "lifting": 0.2032570317387581,
+              "finish_wall": 0.21965893544256687,
+              "extract_total_wall": 3.26253161765635
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.5321298334747553,
+              "spatial_finish": 0.21972032450139523,
+              "fusion": 0.01062392070889473
+            },
+            "native_pts_index_seconds": 0.45857205241918564,
+            "current_2d_decision_seconds": 0.22480745986104012,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 246,
+              "worker_sum_sec": 4.260076070204377,
+              "reference_features_sec": 0.09741348028182983,
+              "finish_wait_sec": 7.087737321853638e-05,
+              "registration_lifetime_sec": 1.6875466089695692,
+              "first_submit_after_reference_sec": 0.09776495210826397,
+              "last_complete_after_reference_sec": 1.409709021449089,
+              "completed_frames": 210,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 110,
+              "first_submission_input_frame": 110,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.311944069340825,
+              "summed_task_duration_over_task_span": 3.2471476259996477,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.6874757315963507
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 221,
+              "retained_gray_bytes": 114566400,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 13,
+              "three_d": 16,
+              "final": 17,
+              "added_frames": [
+                16,
+                22,
+                32,
+                49,
+                95,
+                118,
+                170
+              ],
+              "removed_2d_frames": [
+                96,
+                119,
+                169
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000106",
+            "frames": 191,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 140,
+              "reference_model_calls": 1,
+              "registration_attempts": 140,
+              "registration_accepted": 140,
+              "inferred_windows": 120,
+              "unavailable_windows": 20
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 8,
+              "lifting_model_completed": 8,
+              "lifting_windows_attempted": 120,
+              "lifting_windows_completed": 120
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.030756790190935135,
+              "table_decode_cpu": 0.05072862096130848,
+              "table_prepare_and_transfer": 0.03918805532157421,
+              "lifting_forward_cuda_sync": 0.12140808813273907,
+              "lifting_pack_and_transfer": 0.005466058850288391
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.23233189806342125,
+              "table_reference": 0.12146400474011898,
+              "main_add_frame": 0.4795243386179209,
+              "registration": 1.7934489250183105,
+              "lifting": 0.128634475171566,
+              "finish_wall": 0.1397805791348219,
+              "extract_total_wall": 3.256132187321782
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.4795243386179209,
+              "spatial_finish": 0.13989469222724438,
+              "fusion": 0.006490916013717651
+            },
+            "native_pts_index_seconds": 0.5553044490516186,
+            "current_2d_decision_seconds": 0.12122303619980812,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 192,
+              "worker_sum_sec": 7.791885254904628,
+              "reference_features_sec": 0.08264648169279099,
+              "finish_wait_sec": 0.00010065548121929169,
+              "registration_lifetime_sec": 1.7934489250183105,
+              "first_submit_after_reference_sec": 0.08289830945432186,
+              "last_complete_after_reference_sec": 1.4567898903042078,
+              "completed_frames": 140,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 95,
+              "first_submission_input_frame": 95,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.373891580849886,
+              "summed_task_duration_over_task_span": 5.67139748398821,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.7933482695370913
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 191,
+              "retained_gray_bytes": 99014400,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 10,
+              "three_d": 9,
+              "final": 10,
+              "added_frames": [
+                97
+              ],
+              "removed_2d_frames": [
+                98
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "v000117",
+            "frames": 178,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 160,
+              "reference_model_calls": 1,
+              "registration_attempts": 160,
+              "registration_accepted": 160,
+              "inferred_windows": 156,
+              "unavailable_windows": 4
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 10,
+              "lifting_model_completed": 10,
+              "lifting_windows_attempted": 156,
+              "lifting_windows_completed": 156
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.030780335888266563,
+              "table_decode_cpu": 0.06669365242123604,
+              "table_prepare_and_transfer": 0.04216163232922554,
+              "lifting_forward_cuda_sync": 0.14672967605292797,
+              "lifting_pack_and_transfer": 0.006347086280584335
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.18673632107675076,
+              "table_reference": 0.14049781672656536,
+              "main_add_frame": 0.45750959031283855,
+              "registration": 1.376956196501851,
+              "lifting": 0.1550688985735178,
+              "finish_wall": 0.1679376494139433,
+              "extract_total_wall": 2.6308319475501776
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.45750959031283855,
+              "spatial_finish": 0.16801581345498562,
+              "fusion": 0.008247848600149155
+            },
+            "native_pts_index_seconds": 0.4573744609951973,
+            "current_2d_decision_seconds": 0.14711840823292732,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 207,
+              "worker_sum_sec": 3.0090675596147776,
+              "reference_features_sec": 0.08665393479168415,
+              "finish_wait_sec": 6.245076656341553e-05,
+              "registration_lifetime_sec": 1.376956196501851,
+              "first_submit_after_reference_sec": 0.0869696494191885,
+              "last_complete_after_reference_sec": 1.101004907861352,
+              "completed_frames": 160,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 89,
+              "first_submission_input_frame": 89,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.0140352584421635,
+              "summed_task_duration_over_task_span": 2.967419066115641,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.3768937457352877
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 178,
+              "retained_gray_bytes": 92275200,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 18662400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 9,
+              "three_d": 8,
+              "final": 11,
+              "added_frames": [
+                28,
+                102
+              ],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          }
+        ],
+        "counts": {
+          "candidates": 1656,
+          "reference_model_calls": 44,
+          "registration_attempts": 1279,
+          "registration_accepted": 1217,
+          "inferred_windows": 1040,
+          "unavailable_windows": 616
+        },
+        "model_calls": {
+          "table_model_attempts": 44,
+          "table_model_completed": 44,
+          "lifting_model_attempts": 70,
+          "lifting_model_completed": 70,
+          "lifting_windows_attempted": 1040,
+          "lifting_windows_completed": 1040
+        },
+        "model_stage_seconds": {
+          "table_forward_cuda_sync": 1.5617335494607687,
+          "table_decode_cpu": 2.3511203806847334,
+          "table_prepare_and_transfer": 1.8282895404845476,
+          "lifting_forward_cuda_sync": 1.2907397225499153,
+          "lifting_pack_and_transfer": 0.048903776332736015
+        },
+        "spatial_stage_seconds": {
+          "frame_cache": 2.4376509115099907,
+          "table_reference": 5.78759765997529,
+          "main_add_frame": 9.61038369871676,
+          "registration": 13.3308674544096,
+          "lifting": 1.3543175160884857,
+          "finish_wall": 2.3268172778189182,
+          "extract_total_wall": 35.972174886614084
+        },
+        "serial_blocks_seconds": {
+          "stream_callbacks": 9.61038369871676,
+          "spatial_finish": 2.3278077710419893,
+          "fusion": 0.055911360308527946
+        },
+        "reference_statuses": {
+          "available": 10,
+          "unavailable": 5
+        },
+        "fallback": {
+          "videos": [
+            "v000047",
+            "v000057",
+            "v000066",
+            "v000075",
+            "v000094"
+          ],
+          "kinds": {
+            "no_usable_reference": [
+              "v000047",
+              "v000057",
+              "v000066",
+              "v000075",
+              "v000094"
+            ],
+            "reference_available_no_inferred_windows": [],
+            "reference_and_3d_available_no_valid_nomination": []
+          },
+          "reasons": {
+            "no_usable_table_reference": 5
+          },
+          "server_receipt_verified_exact_current_2d": true
+        },
+        "overlap": {
+          "videos_with_pre_last_frame_submission": [
+            "v000001",
+            "v000019",
+            "v000028",
+            "v000037",
+            "v000038",
+            "v000085",
+            "v000095",
+            "v000106",
+            "v000117"
+          ],
+          "videos_all_worker_tasks_completed_before_spatial_finish": [
+            "v000001",
+            "v000019",
+            "v000028",
+            "v000037",
+            "v000038",
+            "v000085",
+            "v000095",
+            "v000106",
+            "v000117"
+          ],
+          "videos_with_overlapping_worker_durations": [
+            "v000001",
+            "v000010",
+            "v000019",
+            "v000028",
+            "v000037",
+            "v000038",
+            "v000085",
+            "v000095",
+            "v000106",
+            "v000117"
+          ],
+          "registration_lifetime_seconds_sum": 13.3308674544096,
+          "worker_task_seconds_sum": 71.01900327950716,
+          "finish_wait_seconds_sum": 0.6264183335006237,
+          "maximum_live_threads": 16,
+          "maximum_pending": 32,
+          "all_worker_threads_joined": true,
+          "definition": "Task-duration/span > 1 proves overlapping worker intervals, not acceleration. Completion-before-finish proves work finished before the EOF spatial finish call, not necessarily before decode EOF."
+        },
+        "own_cache_peaks": {
+          "retained_gray_frames": 221,
+          "retained_gray_bytes": 114566400,
+          "retained_reference_rgb_frames": 5,
+          "retained_reference_rgb_bytes": 31104000
+        },
+        "all_per_video_caches_released": true
+      },
+      "comparison": {
+        "infer_seconds_delta": 12.700000000000003,
+        "infer_fps_delta": -17.9,
+        "prepare_seconds_delta": 1.6,
+        "official_stage_seconds_delta": {
+          "decode_sec": 0.3700000000000001,
+          "solution_sec": 12.599999999999994,
+          "write_sec": 0.0
+        },
+        "measured_disjoint_spatial_main_thread_seconds": 11.994102830067277,
+        "remaining_cross_run_delta_seconds": 0.7058971699327259,
+        "remaining_delta_note": "Includes uninstrumented startup/hash/JSON, differences in decode/2D work, contention and timing precision; not a measured single cause",
+        "target_50fps": {
+          "frames": 2109,
+          "reported_infer_seconds": 45.5,
+          "maximum_infer_seconds": 42.18,
+          "needed_infer_seconds_saved": 3.3200000000000003,
+          "needed_fraction_of_current_infer": 0.07296703296703297,
+          "timing_precision_seconds": 0.1,
+          "public_scoring_speed_scope": true,
+          "note": "Uses official full infer duration rounded to 0.1s, not prepare, worker sums, or cached replay; savings are an estimate, not a promised optimization"
+        }
+      }
+    },
+    "fixed10_cpu": {
+      "arms": {
+        "DENSE_UNION": {
+          "decoder": "cpu",
+          "timing": {
+            "prepare_sec": 0.4,
+            "engine_build_sec": 0.0,
+            "infer_sec": 43.0,
+            "total_sec": 43.4
+          },
+          "performance": {
+            "total_frames": 3080,
+            "infer_sec": 43.0,
+            "infer_fps": 71.7,
+            "avg_video_fps": 75.5,
+            "p50_video_fps": 77.1,
+            "p90_video_fps": 97.9
+          },
+          "process_wall_seconds": 44.83365864492953,
+          "official_video_stage_seconds": {
+            "decode_sec": 10.8,
+            "solution_sec": 32.160000000000004,
+            "write_sec": 0.0
+          },
+          "resources": {
+            "sample_interval_seconds": 1,
+            "samples": 44,
+            "physical_gpu_device": 0,
+            "process_tree_rss_mb_peak": 963.13671875,
+            "device_memory_used_mb_peak": 554.0,
+            "device_gpu_utilization_percent_peak": 24.0,
+            "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+          },
+          "server_decision_validation": {
+            "complete": true,
+            "videos": 10,
+            "predictions": 125,
+            "receipt_directory": "dense_context_union",
+            "receipt_sha256": {
+              "00_001.json": "774f230e8c3dcb7e463b7710e9d6d41def563b472cd5f0abf54c7f80a6a4bff0",
+              "22_001.json": "3be7bbaeb10551d2386d9eb11d83b23194600fe111b740d90a67a93fd3a06c07",
+              "17_001.json": "e7a0d48b6cd2936064dea9fbce8d050ddae133be772a8a0072863255309969e5",
+              "05_001.json": "4e9fb43102fc707f3a7a1b08312092de911a0116fe8ab9c29d5c8b3b46d33b81",
+              "21_001.json": "8193345a87b7b5def48e588e92edb0d26e95c43e20d9d596a39da886879eb977",
+              "13_001.json": "8a3260f2c8bf12ba579418a59d7db17cb26107865542c4721cc04b65ad0279b6",
+              "01_001.json": "45be0f02a77991f49a38337f1e32470469c09043de85bcf2ea2221b1ed652995",
+              "19_001.json": "e441d5c8a7a03e1a1d592b54a76a98ee6a3106f09751595c5e73858d26c34093",
+              "10_001.json": "80e7ad9e8995e70ad2f6cb637aa6378402e2efafbbaacc46d9b0217c26d0bb7c",
+              "06_001.json": "6d212c400bf2e8a3a4994dbcf6d5901adfef34c7fc100838994000729ee9bc27"
+            },
+            "reference_model_calls": 0,
+            "inferred_windows": 0,
+            "unavailable_windows": 0,
+            "registration_attempts": 0,
+            "registration_accepted": 0,
+            "three_d_events": 0,
+            "exact_2d_fallback_videos": 0
+          },
+          "predictions_sha256": "2d29c96da9e77e1fa9ef403f4d18c2d49b782b28ae50fdb84b0ebc8e9ab202f1",
+          "run_status_sha256": "b8e665c63b5d4560737905ad0aaaf2c94edca7bde3f44999878384f987d76a72"
+        },
+        "STREAMING_3D": {
+          "decoder": "cpu",
+          "timing": {
+            "prepare_sec": 1.7,
+            "engine_build_sec": 0.0,
+            "infer_sec": 55.2,
+            "total_sec": 57.0
+          },
+          "performance": {
+            "total_frames": 3080,
+            "infer_sec": 55.2,
+            "infer_fps": 55.8,
+            "avg_video_fps": 51.8,
+            "p50_video_fps": 56.8,
+            "p90_video_fps": 64.6
+          },
+          "process_wall_seconds": 58.66035587899387,
+          "official_video_stage_seconds": {
+            "decode_sec": 11.57,
+            "solution_sec": 43.5,
+            "write_sec": 0.0
+          },
+          "resources": {
+            "sample_interval_seconds": 1,
+            "samples": 57,
+            "physical_gpu_device": 0,
+            "process_tree_rss_mb_peak": 3887.91796875,
+            "device_memory_used_mb_peak": 1784.0,
+            "device_gpu_utilization_percent_peak": 33.0,
+            "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+          },
+          "server_decision_validation": {
+            "complete": true,
+            "videos": 10,
+            "predictions": 128,
+            "receipt_directory": "streaming_3d",
+            "receipt_sha256": {
+              "00_001.json": "fb15344fcb9479c944e9cfaec78141f0bbb30b64e290b2d30d515384069ce733",
+              "22_001.json": "e65087071a8ebfc0c2f09928f7715edaf720bb77d5db094ea85c552711ce907a",
+              "21_001_evidence.json": "b3e754ec511fe6b85d23f1aa634e935466d87ec08e6aff8021b57b60ba03e0f2",
+              "17_001.json": "4e05c5fd829250d6a226cc9281b9294362eca413a1cf2db11df10b8551f8b589",
+              "19_001_evidence.json": "d1dfc6d0ce9c17029128f0ea34f0db51173a448b96eb5aa58d9b0d1206e50f38",
+              "05_001.json": "ace0caac3a8f442d5a881fd3e31766ae3db3fba9c6e02bb76b21a9c418be7c07",
+              "21_001.json": "1aa5bd1e83ae0aa50e3b1d4e84dd21eb1864f0578f79958d7e1f6caf6e590c36",
+              "10_001_evidence.json": "8bd28d249928f49536697d75b89d1675f2cba5c7f582e990c69ce8d9bce2a878",
+              "22_001_evidence.json": "607a742b15754887ddaba07609cb139d3cef73748155d2f5808ace621fc33ad8",
+              "00_001_evidence.json": "26d0a55db8509e58f5ed2571f43f3349356274f906e55f99cd93ac1847c22227",
+              "01_001_evidence.json": "da427542e5cb31850974ff522614592701fad369c45aa358483a3f2705720204",
+              "13_001_evidence.json": "6b33dc116f4bfc4ee41c500206b03a60ec833b455b004598e122d19d6471a5b9",
+              "17_001_evidence.json": "a5b7a7bcb51e4c4425fbc6da89c7191369835b324074df4a1e4825fffba4b167",
+              "13_001.json": "7df4feaa55e396f678c07583dab5463d29f53081a1a2ff41f4a4ee9365e02442",
+              "05_001_evidence.json": "e100563bb4d2f5995f2c4d592956ac87e6e7fa831c04e4244d793db8fb2b94a7",
+              "01_001.json": "8d0d5350e5d3f55b1f1902bd474db2dd42e1d2576ac35df57d2d0e810676bea0",
+              "19_001.json": "75efd5ced123ff8802ffd41a8f3d3de331cb8b720c006f45b3096dd8a1c54f6e",
+              "10_001.json": "7bff5ad138744a79fee6fd3d4a68bcd52a4a64a8c9fe8e718034a1c4533f383e",
+              "06_001_evidence.json": "1fac47608d9a3a8f371f88b66c4c2b3145412dcc6d3b642d0b1e6ed47347e777",
+              "06_001.json": "75b0eebe3787ccc8fee5913cf891eca0470c5c80ce10e767988afff360044081"
+            },
+            "reference_model_calls": 40,
+            "inferred_windows": 446,
+            "unavailable_windows": 2351,
+            "registration_attempts": 520,
+            "registration_accepted": 500,
+            "three_d_events": 19,
+            "exact_2d_fallback_videos": 5
+          },
+          "predictions_sha256": "5049c9869ce9799e388e2ae6b4434c82d42e801b3e9d477d3dbc124940b70989",
+          "run_status_sha256": "4a0b3c4b0554fa9b15164aa4f6397e5c4ea3f000e58fb5242b62554b52e3946f"
+        }
+      },
+      "spatial": {
+        "videos": [
+          {
+            "video_id": "00_001",
+            "frames": 193,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 177,
+              "reference_model_calls": 1,
+              "registration_attempts": 177,
+              "registration_accepted": 177,
+              "inferred_windows": 163,
+              "unavailable_windows": 14
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 11,
+              "lifting_model_completed": 11,
+              "lifting_windows_attempted": 163,
+              "lifting_windows_completed": 163
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.2398500982671976,
+              "table_decode_cpu": 0.05640080012381077,
+              "table_prepare_and_transfer": 0.041869960725307465,
+              "lifting_forward_cuda_sync": 0.3882474508136511,
+              "lifting_pack_and_transfer": 0.007530577480792999
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.1490374095737934,
+              "table_reference": 0.34562328457832336,
+              "main_add_frame": 0.6378676481544971,
+              "registration": 1.5176990404725075,
+              "lifting": 0.39798786491155624,
+              "finish_wall": 0.48564334958791733,
+              "extract_total_wall": 3.368418315425515
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.6378676481544971,
+              "spatial_finish": 0.4857742041349411,
+              "fusion": 0.0090941172093153
+            },
+            "native_pts_index_seconds": 0.13422751612961292,
+            "current_2d_decision_seconds": 0.20308076031506062,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 222,
+              "worker_sum_sec": 6.016832981258631,
+              "reference_features_sec": 0.09092403575778008,
+              "finish_wait_sec": 0.00014357827603816986,
+              "registration_lifetime_sec": 1.5176990404725075,
+              "first_submit_after_reference_sec": 0.09123591147363186,
+              "last_complete_after_reference_sec": 1.3994348533451557,
+              "completed_frames": 177,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 96,
+              "first_submission_input_frame": 96,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 1.3081989418715239,
+              "summed_task_duration_over_task_span": 4.5993256749243985,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 1.5175554621964693
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 193,
+              "retained_gray_bytes": 100051200,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 8294400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 10,
+              "three_d": 7,
+              "final": 11,
+              "added_frames": [
+                44,
+                93
+              ],
+              "removed_2d_frames": [
+                92
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "01_001",
+            "frames": 109,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 88,
+              "reference_model_calls": 3,
+              "registration_attempts": 88,
+              "registration_accepted": 88,
+              "inferred_windows": 72,
+              "unavailable_windows": 16
+            },
+            "model_calls": {
+              "table_model_attempts": 3,
+              "table_model_completed": 3,
+              "lifting_model_attempts": 5,
+              "lifting_model_completed": 5,
+              "lifting_windows_attempted": 72,
+              "lifting_windows_completed": 72
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.09043456055223942,
+              "table_decode_cpu": 0.16036053374409676,
+              "table_prepare_and_transfer": 0.11142710410058498,
+              "lifting_forward_cuda_sync": 0.07723500393331051,
+              "lifting_pack_and_transfer": 0.0032832231372594833
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.08199683763086796,
+              "table_reference": 0.36414823681116104,
+              "main_add_frame": 0.5512378308922052,
+              "registration": 0.5327642615884542,
+              "lifting": 0.08199844881892204,
+              "finish_wall": 0.09131886437535286,
+              "extract_total_wall": 1.7987073324620724
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.5512378308922052,
+              "spatial_finish": 0.09135852195322514,
+              "fusion": 0.0037509221583604813
+            },
+            "native_pts_index_seconds": 0.06744615361094475,
+            "current_2d_decision_seconds": 0.06904389522969723,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 56,
+              "worker_sum_sec": 2.6196164693683386,
+              "reference_features_sec": 0.09052170068025589,
+              "finish_wait_sec": 0.00026652775704860687,
+              "registration_lifetime_sec": 0.5327642615884542,
+              "first_submit_after_reference_sec": 0.09081240743398666,
+              "last_complete_after_reference_sec": 0.5240909643471241,
+              "completed_frames": 88,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 81,
+              "first_submission_input_frame": 81,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 0.43327855691313744,
+              "summed_task_duration_over_task_span": 6.046033037110379,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.5324977338314056
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 109,
+              "retained_gray_bytes": 56505600,
+              "retained_reference_rgb_frames": 4,
+              "retained_reference_rgb_bytes": 10938240,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 4,
+              "three_d": 3,
+              "final": 6,
+              "added_frames": [
+                28,
+                87
+              ],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "05_001",
+            "frames": 839,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 768,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 768
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.1527653317898512,
+              "table_decode_cpu": 0.21478539891541004,
+              "table_prepare_and_transfer": 0.22402255423367023,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.5952637884765863,
+              "table_reference": 0.5952114388346672,
+              "main_add_frame": 1.2067961692810059,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.01599949039518833,
+              "extract_total_wall": 12.60700574144721
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 1.2067961692810059,
+              "spatial_finish": 0.016092050820589066,
+              "fusion": 2.8586015105247498e-05
+            },
+            "native_pts_index_seconds": 0.9063890762627125,
+            "current_2d_decision_seconds": 2.432871252298355,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 839,
+              "retained_gray_bytes": 434937600,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 49,
+              "three_d": 0,
+              "final": 49,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "06_001",
+            "frames": 74,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 65,
+              "reference_model_calls": 5,
+              "registration_attempts": 66,
+              "registration_accepted": 46,
+              "inferred_windows": 35,
+              "unavailable_windows": 30
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 3,
+              "lifting_model_completed": 3,
+              "lifting_windows_attempted": 35,
+              "lifting_windows_completed": 35
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15137581154704094,
+              "table_decode_cpu": 0.26887721940875053,
+              "table_prepare_and_transfer": 0.19366333447396755,
+              "lifting_forward_cuda_sync": 0.045047689229249954,
+              "lifting_pack_and_transfer": 0.0018400102853775024
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.056394971907138824,
+              "table_reference": 0.6177981030195951,
+              "main_add_frame": 0.7733707241714001,
+              "registration": 1.0117929596453905,
+              "lifting": 0.04751684330403805,
+              "finish_wall": 0.8991352617740631,
+              "extract_total_wall": 2.7617197185754776
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7733707241714001,
+              "spatial_finish": 0.8992009777575731,
+              "fusion": 0.0018700212240219116
+            },
+            "native_pts_index_seconds": 0.3289151228964329,
+            "current_2d_decision_seconds": 0.06404554285109043,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 16,
+              "worker_sum_sec": 13.668108690530062,
+              "reference_features_sec": 0.09354459680616856,
+              "finish_wait_sec": 0.8450777530670166,
+              "registration_lifetime_sec": 1.0117929596453905,
+              "first_submit_after_reference_sec": 0.09387686476111412,
+              "last_complete_after_reference_sec": 1.0104532223194838,
+              "completed_frames": 66,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 73,
+              "first_submission_input_frame": 73,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": 0.9165763575583696,
+              "summed_task_duration_over_task_span": 14.912133154885185,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.1667152065783739
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 74,
+              "retained_gray_bytes": 38361600,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 3,
+              "three_d": 1,
+              "final": 3,
+              "added_frames": [
+                23
+              ],
+              "removed_2d_frames": [
+                24
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "10_001",
+            "frames": 95,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 60,
+              "reference_model_calls": 1,
+              "registration_attempts": 60,
+              "registration_accepted": 60,
+              "inferred_windows": 52,
+              "unavailable_windows": 8
+            },
+            "model_calls": {
+              "table_model_attempts": 1,
+              "table_model_completed": 1,
+              "lifting_model_attempts": 4,
+              "lifting_model_completed": 4,
+              "lifting_windows_attempted": 52,
+              "lifting_windows_completed": 52
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.030206602066755295,
+              "table_decode_cpu": 0.04483344033360481,
+              "table_prepare_and_transfer": 0.03778994642198086,
+              "lifting_forward_cuda_sync": 0.05865965597331524,
+              "lifting_pack_and_transfer": 0.0023322738707065582
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.07204275205731392,
+              "table_reference": 0.11353128030896187,
+              "main_add_frame": 0.2983296364545822,
+              "registration": 0.672493115067482,
+              "lifting": 0.06177918054163456,
+              "finish_wall": 0.06689812615513802,
+              "extract_total_wall": 1.3061934895813465
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.2983296364545822,
+              "spatial_finish": 0.06692945025861263,
+              "fusion": 0.0027543306350708008
+            },
+            "native_pts_index_seconds": 0.11365901865065098,
+            "current_2d_decision_seconds": 0.03701143153011799,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 30,
+              "maximum_live_threads": 16,
+              "threads_created": 87,
+              "worker_sum_sec": 1.9253056608140469,
+              "reference_features_sec": 0.09483626112341881,
+              "finish_wait_sec": 7.588788866996765e-05,
+              "registration_lifetime_sec": 0.672493115067482,
+              "first_submit_after_reference_sec": 0.09508001618087292,
+              "last_complete_after_reference_sec": 0.545298432931304,
+              "completed_frames": 60,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 47,
+              "first_submission_input_frame": 47,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": true,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": true,
+              "submitted_to_last_completion_seconds": 0.45021841675043106,
+              "summed_task_duration_over_task_span": 4.276381394413945,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.672417227178812
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 95,
+              "retained_gray_bytes": 49248000,
+              "retained_reference_rgb_frames": 3,
+              "retained_reference_rgb_bytes": 8294400,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 5,
+              "three_d": 5,
+              "final": 5,
+              "added_frames": [
+                54,
+                64
+              ],
+              "removed_2d_frames": [
+                62,
+                65
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "13_001",
+            "frames": 136,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 132,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 132
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15196861699223518,
+              "table_decode_cpu": 0.217905068770051,
+              "table_prepare_and_transfer": 0.22244281321763992,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.10384689830243587,
+              "table_reference": 0.5949847437441349,
+              "main_add_frame": 0.7022749371826649,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.002773560583591461,
+              "extract_total_wall": 2.512437867000699
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7022749371826649,
+              "spatial_finish": 0.0027992408722639084,
+              "fusion": 2.2623687982559204e-05
+            },
+            "native_pts_index_seconds": 0.375314362347126,
+            "current_2d_decision_seconds": 0.10436887107789516,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 136,
+              "retained_gray_bytes": 70502400,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 5,
+              "three_d": 0,
+              "final": 5,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "17_001",
+            "frames": 693,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 635,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 635
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.151729553937912,
+              "table_decode_cpu": 0.24471714906394482,
+              "table_prepare_and_transfer": 0.20364002883434296,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.4876116495579481,
+              "table_reference": 0.6031909361481667,
+              "main_add_frame": 1.1043308954685926,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.015379723161458969,
+              "extract_total_wall": 9.875558160245419
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 1.1043308954685926,
+              "spatial_finish": 0.01545572280883789,
+              "fusion": 1.4780089259147644e-05
+            },
+            "native_pts_index_seconds": 0.7147456612437963,
+            "current_2d_decision_seconds": 1.7413279563188553,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 693,
+              "retained_gray_bytes": 359251200,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 23,
+              "three_d": 0,
+              "final": 23,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "19_001",
+            "frames": 96,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 51,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 51
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15100295655429363,
+              "table_decode_cpu": 0.26795039884746075,
+              "table_prepare_and_transfer": 0.1932052094489336,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.07401076331734657,
+              "table_reference": 0.6157888770103455,
+              "main_add_frame": 0.6914641726762056,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.0012941882014274597,
+              "extract_total_wall": 1.602581201121211
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.6914641726762056,
+              "spatial_finish": 0.0013119932264089584,
+              "fusion": 2.3515895009040833e-05
+            },
+            "native_pts_index_seconds": 0.1308773923665285,
+            "current_2d_decision_seconds": 0.02741888351738453,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 96,
+              "retained_gray_bytes": 49766400,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 3,
+              "three_d": 0,
+              "final": 3,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          },
+          {
+            "video_id": "21_001",
+            "frames": 143,
+            "reference_status": "available",
+            "counts": {
+              "candidates": 128,
+              "reference_model_calls": 5,
+              "registration_attempts": 129,
+              "registration_accepted": 129,
+              "inferred_windows": 124,
+              "unavailable_windows": 4
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 8,
+              "lifting_model_completed": 8,
+              "lifting_windows_attempted": 124,
+              "lifting_windows_completed": 124
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.15034889802336693,
+              "table_decode_cpu": 0.2511675115674734,
+              "table_prepare_and_transfer": 0.1886965148150921,
+              "lifting_forward_cuda_sync": 0.11749842949211597,
+              "lifting_pack_and_transfer": 0.005413057282567024
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.10637276619672775,
+              "table_reference": 0.5931477136909962,
+              "main_add_frame": 0.7987221367657185,
+              "registration": 0.7115748208016157,
+              "lifting": 0.12448235042393208,
+              "finish_wall": 0.6011856738477945,
+              "extract_total_wall": 3.324336752295494
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 0.7987221367657185,
+              "spatial_finish": 0.6012730561196804,
+              "fusion": 0.011788100004196167
+            },
+            "native_pts_index_seconds": 0.4341273903846741,
+            "current_2d_decision_seconds": 0.14952646009624004,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 32,
+              "maximum_live_threads": 16,
+              "threads_created": 16,
+              "worker_sum_sec": 7.537779184058309,
+              "reference_features_sec": 0.09194879978895187,
+              "finish_wait_sec": 0.457794988527894,
+              "registration_lifetime_sec": 0.7115748208016157,
+              "first_submit_after_reference_sec": 0.09234040416777134,
+              "last_complete_after_reference_sec": 0.7111688684672117,
+              "completed_frames": 129,
+              "worker_threads_joined": true,
+              "reference_available_at_input_frame": 142,
+              "first_submission_input_frame": 142,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": 0.6188284642994404,
+              "summed_task_duration_over_task_span": 12.180724738626289,
+              "overlapping_worker_durations_observed": true,
+              "reference_to_spatial_finish_start_seconds": 0.2537798322737217
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 143,
+              "retained_gray_bytes": 74131200,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 3,
+              "three_d": 3,
+              "final": 3,
+              "added_frames": [
+                32
+              ],
+              "removed_2d_frames": [
+                33
+              ],
+              "exact_2d_fallback": false,
+              "fallback_kind": null,
+              "fallback_reason": null
+            }
+          },
+          {
+            "video_id": "22_001",
+            "frames": 702,
+            "reference_status": "unavailable",
+            "counts": {
+              "candidates": 693,
+              "reference_model_calls": 5,
+              "registration_attempts": 0,
+              "registration_accepted": 0,
+              "inferred_windows": 0,
+              "unavailable_windows": 693
+            },
+            "model_calls": {
+              "table_model_attempts": 5,
+              "table_model_completed": 5,
+              "lifting_model_attempts": 0,
+              "lifting_model_completed": 0,
+              "lifting_windows_attempted": 0,
+              "lifting_windows_completed": 0
+            },
+            "model_stage_seconds": {
+              "table_forward_cuda_sync": 0.151694905012846,
+              "table_decode_cpu": 0.23831141740083694,
+              "table_prepare_and_transfer": 0.1990833505988121,
+              "lifting_forward_cuda_sync": 0.0,
+              "lifting_pack_and_transfer": 0.0
+            },
+            "spatial_stage_seconds": {
+              "frame_cache": 0.49619258753955364,
+              "table_reference": 0.5931395646184683,
+              "main_add_frame": 1.103411614894867,
+              "registration": 0.0,
+              "lifting": 0.0,
+              "finish_wall": 0.01658587157726288,
+              "extract_total_wall": 10.679102567955852
+            },
+            "serial_blocks_seconds": {
+              "stream_callbacks": 1.103411614894867,
+              "spatial_finish": 0.016669876873493195,
+              "fusion": 1.5068799257278442e-05
+            },
+            "native_pts_index_seconds": 1.0390983205288649,
+            "current_2d_decision_seconds": 2.0082075987011194,
+            "stream_metrics": {
+              "workers": 16,
+              "pending_limit": 32,
+              "maximum_pending": 0,
+              "maximum_live_threads": 0,
+              "threads_created": 0,
+              "completed_frames": 0,
+              "worker_threads_joined": true,
+              "finish_wait_sec": 0.0,
+              "reference_available_at_input_frame": null,
+              "first_submission_input_frame": null,
+              "timing_scope": "Registration lifetime/worker sums overlap 2D and decode; not additive FPS"
+            },
+            "overlap_observations": {
+              "submitted_before_last_input": false,
+              "all_recorded_worker_tasks_completed_before_spatial_finish": false,
+              "submitted_to_last_completion_seconds": null,
+              "summed_task_duration_over_task_span": null,
+              "overlapping_worker_durations_observed": false,
+              "reference_to_spatial_finish_start_seconds": 0.0
+            },
+            "resource_policy": {
+              "registration_workers": 16,
+              "cv_threads": 1,
+              "torch_threads": 2,
+              "retain_all_rgb": false,
+              "additional_decode_passes": 0,
+              "rgb_source": "official native frame callback",
+              "retained_gray_frames": 702,
+              "retained_gray_bytes": 363916800,
+              "retained_reference_rgb_frames": 5,
+              "retained_reference_rgb_bytes": 13824000,
+              "per_video_caches_released": true,
+              "diagnostic_json_audit": false,
+              "gray_cache_policy": "one 960x540 uint8 image per received native frame; released at finish/close"
+            },
+            "events": {
+              "two_d": 20,
+              "three_d": 0,
+              "final": 20,
+              "added_frames": [],
+              "removed_2d_frames": [],
+              "exact_2d_fallback": true,
+              "fallback_kind": "no_usable_reference",
+              "fallback_reason": "no_usable_table_reference"
+            }
+          }
+        ],
+        "counts": {
+          "candidates": 2797,
+          "reference_model_calls": 40,
+          "registration_attempts": 520,
+          "registration_accepted": 500,
+          "inferred_windows": 446,
+          "unavailable_windows": 2351
+        },
+        "model_calls": {
+          "table_model_attempts": 40,
+          "table_model_completed": 40,
+          "lifting_model_attempts": 31,
+          "lifting_model_completed": 31,
+          "lifting_windows_attempted": 446,
+          "lifting_windows_completed": 446
+        },
+        "model_stage_seconds": {
+          "table_forward_cuda_sync": 1.4213773347437382,
+          "table_decode_cpu": 1.9653089381754398,
+          "table_prepare_and_transfer": 1.6158408168703318,
+          "lifting_forward_cuda_sync": 0.6866882294416428,
+          "lifting_pack_and_transfer": 0.020399142056703568
+        },
+        "spatial_stage_seconds": {
+          "frame_cache": 2.2227704245597124,
+          "table_reference": 5.03656417876482,
+          "main_add_frame": 7.867805765941739,
+          "registration": 4.44632419757545,
+          "lifting": 0.713764688000083,
+          "finish_wall": 2.196214109659195,
+          "extract_total_wall": 49.836061146110296
+        },
+        "serial_blocks_seconds": {
+          "stream_callbacks": 7.867805765941739,
+          "spatial_finish": 2.1968650948256254,
+          "fusion": 0.029362065717577934
+        },
+        "reference_statuses": {
+          "available": 5,
+          "unavailable": 5
+        },
+        "fallback": {
+          "videos": [
+            "05_001",
+            "13_001",
+            "17_001",
+            "19_001",
+            "22_001"
+          ],
+          "kinds": {
+            "no_usable_reference": [
+              "05_001",
+              "13_001",
+              "17_001",
+              "19_001",
+              "22_001"
+            ],
+            "reference_available_no_inferred_windows": [],
+            "reference_and_3d_available_no_valid_nomination": []
+          },
+          "reasons": {
+            "no_usable_table_reference": 5
+          },
+          "server_receipt_verified_exact_current_2d": true
+        },
+        "overlap": {
+          "videos_with_pre_last_frame_submission": [
+            "00_001",
+            "01_001",
+            "10_001"
+          ],
+          "videos_all_worker_tasks_completed_before_spatial_finish": [
+            "00_001",
+            "01_001",
+            "10_001"
+          ],
+          "videos_with_overlapping_worker_durations": [
+            "00_001",
+            "01_001",
+            "06_001",
+            "10_001",
+            "21_001"
+          ],
+          "registration_lifetime_seconds_sum": 4.44632419757545,
+          "worker_task_seconds_sum": 31.767642986029387,
+          "finish_wait_seconds_sum": 1.3033587355166674,
+          "maximum_live_threads": 16,
+          "maximum_pending": 32,
+          "all_worker_threads_joined": true,
+          "definition": "Task-duration/span > 1 proves overlapping worker intervals, not acceleration. Completion-before-finish proves work finished before the EOF spatial finish call, not necessarily before decode EOF."
+        },
+        "own_cache_peaks": {
+          "retained_gray_frames": 839,
+          "retained_gray_bytes": 434937600,
+          "retained_reference_rgb_frames": 5,
+          "retained_reference_rgb_bytes": 13824000
+        },
+        "all_per_video_caches_released": true
+      },
+      "comparison": {
+        "infer_seconds_delta": 12.200000000000003,
+        "infer_fps_delta": -15.900000000000006,
+        "prepare_seconds_delta": 1.2999999999999998,
+        "official_stage_seconds_delta": {
+          "decode_sec": 0.7699999999999996,
+          "solution_sec": 11.339999999999996,
+          "write_sec": 0.0
+        },
+        "measured_disjoint_spatial_main_thread_seconds": 10.094032926484942,
+        "remaining_cross_run_delta_seconds": 2.1059670735150604,
+        "remaining_delta_note": "Includes uninstrumented startup/hash/JSON, differences in decode/2D work, contention and timing precision; not a measured single cause",
+        "target_50fps": {
+          "frames": 3080,
+          "reported_infer_seconds": 55.2,
+          "maximum_infer_seconds": 61.6,
+          "needed_infer_seconds_saved": 0.0,
+          "needed_fraction_of_current_infer": 0.0,
+          "timing_precision_seconds": 0.1,
+          "public_scoring_speed_scope": false,
+          "note": "Uses official full infer duration rounded to 0.1s, not prepare, worker sums, or cached replay; savings are an estimate, not a promised optimization"
+        }
+      }
+    }
+  },
+  "new_inference_runs": 0,
+  "new_decode_runs": 0,
+  "training_runs": 0,
+  "fixed10_accuracy_scoring_runs": 0,
+  "public_scoring_runs": 2,
+  "network_calls": 0,
+  "protected33_used": false,
+  "prior_server_contracts_consumed": true,
+  "runtime_contracts_rerun": false,
+  "public15": {
+    "DENSE_UNION": {
+      "event_metrics": {
+        "tp": 79,
+        "fp": 24,
+        "fn": 13,
+        "predictions": 105,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7669902912621359,
+        "recall": 0.8586956521739131,
+        "f1": 0.8102564102564103
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.50519978106185,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.50519978106185,
+        "conservative_total_including_prepare": 86.50519978106185
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 16,
+          "fn": 5,
+          "predictions": 49,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.673469387755102,
+          "recall": 0.868421052631579,
+          "f1": 0.7586206896551724,
+          "accuracy_points": 18.96551724137931
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 3,
+          "fn": 6,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "f1": 0.8571428571428571,
+          "accuracy_points": 21.428571428571427
+        }
+      ],
+      "per_video": [
+        {
+          "video_id": "v000001",
+          "angle": "0度",
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "predictions": 6,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000010",
+          "angle": "0度",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "predictions": 3,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000019",
+          "angle": "0度",
+          "tp": 5,
+          "fp": 2,
+          "fn": 1,
+          "predictions": 7,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000028",
+          "angle": "0度",
+          "tp": 1,
+          "fp": 2,
+          "fn": 1,
+          "predictions": 3,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000037",
+          "angle": "0度",
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 5,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000038",
+          "angle": "45度",
+          "tp": 5,
+          "fp": 3,
+          "fn": 1,
+          "predictions": 8,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000047",
+          "angle": "45度",
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 1,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000057",
+          "angle": "45度",
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 8,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000066",
+          "angle": "45度",
+          "tp": 6,
+          "fp": 3,
+          "fn": 1,
+          "predictions": 9,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000075",
+          "angle": "45度",
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 5,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000085",
+          "angle": "45度",
+          "tp": 6,
+          "fp": 8,
+          "fn": 0,
+          "predictions": 14,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000094",
+          "angle": "45度",
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "predictions": 4,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000095",
+          "angle": "90度",
+          "tp": 12,
+          "fp": 1,
+          "fn": 3,
+          "predictions": 13,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000106",
+          "angle": "90度",
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "predictions": 10,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000117",
+          "angle": "90度",
+          "tp": 6,
+          "fp": 1,
+          "fn": 1,
+          "predictions": 9,
+          "ignored_predictions": 2
+        }
+      ],
+      "warnings": []
+    },
+    "STREAMING_3D": {
+      "event_metrics": {
+        "tp": 83,
+        "fp": 28,
+        "fn": 9,
+        "predictions": 113,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7477477477477478,
+        "recall": 0.9021739130434783,
+        "f1": 0.8177339901477833
+      },
+      "scores": {
+        "accuracy_out_of_75": 62.11420506974977,
+        "performance_out_of_25": 23.236734693877548,
+        "total_out_of_100": 85.35093976362732,
+        "conservative_total_including_prepare": 84.37134792689262
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 18,
+          "fn": 5,
+          "predictions": 51,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6470588235294118,
+          "recall": 0.868421052631579,
+          "f1": 0.7415730337078652,
+          "accuracy_points": 18.53932584269663
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 31,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 38,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.8611111111111112,
+          "recall": 0.9393939393939394,
+          "f1": 0.8985507246376812,
+          "accuracy_points": 22.463768115942027
+        }
+      ],
+      "per_video": [
+        {
+          "video_id": "v000001",
+          "angle": "0度",
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "predictions": 6,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000010",
+          "angle": "0度",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "predictions": 3,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000019",
+          "angle": "0度",
+          "tp": 5,
+          "fp": 2,
+          "fn": 1,
+          "predictions": 7,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000028",
+          "angle": "0度",
+          "tp": 1,
+          "fp": 2,
+          "fn": 1,
+          "predictions": 3,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000037",
+          "angle": "0度",
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 5,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000038",
+          "angle": "45度",
+          "tp": 5,
+          "fp": 3,
+          "fn": 1,
+          "predictions": 8,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000047",
+          "angle": "45度",
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "predictions": 1,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000057",
+          "angle": "45度",
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 8,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000066",
+          "angle": "45度",
+          "tp": 6,
+          "fp": 3,
+          "fn": 1,
+          "predictions": 9,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000075",
+          "angle": "45度",
+          "tp": 4,
+          "fp": 1,
+          "fn": 0,
+          "predictions": 5,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000085",
+          "angle": "45度",
+          "tp": 6,
+          "fp": 10,
+          "fn": 0,
+          "predictions": 16,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000094",
+          "angle": "45度",
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "predictions": 4,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000095",
+          "angle": "90度",
+          "tp": 15,
+          "fp": 2,
+          "fn": 0,
+          "predictions": 17,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000106",
+          "angle": "90度",
+          "tp": 9,
+          "fp": 1,
+          "fn": 2,
+          "predictions": 10,
+          "ignored_predictions": 0
+        },
+        {
+          "video_id": "v000117",
+          "angle": "90度",
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "predictions": 11,
+          "ignored_predictions": 2
+        }
+      ],
+      "warnings": []
+    }
+  },
+  "public15_gt_changes": {
+    "recovered_gt": [
+      {
+        "video_id": "v000095",
+        "gt_line": 69,
+        "gt_frame": 16
+      },
+      {
+        "video_id": "v000095",
+        "gt_line": 70,
+        "gt_frame": 32
+      },
+      {
+        "video_id": "v000095",
+        "gt_line": 71,
+        "gt_frame": 50
+      },
+      {
+        "video_id": "v000117",
+        "gt_line": 96,
+        "gt_frame": 28
+      }
+    ],
+    "lost_gt": [],
+    "note": "Differences in frozen scorer matching assignments; overlapping admissible matches can make identities ambiguous",
+    "recovered_count": 4,
+    "lost_count": 0
+  },
+  "public_scoring_identity": {
+    "scorer_sha256": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "manifest_sha256": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "public_gt_sha256": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98"
+  },
+  "timing_interpretation": {
+    "disjoint_main_thread": "stream_callbacks + spatial_finish + fusion are disjoint recorded blocks; excludes initial PTS/media hash and output JSON",
+    "nested": "frame_cache and callback table work are inside stream_callbacks; EOF table, registration drain and lifting are inside spatial_finish",
+    "model_stages": "table prepare/forward/decode and lifting pack/forward are inner measured stages, not extra costs to add to enclosing blocks",
+    "overlapping": "registration_lifetime, worker_task_seconds_sum and extract_total_wall overlap decode/2D; never sum them into inference cost",
+    "limitations": "One fixed-order run per arm; no serial scheduling counterfactual, so observed parallel intervals do not establish an acceleration percentage"
+  },
+  "limitations": [
+    "Public15 exposed local coordinate regression, not hidden or independent performance",
+    "Fixed10 is development deployment runtime/coverage only; no accuracy scoring",
+    "Public GPU and fixed10 CPU decoding are separate speed scopes",
+    "Device-wide sampled GPU peaks are observations, not exact per-process allocations"
+  ],
+  "source_sha256": "a05b423922c4ffd59be34af7111d7515392078dc72dbd17c9f8ecdc043a27b2c"
+}
