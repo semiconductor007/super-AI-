@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "video_id": "00_001",
+      "case": "ordinary_missing_3d",
+      "passed": true,
+      "exact_baseline_output": true,
+      "events": 10,
+      "table_double_calls": 5,
+      "reset_reused": true
+    },
+    {
+      "video_id": "21_004",
+      "case": "ordinary_missing_3d",
+      "passed": true,
+      "exact_baseline_output": true,
+      "events": 0,
+      "table_double_calls": 0,
+      "reset_reused": true
+    },
+    {
+      "video_id": "00_001",
+      "case": "cached_real_3d_solution_integration",
+      "passed": true,
+      "actual_2d_weight_loading": true,
+      "events": 11,
+      "three_d_proposals": 7,
+      "cached_geometry": true,
+      "new_geometry_inference": false
+    }
+  ],
+  "seconds": 2.2421145000043907,
+  "complete_solution_replays": 5,
+  "videos_decoded": 0,
+  "ball_model_forwards": 0,
+  "table_model_forwards": 0,
+  "lifting_model_forwards": 0,
+  "actual_2d_runtime_calls": 5,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "scope": "Actual 2D deployment weights and cached detections; synthetic RGB for missing table, existing 3D evidence for joint entry. Not full inference FPS or new accuracy.",
+  "weight_sha256": {
+    "participant/weights/dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+    "participant/weights/dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "participant/weights/event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+    "participant/weights/event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  }
+}

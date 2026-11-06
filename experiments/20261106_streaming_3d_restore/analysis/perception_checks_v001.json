@@ -1,0 +1,101 @@
+{
+  "schema": "streaming_3d.perception_checks.v1",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "stream_parent_exact",
+      "width": 640,
+      "height": 360,
+      "workers": 1,
+      "inferred_windows": 7,
+      "registration_accepted": 11,
+      "maximum_pending": 2
+    },
+    {
+      "name": "stream_parent_exact",
+      "width": 640,
+      "height": 360,
+      "workers": 16,
+      "inferred_windows": 7,
+      "registration_accepted": 11,
+      "maximum_pending": 10
+    },
+    {
+      "name": "stream_parent_exact",
+      "width": 800,
+      "height": 360,
+      "workers": 1,
+      "inferred_windows": 7,
+      "registration_accepted": 11,
+      "maximum_pending": 2
+    },
+    {
+      "name": "stream_parent_exact",
+      "width": 800,
+      "height": 360,
+      "workers": 16,
+      "inferred_windows": 7,
+      "registration_accepted": 11,
+      "maximum_pending": 10
+    },
+    {
+      "name": "fixed_reference_priority",
+      "attempts": [
+        6,
+        3
+      ]
+    },
+    {
+      "name": "ordinary_missing_reference_mask",
+      "attempts": [
+        6,
+        3,
+        9,
+        0,
+        12
+      ],
+      "windows": 11,
+      "note": "2D pass-through belongs to the independent fusion/Solution check"
+    },
+    {
+      "name": "no_observations_no_model_calls"
+    },
+    {
+      "name": "native_f_minus_one_guard",
+      "failure": {
+        "stage": "add_frame",
+        "error_type": "ValueError",
+        "message": "Ball observation must be native input frame minus one",
+        "input_frame_id": 0,
+        "decoded_frames": 0,
+        "expected_frames": 13
+      }
+    },
+    {
+      "name": "worker_failure_propagates_and_joins",
+      "failure": {
+        "stage": "add_frame",
+        "error_type": "RuntimeError",
+        "message": "synthetic worker execution failure",
+        "input_frame_id": 7,
+        "decoded_frames": 8,
+        "expected_frames": 13
+      }
+    },
+    {
+      "name": "partial_video_abort_idempotent_cleanup"
+    }
+  ],
+  "check_count": 10,
+  "real_public_model_calls": 0,
+  "real_media_reads": 0,
+  "training_runs": 0,
+  "server_connections": 0,
+  "boundary": "CPU synthetic RGB, real frozen OpenCV registration, mock public table/lifting; not GPU accuracy/FPS",
+  "environment": {
+    "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "opencv": "4.10.0"
+  },
+  "elapsed_seconds": 5.091182600001048
+}

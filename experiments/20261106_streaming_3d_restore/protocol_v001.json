@@ -1,0 +1,70 @@
+{
+  "schema": "streaming_3d_restore_protocol.v1",
+  "date": "2026-11-06",
+  "timezone": "Asia/Shanghai",
+  "question": "Can the historical efficient 3D execution restore complementary proposals to the current dense-window 2D chain at acceptable complete inference cost?",
+  "parent": "experiments/20261105_coverage_aware_events/versions/v001/participant",
+  "parent_commit": "f09d619fd3ee2f1ddee449cf51823cd0c8d879ea",
+  "historical_execution_source": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/z_auto_v001/streaming.py",
+  "historical_identity": "z_auto_v001 streaming execution, acceleration_version=v005 in actual static run receipts",
+  "native_geometry_source": "participant.reference_native_evidence_v001",
+  "entries": {
+    "DENSE_UNION": "participant.dense_context_v001.union_solution:Solution",
+    "STREAMING_3D": "participant.streaming_3d_v001.solution:Solution"
+  },
+  "data_policy": {
+    "development": "121 videos, existing source-held-out 2D predictions and native spatial evidence",
+    "public15": "exposed regression and local coordinate/runtime comparison, not independent generalization",
+    "protected33": "not permitted for this experiment",
+    "new_training_runs": 0,
+    "legacy_restricted_weights": "not imported"
+  },
+  "execution": {
+    "rgb": "reuse official native RGB; no additional spatial video decode",
+    "clock": "parent actual native PTS; no frame-rate extrapolation",
+    "ball_frame": "input frame f observes native f-1, never shift an already-native index",
+    "reference_order": ["middle", "quarter", "three_quarters", "first", "last"],
+    "reference_quality": "existing repair policy and effective visibility, no threshold changes",
+    "registration": "native-size G1 LK with SIFT fallback; historical bounded streaming scheduler",
+    "registration_workers": 16,
+    "opencv_threads": 1,
+    "torch_threads": 2,
+    "lifting_batch_size": 16,
+    "lifting_window_side_seconds": 0.16,
+    "lifting_centers": "all genuine observed centers with confidence >= 0.75, independently of 2D outputs",
+    "rgb_cache": "at most five reference frames; release after reference chosen",
+    "gray_cache": "960x540 registration images; no model-resolution RGB for every event frame",
+    "pixel_sha_in_hot_path": false
+  },
+  "event_policy": {
+    "nomination": "inherit historical 3D center valley, table bounds and bottom-height rules, applied to real timestamped observations",
+    "nomination_cooldown": "none",
+    "fusion_pool": "current final 2D events plus all reliable independent 3D nominations; do not reopen unselected pure-2D positions",
+    "first_priority": "3D at exactly the same native frame selected by the existing dense or window branch",
+    "second_priority": "other reliable 3D nominations",
+    "third_priority": "current final 2D events",
+    "3d_order": "absolute bottom height ascending, same-frame selected-branch margin descending, then time/frame",
+    "2d_order": "original margin descending then time/frame",
+    "minimum_separation_seconds": 0.08,
+    "unavailable_or_no_3d": "preserve original 2D events exactly",
+    "coordinates": "selected frame's exact observed XY; no synthetic location",
+    "rejected_3d": "does not veto an existing 2D event"
+  },
+  "local_validation": [
+    "native time/size/frame mapping and 3D event/fusion behavior",
+    "streaming vs existing batch geometry on identical synthetic images with model doubles; worker lifetime and unavailable states",
+    "actual CPU current-2D runtime replay and no-3D Solution lifecycle",
+    "one fixed source-held-out 121 cached fusion evaluation; no weight or parameter fitting"
+  ],
+  "server_batch": {
+    "requires_user_server_available_message": true,
+    "scopes_in_order": [
+      {"name": "public15", "videos": 15, "frames": 2109, "decoder": "official GPU", "arms": ["DENSE_UNION", "STREAMING_3D"]},
+      {"name": "fixed10_cpu", "videos": 10, "frames": 3080, "decoder": "official CPU", "arms": ["DENSE_UNION", "STREAMING_3D"]}
+    ],
+    "separate_speed_scopes": true,
+    "estimated_minutes": "15-20 including preparation and collection; estimate only",
+    "no_native_gpu_retry": "previous extra-frame failure remains recorded; no official core changes"
+  },
+  "decision": "Judge complete capability, source changes, event differences and measured cost. Do not require every internal step to improve, tune after seeing this fixed result, or equate research completion with stable/default adoption."
+}
