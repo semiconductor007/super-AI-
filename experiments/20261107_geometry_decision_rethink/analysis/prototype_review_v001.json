@@ -1,0 +1,133 @@
+{
+  "completed": true,
+  "old18_lost": [
+    {
+      "event_id": "REUSE_00_002_E0001_B01",
+      "video_id": "00_002",
+      "frame_id": 46,
+      "geometry_probabilities": [
+        0.06490778472010003,
+        0.8104996326496311,
+        0.1245925826302688
+      ],
+      "geometry_winner": "hit",
+      "original_training_annotation": {
+        "status": "excluded",
+        "row_index": 219,
+        "reason": "contact_without_eligible_complete_bag",
+        "event_ids": [
+          "REUSE_00_002_E0001_B01"
+        ]
+      },
+      "direct_previous_frame_rejected": true
+    },
+    {
+      "event_id": "REUSE_00_004_E0002_B02",
+      "video_id": "00_004",
+      "frame_id": 31,
+      "geometry_probabilities": [
+        0.22621488082452887,
+        0.7036857090113166,
+        0.07009941016415458
+      ],
+      "geometry_winner": "hit",
+      "original_training_annotation": {
+        "status": "excluded",
+        "row_index": 352,
+        "reason": "contact_without_eligible_complete_bag",
+        "event_ids": [
+          "REUSE_00_004_E0002_B02"
+        ]
+      },
+      "direct_previous_frame_rejected": true
+    },
+    {
+      "event_id": "REUSE_18_002_E0004_B03",
+      "video_id": "18_002",
+      "frame_id": 253,
+      "geometry_probabilities": [
+        0.07817575198893935,
+        0.9178582767235016,
+        0.003965971287559119
+      ],
+      "geometry_winner": "hit",
+      "original_training_annotation": {
+        "status": "event_bag_member",
+        "event_id": "REUSE_18_002_E0004_B03",
+        "bag_index": 681,
+        "kind": "table_contact",
+        "class_id": 0
+      },
+      "direct_previous_frame_rejected": true
+    },
+    {
+      "event_id": "REUSE_21_003_E0002_B02",
+      "video_id": "21_003",
+      "frame_id": 57,
+      "geometry_probabilities": [
+        0.31603711140186685,
+        0.4010932490280594,
+        0.2828696395700737
+      ],
+      "geometry_winner": "hit",
+      "original_training_annotation": {
+        "status": "event_bag_member",
+        "event_id": "REUSE_21_003_E0002_B02",
+        "bag_index": 857,
+        "kind": "table_contact",
+        "class_id": 0
+      },
+      "direct_previous_frame_rejected": true
+    },
+    {
+      "event_id": "REUSE_23_007_E0002_B02",
+      "video_id": "23_007",
+      "frame_id": 26,
+      "geometry_probabilities": [
+        0.14586095789705633,
+        0.8070364192867828,
+        0.047102622816160886
+      ],
+      "geometry_winner": "hit",
+      "original_training_annotation": {
+        "status": "event_bag_member",
+        "event_id": "REUSE_23_007_E0002_B02",
+        "bag_index": 1076,
+        "kind": "table_contact",
+        "class_id": 0
+      },
+      "direct_previous_frame_rejected": true
+    }
+  ],
+  "old18_lost_previous_frame_winners": {
+    "hit": 5
+  },
+  "added_output_frames_vs_old3d": 6,
+  "removed_output_frames_vs_old3d": 51,
+  "added_assessments": {
+    "tp": 1,
+    "fp_in_evaluable_range": 4,
+    "unknown_excluded": 1
+  },
+  "removed_assessments": {
+    "tp": 6,
+    "fp_in_evaluable_range": 40,
+    "unknown_excluded": 5
+  },
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "new_model_forwards": 0,
+  "protected33_used": false,
+  "limitations": [
+    "Classification at the previously matched frame; not visual cause attribution",
+    "Incomplete/excluded supervision remains excluded; this report does not relabel events"
+  ],
+  "input_sha256": {
+    "experiments\\20261106_streaming_3d_restore\\runs\\cached_fusion_v002\\strict.json": "0125df98f28126acd0e765ce8ed8994269f058babdca1ace5fe5ee2af6541f30",
+    "experiments\\20261107_geometry_decision_rethink\\runs\\geometry_prototype_v002\\strict.json": "0a300460c941f58f7d35b85dcf03de94a2c5d5e124d3415050fc5ec9873e2921",
+    "experiments\\20261107_geometry_decision_rethink\\runs\\geometry_prototype_v002\\report.json": "7df65aca16633c1de11586eb4401e486ad1ffa36c1ea16b2e91f0d6a0fe019d8",
+    "experiments\\20261107_geometry_decision_rethink\\runs\\geometry_inventory_v001\\all_inferred_windows.jsonl": "35026d4fc0557e804c2870727d558428d5a2aa16763aa3b897d343012f1b4a8b",
+    "experiments\\20261107_geometry_decision_rethink\\runs\\geometry_prototype_v002\\oof_geometry_probabilities.npy": "493b34829e7194a790b43eda44fe369184187704b6639a94e463353ffcb2a9e2",
+    "experiments\\20261107_geometry_decision_rethink\\code\\review_prototype.py": "0aeba59ba390b1e2489f2d1b3aa5d1cae327280551d0d5e7ad01c29320c69db1"
+  }
+}

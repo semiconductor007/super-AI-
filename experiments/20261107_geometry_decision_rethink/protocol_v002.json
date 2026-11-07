@@ -1,0 +1,189 @@
+{
+  "schema": "geometry_decision.linear_source_held_out.v1",
+  "created_utc": "2026-11-07T04:01:31.009538+00:00",
+  "hypothesis": "Learn whether existing geometry nominations describe contact from continuous estimates, trajectory and quality; retain full 2D branch",
+  "feature_names": [
+    "z_bottom_m",
+    "abs_z_bottom_m",
+    "table_edge_margin_m",
+    "z_left_slope_m_s",
+    "z_right_slope_m_s",
+    "z_slope_change_m_s",
+    "z_left1_minus_center_m",
+    "z_right1_minus_center_m",
+    "center_minus_window_min_z_m",
+    "z_range_m",
+    "left_support_s",
+    "right_support_s",
+    "observation_max_gap_s",
+    "center_observation_confidence",
+    "minimum_observation_confidence",
+    "reference_effective_visible_fraction",
+    "reference_residual_max_over_limit",
+    "registration_center_train_inlier_ratio",
+    "registration_center_holdout_p75_px",
+    "native_x_left_velocity_image_s",
+    "native_x_right_velocity_image_s",
+    "native_y_left_velocity_image_s",
+    "native_y_right_velocity_image_s"
+  ],
+  "feature_count": 23,
+  "parameters": 141,
+  "model": "Affine three-class head, no hidden layer; per-feature missing flags",
+  "training": {
+    "epochs": 200,
+    "seed": 20261107,
+    "optimizer": "AdamW",
+    "learning_rate": 0.02,
+    "weight_decay": 0.01,
+    "threads": 2,
+    "normalization": "Legal training-fold complete bags and background only; missing mean imputation and z clipping [-5,5]",
+    "loss": "Equal source means of 0.5*(event max-MIL plus opposite-contact exclusion)+0.5*background NLL",
+    "checkpoint": "fixed final epoch",
+    "variants": 1,
+    "hyperparameter_search": false
+  },
+  "selection": {
+    "pool": "Current final 2D plus original 360 geometry nominations only",
+    "geometry_admission": "learned table probability strictly exceeds hit and background",
+    "priority": "Same-frame selected 2D support, then independent admitted geometry, then unchanged 2D",
+    "within_geometry": "learned table-versus-best-other margin, not absolute estimated height",
+    "minimum_separation_seconds": 0.08,
+    "exact_2d_when_no_geometry": true,
+    "base_2d_score_used_in_geometry_training": false,
+    "learned_score_combiner": false
+  },
+  "counts": {
+    "geometry_windows": 7574,
+    "videos": 77,
+    "geometry_sources": 6,
+    "full_bags": {
+      "racket_hit": 220,
+      "table_contact": 267
+    },
+    "legal_background": 6074
+  },
+  "folds": [
+    {
+      "fold_id": 0,
+      "held_family": "family_00_14_18_23_24",
+      "held_rows": 4353,
+      "train_bags": {
+        "table_contact": 125,
+        "racket_hit": 99
+      },
+      "train_background": 2539
+    },
+    {
+      "fold_id": 1,
+      "held_family": "family_01_15_16",
+      "held_rows": 1442,
+      "train_bags": {
+        "racket_hit": 163,
+        "table_contact": 194
+      },
+      "train_background": 4958
+    },
+    {
+      "fold_id": 2,
+      "held_family": "family_05",
+      "held_rows": 0,
+      "train_bags": {
+        "racket_hit": 220,
+        "table_contact": 267
+      },
+      "train_background": 6074
+    },
+    {
+      "fold_id": 3,
+      "held_family": "family_06_07_08_12",
+      "held_rows": 830,
+      "train_bags": {
+        "racket_hit": 202,
+        "table_contact": 243
+      },
+      "train_background": 5440
+    },
+    {
+      "fold_id": 4,
+      "held_family": "family_10",
+      "held_rows": 165,
+      "train_bags": {
+        "racket_hit": 213,
+        "table_contact": 258
+      },
+      "train_background": 5954
+    },
+    {
+      "fold_id": 5,
+      "held_family": "family_13",
+      "held_rows": 0,
+      "train_bags": {
+        "racket_hit": 220,
+        "table_contact": 267
+      },
+      "train_background": 6074
+    },
+    {
+      "fold_id": 6,
+      "held_family": "family_17_20",
+      "held_rows": 0,
+      "train_bags": {
+        "racket_hit": 220,
+        "table_contact": 267
+      },
+      "train_background": 6074
+    },
+    {
+      "fold_id": 7,
+      "held_family": "family_19",
+      "held_rows": 147,
+      "train_bags": {
+        "racket_hit": 217,
+        "table_contact": 262
+      },
+      "train_background": 5959
+    },
+    {
+      "fold_id": 8,
+      "held_family": "family_21",
+      "held_rows": 637,
+      "train_bags": {
+        "racket_hit": 206,
+        "table_contact": 253
+      },
+      "train_background": 5520
+    },
+    {
+      "fold_id": 9,
+      "held_family": "family_22",
+      "held_rows": 0,
+      "train_bags": {
+        "racket_hit": 220,
+        "table_contact": 267
+      },
+      "train_background": 6074
+    }
+  ],
+  "input_sha256": {
+    "inventory": "35026d4fc0557e804c2870727d558428d5a2aa16763aa3b897d343012f1b4a8b",
+    "schema": "95f4cd1644c5b7ae5ebc7d6905e1e3b9bd7a551842e91abdcae1e9492b70c21a",
+    "supervision": "f1b847f7f5ac2f6f400b173980f30208fcf5e8f05761e79b173f33014402621f",
+    "folds": "1d7204bce58cdb5f44cb2b60ba83de66bdf14146df476462169566968fe33fc5",
+    "branches": "e7cce6f2cc96b1e665c3a4dd31ded817aac83b06ce640014dc4f2734adedef8d",
+    "nominations": "5ec87d7fbb4ee9cd036d50f908accb7f5bf61832faec977022229b47a4cc763a",
+    "timeline": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "scorer": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "old2d": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "old3d": "0125df98f28126acd0e765ce8ed8994269f058babdca1ace5fe5ee2af6541f30"
+  },
+  "sources": {
+    "experiments\\20261107_geometry_decision_rethink\\code\\train_geometry.py": "2ccccd11974ac1fa0ddc36e87a6d8febb39c5c38f7e67c6d1947af5dbfbe02eb",
+    "experiments\\20261107_geometry_decision_rethink\\versions\\v001\\participant\\pingpang\\participant\\geometry_decision_v001\\model.py": "12d75034d9b1f4e060cf05d096e971a6d17d4c4516bf05dd360b533fe4b392b5",
+    "experiments\\20261105_coverage_aware_events\\code\\train_dense_context.py": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99"
+  },
+  "public15_used": false,
+  "protected33_used": false,
+  "full_runtime_fps": null,
+  "interpretation": "Exploratory repeated-development source-held-out result, not independent blind test. Geometry available in 6 sources; 4 retain 2D. No assumption of calibrated height or probabilities."
+}
