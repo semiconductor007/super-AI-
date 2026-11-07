@@ -1,0 +1,114 @@
+{
+  "schema": "table_confirmation33_fixed.v1",
+  "sealed_utc": "2026-11-07T18:51:35.806178+00:00",
+  "authorization": "User explicitly requests checking the newly trained table model on these33 videos, including accidental deletion of real contacts; fixed evaluation only.",
+  "arms": [
+    "MASKED_GAP existing output",
+    "MASKED_GAP plus fixed full121 table post_gate"
+  ],
+  "fixed_files": {
+    "data_manifest": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/data_manifest.json",
+      "sha256": "1ee92468266d0171ef0424035cbd46ac4052aa030b7d74db578e30b2256bd22a"
+    },
+    "protected_list": {
+      "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+      "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+    },
+    "baseline_predictions": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/server_full_runtime_v001/collection_20261107T081226742867Z/extracted/runs/fixed33_v001/MASKED_GAP/predictions.jsonl",
+      "sha256": "2650713d71d8d9c17c1a9f0b406b903c1662601de5c53a887a077403e4b6fe19"
+    },
+    "baseline_native": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/evaluation_v001/MASKED_GAP/native_events.json",
+      "sha256": "328497aa4f09ff4f0570227e7bef2b211ec0000c1497dc0c6e4d1fee8b39776c"
+    },
+    "baseline_strict": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/evaluation_v001/MASKED_GAP/strict.json",
+      "sha256": "927d7084c5d3143a18ff25d766416d03b2f0353726074b4d8bd6217c4a943729"
+    },
+    "baseline_tolerance40ms": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/evaluation_v001/MASKED_GAP/tolerance40ms.json",
+      "sha256": "38cf76ceeceeea15c498b807aa830f7253c2b91d24ff3a2723abf585b47cad11"
+    },
+    "timeline": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/evaluation/timeline.json",
+      "sha256": "daaacad9dde9ef56175794e901e1df06515df4bcfc83f8bdf0a3d01d51c30c6e"
+    },
+    "scorer": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "prior": {
+      "path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py",
+      "sha256": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9"
+    },
+    "trainer": {
+      "path": "experiments/20261108_table_prior_potential/code/train_table_source.py",
+      "sha256": "35001548904e0bc067459f5ecfb68a9f96c84cb9e4fa1ff8ea153fb4aac76c4d"
+    },
+    "table_weight": {
+      "path": "experiments/20261108_table_prior_potential/runs/server_full_runtime_v001/collection_20261107T184109911707Z/extracted/runs/table_training_v001/training/full121/model_final.pth",
+      "sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01"
+    },
+    "table_membership": {
+      "path": "experiments/20261108_table_prior_potential/runs/server_full_runtime_v001/collection_20261107T184109911707Z/extracted/runs/table_training_v001/training/full121/membership.json",
+      "sha256": "dd3e62d25c17779b0cce4e023e8a83b3a743c23542a1157281a0760e12d34e28"
+    },
+    "table_fit_receipt": {
+      "path": "experiments/20261108_table_prior_potential/runs/server_full_runtime_v001/collection_20261107T184109911707Z/extracted/runs/table_training_v001/training/full121/receipt.json",
+      "sha256": "339d19712b1b7cb7e42f13c30586564a1859e99109aa44b1a7ca8b9b86544b37"
+    }
+  },
+  "input_directory": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/input/native33",
+  "samples_relative_seconds": [
+    0.0,
+    0.48,
+    0.96
+  ],
+  "nearest_pts_tie_tolerance": 1e-12,
+  "image_size": 320,
+  "interpolation": "cv2.INTER_LINEAR",
+  "rgb": true,
+  "table_label": 67,
+  "box_selection": "highest confidence label67; no GT-guided selection",
+  "batch_size": 3,
+  "device": "cpu",
+  "torch_threads": 4,
+  "cv2_threads": 1,
+  "model_initialization": "strict final full121 weights, no fitting",
+  "prior_config": {
+    "enabled": true,
+    "minimum_observations": 3,
+    "confidence_threshold": 0.5,
+    "agreement_iou": 0.5,
+    "padding_at_1080": 20.0,
+    "distance_scale_at_1080": 40.0,
+    "dispersion_multiplier": 2.0,
+    "penalty_strength": 0.8,
+    "minimum_spatial_score": 0.5,
+    "max_video_seconds": 10.0
+  },
+  "duration": "last_pts-first_pts+median_positive_interval; fps_adapter=frame_count/duration",
+  "scoring": {
+    "primary": "strict time interval F1",
+    "diagnostic": "40ms, same existing evaluator",
+    "new_scoring_calls": 2,
+    "baseline_scores": "reuse existing scores",
+    "exact_xy_score": false
+  },
+  "prohibited": [
+    "training or fine-tuning on33",
+    "normalization or threshold fitting",
+    "GT table boxes as predictions",
+    "event-driven patches",
+    "additional candidate search based on33"
+  ],
+  "interpretation": "Historically exposed33 fixed comparison, not fresh blind test or official hidden score; CPU cached postprocessing is not full pipeline FPS",
+  "scope_excludes": [
+    "CHANNEL evaluation",
+    "new public15 evaluation",
+    "server use",
+    "official/default entry changes"
+  ]
+}
