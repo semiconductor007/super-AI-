@@ -1,0 +1,1021 @@
+{
+  "schema": "pose_overlap_runtime.v1",
+  "completed": true,
+  "generated_utc": "2026-11-07T16:24:38.576793+00:00",
+  "run_root": "D:\\mCloudDownload\\experiments\\20261108_pose_overlap_channels\\runs\\server_full_runtime_v001\\collection_20261107T162323678021Z\\extracted\\runs\\overlap_public15_v001",
+  "arms": {
+    "POSE_OLD_A": {
+      "entrypoint": "participant.pose_decode_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.1,
+        "total_sec": 40.8
+      },
+      "inference_fps": 53.9,
+      "including_prepare_fps": 51.69117647058824,
+      "process_wall_seconds": 42.65653500519693,
+      "process_wall_fps": 49.44142790179878,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.6223206277936697,
+        "pose_stage": 8.297082234174013,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.3829778525978327,
+        "pose_calls": 105,
+        "visual_seconds": 4.2386419121176,
+        "head_seconds": 0.2157726064324379
+      },
+      "overlap_component_sums": null,
+      "lifecycle": null,
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "frame_decoder": {
+          "version": "v001",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "reader": "native_sequential_target_rgb",
+          "full_video_rgb_cache": false
+        },
+        "overlap": null
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 42,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2020.64453125,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 41.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_FAST_A": {
+      "entrypoint": "participant.pose_overlap_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.1,
+        "total_sec": 40.7
+      },
+      "inference_fps": 54.0,
+      "including_prepare_fps": 51.81818181818181,
+      "process_wall_seconds": 42.369306951761246,
+      "process_wall_fps": 49.77659895171666,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.683676766231656,
+        "pose_stage": 6.239850740879774,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.7439324501901865,
+        "pose_calls": 105,
+        "visual_seconds": 4.33244451880455,
+        "head_seconds": 0.22363301180303097
+      },
+      "overlap_component_sums": {
+        "producer_decode_seconds": 3.7439324501901865,
+        "consumer_wait_seconds": 1.2367686107754707,
+        "producer_queue_wait_seconds": 1.7919921651482582,
+        "join_seconds": 0.00032510794699192047
+      },
+      "lifecycle": {
+        "all_producers_joined": true,
+        "producer_video_count": 15,
+        "queue_capacity": 1,
+        "application_rgb_frames_bound": 3
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "frame_decoder": {
+          "version": "v001",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "reader": "native_sequential_target_rgb",
+          "full_video_rgb_cache": false
+        },
+        "overlap": {
+          "version": "v001",
+          "queue_capacity": 1,
+          "application_rgb_frames_bound": 3,
+          "decode_owner": "worker",
+          "visual_owner": "main",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall"
+        }
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 41,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2083.19140625,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 54.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_FAST_B": {
+      "entrypoint": "participant.pose_overlap_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.7,
+        "engine_build_sec": 0.0,
+        "infer_sec": 38.8,
+        "total_sec": 40.4
+      },
+      "inference_fps": 54.4,
+      "including_prepare_fps": 52.20297029702971,
+      "process_wall_seconds": 42.20964605547488,
+      "process_wall_fps": 49.96488236902542,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.7051753029227257,
+        "pose_stage": 6.274902438744903,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.513668980449438,
+        "pose_calls": 105,
+        "visual_seconds": 4.415089527145028,
+        "head_seconds": 0.21826989762485027
+      },
+      "overlap_component_sums": {
+        "producer_decode_seconds": 3.513668980449438,
+        "consumer_wait_seconds": 1.1921493001282215,
+        "producer_queue_wait_seconds": 2.0373256281018257,
+        "join_seconds": 0.00035307370126247406
+      },
+      "lifecycle": {
+        "all_producers_joined": true,
+        "producer_video_count": 15,
+        "queue_capacity": 1,
+        "application_rgb_frames_bound": 3
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "frame_decoder": {
+          "version": "v001",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "reader": "native_sequential_target_rgb",
+          "full_video_rgb_cache": false
+        },
+        "overlap": {
+          "version": "v001",
+          "queue_capacity": 1,
+          "application_rgb_frames_bound": 3,
+          "decode_owner": "worker",
+          "visual_owner": "main",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall"
+        }
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 1,
+          "application_rgb_frames_bound": 3,
+          "full_video_rgb_cache": false,
+          "decode_rgb_seconds_semantics": "producer_work_seconds_not_wall",
+          "producer_started": true,
+          "producer_joined": true,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 41,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2078.00390625,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 36.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_OLD_B": {
+      "entrypoint": "participant.pose_decode_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 38.6,
+        "total_sec": 40.0
+      },
+      "inference_fps": 54.7,
+      "including_prepare_fps": 52.725,
+      "process_wall_seconds": 41.85805239714682,
+      "process_wall_fps": 50.384570691200054,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.6878013759851456,
+        "pose_stage": 8.228345714509487,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.289609743282199,
+        "pose_calls": 105,
+        "visual_seconds": 4.274601809680462,
+        "head_seconds": 0.2145635485649109
+      },
+      "overlap_component_sums": null,
+      "lifecycle": null,
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "frame_decoder": {
+          "version": "v001",
+          "thread_type": "FRAME",
+          "thread_count": 4,
+          "reader": "native_sequential_target_rgb",
+          "full_video_rgb_cache": false
+        },
+        "overlap": null
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 41,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2002.0546875,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 43.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    }
+  },
+  "reader_equivalence": {
+    "POSE_OLD_A": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_FAST_A": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_FAST_B": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_OLD_B": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    }
+  },
+  "shared_event_metrics": {
+    "tp": 79,
+    "fp": 20,
+    "fn": 13,
+    "predictions": 101,
+    "valid_gt": 92,
+    "ignored_gt": 12,
+    "ignored_predictions": 2,
+    "precision": 0.797979797979798,
+    "recall": 0.8586956521739131,
+    "f1": 0.8272251308900523
+  },
+  "shared_per_angle": [
+    {
+      "angle": "0度",
+      "n_videos": 5,
+      "tp": 19,
+      "fp": 5,
+      "fn": 2,
+      "predictions": 24,
+      "valid_gt": 21,
+      "ignored_gt": 5,
+      "ignored_predictions": 0,
+      "n_frames": 615,
+      "precision": 0.7916666666666666,
+      "recall": 0.9047619047619048,
+      "f1": 0.8444444444444444,
+      "accuracy_points": 21.11111111111111
+    },
+    {
+      "angle": "45度",
+      "n_videos": 7,
+      "tp": 33,
+      "fp": 12,
+      "fn": 5,
+      "predictions": 45,
+      "valid_gt": 38,
+      "ignored_gt": 3,
+      "ignored_predictions": 0,
+      "n_frames": 904,
+      "precision": 0.7333333333333333,
+      "recall": 0.868421052631579,
+      "f1": 0.7951807228915663,
+      "accuracy_points": 19.879518072289155
+    },
+    {
+      "angle": "90度",
+      "n_videos": 3,
+      "tp": 27,
+      "fp": 3,
+      "fn": 6,
+      "predictions": 32,
+      "valid_gt": 33,
+      "ignored_gt": 4,
+      "ignored_predictions": 2,
+      "n_frames": 590,
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1": 0.8571428571428571,
+      "accuracy_points": 21.428571428571427
+    }
+  ],
+  "accuracy_source": {
+    "reused_previous_byte_identical_output": true,
+    "previous_score_path": "D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\runs\\public_evaluation_v001\\POSE_GAP_A_public_score.json",
+    "previous_score_sha256": "76bbca79a3f4ce3332a8339df1d08c544a4f47b1170ecaef589ca30ea65237f4",
+    "previous_prediction_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185",
+    "event_scoring_runs": 0
+  },
+  "pair_summary": {
+    "POSE_OLD": {
+      "inference_fps": [
+        53.9,
+        54.7
+      ],
+      "inference_seconds": [
+        39.1,
+        38.6
+      ],
+      "pooled_fps_from_rounded_seconds": 54.285714285714285
+    },
+    "POSE_FAST": {
+      "inference_fps": [
+        54.0,
+        54.4
+      ],
+      "inference_seconds": [
+        39.1,
+        38.8
+      ],
+      "pooled_fps_from_rounded_seconds": 54.14634146341463
+    }
+  },
+  "resource_comparison": {
+    "POSE_OLD": {
+      "process_tree_rss_mb_peak": [
+        2020.64453125,
+        2002.0546875
+      ],
+      "device_memory_used_mb_peak": [
+        1933.0,
+        1933.0
+      ],
+      "device_gpu_utilization_percent_peak": [
+        41.0,
+        43.0
+      ]
+    },
+    "POSE_FAST": {
+      "process_tree_rss_mb_peak": [
+        2083.19140625,
+        2078.00390625
+      ],
+      "device_memory_used_mb_peak": [
+        1933.0,
+        1933.0
+      ],
+      "device_gpu_utilization_percent_peak": [
+        54.0,
+        36.0
+      ]
+    }
+  },
+  "evidence_seal": {
+    "path": "D:\\mCloudDownload\\experiments\\20261108_pose_overlap_channels\\runs\\overlap_runtime_evaluation_v001\\input_seal.json",
+    "sha256": "a4ee4dbb287a7857a3b48f6e1551bf9c14c55e06b116e8f615b3e22349b51e9d"
+  },
+  "training_runs": 0,
+  "model_runs": 0,
+  "network_calls": 0,
+  "protected33_used": false,
+  "limitations": [
+    "Exposed public15 local regression; not hidden score or independent generalization.",
+    "Official infer FPS is primary; prepare/process costs are reported separately.",
+    "Two repetitions characterize this batch only; rounded FPS and seconds can differ slightly.",
+    "Serial decode_rgb_seconds is caller decode work; overlap decode_rgb_seconds/producer_decode_seconds is producer work, not elapsed wall.",
+    "Producer decode, queue wait, consumer wait and visual compute overlap; never sum them to infer wall time. pose_stage is the measured stage wall.",
+    "RSS samples cover the process tree; GPU memory/utilization samples cover the device at one-second intervals, not exact allocation maxima."
+  ]
+}

@@ -29,7 +29,7 @@
 
 ## 重现当前候选
 
-2026-11-08[姿态读帧重叠候选](experiments/20261108_pose_overlap_channels/实验记录.md)已完成本地内容/生命周期核验，显式入口`participant.pose_overlap_v001.solution:Solution`在FRAME/4上增加有界目标帧预取，模型与事件判断仍在主线程。136视频1289目标内容/PTS一致，尚无完整实机FPS或采用结论。准备入口`code/prepare_overlap_packet.py`复用上一轮封包及外置权重，资产SHA见`analysis/packet_preparation_v001.json`；实际可用姿态版仍下条pose_decode。并行完成的三通道损失诊断见`analysis/channel_losses_summary_v001.json`，未生成新算法分数。完整缓存、媒体、逐帧结果和ZIP仍不入Git。
+2026-11-08[姿态读帧重叠候选](experiments/20261108_pose_overlap_channels/实验记录.md)已完成公开15 ABBA：串行53.9/54.7、预取54.0/54.4FPS，四次输出和105目标RGB/PTS相同。入口`participant.pose_overlap_v001.solution:Solution`有姿态阶段约2秒局部节省，但完整推理无收益，未采用，已测姿态版仍为pose_decode。准备入口`code/prepare_overlap_packet.py`复用上一轮封包及外置权重，资产SHA见`analysis/packet_preparation_v001.json`；实测、资源与归因边界见`analysis/overlap_runtime_result_v001.json`。三通道损失诊断见`analysis/channel_losses_summary_v001.json`，尚未重训新算法。证据已取回并关闭SSH，完整缓存、媒体、逐帧结果和ZIP不入Git。
 
 2026-11-07[姿态取帧提速与三通道对照](experiments/20261107_pose_decode_channels/实验记录.md)已完成公开15 ABBA实机。入口`participant.pose_decode_v001.solution:Solution`仅替换姿态RGB读帧为FRAME/4，完整推理旧46.0/45.7→新54.1/53.1FPS，四臂105目标RGB/PTS与101输出相同；保持79TP/20FP/13FN，新版本地总分87.4192。姿态分支后续用此入口，优先研发候选仍MASKED_GAP。运行包由本实验`code/prepare_reader_packet.py`复用上一轮packet_v002资产构建，路径/SHA见`analysis/packet_preparation_v001.json`，实机结论见`analysis/reader_runtime_result_v001.json`。三通道替代只完成121来源留出缓存重放，599/156/81、时间F1 83.4843%，未部署或采用；复现依赖固定协议所列原生观测、三通道缓存及旧十折模型，不能用全121部署权重代替。小型结果见`analysis/channel_fallback_summary_v001.json`。媒体、模型、全量帧级记录和ZIP保留外部，服务器任务结束且证据已取回。
 
