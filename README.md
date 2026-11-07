@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-07[姿态＋补漏运行接入](experiments/20261107_pose_gap_runtime/实验记录.md)已完成本地拟合与接入检查，显式入口`participant.pose_gap_v001.solution:Solution`仍待公开15实际效果/速度验证，未替换缺测优先候选。该实验的`code/prepare_runtime_packet.py`从已封存缺测运行包装配独立工程，运行所需姿态预训练权重、部署小头、原二维及缺测权重由`analysis/packet_preparation_v002.json`的路径/SHA关联；正式包为`runs/packet_v002`，媒体、权重、缓存和ZIP不入Git。独立121三通道取证只产诊断证据，不改主链。当前服务器待办见STATUS。
+
 2026-11-07[33段固定七版比较](experiments/20261107_confirmation33_fixed_comparison/实验记录.md)已完成，优先研发候选转为`participant.masked_gap_v001.solution:Solution`，固定DENSE_UNION保留备选。对应运行源在`experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant`，完整代码/模型身份由比较实验`candidates_v001.json`和`analysis/selection_v001.json`关联；媒体、权重与运行包不入Git。33只作固定版本评估取舍，不训练；缺测新增XY仍需验收，未定为最终提交版。旧终版保留强参照，不能忽略其历史训练/验证重叠。另一个[姿态分支](experiments/20261107_pose_event_evidence/实验记录.md)已补齐263帧、完成121全输出来源留出重放，尚未部署或参与33选型。服务器任务已完成、结果已取回；当前以STATUS和两份实验记录中的完成节为准。
 
 2026-11-05[当前帧桌面取证原型](experiments/20261105_current_frame_table/实验记录.md)完成固定10段两臂：125个输出完全一致，但CPU解码＋GPU/TRT下69.3→44.3FPS，134目标仅6可用、旧同帧26处只保住6，无新增覆盖，暂不接入筛选。入口`participant.current_frame_table_v001.solution:Solution`位于该实验`versions/v001/participant/pingpang/participant/`；它只记录事件帧台点与固定strict＋repair几何，不改事件。原GPU批次因7段解码帧数超出原生长度失败，后续CPU批次使用同一只读bundle；两种运行口径分开记录，详见[运行说明](experiments/20261105_current_frame_table/运行说明.md)。外部框架、媒体、原台点与ball/player模型、密集/窗口部署权重的路径/SHA见analysis/packet_preparation_v001.json，实际结果见analysis/table_probe_result_v001.json及analysis/server_execution_v001.json；数据/权重/ZIP不入Git。当前研究候选仍是密集＋窗口，下一步先核固定四帧真实单张/批量输出与原图，尚未实施；服务器任务已完成，33与公开15未用。

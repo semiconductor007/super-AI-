@@ -1,0 +1,90 @@
+{
+  "schema": "pose_gap_deployment.v1",
+  "frozen_utc": "2026-11-07T12:32:07.099498+00:00",
+  "role": "Deployment fit on all original legal development rows; not source-held-out evidence.",
+  "model": {
+    "arm": "trajectory_pose",
+    "parameters": 2123,
+    "classes": [
+      "table_contact",
+      "racket_hit",
+      "background"
+    ]
+  },
+  "training": {
+    "fits": 1,
+    "epochs": 80,
+    "seed": 20261107,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "threads": 2,
+    "interop_threads": 1,
+    "weights": "Each training source equal total mass; within source each physical event or video/320ms background cell equal; duplicate rows share group mass; no class balancing",
+    "background_cell_seconds": 0.32,
+    "loss": "Weighted 3-class cross entropy, minibatch weighted sum scaled by total_training_rows/batch_rows",
+    "checkpoint": "Fixed last epoch",
+    "variants_per_arm": 1
+  },
+  "rows": {
+    "original": 921,
+    "legal_training": 796,
+    "excluded": 125,
+    "additional263_used_for_training": false,
+    "numerical_check_rows": 1184
+  },
+  "normalization": "Original validity-aware trajectory_features.fit_statistics on796 legal rows, unweighted as original implementation; no fitted pose normalization.",
+  "weighting": "Original training_weights: equal total per source, equal group within source, duplicate rows share group mass; no class balancing.",
+  "decision": "Has valid exact-frame pose and p(racket_hit)>0.5; background/empty pose keep.",
+  "numeric_gate": {
+    "probability_absolute_tolerance": 2e-06,
+    "all1184_rejection_decisions_exact": true,
+    "checks": [
+      "Torch versus NumPy",
+      "batch partition",
+      "person permutation",
+      "empty/invalid pose keep",
+      "strict0.5/background keep"
+    ]
+  },
+  "operations": {
+    "fits": 1,
+    "epochs": 80,
+    "public_training": 0,
+    "protected33_used": false,
+    "new_visual_forwards": 0,
+    "new_F1_scoring": 0,
+    "ssh": 0
+  },
+  "inputs_and_sources_sha256": {
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/features.py": "bff55cded7f7de026cbf60a9d37ed315a7abbe8e6f4ae64d8e0f575b1289fa05",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/head.py": "dcd604c8bda654a6b4024d149922cc942cbe2c287682596258af167686a5d20b",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/features.npz": "b8a2b08770ab9529b37333f401aa820b9970f70e57e58179ee7a8373cdb85ace",
+    "experiments/20261107_pose_event_evidence/versions/v001/participant/pingpang/participant/pose_event_v001/model.py": "a7c9562b7189fa4a62452b15deb73f7c06a3ef2817946a4a95253c2bc670978d",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/candidates.py": "606d2d761f24314aed0219c064711f5de074f0d6c6c7dfef7181bf72e05ff2f8",
+    "experiments/20261107_pose_gap_runtime/code/fit_pose_deployment.py": "a7a68624a404c29aa2f59f6ce44c868f100ee44b13da86ec6f37599b101a71bd",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/runtime.py": "89226bd599cb243f970c32540c3f9868ba3b08b48e26ff8d6cfe9f866acd2701",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/folds.json": "724b8893c9c7ea5bf25c8b77a295b82d78637048d23d4728a8d69cd476136c5b",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/persons.jsonl": "1beb972020d723cb9f730791accd4c0a23f2ce8dee1f4eefca7f8dce0b9a9736",
+    "experiments/20261107_pose_event_evidence/analysis/dataset_inventory_v001.json": "bad83607cb470db3f20fef57fa98cd5f5181ca07c17c5192eb81a137dbe0a42f",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/__init__.py": "68577498f97fa87ed57d42328f0f4ef3439e8ab02c8c3f3a7e374dd58e769e55",
+    "experiments/20261107_pose_event_evidence/runs/server_missing_pose_v001/extracted/runs/probe_v001/pose_outputs.jsonl": "9103cbe9caa8f9bdc92a777ddf9d871170d6f8bbcbc5cf8bf57f9e286e1d3883",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/summary44.npz": "faec42aa55ea49ea4deb1a876aca269d593842b46580f9dd598f8b81e9a7382c",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/extended_pose_index.json": "0627de11505b2fa7ade0adcce84f41ee769f7179dafe5dfe57f8d900578082f1",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261107_pose_event_evidence/versions/v001/participant/pingpang/participant/pose_event_v001/features.py": "bff55cded7f7de026cbf60a9d37ed315a7abbe8e6f4ae64d8e0f575b1289fa05",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/index.jsonl": "0054d0b643f07c35329cb81400e8897208c662a30fe5dbcdf7c7583430cf0c63",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/input_seal.json": "dc89adb64249418a43942dd5903fcae64740c04fc8658414f5c39e51d5aef541",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/model.py": "49d2eaac5cb75f61cbcfd70d6404c56f6f0d6150beb14b81278a3107c9fc395e",
+    "experiments/20261105_coverage_aware_events/code/train_dense_context.py": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261107_pose_event_evidence/code/train_evaluate.py": "112a78be7b5e0e54cc5dee33574978e87fed9158523ec80a5735e3ff1d4cf681",
+    "experiments/20261107_pose_event_evidence/protocol_v001.json": "4807c634c847d679b8a48f4fa2b188ebe04ed69af5122f1452c23e8316bb65ed"
+  }
+}

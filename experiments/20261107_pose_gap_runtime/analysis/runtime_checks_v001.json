@@ -1,0 +1,112 @@
+{
+  "schema": "pose_gap_runtime_checks.v1",
+  "passed": true,
+  "adapter": {
+    "video_id": "00_001",
+    "candidates": 177,
+    "build_calls": 1,
+    "exact_reference": true,
+    "exact_saved_summary44": true,
+    "shared_same_array": true
+  },
+  "cached_integration": {
+    "videos": 121,
+    "parent_events": 799,
+    "original_events": 763,
+    "rejected": 43,
+    "output_events": 756,
+    "exact_frozen_output_all_fields": true,
+    "gap_events": 36,
+    "gap_all_fields_unchanged": true,
+    "background_kept": 85,
+    "invalid_pose_kept": 0,
+    "gap_before_pose": true,
+    "synthetic_empty_pose_all_parent_events_kept": true,
+    "no_readmission_after_pose": true,
+    "aba_same_events": true,
+    "empty_video": "00_003",
+    "empty_no_decode_or_model_calls": true,
+    "calls_first_pass": {
+      "build_calls": 121,
+      "visual_calls": 763,
+      "head_calls": 763,
+      "reads": 763,
+      "phase": "gap_complete"
+    }
+  },
+  "visual_source": {
+    "constructor_defaults_exact": true,
+    "default_count": 30,
+    "frozen_bn_and_eps_zero_source": true,
+    "preprocessing_source": true
+  },
+  "native_rgb": {
+    "passed": true,
+    "frames": [
+      {
+        "video_id": "00_001",
+        "frame_id": 44,
+        "pts_seconds": 1.76,
+        "rgb_sha256": "9da02edfb48df1be9cf206d85a154a602f787c956a2ba59263a9f2aeba48bb8d",
+        "cached_rgb_equal": true
+      },
+      {
+        "video_id": "00_001",
+        "frame_id": 58,
+        "pts_seconds": 2.32,
+        "rgb_sha256": "2976af91a4f094ba2f6141177d8bade843546b3494751d6e822b607563026cab",
+        "cached_rgb_equal": true
+      },
+      {
+        "video_id": "00_001",
+        "frame_id": 83,
+        "pts_seconds": 3.32,
+        "rgb_sha256": "fb1736ada9676486512c8565fc67129e62d9c77842629cada588ed2e0a293087",
+        "cached_rgb_equal": true
+      }
+    ],
+    "empty_no_decode": true,
+    "rgb_backend": "CPU PyAV RGB24; not NVDEC equivalence"
+  },
+  "lifecycle": {
+    "inherits_parent_reset_finish": true,
+    "per_video_cache_replaced": true
+  },
+  "boundaries": {
+    "real_model_forwards": 0,
+    "training": 0,
+    "scoring": 0,
+    "ssh": 0,
+    "confirmation33_read": false,
+    "fake_head_uses_frozen_oof": true,
+    "real_cuda_visual_validation": "not performed",
+    "rgb_equivalence": "three cached CPU RGB frames only; not arbitrary decoder equivalence"
+  },
+  "input_sha256": {
+    "experiments/20261107_pose_gap_runtime/code/check_pose_runtime.py": "ce0a165df8fe61e6214a2e4c7f7a1274f02af61f49598305572b02dd3b73e959",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/runtime.py": "6442c40b16ed5d9a13deb7f05f077c27abad9f80976a1e109eb3739ec55fb40f",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/visual.py": "83b33f0c7d8979e758b1e25777efd7672858f45c37585718e500b470e49f3152",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/solution.py": "d961a11a1781ad55715b5158802952a1de29a03b1a683a44c04fc4a393d4eb29",
+    "experiments/20261103_pose_evidence_probe/code/pose_probe.py": "3d3a2d029ae10e17ab0966eab1500211a6205b4ddc6a680c859e0aa3797451f7",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_preparation_v001/inputs_v001.json": "5553211e7462c3f5e5dda8ecbd6f0b92df34f715a3511c26562ed3fc04d6d279",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/predictions.json": "1991ce10cb2b1fc327a56a64c8216437cc97c36e9c533ba2d5a03572b6fb468f",
+    "experiments/20261107_gap_coordinate_frontend/runs/pose_gap_v001/predictions.json": "c901b6284d1a782eb612a5e5f453a5971b19c1aee903c2922977aad401ee425a",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/features.npz": "b8a2b08770ab9529b37333f401aa820b9970f70e57e58179ee7a8373cdb85ace",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/candidates.jsonl": "e0dbd1d60404107e3afcc70c255a30fb046daafdbdfc84631dbd31be578c6e43",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/extended_pose_index.json": "0627de11505b2fa7ade0adcce84f41ee769f7179dafe5dfe57f8d900578082f1",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/trajectory_pose_combined_probabilities.npy": "32bc803deca1d067d81f53c9e0d73a998165ffad4482874e084b6b2ea169a443",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/has_valid_pose.npy": "1b195291cb4af4b7c671bda1a56792a716e43e81d037db1ef50e4e72f264eefe",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/persons.jsonl": "1beb972020d723cb9f730791accd4c0a23f2ce8dee1f4eefca7f8dce0b9a9736",
+    "experiments/20261107_pose_event_evidence/runs/server_missing_pose_v001/extracted/runs/probe_v001/pose_outputs.jsonl": "9103cbe9caa8f9bdc92a777ddf9d871170d6f8bbcbc5cf8bf57f9e286e1d3883"
+  },
+  "source_sha256": {
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/features.py": "bff55cded7f7de026cbf60a9d37ed315a7abbe8e6f4ae64d8e0f575b1289fa05",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/head.py": "3df73817555ba7ac3270333dac1d47a4ab91dbf74f0a6280304211bfc550b689",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/runtime.py": "6442c40b16ed5d9a13deb7f05f077c27abad9f80976a1e109eb3739ec55fb40f",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/solution.py": "d961a11a1781ad55715b5158802952a1de29a03b1a683a44c04fc4a393d4eb29",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/visual.py": "83b33f0c7d8979e758b1e25777efd7672858f45c37585718e500b470e49f3152"
+  }
+}

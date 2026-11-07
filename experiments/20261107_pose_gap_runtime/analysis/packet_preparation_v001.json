@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\runs\\packet_v001\\pose_gap_runtime_and_channels_v001.zip",
+  "archive_bytes": 58894905,
+  "archive_sha256": "1d571ea7275c6a723d048c297bda624a020297d232b22ed91156095ac3523be5",
+  "files": 212,
+  "external_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+      "bytes": 237034793,
+      "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+      "server_source": "/mnt/storage/experiments/20261107_pose_event_evidence/server_batches/missing_pose_v001/weights/keypointrcnn_resnet50_fpn_coco-fc266e95.pth"
+    }
+  ],
+  "payload_manifest_sha256": "7f2125d7b124afa5f9cc1c03bf3132f9e4afdc7ad89e333870330da79827b570",
+  "plan_sha256": "9f8072625820a92e1906ef712b9cccad411a64aaaaee8c3e13ca231eef2dbcf6",
+  "server_base": "/mnt/storage/experiments/20261107_pose_gap_runtime/server_batches/runtime_and_channels_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_pose_gap_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/runtime_and_channels_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "source_sha256": {
+    "experiments/20261107_pose_gap_runtime/code/prepare_runtime_packet.py": "6c3eda352b79074d7555af0d18e4fabe9ec4c061eef362530a8341c704680b17",
+    "experiments/20261107_pose_gap_runtime/code/server_pose_gap_batch.py": "2f7c13b32a8c57d04d5bb7444858161717dffd93e8ecf5c866e49362e7d2cdc4",
+    "experiments/20261107_pose_gap_runtime/code/pose_runtime_transport.py": "98c7ced25c1fa5b7a287a79fbdbb88751e9b801a09bbf2a9d0700ddcd0192814"
+  },
+  "runtime_replay_receipt_sha256": "b0ea62208b679e20c9017552ccf10fc6381738de99a4b1cb837233e0dec34523",
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "local_plan_only_exit_code": 0
+}

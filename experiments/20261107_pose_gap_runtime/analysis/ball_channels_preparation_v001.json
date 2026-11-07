@@ -1,0 +1,74 @@
+{
+  "prepared": true,
+  "actual_model_forwards": 0,
+  "ssh_calls": 0,
+  "training_runs": 0,
+  "plan_sha256": "16234e8b6aa4498b0e6870340f5b4b0b2a0bc377a60bcf9bb0ca437f08aaaaee",
+  "checks": {
+    "passed": true,
+    "checks": 4,
+    "native_nonuniform_pts_and_channel_mapping": true,
+    "real_tail_without_extra_forward": true,
+    "original_detector_preprocess_and_ch1_exact": true,
+    "duration_independent_heatmap_bound": true,
+    "neural_model_forwards": 0,
+    "peak_pending_heatmap_targets": 3
+  },
+  "metadata_bytes": 1627692,
+  "prepared_files": [
+    "data/ball_channels_plan.json",
+    "data/ball_channels_videos.json",
+    "data/ball_channels_historical.jsonl"
+  ],
+  "runtime_additions": [
+    {
+      "destination": "participant/ball_channel_probe_v001/__init__.py",
+      "workspace_source": "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/__init__.py",
+      "sha256": "d0355b2c52a267f4fc9f81d8cc792a55911f8e6b781e03d1cf507df50d39cdb0"
+    },
+    {
+      "destination": "participant/ball_channel_probe_v001/stream.py",
+      "workspace_source": "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/stream.py",
+      "sha256": "b4e9a806c6b9e4742b8076db325b65155089a4d10af2ba1c3e101812ed58338a"
+    },
+    {
+      "destination": "participant/ball_components_v001/decoder.py",
+      "workspace_source": "experiments/20261107_gap_coordinate_frontend/versions/v001/participant/pingpang/participant/ball_components_v001/decoder.py",
+      "sha256": "7af2ba70e73cbdd7ec86b19904933dbcc2b224077f189ed9dbf53fba4bc2d099"
+    }
+  ],
+  "external_models": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/versions/v001/participant/pingpang/participant/weights/ball.onnx",
+    "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+  },
+  "engine": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a"
+  },
+  "runner": {
+    "script": "code/probe_ball_channels.py",
+    "arguments": [
+      "--plan",
+      "data/ball_channels_plan.json",
+      "--project",
+      "version/participant/pingpang",
+      "--output",
+      "runs/ball_channels_v001"
+    ],
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "0"
+    },
+    "timeout_seconds": 900,
+    "need_existing_outer_background_launcher": true,
+    "no_internal_ssh_or_preflight": true
+  },
+  "source_sha256": {
+    "experiments/20261107_pose_gap_runtime/code/prepare_ball_channels.py": "e680b770b744be84d3c9f263cade45899cd82f497c55acb9b27be9e23791a815",
+    "experiments/20261107_pose_gap_runtime/code/probe_ball_channels.py": "54f887a1752fe88a5a87fd532e3895ec2464151a5b0b5c218e66a15f6872f4bd",
+    "experiments/20261107_pose_gap_runtime/tests/check_ball_channels.py": "d9a230de03cc864b7cb486cc42d3b0c4d5ac19d0b2ad0383a38d4dd20a136600",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/__init__.py": "d0355b2c52a267f4fc9f81d8cc792a55911f8e6b781e03d1cf507df50d39cdb0",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/stream.py": "b4e9a806c6b9e4742b8076db325b65155089a4d10af2ba1c3e101812ed58338a",
+    "experiments/20261107_gap_coordinate_frontend/versions/v001/participant/pingpang/participant/ball_components_v001/decoder.py": "7af2ba70e73cbdd7ec86b19904933dbcc2b224077f189ed9dbf53fba4bc2d099"
+  }
+}

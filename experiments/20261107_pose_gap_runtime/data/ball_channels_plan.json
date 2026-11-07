@@ -1,0 +1,111 @@
+{
+  "schema": "native121_ball_channels_probe_v001",
+  "created_at": "2026-11-07T12:34:47.052459+00:00",
+  "scope": "121 development originals, no labels or33 material",
+  "videos": 121,
+  "frames": 19778,
+  "decoder": "PyAV CPU RGB, same to_ndarray rgb24 operation as official iter_frames_cpu, plus native PTS checks",
+  "input_root": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/input/native121",
+  "engine": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a"
+  },
+  "onnx": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/versions/v001/participant/pingpang/participant/weights/ball.onnx",
+    "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+  },
+  "local_inputs": {
+    "videos": {
+      "path": "ball_channels_videos.json",
+      "sha256": "f0b43824cd95a14b21c5098e5e40501de2fd9cd687b18da7d66b6f90b219b73b"
+    },
+    "historical_observations": {
+      "path": "ball_channels_historical.jsonl",
+      "sha256": "7890a6b6393c056aa88267ab79d97c8a0123d106efd80a1529e6e3d34f3c320a"
+    }
+  },
+  "source_inputs_sha256": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb"
+  },
+  "official_runtime_sha256": {
+    "participant/ball_detector.py": "212c050ba2701fc33085eacb532be9a5eb286736a3dc454d0c3b1d391d62bd3b",
+    "core/trt.py": "e68d2c4572981de0187909e6b5559038362a8a31b44c65ca26cdfbfb30fb66ae"
+  },
+  "probe_runtime_sha256": {
+    "participant/ball_channel_probe_v001/__init__.py": "d0355b2c52a267f4fc9f81d8cc792a55911f8e6b781e03d1cf507df50d39cdb0",
+    "participant/ball_channel_probe_v001/stream.py": "b4e9a806c6b9e4742b8076db325b65155089a4d10af2ba1c3e101812ed58338a",
+    "participant/ball_components_v001/decoder.py": "7af2ba70e73cbdd7ec86b19904933dbcc2b224077f189ed9dbf53fba4bc2d099"
+  },
+  "required_runtime_additions": [
+    {
+      "destination": "participant/ball_channel_probe_v001/__init__.py",
+      "workspace_source": "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/__init__.py",
+      "sha256": "d0355b2c52a267f4fc9f81d8cc792a55911f8e6b781e03d1cf507df50d39cdb0"
+    },
+    {
+      "destination": "participant/ball_channel_probe_v001/stream.py",
+      "workspace_source": "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/ball_channel_probe_v001/stream.py",
+      "sha256": "b4e9a806c6b9e4742b8076db325b65155089a4d10af2ba1c3e101812ed58338a"
+    },
+    {
+      "destination": "participant/ball_components_v001/decoder.py",
+      "workspace_source": "experiments/20261107_gap_coordinate_frontend/versions/v001/participant/pingpang/participant/ball_components_v001/decoder.py",
+      "sha256": "7af2ba70e73cbdd7ec86b19904933dbcc2b224077f189ed9dbf53fba4bc2d099"
+    }
+  ],
+  "runner": {
+    "script": "code/probe_ball_channels.py",
+    "arguments": [
+      "--plan",
+      "data/ball_channels_plan.json",
+      "--project",
+      "version/participant/pingpang",
+      "--output",
+      "runs/ball_channels_v001"
+    ],
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "0"
+    },
+    "timeout_seconds": 900,
+    "need_existing_outer_background_launcher": true,
+    "no_internal_ssh_or_preflight": true
+  },
+  "fixed_hypothesis": {
+    "threshold": 0.7,
+    "connectivity": 8,
+    "per_window_channel_targets": [
+      "i-2",
+      "i-1",
+      "i"
+    ],
+    "per_native_frame": "equal-weight mean of all available already-computed channel heatmaps",
+    "mean_precision": "float64 accumulation and division",
+    "normalized_time_inputs": false,
+    "padding_target_frames": "excluded",
+    "windows_with_padded_context": "retained and explicitly marked",
+    "final_two_frames": "2 and1 available windows, no extra model forward or synthetic frame",
+    "max_pending_heatmap_targets": 3,
+    "raw_heatmap_files_saved": 0
+  },
+  "checks": {
+    "passed": true,
+    "checks": 4,
+    "native_nonuniform_pts_and_channel_mapping": true,
+    "real_tail_without_extra_forward": true,
+    "original_detector_preprocess_and_ch1_exact": true,
+    "duration_independent_heatmap_bound": true,
+    "neural_model_forwards": 0,
+    "peak_pending_heatmap_targets": 3
+  },
+  "execution_completed": false,
+  "boundaries": [
+    "No GT, event scoring, training, threshold sweep or main-chain changes.",
+    "Existing weights/engine and native videos are external same-hash references; no videos or weights repackaged.",
+    "Mean heatmap is a diagnostic arm; higher detection counts are not proof of accuracy.",
+    "Cross-run ch1 differences versus existing121 observations must be reported.",
+    "Official runtime resource/integrity/environment checks belong to the existing outer batch."
+  ]
+}

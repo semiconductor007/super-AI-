@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-11-07T12:32:35.171864+00:00",
+  "pid": 146516,
+  "command": [
+    "experiments/20261107_pose_gap_runtime/code/fit_pose_deployment.py"
+  ],
+  "exit_code": 1,
+  "completed": false,
+  "error": "Traceback (most recent call last):\n  File \"D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\code\\fit_pose_deployment.py\", line 171, in main\n    try:execute(run);status.update(completed=True,exit_code=0)\n  File \"D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\code\\fit_pose_deployment.py\", line 150, in execute\n    zero=head.predict(np.zeros((0,44)),[],[]);assert zero['probabilities'].shape==(0,3)\n  File \"D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\versions\\v001\\participant\\pingpang\\participant\\pose_gap_v001\\head.py\", line 56, in predict\n    return self.predict_features(summary44,x,w)\n  File \"D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\versions\\v001\\participant\\pingpang\\participant\\pose_gap_v001\\head.py\", line 39, in predict_features\n    z=trajectory_features.transform(summary,self.normalization)\n  File \"D:\\mCloudDownload\\experiments\\20261105_coverage_aware_events\\versions\\v001\\participant\\pingpang\\participant\\event_decision_v001\\trajectory_features.py\", line 76, in transform\n    base = original.transform(features[:, :27], statistics['base'], 'mlp')\n  File \"D:\\mCloudDownload\\experiments\\20261105_coverage_aware_events\\versions\\v001\\participant\\pingpang\\participant\\event_decision_v001\\normalization.py\", line 41, in transform\n    x = validate(features, kind).astype(np.float64, copy=True)\n  File \"D:\\mCloudDownload\\experiments\\20261105_coverage_aware_events\\versions\\v001\\participant\\pingpang\\participant\\event_decision_v001\\normalization.py\", line 13, in validate\n    raise ValueError(\"Unexpected head feature shape/kind\")\nValueError: Unexpected head feature shape/kind\n",
+  "ended_utc": "2026-11-07T12:32:47.733248+00:00",
+  "wall_seconds": 12.561466700019082
+}
