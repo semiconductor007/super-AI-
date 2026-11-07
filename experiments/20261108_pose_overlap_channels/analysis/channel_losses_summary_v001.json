@@ -1,0 +1,271 @@
+{
+  "schema": "channel_losses_review.v1",
+  "completed": true,
+  "scope": "Nine saved non-gap losses from the frozen 2026-11-07 comparison; 8 development121 videos only",
+  "execution": {
+    "events": 9,
+    "videos": 8,
+    "deterministic_window_builds": 32,
+    "model_forwards": 0,
+    "new_scores": 0,
+    "training": 0,
+    "media_decodes": 0,
+    "ssh_connections": 0,
+    "public15": false,
+    "protected33": false,
+    "new_gt_read": false,
+    "labels": "Unchanged intervals copied from the already saved event review"
+  },
+  "stage_counts": {
+    "window_presence_or_location_before_spacing": 3,
+    "dense_classification_rejection": 3,
+    "final_union_conflict_selection": 1,
+    "window_candidate_eligibility_removed": 1,
+    "dense_rejection_or_within_branch_competition": 1
+  },
+  "common_findings": {
+    "original_center_coordinates_preserved": 9,
+    "dense_candidate_retained": 9,
+    "original_window_winners_losing_window_eligibility": 1,
+    "final_fusion_caused_losses": 1,
+    "interpretation": "Preserving old reliable observations does not preserve old event decisions: filling gaps changes upstream anchors, sparse-window eligibility, context support and relative event rewards. This is not one common 10-frame/80 ms failure."
+  },
+  "inference_rule": "For the existing maximum-sum positive-reward 80 ms selector, an eligible positive candidate with no selected event within the exclusion interval could be added to improve the optimum. Thus absence without any conflicting survivor rules out spacing as its cause. This localizes dense losses to the class gate, and window losses to presence/location before spacing; it does not reconstruct unsaved numeric logits.",
+  "limitations": [
+    "Per-candidate dense probabilities and all window presence/location logits were not saved in the original replay; no new forward was run to fill that gap.",
+    "Deterministic window-range changes are observed input differences, not a quantified causal contribution to model logits.",
+    "No raw image reviewed here. Event loss cannot be equated with a wrong replacement ball coordinate.",
+    "New candidate competition in 19_005 remains possible, not proven; original-class rejection also fits the saved outputs."
+  ],
+  "events": [
+    {
+      "event_id": "REUSE_01_001_E0002_B02",
+      "video_id": "01_001",
+      "original_frame": 63,
+      "original_branch": "window",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "new_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": true,
+      "loss_stage": "window_presence_or_location_before_spacing",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Original candidate remains available and no selected window event conflicts within 80 ms. It must fail to become a positive window winner before spacing (presence rejection or another conditional-location winner); saved outputs cannot distinguish these two."
+    },
+    {
+      "event_id": "REUSE_05_001_E0008_B05",
+      "video_id": "05_001",
+      "original_frame": 140,
+      "original_branch": "window",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "new_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": true,
+      "loss_stage": "window_presence_or_location_before_spacing",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Original candidate remains available and no selected window event conflicts within 80 ms. It must fail to become a positive window winner before spacing (presence rejection or another conditional-location winner); saved outputs cannot distinguish these two."
+    },
+    {
+      "event_id": "REUSE_12_001_E0002_B02",
+      "video_id": "12_001",
+      "original_frame": 21,
+      "original_branch": "dense",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "dense_native_confident"
+      ],
+      "new_sources": [
+        "dense_native_confident"
+      ],
+      "old_window_eligible": false,
+      "new_window_eligible": false,
+      "loss_stage": "dense_classification_rejection",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Candidate remains but no selected dense event lies within 80 ms. A positive eligible candidate could otherwise be added to the maximum-reward set, so temporal competition cannot explain omission. Its new contact score does not beat both non-contact scores. Numeric logits were not saved."
+    },
+    {
+      "event_id": "REUSE_14_001_E0002_B02",
+      "video_id": "14_001",
+      "original_frame": 60,
+      "original_branch": "dense",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "e03_R12"
+      ],
+      "new_sources": [
+        "dense_native_confident"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": false,
+      "loss_stage": "dense_classification_rejection",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Candidate remains but no selected dense event lies within 80 ms. A positive eligible candidate could otherwise be added to the maximum-reward set, so temporal competition cannot explain omission. Its new contact score does not beat both non-contact scores. Numeric logits were not saved."
+    },
+    {
+      "event_id": "REUSE_14_006_E0016_B09",
+      "video_id": "14_006",
+      "original_frame": 147,
+      "original_branch": "window",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "localization_support",
+        "p1_precooldown"
+      ],
+      "new_sources": [
+        "localization_support",
+        "p1_precooldown"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": true,
+      "loss_stage": "final_union_conflict_selection",
+      "certainty": "confirmed",
+      "finding": "An expert still emits a frame inside the unchanged GT interval; final union drops it."
+    },
+    {
+      "event_id": "REUSE_16_003_E0000_B01",
+      "video_id": "16_003",
+      "original_frame": 2,
+      "original_branch": "window",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "new_sources": [
+        "localization_support",
+        "p1_precooldown"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": true,
+      "loss_stage": "window_presence_or_location_before_spacing",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Original candidate remains available and no selected window event conflicts within 80 ms. It must fail to become a positive window winner before spacing (presence rejection or another conditional-location winner); saved outputs cannot distinguish these two."
+    },
+    {
+      "event_id": "REUSE_16_003_E0004_B03",
+      "video_id": "16_003",
+      "original_frame": 25,
+      "original_branch": "window",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "localization_support"
+      ],
+      "new_sources": [
+        "dense_native_confident"
+      ],
+      "old_window_eligible": true,
+      "new_window_eligible": false,
+      "loss_stage": "window_candidate_eligibility_removed",
+      "certainty": "confirmed",
+      "finding": "Original frame remains in dense pool but has only dense_native_confident origin; the window branch excludes it."
+    },
+    {
+      "event_id": "REUSE_19_002_E0001_B01",
+      "video_id": "19_002",
+      "original_frame": 13,
+      "original_branch": "dense",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "dense_native_confident"
+      ],
+      "new_sources": [
+        "dense_native_confident"
+      ],
+      "old_window_eligible": false,
+      "new_window_eligible": false,
+      "loss_stage": "dense_classification_rejection",
+      "certainty": "inferred_from_exact_selection_invariant",
+      "finding": "Candidate remains but no selected dense event lies within 80 ms. A positive eligible candidate could otherwise be added to the maximum-reward set, so temporal competition cannot explain omission. Its new contact score does not beat both non-contact scores. Numeric logits were not saved."
+    },
+    {
+      "event_id": "REUSE_19_005_E0000_B01",
+      "video_id": "19_005",
+      "original_frame": 1,
+      "original_branch": "dense",
+      "original_center_unchanged": true,
+      "candidate_retained": true,
+      "old_sources": [
+        "dense_native_confident"
+      ],
+      "new_sources": [
+        "e03_R12",
+        "p1_precooldown"
+      ],
+      "old_window_eligible": false,
+      "new_window_eligible": true,
+      "loss_stage": "dense_rejection_or_within_branch_competition",
+      "certainty": "unresolved_between_two_mechanisms",
+      "finding": "A newly replaced neighboring frame is selected inside the 80 ms exclusion interval. Old-frame classification rejection and within-branch competition are both compatible because its new raw probability was not saved."
+    }
+  ],
+  "full_report": {
+    "path": "experiments/20261108_pose_overlap_channels/analysis/channel_losses_review_v001.json",
+    "sha256": "3d18ecd4045f3ed994001b444aa4ede4a21ba2c3dc209a9fb9c5527d224d13c2"
+  },
+  "input_source_sha256": {
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/dense_context_v001/candidates.py": "72340e4658a067d945a7151ded61122e1922abaf4212c2ea0492a21affe00d32",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/dense_context_v001/union_runtime.py": "234f9fded21d609cf44a5b7be712b123a342edaa1d65743c809a08899a8e8dbe",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_union_v001/runtime.py": "a4ba71bf66ba2fcb671f39d39f7e529a5cdbe1ead203dab5e78205802cab4b1c",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_window_v001/selection.py": "bc1d4945c532a3bee5d30545e72f3a707ede8e76e0a55cd8344d5ea9fc0125a2",
+    "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_window_v001/windows.py": "613d71a648ca187d6af792bce652fd4e32295325f2493cb969e9e35db4acaf0f",
+    "experiments/20261107_pose_decode_channels/analysis/channel_fallback_review_v001.json": "c47479575379b8883d87c90d1b1b199dad8734a5b2d6ba6021f8a49491de8c50",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/01_001/candidate_pool.json": "4423ffa4ac2d54299025639b21e1671d972164625bb5e5e3ce93e634d9692ccb",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/01_001/expert_events.json": "b6dae297b4bae1e456dd9f4a642322232e012d248645bbbe6aec936b16edcef1",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/05_001/candidate_pool.json": "d5d642d43ea225107956d89ff32af2009761230c7bd1a5f7a2f867a41d5e9721",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/05_001/expert_events.json": "97892ad2665a9751607ba58e31c084e6af1a444bb192b1b061a03c5694d397f5",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/12_001/candidate_pool.json": "736a1a70434ab2f2ea3c97bc688b3e873f68011d5b7b21fd9e2a6476d65b30d0",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/12_001/expert_events.json": "c9809e89ea67293ebd88928610185c4145256fe2db684dfb6700de29244f2b65",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/14_001/candidate_pool.json": "012a9e5909ed950441347409cf2d5cc8bb951a305b54f53c15854694dbc53d2b",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/14_001/expert_events.json": "893aef75f7ec63887f7fb8ef31b2e3f01032173db1bceb4241fe151ed8848449",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/14_006/candidate_pool.json": "e8e4a6c870eeef2ffcf2d118184159485098f331e85d7decfed2250ef71bbcc7",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/14_006/expert_events.json": "8b7473055dca7f3232c7fe23dbbe2c1acb24047289c963d8a085ec2357fbc026",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/16_003/candidate_pool.json": "bf28d17b403f3b99cd5e6de76b51347ad5efd2bb3c444fd05e190892c242a17e",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/16_003/expert_events.json": "4da40c748a44c91f1ff2e6291fb5127a2b9a8015920477213defb5a2f30e352b",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/19_002/candidate_pool.json": "bd20e4238e2bfa3d8571a156f6952855ac316daded4116439a0b035e9bcb7078",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/19_002/expert_events.json": "27c7ca93198eff9f055c20333da67bcbd3629f9bcd5f473d21ac4902cd916c6b",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/19_005/candidate_pool.json": "75b90908108a91ef7df4c4327fe779cce7df392be6c83f01935b26e89df184da",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/fixed_channel_fallback/19_005/expert_events.json": "905479b7ab44b1dbb3301affa7b8cf1915c0245242806507766718acc1523471",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/01_001/candidate_pool.json": "03dd6c953a70c6110b01b6a1a0583c06b1e6c50256a0b9d18eb825f1304c6157",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/01_001/expert_events.json": "88300b7ec2e3f9c46375a7b1ee67af10f69972fd7c28b593fb00913af3e2b92f",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/05_001/candidate_pool.json": "acddbe4e75b22cc58ccc5714601607aeffb3683205cb679896000f2edfd7d40e",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/05_001/expert_events.json": "95ed5734a2c703961228b69ca83bdb1d095b12bc74ac5bf7bb65a48aee15f2e0",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/12_001/candidate_pool.json": "92067e711dc953e64ebf5add02e71f46ef1b1891e622ada5300787a48b3e62c5",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/12_001/expert_events.json": "5329a857534d7607f741498acf1e795367127256e72d9e7225c99a4621803f65",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/14_001/candidate_pool.json": "d800f54c9cce32536aea025cfd6d82af0054afbe04f72cb9f79c8f0a241b7f32",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/14_001/expert_events.json": "17f1585d44b0b755981265397232d132bba1a5415b692d6a4dca76c28b1c77e5",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/14_006/candidate_pool.json": "72e6220a4330e0847b5ba981719b92679eb4732a682868d7e057c59d25da9b1b",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/14_006/expert_events.json": "7dcc5e56353301f793776b895039d92b1aa1dc9b28fa2450699ba072887b75a1",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/16_003/candidate_pool.json": "ad3bb084cebebd250afa1a332a0221e84537256b3381f3d5886a033932e0bce1",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/16_003/expert_events.json": "070720f4398256f61e18073b0ae0f779ec2e5084536b7316055185235a303f0b",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/19_002/candidate_pool.json": "15061e4d2acf08454a49291e6e37d0062f1ca273252f8a1c0cee280251394187",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/19_002/expert_events.json": "462b522aa45372fb643fd38786713291e4dcbe73eb7be458cded7f2f182b5966",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/19_005/candidate_pool.json": "2ae6c66e1d54db22fb8f98272a5b20ff5743357504c3310a55fd931dff3e9f0e",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/original_ch1/19_005/expert_events.json": "a3e81b949e347c30177e3680b9cf61f4c592bc7db5af81521cbd52981b72a8ba",
+    "experiments/20261107_pose_decode_channels/runs/channel_fallback_replay_v001/replacements.json": "4ffbc1b7600d473eed56fd527724045c423f8c0b04e40d9c5817bef305fdf990",
+    "experiments/20261108_pose_overlap_channels/code/review_channel_losses.py": "ac6c9bf56ba490ca6e0ad568b6cee9754080aca10b850f4e9da02a9bef17d92a"
+  }
+}

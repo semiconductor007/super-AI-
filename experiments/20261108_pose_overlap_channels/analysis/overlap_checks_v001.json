@@ -1,0 +1,50 @@
+{
+  "schema": "pose_overlap_checks.v1",
+  "completed": true,
+  "passed": true,
+  "started_utc": "2026-11-07T16:10:06.976122+00:00",
+  "model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh_calls": 0,
+  "protected33_used": false,
+  "performance_claim": false,
+  "source_sha256": {
+    "experiments/20261108_pose_overlap_channels/versions/v001/participant/pingpang/participant/pose_overlap_v001/reader.py": "44cd245400ea48065e046bd59b60fc4e08a5ae6f815516a18126bda0da0e31f2",
+    "experiments/20261108_pose_overlap_channels/versions/v001/participant/pingpang/participant/pose_overlap_v001/solution.py": "da29f713787ab2083834738c1d2f07d0ff2c77fab1557f5a8c9da17e822c5ee1",
+    "experiments/20261108_pose_overlap_channels/code/check_overlap_reader.py": "b29fa252ee3032d634568a3ff1643e3b3ba4745bed2e060073dfbcc9d29ad400"
+  },
+  "lifecycle_checks": {
+    "empty_no_open": true,
+    "full_queue_early_close": true,
+    "producer_exception_propagated": true,
+    "worker_owns_open_close": true,
+    "threads_joined": true,
+    "early_close_seconds": 0.059198200004175305,
+    "queue_capacity": 1,
+    "application_rgb_frames_bound": 3
+  },
+  "exit_code": 0,
+  "all_rgb_pts_exact": true,
+  "prior_cached_all_rgb_equal": true,
+  "targets_checked": 1289,
+  "cases_checked": 136,
+  "source_protocol": {
+    "path": "experiments/20261107_pose_decode_channels/analysis/reader_protocol_v002.json",
+    "sha256": "dee38e3d20dc4f64014c179384174fa9faea09c9f156701c4eddbefba81edc1b"
+  },
+  "original_frame_reference": {
+    "path": "experiments/20261107_pose_decode_channels/runs/reader_benchmark_v002/FRAME4_A.json",
+    "sha256": "bffa44e680b5a092225d34b369ca0100483809fe2b82196ca668c4640391a657"
+  },
+  "frame_results": {
+    "path": "experiments/20261108_pose_overlap_channels/runs/overlap_checks_v001/target_results.json",
+    "sha256": "816cde178a79d9d35c74bb0f5cf1fd8ceac6419bcee4bc2d312f4f9cd9446266"
+  },
+  "all_real_reader_threads_joined": true,
+  "media_passes": 1,
+  "semantics": "decode_rgb_seconds aliases producer work; wait/queue/join are separate, no additive wall-time or full-FPS claim",
+  "final_event_equivalence": "Visual/head not run; real server output equivalence remains pending",
+  "finished_utc": "2026-11-07T16:10:43.942959+00:00",
+  "wall_seconds": 36.966853699996136
+}

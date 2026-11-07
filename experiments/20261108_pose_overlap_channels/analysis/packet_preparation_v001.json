@@ -1,0 +1,53 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261108_pose_overlap_channels\\runs\\packet_v001\\pose_overlap_public15_v001.zip",
+  "archive_bytes": 58902249,
+  "archive_sha256": "c3f4d597ee100c37c4bdc9c6bc859ba1bd971b98ef082085e12a12f1f0a5d173",
+  "files": 218,
+  "external_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+      "bytes": 237034793,
+      "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+      "server_source": "/mnt/storage/experiments/20261107_pose_event_evidence/server_batches/missing_pose_v001/weights/keypointrcnn_resnet50_fpn_coco-fc266e95.pth"
+    }
+  ],
+  "payload_manifest_sha256": "6a1d1c2a7b3872dac276f43276c4644720c11d181882a2ee1d969c3a169ed68f",
+  "plan_sha256": "f00c07410151c4d3b66a1a81e88419494e7d58fc65b9aed8229bb5275461f1d2",
+  "server_base": "/mnt/storage/experiments/20261108_pose_overlap_channels/server_batches/overlap_public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_pose_overlap_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/overlap_public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "source_sha256": {
+    "experiments/20261108_pose_overlap_channels/code/prepare_overlap_packet.py": "c85b16f4dff1295f70039853dbdc927eb340ef2cdac8a79561e79c50460ad875",
+    "experiments/20261108_pose_overlap_channels/code/server_pose_overlap_batch.py": "8e4cebe9df785ef828f11cd28ce38047fc4fad823a56973f933db1529c147f49",
+    "experiments/20261108_pose_overlap_channels/code/overlap_runtime_transport.py": "6b7c4a97bf455e624ec6b7e1b963a1b7b17d0118e6da9fc96d8e208310fc0258"
+  },
+  "reader_checks_receipt_sha256": "26653eaddf242fc4f9c303a7dc341a8827bc190f254b1ee0799288119fe7560c",
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "diagnostic_probe_executed": false,
+  "local_plan_only_exit_code": 0
+}

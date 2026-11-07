@@ -1,0 +1,30 @@
+{
+  "server_base": "/mnt/storage/experiments/20261108_pose_overlap_channels/server_batches/overlap_public15_v001",
+  "archive_local_path": "experiments/20261108_pose_overlap_channels/runs/packet_v001/pose_overlap_public15_v001.zip",
+  "archive_bytes": 58902249,
+  "archive_sha256": "c3f4d597ee100c37c4bdc9c6bc859ba1bd971b98ef082085e12a12f1f0a5d173",
+  "verify_command": [
+    "python",
+    "-B",
+    "code/server_pose_overlap_batch.py",
+    "--bundle-root",
+    ".",
+    "--output",
+    "../deploy_plan_only"
+  ],
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_pose_overlap_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/overlap_public15_v001",
+    "--execute"
+  ],
+  "status_paths": [
+    "runs/overlap_public15_v001/batch_receipt.json"
+  ],
+  "timeout_seconds": 1800
+}
