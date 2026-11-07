@@ -1,0 +1,48 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261108_table_module_refinement\\runs\\public_packet_original_v001\\table_public15_abba.zip",
+  "archive_bytes": 71422810,
+  "archive_sha256": "87f2c0986c042b9cc5b34343e6fffb75004c7f63aceb7a70f61a328276d6c7dc",
+  "files": 208,
+  "external_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    }
+  ],
+  "payload_manifest_sha256": "7f1fba3e0ac4c47678daddb715e128d4b03482ec9354bd5ffe7331c6d19a5dbc",
+  "plan_sha256": "02c748f1c3c30089b69b96c13ea1e19261c623181c8323dfc2066770e699ed2e",
+  "server_base": "/mnt/storage/experiments/20261108_table_module_refinement/server_batches/public_packet_original_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_table_public_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_abba_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+  "table_metadata_sha256": "3e84c3ba4a394c8aa006b4ff7b871ab8c444455df6520af7b78c4a5ea0e59577",
+  "source_sha256": {
+    "experiments/20261108_table_module_refinement/code/prepare_public_runtime.py": "822d2762d11bb2e7ecacde2f371971fdeabefe8d9d04039e658d69e894eee256",
+    "experiments/20261108_table_module_refinement/code/server_table_public_batch.py": "7aa22c2e69a8034e5315e4e159dd43f4875f77b8c52027ab847bb874a0054262"
+  },
+  "local_plan_only_exit_code": 0,
+  "zip_crc_and_member_hashes_valid": true,
+  "server_connections": 0,
+  "model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0
+}
