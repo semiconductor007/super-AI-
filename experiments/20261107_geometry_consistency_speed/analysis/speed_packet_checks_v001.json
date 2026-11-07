@@ -1,0 +1,56 @@
+{
+  "schema": "table_speed_packet_local_checks.v1",
+  "passed": true,
+  "syntax_files": 3,
+  "old_collected_baseline_validations": [
+    {
+      "scope": "public15",
+      "videos": 15,
+      "predictions": 113,
+      "complete": true
+    },
+    {
+      "scope": "fixed10_cpu",
+      "videos": 10,
+      "predictions": 128,
+      "complete": true
+    }
+  ],
+  "comparator_fixture": "old STREAMING_3D receipts routed to both arms; not fast inference",
+  "comparator_same_inputs_exact": true,
+  "elapsed_cost_changes_ignored": true,
+  "reference_numeric_delta_detected": {
+    "exact": false,
+    "discrete_differences": 0,
+    "numeric_differences": 1,
+    "numeric_fields": {
+      "/reference/attempts/[]/keypoints_xy/[]/[]": {
+        "count": 1,
+        "max_abs": 0.125,
+        "max_relative": 0.00015356121640686617,
+        "first": {
+          "path": "/reference/attempts/0/keypoints_xy/0/0",
+          "original": 813.8826181007048,
+          "fast": 814.0076181007048
+        }
+      }
+    },
+    "discrete_examples": []
+  },
+  "effective_mask_change_detected": true,
+  "native_pts_change_detected": true,
+  "model_call_change_detected": true,
+  "plan_only": "runs/speed_plan_only_v001",
+  "final_packet_sealed": false,
+  "source_sha256": {
+    "prepare_speed_packet.py": "d0f64228ed5a67397bda4e27ad3d9b856b1eb8e04e156fabc436ae3b625b7303",
+    "server_speed_batch.py": "54e400fb2a81b57fd09f285ebd5ba99329c7ebd1a46bfa82d2ed1db89de5f5ca",
+    "speed_transport.py": "f74473978745d9beccf0f322fbc6d008a49e71fc11d69f970d310779ce8151a5"
+  },
+  "server_connections": 0,
+  "model_forward_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "GT_read": false,
+  "protected33_used": false
+}

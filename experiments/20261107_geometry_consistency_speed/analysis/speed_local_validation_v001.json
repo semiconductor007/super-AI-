@@ -1,0 +1,459 @@
+{
+  "scope": "Local CPU fixed operators and model-wrapper contract; not GPU or complete FPS",
+  "real_heatmaps": 3,
+  "table_forwards": 0,
+  "lifting_forwards": 0,
+  "training_runs": 0,
+  "server_access": false,
+  "annotations_read": false,
+  "protected33_read": false,
+  "protocol_sha256": "f6461ee11dbf64961195ae6032eb470112b3493563603fe556bff8e42b6b1e27",
+  "sources": {
+    "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/decode.py": "91d3278f4386d158ee279c1c938b5a9e83267d3100188990d6dd64917b5607f7",
+    "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/models.py": "5cdd5f3b8c55cb5986664e16d7229b06cae1024fb86e9e709018a923388e0227",
+    "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/preprocess.py": "49d31026b946f5fc632c838b3de2c2e783e008d5cca55d08ca523bf46b10a4ad",
+    "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/solution.py": "5d11cf57dc519181c074806bfddeeb19e085e0bd054e15f487514c4a245984d7",
+    "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/__init__.py": "88be8d8d830807fa7baff5cc602d9e200a014eba0162b45916dcddf068201ae1",
+    "experiments/20261107_geometry_consistency_speed/code/speed_validate.py": "dbbb8edac3926ba7e48a4db1042e02b8a91aca93b5c4e064b11b085ffc57560e",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/reference_native_evidence_v001/models.py": "60f8402fdc1343ea60c9111fa99096bd61baabef88381a4c16d48f83e97d9104",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/reference_native_evidence_v001/vendor/public_preprocess.py": "13b37ac5ede95e82239be2a031016102b6017cc18e6050e21e2019670bfe2d7e",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/reference_native_evidence_v001/vendor/table_source/tabledetection/helper_tabledetection.py": "b9339dced3545d585db314d0e2aa71dfc827059d79b7f4644a9752b200d95182",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/reference_native_evidence_v001/evidence.py": "1e6435abe70fa1891cfcbfa62e2c040ae199a55b32b8e5955c0401c84173c47c",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/streaming_3d_v001/models.py": "103a29877b66206d551055513e8e8e61d441a04af8bec1d72e7591dba6566368",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/streaming_3d_v001/solution.py": "3428aadf3a29fe1f0a7d0897f30bea8f3378312fc72aa09880ecd75b8675a7c2",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/streaming_3d_v001/perception.py": "7bb489a47fb283f179c1973a44cd13676363deb958beb91a906c75cbfd2d3ba9",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/streaming_3d_v001/events.py": "4fd5c07fabfc0795d7764a01955becff4b52332428267b58eeecdeb94a870c03",
+    "experiments/20261106_streaming_3d_restore/versions/v001/participant/pingpang/participant/streaming_3d_v001/fusion.py": "63c696af77e78fd5a36d43074fdc30ffbe90de801159083cbf715ebb14ae8b37"
+  },
+  "environment": {
+    "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.1.2+cpu",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "opencv": "4.10.0",
+    "torch_threads": 2,
+    "cv_threads": 1,
+    "reused_dependencies": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\z-keypoints-deps",
+    "no_installs_or_upgrades": true
+  },
+  "preprocess": [
+    {
+      "case": "all_768",
+      "shape": [
+        1,
+        256,
+        3
+      ],
+      "resolution": [
+        256,
+        1
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "singleton",
+      "shape": [
+        1,
+        1,
+        3
+      ],
+      "resolution": [
+        1,
+        1
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "native_1080",
+      "shape": [
+        1080,
+        1920,
+        3
+      ],
+      "resolution": [
+        1600,
+        896
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "native_360",
+      "shape": [
+        360,
+        640,
+        3
+      ],
+      "resolution": [
+        1600,
+        896
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "odd_noncontiguous",
+      "shape": [
+        301,
+        451,
+        3
+      ],
+      "resolution": [
+        399,
+        223
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "float32_fallback",
+      "shape": [
+        33,
+        51,
+        3
+      ],
+      "resolution": [
+        43,
+        29
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    },
+    {
+      "case": "float64_fallback",
+      "shape": [
+        33,
+        51,
+        3
+      ],
+      "resolution": [
+        43,
+        29
+      ],
+      "exact": true,
+      "retained_tensor_unchanged": true
+    }
+  ],
+  "synthetic_decode": [
+    {
+      "case": "random_batch",
+      "exact": true,
+      "shape": [
+        2,
+        13,
+        9,
+        11
+      ]
+    },
+    {
+      "case": "flat_zero",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "flat_one",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "negative",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "singleton",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "edge_0_0",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_0_8",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_6_0",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_6_8",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_0_4",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_3_0",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_6_4",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "edge_3_8",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    },
+    {
+      "case": "equal_peak_tie",
+      "exact": true,
+      "shape": [
+        1,
+        13,
+        7,
+        9
+      ]
+    }
+  ],
+  "optimizer_failure_cases_exact": 14,
+  "real_decode": [
+    {
+      "video_id": "v000001",
+      "frame_id": 62,
+      "heat_sha256": "a96e3ed706ff106bb5083eb165eb958cb38e5d407db74d60789d3eddc252fe50",
+      "comparisons": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        },
+        {
+          "width": 640,
+          "height": 360,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        },
+        {
+          "width": 853,
+          "height": 479,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        }
+      ]
+    },
+    {
+      "video_id": "v000019",
+      "frame_id": 89,
+      "heat_sha256": "042c3e7046c3ec0a412fda051c7e342520300d77f190321b90880911d7728e44",
+      "comparisons": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "strict",
+          "geometry_reason": "geometry_supported_not_calibrated"
+        },
+        {
+          "width": 640,
+          "height": 360,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "strict",
+          "geometry_reason": "geometry_supported_not_calibrated"
+        },
+        {
+          "width": 853,
+          "height": 479,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "strict",
+          "geometry_reason": "geometry_supported_not_calibrated"
+        }
+      ]
+    },
+    {
+      "video_id": "v000028",
+      "frame_id": 50,
+      "heat_sha256": "765456f480bd5dcaa7cf9085cc7d25bc7963e6c597739a20b9808a724af31410",
+      "comparisons": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        },
+        {
+          "width": 640,
+          "height": 360,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        },
+        {
+          "width": 853,
+          "height": 479,
+          "exact_coordinates": true,
+          "exact_geometry_and_effective_visibility": true,
+          "branch": "repair",
+          "geometry_reason": "required_independent_support_unavailable"
+        }
+      ]
+    }
+  ],
+  "wrapper_contract": {
+    "exact_input_and_output": true,
+    "exact_attempt_completed_counts": true,
+    "inherited_reset": true,
+    "exact_reset_counters": true,
+    "nonfinite_rejection_and_cleanup": true,
+    "inherited_solution_methods": [
+      "reset",
+      "_start_spatial",
+      "process_frame",
+      "finish_video",
+      "_write_error",
+      "_write_json"
+    ],
+    "real_model_forward_calls": 0,
+    "note": "CPU facade for CUDA synchronization only; not GPU integration acceptance"
+  },
+  "timing": {
+    "measurements": {
+      "preprocess": {
+        "old": [
+          0.11776500000269152,
+          0.10946029998012818,
+          0.11392080000950955,
+          0.11309070000424981,
+          0.11349230000632815,
+          0.11131870001554489,
+          0.11214629997266456,
+          0.11318949999986216,
+          0.11293339999974705,
+          0.11336869999649934,
+          0.10921200001030229,
+          0.11578319998807274
+        ],
+        "new": [
+          0.04154999999445863,
+          0.04321990002063103,
+          0.04147620001458563,
+          0.04421359999105334,
+          0.042573000013362616,
+          0.03952890000073239,
+          0.04182849999051541,
+          0.042988200002582744,
+          0.04352510001626797,
+          0.04175770000438206,
+          0.039590900007169694,
+          0.044961600011447445
+        ],
+        "old_median_seconds": 0.11314010000205599,
+        "new_median_seconds": 0.042200750001939014,
+        "median_reduction_percent": 62.7004483811026
+      },
+      "decode": {
+        "old": [
+          0.7639373999845702,
+          0.872249300009571,
+          0.7968593999976292,
+          0.7655566999746952,
+          0.793278500001179,
+          0.8635274000116624,
+          0.8545468999946024,
+          0.8438403000182007
+        ],
+        "new": [
+          0.8302564000186976,
+          0.8298724000051152,
+          0.7174196999985725,
+          0.7263066000014078,
+          0.7217566999897826,
+          0.7674447999743279,
+          0.8226357999956235,
+          0.8029687000089325
+        ],
+        "old_median_seconds": 0.8203498500079149,
+        "new_median_seconds": 0.7852067499916302,
+        "median_reduction_percent": 4.283916187215208
+      }
+    },
+    "scope": "Same-process warmed alternating local CPU operators; prep one synthetic 1920x1080 RGB and decode three real 1x13x224x400 heatmaps per repeat. No transfer/model/streaming/full FPS."
+  },
+  "status": "ok",
+  "elapsed_seconds": 50.79499829999986
+}
