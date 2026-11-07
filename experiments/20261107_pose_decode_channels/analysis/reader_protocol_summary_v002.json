@@ -1,0 +1,127 @@
+{
+  "schema": "pose_reader_fixed_abba.v1",
+  "created_at_utc": "2026-11-07T15:04:53.291207+00:00",
+  "revision_note": "v001 stopped before any arm completed: profiling proxy hid av package. Only profiler import wrapper repaired; same FRAME/4 reader and targets.",
+  "configuration": {
+    "candidate": {
+      "thread_type": "FRAME",
+      "thread_count": 4
+    },
+    "baseline": "Unmodified parent defaults",
+    "observed_baseline_thread_before": {
+      "type": "ThreadType.SLICE",
+      "count": 0
+    },
+    "observed_baseline_thread_after": {
+      "type": "ThreadType.SLICE",
+      "count": 16
+    },
+    "application_prefetch_frames": 0,
+    "full_video_rgb_cache": false,
+    "frame_delay": "At most codec-dependent finite frame-thread delay; complete file is available at finish_video."
+  },
+  "documentation": [
+    "https://pyav.org/docs/stable/cookbook/basics.html#threading",
+    "https://www.ffmpeg.org/doxygen/trunk/structAVCodecContext.html"
+  ],
+  "environment": {
+    "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+    "av": "17.1.0",
+    "av_libraries": {
+      "libavutil": [
+        60,
+        26,
+        101
+      ],
+      "libavcodec": [
+        62,
+        28,
+        101
+      ],
+      "libavformat": [
+        62,
+        12,
+        101
+      ],
+      "libavdevice": [
+        62,
+        3,
+        101
+      ],
+      "libavfilter": [
+        11,
+        14,
+        101
+      ],
+      "libswscale": [
+        9,
+        5,
+        101
+      ],
+      "libswresample": [
+        6,
+        3,
+        101
+      ]
+    },
+    "cpu_logical": 24,
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "order": [
+    "OLD_A",
+    "FRAME4_A",
+    "FRAME4_B",
+    "OLD_B"
+  ],
+  "media_verified": true,
+  "source_sha256": {
+    "experiments/20261107_pose_decode_channels/code/benchmark_pose_reader.py": "2a4b7344631de04f005ae600447d2a298d9367462e650eb25a578071b26cdc8d",
+    "experiments/20261107_pose_gap_runtime/versions/v001/participant/pingpang/participant/pose_gap_v001/visual.py": "83b33f0c7d8979e758b1e25777efd7672858f45c37585718e500b470e49f3152",
+    "experiments/20261107_pose_decode_channels/versions/v001/participant/pingpang/participant/pose_decode_v001/reader.py": "31ddffb1f9dd56e9b0f775f5a1bb9392944ffc6f4cce22f901325498d5606edf",
+    "experiments/20261107_pose_decode_channels/versions/v001/participant/pingpang/participant/pose_decode_v001/solution.py": "7102295b9f8a98bcd961db358a7552f365f3670c0dbb9cbb889d73190b430710"
+  },
+  "input_sha256": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_pose_evidence_probe/data/inputs_v001.json": "68caa3269537b5f8e12cdd69fc4b254735b5538054e0b7ef53a142f1997145d4",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_preparation_v001/inputs_v001.json": "5553211e7462c3f5e5dda8ecbd6f0b92df34f715a3511c26562ed3fc04d6d279",
+    "experiments/20261107_pose_gap_runtime/runs/packet_v002/bundle/data/native_index.json": "c92019b0e875ee300c4b8171833f02b050393a7a1dd612981ffc3e969faad97b",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000001.json": "aba0c1ab5b432afd10a4c9ea91a5584da3bda7df29a075224340ffb48b8f55f6",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000010.json": "7ad3dbf9a7c71cdf293d9e10bc9fb4e1388df9e8e22e6adf8383fb043e4930ca",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000019.json": "c2eb448d7577d5e8043f8927e53f0439562af99d98003040d97236854462dec5",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000028.json": "9b00b4ae4af7ba95b2e268c7fd6d81b906d7f3777b585ff22209f73aaa90e2f5",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000037.json": "a996d3373c970bb722722fc769f2223b8975d5765601d5aa3e03ed3bf6a60150",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000038.json": "418e21ca0fe9bdc50151fecb013f777265fdd11c3ff9338c8c588b70df43e1ec",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000047.json": "0b9aa35b123ab9f7767707c0d62846d6c05ae492ab87c1caccc0c84fda30796a",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000057.json": "147edd71c190426e3a512de62bcd457928b8389f54a9ddaa3a06d959e4987631",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000066.json": "4739534eda3adba388ecaa1685fe6853393787804f605b83de245ad296730036",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000075.json": "ba685cfc602314e58baaa6f99b69a2a6b9446810876a7335b2ed919724df88fc",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000085.json": "8c5ee298d616aa5d29147cb66d410fe61bcd825972d2bc435fdbe81b16ce9aaa",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000094.json": "104835da58e4be3af40ea564fa70688e29c860ef01cfeefeaaf893e2e0f5bdbd",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000095.json": "7bd7d095c534bbe10dd8ad4087f67066eb526a886ddc311702301e08491f569b",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000106.json": "f6bc03d6bcdc28e0e8e868511283cd167e608cc3c320ac4bdf1654c0b6811300",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/public15/POSE_GAP_A/pose_gap_v001/v000117.json": "7f77d5e8951eac7565bc9b321b1e5c1b121294c55640e4ba3003dce1f8653516"
+  },
+  "boundaries": {
+    "models": 0,
+    "training": 0,
+    "scoring": 0,
+    "ssh": 0,
+    "protected33": false,
+    "timing": "Local CPU reader only, instrumented identically; not complete GPU FPS",
+    "cross_environment": "Report cached RGB differences separately; do not assume FFmpeg versions match"
+  },
+  "full_protocol": {
+    "path": "experiments/20261107_pose_decode_channels/analysis/reader_protocol_v002.json",
+    "sha256": "dee38e3d20dc4f64014c179384174fa9faea09c9f156701c4eddbefba81edc1b",
+    "bytes": 921044
+  },
+  "case_summary": {
+    "public_videos": 15,
+    "public_target_frames": 105,
+    "development_videos": 121,
+    "development_target_frames": 1184,
+    "total_cases": 136,
+    "metadata_kept_local": true
+  }
+}

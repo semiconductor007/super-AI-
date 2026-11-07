@@ -1,0 +1,53 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261107_pose_decode_channels\\runs\\packet_v001\\pose_reader_public15_v001.zip",
+  "archive_bytes": 58898581,
+  "archive_sha256": "617bb688056cf46aa82cb2659c215182f55b8d80600382f4f1dc2ad152d8e007",
+  "files": 215,
+  "external_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/public/keypointrcnn_resnet50_fpn_coco-fc266e95.pth",
+      "bytes": 237034793,
+      "sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+      "server_source": "/mnt/storage/experiments/20261107_pose_event_evidence/server_batches/missing_pose_v001/weights/keypointrcnn_resnet50_fpn_coco-fc266e95.pth"
+    }
+  ],
+  "payload_manifest_sha256": "ba9298fd5c80f9aac6b5972311a7219412f4c3392a97bde0ad19da94929c2754",
+  "plan_sha256": "a4c3cc8c8dad0632a40793257ef03256e83f73a96509d5bb19db032d456570f9",
+  "server_base": "/mnt/storage/experiments/20261107_pose_decode_channels/server_batches/reader_public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_pose_decode_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/reader_public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "source_sha256": {
+    "experiments/20261107_pose_decode_channels/code/prepare_reader_packet.py": "a4a5e200b22b3bdd3d6079471c2c671fe89a2396f2b81517080a32a3b8a4cc42",
+    "experiments/20261107_pose_decode_channels/code/server_pose_decode_batch.py": "d896680f15c74c24882dd77ef9ecce5739c1a4b822186d19c463ef3fd5610598",
+    "experiments/20261107_pose_decode_channels/code/reader_runtime_transport.py": "837bd90dc1ca682f0b1bc4d26528b8a6158404d7cb2feaba690a86450bccffdd"
+  },
+  "reader_checks_receipt_sha256": "edd2e0166b69cd3ff93b123051b167bf3688656e9477b89f96503ded066fa6a7",
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "diagnostic_probe_executed": false,
+  "local_plan_only_exit_code": 0
+}

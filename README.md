@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-07[姿态取帧提速与三通道对照](experiments/20261107_pose_decode_channels/实验记录.md)已完成本地核验。新入口`participant.pose_decode_v001.solution:Solution`仅替换姿态RGB读帧为FRAME/4，1289目标帧四臂内容/PTS等价；完整GPU推理尚待公开15 ABBA。运行包由本实验`code/prepare_reader_packet.py`复用上一轮packet_v002资产构建，路径/SHA见`analysis/packet_preparation_v001.json`，无需重训或重新取证。三通道替代只完成121来源留出缓存重放，599/156/81、时间F1 83.4843%，未部署或采用；复现依赖固定协议所列原生观测、三通道缓存及旧十折模型，不能用全121部署权重代替。小型结果见`analysis/channel_fallback_summary_v001.json`。媒体、模型、全量帧级记录和ZIP保留外部，当前优先研发候选仍MASKED_GAP。
+
 2026-11-07[姿态＋补漏运行接入](experiments/20261107_pose_gap_runtime/实验记录.md)已完成公开15 ABBA实机：显式入口`participant.pose_gap_v001.solution:Solution`保住79TP、误报24→20，但FPS48.1/46.7、速度抵消精度收益，仍未替换缺测优先候选。正式包为`runs/packet_v002`；`code/prepare_runtime_packet.py`从封存缺测包装配独立工程，外置原模型、姿态权重及部署小头由`analysis/packet_preparation_v002.json`的路径/SHA关联。121三通道取证也已完成，诊断可用性不等于准确率，简单平均尚无采用依据。共享结果见`analysis/round_summary_v001.json`，媒体、权重、缓存、逐帧批量结果和ZIP不入Git。服务器任务已结束，后续本地准备见STATUS。
 
 2026-11-07[33段固定七版比较](experiments/20261107_confirmation33_fixed_comparison/实验记录.md)已完成，优先研发候选转为`participant.masked_gap_v001.solution:Solution`，固定DENSE_UNION保留备选。对应运行源在`experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant`，完整代码/模型身份由比较实验`candidates_v001.json`和`analysis/selection_v001.json`关联；媒体、权重与运行包不入Git。33只作固定版本评估取舍，不训练；缺测新增XY仍需验收，未定为最终提交版。旧终版保留强参照，不能忽略其历史训练/验证重叠。另一个[姿态分支](experiments/20261107_pose_event_evidence/实验记录.md)已补齐263帧、完成121全输出来源留出重放，尚未部署或参与33选型。服务器任务已完成、结果已取回；当前以STATUS和两份实验记录中的完成节为准。

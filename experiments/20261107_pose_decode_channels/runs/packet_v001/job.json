@@ -1,0 +1,30 @@
+{
+  "server_base": "/mnt/storage/experiments/20261107_pose_decode_channels/server_batches/reader_public15_v001",
+  "archive_local_path": "experiments/20261107_pose_decode_channels/runs/packet_v001/pose_reader_public15_v001.zip",
+  "archive_bytes": 58898581,
+  "archive_sha256": "617bb688056cf46aa82cb2659c215182f55b8d80600382f4f1dc2ad152d8e007",
+  "verify_command": [
+    "python",
+    "-B",
+    "code/server_pose_decode_batch.py",
+    "--bundle-root",
+    ".",
+    "--output",
+    "../deploy_plan_only"
+  ],
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_pose_decode_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/reader_public15_v001",
+    "--execute"
+  ],
+  "status_paths": [
+    "runs/reader_public15_v001/batch_receipt.json"
+  ],
+  "timeout_seconds": 1800
+}
