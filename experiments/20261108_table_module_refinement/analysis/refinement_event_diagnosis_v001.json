@@ -1,0 +1,248 @@
+{
+  "schema": "table_refinement_actual_event_change_diagnosis.v1",
+  "scope": "121 development only; existing report and prior receipts; no new training, model forward, event scoring, thresholds or 33/public access",
+  "summary": "平均框IoU与可用率提高没有落到这批实际删点上；全部事件变化发生在新旧均可用的prior，由边界、三框一致性和坐标离散共同影响固定空间分。置信门改变的五段均无事件集合变化。",
+  "chains": {
+    "MASKED": {
+      "newly_filtered_fp": 1,
+      "released_old_filtered_fp": 2,
+      "delta": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "f1": -0.0006142817927083932
+      },
+      "tp_retained": 1.0
+    },
+    "CHANNEL": {
+      "newly_filtered_fp": 1,
+      "released_old_filtered_fp": 3,
+      "delta": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "f1": -0.0012371123410189755
+      },
+      "tp_retained": 1.0
+    }
+  },
+  "confidence_or_availability_caused_event_changes": 0,
+  "unique_changed_event_locations": 5,
+  "changes": [
+    {
+      "candidate_id": "14_005:95",
+      "video_id": "14_005",
+      "chains": [
+        "MASKED",
+        "CHANNEL"
+      ],
+      "assessment": "fp_in_evaluable_range",
+      "action": "released_old_filtered_fp",
+      "explanation": "左边界向事件靠近3.987px，框外距离19.478→15.491；三框一致性略升，但距离变短占主导，空间分0.43279→0.54647，FP被放回。",
+      "old": {
+        "kept": false,
+        "outside_distance_px": 19.478013895,
+        "spatial_score": 0.432792459,
+        "penalty": 0.567207541,
+        "reliability": 0.970679975,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 3.068423939,
+        "minimum_detector_confidence": 0.999998927116394
+      },
+      "new": {
+        "kept": true,
+        "outside_distance_px": 15.49091606,
+        "spatial_score": 0.546474239,
+        "penalty": 0.453525761,
+        "reliability": 0.975896151,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 2.309784508,
+        "minimum_detector_confidence": 0.9999904632568359
+      }
+    },
+    {
+      "candidate_id": "15_001:60",
+      "video_id": "15_001",
+      "chains": [
+        "MASKED"
+      ],
+      "assessment": "fp_in_evaluable_range",
+      "action": "newly_filtered_fp",
+      "explanation": "上边界远离事件1.088px，加上一致性略升、离散尺度略降，共同使惩罚超过0.5；空间分0.52813→0.47224，新删除一个FP。",
+      "old": {
+        "kept": true,
+        "outside_distance_px": 24.528403613,
+        "spatial_score": 0.528132252,
+        "penalty": 0.471867748,
+        "reliability": 0.801603459,
+        "distance_scale": 33.334854126,
+        "coordinate_dispersion": 16.667427063,
+        "minimum_detector_confidence": 0.9999676942825317
+      },
+      "new": {
+        "kept": false,
+        "outside_distance_px": 25.616719577,
+        "spatial_score": 0.472240734,
+        "penalty": 0.527759266,
+        "reliability": 0.834001336,
+        "distance_scale": 32.385035706,
+        "coordinate_dispersion": 16.192517853,
+        "minimum_detector_confidence": 0.9999516010284424
+      }
+    },
+    {
+      "candidate_id": "16_002:166",
+      "video_id": "16_002",
+      "chains": [
+        "MASKED",
+        "CHANNEL"
+      ],
+      "assessment": "fp_in_evaluable_range",
+      "action": "released_old_filtered_fp",
+      "explanation": "上边界向事件靠近4.006px，框外距离18.148→14.142；距离缩短占主导，空间分0.49648→0.60913，FP被放回。",
+      "old": {
+        "kept": false,
+        "outside_distance_px": 18.147755965,
+        "spatial_score": 0.496477491,
+        "penalty": 0.503522509,
+        "reliability": 0.924857248,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 5.805908203,
+        "minimum_detector_confidence": 0.9994194507598877
+      },
+      "new": {
+        "kept": true,
+        "outside_distance_px": 14.14152275,
+        "spatial_score": 0.609129664,
+        "penalty": 0.390870336,
+        "reliability": 0.921330144,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 8.085144043,
+        "minimum_detector_confidence": 0.9986569881439209
+      }
+    },
+    {
+      "candidate_id": "23_006:31",
+      "video_id": "23_006",
+      "chains": [
+        "CHANNEL"
+      ],
+      "assessment": "fp_in_evaluable_range",
+      "action": "newly_filtered_fp",
+      "explanation": "三框坐标离散56.601→6.079，距离尺度113.202→26.667是主要变化，并伴随一致性0.8144→0.9415；即使框外距离略降，空间分仍0.88302→0.46032，新删除一个FP。",
+      "old": {
+        "kept": true,
+        "outside_distance_px": 20.324771791,
+        "spatial_score": 0.883021785,
+        "penalty": 0.116978215,
+        "reliability": 0.814408167,
+        "distance_scale": 113.201660156,
+        "coordinate_dispersion": 56.600830078,
+        "minimum_detector_confidence": 0.9999215602874756
+      },
+      "new": {
+        "kept": false,
+        "outside_distance_px": 19.106439501,
+        "spatial_score": 0.460319563,
+        "penalty": 0.539680437,
+        "reliability": 0.94153324,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 6.079071045,
+        "minimum_detector_confidence": 0.9999164342880249
+      }
+    },
+    {
+      "candidate_id": "23_007:47",
+      "video_id": "23_007",
+      "chains": [
+        "CHANNEL"
+      ],
+      "assessment": "fp_in_evaluable_range",
+      "action": "released_old_filtered_fp",
+      "explanation": "上边界向事件靠近1.751px，一致性略降、距离尺度26.667→29.469共同减轻惩罚；空间分0.38659→0.50259，FP被放回。",
+      "old": {
+        "kept": false,
+        "outside_distance_px": 21.863723879,
+        "spatial_score": 0.386593033,
+        "penalty": 0.613406967,
+        "reliability": 0.935197454,
+        "distance_scale": 26.666666667,
+        "coordinate_dispersion": 9.274108887,
+        "minimum_detector_confidence": 0.999901533126831
+      },
+      "new": {
+        "kept": true,
+        "outside_distance_px": 20.112674837,
+        "spatial_score": 0.502585325,
+        "penalty": 0.497414675,
+        "reliability": 0.911004431,
+        "distance_scale": 29.46875,
+        "coordinate_dispersion": 14.734375,
+        "minimum_detector_confidence": 0.9998936653137207
+      }
+    }
+  ],
+  "availability_changes_without_event_changes": [
+    {
+      "video_id": "10_007",
+      "direction": "newly_usable",
+      "old_reason": "invalid_or_weak_table_observation",
+      "new_reason": "three_consistent_short_clip_observations",
+      "event_selection_changed_in_either_chain": false
+    },
+    {
+      "video_id": "15_006",
+      "direction": "newly_usable",
+      "old_reason": "table_observations_disagree",
+      "new_reason": "three_consistent_short_clip_observations",
+      "event_selection_changed_in_either_chain": false
+    },
+    {
+      "video_id": "22_002",
+      "direction": "newly_usable",
+      "old_reason": "invalid_or_weak_table_observation",
+      "new_reason": "three_consistent_short_clip_observations",
+      "event_selection_changed_in_either_chain": false
+    },
+    {
+      "video_id": "22_003",
+      "direction": "newly_usable",
+      "old_reason": "invalid_or_weak_table_observation",
+      "new_reason": "three_consistent_short_clip_observations",
+      "event_selection_changed_in_either_chain": false
+    },
+    {
+      "video_id": "21_002",
+      "direction": "newly_neutral",
+      "old_reason": "three_consistent_short_clip_observations",
+      "new_reason": "invalid_or_weak_table_observation",
+      "event_selection_changed_in_either_chain": false
+    }
+  ],
+  "limits": [
+    "这里证明的是已有框数值如何改变固定后处理，不是运动画面中误报的视觉类别；未新增目视归因。",
+    "不据此调门限或挑新规则；新权重保留研究身份，原桌模型继续真实运行成本验收。"
+  ],
+  "input_hashes": [
+    {
+      "path": "experiments/20261108_table_module_refinement/runs/evaluation_v001/report.json",
+      "sha256": "21381ef03898275499c692143fee4d429af265e64baca3edf75ce9f3c3656d11"
+    },
+    {
+      "path": "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/prior_receipts.json",
+      "sha256": "99a3a2bc7506a465f6059228fe44a9c3cf7d0067d58702a2513a696b49b1abd1"
+    },
+    {
+      "path": "experiments/20261108_table_module_refinement/runs/evaluation_v001/REFINED/MASKED/prior_receipts.json",
+      "sha256": "4b0a306472e4d4433edb2e641f1b70b11eda0c775c82a5ad3c75a22aac4f6628"
+    },
+    {
+      "path": "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/CHANNEL/prior_receipts.json",
+      "sha256": "f6edbeb1a76611c4c10fc1735fedaf11966a75621f0b4f0cd7671bdfe4fa75d8"
+    },
+    {
+      "path": "experiments/20261108_table_module_refinement/runs/evaluation_v001/REFINED/CHANNEL/prior_receipts.json",
+      "sha256": "a147ca0f909b303076b6b0a977e02a2ec90491f0a38066703c172f078528d1bc"
+    }
+  ]
+}

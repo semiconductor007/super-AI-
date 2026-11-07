@@ -1,0 +1,18 @@
+{
+  "schema": "research_candidate_identity.v1",
+  "name": "MASKED_TABLE_V001",
+  "role": "primary_research_candidate",
+  "entrypoint": "participant.table_guard_v001.masked_solution:Solution",
+  "parent": "participant.masked_gap_v001.solution:Solution",
+  "bundle": "experiments/20261108_table_module_refinement/runs/public_packet_original_v001/bundle",
+  "archive_sha256": "87f2c0986c042b9cc5b34343e6fffb75004c7f63aceb7a70f61a328276d6c7dc",
+  "full_runtime_plan_sha256": "02c748f1c3c30089b69b96c13ea1e19261c623181c8323dfc2066770e699ed2e",
+  "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+  "prior_sha256": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9",
+  "table_training": "development121, original recipe, fixed epoch12",
+  "fallback": "original MASKED_GAP retained as explicit no-table comparison",
+  "new_refinement": "research only, no clear event benefit, not runtime checkpoint",
+  "evaluation": "source-held-out121 cached temporal + exposed public15 GPU ABBA coordinate/time scoring; protected33 not rerun in this round",
+  "default_entrypoint_changed": false,
+  "official_submission": false
+}

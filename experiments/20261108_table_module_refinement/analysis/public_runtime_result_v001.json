@@ -1,0 +1,416 @@
+{
+  "schema": "table_guard_public15_result.v1",
+  "completed": true,
+  "arms": {
+    "MASKED_A": {
+      "metrics": {
+        "tp": 79,
+        "fp": 24,
+        "fn": 13,
+        "predictions": 105,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7669902912621359,
+        "recall": 0.8586956521739131,
+        "f1": 0.8102564102564103
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 16,
+          "fn": 5,
+          "predictions": 49,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.673469387755102,
+          "recall": 0.868421052631579,
+          "f1": 0.7586206896551724,
+          "accuracy_points": 18.96551724137931
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 3,
+          "fn": 6,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "f1": 0.8571428571428571,
+          "accuracy_points": 21.428571428571427
+        }
+      ],
+      "accuracy_out_of_75": 61.50519978106185,
+      "speed_out_of_25": 25.0,
+      "local_total": 86.50519978106185,
+      "predictions_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+      "predictions": 105,
+      "official_timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 30.5,
+        "total_sec": 31.9
+      },
+      "inference_fps": 69.2,
+      "process_wall_seconds": 32.49741753702983,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 32,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1314.12890625,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 24.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "TABLE_A": {
+      "metrics": {
+        "tp": 79,
+        "fp": 20,
+        "fn": 13,
+        "predictions": 101,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.797979797979798,
+        "recall": 0.8586956521739131,
+        "f1": 0.8272251308900523
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 4,
+          "fn": 2,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.8260869565217391,
+          "recall": 0.9047619047619048,
+          "f1": 0.8636363636363636,
+          "accuracy_points": 21.59090909090909
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 15,
+          "fn": 5,
+          "predictions": 48,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6875,
+          "recall": 0.868421052631579,
+          "f1": 0.7674418604651163,
+          "accuracy_points": 19.186046511627907
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 1,
+          "fn": 6,
+          "predictions": 30,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9642857142857143,
+          "recall": 0.8181818181818182,
+          "f1": 0.8852459016393442,
+          "accuracy_points": 22.131147540983605
+        }
+      ],
+      "accuracy_out_of_75": 62.908103143520606,
+      "speed_out_of_25": 25.0,
+      "local_total": 87.9081031435206,
+      "predictions_sha256": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+      "predictions": 101,
+      "official_timing": {
+        "prepare_sec": 1.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.2,
+        "total_sec": 33.1
+      },
+      "inference_fps": 67.6,
+      "process_wall_seconds": 33.899482978042215,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1792.35546875,
+        "device_memory_used_mb_peak": 1223.0,
+        "device_gpu_utilization_percent_peak": 24.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "table_stages": {
+        "forward_calls": 15,
+        "image_count": 45,
+        "tensor_preprocessing_seconds": 0.01847622776404023,
+        "synchronized_forward_seconds": 0.8620427525602281,
+        "prediction_to_cpu_seconds": 0.010612566256895661,
+        "post_gate_seconds": 0.0009451671503484249,
+        "sampling_seconds": 0.02353385044261813,
+        "resize_calls": 45,
+        "table_eof_seconds_before_receipt_write": 0.8930673839058727
+      }
+    },
+    "TABLE_B": {
+      "metrics": {
+        "tp": 79,
+        "fp": 20,
+        "fn": 13,
+        "predictions": 101,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.797979797979798,
+        "recall": 0.8586956521739131,
+        "f1": 0.8272251308900523
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 4,
+          "fn": 2,
+          "predictions": 23,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.8260869565217391,
+          "recall": 0.9047619047619048,
+          "f1": 0.8636363636363636,
+          "accuracy_points": 21.59090909090909
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 15,
+          "fn": 5,
+          "predictions": 48,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.6875,
+          "recall": 0.868421052631579,
+          "f1": 0.7674418604651163,
+          "accuracy_points": 19.186046511627907
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 1,
+          "fn": 6,
+          "predictions": 30,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9642857142857143,
+          "recall": 0.8181818181818182,
+          "f1": 0.8852459016393442,
+          "accuracy_points": 22.131147540983605
+        }
+      ],
+      "accuracy_out_of_75": 62.908103143520606,
+      "speed_out_of_25": 25.0,
+      "local_total": 87.9081031435206,
+      "predictions_sha256": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+      "predictions": 101,
+      "official_timing": {
+        "prepare_sec": 1.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 31.3,
+        "total_sec": 33.2
+      },
+      "inference_fps": 67.3,
+      "process_wall_seconds": 33.898678639903665,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 33,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1791.703125,
+        "device_memory_used_mb_peak": 1223.0,
+        "device_gpu_utilization_percent_peak": 25.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "table_stages": {
+        "forward_calls": 15,
+        "image_count": 45,
+        "tensor_preprocessing_seconds": 0.013771452708169818,
+        "synchronized_forward_seconds": 0.8455740613862872,
+        "prediction_to_cpu_seconds": 0.010646380251273513,
+        "post_gate_seconds": 0.0009084583725780249,
+        "sampling_seconds": 0.022736720275133848,
+        "resize_calls": 45,
+        "table_eof_seconds_before_receipt_write": 0.8718319775070995
+      }
+    },
+    "MASKED_B": {
+      "metrics": {
+        "tp": 79,
+        "fp": 24,
+        "fn": 13,
+        "predictions": 105,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7669902912621359,
+        "recall": 0.8586956521739131,
+        "f1": 0.8102564102564103
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 16,
+          "fn": 5,
+          "predictions": 49,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.673469387755102,
+          "recall": 0.868421052631579,
+          "f1": 0.7586206896551724,
+          "accuracy_points": 18.96551724137931
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 3,
+          "fn": 6,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "f1": 0.8571428571428571,
+          "accuracy_points": 21.428571428571427
+        }
+      ],
+      "accuracy_out_of_75": 61.50519978106185,
+      "speed_out_of_25": 25.0,
+      "local_total": 86.50519978106185,
+      "predictions_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+      "predictions": 105,
+      "official_timing": {
+        "prepare_sec": 1.4,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.1,
+        "total_sec": 34.5
+      },
+      "inference_fps": 63.7,
+      "process_wall_seconds": 35.083205453818664,
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 34,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1338.74609375,
+        "device_memory_used_mb_peak": 945.0,
+        "device_gpu_utilization_percent_peak": 21.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    }
+  },
+  "repeat_predictions_byte_equal": {
+    "MASKED": true,
+    "TABLE": true
+  },
+  "parent_output_identity": {
+    "A": true,
+    "B": true
+  },
+  "difference_summary": {
+    "common_exact_outputs": 101,
+    "added_outputs": 0,
+    "removed_outputs": 4,
+    "added_outcomes": {},
+    "removed_outcomes": {
+      "fp": 4
+    },
+    "common_matched_gt": 79,
+    "lost_valid_gt": [],
+    "same_frame_xy_changes": []
+  },
+  "inputs": {
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\MASKED_A\\predictions.jsonl": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\MASKED_A\\run_status.json": "56234e8437ed7ffffcd1265d9c076b55e95dfc794a2477721ac5c4893c9ae19a",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\TABLE_A\\predictions.jsonl": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\TABLE_A\\run_status.json": "4d75fd90516ef80e61ab98749014d6c623ff792c564c311bdade51626e0f28dd",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\TABLE_B\\predictions.jsonl": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\TABLE_B\\run_status.json": "3a6c2984e4e7887d29796e0154e39bb686fe9db072f9cd6299bd5f21e1b19c11",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\MASKED_B\\predictions.jsonl": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\MASKED_B\\run_status.json": "35dc515749f96ac8612ea35d1c2af19818da47582f5ab4f383a487d8f2b51abd",
+    "D:\\mCloudDownload\\experiments\\20261108_table_module_refinement\\code\\summarize_public_runtime.py": "6e352f00685d759258707f77bddb39d029ac5aebfede14f170f7acbb00bf1675",
+    "D:\\mCloudDownload\\experiments\\20261108_channel_event_adaptation\\code\\summarize_channel_runtime.py": "8faa1c520723ed0fc11baac79017198ffe1013838cd2ce98eba1413d16b695ed",
+    "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\code\\evaluate_public15.py": "7a3991bb1fd75a30d75090bf6d17752a16b08c2216e866116cbad4d2822802d7",
+    "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\code\\frozen_scorer.py": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "D:\\mCloudDownload\\experiments\\20261108_table_module_refinement\\runs\\public_packet_original_v001\\bundle\\input\\manifest.json": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "D:\\mCloudDownload\\participant\\pingpang\\public_data\\gt_public.jsonl": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\batch_receipt.json": "a1101022f6ed52398f540f3b0a0f845ab8f1e700a16bb9b166dde93f9cda1b42",
+    "experiments\\20261108_table_module_refinement\\runs\\server_public_runtime_v001\\collection_20261107T194045653536Z\\extracted\\runs\\public15_abba_v001\\table_abba_check.json": "7e3614387941a67d01f21acfed037e20cbb00baeff90723a82c03fd99db8da0d"
+  },
+  "event_scoring_runs": 2,
+  "scope": "Exposed public15 local score and measured complete inference FPS, not independent or hidden results",
+  "protected33_used": false,
+  "training_runs": 0,
+  "new_model_runs": 0,
+  "limitations": "Two runtime repetitions; GPU/RSS are sampled peaks. Table timers are nested and cannot be added together."
+}
