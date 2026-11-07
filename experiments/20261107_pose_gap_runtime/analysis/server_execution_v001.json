@@ -1,0 +1,181 @@
+{
+  "completed": true,
+  "code_commit": "01abfc88fc363ad615a5c3358a16b0318646fbb5",
+  "server_base": "/mnt/storage/experiments/20261107_pose_gap_runtime/server_batches/runtime_and_channels_v001",
+  "packet": "runs/packet_v002",
+  "started_utc": "2026-11-07T12:52:23.861670+00:00",
+  "finished_utc": "2026-11-07T12:59:50.596218+00:00",
+  "launcher": {
+    "process_wall_seconds": 446.782437311,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "batch_wall_seconds": 446.7345662172884,
+  "checks": {
+    "basketball_environment": 0,
+    "basketball_integrity": 0,
+    "gpu_busy": 0,
+    "gpu_inventory": 0,
+    "pingpang_environment": 0,
+    "pingpang_integrity": 0
+  },
+  "public_runs": [
+    {
+      "arm": "MASKED_GAP_A",
+      "exit_code": 0,
+      "process_wall_seconds": 36.15344584733248,
+      "timing": {
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 34.0,
+        "total_sec": 35.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 34.0,
+        "infer_fps": 62.1,
+        "avg_video_fps": 61.1,
+        "p50_video_fps": 61.8,
+        "p90_video_fps": 67.0
+      },
+      "predictions_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3"
+    },
+    {
+      "arm": "POSE_GAP_A",
+      "exit_code": 0,
+      "process_wall_seconds": 47.32438604719937,
+      "timing": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 43.8,
+        "total_sec": 45.4
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 43.8,
+        "infer_fps": 48.1,
+        "avg_video_fps": 48.2,
+        "p50_video_fps": 47.0,
+        "p90_video_fps": 54.4
+      },
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    {
+      "arm": "POSE_GAP_B",
+      "exit_code": 0,
+      "process_wall_seconds": 48.521043475717306,
+      "timing": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 45.2,
+        "total_sec": 46.7
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 45.2,
+        "infer_fps": 46.7,
+        "avg_video_fps": 46.7,
+        "p50_video_fps": 46.4,
+        "p90_video_fps": 52.5
+      },
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    {
+      "arm": "MASKED_GAP_B",
+      "exit_code": 0,
+      "process_wall_seconds": 35.82902737520635,
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 33.9,
+        "total_sec": 35.2
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 33.9,
+        "infer_fps": 62.3,
+        "avg_video_fps": 61.5,
+        "p50_video_fps": 61.8,
+        "p90_video_fps": 67.9
+      },
+      "predictions_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3"
+    }
+  ],
+  "repeats": {
+    "MASKED_GAP": {
+      "predictions_byte_equal": true,
+      "first_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+      "second_sha256": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3"
+    },
+    "POSE_GAP": {
+      "predictions_byte_equal": true,
+      "first_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185",
+      "second_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    }
+  },
+  "ball_channels": {
+    "exit_code": 0,
+    "pid": 15430,
+    "process_wall_seconds": 270.2776268925518,
+    "stop_reason": null,
+    "resource_observed_peaks": {
+      "sample_interval_seconds": 1,
+      "samples": 261,
+      "physical_gpu_device": 0,
+      "process_tree_rss_mb_peak": 963.3984375,
+      "device_memory_used_mb_peak": 554.0,
+      "device_gpu_utilization_percent_peak": 21.0,
+      "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+    },
+    "videos": 121,
+    "frames": 19778,
+    "summary_sha256": "5071d226c8d6c857ea29d0d827e13b7533763f345102855b03152cbfb6d852ab"
+  },
+  "diagnostic_model_calls": 19778,
+  "diagnostic_warmup_calls": 1,
+  "collection_directory": "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z",
+  "verified_members": 239,
+  "excluded_files": [
+    {
+      "path": "runs/runtime_and_channels_v001/public15/MASKED_GAP_A/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/runtime_and_channels_v001/public15/MASKED_GAP_B/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/runtime_and_channels_v001/public15/POSE_GAP_A/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/runtime_and_channels_v001/public15/POSE_GAP_B/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5118852,
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "reason": "large or runtime binary asset retained remotely"
+    }
+  ],
+  "evidence_archive_sha256": "6e0873a5820bbebf51fc9e0f538e420e5e6b7e88fe6385011a57d527a5787d4e",
+  "collection_receipt_sha256": "0f8267b758529f921c838717f2e68f18fea5397cfedcf7953efdc6dacf4d4dac",
+  "batch_receipt_sha256": "0b4ba25a7f754e04e64afd250f732372f56cdfc085861f2cbfcaa9f754a510bd",
+  "gpu_after": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "ssh_closed": true,
+  "user_notified_can_power_off": true,
+  "server_root_agents_missing": true,
+  "server_root_status_stale": true,
+  "server_root_git_preserved": true,
+  "rule_source": "Current local AGENTS.md and same-SHA prepared bundle rules/AGENTS.md; server root missing file not restored.",
+  "protected33_used": false,
+  "training_runs": 0,
+  "scoring_runs_on_server": 0
+}
