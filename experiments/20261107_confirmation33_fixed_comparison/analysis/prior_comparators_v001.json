@@ -1,0 +1,1057 @@
+{
+  "schema": "fixed7_prior_comparators.v1",
+  "created_utc": "2026-11-07T08:09:33.584873+00:00",
+  "purpose": "Summarize existing evidence before reading new33 outputs; no candidate or threshold change.",
+  "operations": {
+    "new_scoring_runs": 0,
+    "new_inference_runs": 0,
+    "training_runs": 0,
+    "ssh": false,
+    "new33_outputs_read": false
+  },
+  "development_scope": {
+    "videos": 121,
+    "native_frames": 19778,
+    "approximate_source_families": 10,
+    "eligible_table_events": 680,
+    "primary": "strict native-time interval matching, tolerance0; no preciseXY criterion",
+    "evaluator_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "boundary": "Repeated development-source-held-out evaluation with original completion declarations and frozen uncertainty exclusions; not untouched independent testing. Public/33 use all121 deployment fits, not the LOFO fold weights."
+  },
+  "public_scope": {
+    "videos": 15,
+    "frames": 2109,
+    "valid_gt": 92,
+    "ignored_gt": 12,
+    "matching": "Frozen local reproduction: within1 actual frame AND within50image pixels, one-to-one; ignore-neighborhood handling remains a local assumption.",
+    "accuracy": "Three official angle groups separately weighted to75; pooled event F1 is not the accuracy points.",
+    "speed": "Official runner inferFPS with prepare separately reported; cache warm and GPUdecode. Different run dates and hardware are explicitly retained.",
+    "boundary": "Long-exposed regression/development reference, not independent ranking or hidden test score."
+  },
+  "arms": [
+    {
+      "name": "OFFICIAL",
+      "entrypoint": "participant.solution:Solution",
+      "source_runtime": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd"
+        },
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/masked_gap_v001/model.json",
+          "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        }
+      ],
+      "development121": null,
+      "public15": {
+        "evidence": "experiments/20261103_public15_baseline/runs/evaluation_v001/official_public_score.json",
+        "batch": "20261103_public15_baseline/public15_v001/S0",
+        "entrypoint": "participant.solution:Solution",
+        "metrics": {
+          "tp": 61,
+          "fp": 43,
+          "fn": 31,
+          "predictions": 109,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 5,
+          "precision": 0.5865384615384616,
+          "recall": 0.6630434782608695,
+          "f1": 0.6224489795918368
+        },
+        "scores": {
+          "accuracy_out_of_75": 44.99727223131478,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 69.99727223131478,
+          "conservative_total_including_prepare": 69.99727223131478
+        },
+        "inference_fps": 85.7,
+        "timing": {
+          "prepare_sec": 1.4,
+          "infer_sec": 24.6,
+          "total_sec": 26.0
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "scope": "Exposed official public15 local reproduction: time and image XY jointly matched, not hidden score or independent test."
+      },
+      "development121_missing_reason": "No already-saved strict680-event full-F1 result for this exact official arm was located in the bounded prior comparison records. Earlier foundation known-event recall is a different protocol; no historical66 aggregate substituted."
+    },
+    {
+      "name": "STATIC_FINAL",
+      "entrypoint": "participant.static_revisit_v001.solution:Solution",
+      "source_runtime": "experiments/20261021_static_revisit/versions/v001/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        },
+        {
+          "path": "pingpang/participant/weights/contact_fallback_v001.npz",
+          "sha256": "2daa474f955be4fcf24b2655dd44fbeb68e5b7d520163fc0aa71ad85ab04be4e"
+        },
+        {
+          "path": "pingpang/participant/weights/contact_pair_v001/temporal_best.pth",
+          "sha256": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8"
+        },
+        {
+          "path": "pingpang/participant/weights/e06/table_epoch4.pth",
+          "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f"
+        },
+        {
+          "path": "pingpang/participant/weights/existence_gate_v001.npz",
+          "sha256": "8bf13bf176b82aa09b3d1feca87082b2c65338693119caf15bab88132df55642"
+        },
+        {
+          "path": "pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+          "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df"
+        },
+        {
+          "path": "pingpang/participant/weights/z_auto/uplifting_ours.pt",
+          "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77"
+        }
+      ],
+      "development121": null,
+      "public15": {
+        "evidence": "experiments/20261021_static_revisit/analysis/server_result.json",
+        "entrypoint": "participant.static_revisit_v001.solution:Solution",
+        "metrics": {
+          "tp": 78,
+          "fp": 11,
+          "fn": 14
+        },
+        "scores": {
+          "accuracy_out_of_75": 64.45684523809524,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 89.45684523809524,
+          "conservative_total_including_prepare": 89.45684523809524
+        },
+        "decoder": "official GPU",
+        "videos": 15,
+        "frames": 2109,
+        "repeated_runs": [
+          {
+            "batch": "full_v001",
+            "inference_fps": 53.2,
+            "timing": {
+              "prepare_sec": 2.8,
+              "engine_build_sec": 0.0,
+              "infer_sec": 39.6,
+              "total_sec": 42.4
+            },
+            "predictions_sha256": "f3cbecbed4eafe046adc8af9977424034629866bdf4f3265c300a1b6b057ffd9"
+          },
+          {
+            "batch": "full_v002_reverse",
+            "inference_fps": 58.3,
+            "timing": {
+              "prepare_sec": 2.8,
+              "engine_build_sec": 0.0,
+              "infer_sec": 36.2,
+              "total_sec": 38.9
+            },
+            "predictions_sha256": "f3cbecbed4eafe046adc8af9977424034629866bdf4f3265c300a1b6b057ffd9"
+          }
+        ],
+        "same_output_both_runs": true,
+        "scope": "Historical exposed public15 local time+XY score, not clean generalization evidence.",
+        "hardware_boundary": "Historical two RTX4090 visible; table/lifting used cuda1 when available. Current fixed33 uses one visibleGPU and CPU decoder, so do not compare its FPS directly."
+      },
+      "development121_missing_reason": "No strict same-timeline121 source-held-out result for this fixed old full system. Historical88/66/confirmation aggregates are not substituted.",
+      "confirmation_exposure": {
+        "evidence": "analysis/old_final_identity_v001.json",
+        "clean_confirmation_holdout": false,
+        "E06": "Current33 source domains02/04/09 overlap the old120-video table-training side;03/11 overlap its33-video epoch-selection side. Exact per-video table-label membership was not freshly re-audited.",
+        "TCN": "Declared gradient training on original88; epoch selection on original development33. Direct confirmation gradient use not established, later exposure exists.",
+        "threeclass": "Declared original88 training; final-system selection/adoption already exposed confirmation results. Direct confirmation gradient use not newly established.",
+        "conclusion": "Fixed historical capability reference; neither this33 evaluation nor its old public score makes it an untouched-data generalization model."
+      }
+    },
+    {
+      "name": "DENSE_UNION",
+      "entrypoint": "participant.dense_context_v001.union_solution:Solution",
+      "source_runtime": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd"
+        },
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/masked_gap_v001/model.json",
+          "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        }
+      ],
+      "development121": {
+        "evidence": "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json",
+        "metrics": {
+          "tp": 580,
+          "fp": 136,
+          "fn": 100,
+          "precision": 0.8100558659217877,
+          "recall": 0.8529411764705882,
+          "f1": 0.830945558739255
+        },
+        "tolerance_seconds": 0.0,
+        "total_predictions": 763,
+        "eligible_positive_events": 680,
+        "unknown_excluded_predictions": 47,
+        "partial_positive_excluded_predictions": 0,
+        "camera_family_metrics": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 153,
+            "fp": 53,
+            "fn": 22,
+            "f1": 0.8031496062992126
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 72,
+            "fp": 23,
+            "fn": 22,
+            "f1": 0.7619047619047619
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 38,
+            "fp": 1,
+            "fn": 6,
+            "f1": 0.9156626506024096
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 101,
+            "fp": 32,
+            "fn": 21,
+            "f1": 0.792156862745098
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 21,
+            "fp": 7,
+            "fn": 14,
+            "f1": 0.6666666666666666
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 8,
+            "fn": 1,
+            "f1": 0.8615384615384616
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 83,
+            "fp": 5,
+            "fn": 4,
+            "f1": 0.9485714285714286
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 17,
+            "fp": 2,
+            "fn": 5,
+            "f1": 0.8292682926829268
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 21,
+            "fp": 1,
+            "fn": 4,
+            "f1": 0.8936170212765957
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 4,
+            "fn": 1,
+            "f1": 0.9484536082474226
+          }
+        ],
+        "source_macro_f1": 0.8420989360534984,
+        "macro_note": "Arithmetic mean of the already saved ten family F1 values; evaluator not rerun.",
+        "scope": "121 development source-held-out cached trajectory/postprocessing evaluation; these are fold weights, not all121 deployment-weight in-sample results.",
+        "no_exact_xy_score": true,
+        "no_full_video_fps_from_this_evaluation": true
+      },
+      "public15": {
+        "evidence": "experiments/20261107_masked_gap_decision/analysis/public_runtime_result_v001.json",
+        "batch": "20261107_masked_gap_decision/public15_v001/DENSE_UNION",
+        "entrypoint": "participant.dense_context_v001.union_solution:Solution",
+        "metrics": {
+          "tp": 79,
+          "fp": 24,
+          "fn": 13,
+          "predictions": 105,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 2,
+          "precision": 0.7669902912621359,
+          "recall": 0.8586956521739131,
+          "f1": 0.8102564102564103
+        },
+        "scores": {
+          "accuracy_out_of_75": 61.50519978106185,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 86.50519978106185,
+          "conservative_total_including_prepare": 86.50519978106185
+        },
+        "inference_fps": 64.7,
+        "timing": {
+          "prepare_sec": 1.5,
+          "infer_sec": 32.6,
+          "total_sec": 34.1
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "scope": "Exposed official public15 local reproduction: time and image XY jointly matched, not hidden score or independent test."
+      }
+    },
+    {
+      "name": "WINDOW",
+      "entrypoint": "participant.event_window_v001.solution:Solution",
+      "source_runtime": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        }
+      ],
+      "development121": {
+        "evidence": "experiments/20261104_event_presence_location/runs/lofo_v001/evaluation/window_events/strict.json",
+        "metrics": {
+          "tp": 535,
+          "fp": 95,
+          "fn": 145,
+          "precision": 0.8492063492063492,
+          "recall": 0.7867647058823529,
+          "f1": 0.816793893129771
+        },
+        "tolerance_seconds": 0.0,
+        "total_predictions": 666,
+        "eligible_positive_events": 680,
+        "unknown_excluded_predictions": 36,
+        "partial_positive_excluded_predictions": 0,
+        "camera_family_metrics": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 147,
+            "fp": 40,
+            "fn": 28,
+            "f1": 0.8121546961325967
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 66,
+            "fp": 15,
+            "fn": 28,
+            "f1": 0.7542857142857143
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 37,
+            "fp": 0,
+            "fn": 7,
+            "f1": 0.9135802469135802
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 94,
+            "fp": 25,
+            "fn": 28,
+            "f1": 0.7800829875518672
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 7,
+            "fp": 2,
+            "fn": 28,
+            "f1": 0.3181818181818182
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 4,
+            "fn": 1,
+            "f1": 0.9180327868852459
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 81,
+            "fp": 4,
+            "fn": 6,
+            "f1": 0.9418604651162791
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 11,
+            "fp": 0,
+            "fn": 11,
+            "f1": 0.6666666666666666
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 20,
+            "fp": 1,
+            "fn": 5,
+            "f1": 0.8695652173913043
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 44,
+            "fp": 4,
+            "fn": 3,
+            "f1": 0.9263157894736842
+          }
+        ],
+        "source_macro_f1": 0.7900726388598757,
+        "macro_note": "Arithmetic mean of the already saved ten family F1 values; evaluator not rerun.",
+        "scope": "121 development source-held-out cached trajectory/postprocessing evaluation; these are fold weights, not all121 deployment-weight in-sample results.",
+        "no_exact_xy_score": true,
+        "no_full_video_fps_from_this_evaluation": true
+      },
+      "public15": {
+        "evidence": "experiments/20261105_coverage_aware_events/analysis/public_runtime_result_v001.json",
+        "batch": "20261105_coverage_aware_events/public15_v001/WINDOW",
+        "entrypoint": "participant.event_window_v001.solution:Solution",
+        "metrics": {
+          "tp": 71,
+          "fp": 13,
+          "fn": 21,
+          "predictions": 85,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 1,
+          "precision": 0.8452380952380952,
+          "recall": 0.7717391304347826,
+          "f1": 0.8068181818181818
+        },
+        "scores": {
+          "accuracy_out_of_75": 61.45937395937396,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 86.45937395937396,
+          "conservative_total_including_prepare": 86.45937395937396
+        },
+        "inference_fps": 66.9,
+        "timing": {
+          "prepare_sec": 1.4,
+          "infer_sec": 31.5,
+          "total_sec": 32.9
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "scope": "Exposed official public15 local reproduction: time and image XY jointly matched, not hidden score or independent test."
+      }
+    },
+    {
+      "name": "EARLY_UNION",
+      "entrypoint": "participant.event_union_v001.solution:Solution",
+      "source_runtime": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        }
+      ],
+      "development121": {
+        "evidence": "experiments/20261104_event_presence_location/runs/complete_union_v001/strict.json",
+        "metrics": {
+          "tp": 586,
+          "fp": 141,
+          "fn": 94,
+          "precision": 0.8060522696011004,
+          "recall": 0.861764705882353,
+          "f1": 0.8329779673063256
+        },
+        "tolerance_seconds": 0.0,
+        "total_predictions": 778,
+        "eligible_positive_events": 680,
+        "unknown_excluded_predictions": 51,
+        "partial_positive_excluded_predictions": 0,
+        "camera_family_metrics": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 154,
+            "fp": 48,
+            "fn": 21,
+            "f1": 0.8169761273209549
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 72,
+            "fp": 29,
+            "fn": 22,
+            "f1": 0.7384615384615385
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 40,
+            "fp": 1,
+            "fn": 4,
+            "f1": 0.9411764705882353
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 108,
+            "fp": 34,
+            "fn": 14,
+            "f1": 0.8181818181818182
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 23,
+            "fp": 6,
+            "fn": 12,
+            "f1": 0.71875
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 10,
+            "fn": 1,
+            "f1": 0.835820895522388
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 82,
+            "fp": 5,
+            "fn": 5,
+            "f1": 0.9425287356321839
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 15,
+            "fp": 3,
+            "fn": 7,
+            "f1": 0.75
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 20,
+            "fp": 1,
+            "fn": 5,
+            "f1": 0.8695652173913043
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 44,
+            "fp": 4,
+            "fn": 3,
+            "f1": 0.9263157894736842
+          }
+        ],
+        "source_macro_f1": 0.8357776592572108,
+        "macro_note": "Arithmetic mean of the already saved ten family F1 values; evaluator not rerun.",
+        "scope": "121 development source-held-out cached trajectory/postprocessing evaluation; these are fold weights, not all121 deployment-weight in-sample results.",
+        "no_exact_xy_score": true,
+        "no_full_video_fps_from_this_evaluation": true
+      },
+      "public15": {
+        "evidence": "experiments/20261105_coverage_aware_events/analysis/public_runtime_result_v001.json",
+        "batch": "20261105_coverage_aware_events/public15_v001/OLD_UNION",
+        "entrypoint": "participant.event_union_v001.solution:Solution",
+        "metrics": {
+          "tp": 78,
+          "fp": 28,
+          "fn": 14,
+          "predictions": 109,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 3,
+          "precision": 0.7358490566037735,
+          "recall": 0.8478260869565217,
+          "f1": 0.7878787878787878
+        },
+        "scores": {
+          "accuracy_out_of_75": 59.14408866995073,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 84.14408866995073,
+          "conservative_total_including_prepare": 84.14408866995073
+        },
+        "inference_fps": 66.6,
+        "timing": {
+          "prepare_sec": 1.3,
+          "infer_sec": 31.7,
+          "total_sec": 33.0
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "scope": "Exposed official public15 local reproduction: time and image XY jointly matched, not hidden score or independent test."
+      }
+    },
+    {
+      "name": "STREAM3D_TABLE_FAST",
+      "entrypoint": "participant.table_fast_v001.solution:Solution",
+      "source_runtime": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd"
+        },
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        },
+        {
+          "path": "pingpang/participant/weights/public/table_keypoints_b2.pt",
+          "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df"
+        },
+        {
+          "path": "pingpang/participant/weights/public/uplifting_ours.pt",
+          "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77"
+        }
+      ],
+      "development121": null,
+      "public15": {
+        "evidence": "experiments/20261107_geometry_consistency_speed/analysis/speed_server_results_v001.json",
+        "batch": "20261107_geometry_consistency_speed/table_speed_v001/public15/TABLE_FAST",
+        "entrypoint": "participant.table_fast_v001.solution:Solution",
+        "metrics": {
+          "tp": 83,
+          "fp": 28,
+          "fn": 9,
+          "predictions": 113,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 2,
+          "precision": 0.7477477477477478,
+          "recall": 0.9021739130434783,
+          "f1": 0.8177339901477833
+        },
+        "scores": {
+          "accuracy_out_of_75": 62.11420506974977,
+          "performance_out_of_25": null,
+          "total_out_of_100": null
+        },
+        "score_boundary": "Accuracy reused from the already-scored11/06 parent because113 outputs are byte-identical. No new score execution; parent total85.3509 includes old speed and is not table_fast total.",
+        "accuracy_source": "experiments/20261106_streaming_3d_restore/analysis/server_summary_v001.json",
+        "inference_fps": 50.0,
+        "timing": {
+          "prepare_sec": 1.7,
+          "engine_build_sec": 0.0,
+          "infer_sec": 42.2,
+          "total_sec": 43.9
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "speed_boundary": "Single run rounded50.0FPS is not established sustained speed margin. No total reconstructed by combining cross-batch score and FPS.",
+        "exact_internal_numeric_equivalence": false,
+        "final_public_output_equivalence": true
+      },
+      "development121_missing_reason": "No full121 re-extraction/strict evaluation of the table_fast implementation. Retains parent algorithm but nonzero internal table-coordinate differences were observed; parent score must remain explicitly indirect.",
+      "development121_algorithm_parent_reference": {
+        "evidence": "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/strict.json",
+        "metrics": {
+          "tp": 598,
+          "fp": 194,
+          "fn": 82,
+          "precision": 0.7550505050505051,
+          "recall": 0.8794117647058823,
+          "f1": 0.8125
+        },
+        "tolerance_seconds": 0.0,
+        "total_predictions": 845,
+        "eligible_positive_events": 680,
+        "unknown_excluded_predictions": 53,
+        "partial_positive_excluded_predictions": 0,
+        "camera_family_metrics": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 162,
+            "fp": 80,
+            "fn": 13,
+            "f1": 0.7769784172661871
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 77,
+            "fp": 35,
+            "fn": 17,
+            "f1": 0.7475728155339806
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 38,
+            "fp": 1,
+            "fn": 6,
+            "f1": 0.9156626506024096
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 101,
+            "fp": 47,
+            "fn": 21,
+            "f1": 0.7481481481481481
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 23,
+            "fp": 10,
+            "fn": 12,
+            "f1": 0.6764705882352942
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 8,
+            "fn": 1,
+            "f1": 0.8615384615384616
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 83,
+            "fp": 5,
+            "fn": 4,
+            "f1": 0.9485714285714286
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 18,
+            "fp": 3,
+            "fn": 4,
+            "f1": 0.8372093023255814
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 22,
+            "fp": 1,
+            "fn": 3,
+            "f1": 0.9166666666666666
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 4,
+            "fn": 1,
+            "f1": 0.9484536082474226
+          }
+        ],
+        "source_macro_f1": 0.837727208713558,
+        "macro_note": "Arithmetic mean of the already saved ten family F1 values; evaluator not rerun.",
+        "scope": "121 development source-held-out cached trajectory/postprocessing evaluation; these are fold weights, not all121 deployment-weight in-sample results.",
+        "no_exact_xy_score": true,
+        "no_full_video_fps_from_this_evaluation": true,
+        "exact_selected_runtime_evaluated": false
+      }
+    },
+    {
+      "name": "MASKED_GAP",
+      "entrypoint": "participant.masked_gap_v001.solution:Solution",
+      "source_runtime": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+      "frozen_candidate_manifest_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+      "deployment_weight_inventory": [
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd"
+        },
+        {
+          "path": "pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651"
+        },
+        {
+          "path": "pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee"
+        },
+        {
+          "path": "pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+        },
+        {
+          "path": "pingpang/participant/weights/masked_gap_v001/model.json",
+          "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3"
+        },
+        {
+          "path": "pingpang/participant/weights/ball.onnx",
+          "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+        }
+      ],
+      "development121": {
+        "evidence": "experiments/20261107_masked_gap_decision/runs/lofo_v001/strict.json",
+        "metrics": {
+          "tp": 593,
+          "fp": 151,
+          "fn": 87,
+          "precision": 0.7970430107526881,
+          "recall": 0.8720588235294118,
+          "f1": 0.8328651685393258
+        },
+        "tolerance_seconds": 0.0,
+        "total_predictions": 799,
+        "eligible_positive_events": 680,
+        "unknown_excluded_predictions": 55,
+        "partial_positive_excluded_predictions": 0,
+        "camera_family_metrics": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 158,
+            "fp": 59,
+            "fn": 17,
+            "f1": 0.8061224489795918
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 73,
+            "fp": 26,
+            "fn": 21,
+            "f1": 0.7564766839378239
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 38,
+            "fp": 1,
+            "fn": 6,
+            "f1": 0.9156626506024096
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 104,
+            "fp": 33,
+            "fn": 18,
+            "f1": 0.803088803088803
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 25,
+            "fp": 7,
+            "fn": 10,
+            "f1": 0.746268656716418
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 10,
+            "fn": 1,
+            "f1": 0.835820895522388
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 83,
+            "fp": 6,
+            "fn": 4,
+            "f1": 0.9431818181818182
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 17,
+            "fp": 3,
+            "fn": 5,
+            "f1": 0.8095238095238095
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 21,
+            "fp": 2,
+            "fn": 4,
+            "f1": 0.875
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 4,
+            "fn": 1,
+            "f1": 0.9484536082474226
+          }
+        ],
+        "source_macro_f1": 0.8439599374800485,
+        "macro_note": "Arithmetic mean of the already saved ten family F1 values; evaluator not rerun.",
+        "scope": "121 development source-held-out cached trajectory/postprocessing evaluation; these are fold weights, not all121 deployment-weight in-sample results.",
+        "no_exact_xy_score": true,
+        "no_full_video_fps_from_this_evaluation": true
+      },
+      "public15": {
+        "evidence": "experiments/20261107_masked_gap_decision/analysis/public_runtime_result_v001.json",
+        "batch": "20261107_masked_gap_decision/public15_v001/MASKED_GAP",
+        "entrypoint": "participant.masked_gap_v001.solution:Solution",
+        "metrics": {
+          "tp": 79,
+          "fp": 24,
+          "fn": 13,
+          "predictions": 105,
+          "valid_gt": 92,
+          "ignored_gt": 12,
+          "ignored_predictions": 2,
+          "precision": 0.7669902912621359,
+          "recall": 0.8586956521739131,
+          "f1": 0.8102564102564103
+        },
+        "scores": {
+          "accuracy_out_of_75": 61.50519978106185,
+          "performance_out_of_25": 25.0,
+          "total_out_of_100": 86.50519978106185,
+          "conservative_total_including_prepare": 86.50519978106185
+        },
+        "inference_fps": 61.5,
+        "timing": {
+          "prepare_sec": 1.3,
+          "infer_sec": 34.3,
+          "total_sec": 35.6
+        },
+        "decoder": "official GPU",
+        "model_backend": "cached TensorRT",
+        "videos": 15,
+        "frames": 2109,
+        "scope": "Exposed official public15 local reproduction: time and image XY jointly matched, not hidden score or independent test.",
+        "gap_specific_boundary": "Same105 outputs as dense base;0 gap additions. This public batch did not validate the new fitted gapXY positions."
+      }
+    }
+  ],
+  "identity_checks": {
+    "WINDOW": {
+      "latest_public_manifest": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json",
+      "all_frozen_files_match": true,
+      "files_checked": 154
+    },
+    "EARLY_UNION": {
+      "latest_public_manifest": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json",
+      "all_frozen_files_match": true,
+      "files_checked": 154
+    },
+    "STREAM3D_TABLE_FAST": {
+      "prior_scored_parent_predictions": "experiments/20261106_streaming_3d_restore/runs/server_streaming_3d_v001/collection_20261106T024942390190Z/extracted/runs/dual_scope_v001/public15/STREAMING_3D/predictions.jsonl",
+      "new_public_predictions": "experiments/20261107_geometry_consistency_speed/runs/server_table_speed_v001/collection_20261107T043840497520Z/extracted/runs/table_speed_v001/public15/TABLE_FAST/predictions.jsonl",
+      "same_prediction_sha256": "472b0cd2aa987bb4498edc542ac011697c23ac9ea0862bbab80b98fe89dc2c7c",
+      "public_outputs_byte_identical": true,
+      "not_proof_of_full121_internal_numeric_equivalence": true
+    }
+  },
+  "synthesis": [
+    "WINDOW has the lowest saved new-line FP count on121/public but lower121 recall; EARLY_UNION has more121TP than dense but higherFP and lower macroF1.",
+    "DENSE_UNION and MASKED_GAP public outputs are identical. Gap gain is a small source-held-out121 recall/F1 increase with additionalFP, not demonstrated public-coordinate gain.",
+    "TABLE_FAST retains3D high recall, but parent121 FP cost is substantial; exact table_fast121 result remains unavailable and its single public speed run has little demonstrated margin.",
+    "STATIC_FINAL remains a strong historical public capability reference. Its table model and system selection overlap the confirmation history, preventing clean held-out interpretation.",
+    "Combine fixed33 results with these scope and cost boundaries; do not select solely by one public total, pooledF1, or unlike GPU/CPU timing."
+  ],
+  "source_sha256": {
+    "experiments/20261107_confirmation33_fixed_comparison/candidates_v001.json": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+    "experiments/20261103_public15_baseline/runs/evaluation_v001/official_public_score.json": "26d4a71f8fe8aa7e83560044a827ed81d2fcbeeac61f2c2a83a0ef9d95afdc36",
+    "experiments/20261107_confirmation33_fixed_comparison/analysis/old_final_identity_v001.json": "3d9a7ee4e91b3e727a36164f6458c8ae74da8f7a1481c221eb139cc2402090f9",
+    "experiments/20261021_static_revisit/analysis/server_result.json": "0e0600da5558873def82a836b63601cff168b82897f268e0b16d0f7fcbaced5b",
+    "experiments/20261105_coverage_aware_events/analysis/public_runtime_result_v001.json": "1be91c6c9cba32cefc4551615d740589bbbe21998d9745055306818df325a558",
+    "experiments/20261107_masked_gap_decision/analysis/public_runtime_result_v001.json": "7b208c33654eb0554e26df391b7d8632ad0b7652c70067ee88425caf13bff7cd",
+    "experiments/20261107_geometry_consistency_speed/analysis/speed_server_results_v001.json": "4e85859d629ddb410c2a9758c17c34405904d180f55012d64c67179dc4d5f72d",
+    "experiments/20261106_streaming_3d_restore/analysis/server_summary_v001.json": "f21a64eee8708240988921b931a2c244efe5a5689750aca682158a4f03104b1c",
+    "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json": "af9a6a0d474d7352409c50a13901575fb38248a254571fb5c01a59b0bcb573bb",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/evaluation/window_events/strict.json": "1eeaef34dfb426b6463c105eed5b19600f80465d2d8dfa8bcb4fd547d7558375",
+    "experiments/20261104_event_presence_location/runs/complete_union_v001/strict.json": "b9355d67f8d3c33dbf3a15314f8ac1763173e1ed4e526180b5c46aed5086a437",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/strict.json": "0125df98f28126acd0e765ce8ed8994269f058babdca1ace5fe5ee2af6541f30",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/strict.json": "76c7b855307e8ddd4331eec9f6a0a7c43afb461a1d2f18b2bd7b19801865dcc4"
+  }
+}

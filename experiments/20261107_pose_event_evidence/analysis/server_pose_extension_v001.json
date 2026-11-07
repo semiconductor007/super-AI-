@@ -1,0 +1,665 @@
+{
+  "schema": "pose_missing_extension_summary.v1",
+  "completed": true,
+  "server_evidence": {
+    "verified_raw_members": 26,
+    "embedded_receipt_verified": true,
+    "raw_pose_rows": 263,
+    "manifest_sha256": "5553211e7462c3f5e5dda8ecbd6f0b92df34f715a3511c26562ed3fc04d6d279",
+    "weights_sha256": "fc266e953d2b302cdcbb9ae66f71f6b0d4649928bf02dc573961e361e4918926",
+    "elapsed_seconds": 118.40836535894778,
+    "metrics": {
+      "prepare_seconds": 110.70581159181893,
+      "decode_seconds": 102.95260514167603,
+      "model_call_seconds": 7.1531915633240715,
+      "output_seconds": 0.19968262233305722,
+      "decoded_frames": 39554
+    },
+    "claimed_model_calls": 263,
+    "completed_model_calls": 263,
+    "timing_boundary": "Existing diagnostic extraction includes standalone video decode; not deployed end-to-end incremental time or full-pipeline FPS."
+  },
+  "evaluation": {
+    "run_directory": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001",
+    "command": [
+      "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+      "-B",
+      "experiments/20261107_pose_event_evidence/code/evaluate_missing_pose.py",
+      "--pose-output",
+      "D:/mCloudDownload/experiments/20261107_pose_event_evidence/runs/server_missing_pose_v001/extracted/runs/probe_v001/pose_outputs.jsonl",
+      "--output",
+      "D:/mCloudDownload/experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001"
+    ],
+    "started_utc": "2026-11-07T08:04:51.685941+00:00",
+    "finished_utc": "2026-11-07T08:05:03.880325+00:00",
+    "wall_seconds": 12.193854199984344,
+    "classifier_forward_calls": 20,
+    "visual_model_forwards": 0,
+    "scoring_runs": 4,
+    "training_runs": 0,
+    "network_calls": 0
+  },
+  "coverage": {
+    "old_pose_rows": 921,
+    "new_pose_rows": 263,
+    "old_parent_output_coverage": 500,
+    "new_parent_output_coverage": 763,
+    "new_valid_pose_rows": 263,
+    "no_old_new_overlap": true,
+    "exact_source_heldout_only": true
+  },
+  "frozen_assets": {
+    "model_count": 20,
+    "all_model_and_normalization_hashes_unchanged": true,
+    "normalization_refit": false,
+    "old921_OOF_probabilities_exactly_reused": true,
+    "full_hashes_in": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\report.json"
+  },
+  "arms": {
+    "trajectory_only": {
+      "metrics": {
+        "strict": {
+          "current": {
+            "tp": 560,
+            "fp": 112,
+            "fn": 120,
+            "precision": 0.8333333333333334,
+            "recall": 0.8235294117647058,
+            "f1": 0.8284023668639053
+          },
+          "parent": {
+            "tp": 580,
+            "fp": 136,
+            "fn": 100,
+            "precision": 0.8100558659217877,
+            "recall": 0.8529411764705882,
+            "f1": 0.830945558739255
+          },
+          "old500": {
+            "tp": 574,
+            "fp": 125,
+            "fn": 106,
+            "precision": 0.821173104434907,
+            "recall": 0.8441176470588235,
+            "f1": 0.8324873096446701
+          },
+          "delta_from_parent": {
+            "tp": -20,
+            "fp": -24,
+            "fn": 20,
+            "f1": -0.002543191875349682
+          },
+          "delta_from_old500": {
+            "tp": -14,
+            "fp": -13,
+            "fn": 14,
+            "f1": -0.0040849427807647665
+          },
+          "macro_f1_delta_from_parent": -0.005310765063062051,
+          "macro_f1_delta_from_old500": -0.0025120294739858773
+        },
+        "tolerance40ms": {
+          "current": {
+            "tp": 574,
+            "fp": 92,
+            "fn": 106,
+            "precision": 0.8618618618618619,
+            "recall": 0.8441176470588235,
+            "f1": 0.8528974739970282
+          },
+          "parent": {
+            "tp": 595,
+            "fp": 114,
+            "fn": 85,
+            "precision": 0.8392101551480959,
+            "recall": 0.875,
+            "f1": 0.8567314614830813
+          },
+          "old500": {
+            "tp": 589,
+            "fp": 103,
+            "fn": 91,
+            "precision": 0.8511560693641619,
+            "recall": 0.8661764705882353,
+            "f1": 0.858600583090379
+          },
+          "delta_from_parent": {
+            "tp": -21,
+            "fp": -22,
+            "fn": 21,
+            "f1": -0.0038339874860531253
+          },
+          "delta_from_old500": {
+            "tp": -15,
+            "fp": -11,
+            "fn": 15,
+            "f1": -0.005703109093350811
+          },
+          "macro_f1_delta_from_parent": -0.007627321306655888,
+          "macro_f1_delta_from_old500": -0.00497268916702398
+        }
+      },
+      "deleted_outputs": 48,
+      "new263_deletions": 29,
+      "new263_deleted_parent_assessments": {
+        "fp_in_evaluable_range": 13,
+        "tp": 14,
+        "unknown_excluded": 2
+      },
+      "all_deleted_parent_assessments": {
+        "fp_in_evaluable_range": 23,
+        "tp": 21,
+        "unknown_excluded": 4
+      },
+      "sources": [
+        {
+          "source_family": "family_00_14_18_23_24",
+          "delta_from_parent": {
+            "tp": -3,
+            "fp": -10,
+            "fn": 3,
+            "f1": 0.012067785005135168
+          },
+          "delta_from_old500": {
+            "tp": -3,
+            "fp": -4,
+            "fn": 3,
+            "f1": -0.000782608695652165
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 4,
+            "tp": 3,
+            "unknown_excluded": 1
+          }
+        },
+        {
+          "source_family": "family_01_15_16",
+          "delta_from_parent": {
+            "tp": -4,
+            "fp": -2,
+            "fn": 4,
+            "f1": -0.01873536299765799
+          },
+          "delta_from_old500": {
+            "tp": -3,
+            "fp": 0,
+            "fn": 3,
+            "f1": -0.02027146130794988
+          },
+          "new263_deleted_parent_assessments": {
+            "tp": 3
+          }
+        },
+        {
+          "source_family": "family_05",
+          "delta_from_parent": {
+            "tp": -5,
+            "fp": -1,
+            "fn": 5,
+            "f1": -0.058519793459552494
+          },
+          "delta_from_old500": {
+            "tp": -1,
+            "fp": 0,
+            "fn": 1,
+            "f1": -0.014652014652014711
+          },
+          "new263_deleted_parent_assessments": {
+            "tp": 1
+          }
+        },
+        {
+          "source_family": "family_06_07_08_12",
+          "delta_from_parent": {
+            "tp": -8,
+            "fp": -10,
+            "fn": 8,
+            "f1": -0.007346736162819556
+          },
+          "delta_from_old500": {
+            "tp": -7,
+            "fp": -8,
+            "fn": 7,
+            "f1": -0.008840667068515162
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 8,
+            "tp": 7
+          }
+        },
+        {
+          "source_family": "family_10",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_13",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_17_20",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_19",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_21",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.01942645698427381
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.01942645698427381
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 1,
+            "unknown_excluded": 1
+          }
+        },
+        {
+          "source_family": "family_22",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        }
+      ],
+      "strict_source_f1_direction": {
+        "improved": 2,
+        "unchanged": 5,
+        "declined": 3
+      }
+    },
+    "trajectory_pose": {
+      "metrics": {
+        "strict": {
+          "current": {
+            "tp": 569,
+            "fp": 106,
+            "fn": 111,
+            "precision": 0.8429629629629629,
+            "recall": 0.836764705882353,
+            "f1": 0.8398523985239852
+          },
+          "parent": {
+            "tp": 580,
+            "fp": 136,
+            "fn": 100,
+            "precision": 0.8100558659217877,
+            "recall": 0.8529411764705882,
+            "f1": 0.830945558739255
+          },
+          "old500": {
+            "tp": 576,
+            "fp": 119,
+            "fn": 104,
+            "precision": 0.8287769784172662,
+            "recall": 0.8470588235294118,
+            "f1": 0.8378181818181818
+          },
+          "delta_from_parent": {
+            "tp": -11,
+            "fp": -30,
+            "fn": 11,
+            "f1": 0.00890683978473017
+          },
+          "delta_from_old500": {
+            "tp": -7,
+            "fp": -13,
+            "fn": 7,
+            "f1": 0.0020342167058033933
+          },
+          "macro_f1_delta_from_parent": 0.0011501761953726097,
+          "macro_f1_delta_from_old500": 0.0014815421380772742
+        },
+        "tolerance40ms": {
+          "current": {
+            "tp": 583,
+            "fp": 86,
+            "fn": 97,
+            "precision": 0.8714499252615845,
+            "recall": 0.8573529411764705,
+            "f1": 0.8643439584877687
+          },
+          "parent": {
+            "tp": 595,
+            "fp": 114,
+            "fn": 85,
+            "precision": 0.8392101551480959,
+            "recall": 0.875,
+            "f1": 0.8567314614830813
+          },
+          "old500": {
+            "tp": 591,
+            "fp": 97,
+            "fn": 89,
+            "precision": 0.8590116279069767,
+            "recall": 0.8691176470588236,
+            "f1": 0.8640350877192983
+          },
+          "delta_from_parent": {
+            "tp": -12,
+            "fp": -28,
+            "fn": 12,
+            "f1": 0.0076124970046873575
+          },
+          "delta_from_old500": {
+            "tp": -8,
+            "fp": -11,
+            "fn": 8,
+            "f1": 0.00030887076847041506
+          },
+          "macro_f1_delta_from_parent": -0.0011743450306352932,
+          "macro_f1_delta_from_old500": -0.0010170600942949193
+        }
+      },
+      "deleted_outputs": 43,
+      "new263_deletions": 21,
+      "new263_deleted_parent_assessments": {
+        "fp_in_evaluable_range": 13,
+        "tp": 7,
+        "unknown_excluded": 1
+      },
+      "all_deleted_parent_assessments": {
+        "fp_in_evaluable_range": 29,
+        "tp": 12,
+        "unknown_excluded": 2
+      },
+      "sources": [
+        {
+          "source_family": "family_00_14_18_23_24",
+          "delta_from_parent": {
+            "tp": -2,
+            "fp": -13,
+            "fn": 2,
+            "f1": 0.021987005722645336
+          },
+          "delta_from_old500": {
+            "tp": -2,
+            "fp": -2,
+            "fn": 2,
+            "f1": -0.001890415005169066
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 2,
+            "tp": 2
+          }
+        },
+        {
+          "source_family": "family_01_15_16",
+          "delta_from_parent": {
+            "tp": -1,
+            "fp": -1,
+            "fn": 1,
+            "f1": -0.002546473134708349
+          },
+          "delta_from_old500": {
+            "tp": -1,
+            "fp": 0,
+            "fn": 1,
+            "f1": -0.00659915803845712
+          },
+          "new263_deleted_parent_assessments": {
+            "tp": 1
+          }
+        },
+        {
+          "source_family": "family_05",
+          "delta_from_parent": {
+            "tp": -4,
+            "fp": -1,
+            "fn": 4,
+            "f1": -0.04386777880753778
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_06_07_08_12",
+          "delta_from_parent": {
+            "tp": -2,
+            "fp": -11,
+            "fn": 2,
+            "f1": 0.026024955436720232
+          },
+          "delta_from_old500": {
+            "tp": -2,
+            "fp": -7,
+            "fn": 2,
+            "f1": 0.013400941687794377
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 7,
+            "tp": 2
+          }
+        },
+        {
+          "source_family": "family_10",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.010752688172043001
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.010752688172043001
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 1
+          }
+        },
+        {
+          "source_family": "family_13",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_17_20",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "new263_deleted_parent_assessments": {}
+        },
+        {
+          "source_family": "family_19",
+          "delta_from_parent": {
+            "tp": -1,
+            "fp": 0,
+            "fn": 1,
+            "f1": -0.029268292682926744
+          },
+          "delta_from_old500": {
+            "tp": -1,
+            "fp": 0,
+            "fn": 1,
+            "f1": -0.029268292682926744
+          },
+          "new263_deleted_parent_assessments": {
+            "tp": 1
+          }
+        },
+        {
+          "source_family": "family_21",
+          "delta_from_parent": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.01942645698427381
+          },
+          "delta_from_old500": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.01942645698427381
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 1,
+            "unknown_excluded": 1
+          }
+        },
+        {
+          "source_family": "family_22",
+          "delta_from_parent": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.008993200263215706
+          },
+          "delta_from_old500": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.008993200263215706
+          },
+          "new263_deleted_parent_assessments": {
+            "fp_in_evaluable_range": 2,
+            "tp": 1
+          }
+        }
+      ],
+      "strict_source_f1_direction": {
+        "improved": 5,
+        "unchanged": 2,
+        "declined": 3
+      }
+    }
+  },
+  "pose_vs_trajectory_strict_delta": {
+    "tp": 9,
+    "fp": -6,
+    "fn": -9,
+    "f1": 0.011450031660079851
+  },
+  "assessment_note": "Deleted parent TP/FP identities and net matched-event deltas differ by rematching; use net score delta for full-chain effect. New263 pose deletes13 parentFP,7 parentTP,1 excluded; full parent comparison is30 netFP fewer,11 netTP fewer.",
+  "invariants": {
+    "old500_gate_decisions_preserved": true,
+    "frame_and_xy_unchanged": true,
+    "threshold_hit_greater_than_0_5": true,
+    "invalid_pose_retained": true,
+    "public15_used": false,
+    "protected33_used": false,
+    "training_or_threshold_selection": false,
+    "independent_generalization": false
+  },
+  "paths": {
+    "all_deletion_details": {
+      "trajectory_only": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_only\\deleted_outputs.json",
+      "trajectory_pose": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_pose\\deleted_outputs.json"
+    },
+    "strict_matching": {
+      "trajectory_only": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_only\\strict.json",
+      "trajectory_pose": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_pose\\strict.json"
+    },
+    "tolerance40ms_matching": {
+      "trajectory_only": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_only\\tolerance40ms.json",
+      "trajectory_pose": "D:\\mCloudDownload\\experiments\\20261107_pose_event_evidence\\runs\\missing_pose_evaluation_v001\\trajectory_pose\\tolerance40ms.json"
+    }
+  },
+  "actual_execution_conditions": {
+    "local_evaluation_python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+    "transport_client_python": "C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe",
+    "transport_note": "Root reported existing Python3.10 transport cryptography _rust import failed; existing Python3.13 client connected successfully. Packet/model bytes unchanged."
+  },
+  "input_and_result_sha256": {
+    "runs\\missing_pose_evaluation_v001\\report.json": "706887bdfb655e2dd6fbbd32e28f03d52d659378b62c3a570311fd91de1e5c55",
+    "runs\\missing_pose_evaluation_v001\\run_status.json": "f87eeb089db3380f3d79f60cf98f84c6326682b999487fb7f788bd51350c7370",
+    "runs\\server_missing_pose_v001\\extracted\\runs\\probe_v001\\run_status.json": "4eb04c86a8823d7c3050af70eb1f624cb11b61f59ca4c988168674246ff961ce",
+    "runs\\server_missing_pose_v001\\extracted\\runs\\probe_v001\\model_receipt.json": "17f821b35b0a4c332c8671f4db6bec291d3087409721a6873ca4f98449dee081",
+    "runs\\server_missing_pose_v001\\extracted\\runs\\probe_v001\\pose_outputs.jsonl": "9103cbe9caa8f9bdc92a777ddf9d871170d6f8bbcbc5cf8bf57f9e286e1d3883",
+    "runs\\server_missing_pose_v001\\evidence.zip": "abdf777f1c14c4c84025e363f61626509c5b4fe165d1ed30317797a1972e70ee",
+    "runs\\server_missing_pose_v001\\evidence_receipt.json": "bb0ac0428479d624b7a737aa1bd9f33ce1b1a580e9925a6c067881025003e7bb",
+    "runs\\server_missing_pose_v001\\collection_receipt.json": "3e5cc54c7392ca4d32bd2fe01664dce96bb13dac054dfda71530c499bc6ada63",
+    "code\\evaluate_missing_pose.py": "bba52053983540608e48f1901639b972b11802855d374aac095ef84b65add493"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "decided_utc": "2026-11-07T08:21:20.903814+00:00",
+  "status": "prioritized_research_candidate_pending_new_gap_xy_acceptance",
+  "candidate": "MASKED_GAP",
+  "entrypoint": "participant.masked_gap_v001.solution:Solution",
+  "source_runtime": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+  "fixed_backup": "DENSE_UNION",
+  "historical_strong_reference": "STATIC_FINAL",
+  "frozen_candidates_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+  "comparison_sha256": "9eac8d8aa6d234a5e7edfb9744478b588aca7bf57e0cf0c4f98259c736a13e0c",
+  "strict_33": {
+    "tp": 93,
+    "fp": 16,
+    "fn": 32,
+    "f1": 0.7948717948717948
+  },
+  "versus_dense": {
+    "restored": 3,
+    "lost": 0,
+    "added_fp": 1
+  },
+  "reason": "Fixed33 strict and40ms improve; prior121 improves modestly; public15 outputs identical with measured61.5FPS. No identity mismatch.",
+  "limitations": [
+    "Novel fitted gap coordinates lack exact-touch XY acceptance",
+    "Benefit is not uniform across source families; family09 weakness remains",
+    "STATIC has stronger macro/source09/public performance but historical training/selection overlap",
+    "Single CPU-decode speed difference is not a demonstrated acceleration"
+  ],
+  "next": [
+    "Validate novel gap coordinates on existing121 development evidence before final submission choice",
+    "After coordinate acceptance, at most one121 pose-combination and public15 coordinate/runtime verification",
+    "No new candidate or threshold selection using33"
+  ],
+  "default_solution_changed": false,
+  "competition_submission": false,
+  "training_on33": false,
+  "server_tasks_complete": true
+}

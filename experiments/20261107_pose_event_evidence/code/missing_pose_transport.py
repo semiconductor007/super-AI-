@@ -28,6 +28,13 @@ def main():
     previous.LOCAL=EXP/'runs/server_missing_pose_v001'
     previous.BASE=receipt['server_base']
     previous.ZIP_SHA=receipt['archive_sha256']
+    # The idle SSH connection was dropped between polls; match the existing
+    # full-runtime client's keepalive without changing the frozen GPU payload.
+    class KeepaliveClient(previous.paramiko.SSHClient):
+        def connect(self, *args, **kwargs):
+            super().connect(*args, **kwargs)
+            self.get_transport().set_keepalive(30)
+    previous.paramiko.SSHClient=KeepaliveClient
     return previous.main()
 
 

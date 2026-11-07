@@ -1,0 +1,298 @@
+{
+  "completed": true,
+  "started_at_utc": "2026-11-07T08:02:48.709248+00:00",
+  "finished_at_utc": "2026-11-07T08:11:18.818226+00:00",
+  "launcher_pid": 16265,
+  "batch_pid": 16268,
+  "exit_code": 0,
+  "outer_wall_seconds": 510.155425011,
+  "batch_wall_seconds": 510.10899588500615,
+  "model_runs": 7,
+  "training_runs": 0,
+  "scoring_runs_on_server": 0,
+  "GT_read_on_server": false,
+  "videos_per_arm": 33,
+  "frames_per_arm": 3912,
+  "total_inference_frames": 27384,
+  "runtime_files_verified": 1172,
+  "post_runtime_hashes_verified": true,
+  "post_media_hashes_verified": true,
+  "candidates_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+  "data_manifest_sha256": "1ee92468266d0171ef0424035cbd46ac4052aa030b7d74db578e30b2256bd22a",
+  "evidence_collection": "experiments/20261107_confirmation33_fixed_comparison/runs/server_full_runtime_v001/collection_20261107T081226742867Z",
+  "batch_receipt_sha256": "1e84a9b7144776609fda777b65ddc68a4c3ebd1ec4c09628fb4ed1d94e2f72fb",
+  "arms": [
+    {
+      "name": "OFFICIAL",
+      "pid": 16452,
+      "exit_code": 0,
+      "process_wall_seconds": 54.32975306303706,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 53,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 961.9765625,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 25.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 146,
+      "schema_valid": true,
+      "predictions_sha256": "35084139e7bd89870840313b910665a53efb8cf9b8f3082210e8927284663c14",
+      "run_status_sha256": "e916614460e4da3ea8a00811f1d48e04dc658f8699cf0e11afaa272367abe48f",
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 52.4,
+        "total_sec": 53.7
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 52.4,
+        "infer_fps": 74.7,
+        "avg_video_fps": 78.2,
+        "p50_video_fps": 77.1,
+        "p90_video_fps": 105.2
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "STATIC_FINAL",
+      "pid": 75972,
+      "exit_code": 0,
+      "process_wall_seconds": 78.65996466600336,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 77,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1857.171875,
+        "device_memory_used_mb_peak": 1798.0,
+        "device_gpu_utilization_percent_peak": 46.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 150,
+      "schema_valid": true,
+      "predictions_sha256": "eb9c45e9e466231f631b83d403638e5d11d91af11f79dc9c121748a53fabe74d",
+      "run_status_sha256": "fc319f53c637c624a692a1d0bb281aeac12b1f220a9ebc1103b632ac2d728c4b",
+      "timing": {
+        "prepare_sec": 2.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 74.2,
+        "total_sec": 76.8
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 74.2,
+        "infer_fps": 52.7,
+        "avg_video_fps": 52.3,
+        "p50_video_fps": 53.4,
+        "p90_video_fps": 62.3
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "DENSE_UNION",
+      "pid": 136291,
+      "exit_code": 0,
+      "process_wall_seconds": 71.00298493599985,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 69,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1052.890625,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 22.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 116,
+      "schema_valid": true,
+      "predictions_sha256": "2fd5a67dc97f5400aa0bb782c721190884770e3c4a344b579b60dca363f22c65",
+      "run_status_sha256": "80af50687b0edea7e32912ffc4b3dfaf18546b55152f3497fd15ef80f75b798e",
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 69.1,
+        "total_sec": 70.4
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 69.1,
+        "infer_fps": 56.6,
+        "avg_video_fps": 60.8,
+        "p50_video_fps": 59.7,
+        "p90_video_fps": 84.2
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "WINDOW",
+      "pid": 196023,
+      "exit_code": 0,
+      "process_wall_seconds": 70.76611303410027,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 69,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1020.15625,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 23.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 107,
+      "schema_valid": true,
+      "predictions_sha256": "688a65ed3d24559e074eb2c93a6903e59a489f884f538b9b82bc5c725c7d2885",
+      "run_status_sha256": "9240c1a35b6ef73468e594929f63ca08e0e941b3dd42dfac7786d09bacae8b79",
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 68.8,
+        "total_sec": 70.2
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 68.8,
+        "infer_fps": 56.8,
+        "avg_video_fps": 61.3,
+        "p50_video_fps": 61.9,
+        "p90_video_fps": 85.1
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "EARLY_UNION",
+      "pid": 255750,
+      "exit_code": 0,
+      "process_wall_seconds": 69.0076426609885,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 68,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1050.59375,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 21.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 150,
+      "schema_valid": true,
+      "predictions_sha256": "1d98fd6d7049e2c1380e4b48e21f731b8f2bc500e778344c619c9026bedcca97",
+      "run_status_sha256": "70272843bd42544b0a4c4eccb7433a0b2862512852d1d038da5810e3f3e17896",
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 67.1,
+        "total_sec": 68.4
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 67.1,
+        "infer_fps": 58.3,
+        "avg_video_fps": 63.2,
+        "p50_video_fps": 63.3,
+        "p90_video_fps": 86.3
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "STREAM3D_TABLE_FAST",
+      "pid": 315476,
+      "exit_code": 0,
+      "process_wall_seconds": 88.87012732005678,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 87,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1724.87890625,
+        "device_memory_used_mb_peak": 1782.0,
+        "device_gpu_utilization_percent_peak": 47.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 116,
+      "schema_valid": true,
+      "predictions_sha256": "2fd5a67dc97f5400aa0bb782c721190884770e3c4a344b579b60dca363f22c65",
+      "run_status_sha256": "e956bbb6804f3d8117cd8514aa4bce792cb08c8e451b4eb8cfc1dbcd2a286559",
+      "timing": {
+        "prepare_sec": 1.8,
+        "engine_build_sec": 0.0,
+        "infer_sec": 85.3,
+        "total_sec": 87.1
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 85.3,
+        "infer_fps": 45.9,
+        "avg_video_fps": 46.7,
+        "p50_video_fps": 46.4,
+        "p90_video_fps": 57.3
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    },
+    {
+      "name": "MASKED_GAP",
+      "pid": 375311,
+      "exit_code": 0,
+      "process_wall_seconds": 69.53845123294741,
+      "observed_resource_peaks": {
+        "sample_interval_seconds": 1,
+        "samples": 68,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1050.734375,
+        "device_memory_used_mb_peak": 554.0,
+        "device_gpu_utilization_percent_peak": 22.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      },
+      "complete": true,
+      "videos": 33,
+      "actual_frames": 3912,
+      "predictions": 120,
+      "schema_valid": true,
+      "predictions_sha256": "2650713d71d8d9c17c1a9f0b406b903c1662601de5c53a887a077403e4b6fe19",
+      "run_status_sha256": "dbfca3f31b839972664168c04715e7c61a28c022b67ccf151e8cca09ca2e3379",
+      "timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 67.5,
+        "total_sec": 68.9
+      },
+      "performance": {
+        "total_frames": 3912,
+        "infer_sec": 67.5,
+        "infer_fps": 57.9,
+        "avg_video_fps": 62.8,
+        "p50_video_fps": 63.2,
+        "p90_video_fps": 83.5
+      },
+      "speed_scope": "CPU decode diagnostic; not official GPU competition speed score"
+    }
+  ],
+  "timing_scope": "Same single visible GPU0/TRT and CPU decode; not official GPU decoder speed score",
+  "upload_submitted_seconds": 1241.1,
+  "upload_note": "523019336-byte original frozen archive. Upload time separate from inference; pose package upload overlapped.",
+  "client_transport_python": "3.13",
+  "server_completion": {
+    "checked_utc": "2026-11-07T08:13:36.373269+00:00",
+    "gpu_query_exit": 0,
+    "gpu_compute": "",
+    "server_status_appended": true,
+    "server_status_note_sha256": "6883f839ff9d7769577f6ca106dc23cafbba78abc0107cf27164e9fe260c6393",
+    "new_training_runs": 0,
+    "server_connection_closed": true
+  }
+}
