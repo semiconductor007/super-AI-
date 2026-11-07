@@ -1,0 +1,151 @@
+{
+  "schema": "table_module_refinement_protocol.v1",
+  "created_utc": "2026-11-07T19:08:52.358225+00:00",
+  "scope": "development121 only; preserve table module and test one training refinement; no33/public selection",
+  "data": {
+    "training_pool_images": 484,
+    "anchor_images": 363,
+    "unique_images": 726,
+    "videos": 121,
+    "source_groups": 10,
+    "new_independent_data": false
+  },
+  "refinement": {
+    "schema": "table_training_refinement.v1",
+    "augmentation": {
+      "original_probability": 0.25,
+      "augmented_probability": 0.75,
+      "order": [
+        "horizontal_flip",
+        "color_jitter",
+        "gaussian_blur",
+        "zoom_out"
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness": [
+        0.75,
+        1.25
+      ],
+      "contrast": [
+        0.75,
+        1.25
+      ],
+      "saturation": [
+        0.75,
+        1.25
+      ],
+      "hue": [
+        -0.03,
+        0.03
+      ],
+      "color_jitter_random_order": true,
+      "blur_probability": 0.2,
+      "blur_kernel": 3,
+      "blur_sigma": [
+        0.1,
+        1.0
+      ],
+      "zoom_out_probability": 0.5,
+      "zoom_scale": [
+        0.8,
+        1.0
+      ],
+      "zoom_side_rounding": "Python round(scale * 320)",
+      "zoom_canvas_rgb": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "zoom_interpolation": "bilinear",
+      "zoom_antialias": true,
+      "zoom_placement": "uniform integer top/left within canvas, inclusive bounds",
+      "crop": false,
+      "preserve_complete_table_boxes": true,
+      "rgb_roundoff_tolerance": 1e-06,
+      "rgb_roundoff_clamp": [
+        0.0,
+        1.0
+      ]
+    },
+    "sampling": {
+      "kind": "WeightedRandomSampler",
+      "per_image_weight": "1/sqrt(training_images_in_camera_family)",
+      "replacement": true,
+      "draws_per_epoch": "number_of_training_images",
+      "source_counts": "current fold training rows only",
+      "generator_seed": 20261002,
+      "generator_lifecycle": "one shared CPU torch.Generator for sampling and augmentation, continuously advanced across epochs"
+    },
+    "baseline_coco_predictions": false,
+    "held_out_anchor_predictions": 363,
+    "full121_anchor_predictions": 0,
+    "augmentation_is_new_independent_data": false
+  },
+  "unchanged_training": {
+    "seed": 20261002,
+    "epochs": 12,
+    "batch_size": 8,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "gradient_clip": 10
+  },
+  "architecture": {
+    "model": "ssdlite320_mobilenet_v3_large",
+    "num_classes": 91,
+    "table_label": 67,
+    "initialization_sha256": "a79551df90c79834bcd3bb3845ef9d966b5449a3a9b2833ae8404778ca5d65d2"
+  },
+  "fit_plan": {
+    "fits": 11,
+    "lofo_fits": 10,
+    "deployment_fits": 1,
+    "epochs": 132,
+    "optimizer_steps": 7284,
+    "checkpoint": "fixed epoch12",
+    "no_baseline_coco_reprediction": true,
+    "heldout_anchor_predictions": 363,
+    "full121_evaluation": false
+  },
+  "event_comparison": {
+    "arms": [
+      "REFINED/MASKED",
+      "REFINED/CHANNEL"
+    ],
+    "new_strict_scores": 2,
+    "reference": "frozen prior actual LOFO table outputs and same no-table event chains",
+    "eligible_events": 680,
+    "prior": "unchanged E06 default spatial rule and native0/.48/.96s samples; no threshold search",
+    "decision": "Compare whole-chain TP/FP/F1, source distribution, confidence plus localization, and actual runtime cost. Increased confidence or coverage alone is not success. Prefer preserving old true hits; retain old table model if no material net event benefit or newly introduced false deletions outweigh it.",
+    "failure_budget": "One frozen recipe, no epoch/seed/threshold sweep; review results before any further investment."
+  },
+  "runtime": {
+    "entrypoints": [
+      "participant.table_guard_v001.masked_solution:Solution",
+      "participant.table_guard_v001.channel_solution:Solution"
+    ],
+    "model_lifetime": "prepare once",
+    "image_source": "existing parent RGB/nativePTS",
+    "samples_per_video_maximum": 3,
+    "visual_forward_batches_maximum": 1,
+    "additional_video_decode": false,
+    "prior_unchanged": true,
+    "full_fps_not_measured": true
+  },
+  "protected33_used": false,
+  "public15_used": false,
+  "default_changed": false,
+  "server": {
+    "estimated_minutes": [
+      20,
+      30
+    ],
+    "estimate_only": true,
+    "outer_timeout_seconds": 2400,
+    "training_timeout_seconds": 2250
+  },
+  "sources": [
+    "https://arxiv.org/html/1512.02325v5",
+    "https://openaccess.thecvf.com/content/CVPR2024/html/Danish_Improving_Single_Domain-Generalized_Object_Detection_A_Focus_on_Diversification_and_CVPR_2024_paper.html",
+    "https://docs.pytorch.org/docs/2.1/data.html#torch.utils.data.WeightedRandomSampler"
+  ]
+}

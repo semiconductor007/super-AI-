@@ -1,0 +1,479 @@
+{
+  "schema": "table_training_refinement_checks.v1",
+  "passed": true,
+  "created_utc": "2026-11-07T19:08:49.760685+00:00",
+  "scope": {
+    "device": "cpu",
+    "image_forward_batches": 1,
+    "images": 2,
+    "optimizer_steps": 0,
+    "training_fits": 0,
+    "event_scoring_runs": 0,
+    "public15_used": false,
+    "protected33_used": false
+  },
+  "geometry": {
+    "horizontal_flip_exact": true,
+    "flip_twice_identity": true,
+    "zoom_out_exact": true,
+    "complete_box_preserved": true,
+    "canvas_rgb_exact": true,
+    "zoom_identity": true
+  },
+  "augmentation": {
+    "repeated_seed_identical": true,
+    "trace_images": 24,
+    "untouched_images": 8,
+    "image_and_box_ranges_valid": true,
+    "input_tensors_not_mutated": true,
+    "anchor_dataset_augmentation_disabled": true,
+    "trace_sha256": "081b935dea48435196fd88062b3e17876d865091ceaf2e35f7f101936a018b29"
+  },
+  "development_fix": {
+    "issue": "Synthetic brightness/blur/resize float32 output reached 1.000000238418579 and failed strict RGB<=1.",
+    "resolution": "Require RGB within 1e-6 roundoff of [0,1], then clamp this numerical roundoff to [0,1]; no augmentation range change."
+  },
+  "sampling": [
+    {
+      "fit_id": "00",
+      "images": 344,
+      "source_counts": {
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 27,
+        "family_05": 21,
+        "family_13": 43,
+        "family_01_15_16": 56,
+        "family_10": 36,
+        "family_06_07_08_12": 70,
+        "family_17_20": 41,
+        "family_21": 32,
+        "family_22": 18
+      },
+      "first_epoch_unique_images": 207,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 516
+    },
+    {
+      "fit_id": "01",
+      "images": 412,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 37,
+        "family_06_07_08_12": 90,
+        "family_00_14_18_23_24": 83,
+        "family_10": 40,
+        "family_21": 38,
+        "family_17_20": 31,
+        "family_22": 29,
+        "family_05": 26,
+        "family_13": 38
+      },
+      "first_epoch_unique_images": 240,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 624
+    },
+    {
+      "fit_id": "02",
+      "images": 480,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 37,
+        "family_01_15_16": 76,
+        "family_00_14_18_23_24": 89,
+        "family_10": 49,
+        "family_06_07_08_12": 89,
+        "family_21": 47,
+        "family_13": 35,
+        "family_17_20": 36,
+        "family_22": 22
+      },
+      "first_epoch_unique_images": 288,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 720
+    },
+    {
+      "fit_id": "03",
+      "images": 368,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 37,
+        "family_01_15_16": 76,
+        "family_00_14_18_23_24": 67,
+        "family_13": 43,
+        "family_17_20": 25,
+        "family_10": 41,
+        "family_21": 35,
+        "family_22": 28,
+        "family_05": 16
+      },
+      "first_epoch_unique_images": 215,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 552
+    },
+    {
+      "fit_id": "04",
+      "images": 456,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 38,
+        "family_01_15_16": 85,
+        "family_00_14_18_23_24": 81,
+        "family_06_07_08_12": 98,
+        "family_13": 37,
+        "family_21": 42,
+        "family_17_20": 34,
+        "family_22": 28,
+        "family_05": 13
+      },
+      "first_epoch_unique_images": 276,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 684
+    },
+    {
+      "fit_id": "05",
+      "images": 456,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 38,
+        "family_01_15_16": 85,
+        "family_00_14_18_23_24": 81,
+        "family_10": 40,
+        "family_06_07_08_12": 95,
+        "family_21": 42,
+        "family_17_20": 34,
+        "family_22": 28,
+        "family_05": 13
+      },
+      "first_epoch_unique_images": 274,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 684
+    },
+    {
+      "fit_id": "06",
+      "images": 460,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 37,
+        "family_01_15_16": 78,
+        "family_13": 41,
+        "family_00_14_18_23_24": 84,
+        "family_10": 40,
+        "family_06_07_08_12": 96,
+        "family_21": 43,
+        "family_22": 28,
+        "family_05": 13
+      },
+      "first_epoch_unique_images": 272,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 696
+    },
+    {
+      "fit_id": "07",
+      "images": 456,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_00_14_18_23_24": 80,
+        "family_01_15_16": 83,
+        "family_13": 43,
+        "family_10": 40,
+        "family_06_07_08_12": 95,
+        "family_21": 42,
+        "family_17_20": 32,
+        "family_22": 28,
+        "family_05": 13
+      },
+      "first_epoch_unique_images": 275,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 684
+    },
+    {
+      "fit_id": "08",
+      "images": 456,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_00_14_18_23_24": 80,
+        "family_01_15_16": 83,
+        "family_13": 43,
+        "family_10": 40,
+        "family_06_07_08_12": 95,
+        "family_19": 40,
+        "family_22": 28,
+        "family_17_20": 34,
+        "family_05": 13
+      },
+      "first_epoch_unique_images": 273,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 684
+    },
+    {
+      "fit_id": "09",
+      "images": 468,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28
+      },
+      "first_epoch_source_draws": {
+        "family_00_14_18_23_24": 83,
+        "family_01_15_16": 72,
+        "family_13": 38,
+        "family_10": 39,
+        "family_06_07_08_12": 100,
+        "family_17_20": 46,
+        "family_19": 39,
+        "family_21": 37,
+        "family_05": 14
+      },
+      "first_epoch_unique_images": 278,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 708
+    },
+    {
+      "fit_id": "full121",
+      "images": 484,
+      "source_counts": {
+        "family_00_14_18_23_24": 140,
+        "family_01_15_16": 72,
+        "family_05": 4,
+        "family_06_07_08_12": 116,
+        "family_10": 28,
+        "family_13": 28,
+        "family_17_20": 24,
+        "family_19": 28,
+        "family_21": 28,
+        "family_22": 16
+      },
+      "first_epoch_source_draws": {
+        "family_19": 36,
+        "family_01_15_16": 72,
+        "family_00_14_18_23_24": 89,
+        "family_10": 42,
+        "family_06_07_08_12": 96,
+        "family_17_20": 34,
+        "family_21": 47,
+        "family_22": 20,
+        "family_13": 36,
+        "family_05": 12
+      },
+      "first_epoch_unique_images": 289,
+      "fixed_seed_replay": true,
+      "generator_advances": true,
+      "optimizer_updates": 732
+    }
+  ],
+  "planned_optimizer_updates": 7284,
+  "refinement": {
+    "schema": "table_training_refinement.v1",
+    "augmentation": {
+      "original_probability": 0.25,
+      "augmented_probability": 0.75,
+      "order": [
+        "horizontal_flip",
+        "color_jitter",
+        "gaussian_blur",
+        "zoom_out"
+      ],
+      "horizontal_flip_probability": 0.5,
+      "brightness": [
+        0.75,
+        1.25
+      ],
+      "contrast": [
+        0.75,
+        1.25
+      ],
+      "saturation": [
+        0.75,
+        1.25
+      ],
+      "hue": [
+        -0.03,
+        0.03
+      ],
+      "color_jitter_random_order": true,
+      "blur_probability": 0.2,
+      "blur_kernel": 3,
+      "blur_sigma": [
+        0.1,
+        1.0
+      ],
+      "zoom_out_probability": 0.5,
+      "zoom_scale": [
+        0.8,
+        1.0
+      ],
+      "zoom_side_rounding": "Python round(scale * 320)",
+      "zoom_canvas_rgb": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "zoom_interpolation": "bilinear",
+      "zoom_antialias": true,
+      "zoom_placement": "uniform integer top/left within canvas, inclusive bounds",
+      "crop": false,
+      "preserve_complete_table_boxes": true,
+      "rgb_roundoff_tolerance": 1e-06,
+      "rgb_roundoff_clamp": [
+        0.0,
+        1.0
+      ]
+    },
+    "sampling": {
+      "kind": "WeightedRandomSampler",
+      "per_image_weight": "1/sqrt(training_images_in_camera_family)",
+      "replacement": true,
+      "draws_per_epoch": "number_of_training_images",
+      "source_counts": "current fold training rows only",
+      "generator_seed": 20261002,
+      "generator_lifecycle": "one shared CPU torch.Generator for sampling and augmentation, continuously advanced across epochs"
+    },
+    "baseline_coco_predictions": false,
+    "held_out_anchor_predictions": 363,
+    "full121_anchor_predictions": 0,
+    "augmentation_is_new_independent_data": false
+  },
+  "real_image_loss": {
+    "video_ids": [
+      "00_001",
+      "22_001"
+    ],
+    "frames": [
+      0,
+      0
+    ],
+    "image_sha256": [
+      "7115264115c905f873d66074e45f2d219691be292b3f40e6f6d5d1ddda3facd4",
+      "ee82e09d585cdebc680b6648be5d09f6a8f8bd93876631f5f380607e0902bee4"
+    ],
+    "components": {
+      "bbox_regression": 2.2243545055389404,
+      "classification": 7.130869388580322
+    },
+    "model_state_unchanged": true,
+    "seconds": 0.10512129997368902
+  },
+  "environment": {
+    "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.1.2+cpu",
+    "torchvision": "0.16.2+cpu",
+    "numpy": "1.26.4",
+    "opencv": "4.10.0"
+  },
+  "inputs": {
+    "development_whitelist_sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "samples_sha256": "2e55da20db140cfd48b0b777603bc85aa4ea503c243fadb12d5c30edf776b2c4",
+    "old_plan_sha256": "5d31df15fa2789a66dc71d58f785a5dc448016820e91e46480e0ff2fd8e5ea35",
+    "clean_coco_sha256": "a79551df90c79834bcd3bb3845ef9d966b5449a3a9b2833ae8404778ca5d65d2",
+    "trainer_sha256": "8a558949451242fe00f8fed30637c1dcfa4b840f32783867fcdde680da11e13d",
+    "check_script_sha256": "4f9f30934e709629a509f3f61efc4c307b341f4ad7ee43f8a5890b0631f98aab"
+  },
+  "elapsed_seconds": 1.0801882999949157,
+  "limitations": "Only geometry, RNG, membership, strict COCO loading and finite CPU loss are checked; no model-quality, GPU-speed, or event-gain claim."
+}
