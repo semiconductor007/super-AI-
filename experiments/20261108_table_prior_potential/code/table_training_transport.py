@@ -32,7 +32,7 @@ def main():
         def collect(client, name, cfg):
             original_collect(client, name, cfg)
             parent = EXP/'runs'/('server_'+name+'_v001')
-            dest = sorted(parent.glob('collection_*'))[-1]
+            dest = sorted(p for p in parent.glob('collection_*') if p.is_dir())[-1]
             receipt = json.loads(next(dest.glob('collection_*.json')).read_text())
             prefix = 'runs/table_training_v001/training/'
             allowed = {prefix+f'folds/{i:02d}/model_final.pth' for i in range(10)}
