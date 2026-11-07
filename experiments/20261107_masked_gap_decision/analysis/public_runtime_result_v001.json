@@ -1,0 +1,770 @@
+{
+  "completed": true,
+  "generated_utc": "2026-11-07T06:02:15.935286+00:00",
+  "arms": {
+    "DENSE_UNION": {
+      "entrypoint": "participant.dense_context_v001.union_solution:Solution",
+      "event_metrics": {
+        "tp": 79,
+        "fp": 24,
+        "fn": 13,
+        "predictions": 105,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7669902912621359,
+        "recall": 0.8586956521739131,
+        "f1": 0.8102564102564103
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.50519978106185,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.50519978106185,
+        "conservative_total_including_prepare": 86.50519978106185
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 16,
+          "fn": 5,
+          "predictions": 49,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.673469387755102,
+          "recall": 0.868421052631579,
+          "f1": 0.7586206896551724,
+          "accuracy_points": 18.96551724137931
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 3,
+          "fn": 6,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "f1": 0.8571428571428571,
+          "accuracy_points": 21.428571428571427
+        }
+      ],
+      "performance": {
+        "source_status": "ok",
+        "complete_run_verified": true,
+        "expected_frames": 2109,
+        "processed_frames": 2109,
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.6,
+        "total_sec": 34.1,
+        "within_7200_seconds": true,
+        "primary_fps": 64.7,
+        "primary_fps_source": "run_status.performance.infer_fps",
+        "primary_performance_points": 25.0,
+        "recomputed_infer_fps_from_rounded_seconds": 64.69325153374233,
+        "end_to_end_fps_including_prepare": 61.847507331378296,
+        "conservative_end_to_end_performance_points": 25.0,
+        "total_score_eligible": true,
+        "warnings": []
+      },
+      "official_timing": {
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 32.6,
+        "total_sec": 34.1
+      },
+      "inference_fps": 64.7,
+      "process_wall_seconds": 34.6480155660538,
+      "matched_coordinate_and_frame_errors": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 79,
+          "mean": 0.25316455696202533,
+          "median": 0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 59,
+          "1": 20
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 79,
+          "mean": 12.46325151190305,
+          "median": 8.5327315359919,
+          "max": 49.87321778399197
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "artifacts": {
+        "predictions": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\predictions.jsonl",
+        "run_status": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\run_status.json",
+        "full_public_score_with_matches": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\public_evaluation_v001\\DENSE_UNION_public_score.json",
+        "original_2d_receipts": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union",
+        "gap_receipts": null
+      }
+    },
+    "MASKED_GAP": {
+      "entrypoint": "participant.masked_gap_v001.solution:Solution",
+      "event_metrics": {
+        "tp": 79,
+        "fp": 24,
+        "fn": 13,
+        "predictions": 105,
+        "valid_gt": 92,
+        "ignored_gt": 12,
+        "ignored_predictions": 2,
+        "precision": 0.7669902912621359,
+        "recall": 0.8586956521739131,
+        "f1": 0.8102564102564103
+      },
+      "scores": {
+        "accuracy_out_of_75": 61.50519978106185,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 86.50519978106185,
+        "conservative_total_including_prepare": 86.50519978106185
+      },
+      "per_angle": [
+        {
+          "angle": "0度",
+          "n_videos": 5,
+          "tp": 19,
+          "fp": 5,
+          "fn": 2,
+          "predictions": 24,
+          "valid_gt": 21,
+          "ignored_gt": 5,
+          "ignored_predictions": 0,
+          "n_frames": 615,
+          "precision": 0.7916666666666666,
+          "recall": 0.9047619047619048,
+          "f1": 0.8444444444444444,
+          "accuracy_points": 21.11111111111111
+        },
+        {
+          "angle": "45度",
+          "n_videos": 7,
+          "tp": 33,
+          "fp": 16,
+          "fn": 5,
+          "predictions": 49,
+          "valid_gt": 38,
+          "ignored_gt": 3,
+          "ignored_predictions": 0,
+          "n_frames": 904,
+          "precision": 0.673469387755102,
+          "recall": 0.868421052631579,
+          "f1": 0.7586206896551724,
+          "accuracy_points": 18.96551724137931
+        },
+        {
+          "angle": "90度",
+          "n_videos": 3,
+          "tp": 27,
+          "fp": 3,
+          "fn": 6,
+          "predictions": 32,
+          "valid_gt": 33,
+          "ignored_gt": 4,
+          "ignored_predictions": 2,
+          "n_frames": 590,
+          "precision": 0.9,
+          "recall": 0.8181818181818182,
+          "f1": 0.8571428571428571,
+          "accuracy_points": 21.428571428571427
+        }
+      ],
+      "performance": {
+        "source_status": "ok",
+        "complete_run_verified": true,
+        "expected_frames": 2109,
+        "processed_frames": 2109,
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 34.3,
+        "total_sec": 35.6,
+        "within_7200_seconds": true,
+        "primary_fps": 61.5,
+        "primary_fps_source": "run_status.performance.infer_fps",
+        "primary_performance_points": 25.0,
+        "recomputed_infer_fps_from_rounded_seconds": 61.48688046647231,
+        "end_to_end_fps_including_prepare": 59.241573033707866,
+        "conservative_end_to_end_performance_points": 25.0,
+        "total_score_eligible": true,
+        "warnings": []
+      },
+      "official_timing": {
+        "prepare_sec": 1.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 34.3,
+        "total_sec": 35.6
+      },
+      "inference_fps": 61.5,
+      "process_wall_seconds": 36.18130014592316,
+      "matched_coordinate_and_frame_errors": {
+        "matched_only": true,
+        "absolute_frame_error": {
+          "count": 79,
+          "mean": 0.25316455696202533,
+          "median": 0,
+          "max": 1
+        },
+        "frame_error_histogram": {
+          "0": 59,
+          "1": 20
+        },
+        "euclidean_xy_error_pixels": {
+          "count": 79,
+          "mean": 12.46325151190305,
+          "median": 8.5327315359919,
+          "max": 49.87321778399197
+        },
+        "scope": "Frozen matching pairs only; per-video matches retain original prediction/GT line numbers and both frame IDs. No milliseconds are inferred from 25 FPS."
+      },
+      "artifacts": {
+        "predictions": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\predictions.jsonl",
+        "run_status": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\run_status.json",
+        "full_public_score_with_matches": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\public_evaluation_v001\\MASKED_GAP_public_score.json",
+        "original_2d_receipts": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union",
+        "gap_receipts": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001"
+      }
+    }
+  },
+  "observed_delta_masked_minus_dense": {
+    "event_counts": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "official_timing": {
+      "prepare_sec": -0.19999999999999996,
+      "infer_sec": 1.6999999999999957,
+      "total_sec": 1.5
+    },
+    "inference_fps": -3.200000000000003
+  },
+  "decision_costs": {
+    "DENSE_UNION": {
+      "videos": 15,
+      "original_2d_decision_seconds_sum": 1.431029318831861,
+      "native_pts_index_seconds_sum": 6.028016420896165
+    },
+    "MASKED_GAP": {
+      "videos": 15,
+      "original_2d_decision_seconds_sum": 1.4241788380313665,
+      "native_pts_index_seconds_sum": 6.191845205961727
+    }
+  },
+  "masked_gap": {
+    "videos": 15,
+    "diagnostic_source_gaps": 0,
+    "candidate_gaps": 113,
+    "proposals": 9,
+    "predicted_classes": {
+      "1": 7,
+      "2": 2
+    },
+    "admitted": 0,
+    "rejection_reasons": {
+      "classified_non_table": 9
+    },
+    "original_2d_events": 105,
+    "final_events": 105,
+    "timing_seconds_sum": {
+      "proposal": 0.19767485302872956,
+      "features": 0.0017145366873592138,
+      "classification": 0.0004120003432035446,
+      "admission": 7.810886017978191e-05,
+      "gap_total": 0.2003849569009617,
+      "base_decision": 1.4241788380313665,
+      "wrapper_decision": 1.6248553887708113
+    },
+    "scope": "Additional trajectory-only decision timing; official FPS includes the full pipeline and receipt writes",
+    "per_video": [
+      {
+        "video_id": "v000001",
+        "proposal_counts": {
+          "reliable_observations": 97,
+          "gaps": 9,
+          "proposals": 0,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 5,
+            "gap_too_long": 1,
+            "insufficient_local_support": 1,
+            "large_fit_residual": 2
+          }
+        },
+        "old_event_count": 6,
+        "added_event_count": 0,
+        "new_event_count": 6,
+        "timing_seconds": {
+          "proposal": 0.018440443906001747,
+          "features": 1.0409974493086338e-05,
+          "classification": 3.600725904107094e-07,
+          "admission": 3.646942786872387e-06,
+          "gap_total": 0.018484479980543256,
+          "base_decision": 0.08306848700158298,
+          "wrapper_decision": 0.10156896896660328
+        }
+      },
+      {
+        "video_id": "v000010",
+        "proposal_counts": {
+          "reliable_observations": 96,
+          "gaps": 4,
+          "proposals": 0,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 1,
+            "insufficient_local_support": 1,
+            "gap_too_long": 1,
+            "large_fit_residual": 1
+          }
+        },
+        "old_event_count": 3,
+        "added_event_count": 0,
+        "new_event_count": 3,
+        "timing_seconds": {
+          "proposal": 0.005444501060992479,
+          "features": 1.1030933819711208e-05,
+          "classification": 3.7101563066244125e-07,
+          "admission": 3.2869866117835045e-06,
+          "gap_total": 0.005485440953634679,
+          "base_decision": 0.06768446799833328,
+          "wrapper_decision": 0.0731811699224636
+        }
+      },
+      {
+        "video_id": "v000019",
+        "proposal_counts": {
+          "reliable_observations": 135,
+          "gaps": 11,
+          "proposals": 3,
+          "reasons": {
+            "insufficient_local_support": 3,
+            "contact_maps_to_observed_boundary": 4,
+            "gap_too_long": 1,
+            "contact_proposed": 3
+          }
+        },
+        "old_event_count": 7,
+        "added_event_count": 0,
+        "new_event_count": 7,
+        "timing_seconds": {
+          "proposal": 0.018517715041525662,
+          "features": 0.0005234660347923636,
+          "classification": 0.00010939198546111584,
+          "admission": 7.194001227617264e-06,
+          "gap_total": 0.019199397996999323,
+          "base_decision": 0.11288515105843544,
+          "wrapper_decision": 0.13210181193426251
+        }
+      },
+      {
+        "video_id": "v000028",
+        "proposal_counts": {
+          "reliable_observations": 66,
+          "gaps": 7,
+          "proposals": 0,
+          "reasons": {
+            "insufficient_local_support": 3,
+            "gap_too_long": 2,
+            "contact_maps_to_observed_boundary": 2
+          }
+        },
+        "old_event_count": 3,
+        "added_event_count": 0,
+        "new_event_count": 3,
+        "timing_seconds": {
+          "proposal": 0.005346470978111029,
+          "features": 1.0079937055706978e-05,
+          "classification": 4.0105078369379044e-07,
+          "admission": 3.6669662222266197e-06,
+          "gap_total": 0.00539364293217659,
+          "base_decision": 0.041754310950636864,
+          "wrapper_decision": 0.047168473014608026
+        }
+      },
+      {
+        "video_id": "v000037",
+        "proposal_counts": {
+          "reliable_observations": 79,
+          "gaps": 4,
+          "proposals": 1,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 3,
+            "contact_proposed": 1
+          }
+        },
+        "old_event_count": 5,
+        "added_event_count": 0,
+        "new_event_count": 5,
+        "timing_seconds": {
+          "proposal": 0.010182250058278441,
+          "features": 0.00017907796427607536,
+          "classification": 5.41850458830595e-05,
+          "admission": 5.390029400587082e-06,
+          "gap_total": 0.01045552094001323,
+          "base_decision": 0.05248870304785669,
+          "wrapper_decision": 0.06295899301767349
+        }
+      },
+      {
+        "video_id": "v000038",
+        "proposal_counts": {
+          "reliable_observations": 134,
+          "gaps": 10,
+          "proposals": 0,
+          "reasons": {
+            "gap_too_long": 4,
+            "contact_maps_to_observed_boundary": 3,
+            "smooth_arc_not_rejected": 1,
+            "insufficient_local_support": 2
+          }
+        },
+        "old_event_count": 8,
+        "added_event_count": 0,
+        "new_event_count": 8,
+        "timing_seconds": {
+          "proposal": 0.010740373050794005,
+          "features": 1.644191797822714e-05,
+          "classification": 2.310844138264656e-07,
+          "admission": 7.5749121606349945e-06,
+          "gap_total": 0.010814357083290815,
+          "base_decision": 0.11678095499519259,
+          "wrapper_decision": 0.12762710300739855
+        }
+      },
+      {
+        "video_id": "v000047",
+        "proposal_counts": {
+          "reliable_observations": 49,
+          "gaps": 8,
+          "proposals": 0,
+          "reasons": {
+            "insufficient_local_support": 2,
+            "large_fit_residual": 1,
+            "contact_maps_to_observed_boundary": 2,
+            "smooth_arc_not_rejected": 1,
+            "gap_too_long": 2
+          }
+        },
+        "old_event_count": 1,
+        "added_event_count": 0,
+        "new_event_count": 1,
+        "timing_seconds": {
+          "proposal": 0.010343713918700814,
+          "features": 9.128008969128132e-06,
+          "classification": 2.511078491806984e-07,
+          "admission": 3.405963070690632e-06,
+          "gap_total": 0.010383139946497977,
+          "base_decision": 0.02912574098445475,
+          "wrapper_decision": 0.039530323003418744
+        }
+      },
+      {
+        "video_id": "v000057",
+        "proposal_counts": {
+          "reliable_observations": 123,
+          "gaps": 3,
+          "proposals": 0,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 3
+          }
+        },
+        "old_event_count": 8,
+        "added_event_count": 0,
+        "new_event_count": 8,
+        "timing_seconds": {
+          "proposal": 0.007814312004484236,
+          "features": 1.1391937732696533e-05,
+          "classification": 2.5099143385887146e-07,
+          "admission": 4.829023964703083e-06,
+          "gap_total": 0.007861234014853835,
+          "base_decision": 0.09811447490938008,
+          "wrapper_decision": 0.10599184001330286
+        }
+      },
+      {
+        "video_id": "v000066",
+        "proposal_counts": {
+          "reliable_observations": 80,
+          "gaps": 9,
+          "proposals": 1,
+          "reasons": {
+            "gap_too_long": 3,
+            "contact_maps_to_observed_boundary": 5,
+            "contact_proposed": 1
+          }
+        },
+        "old_event_count": 9,
+        "added_event_count": 0,
+        "new_event_count": 9,
+        "timing_seconds": {
+          "proposal": 0.014972402015700936,
+          "features": 0.0001844280632212758,
+          "classification": 5.825306288897991e-05,
+          "admission": 5.641020834445953e-06,
+          "gap_total": 0.015250430908054113,
+          "base_decision": 0.05345248698722571,
+          "wrapper_decision": 0.06872000102885067
+        }
+      },
+      {
+        "video_id": "v000075",
+        "proposal_counts": {
+          "reliable_observations": 64,
+          "gaps": 2,
+          "proposals": 0,
+          "reasons": {
+            "insufficient_local_support": 1,
+            "contact_maps_to_observed_boundary": 1
+          }
+        },
+        "old_event_count": 5,
+        "added_event_count": 0,
+        "new_event_count": 5,
+        "timing_seconds": {
+          "proposal": 0.0028786490438506007,
+          "features": 7.524038664996624e-06,
+          "classification": 4.00003045797348e-07,
+          "admission": 4.237983375787735e-06,
+          "gap_total": 0.0029117040103301406,
+          "base_decision": 0.03974093298893422,
+          "wrapper_decision": 0.042668337002396584
+        }
+      },
+      {
+        "video_id": "v000085",
+        "proposal_counts": {
+          "reliable_observations": 160,
+          "gaps": 21,
+          "proposals": 0,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 14,
+            "gap_too_long": 2,
+            "insufficient_local_support": 4,
+            "large_fit_residual": 1
+          }
+        },
+        "old_event_count": 14,
+        "added_event_count": 0,
+        "new_event_count": 14,
+        "timing_seconds": {
+          "proposal": 0.03761686896905303,
+          "features": 1.8334947526454926e-05,
+          "classification": 4.109460860490799e-07,
+          "admission": 5.560927093029022e-06,
+          "gap_total": 0.03768087306525558,
+          "base_decision": 0.14879997808020562,
+          "wrapper_decision": 0.18650737195275724
+        }
+      },
+      {
+        "video_id": "v000094",
+        "proposal_counts": {
+          "reliable_observations": 63,
+          "gaps": 6,
+          "proposals": 1,
+          "reasons": {
+            "gap_too_long": 1,
+            "contact_maps_to_observed_boundary": 3,
+            "large_fit_residual": 1,
+            "contact_proposed": 1
+          }
+        },
+        "old_event_count": 4,
+        "added_event_count": 0,
+        "new_event_count": 4,
+        "timing_seconds": {
+          "proposal": 0.014417244005016983,
+          "features": 0.00018278497736901045,
+          "classification": 7.395294960588217e-05,
+          "admission": 5.820998921990395e-06,
+          "gap_total": 0.014708067988976836,
+          "base_decision": 0.039379501016810536,
+          "wrapper_decision": 0.05410468298941851
+        }
+      },
+      {
+        "video_id": "v000095",
+        "proposal_counts": {
+          "reliable_observations": 210,
+          "gaps": 4,
+          "proposals": 1,
+          "reasons": {
+            "contact_proposed": 1,
+            "contact_maps_to_observed_boundary": 2,
+            "large_fit_residual": 1
+          }
+        },
+        "old_event_count": 13,
+        "added_event_count": 0,
+        "new_event_count": 13,
+        "timing_seconds": {
+          "proposal": 0.010418768972158432,
+          "features": 0.00019309495110064745,
+          "classification": 4.902505315840244e-05,
+          "admission": 5.470006726682186e-06,
+          "gap_total": 0.010702740983106196,
+          "base_decision": 0.2771864200476557,
+          "wrapper_decision": 0.2879076669923961
+        }
+      },
+      {
+        "video_id": "v000106",
+        "proposal_counts": {
+          "reliable_observations": 140,
+          "gaps": 10,
+          "proposals": 2,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 6,
+            "gap_too_long": 2,
+            "contact_proposed": 2
+          }
+        },
+        "old_event_count": 10,
+        "added_event_count": 0,
+        "new_event_count": 10,
+        "timing_seconds": {
+          "proposal": 0.02014393196441233,
+          "features": 0.0003419530112296343,
+          "classification": 6.423494778573513e-05,
+          "admission": 6.562098860740662e-06,
+          "gap_total": 0.020600900053977966,
+          "base_decision": 0.11922161700204015,
+          "wrapper_decision": 0.13985454896464944
+        }
+      },
+      {
+        "video_id": "v000117",
+        "proposal_counts": {
+          "reliable_observations": 160,
+          "gaps": 5,
+          "proposals": 0,
+          "reasons": {
+            "contact_maps_to_observed_boundary": 3,
+            "large_fit_residual": 1,
+            "insufficient_local_support": 1
+          }
+        },
+        "old_event_count": 9,
+        "added_event_count": 0,
+        "new_event_count": 9,
+        "timing_seconds": {
+          "proposal": 0.010397208039648831,
+          "features": 1.5389989130198956e-05,
+          "classification": 2.8102658689022064e-07,
+          "admission": 5.820998921990395e-06,
+          "gap_total": 0.010453026043251157,
+          "base_decision": 0.14449561096262187,
+          "wrapper_decision": 0.15496409696061164
+        }
+      }
+    ]
+  },
+  "evidence_sha256": {
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\code\\summarize_public_runtime.py": "14cb9cd322d7b927f91a0b044c7f44aa6b7f1d6c5f944efb594f858e282337a4",
+    "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\code\\evaluate_public15.py": "7a3991bb1fd75a30d75090bf6d17752a16b08c2216e866116cbad4d2822802d7",
+    "D:\\mCloudDownload\\experiments\\20261103_public15_baseline\\code\\frozen_scorer.py": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\input\\manifest.json": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "D:\\mCloudDownload\\participant\\pingpang\\public_data\\gt_public.jsonl": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\PAYLOAD_MANIFEST.json": "9ab58a13aa053cba9cf68d16519397a00af45c2f161dd775483369c7575eb1b3",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\data\\full_runtime_plan.json": "e36ebe09c734d8fd8dfb8a35fc4f6d538a30db3ed7a07231361425444ab82e4a",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\code\\server_gap_batch.py": "70a628aeca071fd6f9973f5e84937084d4d5863bf06b400744157f604060e998",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\code\\server_dense_batch.py": "ce934961afaa45ccc10dcedc59c2749ed9c32f7cbe64d4986fe2da702a477389",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\bundle\\code\\public_heads_batch.py": "237e1eceb1112f33724615afef39ebebcfc5d6942de255b21502ba5552a805d6",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\batch_receipt.json": "db37ee7e5ed88fcdc51aa88370ef8762aba869080ea9d036137094dc5fa4eb0b",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\plan.json": "79fd3d52031b0d61f13db9a2aec328728526b21f2f2ec0336c373b2fa7e27f1f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000001.json": "09628abef6884257a4f367c70ddc1f71b2e0d7b2a37a7ffec2fb5f991f35b5a2",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000010.json": "a305dbb0c16b3cb5fcfd2edccd6be7e788c01d0b3c572fb29565375f8450efde",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000019.json": "cc6e0420a5d3c78c7a15dbde3e40c21c67164c0b7a9185e5a1b38ed6a428b735",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000028.json": "e5004e52b5c171b2105756f287c0b6dc586fe539532eebc84bfe36ae4080c66f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000037.json": "551f1030db13db50e1c72ec913b047f256a4faef0fde93984f91459f6f7efd5e",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000038.json": "3c285402783d145658735d7d97cfa67073100789a82a17bd25ed8eb5a5086f03",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000047.json": "995862fcdede84f658f11f54efdcc1f98fb4594686e57016ec375294a3045ca1",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000057.json": "7eec05e3422176ad216fada856f3d69cc0c3fadbd3baf329b0b1e8dd52665272",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000066.json": "6d8c5ec1b96b28fae2d9557f02a4fc7c22354797a065ce8e56f0e748e46668d9",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000075.json": "6defbd15b9bf1be496a6de747d47f2f4cd197504f8c08d7faac505cbb0b2c223",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000085.json": "d42929c7aba4ca2f073ba40089fd801028b86b51d4f8ad2b4aae668b52a946c0",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000094.json": "c03ca53f68631eef04c50006ba508b151c81efb7f6dcf98a3e9c195494376a67",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000095.json": "a3201d74808f56474a6401541ef2ec546ddc6a7fe1edfc6fd6e1a83944ba9cbb",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000106.json": "64869236b977da2e33de31cd5512e05cc56ca36494d622b630720673fba1cd5b",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\dense_context_union\\v000117.json": "c3411125035f24c9736b1eff30d812047e7ed8ca3bb1e7c21d0662081a1cddac",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\arm_receipt.json": "ea7a317097b492ec1a2f34a3177a009190511b92788d1e374bd26fc4cf9a5cc7",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\run_status.json": "059d4e56bd5d73e7e4f4c4677d4813b325dc871a81f71e50cf83394c82955a92",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\predictions.jsonl": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\console.exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\console.process.json": "6f40f54cdde59cd0a74dbbe6dab8ef22e84a7da9ab845225077cd978ffb3759d",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\DENSE_UNION\\resource_samples.jsonl": "22f9172afb92b6c5020c898e708db1de4cdaf9a7fb670218aecbaec74cc1c6be",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000001.json": "d992f576c6c52dcc8d5d2ab297545ced44cb4e7ca42e355814bc608044067d60",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000010.json": "504f1ed1f3c94865bd010f765e4d28d2770dd343e7332b5e61a09af93f502553",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000019.json": "3c65e769d8940e2caea252987abdb606e0a05ba7e72141955e3e0bcab3e51d4b",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000028.json": "5c9e981ef34e2cf6519ba617bea79b7929fb9ca00e7a057cd0793862ddd79002",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000037.json": "6619da06eab29c7709f368e361044732f620d2f8c7ecbc24d7e94022a922b22e",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000038.json": "79e8f6d9cbe6d3c4da607636aaa0b6a9637ec343e4e326103c1b80033995c29b",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000047.json": "0c4fb42e7ad041d849d6724373248b8a7cabb95585b5f33fe2793f6a63a93645",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000057.json": "5725d84468bc92557fe2fbb3bf253e2ef6b26fcf1d251cbf9483f07e9788eccb",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000066.json": "fdf05407967124bbbfe787a4ecf0c09408e36dc4d88d8f4d2f73ae1430ef4e9e",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000075.json": "c284d66d04c603b4299ef4aa2963313ec456a670a1071dc7c21b8bf9db198c14",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000085.json": "8bdabd0a425f200fd85b603f2e12e4bb71661e6304a57f2674e20ed339c04b2f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000094.json": "55746f51f903ddc59b88ffd8500e16d76a8a395b0977e98b88398f30014c5590",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000095.json": "c38ea3132b3322110848c3ebe0eb601a0f674a58fa4979d618c1e314518b8318",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000106.json": "3f0492645b88fc957bcfe000c64f1e95bf0a029c83cee22a1f519015acdd7b8b",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\dense_context_union\\v000117.json": "ef1dfb48847cfecc90b82597785e77fdde96811eb888fc83b6692942c8923a3f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000001.json": "fa26a478966c57587350501e2d9899630e011301095d48352df608f68acd5661",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000010.json": "39848f55c0006737cef98fbcb58ab472725438c8626188c687eebc82cb655fb5",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000019.json": "6b922ab4ee028ac1d2603907d2cc0e5ad9f759e0ed38441ca06337d258d6ba1f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000028.json": "3f792a28879d3a876bb94650dad72e256e624ee18d87f6da72a884912477e66f",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000037.json": "23ba001f00596704821c9886303850f65214f9c46140305b1fbc6ca65cb9541c",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000038.json": "7f8c5db2e0498c8af76c80a452d199f4e560b63cdce5c1e7539e85a3aee29d5c",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000047.json": "dc44a8b54899f100b818d824bc4d8efbde08b068ac08e5d3169601f8502dc6e5",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000057.json": "718554b08ae06f35317d9526caf5284cc6e3fadeb26942740d4e40e2f788c6a5",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000066.json": "a424065980d3e558cc6100249958be6fb45d9fb23e2f5f00ed396d0ee572ed70",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000075.json": "35dfbd5cc4b05f26dac990929eeda5dd8f133f07e15627846ca3308777f18646",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000085.json": "6af810c1346bccb12da99b041048bfe7205b30be85ba994b57c744c755084023",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000094.json": "6d7f31966454073bfe54666046c235f983eb5ba0f4ac60d686fe0e94cebe427a",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000095.json": "c62f01d97795e4f24aa22d44fb9085ad2da1a4dfd6feffbe911c6b2e7e6fe1ed",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000106.json": "3ea8806be13b42be1fdf713d17e8e28e97760e5d8a4726d2c82260ca1aa7ea0a",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\masked_gap_v001\\v000117.json": "bfbef3ae66caa124e083da3ffbd1f0c3313e97eace92c549969bdb8bb8d50ed8",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\arm_receipt.json": "7fbbdeccaf32ddc10c2eeb79f5e9d74fcc2c3c2ca1d708378d7a9066e6d96325",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\run_status.json": "02ae134561b6b402cb55a2ce91e6a066fe847f03e171ebcdd44f1542fc444245",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\predictions.jsonl": "ab9a671290637f486c905031d83e13a521a94de9d7cfad2c5cddef41129b6ff3",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\console.exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\console.process.json": "4eebc41a3568f5d047a4ea9cec5cbcc4f147abd983664a1e13de29d7139a803d",
+    "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\server_full_runtime_v001\\collection_20261107T060132281165Z\\extracted\\runs\\public15_v001\\MASKED_GAP\\resource_samples.jsonl": "1fcf14526f3800d0442379544ac6695a9a95f7e0420cf6ffaab2869f9c7ca03e"
+  },
+  "scoring_runs": 2,
+  "training_runs": 0,
+  "model_runs": 0,
+  "network_calls": 0,
+  "protected33_used": false,
+  "limitations": [
+    "Exposed public15 local regression; not hidden score or independent generalization",
+    "Frozen scorer matching, XY tolerance, ignore assumption and angle formulas unchanged",
+    "Single fixed order; timing differences and detector cross-run variation are not repeatability evidence",
+    "Within-arm preservation of original 2D events does not guarantee identical detector outputs between runs"
+  ]
+}
