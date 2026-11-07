@@ -1,0 +1,59 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261108_branch_consolidation\\runs\\packet_v001\\channel_table_public15_abba.zip",
+  "archive_bytes": 71659896,
+  "archive_sha256": "0177b5c6b116ac9014ae1acb0cee75aecc402442834179f4c70436cb5477eeb8",
+  "files": 220,
+  "payload_manifest_sha256": "83dbfccfb1b57c8a1ffcb17122796c67c47ca2f2401ba2c5917053580d60e74d",
+  "plan_sha256": "1c4b7de64fe54268cff9f0c48c4e86e496630d5b1232f899a47fb6d4edd710ce",
+  "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+  "channel_head_assets": {
+    "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+    "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+    "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  },
+  "table_entrypoints": {
+    "MASKED_TABLE_A": "participant.table_guard_v001.masked_solution:Solution",
+    "CHANNEL_TABLE_A": "participant.table_guard_v001.channel_solution:Solution",
+    "CHANNEL_TABLE_B": "participant.table_guard_v001.channel_solution:Solution",
+    "MASKED_TABLE_B": "participant.table_guard_v001.masked_solution:Solution"
+  },
+  "server_base": "/mnt/storage/experiments/20261108_branch_consolidation/server_batches/public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_branch_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "unchanged_runtime_sources": true,
+  "additions": [
+    "code/server_channel_batch.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/__init__.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/channel_detector.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/inputs.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/runtime.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/selector.py",
+    "version/participant/pingpang/participant/channel_adaptation_v001/solution.py",
+    "version/participant/pingpang/participant/weights/channel_adaptation_v001/dense/model.pt",
+    "version/participant/pingpang/participant/weights/channel_adaptation_v001/dense/normalization.json",
+    "version/participant/pingpang/participant/weights/channel_adaptation_v001/window/model.pt",
+    "version/participant/pingpang/participant/weights/channel_adaptation_v001/window/normalization.json"
+  ],
+  "local_plan_only_exit_code": 0,
+  "zip_crc_and_member_hashes_valid": true,
+  "model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "server_connections": 0,
+  "source_sha256": {
+    "experiments/20261108_branch_consolidation/code/prepare_runtime_packet.py": "7bdff592d670f69aa275e8644707b5ea5fa157f4cb8d94441eb2a2c03562ca24",
+    "experiments/20261108_branch_consolidation/code/server_branch_batch.py": "4c468da22de5ee078fc6a1e3b97cca662429acb200b35cee33dd40b8e323de80"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "branch_consolidation.v1",
+  "scope": "development121 cached source-held-out outputs; no retraining or parameter search",
+  "current": "MASKED_TABLE",
+  "comparison": "CHANNEL_TABLE, reusing its already-scored fixed table outputs",
+  "new_combination": "MASKED_TABLE_POSE: exact intersection of the fixed MASKED table and pose kept events",
+  "new_temporal_scoring_runs": 1,
+  "reference_scoring_runs": 0,
+  "timeline_sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+  "scorer_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+  "event_identity": ["video_id", "native_frame", "native_pts_seconds", "x", "y"],
+  "filter_placement": "after the complete original MASKED event decision; no readmission, frame change or refitting",
+  "three_d": "compare existing raw3D and 141-head unique matched events against current and channel table chains; no new union or score",
+  "candidate_selection": "Assess complete event gains, source distribution, true-hit losses and measured cost together. Prefer completing CHANNEL_TABLE runtime verification; require meaningful complementary benefit before a pose combination runtime. Do not rank solely by public15.",
+  "budget": "one fixed cached pose combination, no new fusion model or threshold/seed/epoch sweeps",
+  "public_runtime_if_prepared": "MASKED_TABLE and CHANNEL_TABLE ABBA, same original full121 table model and official input; prepared locally before requesting server",
+  "protected33_used": false,
+  "training_runs": 0,
+  "image_model_forwards_during_cache_analysis": 0,
+  "default_entrypoint_changed": false,
+  "official_submission": false
+}

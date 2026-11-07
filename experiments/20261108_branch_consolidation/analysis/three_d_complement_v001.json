@@ -1,0 +1,527 @@
+{
+  "schema": "branch_consolidation.three_d_complement.v1",
+  "created_utc": "2026-11-07T20:01:44.471802+00:00",
+  "scope": {
+    "videos": 121,
+    "eligible_gt_events": 680,
+    "new_training": 0,
+    "new_model_forward": 0,
+    "new_scoring": 0,
+    "ssh": 0,
+    "protected33_used": false,
+    "public_gt_used": false,
+    "historic_runtime_scalar_fields_used": true
+  },
+  "verification": {
+    "same_current_whitelist": true,
+    "same_scorer_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "same_timeline_sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "same_680_gt_id_universe": true,
+    "same_full_coverage_regions": true,
+    "zero_time_tolerance": true,
+    "existing_predictions_match_scored_identities": true,
+    "relevant_misses_have_no_matching_edges": true
+  },
+  "current_metrics": {
+    "MASKED_TABLE": {
+      "tp": 593,
+      "fp": 116,
+      "fn": 87,
+      "precision": 0.8363892806770099,
+      "recall": 0.8720588235294118,
+      "f1": 0.8538516918646508
+    },
+    "CHANNEL_TABLE": {
+      "tp": 601,
+      "fp": 112,
+      "fn": 79,
+      "precision": 0.8429172510518934,
+      "recall": 0.8838235294117647,
+      "f1": 0.8628858578607322
+    }
+  },
+  "original_two_d_metrics": {
+    "tp": 580,
+    "fp": 136,
+    "fn": 100,
+    "precision": 0.8100558659217877,
+    "recall": 0.8529411764705882,
+    "f1": 0.830945558739255
+  },
+  "old_candidates": {
+    "STREAMING_3D": {
+      "existing_metrics": {
+        "tp": 598,
+        "fp": 194,
+        "fn": 82,
+        "precision": 0.7550505050505051,
+        "recall": 0.8794117647058823,
+        "f1": 0.8125
+      },
+      "original_recoveries_vs_old_2d": 18,
+      "original_fp_delta_vs_old_2d": 58,
+      "comparisons": {
+        "MASKED_TABLE": {
+          "old_complete_chain_unique_hits": 15,
+          "from_old_two_d_hits": 0,
+          "genuine_old_three_d_recoveries_still_missing": 15,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 7,
+            "family_01_15_16": 5,
+            "family_10": 1,
+            "family_19": 1,
+            "family_21": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_002_E0001_B01",
+            "REUSE_00_003_E0001_B01",
+            "REUSE_00_004_E0002_B02",
+            "REUSE_01_003_E0002_B02",
+            "REUSE_01_007_E0002_B02",
+            "REUSE_10_001_E0001_B01",
+            "REUSE_15_006_E0004_B03",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_16_002_E0012_B07",
+            "REUSE_18_002_E0004_B03",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_19_003_E0004_B03",
+            "REUSE_21_003_E0002_B02",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 7,
+            "family_01_15_16": 5,
+            "family_10": 1,
+            "family_19": 1,
+            "family_21": 1
+          },
+          "current_hits_missing_from_old_complete_chain": 10,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        },
+        "CHANNEL_TABLE": {
+          "old_complete_chain_unique_hits": 20,
+          "from_old_two_d_hits": 13,
+          "genuine_old_three_d_recoveries_still_missing": 7,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 6,
+            "family_01_15_16": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_002_E0001_B01",
+            "REUSE_00_003_E0001_B01",
+            "REUSE_00_004_E0002_B02",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 8,
+            "family_01_15_16": 4,
+            "family_05": 1,
+            "family_06_07_08_12": 2,
+            "family_10": 2,
+            "family_19": 3
+          },
+          "current_hits_missing_from_old_complete_chain": 23,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        },
+        "EITHER_CURRENT_CHAIN": {
+          "old_complete_chain_unique_hits": 7,
+          "from_old_two_d_hits": 0,
+          "genuine_old_three_d_recoveries_still_missing": 7,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 6,
+            "family_01_15_16": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_002_E0001_B01",
+            "REUSE_00_003_E0001_B01",
+            "REUSE_00_004_E0002_B02",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 6,
+            "family_01_15_16": 1
+          },
+          "current_hits_missing_from_old_complete_chain": 23,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        }
+      }
+    },
+    "GEOMETRY_141": {
+      "existing_metrics": {
+        "tp": 593,
+        "fp": 158,
+        "fn": 87,
+        "precision": 0.7896138482023968,
+        "recall": 0.8720588235294118,
+        "f1": 0.8287910552061496
+      },
+      "original_recoveries_vs_old_2d": 13,
+      "original_fp_delta_vs_old_2d": 22,
+      "comparisons": {
+        "MASKED_TABLE": {
+          "old_complete_chain_unique_hits": 11,
+          "from_old_two_d_hits": 0,
+          "genuine_old_three_d_recoveries_still_missing": 11,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 4,
+            "family_01_15_16": 5,
+            "family_10": 1,
+            "family_19": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_003_E0001_B01",
+            "REUSE_01_003_E0002_B02",
+            "REUSE_01_007_E0002_B02",
+            "REUSE_10_001_E0001_B01",
+            "REUSE_15_006_E0004_B03",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_16_002_E0012_B07",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_19_003_E0004_B03",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 4,
+            "family_01_15_16": 5,
+            "family_10": 1,
+            "family_19": 1
+          },
+          "current_hits_missing_from_old_complete_chain": 11,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        },
+        "CHANNEL_TABLE": {
+          "old_complete_chain_unique_hits": 18,
+          "from_old_two_d_hits": 13,
+          "genuine_old_three_d_recoveries_still_missing": 5,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 4,
+            "family_01_15_16": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_003_E0001_B01",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 6,
+            "family_01_15_16": 4,
+            "family_05": 1,
+            "family_06_07_08_12": 2,
+            "family_10": 2,
+            "family_19": 3
+          },
+          "current_hits_missing_from_old_complete_chain": 26,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        },
+        "EITHER_CURRENT_CHAIN": {
+          "old_complete_chain_unique_hits": 5,
+          "from_old_two_d_hits": 0,
+          "genuine_old_three_d_recoveries_still_missing": 5,
+          "remaining_three_d_source_counts": {
+            "family_00_14_18_23_24": 4,
+            "family_01_15_16": 1
+          },
+          "remaining_three_d_event_ids": [
+            "REUSE_00_003_E0001_B01",
+            "REUSE_16_002_E0001_B01",
+            "REUSE_18_005_E0001_B01",
+            "REUSE_18_007_E0002_B02",
+            "REUSE_23_002_E0008_B05"
+          ],
+          "old_complete_chain_unique_source_counts": {
+            "family_00_14_18_23_24": 4,
+            "family_01_15_16": 1
+          },
+          "current_hits_missing_from_old_complete_chain": 26,
+          "current_adjacency_empty_for_all_old_unique_hits": true
+        }
+      }
+    }
+  },
+  "residual_events_missed_by_both_current_chains": [
+    {
+      "event_id": "REUSE_00_002_E0001_B01",
+      "video_id": "00_002",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        45,
+        47
+      ],
+      "pts_interval_seconds": [
+        1.808828125,
+        1.888828125
+      ],
+      "geometry_141_also_hits": false,
+      "streaming_3d_existing_match": {
+        "frame_id": 46,
+        "pts_seconds": 1.848828125,
+        "x": 499.04630051079755,
+        "y": 375.21443382390123
+      }
+    },
+    {
+      "event_id": "REUSE_00_003_E0001_B01",
+      "video_id": "00_003",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        30,
+        32
+      ],
+      "pts_interval_seconds": [
+        1.2021875,
+        1.2821875
+      ],
+      "geometry_141_also_hits": true,
+      "streaming_3d_existing_match": {
+        "frame_id": 31,
+        "pts_seconds": 1.2421875,
+        "x": 507.7073423212481,
+        "y": 376.8271387375841
+      },
+      "geometry_141_existing_match": {
+        "frame_id": 31,
+        "pts_seconds": 1.2421875,
+        "x": 507.7073423212481,
+        "y": 376.8271387375841
+      }
+    },
+    {
+      "event_id": "REUSE_00_004_E0002_B02",
+      "video_id": "00_004",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        31,
+        33
+      ],
+      "pts_interval_seconds": [
+        1.24,
+        1.32
+      ],
+      "geometry_141_also_hits": false,
+      "streaming_3d_existing_match": {
+        "frame_id": 31,
+        "pts_seconds": 1.24,
+        "x": 663.7454168364134,
+        "y": 366.2266212362505
+      }
+    },
+    {
+      "event_id": "REUSE_16_002_E0001_B01",
+      "video_id": "16_002",
+      "family": "family_01_15_16",
+      "frame_interval": [
+        23,
+        24
+      ],
+      "pts_interval_seconds": [
+        0.9592916666666667,
+        1.001
+      ],
+      "geometry_141_also_hits": true,
+      "streaming_3d_existing_match": {
+        "frame_id": 23,
+        "pts_seconds": 0.9592916666666667,
+        "x": 579.8518281484779,
+        "y": 355.5304969669987
+      },
+      "geometry_141_existing_match": {
+        "frame_id": 23,
+        "pts_seconds": 0.9592916666666667,
+        "x": 579.8518281484779,
+        "y": 355.5304969669987
+      }
+    },
+    {
+      "event_id": "REUSE_18_005_E0001_B01",
+      "video_id": "18_005",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        53,
+        55
+      ],
+      "pts_interval_seconds": [
+        0.8833333333333333,
+        0.9166666666666666
+      ],
+      "geometry_141_also_hits": true,
+      "streaming_3d_existing_match": {
+        "frame_id": 54,
+        "pts_seconds": 0.9,
+        "x": 754.651142041399,
+        "y": 339.61760944563406
+      },
+      "geometry_141_existing_match": {
+        "frame_id": 54,
+        "pts_seconds": 0.9,
+        "x": 754.651142041399,
+        "y": 339.61760944563406
+      }
+    },
+    {
+      "event_id": "REUSE_18_007_E0002_B02",
+      "video_id": "18_007",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        84,
+        86
+      ],
+      "pts_interval_seconds": [
+        1.4,
+        1.4333333333333333
+      ],
+      "geometry_141_also_hits": true,
+      "streaming_3d_existing_match": {
+        "frame_id": 85,
+        "pts_seconds": 1.4166666666666667,
+        "x": 625.073418834946,
+        "y": 322.573773515308
+      },
+      "geometry_141_existing_match": {
+        "frame_id": 85,
+        "pts_seconds": 1.4166666666666667,
+        "x": 625.073418834946,
+        "y": 322.573773515308
+      }
+    },
+    {
+      "event_id": "REUSE_23_002_E0008_B05",
+      "video_id": "23_002",
+      "family": "family_00_14_18_23_24",
+      "frame_interval": [
+        75,
+        77
+      ],
+      "pts_interval_seconds": [
+        3.0,
+        3.08
+      ],
+      "geometry_141_also_hits": true,
+      "streaming_3d_existing_match": {
+        "frame_id": 76,
+        "pts_seconds": 3.04,
+        "x": 536.3135869565217,
+        "y": 358.1833937198068
+      },
+      "geometry_141_existing_match": {
+        "frame_id": 76,
+        "pts_seconds": 3.04,
+        "x": 536.3135869565217,
+        "y": 358.1833937198068
+      }
+    }
+  ],
+  "historic_complete_runtime": {
+    "original_3d_batch": {
+      "public15": {
+        "DENSE_UNION": {
+          "infer_seconds": 32.8,
+          "prepare_seconds": 0.4,
+          "infer_fps": 64.3,
+          "frames": 2109
+        },
+        "STREAMING_3D": {
+          "infer_seconds": 45.5,
+          "prepare_seconds": 2.0,
+          "infer_fps": 46.4,
+          "frames": 2109
+        }
+      },
+      "fixed10_cpu": {
+        "DENSE_UNION": {
+          "infer_seconds": 43.0,
+          "prepare_seconds": 0.4,
+          "infer_fps": 71.7,
+          "frames": 3080
+        },
+        "STREAMING_3D": {
+          "infer_seconds": 55.2,
+          "prepare_seconds": 1.7,
+          "infer_fps": 55.8,
+          "frames": 3080
+        }
+      }
+    },
+    "table_fast_batch": {
+      "public15": {
+        "STREAMING_3D": {
+          "infer_seconds": 45.1,
+          "prepare_seconds": 2.1,
+          "infer_fps": 46.8,
+          "frames": 2109
+        },
+        "TABLE_FAST": {
+          "infer_seconds": 42.2,
+          "prepare_seconds": 1.7,
+          "infer_fps": 50.0,
+          "frames": 2109
+        }
+      },
+      "fixed10_cpu": {
+        "STREAMING_3D": {
+          "infer_seconds": 54.1,
+          "prepare_seconds": 1.9,
+          "infer_fps": 56.9,
+          "frames": 3080
+        },
+        "TABLE_FAST": {
+          "infer_seconds": 55.4,
+          "prepare_seconds": 1.8,
+          "infer_fps": 55.6,
+          "frames": 3080
+        }
+      }
+    },
+    "limits": [
+      "Historical complete inference on the former dense+window chain; not a measurement of current MASKED_TABLE/CHANNEL_TABLE plus 3D.",
+      "One fixed-order run per arm; 50.0 FPS is rounded and not proof of stable speed or spare budget.",
+      "Public15 GPU decode and fixed10 CPU decode are separate scopes. No public GT file is read or used.",
+      "The 141-parameter geometry model remains a cache prototype, with no deployed full-video cost measurement."
+    ]
+  },
+  "decision": {
+    "status": "park_one_3d_geometry_branch",
+    "reason": "Only 7 original 3D recoveries remain outside both current hit sets, concentrated in 2 sources; 141 retains 5. Historic 3D/141 added 58/22 FP over their former 2D parent and complete 3D incurred substantial runtime. This supports lower priority, not proof of no possible gain.",
+    "preserve": "Keep table_fast_v001 as the complete runnable engineering base, streaming_3d_v001 as its old control and geometry_141 as cache evidence; do not turn them into separate active tasks.",
+    "pause": "No further fits, full inference, threshold search or deployment of geometry_141 as part of this consolidation.",
+    "reopen_condition": "Reopen only for an explicit bounded mechanism addressing the known FP-versus-recall and runtime costs, with a predeclared same-input current-chain comparison; residual event count alone is insufficient."
+  },
+  "not_measured": [
+    "No current MASKED_TABLE+3D or CHANNEL_TABLE+3D combination was run or scored.",
+    "The union of existing hit IDs is an evidence inventory, not a runnable ensemble score, guaranteed recall gain, or theoretical bound.",
+    "Historic complete-chain FP totals are not the added FP cost of a future new combination.",
+    "All accuracy evidence is repeatedly used source-held-out development data, not independent or hidden evaluation."
+  ],
+  "input_sha256": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/report.json": "a84e55029c2bf98e79d7aadd79df230e5fabd3716d1a90aae878f1f8ec553bad",
+    "experiments/20261107_geometry_decision_rethink/runs/geometry_prototype_v002/report.json": "7df65aca16633c1de11586eb4401e486ad1ffa36c1ea16b2e91f0d6a0fe019d8",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/input_seal.json": "8fa5c832f5a11e6f91258e36f723f3d8f76038419dba6db6384ac2b523352f49",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/prediction_seal.json": "a60c55f1e1cc26f182235a4741acef713fca8001c072095d69727de0c53ef818",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/report.json": "d15fc961934269dfab9862c857c6bed6c0a2353e0408379e03feca579a735631",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/strict.json": "0125df98f28126acd0e765ce8ed8994269f058babdca1ace5fe5ee2af6541f30",
+    "experiments/20261107_geometry_decision_rethink/runs/geometry_prototype_v002/strict.json": "0a300460c941f58f7d35b85dcf03de94a2c5d5e124d3415050fc5ec9873e2921",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/strict.json": "42a1fb733eba24c81fe7a144dcab184a17646843b21f2e4943a16cb9a89036d3",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/CHANNEL/strict.json": "335db84070e5d00f23a302d9bd77b60d7d0694a4694e5a476b194fcbbbb0a7d6",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/predictions.json": "aacc23413929ecb310f4ce72fe43cd784f71bc17b035c55c0fbeacf9ceba29f4",
+    "experiments/20261107_geometry_decision_rethink/runs/geometry_prototype_v002/predictions.json": "abdcc0de92476f589cb29f7b373fb0bd6b05827ef95890a6d55b8d6096e6a171",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/predictions_by_video.json": "12164510477197c21cfcab46f42196e9ae3833a055ec7713cf381d3d3fbed037",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/CHANNEL/predictions_by_video.json": "7632f818ef368e76ba3c5e0f4ebcec9f5e6d60bcee74b40360373f31400e1d74",
+    "experiments/20261106_streaming_3d_restore/analysis/server_summary_v001.json": "f21a64eee8708240988921b931a2c244efe5a5689750aca682158a4f03104b1c",
+    "experiments/20261107_geometry_consistency_speed/analysis/speed_server_results_v001.json": "4e85859d629ddb410c2a9758c17c34405904d180f55012d64c67179dc4d5f72d",
+    "experiments/20261108_branch_consolidation/code/analyze_3d_complement.py": "dbd5c6741124294b9d5094aa2522e30d2cd90598d6dcc94f76c414b8b303d31e"
+  },
+  "script_sha256": "dbd5c6741124294b9d5094aa2522e30d2cd90598d6dcc94f76c414b8b303d31e"
+}
