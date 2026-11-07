@@ -1,0 +1,72 @@
+{
+  "schema": "research_candidate_set.v1",
+  "decided_at_local_date": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "scope": "research priority and complete fallback; not final hidden-test selection or competition submission",
+  "primary": {
+    "name": "CHANNEL_TABLE_V001",
+    "role": "primary_research_candidate",
+    "entrypoint": "participant.table_guard_v001.channel_solution:Solution",
+    "parent": "participant.channel_adaptation_v001.solution:Solution",
+    "channel_head_assets": {
+      "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+      "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+      "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "development121": {
+      "tp": 601,
+      "fp": 112,
+      "fn": 79,
+      "strict_temporal_f1_percent": 86.28858578607321,
+      "source_macro_f1_percent": 86.97690423215145
+    },
+    "public15_reference_arm": "CHANNEL_TABLE_A"
+  },
+  "fallback": {
+    "name": "MASKED_TABLE_V001",
+    "role": "sole_complete_fallback",
+    "entrypoint": "participant.table_guard_v001.masked_solution:Solution",
+    "parent": "participant.masked_gap_v001.solution:Solution",
+    "historical_identity": "experiments/20261108_table_module_refinement/analysis/candidate_identity_v001.json",
+    "development121": {
+      "tp": 593,
+      "fp": 116,
+      "fn": 87,
+      "strict_temporal_f1_percent": 85.38516918646508,
+      "source_macro_f1_percent": 85.52357872167484
+    },
+    "public15_reference_arm": "MASKED_TABLE_A"
+  },
+  "common": {
+    "bundle": "experiments/20261108_branch_consolidation/runs/packet_v001/bundle",
+    "archive": "experiments/20261108_branch_consolidation/runs/packet_v001/channel_table_public15_abba.zip",
+    "archive_sha256": "0177b5c6b116ac9014ae1acb0cee75aecc402442834179f4c70436cb5477eeb8",
+    "payload_manifest_sha256": "83dbfccfb1b57c8a1ffcb17122796c67c47ca2f2401ba2c5917053580d60e74d",
+    "full_runtime_plan_sha256": "1c4b7de64fe54268cff9f0c48c4e86e496630d5b1232f899a47fb6d4edd710ce",
+    "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+    "prior_sha256": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9",
+    "table_training": "development121, original recipe, fixed epoch12",
+    "runtime_sources_changed_in_this_round": false
+  },
+  "paused_investment": {
+    "pose": "retain complete pose_decode implementation and fixed table combination evidence; no new optimization scheduled",
+    "3d_geometry": "retain table_fast_v001 complete implementation and 141-head cache; reopening requires bounded reliability/cost proposal"
+  },
+  "references": {
+    "public_runtime": "experiments/20261108_branch_consolidation/analysis/public_runtime_result_v001.json",
+    "public_runtime_sha256": "0b7e1599e55c9cb27a8da7cb35dbd5ab13a0bf85bc75f0a80e4094d94f017006",
+    "cache_comparison": "experiments/20261108_branch_consolidation/analysis/cache_result_v001.json",
+    "3d_complement": "experiments/20261108_branch_consolidation/analysis/three_d_complement_v001.json"
+  },
+  "evaluation_limits": [
+    "Repeatedly developed source-held-out121 temporal metrics, not independent blind or precise coordinate evaluation",
+    "Exposed public15 time+XY and measured GPU ABBA runtime, not official hidden results",
+    "No protected33 data used or evaluation run in this round"
+  ],
+  "training_runs": 0,
+  "full_runtime_runs": 4,
+  "default_entrypoint_changed": false,
+  "official_submission": false,
+  "pending_server_tasks": []
+}
