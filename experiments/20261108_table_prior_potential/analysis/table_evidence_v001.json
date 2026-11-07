@@ -1,0 +1,61 @@
+{
+  "schema": "table_gt_oracle_summary.v1",
+  "completed_at": "2026-11-07T18:01:25.424246+00:00",
+  "location": "local Windows D:/mCloudDownload",
+  "elapsed_seconds": 0.618273500003852,
+  "counts": {
+    "frames": 19778,
+    "frames_single_valid": 19661,
+    "frames_with_image_boundary_touch": 2,
+    "samples_single_valid": 357,
+    "videos": 121,
+    "videos_with_missing_frames": 5,
+    "videos_with_multiple_frames": 0,
+    "videos_without_valid_box": 0,
+    "videos_with_time_varying_boxes": 121,
+    "native_frames_without_observation": 121,
+    "frames_missing": 117,
+    "samples_missing": 6,
+    "samples": 363,
+    "observation_rows": 19778,
+    "observation_padding_rows": 121
+  },
+  "whitelist": {
+    "path": "experiments/20261102_research_foundation/data/development_videos.json",
+    "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "bytes": 7850
+  },
+  "outputs": {
+    "table_evidence": {
+      "path": "experiments/20261108_table_prior_potential/runs/table_evidence_v001/table_evidence.json",
+      "sha256": "67dbe7cc17b338fa3da6c7343d7fd3cc4f2df9b73af2dcc0479afbfdb2713124",
+      "bytes": 6832229
+    },
+    "video_metadata": {
+      "path": "experiments/20261108_table_prior_potential/runs/table_evidence_v001/video_metadata.json",
+      "sha256": "9765ea3f7b58a69a46094c97839034c136bb320cb1d54153f3e1dc011b3da836",
+      "bytes": 144598
+    },
+    "input_manifest": {
+      "path": "experiments/20261108_table_prior_potential/runs/table_evidence_v001/input_manifest.json",
+      "sha256": "64f2d8e99695debaa80426f5b1aff72c10285571d9a05ca2d5ef33258ea1f168",
+      "bytes": 75067
+    }
+  },
+  "scope": {
+    "table_gt_oracle_condition_only": true,
+    "ball_or_event_gt_used": false,
+    "model_training_runs": 0,
+    "model_inference_runs": 0,
+    "event_scoring_calls": 0,
+    "video_frames_decoded": 0,
+    "protected_or_public_annotation_members_read": 0
+  },
+  "limitations": [
+    "GT rectangles are an oracle condition, not predicted-table evidence.",
+    "Complete-table visibility is not declared; no visual completeness audit performed.",
+    "Native videos.json is the full PTS source; observation-stream absent native frames are retained and flagged.",
+    "Archive SHA is cited from prior verification with current size check, not rehashed.",
+    "Original media bytes were not rehashed or decoded; matching relies on annotation/native metadata and zero-based schema."
+  ]
+}

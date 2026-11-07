@@ -1,0 +1,39 @@
+{
+  "schema": "table_prior_conditional_potential.v1",
+  "date": "2026-11-08 Asia/Shanghai",
+  "starting_commit": "b86d1c7accb504a56d6549e578201b471a7a3092",
+  "question": "Can reliable table rectangles improve existing complete event decisions across development sources enough to justify a lightweight detector retraining?",
+  "data": {"development_videos": 121, "source_folds": 10, "public15_used": false, "protected33_used": false, "table_gt_only_for_oracle_prior": true, "event_labels_only_for_frozen_evaluation": true},
+  "chains": {"MASKED": "original view and original per-source dense/window/gap weights", "CHANNEL": "augmented view and fixed paired per-source dense/window weights; original gap observations/weights"},
+  "table_prior": {
+    "source": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py",
+    "parameters": "Unchanged Config defaults, no sweep",
+    "sample_relative_seconds": [0.0, 0.48, 0.96],
+    "sampling": "Nearest native PTS to target; tie chooses earlier frame; do not seek a frame having a box",
+    "usable_sample": "Exactly one valid GT rectangle in each selected frame; GT score=1 only passes confidence gate; reliability remains actual minimum pairwise box IoU",
+    "duration": "last PTS - first PTS + median positive frame interval; fewer than two frames neutral; adapter fps=N/duration solely for old API",
+    "scope": "Old max10s, three-consistent-frame conditions unchanged; missing/multiple/invalid boxes neutral; whole-table completeness unknown",
+    "geometry": "Old median box, height-scaled20px padding, max(height-scaled40px,2*dispersion) scale, penalty0.8, spatial keep>=0.5",
+    "interpretation": "Privileged ideal-detection diagnostic, not deployable results or a guaranteed upper bound for every geometry method"
+  },
+  "arms_per_chain": ["baseline", "post_gate", "pre_gate"],
+  "post_gate": "Apply unchanged prior.select to complete existing chain output after gap admission",
+  "pre_gate": {
+    "dense": "Keep original model probabilities; discard spatially rejected candidate centers before existing 80ms DP",
+    "window": "Keep original context/features, presence probabilities and location logits. For selection only, restrict each window member_rows to spatially allowed candidates, drop empty windows, choose original highest location logit among retained members, then unchanged 80ms DP",
+    "union": "Unchanged combine_events, same score/tie policy and80ms selection",
+    "gap": "Original proposal/features/classification and descending margin order; apply same spatial eligibility before unchanged80ms admission against selected base events",
+    "attribution": "This includes spatially constrained window relocation as well as conflict release. Count rejected original winners, relocated windows and empty windows separately; do not attribute all gain to cooldown release",
+    "forbidden_changes": ["no probability multiplication or renormalization", "no new learned head", "no threshold/seed/epoch search", "no source/video-specific exceptions", "no trajectory or XY fitting"]
+  },
+  "checks": ["All121 baseline candidate/frame/PTS/XY reproduce frozen outputs", "Neutral pre_gate reproduces baseline", "All evidence and source membership limited to121", "Freeze all prediction files before reading event scoring labels", "Scorer and680eligible events unchanged"],
+  "evaluation": {
+    "new_scoring_runs": 4,
+    "primary": "strict temporal F1 and per-source changes; fixed baseline scores reused",
+    "secondary": ["recovered/lost GT events", "removed/new FP", "usable table scope", "window relocation counts", "cached decision time, never fullFPS"],
+    "diagnostic_only": "Current-frame GT rectangle coverage/variability and raw outside locations may explain scope; no extra scored arm or post-result parameter choice",
+    "budget_gate": "Proceed toward fresh lightweight detector training only if at least one complete chain gains >=0.5 percentage point temporalF1, retains >=99% of baselineTP, and improves at least3 source groups. This is a resource gate, not statistical significance. Record complementary narrower evidence but do not sweep parameters to pass the gate.",
+    "failure_action": "If even this privileged fixed prior lacks broad benefit, stop E06 retraining this round; do not infer that all geometry or3D is useless"
+  },
+  "operations": {"training_fits": 0, "image_model_forwards": 0, "ssh": false, "default_entry_changed": false, "official_files_modified": false, "competition_submission": false}
+}
