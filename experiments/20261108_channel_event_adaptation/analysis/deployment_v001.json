@@ -1,0 +1,90 @@
+{
+  "schema": "channel_adaptation_deployment.v1",
+  "completed": true,
+  "training_fits": 2,
+  "normalization_fits": 0,
+  "model_evaluation_runs": 0,
+  "scoring_runs": 0,
+  "training_videos": 121,
+  "views_are_independent_samples": false,
+  "public15_used": false,
+  "protected33_used": false,
+  "checkpoint_selection": "fixed epoch80",
+  "plan": {
+    "path": "experiments/20261108_channel_event_adaptation/analysis/deployment_plan_v001.json",
+    "sha256": "8704c3be750185de65262f8f8969520d66b564a7567405cb07bcadb7f04f38e3"
+  },
+  "models": {
+    "dense": {
+      "model": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/model.pt",
+        "sha256": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7"
+      },
+      "normalization": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/normalization.json",
+        "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+      },
+      "fit_result": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/fit_result.json",
+        "sha256": "0e131ade101690f33c6a5c2a64fef582885d3b2eeb7bcdad7fcc1214a92b4d64"
+      },
+      "provenance": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/provenance.json",
+        "sha256": "4145d7cdf815bf48c37879c0fb5a18ff96e681d2ed43cb40d595849d1dd1d8fe"
+      },
+      "epochs_log": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/epochs.jsonl",
+        "sha256": "f1a1bfcd412dc2839a2973369772d07ceb97ef3f178a37d9676b4d443bca524d"
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "physical_events": 1168,
+      "event_variants": 2320,
+      "optimizer_steps": 1520,
+      "fit_seconds": 420.30436369997915,
+      "parameters": 31651,
+      "pid": 164612,
+      "started_utc": "2026-11-07T17:32:55.532520+00:00",
+      "finished_utc": "2026-11-07T17:39:57.450700+00:00"
+    },
+    "window": {
+      "model": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/window/model.pt",
+        "sha256": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637"
+      },
+      "normalization": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/window/normalization.json",
+        "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+      },
+      "fit_result": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/window/fit_result.json",
+        "sha256": "2055046e004e6e0c0235c87d671e3f8a7a0689b5982a7d37a715035147a654a9"
+      },
+      "provenance": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/window/provenance.json",
+        "sha256": "2e8aea111586aac631c9a548a2724e14e5bae1852278aeed3a3a6826f9ec48f2"
+      },
+      "epochs_log": {
+        "path": "experiments/20261108_channel_event_adaptation/runs/deployment_v001/window/epochs.jsonl",
+        "sha256": "ade64eb3856f17a7c137dd22949d44a54424c0680494c74489a2488ab8f43208"
+      },
+      "epochs": 80,
+      "seed": 20261103,
+      "physical_events": 886,
+      "event_variants": 1772,
+      "optimizer_steps": 1120,
+      "fit_seconds": 91.88405849999981,
+      "parameters": 25701,
+      "pid": 171076,
+      "started_utc": "2026-11-07T17:32:54.685776+00:00",
+      "finished_utc": "2026-11-07T17:34:27.806507+00:00"
+    }
+  },
+  "checks": {
+    "strict_model_loading": true,
+    "frozen_normalization_bytes": true,
+    "exactly_80_epochs_per_fit": true,
+    "full_development_metadata_no_heldout_claim": true,
+    "no_evaluation_receipts": true
+  }
+}

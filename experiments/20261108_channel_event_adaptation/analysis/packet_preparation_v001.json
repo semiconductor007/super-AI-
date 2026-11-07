@@ -1,0 +1,65 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261108_channel_event_adaptation\\runs\\packet_v001\\channel_public15_v001.zip",
+  "archive_bytes": 58593180,
+  "archive_sha256": "28f0d18b92ba6fc2107fe9cb484c708be1040e6bdb42d1fdb93de68cc1a349da",
+  "files": 208,
+  "external_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    }
+  ],
+  "payload_manifest_sha256": "d89803863d25fd511bfdd9c9db413cff6147ff2b32ce519a13df0f46ca70bc4a",
+  "plan_sha256": "5fb42961ddbe47808dbb4121d4690292f72a2f8725a76b408313faf7a3d2d422",
+  "server_base": "/mnt/storage/experiments/20261108_channel_event_adaptation/server_batches/public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_channel_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "source_sha256": {
+    "experiments/20261108_channel_event_adaptation/code/prepare_runtime_packet.py": "511c4b5ead75cf8391a5b0e26bc61af75f278dca9542ed22b1e2da410dd579e9",
+    "experiments/20261108_channel_event_adaptation/code/server_channel_batch.py": "4e206728aa8cd254b120c14f38fda8225fd707fba929cd1596df2f2f918396e9",
+    "experiments/20261108_channel_event_adaptation/code/channel_runtime_transport.py": "b03ebaab3d5e27fcb9920e57e756bdfb0ea69d27748605e14a7ce64eea346c64"
+  },
+  "runtime_replay_receipt_sha256": "e738f8226cf4415acebba741cd98ee5260989055e3d9b415ef4aa7537968b977",
+  "deployment_receipt_sha256": "9d205d92973cac846b887b923b8eee9c27b38cfccc5041068926ddcfec546a89",
+  "checkpoint_checks": {
+    "dense": {
+      "epoch": 80,
+      "seed": 20261103,
+      "training_videos": 121,
+      "architecture": "DenseContextModel",
+      "model_sha256": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+      "normalization_sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+    },
+    "window": {
+      "epoch": 80,
+      "seed": 20261103,
+      "training_videos": 121,
+      "architecture": "WindowEventModel",
+      "model_sha256": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+      "normalization_sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    }
+  },
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "local_plan_only_exit_code": 0
+}

@@ -1,0 +1,165 @@
+{
+  "schema": "channel_adaptation_public15_abba.v1",
+  "created_at_utc": "2026-11-07T17:41:01.232481+00:00",
+  "arms": {
+    "MASKED_A": "participant.masked_gap_v001.solution:Solution",
+    "CHANNEL_A": "participant.channel_adaptation_v001.solution:Solution",
+    "CHANNEL_B": "participant.channel_adaptation_v001.solution:Solution",
+    "MASKED_B": "participant.masked_gap_v001.solution:Solution"
+  },
+  "arm_order": [
+    "MASKED_A",
+    "CHANNEL_A",
+    "CHANNEL_B",
+    "MASKED_B"
+  ],
+  "decoder": "gpu",
+  "runs_per_arm": 1,
+  "video_ids": [
+    "v000001",
+    "v000010",
+    "v000019",
+    "v000028",
+    "v000037",
+    "v000038",
+    "v000047",
+    "v000057",
+    "v000066",
+    "v000075",
+    "v000085",
+    "v000094",
+    "v000095",
+    "v000106",
+    "v000117"
+  ],
+  "expected": {
+    "videos": 15,
+    "frames": 2109
+  },
+  "head_assets": {
+    "DENSE_UNION": {
+      "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+      "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+      "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "MASKED_GAP": {
+      "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+      "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+      "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "MASKED_A": {
+      "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+      "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+      "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "CHANNEL_A": {
+      "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+      "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+      "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "CHANNEL_B": {
+      "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+      "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+      "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    },
+    "MASKED_B": {
+      "dense_context_v001/model.pt": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+      "dense_context_v001/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "event_window_v001/model.pt": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+      "event_window_v001/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    }
+  },
+  "masked_gap_asset": {
+    "path": "version/participant/pingpang/participant/weights/masked_gap_v001/model.json",
+    "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3",
+    "decision_mode": "dense_context_union_masked_gap"
+  },
+  "engine": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a"
+  },
+  "per_arm_seconds": 600,
+  "launcher_seconds": 1800,
+  "estimated_open_minutes": [
+    10,
+    15
+  ],
+  "estimate_basis": "Four public15 ABBA runs, preflight, transfer and collection; estimate only.",
+  "model_runs": 4,
+  "training_runs": 0,
+  "GT_read": false,
+  "protected33_used": false,
+  "spatial_models_loaded": false,
+  "inputs": "Exposed public15 running/coordinate regression; no development cache or protected33 in payload",
+  "timing": {
+    "primary": "Official inference FPS, prepare/infer/total; process wall separately",
+    "stages": "Channel selection, adapted event inference and original-gap decisions",
+    "resources": "Existing process-tree RSS and GPU0 samples",
+    "comparison": "Fixed MASKED_A/CHANNEL_A/CHANNEL_B/MASKED_B; compare both repeats and output identity"
+  },
+  "failure": "Preserve failure evidence and stop; no automatic retry",
+  "official_parent_manifest_sha256": "74d465cc083efbecc7ac9715468b00592db7c42533bba9cb301ad8b997e19962",
+  "official_parent_files": 57,
+  "frozen_control_payload_manifest_sha256": "9ab58a13aa053cba9cf68d16519397a00af45c2f161dd775483369c7575eb1b3",
+  "frozen_control_runtime_plan_sha256": "e36ebe09c734d8fd8dfb8a35fc4f6d538a30db3ed7a07231361425444ab82e4a",
+  "deployment_receipt_sha256": "56f4a39b869f19331552f22cb80ede665d80dfc2abfebc4f3144af4480ddb84b",
+  "runtime_replay_receipt_sha256": "a5b54f92a769bc443720be4cb06fc0df5d2605cf14e59f2f1bde530d47382061",
+  "new_runtime_source_sha256": {
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/__init__.py": "8bedc13dd73fa0d246ccadda4037335929defbba7b5acf9aebfd371c095daecf",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/features.py": "6aed1097d68227d8e9802a113392b157e0606cd630ad10274e82a9456b81b77d",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/model.py": "9bdeea29a8b2930bfa44f51fa041d3eb8fc9e2b242141b36cd1ffa6b50fb6e71",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/runtime.py": "e427edcb263edf92cb6fe06b57a2a3a8f75c1647d6027f15527d080e1600df03",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/solution.py": "a219fe97ed72697f3f03fa67338e23d4aeb954015df822f4e715d2096f8f421a",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/gap_contact_v001/__init__.py": "ea7c188b4ff69d4d41f61790cb6e1455337513e56a4dc874947cb73fc42fc07a",
+    "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/gap_contact_v001/proposal.py": "ae12c1def1017307b33b35d68753098c6d1ecdfd1e4f46e2b829935923bdda52"
+  },
+  "channel_head_assets": {
+    "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+    "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+    "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  },
+  "channel_contract": {
+    "original_p1_capture_preserved": true,
+    "original_window_support_preserved": true,
+    "gap_observation_basis": "original",
+    "additional_visual_forwards": 0,
+    "nominal_fps_used": false
+  },
+  "channel_deployment_receipt_sha256": "9d205d92973cac846b887b923b8eee9c27b38cfccc5041068926ddcfec546a89",
+  "channel_runtime_replay_receipt_sha256": "e738f8226cf4415acebba741cd98ee5260989055e3d9b415ef4aa7537968b977",
+  "channel_capture_receipt_sha256": "2a18bf79f578ca3e5eb6341e3353d047cdd811d334289e32c14b51b15461a36a",
+  "channel_deployment_plan_sha256": "8704c3be750185de65262f8f8969520d66b564a7567405cb07bcadb7f04f38e3",
+  "channel_checkpoint_checks": {
+    "dense": {
+      "epoch": 80,
+      "seed": 20261103,
+      "training_videos": 121,
+      "architecture": "DenseContextModel",
+      "model_sha256": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+      "normalization_sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+    },
+    "window": {
+      "epoch": 80,
+      "seed": 20261103,
+      "training_videos": 121,
+      "architecture": "WindowEventModel",
+      "model_sha256": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+      "normalization_sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+    }
+  },
+  "channel_runtime_source_sha256": {
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/__init__.py": "25ada47cf0716da0c9ad18483053d817d5259851b538d7c57a9a3215a2a1d5fe",
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/channel_detector.py": "232531f29ab7f51ac0a8cb967c77fd3730e925f9e86ba2546af20973adb2c23c",
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/inputs.py": "f082718d7d5fdfc0dad0e45786fd7a8bcdbaf4ea2d82df8887c7d91f866a1ab6",
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/runtime.py": "0f41ce7873f273abc101eb61d957bcf78c3a5571906b872c127a9f0acb3f1ea6",
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/selector.py": "631e92b64ab62e8c9373f77a85e775c16322ea2ec140461fe62726ed93be667e",
+    "experiments/20261108_channel_event_adaptation/versions/v001/participant/pingpang/participant/channel_adaptation_v001/solution.py": "e2e5fc73e2b35b00ab00b176246ea190e445be77f600e59c727db02e657d77b1"
+  }
+}
