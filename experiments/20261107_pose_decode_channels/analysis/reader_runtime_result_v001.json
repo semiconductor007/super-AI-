@@ -1,0 +1,651 @@
+{
+  "schema": "pose_reader_runtime.v1",
+  "completed": true,
+  "generated_utc": "2026-11-07T15:55:05.278849+00:00",
+  "run_root": "D:\\mCloudDownload\\experiments\\20261107_pose_decode_channels\\runs\\server_full_runtime_v001\\collection_20261107T155414302190Z\\extracted\\runs\\reader_public15_v001",
+  "arms": {
+    "POSE_OLD_A": {
+      "entrypoint": "participant.pose_gap_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 45.8,
+        "total_sec": 47.7
+      },
+      "inference_fps": 46.0,
+      "including_prepare_fps": 44.21383647798742,
+      "process_wall_seconds": 49.42550423927605,
+      "process_wall_fps": 42.67027787496156,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 23.040816326530614,
+        "total_out_of_100": 85.4600169385023,
+        "conservative_total_including_prepare": 84.5851613358839
+      },
+      "pose_component_sums": {
+        "base": 1.7698593772947788,
+        "pose_stage": 13.85059411637485,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 8.236608916893601,
+        "pose_calls": 105,
+        "visual_seconds": 4.950481936335564,
+        "head_seconds": 0.21341069974005222
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "reader": "unchanged parent default"
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001"
+        },
+        {
+          "video_id": "v000010"
+        },
+        {
+          "video_id": "v000019"
+        },
+        {
+          "video_id": "v000028"
+        },
+        {
+          "video_id": "v000037"
+        },
+        {
+          "video_id": "v000038"
+        },
+        {
+          "video_id": "v000047"
+        },
+        {
+          "video_id": "v000057"
+        },
+        {
+          "video_id": "v000066"
+        },
+        {
+          "video_id": "v000075"
+        },
+        {
+          "video_id": "v000085"
+        },
+        {
+          "video_id": "v000094"
+        },
+        {
+          "video_id": "v000095"
+        },
+        {
+          "video_id": "v000106"
+        },
+        {
+          "video_id": "v000117"
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 48,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2024.09765625,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 35.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_FAST_A": {
+      "entrypoint": "participant.pose_decode_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.0,
+        "total_sec": 40.6
+      },
+      "inference_fps": 54.1,
+      "including_prepare_fps": 51.94581280788177,
+      "process_wall_seconds": 42.22394926473498,
+      "process_wall_fps": 49.947956946827226,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.7409975621849298,
+        "pose_stage": 8.2657277751714,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.22840772010386,
+        "pose_calls": 105,
+        "visual_seconds": 4.363432956859469,
+        "head_seconds": 0.21534975059330463
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "version": "v001",
+        "thread_type": "FRAME",
+        "thread_count": 4,
+        "reader": "native_sequential_target_rgb",
+        "full_video_rgb_cache": false
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 41,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2031.71875,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 41.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_FAST_B": {
+      "entrypoint": "participant.pose_decode_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.6,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.7,
+        "total_sec": 41.3
+      },
+      "inference_fps": 53.1,
+      "including_prepare_fps": 51.06537530266344,
+      "process_wall_seconds": 43.01161977648735,
+      "process_wall_fps": 49.03326149909151,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 25.0,
+        "total_out_of_100": 87.41920061197169,
+        "conservative_total_including_prepare": 87.41920061197169
+      },
+      "pose_component_sums": {
+        "base": 1.6101938616484404,
+        "pose_stage": 8.173432167619467,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 3.335944838821888,
+        "pose_calls": 105,
+        "visual_seconds": 4.177338158711791,
+        "head_seconds": 0.21424082294106483
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "version": "v001",
+        "thread_type": "FRAME",
+        "thread_count": 4,
+        "reader": "native_sequential_target_rgb",
+        "full_video_rgb_cache": false
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000010",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000019",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000028",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000037",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000038",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000047",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000057",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000066",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000075",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000085",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000094",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000095",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000106",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        },
+        {
+          "video_id": "v000117",
+          "decode_thread_type": "FRAME",
+          "decode_thread_count_requested": 4,
+          "application_prefetch_frames": 0,
+          "full_video_rgb_cache": false,
+          "decode_thread_count_effective": 4
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 42,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 1987.62109375,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 38.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    },
+    "POSE_OLD_B": {
+      "entrypoint": "participant.pose_gap_v001.solution:Solution",
+      "official_timing": {
+        "prepare_sec": 1.5,
+        "engine_build_sec": 0.0,
+        "infer_sec": 46.1,
+        "total_sec": 47.7
+      },
+      "inference_fps": 45.7,
+      "including_prepare_fps": 44.21383647798742,
+      "process_wall_seconds": 49.582027869299054,
+      "process_wall_fps": 42.5355736872933,
+      "scores": {
+        "accuracy_out_of_75": 62.41920061197169,
+        "performance_out_of_25": 22.893877551020413,
+        "total_out_of_100": 85.3130781629921,
+        "conservative_total_including_prepare": 84.5851613358839
+      },
+      "pose_component_sums": {
+        "base": 1.6995952501893044,
+        "pose_stage": 13.21146179549396,
+        "decoded_frames": 1673,
+        "decode_rgb_seconds": 8.304174829274416,
+        "pose_calls": 105,
+        "visual_seconds": 4.220314560458064,
+        "head_seconds": 0.21153142675757408
+      },
+      "pose_deletions": 4,
+      "effective_reader_configuration": {
+        "reader": "unchanged parent default"
+      },
+      "per_video_decode_threads": [
+        {
+          "video_id": "v000001"
+        },
+        {
+          "video_id": "v000010"
+        },
+        {
+          "video_id": "v000019"
+        },
+        {
+          "video_id": "v000028"
+        },
+        {
+          "video_id": "v000037"
+        },
+        {
+          "video_id": "v000038"
+        },
+        {
+          "video_id": "v000047"
+        },
+        {
+          "video_id": "v000057"
+        },
+        {
+          "video_id": "v000066"
+        },
+        {
+          "video_id": "v000075"
+        },
+        {
+          "video_id": "v000085"
+        },
+        {
+          "video_id": "v000094"
+        },
+        {
+          "video_id": "v000095"
+        },
+        {
+          "video_id": "v000106"
+        },
+        {
+          "video_id": "v000117"
+        }
+      ],
+      "resources": {
+        "sample_interval_seconds": 1,
+        "samples": 49,
+        "physical_gpu_device": 0,
+        "process_tree_rss_mb_peak": 2011.77734375,
+        "device_memory_used_mb_peak": 1933.0,
+        "device_gpu_utilization_percent_peak": 31.0,
+        "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+      }
+    }
+  },
+  "reader_equivalence": {
+    "POSE_OLD_A": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_FAST_A": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_FAST_B": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    },
+    "POSE_OLD_B": {
+      "predictions_byte_equal": true,
+      "target_rgb_pts_equal": true,
+      "target_frames": 105,
+      "predictions_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185"
+    }
+  },
+  "shared_event_metrics": {
+    "tp": 79,
+    "fp": 20,
+    "fn": 13,
+    "predictions": 101,
+    "valid_gt": 92,
+    "ignored_gt": 12,
+    "ignored_predictions": 2,
+    "precision": 0.797979797979798,
+    "recall": 0.8586956521739131,
+    "f1": 0.8272251308900523
+  },
+  "shared_per_angle": [
+    {
+      "angle": "0度",
+      "n_videos": 5,
+      "tp": 19,
+      "fp": 5,
+      "fn": 2,
+      "predictions": 24,
+      "valid_gt": 21,
+      "ignored_gt": 5,
+      "ignored_predictions": 0,
+      "n_frames": 615,
+      "precision": 0.7916666666666666,
+      "recall": 0.9047619047619048,
+      "f1": 0.8444444444444444,
+      "accuracy_points": 21.11111111111111
+    },
+    {
+      "angle": "45度",
+      "n_videos": 7,
+      "tp": 33,
+      "fp": 12,
+      "fn": 5,
+      "predictions": 45,
+      "valid_gt": 38,
+      "ignored_gt": 3,
+      "ignored_predictions": 0,
+      "n_frames": 904,
+      "precision": 0.7333333333333333,
+      "recall": 0.868421052631579,
+      "f1": 0.7951807228915663,
+      "accuracy_points": 19.879518072289155
+    },
+    {
+      "angle": "90度",
+      "n_videos": 3,
+      "tp": 27,
+      "fp": 3,
+      "fn": 6,
+      "predictions": 32,
+      "valid_gt": 33,
+      "ignored_gt": 4,
+      "ignored_predictions": 2,
+      "n_frames": 590,
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1": 0.8571428571428571,
+      "accuracy_points": 21.428571428571427
+    }
+  ],
+  "accuracy_source": {
+    "reused_previous_byte_identical_output": true,
+    "previous_score_path": "D:\\mCloudDownload\\experiments\\20261107_pose_gap_runtime\\runs\\public_evaluation_v001\\POSE_GAP_A_public_score.json",
+    "previous_score_sha256": "76bbca79a3f4ce3332a8339df1d08c544a4f47b1170ecaef589ca30ea65237f4",
+    "previous_prediction_sha256": "c7f6773a355f680dc26e80c05aae513b8f03fd354d4c60094c3e6c6a1fc7a185",
+    "event_scoring_runs": 0
+  },
+  "pair_summary": {
+    "POSE_OLD": {
+      "inference_fps": [
+        46.0,
+        45.7
+      ],
+      "inference_seconds": [
+        45.8,
+        46.1
+      ],
+      "pooled_fps_from_rounded_seconds": 45.89771490750816
+    },
+    "POSE_FAST": {
+      "inference_fps": [
+        54.1,
+        53.1
+      ],
+      "inference_seconds": [
+        39.0,
+        39.7
+      ],
+      "pooled_fps_from_rounded_seconds": 53.595933926302415
+    }
+  },
+  "evidence_seal": {
+    "path": "D:\\mCloudDownload\\experiments\\20261107_pose_decode_channels\\runs\\reader_runtime_evaluation_v001\\input_seal.json",
+    "sha256": "b029405d5ab824419846c5b63ebfe0284d64fffcb651e876e2e7b6a3a936f95e"
+  },
+  "training_runs": 0,
+  "model_runs": 0,
+  "network_calls": 0,
+  "protected33_used": false,
+  "limitations": [
+    "Exposed public15 local regression; not hidden score or independent generalization.",
+    "Official infer FPS is primary; prepare/process costs are reported separately.",
+    "Two repetitions characterize this batch only; rounded FPS and seconds can differ slightly.",
+    "pose_stage includes decode/visual/head components; do not add these twice."
+  ]
+}
