@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "scope": "synthetic_only",
+  "cases": [
+    {
+      "name": "noisy_smooth_arc_missing_frames",
+      "passed": true,
+      "details": {
+        "reliable_observations": 58,
+        "gaps": 1,
+        "proposals": 0,
+        "reasons": {
+          "contact_maps_to_observed_boundary": 1
+        }
+      }
+    },
+    {
+      "name": "noisy_known_velocity_change_40fps",
+      "passed": true,
+      "details": {
+        "frame_id": 40,
+        "tau_seconds": 1.00015541223442,
+        "true_tau": 1.0,
+        "score": 55.53204752644518,
+        "counts": {
+          "reliable_observations": 85,
+          "gaps": 1,
+          "proposals": 1,
+          "reasons": {
+            "contact_proposed": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "noisy_velocity_change_irregular_native_pts",
+      "passed": true,
+      "details": {
+        "frame_id": 40,
+        "tau_seconds": 0.9892550522291457,
+        "true_tau": 0.99,
+        "score": 47.057904421853834,
+        "counts": {
+          "reliable_observations": 85,
+          "gaps": 1,
+          "proposals": 1,
+          "reasons": {
+            "contact_proposed": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "uniform_double_image_scale",
+      "passed": true,
+      "details": {
+        "frame_and_time_exact": true,
+        "relative_coordinates_exact": true
+      }
+    },
+    {
+      "name": "empty_observations",
+      "passed": true,
+      "details": {
+        "reliable_observations": 0,
+        "gaps": 0,
+        "proposals": 0,
+        "reasons": {}
+      }
+    },
+    {
+      "name": "insufficient_bilateral_support",
+      "passed": true,
+      "details": {
+        "reliable_observations": 6,
+        "gaps": 1,
+        "proposals": 0,
+        "reasons": {
+          "insufficient_local_support": 1
+        }
+      }
+    },
+    {
+      "name": "do_not_cross_source_pts_gap",
+      "passed": true,
+      "details": {
+        "reliable_observations": 85,
+        "gaps": 1,
+        "proposals": 0,
+        "reasons": {
+          "source_time_discontinuity": 1
+        }
+      }
+    }
+  ],
+  "seconds": 0.02488769998308271,
+  "source_sha256": "ae12c1def1017307b33b35d68753098c6d1ecdfd1e4f46e2b829935923bdda52",
+  "script_sha256": "784cc2630705ddbb3bb55027f92a9e3832f57848e7099e42ef2ac4b637a9ae21",
+  "config": {
+    "reliable_confidence": 0.75,
+    "maximum_gap_seconds": 0.24,
+    "side_context_seconds": 0.32,
+    "minimum_points_per_side": 5,
+    "maximum_points_per_side": 8,
+    "bic_improvement_minimum": 10.0,
+    "noise_floor_image_heights": 0.002,
+    "maximum_rmse_image_heights": 0.01,
+    "maximum_design_condition": 100000000.0,
+    "grid_points": 33,
+    "refinement_steps": 24,
+    "h0_parameters": 6,
+    "h1_parameters": 9,
+    "final_spacing_seconds": 0.08
+  },
+  "seed": 20261107,
+  "real_data_read": false,
+  "gt_read": false,
+  "model_calls": 0,
+  "ssh_calls": 0
+}

@@ -1,0 +1,155 @@
+{
+  "schema": "gap_outcome_review.v1",
+  "read_only_review": true,
+  "input_sha256": {
+    "experiments/20261105_coverage_aware_events/runs/combined_runtime_v001/predictions.jsonl": "e7cce6f2cc96b1e665c3a4dd31ded817aac83b06ce640014dc4f2734adedef8d",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/strict.json": "07adb329951f1821792683cd8175cf4cf1f87ec9a113419628cae665a2f40087",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/predictions_by_video.json": "ae010fdbd4a2a8d026bef072307d679141ceb985cf22f1afdfe887e09b7640f7",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/report.json": "4fc936dfa9097fcd2eceb2e8040d6ef9c3ad70f971bbabe9b24a69789394cec2",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/proposals.jsonl": "dbada6a0a125b00563512d8e36ca3342e5ca36b5e5026a8aa5c8f8bb01fd2f97",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/admission.json": "871e209a66a7ce94ed7b92938f2ec4e0f5e1aad8248456a261d7d260b7a619ae",
+    "experiments/20261107_geometry_decision_rethink/analysis/coverage_coordinate_v001.json": "b192d4c75a65e319096e62dd5d63eeb6f6ba37e1708f418e955814344c0ced9b",
+    "experiments/20261106_streaming_3d_restore/runs/cached_fusion_v002/strict.json": "0125df98f28126acd0e765ce8ed8994269f058babdca1ace5fe5ee2af6541f30",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c"
+  },
+  "original_2d": {
+    "events": 763,
+    "all_events_preserved_field_for_field": true,
+    "changed_assessments": [
+      {
+        "candidate_id": "01_001:54",
+        "before": "tp",
+        "after": "fp_in_evaluable_range"
+      }
+    ]
+  },
+  "addition": {
+    "events": 104,
+    "prediction_assessments": {
+      "unknown_excluded": 18,
+      "fp_in_evaluable_range": 66,
+      "tp": 20
+    },
+    "net_delta_tp": 19,
+    "net_delta_fp": 67,
+    "reassigned_matches": [
+      {
+        "event_id": "REUSE_01_001_E0001_B01",
+        "old_candidate_id": "01_001:54",
+        "new_candidate_id": "01_001:gap:48:53",
+        "old_frame": 54,
+        "new_frame": 52,
+        "old_prediction_after": "fp_in_evaluable_range"
+      }
+    ]
+  },
+  "original28_recoveries": {
+    "events": [
+      "REUSE_01_007_E0001_B01",
+      "REUSE_01_007_E0016_B09",
+      "REUSE_18_006_E0006_B04"
+    ],
+    "from_current_no_reliable10": [
+      "REUSE_01_007_E0001_B01",
+      "REUSE_18_006_E0006_B04"
+    ],
+    "from_existing_candidates_but_unmatched": [
+      "REUSE_01_007_E0016_B09"
+    ]
+  },
+  "proposal_pool_vs_final": {
+    "candidate_pool_new_events": 20,
+    "final_new_events": 19,
+    "missing_details": [
+      {
+        "event_id": "REUSE_23_005_E0016_B09",
+        "video_id": "23_005",
+        "frame_interval": [
+          169,
+          171
+        ],
+        "pts_interval_seconds": [
+          6.76,
+          6.84
+        ],
+        "candidates": [
+          {
+            "candidate_id": "23_005:gap:168:170",
+            "frame_id": 169,
+            "pts_seconds": 6.76,
+            "accepted": false,
+            "admission": {
+              "candidate_id": "23_005:gap:168:170",
+              "reason": "minimum_interval_conflict",
+              "conflicts": [
+                "23_005:168"
+              ],
+              "video_id": "23_005"
+            },
+            "conflicts": [
+              {
+                "candidate_id": "23_005:168",
+                "frame_id": 168,
+                "pts_seconds": 6.72,
+                "assessment": "fp_in_evaluable_range",
+                "distance_seconds": 0.040000000000000036
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "three_d_complement": {
+    "old3d_recovered_events": 18,
+    "gap_recovered_events": 19,
+    "intersection": [
+      "REUSE_00_004_E0002_B02",
+      "REUSE_10_003_E0002_B02",
+      "REUSE_18_001_E0001_B01",
+      "REUSE_21_003_E0002_B02",
+      "REUSE_23_007_E0002_B02"
+    ],
+    "gap_only": [
+      "REUSE_00_005_E0002_B02",
+      "REUSE_01_004_E0004_B03",
+      "REUSE_01_007_E0001_B01",
+      "REUSE_01_007_E0016_B09",
+      "REUSE_07_001_E0004_B03",
+      "REUSE_07_006_E0004_B03",
+      "REUSE_07_007_E0000_B01",
+      "REUSE_08_002_E0004_B03",
+      "REUSE_08_004_E0002_B02",
+      "REUSE_10_003_E0006_B04",
+      "REUSE_10_007_E0006_B04",
+      "REUSE_10_007_E0010_B06",
+      "REUSE_18_006_E0006_B04",
+      "REUSE_23_005_E0001_B01"
+    ],
+    "old3d_only": [
+      "REUSE_00_002_E0001_B01",
+      "REUSE_00_003_E0001_B01",
+      "REUSE_01_003_E0002_B02",
+      "REUSE_01_007_E0002_B02",
+      "REUSE_10_001_E0001_B01",
+      "REUSE_15_006_E0004_B03",
+      "REUSE_16_002_E0001_B01",
+      "REUSE_16_002_E0012_B07",
+      "REUSE_18_002_E0004_B03",
+      "REUSE_18_005_E0001_B01",
+      "REUSE_18_007_E0002_B02",
+      "REUSE_19_003_E0004_B03",
+      "REUSE_23_002_E0008_B05"
+    ]
+  },
+  "operations": {
+    "scoring_runs": 0,
+    "proposal_runs": 0,
+    "training_runs": 0,
+    "model_forwards": 0,
+    "ssh": false,
+    "protected33_used": false
+  },
+  "interpretation": "Original predictions are unchanged. One old TP remains present but becomes FP when an added proposal wins its already matched GT; therefore 20 new TP does not mean 20 newly recovered GT."
+}
