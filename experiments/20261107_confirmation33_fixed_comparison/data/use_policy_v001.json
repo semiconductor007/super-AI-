@@ -1,0 +1,16 @@
+{
+  "schema": "confirmation33_fixed_evaluation_policy.v1",
+  "authorized_date_asia_shanghai": "2026-11-07",
+  "user_decision": "按建议：固定版本评估与取舍，暂不训练",
+  "additional_instruction": "前面看好的思路但是效果略差一点的也可以安排测一下",
+  "scope_source": "experiments/20261102_research_foundation/data/protected_videos.json",
+  "scope_source_sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+  "frozen_candidate_names": ["OFFICIAL", "STATIC_FINAL", "DENSE_UNION", "WINDOW", "EARLY_UNION", "STREAM3D_TABLE_FAST", "MASKED_GAP"],
+  "allowed": ["Evaluate predefined frozen candidates", "Compare and select among the seven frozen candidates"],
+  "forbidden": ["Training or fine-tuning", "Normalization fitting", "Threshold tuning", "Rules based on individual errors", "Iterative architecture/epoch/seed selection", "Add candidates after inspecting these evaluation results"],
+  "previous_exposure": true,
+  "new_blind_test": false,
+  "competition_hidden_score": false,
+  "full154_training_authorized": false,
+  "historical_split_and_policies_rewritten": false
+}

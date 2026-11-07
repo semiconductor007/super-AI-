@@ -1,0 +1,724 @@
+{
+  "schema": "extra_fixed_candidates_identity.v1",
+  "checked_at_utc": "2026-11-07T07:14:51.118065+00:00",
+  "task": "Identify four existing runnable candidates for user-authorized frozen33 comparison; no result-informed variant or fitting.",
+  "checked_by": "/root/masked_gap_method",
+  "scope": {
+    "confirmation33_media_read": false,
+    "confirmation33_labels_read": false,
+    "confirmation33_scores_read": false,
+    "ssh": false,
+    "training_runs": 0,
+    "inference_runs": 0,
+    "score_runs": 0,
+    "source_changes": 0
+  },
+  "packets": {
+    "union": {
+      "experiment": "experiments/20261105_union_event_decision",
+      "preparation_receipt": "experiments/20261105_union_event_decision/analysis/packet_preparation_v001.json",
+      "sealed_bundle": "experiments/20261105_union_event_decision/runs/packet_v001/bundle",
+      "runnable_snapshot": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant",
+      "manifest_path": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json",
+      "manifest_sha256": "43d1220fb80360fd8ba8ce2d8437aa2267611755d81df840d27320e4cd4fcb20",
+      "plan_path": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/data/full_runtime_plan.json",
+      "plan_sha256": "9e68853d9b87463a985deb58ac3e9788960f12e1dbce79137e686e132bd59d51",
+      "archive_path": "experiments/20261105_union_event_decision/runs/packet_v001/union_public15_v001.zip",
+      "archive_bytes": 58230793,
+      "archive_sha256": "ef6bc31d41b5b0d91204e0ed218a5492ccaf6ac536da2a50ece37b594c394d05",
+      "original_server_base": "/mnt/storage/experiments/20261105_union_event_decision/server_batches/public15_v001",
+      "local_archive_hash_matches": true,
+      "local_runtime_and_batch_files_checked": 154,
+      "local_runtime_and_batch_files_match_manifest": true,
+      "original_batch_command": [
+        "python",
+        "-u",
+        "-B",
+        "bundle/code/server_union_batch.py",
+        "--bundle-root",
+        "bundle",
+        "--output",
+        "runs/public15_v001",
+        "--execute"
+      ],
+      "batch_scope_warning": "Original batch is hard-bound to its public15/fixed10 inputs; retain runtime snapshot and use the new frozen33 runner, not the old batch command with substituted inputs.",
+      "engine": {
+        "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "local_presence_checked": false,
+        "current_server_presence_checked": false
+      }
+    },
+    "table_fast": {
+      "experiment": "experiments/20261107_geometry_consistency_speed",
+      "preparation_receipt": "experiments/20261107_geometry_consistency_speed/analysis/packet_preparation_packet_v001.json",
+      "sealed_bundle": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle",
+      "runnable_snapshot": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant",
+      "manifest_path": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json",
+      "manifest_sha256": "34939b26bd0d10f2695e6ab9d1506d262146f693699451ccf42f3bf9e390fc70",
+      "plan_path": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/data/full_runtime_plan.json",
+      "plan_sha256": "82676b875be51d9c49106f99f014f5e4caba1e02008f2580068048894fcde859",
+      "archive_path": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/table_speed_dual_scope_v001.zip",
+      "archive_bytes": 2850933,
+      "archive_sha256": "494a5b3afb302fd071aa2a0bf243678db699a6fd5f2a329fbe0fb3821b702d44",
+      "original_server_base": "/mnt/storage/experiments/20261107_geometry_consistency_speed/server_batches/table_speed_v001",
+      "local_archive_hash_matches": true,
+      "local_runtime_and_batch_files_checked": 181,
+      "local_runtime_and_batch_files_match_manifest": true,
+      "original_batch_command": [
+        "python",
+        "-u",
+        "-B",
+        "bundle/code/server_speed_batch.py",
+        "--bundle-root",
+        "bundle",
+        "--output",
+        "runs/table_speed_v001",
+        "--execute"
+      ],
+      "batch_scope_warning": "Original batch is hard-bound to its public15/fixed10 inputs; retain runtime snapshot and use the new frozen33 runner, not the old batch command with substituted inputs.",
+      "engine": {
+        "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "local_presence_checked": false,
+        "current_server_presence_checked": false
+      }
+    },
+    "gap": {
+      "experiment": "experiments/20261107_masked_gap_decision",
+      "preparation_receipt": "experiments/20261107_masked_gap_decision/analysis/packet_preparation_v001.json",
+      "sealed_bundle": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle",
+      "runnable_snapshot": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+      "manifest_path": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/PAYLOAD_MANIFEST.json",
+      "manifest_sha256": "9ab58a13aa053cba9cf68d16519397a00af45c2f161dd775483369c7575eb1b3",
+      "plan_path": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/data/full_runtime_plan.json",
+      "plan_sha256": "e36ebe09c734d8fd8dfb8a35fc4f6d538a30db3ed7a07231361425444ab82e4a",
+      "archive_path": "experiments/20261107_masked_gap_decision/runs/packet_v001/masked_gap_public15_v001.zip",
+      "archive_bytes": 58357411,
+      "archive_sha256": "b03356313075fa8f3c275622eee41ab78ff9e86b413f793b18c388ec75187d24",
+      "original_server_base": "/mnt/storage/experiments/20261107_masked_gap_decision/server_batches/public15_v001",
+      "local_archive_hash_matches": true,
+      "local_runtime_and_batch_files_checked": 176,
+      "local_runtime_and_batch_files_match_manifest": true,
+      "original_batch_command": [
+        "python",
+        "-u",
+        "-B",
+        "bundle/code/server_gap_batch.py",
+        "--bundle-root",
+        "bundle",
+        "--output",
+        "runs/public15_v001",
+        "--execute"
+      ],
+      "batch_scope_warning": "Original batch is hard-bound to its public15/fixed10 inputs; retain runtime snapshot and use the new frozen33 runner, not the old batch command with substituted inputs.",
+      "engine": {
+        "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+        "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+        "local_presence_checked": false,
+        "current_server_presence_checked": false
+      }
+    }
+  },
+  "candidates": [
+    {
+      "arm": "WINDOW",
+      "label": "单窗口版",
+      "entrypoint": "participant.event_window_v001.solution:Solution",
+      "packet_key": "union",
+      "runnable_snapshot": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant",
+      "source_entrypoint": "experiments/20261105_union_event_decision/versions/v001/participant/pingpang/participant/event_window_v001/solution.py",
+      "source_entrypoint_sha256": "e327f917f14c7243f490d39f85dd5e5ba5179a296df753e6c915d837bcc10301",
+      "sealed_entrypoint": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_window_v001/solution.py",
+      "sealed_entrypoint_sha256": "e327f917f14c7243f490d39f85dd5e5ba5179a296df753e6c915d837bcc10301",
+      "source_entrypoint_matches_sealed": true,
+      "default_environment": {
+        "set": {
+          "PYTHONUTF8": "1",
+          "PYTHONIOENCODING": "utf-8",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PINGPANG_BACKEND": "tensorrt",
+          "CUDA_VISIBLE_DEVICES": "0"
+        },
+        "clear_exact": [
+          "SOLUTION",
+          "DECODER",
+          "PYTHONPATH",
+          "CUDA_VISIBLE_DEVICES"
+        ],
+        "clear_prefixes": [
+          "PINGPANG_"
+        ],
+        "clean_then_set": true,
+        "other_environment": "Inherited original platform environment; no torch/numpy/onnxruntime/TensorRT replacement.",
+        "torch_num_threads": 2,
+        "native_pts_decoder_threads_requested": 2,
+        "native_clock": "actual decoded PTS; no nominal25FPS assumption",
+        "torch_interop_threads": "not explicitly set by original 2D entry",
+        "opencv_threads": "not explicitly set by original 2D entry"
+      },
+      "inference_weights": [
+        {
+          "role": "window presence/location deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+          "bytes": 107646,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e",
+          "bytes": 5289,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        }
+      ],
+      "official_ball_detector": {
+        "role": "official shared ball detector",
+        "bundle_member": "version/participant/pingpang/participant/weights/ball.onnx",
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "bytes": 5318190,
+        "packaged": false,
+        "exists_in_local_bundle": true,
+        "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "current_server_presence_checked": false
+      },
+      "preflight_only_asset": {
+        "role": "basketball official integrity preflight; not loaded by pingpang candidate",
+        "bundle_member": "version/participant/basketball/participant/weights/player.onnx",
+        "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+        "bytes": 10151850,
+        "packaged": false,
+        "exists_in_local_bundle": true,
+        "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "current_server_presence_checked": false
+      },
+      "mechanism": "Single fixed sparse window presence/location model, official ball front-end and native PTS, minimum event spacing0.08s. No dense head, no 3D.",
+      "successful_historical_runtime_receipt": "experiments/20261105_union_event_decision/analysis/server_execution_v001.json",
+      "runtime_command_template": [
+        "python",
+        "-B",
+        "<runnable_snapshot>/pingpang/run.py",
+        "--input",
+        "<frozen33_input>",
+        "--output",
+        "<new_arm_output>",
+        "--solution",
+        "participant.event_window_v001.solution:Solution",
+        "--decoder",
+        "<frozen33_protocol_decoder>",
+        "--timeout-sec",
+        "<frozen33_protocol_timeout>"
+      ],
+      "local_identity_materializable": true,
+      "full_inference_executed_this_check": false
+    },
+    {
+      "arm": "EARLY_UNION",
+      "label": "早期两路二维合并（非密集）",
+      "entrypoint": "participant.event_union_v001.solution:Solution",
+      "packet_key": "union",
+      "runnable_snapshot": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant",
+      "source_entrypoint": "experiments/20261105_union_event_decision/versions/v001/participant/pingpang/participant/event_union_v001/solution.py",
+      "source_entrypoint_sha256": "455285028e012656489ae44b60561a814498e401efce105f45a6bf73f40057c8",
+      "sealed_entrypoint": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/event_union_v001/solution.py",
+      "sealed_entrypoint_sha256": "455285028e012656489ae44b60561a814498e401efce105f45a6bf73f40057c8",
+      "source_entrypoint_matches_sealed": true,
+      "default_environment": {
+        "set": {
+          "PYTHONUTF8": "1",
+          "PYTHONIOENCODING": "utf-8",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PINGPANG_BACKEND": "tensorrt",
+          "CUDA_VISIBLE_DEVICES": "0"
+        },
+        "clear_exact": [
+          "SOLUTION",
+          "DECODER",
+          "PYTHONPATH",
+          "CUDA_VISIBLE_DEVICES"
+        ],
+        "clear_prefixes": [
+          "PINGPANG_"
+        ],
+        "clean_then_set": true,
+        "other_environment": "Inherited original platform environment; no torch/numpy/onnxruntime/TensorRT replacement.",
+        "torch_num_threads": 2,
+        "native_pts_decoder_threads_requested": 2,
+        "native_clock": "actual decoded PTS; no nominal25FPS assumption",
+        "torch_interop_threads": "not explicitly set by original 2D entry",
+        "opencv_threads": "not explicitly set by original 2D entry"
+      },
+      "inference_weights": [
+        {
+          "role": "pre-dense trajectory deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "sha256": "a8382ee0b50a2d8f699aa04b989e6fb6e8b5e42104c5f0a6f5d7c7a71f1a4651",
+          "bytes": 57224,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_runtime_fast_v001/trajectory.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "pre-dense trajectory normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "sha256": "d0e1dfe870436ba0ad7354b7cb35927735938c03525f44da94c81a05cb99b7b5",
+          "bytes": 5290,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_runtime_fast_v001/trajectory_normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window presence/location deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+          "bytes": 107646,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e",
+          "bytes": 5289,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        }
+      ],
+      "official_ball_detector": {
+        "role": "official shared ball detector",
+        "bundle_member": "version/participant/pingpang/participant/weights/ball.onnx",
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "bytes": 5318190,
+        "packaged": false,
+        "exists_in_local_bundle": true,
+        "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "current_server_presence_checked": false
+      },
+      "preflight_only_asset": {
+        "role": "basketball official integrity preflight; not loaded by pingpang candidate",
+        "bundle_member": "version/participant/basketball/participant/weights/player.onnx",
+        "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+        "bytes": 10151850,
+        "packaged": false,
+        "exists_in_local_bundle": true,
+        "local_identity_source": "experiments/20261105_union_event_decision/runs/packet_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "current_server_presence_checked": false
+      },
+      "mechanism": "Original trajectory event head plus fixed sparse window head, shared candidate/features and existing branch decisions, raw-margin union and0.08s final selection. No dense head and no learned fusion model.",
+      "successful_historical_runtime_receipt": "experiments/20261105_union_event_decision/analysis/server_execution_v001.json",
+      "runtime_command_template": [
+        "python",
+        "-B",
+        "<runnable_snapshot>/pingpang/run.py",
+        "--input",
+        "<frozen33_input>",
+        "--output",
+        "<new_arm_output>",
+        "--solution",
+        "participant.event_union_v001.solution:Solution",
+        "--decoder",
+        "<frozen33_protocol_decoder>",
+        "--timeout-sec",
+        "<frozen33_protocol_timeout>"
+      ],
+      "local_identity_materializable": true,
+      "full_inference_executed_this_check": false
+    },
+    {
+      "arm": "TABLE_FAST",
+      "label": "流式3D桌面提速版",
+      "entrypoint": "participant.table_fast_v001.solution:Solution",
+      "packet_key": "table_fast",
+      "runnable_snapshot": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant",
+      "source_entrypoint": "experiments/20261107_geometry_consistency_speed/versions/v001/participant/pingpang/participant/table_fast_v001/solution.py",
+      "source_entrypoint_sha256": "5d11cf57dc519181c074806bfddeeb19e085e0bd054e15f487514c4a245984d7",
+      "sealed_entrypoint": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant/pingpang/participant/table_fast_v001/solution.py",
+      "sealed_entrypoint_sha256": "5d11cf57dc519181c074806bfddeeb19e085e0bd054e15f487514c4a245984d7",
+      "source_entrypoint_matches_sealed": true,
+      "default_environment": {
+        "set": {
+          "PYTHONUTF8": "1",
+          "PYTHONIOENCODING": "utf-8",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PINGPANG_BACKEND": "tensorrt",
+          "CUDA_VISIBLE_DEVICES": "0",
+          "STREAM3D_WORKERS": "16"
+        },
+        "clear_exact": [
+          "SOLUTION",
+          "DECODER",
+          "PYTHONPATH",
+          "CUDA_VISIBLE_DEVICES"
+        ],
+        "clear_prefixes": [
+          "PINGPANG_"
+        ],
+        "clean_then_set": true,
+        "other_environment": "Inherited original platform environment; no torch/numpy/onnxruntime/TensorRT replacement.",
+        "torch_num_threads": 2,
+        "native_pts_decoder_threads_requested": 2,
+        "native_clock": "actual decoded PTS; no nominal25FPS assumption",
+        "torch_interop_threads": 1,
+        "opencv_threads": 1,
+        "registration_workers": 16,
+        "lifting_batch_size": 16,
+        "prelude": "torch.set_num_threads(2); torch.set_num_interop_threads(1); cv2.setNumThreads(1) before official run.py"
+      },
+      "inference_weights": [
+        {
+          "role": "dense context deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+          "bytes": 130952,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/dense_context_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "dense deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+          "bytes": 5319,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/dense_context_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window presence/location deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+          "bytes": 107646,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e",
+          "bytes": 5289,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "public table geometry model",
+          "bundle_member": "version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+          "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+          "bytes": 99028986,
+          "packaged": false,
+          "exists_in_local_bundle": false,
+          "local_identity_source": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+          "local_identity_verified": true,
+          "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/table_keypoints_b2.pt",
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "public lifting model",
+          "bundle_member": "version/participant/pingpang/participant/weights/public/uplifting_ours.pt",
+          "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+          "bytes": 8328966,
+          "packaged": false,
+          "exists_in_local_bundle": false,
+          "local_identity_source": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/uplifting_ours.pt",
+          "local_identity_verified": true,
+          "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/reference_v001/bundle/version/participant/pingpang/participant/weights/public/uplifting_ours.pt",
+          "current_server_presence_checked": false
+        }
+      ],
+      "official_ball_detector": {
+        "role": "official shared ball detector",
+        "bundle_member": "version/participant/pingpang/participant/weights/ball.onnx",
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "bytes": 5318190,
+        "packaged": false,
+        "exists_in_local_bundle": false,
+        "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "current_server_presence_checked": false
+      },
+      "preflight_only_asset": {
+        "role": "basketball official integrity preflight; not loaded by pingpang candidate",
+        "bundle_member": "version/participant/basketball/participant/weights/player.onnx",
+        "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+        "bytes": 10151850,
+        "packaged": false,
+        "exists_in_local_bundle": false,
+        "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "current_server_presence_checked": false
+      },
+      "mechanism": "Current dense+window with frozen11/06 streaming3D nomination/fusion and optimized table CPU preparation/heatmap decode.0.08s event policy. Keeps2D when3D unavailable. Neither141 nor213parameter experimental geometry head is included. Previous public/fixed10 final outputs matched streaming parent; internal table coordinates were not strictly identical.",
+      "successful_historical_runtime_receipt": "experiments/20261107_geometry_consistency_speed/analysis/speed_server_results_v001.json",
+      "runtime_command_template": [
+        "python",
+        "-B",
+        "<runnable_snapshot>/pingpang/run.py",
+        "--input",
+        "<frozen33_input>",
+        "--output",
+        "<new_arm_output>",
+        "--solution",
+        "participant.table_fast_v001.solution:Solution",
+        "--decoder",
+        "<frozen33_protocol_decoder>",
+        "--timeout-sec",
+        "<frozen33_protocol_timeout>"
+      ],
+      "local_identity_materializable": true,
+      "full_inference_executed_this_check": false,
+      "runtime_command_template_note": "Prepend the exact torch2/interop1/OpenCV1 Python prelude as in the sealed server_speed_batch.py; plain command alone omits the original thread configuration.",
+      "geometry_protocol": {
+        "source": "experiments/20261107_geometry_consistency_speed/runs/packet_v001/bundle/data/protocol.json",
+        "sha256": "c9003ba69061d4b4ae0540b921efe6f038d1eba2d8a5174dd9c5cfd2d7b3ca05",
+        "execution": {
+          "rgb": "reuse official native RGB; no additional spatial video decode",
+          "clock": "parent actual native PTS; no frame-rate extrapolation",
+          "ball_frame": "input frame f observes native f-1, never shift an already-native index",
+          "reference_order": [
+            "middle",
+            "quarter",
+            "three_quarters",
+            "first",
+            "last"
+          ],
+          "reference_quality": "existing repair policy and effective visibility, no threshold changes",
+          "registration": "native-size G1 LK with SIFT fallback; historical bounded streaming scheduler",
+          "registration_workers": 16,
+          "opencv_threads": 1,
+          "torch_threads": 2,
+          "lifting_batch_size": 16,
+          "lifting_window_side_seconds": 0.16,
+          "lifting_centers": "all genuine observed centers with confidence >= 0.75, independently of 2D outputs",
+          "rgb_cache": "at most five reference frames; release after reference chosen",
+          "gray_cache": "960x540 registration images; no model-resolution RGB for every event frame",
+          "pixel_sha_in_hot_path": false
+        },
+        "event_policy": {
+          "nomination": "inherit historical 3D center valley, table bounds and bottom-height rules, applied to real timestamped observations",
+          "nomination_cooldown": "none",
+          "fusion_pool": "current final 2D events plus all reliable independent 3D nominations; do not reopen unselected pure-2D positions",
+          "first_priority": "3D at exactly the same native frame selected by the existing dense or window branch",
+          "second_priority": "other reliable 3D nominations",
+          "third_priority": "current final 2D events",
+          "3d_order": "absolute bottom height ascending, same-frame selected-branch margin descending, then time/frame",
+          "2d_order": "original margin descending then time/frame",
+          "minimum_separation_seconds": 0.08,
+          "unavailable_or_no_3d": "preserve original 2D events exactly",
+          "coordinates": "selected frame's exact observed XY; no synthetic location",
+          "rejected_3d": "does not veto an existing 2D event"
+        }
+      }
+    },
+    {
+      "arm": "MASKED_GAP",
+      "label": "缺测分类补漏版",
+      "entrypoint": "participant.masked_gap_v001.solution:Solution",
+      "packet_key": "gap",
+      "runnable_snapshot": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant",
+      "source_entrypoint": "experiments/20261107_masked_gap_decision/versions/runtime_v001/participant/pingpang/participant/masked_gap_v001/solution.py",
+      "source_entrypoint_sha256": "a219fe97ed72697f3f03fa67338e23d4aeb954015df822f4e715d2096f8f421a",
+      "sealed_entrypoint": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/masked_gap_v001/solution.py",
+      "sealed_entrypoint_sha256": "a219fe97ed72697f3f03fa67338e23d4aeb954015df822f4e715d2096f8f421a",
+      "source_entrypoint_matches_sealed": true,
+      "default_environment": {
+        "set": {
+          "PYTHONUTF8": "1",
+          "PYTHONIOENCODING": "utf-8",
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONUNBUFFERED": "1",
+          "PINGPANG_BACKEND": "tensorrt",
+          "CUDA_VISIBLE_DEVICES": "0"
+        },
+        "clear_exact": [
+          "SOLUTION",
+          "DECODER",
+          "PYTHONPATH",
+          "CUDA_VISIBLE_DEVICES"
+        ],
+        "clear_prefixes": [
+          "PINGPANG_"
+        ],
+        "clean_then_set": true,
+        "other_environment": "Inherited original platform environment; no torch/numpy/onnxruntime/TensorRT replacement.",
+        "torch_num_threads": 2,
+        "native_pts_decoder_threads_requested": 2,
+        "native_clock": "actual decoded PTS; no nominal25FPS assumption",
+        "torch_interop_threads": "not explicitly set by original 2D entry",
+        "opencv_threads": "not explicitly set by original 2D entry"
+      },
+      "inference_weights": [
+        {
+          "role": "dense context deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/dense_context_v001/model.pt",
+          "sha256": "3532c6512313ac201fc0f98a62ec0bb032b7edec477620fa505cf85a699383dd",
+          "bytes": 130952,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/dense_context_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "dense deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/dense_context_v001/normalization.json",
+          "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+          "bytes": 5319,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/dense_context_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window presence/location deployment head",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "sha256": "b6f495e2e13151dfd4877e86974b2fc42b34ac354596009dab940679de181eee",
+          "bytes": 107646,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/model.pt",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "window deployment normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e",
+          "bytes": 5289,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/event_window_v001/normalization.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        },
+        {
+          "role": "masked-gap classifier with embedded normalization",
+          "bundle_member": "version/participant/pingpang/participant/weights/masked_gap_v001/model.json",
+          "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3",
+          "bytes": 9841,
+          "packaged": true,
+          "exists_in_local_bundle": true,
+          "local_identity_source": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/masked_gap_v001/model.json",
+          "local_identity_verified": true,
+          "server_source": null,
+          "current_server_presence_checked": false
+        }
+      ],
+      "official_ball_detector": {
+        "role": "official shared ball detector",
+        "bundle_member": "version/participant/pingpang/participant/weights/ball.onnx",
+        "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+        "bytes": 5318190,
+        "packaged": false,
+        "exists_in_local_bundle": false,
+        "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx",
+        "current_server_presence_checked": false
+      },
+      "preflight_only_asset": {
+        "role": "basketball official integrity preflight; not loaded by pingpang candidate",
+        "bundle_member": "version/participant/basketball/participant/weights/player.onnx",
+        "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+        "bytes": 10151850,
+        "packaged": false,
+        "exists_in_local_bundle": false,
+        "local_identity_source": "experiments/20261105_coverage_aware_events/runs/packet_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "local_identity_verified": true,
+        "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx",
+        "current_server_presence_checked": false
+      },
+      "mechanism": "Frozen dense+window outputs remain unchanged; shared-curvature gap proposal and learned touch/hit/background classifier append allowed missing events under existing0.08s competition. Diagnostic PTS gaps reconstructed as1.5*median+1e-8; not proof of arbitraryVFR robustness. No3D, no extra RGB decode, no pose.",
+      "successful_historical_runtime_receipt": "experiments/20261107_masked_gap_decision/analysis/server_execution_v001.json",
+      "runtime_command_template": [
+        "python",
+        "-B",
+        "<runnable_snapshot>/pingpang/run.py",
+        "--input",
+        "<frozen33_input>",
+        "--output",
+        "<new_arm_output>",
+        "--solution",
+        "participant.masked_gap_v001.solution:Solution",
+        "--decoder",
+        "<frozen33_protocol_decoder>",
+        "--timeout-sec",
+        "<frozen33_protocol_timeout>"
+      ],
+      "local_identity_materializable": true,
+      "full_inference_executed_this_check": false
+    }
+  ],
+  "exclusions": [
+    "Current unfinished pose research arm",
+    "Later learned joint fusion variants",
+    "Geometry141/213parameter research heads",
+    "Newly fitted or threshold-adjusted variants"
+  ],
+  "remaining_runtime_conditions": [
+    "Use each complete sealed runtime tree and its exact weights; source-only versions directories can omit official parent files or deployment weights.",
+    "33 input/decoder/timeout/output scope is frozen by root separately before evaluation; old public15 hard-coded batch validators must not be used with new inputs.",
+    "All four require original official Linux/CUDA/TensorRT environment and exact cached ball engine. No server connection or present-day asset availability check was performed here.",
+    "Original official integrity/check_env and exclusive GPU availability checks precede execution; retain official files.",
+    "Use TABLE_FAST original thread prelude andSTREAM3D_WORKERS=16. Do not silently unify away arm-specific measured configurations.",
+    "Review actual complete-video processing, output format and runtime independently of any score."
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "schema": "pose_event_outcome_review.v1",
+  "generated_utc": "2026-11-07T06:58:53.409131+00:00",
+  "baseline_metrics": {
+    "tp": 580,
+    "fp": 136,
+    "fn": 100,
+    "precision": 0.8100558659217877,
+    "recall": 0.8529411764705882,
+    "f1": 0.830945558739255
+  },
+  "scope": {
+    "videos": 121,
+    "pose_rows": 921,
+    "parent_outputs": 763,
+    "covered_outputs": 500,
+    "uncovered_outputs": 263,
+    "covered_FP": 66,
+    "covered_FP_categories": {
+      "inside_labeled_racket_interval": 32,
+      "outside_table_interval_within_existing_40ms_tolerance": 5,
+      "other_evaluable_background": 29
+    },
+    "original_42_hit_overlap_FP_covered": 32,
+    "original_42_hit_overlap_FP_uncovered": 10
+  },
+  "arms": {
+    "trajectory_only": {
+      "metrics": {
+        "tp": 574,
+        "fp": 125,
+        "fn": 106,
+        "precision": 0.821173104434907,
+        "recall": 0.8441176470588235,
+        "f1": 0.8324873096446701
+      },
+      "deleted_outputs": 19,
+      "deleted_parent_assessments": {
+        "tp": 7,
+        "fp_in_evaluable_range": 10,
+        "unknown_excluded": 2
+      },
+      "net_delta": {
+        "tp": -6,
+        "fp": -11,
+        "fn": 6,
+        "f1": 0.0015417509054150846
+      },
+      "recovered_event_ids": [],
+      "lost_event_ids": [
+        "REUSE_01_001_E0002_B02",
+        "REUSE_05_001_E0024_B13",
+        "REUSE_05_001_E0054_B28",
+        "REUSE_05_001_E0074_B38",
+        "REUSE_05_001_E0082_B42",
+        "REUSE_08_002_E0014_B08"
+      ],
+      "matching_reassignments": [
+        {
+          "event_id": "REUSE_05_001_E0008_B05",
+          "deleted_old_match": {
+            "clip_id": "05_001",
+            "native_frame_id": 140,
+            "candidate_id": "05_001:140",
+            "pts_seconds": 5.64,
+            "assessment": "tp"
+          },
+          "new_match": {
+            "clip_id": "05_001",
+            "native_frame_id": 142,
+            "candidate_id": "05_001:142",
+            "pts_seconds": 5.72,
+            "assessment": "tp"
+          },
+          "new_match_parent_assessment": "fp_in_evaluable_range",
+          "old_match_deleted": true
+        }
+      ],
+      "retained_assessment_changes": [
+        {
+          "video_id": "05_001",
+          "frame_id": 142,
+          "before": "fp_in_evaluable_range",
+          "after": "tp"
+        }
+      ],
+      "covered66_FP_categories": {
+        "inside_labeled_racket_interval": {
+          "covered": 32,
+          "exact_deleted": 8,
+          "retained_as_FP": 24,
+          "retained_becoming_TP": 0
+        },
+        "outside_table_interval_within_existing_40ms_tolerance": {
+          "covered": 5,
+          "exact_deleted": 0,
+          "retained_as_FP": 5,
+          "retained_becoming_TP": 0
+        },
+        "other_evaluable_background": {
+          "covered": 29,
+          "exact_deleted": 2,
+          "retained_as_FP": 27,
+          "retained_becoming_TP": 0
+        }
+      },
+      "source_changes": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 0,
+            "fp": -6,
+            "fn": 0,
+            "f1": 0.012850393700787333
+          },
+          "f1_delta_percentage_points": 1.2850393700787333,
+          "deleted_parent_assessments": {
+            "fp_in_evaluable_range": 6,
+            "unknown_excluded": 1
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.001536098310291889
+          },
+          "f1_delta_percentage_points": 0.1536098310291889,
+          "deleted_parent_assessments": {
+            "tp": 1,
+            "fp_in_evaluable_range": 2
+          },
+          "lost_event_ids": [
+            "REUSE_01_001_E0002_B02"
+          ]
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": -4,
+            "fp": -1,
+            "fn": 4,
+            "f1": -0.04386777880753778
+          },
+          "f1_delta_percentage_points": -4.386777880753778,
+          "deleted_parent_assessments": {
+            "tp": 5
+          },
+          "lost_event_ids": [
+            "REUSE_05_001_E0024_B13",
+            "REUSE_05_001_E0054_B28",
+            "REUSE_05_001_E0074_B38",
+            "REUSE_05_001_E0082_B42"
+          ]
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.0014939309056956063
+          },
+          "f1_delta_percentage_points": 0.14939309056956063,
+          "deleted_parent_assessments": {
+            "fp_in_evaluable_range": 2,
+            "tp": 1
+          },
+          "lost_event_ids": [
+            "REUSE_08_002_E0014_B08"
+          ]
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {
+            "unknown_excluded": 1
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        }
+      ],
+      "source_direction_counts": {
+        "improve": 3,
+        "degrade": 1,
+        "same": 6
+      },
+      "source_macro_f1_delta_percentage_points": -0.27987355890762955,
+      "unchanged_retained_original_prediction_records": 744,
+      "uncovered263_unchanged": true
+    },
+    "trajectory_pose": {
+      "metrics": {
+        "tp": 576,
+        "fp": 119,
+        "fn": 104,
+        "precision": 0.8287769784172662,
+        "recall": 0.8470588235294118,
+        "f1": 0.8378181818181818
+      },
+      "deleted_outputs": 22,
+      "deleted_parent_assessments": {
+        "tp": 5,
+        "fp_in_evaluable_range": 16,
+        "unknown_excluded": 1
+      },
+      "net_delta": {
+        "tp": -4,
+        "fp": -17,
+        "fn": 4,
+        "f1": 0.006872623078926776
+      },
+      "recovered_event_ids": [],
+      "lost_event_ids": [
+        "REUSE_05_001_E0022_B12",
+        "REUSE_05_001_E0034_B18",
+        "REUSE_05_001_E0054_B28",
+        "REUSE_05_001_E0062_B32"
+      ],
+      "matching_reassignments": [
+        {
+          "event_id": "REUSE_05_001_E0008_B05",
+          "deleted_old_match": {
+            "clip_id": "05_001",
+            "native_frame_id": 140,
+            "candidate_id": "05_001:140",
+            "pts_seconds": 5.64,
+            "assessment": "tp"
+          },
+          "new_match": {
+            "clip_id": "05_001",
+            "native_frame_id": 142,
+            "candidate_id": "05_001:142",
+            "pts_seconds": 5.72,
+            "assessment": "tp"
+          },
+          "new_match_parent_assessment": "fp_in_evaluable_range",
+          "old_match_deleted": true
+        }
+      ],
+      "retained_assessment_changes": [
+        {
+          "video_id": "05_001",
+          "frame_id": 142,
+          "before": "fp_in_evaluable_range",
+          "after": "tp"
+        }
+      ],
+      "covered66_FP_categories": {
+        "inside_labeled_racket_interval": {
+          "covered": 32,
+          "exact_deleted": 14,
+          "retained_as_FP": 18,
+          "retained_becoming_TP": 0
+        },
+        "outside_table_interval_within_existing_40ms_tolerance": {
+          "covered": 5,
+          "exact_deleted": 0,
+          "retained_as_FP": 5,
+          "retained_becoming_TP": 0
+        },
+        "other_evaluable_background": {
+          "covered": 29,
+          "exact_deleted": 2,
+          "retained_as_FP": 27,
+          "retained_becoming_TP": 0
+        }
+      },
+      "source_changes": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 0,
+            "fp": -11,
+            "fn": 0,
+            "f1": 0.023877420727814402
+          },
+          "f1_delta_percentage_points": 2.3877420727814402,
+          "deleted_parent_assessments": {
+            "fp_in_evaluable_range": 11
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.004052684903748771
+          },
+          "f1_delta_percentage_points": 0.4052684903748771,
+          "deleted_parent_assessments": {
+            "fp_in_evaluable_range": 1
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": -4,
+            "fp": -1,
+            "fn": 4,
+            "f1": -0.04386777880753778
+          },
+          "f1_delta_percentage_points": -4.386777880753778,
+          "deleted_parent_assessments": {
+            "tp": 5
+          },
+          "lost_event_ids": [
+            "REUSE_05_001_E0022_B12",
+            "REUSE_05_001_E0034_B18",
+            "REUSE_05_001_E0054_B28",
+            "REUSE_05_001_E0062_B32"
+          ]
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": 0,
+            "fp": -4,
+            "fn": 0,
+            "f1": 0.012624013748925855
+          },
+          "f1_delta_percentage_points": 1.2624013748925855,
+          "deleted_parent_assessments": {
+            "fp_in_evaluable_range": 4
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {
+            "unknown_excluded": 1
+          },
+          "lost_event_ids": []
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "f1_delta_percentage_points": 0.0,
+          "deleted_parent_assessments": {},
+          "lost_event_ids": []
+        }
+      ],
+      "source_direction_counts": {
+        "improve": 3,
+        "degrade": 1,
+        "same": 6
+      },
+      "source_macro_f1_delta_percentage_points": -0.03313659427048754,
+      "unchanged_retained_original_prediction_records": 741,
+      "uncovered263_unchanged": true
+    }
+  },
+  "pose_vs_trajectory": {
+    "deletion_groups": {
+      "both_delete": {
+        "points": 10,
+        "parent_assessments": {
+          "fp_in_evaluable_range": 7,
+          "unknown_excluded": 1,
+          "tp": 2
+        },
+        "parent_FP_categories": {
+          "inside_labeled_racket_interval": 6,
+          "other_evaluable_background": 1
+        },
+        "safe_row_labels": {
+          "racket_hit": 6,
+          "excluded": 2,
+          "table_contact": 1,
+          "background": 1
+        }
+      },
+      "pose_additional_delete": {
+        "points": 12,
+        "parent_assessments": {
+          "fp_in_evaluable_range": 9,
+          "tp": 3
+        },
+        "parent_FP_categories": {
+          "inside_labeled_racket_interval": 8,
+          "other_evaluable_background": 1
+        },
+        "safe_row_labels": {
+          "racket_hit": 8,
+          "excluded": 3,
+          "background": 1
+        }
+      },
+      "pose_preserves_that_trajectory_deletes": {
+        "points": 9,
+        "parent_assessments": {
+          "tp": 5,
+          "fp_in_evaluable_range": 3,
+          "unknown_excluded": 1
+        },
+        "parent_FP_categories": {
+          "inside_labeled_racket_interval": 2,
+          "other_evaluable_background": 1
+        },
+        "safe_row_labels": {
+          "table_contact": 4,
+          "excluded": 2,
+          "racket_hit": 2,
+          "background": 1
+        }
+      }
+    },
+    "net_delta_pose_minus_trajectory": {
+      "tp": 2,
+      "fp": -6,
+      "fn": -2,
+      "f1": 0.0053308721735116915
+    },
+    "pose_preserved_GT_ids": [
+      "REUSE_01_001_E0002_B02",
+      "REUSE_05_001_E0024_B13",
+      "REUSE_05_001_E0074_B38",
+      "REUSE_05_001_E0082_B42",
+      "REUSE_08_002_E0014_B08"
+    ],
+    "pose_lost_GT_ids": [
+      "REUSE_05_001_E0022_B12",
+      "REUSE_05_001_E0034_B18",
+      "REUSE_05_001_E0062_B32"
+    ]
+  },
+  "pose_lost_GT_details": [
+    {
+      "event_id": "REUSE_05_001_E0022_B12",
+      "video_id": "05_001",
+      "camera_family": "family_05",
+      "frame_interval": [
+        248,
+        250
+      ],
+      "pts_interval_seconds": [
+        9.96,
+        10.04
+      ],
+      "deleted_parent_match": {
+        "clip_id": "05_001",
+        "native_frame_id": 249,
+        "candidate_id": "05_001:249",
+        "pts_seconds": 10.0,
+        "assessment": "tp"
+      },
+      "pose_row": 58,
+      "safe_row_label": "excluded",
+      "probabilities": [
+        0.2597314417362213,
+        0.7289387583732605,
+        0.011329926550388336
+      ],
+      "other_arm_rejects": false
+    },
+    {
+      "event_id": "REUSE_05_001_E0034_B18",
+      "video_id": "05_001",
+      "camera_family": "family_05",
+      "frame_interval": [
+        337,
+        339
+      ],
+      "pts_interval_seconds": [
+        13.52,
+        13.6
+      ],
+      "deleted_parent_match": {
+        "clip_id": "05_001",
+        "native_frame_id": 338,
+        "candidate_id": "05_001:338",
+        "pts_seconds": 13.56,
+        "assessment": "tp"
+      },
+      "pose_row": 64,
+      "safe_row_label": "excluded",
+      "probabilities": [
+        0.12493640929460526,
+        0.6137255430221558,
+        0.2613380551338196
+      ],
+      "other_arm_rejects": false
+    },
+    {
+      "event_id": "REUSE_05_001_E0054_B28",
+      "video_id": "05_001",
+      "camera_family": "family_05",
+      "frame_interval": [
+        496,
+        498
+      ],
+      "pts_interval_seconds": [
+        19.88,
+        19.96
+      ],
+      "deleted_parent_match": {
+        "clip_id": "05_001",
+        "native_frame_id": 497,
+        "candidate_id": "05_001:497",
+        "pts_seconds": 19.92,
+        "assessment": "tp"
+      },
+      "pose_row": 74,
+      "safe_row_label": "excluded",
+      "probabilities": [
+        0.027848854660987854,
+        0.9441689848899841,
+        0.027982179075479507
+      ],
+      "other_arm_rejects": true
+    },
+    {
+      "event_id": "REUSE_05_001_E0062_B32",
+      "video_id": "05_001",
+      "camera_family": "family_05",
+      "frame_interval": [
+        555,
+        557
+      ],
+      "pts_interval_seconds": [
+        22.24,
+        22.32
+      ],
+      "deleted_parent_match": {
+        "clip_id": "05_001",
+        "native_frame_id": 556,
+        "candidate_id": "05_001:556",
+        "pts_seconds": 22.28,
+        "assessment": "tp"
+      },
+      "pose_row": 78,
+      "safe_row_label": "excluded",
+      "probabilities": [
+        0.20857501029968262,
+        0.6048117876052856,
+        0.18661323189735413
+      ],
+      "other_arm_rejects": false
+    }
+  ],
+  "recommendation": {
+    "continue_bounded_full_coverage_and_cost_validation": true,
+    "adopt_as_default": false,
+    "fatal_data_or_scoring_issue_found": false,
+    "reason": "Same-frame pose evidence provides a measurable conditional gain over equally supervised trajectory-only control and parent; covered racket-overlap FP removal supports the intended mechanism. Coverage and full runtime cost remain untested, and all four true lost contacts are concentrated in the held-out family05 single video.",
+    "required_before_adoption": [
+      "Measure and freeze complete candidate coverage and actual runtime cost before projecting these subset gains to the whole system.",
+      "Inspect the concentrated family05 loss and its excluded/overlapping-contact supervision context before treating pose-hit evidence as grounds to delete a possible table contact; do not create a source-specific bypass or change the gate from these results.",
+      "Keep both the parent and trajectory-only arm as controls; the tiny negative macro delta versus parent is a limitation, not a reason to discard the overall gain automatically."
+    ]
+  },
+  "input_sha256": {
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/run_status.json": "b5218f24bb132270a8114b4ca6c3eebefd68c6834268c918ef4d327e93a6f6d8",
+    "experiments/20261107_pose_event_evidence/analysis/result_v001.json": "ea3ce231cdad6aefabe76bac651eff58ff830184cee91acc11092df03d4c1bd2",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/predictions.json": "feeddce059334a691aadac428722b3f01d0cde311004067f4ecebf6ee3b70ffe",
+    "experiments/20261107_event_decision_reset/analysis/error_inventory_v001.json": "84bc7c53ddefc300f955bc8982314ca1264d1ebb5428715f585415f8ed92b2a7",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/index.jsonl": "0054d0b643f07c35329cb81400e8897208c662a30fe5dbcdf7c7583430cf0c63",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/dense_output_mapping.json": "b547185ec5d6bea9cf0639ea0e09d3f7675afda80467056e85f71b9517b2e57c",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_only/strict.json": "76f831f456980f8664665f3c59a578eb2b36ec629f39611099d93f76b74826c4",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_only/predictions.json": "57c64776dc18f1f373dff54d6f86d8787565eb94b970d8bed06e43e79a0e4249",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_only/deleted_outputs.json": "79946fc42bc7b38b178a84bab566da1aa609e080ab937fdbde16d63b566eaaad",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/trajectory_only_oof_probabilities.npy": "c72d64fb538e0a5ae3caead15a08ea3e2242b66f72f3c7fdc11ca1e0a8842e33",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_pose/strict.json": "b30141c3baa559a4e7f406144fab7e8d77be554f2bf1480085a016ebd99967ef",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_pose/predictions.json": "039d8d4da277709d52760d69ffe9e98de32874c379dac7dafa9a9d15880fd403",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/evaluation/trajectory_pose/deleted_outputs.json": "1fe45e41467c0de8314c1546c6fa34e2300254dd38d16a7605051f9d2871a066",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/trajectory_pose_oof_probabilities.npy": "64e3f51cc1ffcaa0cf82014794209cf86df4fcc5210b47af6569a769edf327ee"
+  },
+  "detail_path": "runs/outcome_review_v001/details.json",
+  "operations": {
+    "scoring_runs": 0,
+    "training_runs": 0,
+    "model_forwards": 0,
+    "ssh": false,
+    "protected33_used": false,
+    "public15_used": false
+  },
+  "interpretation": [
+    "Deleted original TP points differ from true lost GT because one original duplicate FP can become the retained matched point.",
+    "This audit uses saved one-to-one matching assignments and unchanged scores; no new matching or gate selection was performed.",
+    "Label interval overlap identifies annotation relation, not verified visual cause.",
+    "Existing pose frames are a P1-centered coverage subset; aggregate F1 improvement is conditional replay, not complete coverage or runtime acceptance.",
+    "All four lost pose-arm contacts have excluded training-row labels; intersecting table/hit annotation intervals are separately listed. This is a supervision/support limitation, not proof that pose estimation visually failed."
+  ],
+  "detail_sha256": "9a4b309d2b662e756736dca80749a3a34936f01e834a3cd5fda5a7f3a819727d",
+  "lost_contact_supervision_context": [
+    {
+      "event_id": "REUSE_05_001_E0022_B12",
+      "video_id": "05_001",
+      "frame_id": 249,
+      "training_exclusion_reason": "contact_without_eligible_complete_bag",
+      "excluded_event_ids": [
+        "REUSE_05_001_E0022_B12"
+      ],
+      "label_intervals_overlapping_true_table_interval": [
+        {
+          "event_id": "REUSE_05_001_E0023_H12",
+          "kind": "racket_hit",
+          "frame_interval": [
+            250,
+            252
+          ],
+          "pts_interval_seconds": [
+            10.04,
+            10.12
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "REUSE_05_001_E0034_B18",
+      "video_id": "05_001",
+      "frame_id": 338,
+      "training_exclusion_reason": "contact_without_eligible_complete_bag",
+      "excluded_event_ids": [
+        "REUSE_05_001_E0034_B18"
+      ],
+      "label_intervals_overlapping_true_table_interval": [
+        {
+          "event_id": "REUSE_05_001_E0035_H18",
+          "kind": "racket_hit",
+          "frame_interval": [
+            339,
+            341
+          ],
+          "pts_interval_seconds": [
+            13.6,
+            13.68
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "REUSE_05_001_E0054_B28",
+      "video_id": "05_001",
+      "frame_id": 497,
+      "training_exclusion_reason": "contact_without_eligible_complete_bag",
+      "excluded_event_ids": [
+        "REUSE_05_001_E0054_B28",
+        "REUSE_05_001_E0055_H28"
+      ],
+      "label_intervals_overlapping_true_table_interval": [
+        {
+          "event_id": "REUSE_05_001_E0055_H28",
+          "kind": "racket_hit",
+          "frame_interval": [
+            497,
+            499
+          ],
+          "pts_interval_seconds": [
+            19.92,
+            20.0
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "REUSE_05_001_E0062_B32",
+      "video_id": "05_001",
+      "frame_id": 556,
+      "training_exclusion_reason": "contact_without_eligible_complete_bag",
+      "excluded_event_ids": [
+        "REUSE_05_001_E0062_B32"
+      ],
+      "label_intervals_overlapping_true_table_interval": [
+        {
+          "event_id": "REUSE_05_001_E0063_H32",
+          "kind": "racket_hit",
+          "frame_interval": [
+            557,
+            559
+          ],
+          "pts_interval_seconds": [
+            22.32,
+            22.4
+          ]
+        }
+      ]
+    }
+  ]
+}

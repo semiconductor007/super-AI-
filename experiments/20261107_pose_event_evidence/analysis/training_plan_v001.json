@@ -1,0 +1,134 @@
+{
+  "protocol": {
+    "schema": "pose_event_evidence.v1",
+    "question": "Does same-frame person/pose information improve rejection of racket-hit false positives beyond an equally supervised trajectory-only control?",
+    "data": {
+      "development_videos": 121,
+      "pose_frames": 921,
+      "legal_labeled_frames_expected": 796,
+      "excluded_frames_expected": 125,
+      "source_folds": 10,
+      "exact_frame_only": true,
+      "nearest_frame_transfer": false,
+      "parent_output_scores_as_features": false,
+      "public15_used": false,
+      "protected33_used": false
+    },
+    "features": {
+      "trajectory": "Existing exact-frame 44-dimensional native-time summary; fit original validity-aware normalization on each fold's legal training rows",
+      "persons": "All valid returned persons, 57 continuous ball-relative geometry/raw-score features; no topK, nearest-person selection or fitted pose normalization",
+      "confidence": "Detection scores weight both mean and max encodings; raw keypoint scores signed-log transformed, prediction v ignored; scores not assumed calibrated",
+      "null_evidence": "Zero token and unit denominator mass; absent or invalid pose cannot trigger rejection"
+    },
+    "model": {
+      "trajectory_encoder": "44 -> 16 ReLU",
+      "shared_person_encoder": "57 -> 12 ReLU",
+      "pooling": "score-weighted mean with null mass 1 and max with null zero token",
+      "head": "40 -> 16 ReLU -> 3",
+      "parameters": 2123,
+      "classes": [
+        "table_contact",
+        "racket_hit",
+        "background"
+      ],
+      "arms": [
+        "trajectory_only",
+        "trajectory_pose"
+      ],
+      "control": "Same initialization and head shape; trajectory_only replaces all 24 visual dimensions with zero",
+      "pretrained_models_retrained": false
+    },
+    "training": {
+      "fits": 20,
+      "epochs": 80,
+      "seed": 20261107,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "batch_size": 64,
+      "threads": 2,
+      "interop_threads": 1,
+      "weights": "Each training source equal total mass; within source each physical event or video/320ms background cell equal; duplicate rows share group mass; no class balancing",
+      "background_cell_seconds": 0.32,
+      "loss": "Weighted 3-class cross entropy, minibatch weighted sum scaled by total_training_rows/batch_rows",
+      "checkpoint": "Fixed last epoch",
+      "variants_per_arm": 1
+    },
+    "decision": {
+      "gate": "On an existing exact-frame parent output with valid pose, reject iff p(racket_hit)>0.5; retain background predictions and all uncovered outputs",
+      "new_event_addition": false,
+      "frame_replacement": false,
+      "same_gate_for_both_arms": true,
+      "tuned_on_heldout_scores": false
+    },
+    "evaluation": {
+      "parent": "Fixed dense+window source-held-out predictions",
+      "covered_parent_outputs_expected": 500,
+      "uncovered_parent_outputs_expected": 263,
+      "conditioned_on_existing_pose_coverage": true,
+      "metrics": [
+        "Held-out 3-class confusion",
+        "Exact-frame covered parent TP/FP removal",
+        "Full121 conditional replay strict time F1 and existing40ms diagnostic",
+        "Per-source gains and losses",
+        "Recovered/lost events from frozen matching"
+      ],
+      "independent_generalization": false,
+      "coordinate_validation": false,
+      "full_runtime_fps": false
+    },
+    "stop_or_advance": {
+      "stop": "If pose does not offer credible net benefit over the trajectory-only control and parent on covered outputs, do not expand extraction, deploy the heavy pose model, or sweep thresholds",
+      "advance": "If useful, inspect source/event changes and uncertainty before preparing all-frame coverage and measured full-runtime cost",
+      "baseline": "Preserve current dense+window candidate, official/P1 reference and historical results"
+    }
+  },
+  "rows": 921,
+  "people_valid": 16000,
+  "valid_pose_frames": 921,
+  "person_feature_shape": [
+    921,
+    82,
+    57
+  ],
+  "summary_shape": [
+    921,
+    44
+  ],
+  "source_sha256": {
+    "experiments/20261107_pose_event_evidence/code/train_evaluate.py": "112a78be7b5e0e54cc5dee33574978e87fed9158523ec80a5735e3ff1d4cf681",
+    "experiments/20261107_pose_event_evidence/code/build_dataset.py": "98db69b43e6152823801c73f38bb384ed19fe0421f10b283cffa04531343f48b",
+    "experiments/20261107_pose_event_evidence/protocol_v001.json": "4807c634c847d679b8a48f4fa2b188ebe04ed69af5122f1452c23e8316bb65ed",
+    "experiments/20261107_pose_event_evidence/analysis/dataset_inventory_v001.json": "bad83607cb470db3f20fef57fa98cd5f5181ca07c17c5192eb81a137dbe0a42f",
+    "experiments/20261107_pose_event_evidence/analysis/model_checks_v001.json": "2884e9e136b491f318a3cb8674c36c4c6f571ffe80c1a83685ce6821ccbc0681",
+    "experiments/20261107_pose_event_evidence/versions/v001/participant/pingpang/participant/pose_event_v001/features.py": "bff55cded7f7de026cbf60a9d37ed315a7abbe8e6f4ae64d8e0f575b1289fa05",
+    "experiments/20261107_pose_event_evidence/versions/v001/participant/pingpang/participant/pose_event_v001/model.py": "a7c9562b7189fa4a62452b15deb73f7c06a3ef2817946a4a95253c2bc670978d",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261105_coverage_aware_events/code/train_dense_context.py": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/predictions.json": "feeddce059334a691aadac428722b3f01d0cde311004067f4ecebf6ee3b70ffe",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/tolerance40ms.json": "d33cd1eab8663ed7c1f485c783fac8500a1432e64f25d6a760febb016681c347",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/build_plan.json": "9a72f228dc59c5d5e263c3000551876228eba1ff11bf9184e933de88220de849",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/console.log": "d12fe353180ef9695dfd212e08345810f04ba4c729c7cdb43b4a4b476194204f",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/dense_output_mapping.json": "b547185ec5d6bea9cf0639ea0e09d3f7675afda80467056e85f71b9517b2e57c",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/exit_code.txt": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/folds.json": "724b8893c9c7ea5bf25c8b77a295b82d78637048d23d4728a8d69cd476136c5b",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/index.jsonl": "0054d0b643f07c35329cb81400e8897208c662a30fe5dbcdf7c7583430cf0c63",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/inventory.json": "bad83607cb470db3f20fef57fa98cd5f5181ca07c17c5192eb81a137dbe0a42f",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/persons.jsonl": "1beb972020d723cb9f730791accd4c0a23f2ce8dee1f4eefca7f8dce0b9a9736",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/run_status.json": "928aaa636af1677ea7c8663cf01f128333ed2aebeb921a763df5686668834f9b",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/summary44.npz": "faec42aa55ea49ea4deb1a876aca269d593842b46580f9dd598f8b81e9a7382c",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/supervision.json": "f30c483e79eeb712e3354e931fa89f1364432eba1928036d1f23547d4aaf4528",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/__init__.py": "68577498f97fa87ed57d42328f0f4ef3439e8ab02c8c3f3a7e374dd58e769e55",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/candidates.py": "606d2d761f24314aed0219c064711f5de074f0d6c6c7dfef7181bf72e05ff2f8",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/model.py": "49d2eaac5cb75f61cbcfd70d6404c56f6f0d6150beb14b81278a3107c9fc395e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/runtime.py": "89226bd599cb243f970c32540c3f9868ba3b08b48e26ff8d6cfe9f866acd2701",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0"
+  }
+}

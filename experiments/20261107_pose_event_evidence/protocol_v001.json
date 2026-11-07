@@ -1,0 +1,71 @@
+{
+  "schema": "pose_event_evidence.v1",
+  "question": "Does same-frame person/pose information improve rejection of racket-hit false positives beyond an equally supervised trajectory-only control?",
+  "data": {
+    "development_videos": 121,
+    "pose_frames": 921,
+    "legal_labeled_frames_expected": 796,
+    "excluded_frames_expected": 125,
+    "source_folds": 10,
+    "exact_frame_only": true,
+    "nearest_frame_transfer": false,
+    "parent_output_scores_as_features": false,
+    "public15_used": false,
+    "protected33_used": false
+  },
+  "features": {
+    "trajectory": "Existing exact-frame 44-dimensional native-time summary; fit original validity-aware normalization on each fold's legal training rows",
+    "persons": "All valid returned persons, 57 continuous ball-relative geometry/raw-score features; no topK, nearest-person selection or fitted pose normalization",
+    "confidence": "Detection scores weight both mean and max encodings; raw keypoint scores signed-log transformed, prediction v ignored; scores not assumed calibrated",
+    "null_evidence": "Zero token and unit denominator mass; absent or invalid pose cannot trigger rejection"
+  },
+  "model": {
+    "trajectory_encoder": "44 -> 16 ReLU",
+    "shared_person_encoder": "57 -> 12 ReLU",
+    "pooling": "score-weighted mean with null mass 1 and max with null zero token",
+    "head": "40 -> 16 ReLU -> 3",
+    "parameters": 2123,
+    "classes": ["table_contact", "racket_hit", "background"],
+    "arms": ["trajectory_only", "trajectory_pose"],
+    "control": "Same initialization and head shape; trajectory_only replaces all 24 visual dimensions with zero",
+    "pretrained_models_retrained": false
+  },
+  "training": {
+    "fits": 20,
+    "epochs": 80,
+    "seed": 20261107,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "threads": 2,
+    "interop_threads": 1,
+    "weights": "Each training source equal total mass; within source each physical event or video/320ms background cell equal; duplicate rows share group mass; no class balancing",
+    "background_cell_seconds": 0.32,
+    "loss": "Weighted 3-class cross entropy, minibatch weighted sum scaled by total_training_rows/batch_rows",
+    "checkpoint": "Fixed last epoch",
+    "variants_per_arm": 1
+  },
+  "decision": {
+    "gate": "On an existing exact-frame parent output with valid pose, reject iff p(racket_hit)>0.5; retain background predictions and all uncovered outputs",
+    "new_event_addition": false,
+    "frame_replacement": false,
+    "same_gate_for_both_arms": true,
+    "tuned_on_heldout_scores": false
+  },
+  "evaluation": {
+    "parent": "Fixed dense+window source-held-out predictions",
+    "covered_parent_outputs_expected": 500,
+    "uncovered_parent_outputs_expected": 263,
+    "conditioned_on_existing_pose_coverage": true,
+    "metrics": ["Held-out 3-class confusion", "Exact-frame covered parent TP/FP removal", "Full121 conditional replay strict time F1 and existing40ms diagnostic", "Per-source gains and losses", "Recovered/lost events from frozen matching"],
+    "independent_generalization": false,
+    "coordinate_validation": false,
+    "full_runtime_fps": false
+  },
+  "stop_or_advance": {
+    "stop": "If pose does not offer credible net benefit over the trajectory-only control and parent on covered outputs, do not expand extraction, deploy the heavy pose model, or sweep thresholds",
+    "advance": "If useful, inspect source/event changes and uncertainty before preparing all-frame coverage and measured full-runtime cost",
+    "baseline": "Preserve current dense+window candidate, official/P1 reference and historical results"
+  }
+}

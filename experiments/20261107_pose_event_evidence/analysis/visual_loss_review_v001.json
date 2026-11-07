@@ -1,0 +1,126 @@
+{
+  "schema": "pose_visual_loss_review_v001",
+  "review_date": "2026-11-07",
+  "reviewer": "/root/masked_gap_method",
+  "purpose": "对已保存的四个真实评价损失做有界画面核查，不进行标签裁决、模型调整或重新评分。",
+  "scope": {
+    "video_id": "05_001",
+    "frames": [249, 338, 497, 556],
+    "neighbors_each_side": 2,
+    "unique_review_frames": 20,
+    "new_model_forward_calls": 0,
+    "training_runs": 0,
+    "scoring_runs": 0,
+    "label_changes": false,
+    "threshold_changes": false,
+    "protected33_accessed": false,
+    "ssh": false
+  },
+  "evidence": {
+    "outcome_summary": "analysis/outcome_review_v001.json",
+    "outcome_details": "runs/outcome_review_v001/details.json",
+    "outcome_details_sha256": "9a4b309d2b662e756736dca80749a3a34936f01e834a3cd5fda5a7f3a819727d",
+    "render_receipt": "runs/visual_loss_review_v001/receipt.json",
+    "render_script": "runs/visual_loss_review_v001/render_review.py",
+    "media": "experiments/20261102_research_foundation/cache/native121/videos/05_001.mp4",
+    "media_sha256": "ca778fd94c4f0c19cbff395bdcc30c4e895e8eecf1202940c96fff2a1dd86a9c",
+    "pose_outputs": "experiments/20261103_pose_evidence_probe/runs/server_pose_v001/extracted/runs/probe_v001/pose_outputs.jsonl",
+    "pose_outputs_sha256": "ea904b986b43a79e3244c5f41a39f2946332a783ca7a260a0b2b186dca79d984",
+    "prior_smoke_image": "experiments/20261103_pose_evidence_probe/runs/smoke_render_v002/03_05_001_f556.png",
+    "identity_checks": "媒体哈希一致；20帧解码PTS与原manifest一致；4个中心RGB哈希与原姿态取证一致。逐图哈希见render_receipt。"
+  },
+  "method": {
+    "raw_review": "分别查看每处中心前后各2帧的原RGB全图及固定原像素裁剪，未覆盖GT位置；裁剪由原缓存中心球坐标确定。",
+    "pose_review": "分别查看四处原姿态缓存叠图及旧556 smoke图；展示全部缓存人物框和17关键点，不新增姿态前向，不按分数筛人。",
+    "sampling": "本次20帧相邻PTS差为40ms，仅描述这四个局部窗口，不对其他视频或隐藏输入假定25FPS。",
+    "qualification": "这是有限单视角画面复核，不是独立专家标注验收，也没有球拍接触的逐曝光真值。"
+  },
+  "cases": [
+    {
+      "frame": 249,
+      "pts_seconds": 10.0,
+      "lost_event_id": "REUSE_05_001_E0022_B12",
+      "existing_table_interval_frames": [248, 250],
+      "existing_following_hit_interval_frames": [250, 252],
+      "center_in_both_intervals": false,
+      "existing_training_status": "contact_without_eligible_complete_bag",
+      "saved_pose_p_hit_uncalibrated": 0.7289387583732605,
+      "trajectory_only_also_rejected": false,
+      "cached_person_detections": 26,
+      "visible": "白色球迹从247至249向近侧选手方向移动并在249附近接近画面中的台面区域；250和251球迹位置抬高，同时近侧选手前臂及红色球拍向前挥动。近侧选手及远侧选手都有缓存人物框，背景人物、重复及局部框也明显存在。",
+      "interpretation": "画面与近侧触台后很快击球相容；不能把挥拍附近的球一律解释为只有击球、没有触台。",
+      "uncertain": "球及球拍都有运动模糊，不能精确确认249是否为实际接触曝光、触台至击球的时间差或哪一个人物特征主导了网络判断。",
+      "contact_sheet": "runs/visual_loss_review_v001/05_001_f249_neighbors.png",
+      "pose_overlay": "runs/visual_loss_review_v001/05_001_f249_cached_pose.png"
+    },
+    {
+      "frame": 338,
+      "pts_seconds": 13.56,
+      "lost_event_id": "REUSE_05_001_E0034_B18",
+      "existing_table_interval_frames": [337, 339],
+      "existing_following_hit_interval_frames": [339, 341],
+      "center_in_both_intervals": false,
+      "existing_training_status": "contact_without_eligible_complete_bag",
+      "saved_pose_p_hit_uncalibrated": 0.6137255430221558,
+      "trajectory_only_also_rejected": false,
+      "cached_person_detections": 28,
+      "visible": "336、337可见白色球迹逼近近侧台面；338球迹贴近台面投影，339、340球迹抬高并靠近近侧选手伸出的手臂区域。身体及前臂遮挡使球拍轮廓不如249清楚；缓存仍同时含近侧运动员、远侧运动员和背景、重复、局部人物框。",
+      "interpretation": "同样呈现低位来球后接近挥拍的过程，没有看到足以单独排除触台的明确证据。",
+      "uncertain": "不能从单视角台面投影和模糊球迹确认实际球高或触台瞬间，也不能确认网络是否使用了真实运动员而非背景人物关系。",
+      "contact_sheet": "runs/visual_loss_review_v001/05_001_f338_neighbors.png",
+      "pose_overlay": "runs/visual_loss_review_v001/05_001_f338_cached_pose.png"
+    },
+    {
+      "frame": 497,
+      "pts_seconds": 19.92,
+      "lost_event_id": "REUSE_05_001_E0054_B28",
+      "existing_table_interval_frames": [496, 498],
+      "existing_following_hit_interval_frames": [497, 499],
+      "center_in_both_intervals": true,
+      "existing_training_status": "contact_without_eligible_complete_bag",
+      "saved_pose_p_hit_uncalibrated": 0.9441689848899841,
+      "trajectory_only_also_rejected": true,
+      "cached_person_detections": 28,
+      "visible": "495至497白色球迹在近侧半台降至低处，498及499位置抬高；近侧红色球拍和前臂随后前伸，球迹处于其附近。球拍和球都有显著拖影。人物缓存显示运动员主体，也含多组重叠框及背景人物。",
+      "interpretation": "画面支持‘触台和击球很近’这个问题值得保留，但无法把497的瞬时物理类别唯一裁定为触台或击球。",
+      "uncertain": "中心处于原两类区间交集是记录事实，不证明标签错误；不能区分两个接触是否落在同一曝光、相邻帧间或具体哪一帧。轨迹对照也删除本处，不代表姿态因素已被排除或已定位。",
+      "contact_sheet": "runs/visual_loss_review_v001/05_001_f497_neighbors.png",
+      "pose_overlay": "runs/visual_loss_review_v001/05_001_f497_cached_pose.png"
+    },
+    {
+      "frame": 556,
+      "pts_seconds": 22.28,
+      "lost_event_id": "REUSE_05_001_E0062_B32",
+      "existing_table_interval_frames": [555, 557],
+      "existing_following_hit_interval_frames": [557, 559],
+      "center_in_both_intervals": false,
+      "existing_training_status": "contact_without_eligible_complete_bag",
+      "saved_pose_p_hit_uncalibrated": 0.6048117876052856,
+      "trajectory_only_also_rejected": false,
+      "cached_person_detections": 27,
+      "visible": "554、555白色球迹向近侧选手靠近，556球迹在台面投影附近，557球迹抬高，558随手臂挥出进入较难分辨的位置。身体及前臂使球拍与球的接触关系不清。旧smoke与当前叠图均可见大量背景和重复、局部人物框。",
+      "interpretation": "与另外三处的低位来球、紧随挥拍模式一致，单帧腕部接近不能作为排除触台的充分条件。",
+      "uncertain": "未查看559及以后，不能声称完整追踪了原击球区间；现有五帧也不能确定触台精确时刻或误删由哪个人物框导致。",
+      "contact_sheet": "runs/visual_loss_review_v001/05_001_f556_neighbors.png",
+      "pose_overlay": "runs/visual_loss_review_v001/05_001_f556_cached_pose.png"
+    }
+  ],
+  "conclusions": {
+    "confirmed": [
+      "四处属于同一视频、同一近侧选手的重复接球场景，不能视为四个独立来源的泛化失败。",
+      "四处画面均有低位来球和紧邻挥拍动作；原球迹、人体位置、两类相邻区间的事实均与时间上紧邻的触台/击球歧义相容。",
+      "四处原训练样本因完整触台/后续击球区间重叠而被排除，这些点没有被当作合法单类监督目标；这不解除评价损失。",
+      "四处姿态缓存均含真实运动员主体，同时混有大量背景、重复及局部人物检测；本次没有证明运动员缺失，也没有做网络归因。"
+    ],
+    "supported_hypothesis": "单帧球-人体关系容易把触台后的临近挥拍也当作击球证据；相邻接触模式又因区间歧义缺少直接的单类监督。这是与画面相容的解释，尚不是模型决策因果证明。",
+    "not_established": [
+      "不能确定四个中心帧中每帧的精确物理接触类别，不能据此宣布GT错误。",
+      "不能因可见观众/重复框就断言它们造成了四个误删，模型并非最近手腕硬规则。",
+      "不能把图像台面附近的投影坐标当作已知三维球高。",
+      "不能由这四处有目的选取的损失样例估计全部视频的错误比例、校准性或新模型泛化收益。"
+    ],
+    "score_disposition": "四个GT损失全部按原记录保留；本次不撤销、不重匹配、不重新评分。",
+    "model_disposition": "本轮模型、特征和p_hit门保持冻结；不据此添加来源05绕过、特殊帧规则或放宽阈值。",
+    "use_for_followup": "作为完成全覆盖取证后整体验收的失效边界：人体近邻是有条件的辅助证据，不能单独保证不存在触台。若后续研究时间关系，应单独预设任务和监督定义，而不是用这四处直接修补。"
+  }
+}

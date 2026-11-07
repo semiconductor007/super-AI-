@@ -1,0 +1,85 @@
+{
+  "schema": "missing_pose_preparation.v1",
+  "completed": true,
+  "command": [
+    "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "experiments/20261107_pose_event_evidence/code/prepare_missing_pose.py",
+    "--av-root",
+    "C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/event-pilot-deps"
+  ],
+  "input_sha256": {
+    "experiments/20261103_pose_evidence_probe/data/inputs_v001.json": "68caa3269537b5f8e12cdd69fc4b254735b5538054e0b7ef53a142f1997145d4",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/dense_output_mapping.json": "b547185ec5d6bea9cf0639ea0e09d3f7675afda80467056e85f71b9517b2e57c",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/inventory.json": "bad83607cb470db3f20fef57fa98cd5f5181ca07c17c5192eb81a137dbe0a42f",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/manifest.json": "e025f1319ae01e2a654fe26df9e7c6d256924411ad8e3733798a236ba98a8ec6",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+  },
+  "source_sha256": {
+    "experiments/20261107_pose_event_evidence/code/prepare_missing_pose.py": "cca2f791dcaa474f82a012c1e3730da72d90c2829c1eb09ae27c8f722db13e6e",
+    "experiments/20261103_pose_evidence_probe/code/prepare_inputs.py": "5f03c71ae89faa588b6da4ffa8537cc4c649131e83943ff4184e6ba7640acf33",
+    "experiments/20261103_pose_evidence_probe/code/pose_probe.py": "3d3a2d029ae10e17ab0966eab1500211a6205b4ddc6a680c859e0aa3797451f7"
+  },
+  "manifest_path": "experiments/20261107_pose_event_evidence/runs/missing_pose_preparation_v001/inputs_v001.json",
+  "manifest_sha256": "5553211e7462c3f5e5dda8ecbd6f0b92df34f715a3511c26562ed3fc04d6d279",
+  "output_sha256": {
+    "inputs_v001.json": "5553211e7462c3f5e5dda8ecbd6f0b92df34f715a3511c26562ed3fc04d6d279",
+    "decode_receipt.json": "9c01529c34017f7edb400d88ae78f99a018daa794c58289f506a8ddd8869c252",
+    "preparation_plan.json": "c073bed5ff52a0a62af9efe7a7f079f3be70bc8ca56d86ef945edc641fa7f56e"
+  },
+  "candidate_count": 263,
+  "target_video_count": 103,
+  "manifest_video_count": 121,
+  "source_count": 10,
+  "target_frames_by_source": {
+    "family_00_14_18_23_24": 78,
+    "family_01_15_16": 55,
+    "family_05": 7,
+    "family_06_07_08_12": 76,
+    "family_10": 11,
+    "family_13": 4,
+    "family_17_20": 7,
+    "family_19": 12,
+    "family_21": 4,
+    "family_22": 9
+  },
+  "smoke_count": 10,
+  "remaining_count": 253,
+  "exact_new_frame_identities": true,
+  "target_selection_has_no_labels": true,
+  "old921_candidates_untouched": true,
+  "frozen20_model_evaluation_only": true,
+  "normalization_refit": false,
+  "original_manifest_video_records_preserved": true,
+  "decoded_frames": 17372,
+  "dependencies": {
+    "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "av_root": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\event-pilot-deps",
+    "av_version": "17.1.0",
+    "av_module": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\event-pilot-deps\\av\\__init__.py",
+    "numpy_version": "2.4.3",
+    "numpy_module": "C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy\\__init__.py"
+  },
+  "model_forwards": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "server_connections": 0,
+  "protected_payload_records_read": 0,
+  "limitations": [
+    "CPU decode/hash only; no new pose output yet.",
+    "Server must validate exact native frame/PTS/RGB identities before inference.",
+    "All263 newly measured frames are held-out inference coverage extension only, never retraining or normalizer fitting."
+  ],
+  "complete_command": [
+    "C:/Users/user/AppData/Local/Programs/Python/Python313/python.exe",
+    "-B",
+    "experiments/20261107_pose_event_evidence/code/prepare_missing_pose.py",
+    "--av-root",
+    "C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/event-pilot-deps"
+  ],
+  "wall_seconds": 61.09010059997672,
+  "started_utc": "2026-11-07T07:02:11.427953+00:00",
+  "finished_utc": "2026-11-07T07:03:12.518036+00:00",
+  "exit_code": 0
+}

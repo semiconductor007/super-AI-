@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-07新增[33段固定七版比较](experiments/20261107_confirmation33_fixed_comparison/实验记录.md)：用户授权原confirmation33用于事先冻结版本的评估与取舍，暂不训练；`candidates_v001.json`固定官方、旧完整终版、当前密集＋窗口及四个既有备选的完整源码/权重身份。使用原154数据包中的33段原视频，沿现有标注覆盖规则评价；运行包、媒体、权重、标签和批量输出不入Git，所需路径与SHA见该实验记录和准备回执。旧终版部分模块有历史训练/验证重叠，不把它当未见33的独立模型。另一个[姿态证据分支](experiments/20261107_pose_event_evidence/实验记录.md)已完成121条件留出原型，等待263帧固定补提取，不在七版名单内；主研究候选和官方默认均未切换。
+
 2026-11-05[当前帧桌面取证原型](experiments/20261105_current_frame_table/实验记录.md)完成固定10段两臂：125个输出完全一致，但CPU解码＋GPU/TRT下69.3→44.3FPS，134目标仅6可用、旧同帧26处只保住6，无新增覆盖，暂不接入筛选。入口`participant.current_frame_table_v001.solution:Solution`位于该实验`versions/v001/participant/pingpang/participant/`；它只记录事件帧台点与固定strict＋repair几何，不改事件。原GPU批次因7段解码帧数超出原生长度失败，后续CPU批次使用同一只读bundle；两种运行口径分开记录，详见[运行说明](experiments/20261105_current_frame_table/运行说明.md)。外部框架、媒体、原台点与ball/player模型、密集/窗口部署权重的路径/SHA见analysis/packet_preparation_v001.json，实际结果见analysis/table_probe_result_v001.json及analysis/server_execution_v001.json；数据/权重/ZIP不入Git。当前研究候选仍是密集＋窗口，下一步先核固定四帧真实单张/批量输出与原图，尚未实施；服务器任务已完成，33与公开15未用。
 
 2026-11-05[保留局部判别的上下文修正](experiments/20261105_local_context_events/实验记录.md)完成固定十来源80轮与8次预定时间评分。新组合586TP/203FP/94FN、严格F1 79.7822%，旧合并同586TP而仅141FP，故保留研究证据、不部署；没有全121部署权重或新的公开完整FPS。新源码在该实验`versions/v001/participant/pingpang/participant/local_context_v001`，训练复用上轮17028候选缓存及11月4日各来源折旧局部权重/原归一化；外部输入、源码及模型SHA见analysis/training_plan_v001.json和analysis/comparison_v001.json，原始数组/折权重/逐条输出不入Git。模型初始及冻结机制已核验，准备好的121 Runtime脚本未运行。下一阶段转向轻量可靠桌面取证，依据现成121空间投影的有限统计，尚未实现新取证原型；当前主研究版本仍是下条密集组合，窗口固定实测对照，3D保留暂停，保护33未用。

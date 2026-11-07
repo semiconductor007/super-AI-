@@ -1,0 +1,268 @@
+{
+  "schema": "confirmation33_fixed_comparison.old_final_identity.v1",
+  "generated_utc": "2026-11-07T07:15:02.375304+00:00",
+  "purpose": "Freeze the actual second-line complete final system identity before new confirmation33 evaluation; no optimized replacement.",
+  "recommended": {
+    "name": "old_complete_static_revisit_v001",
+    "entrypoint": "participant.static_revisit_v001.solution:Solution",
+    "runtime_root": "experiments/20261021_static_revisit/versions/v001/participant",
+    "task_working_directory": "experiments/20261021_static_revisit/versions/v001/participant/pingpang",
+    "source_commit": "39a6ee006af0e54ad2c03f48fffdfe8602f18f03",
+    "parent_source_commit": "3a3718672ebf187c388af533b6a7dc74fc10b1b6",
+    "manifest": "experiments/20261021_static_revisit/runtime_manifest.json",
+    "manifest_sha256": "4941924442c8156c07504a053e8c5ebc3e00b17eec375720ba936689f3f5ec68",
+    "manifest_files": 156,
+    "fresh_local_hash_verification": {
+      "files_checked": 156,
+      "missing": 0,
+      "mismatched": 0
+    },
+    "default_entry_is_this_candidate": false,
+    "actual_default": "participant.solution:Solution -> participant.z_gap_v001.solution:Solution",
+    "exclude_from_identity": [
+      "Subsequent G1/G2 native-time adaptations",
+      "New streaming3D/table_fast variants",
+      "BinarySolution or AndSolution alternative",
+      "threeclass parent without the final static filter"
+    ]
+  },
+  "chain": [
+    "Official ball detector/reference B0",
+    "E03 supplements then E06 spatial prior",
+    "E05 gap filters",
+    "z_auto_v005 streaming automatic table/registration/lifting with independent 2D fallback",
+    "z_joint/plane/short_gap/one_sided geometric and nearby fusion chain",
+    "contact_pair_v001 TCN conditional one-for-one frame replacement",
+    "contact_position_v001 position-only original lifting-forward adapter",
+    "ds_unified_v001 ThreeClassSolution frozen delete policy",
+    "static_revisit_v001 fixed-position repeated false-ball filter"
+  ],
+  "external_assets": [
+    {
+      "path": "basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "role": "unused_basketball_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/basketball/participant/weights/player.onnx",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/ball.onnx",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/contact_fallback_v001.npz",
+      "bytes": 11704,
+      "sha256": "2daa474f955be4fcf24b2655dd44fbeb68e5b7d520163fc0aa71ad85ab04be4e",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/contact_fallback_v001.npz",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/contact_pair_v001/temporal_best.pth",
+      "bytes": 46226,
+      "sha256": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/contact_pair_v001/temporal_best.pth",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/e06/table_epoch4.pth",
+      "bytes": 14067418,
+      "sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/e06/table_epoch4.pth",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/existence_gate_v001.npz",
+      "bytes": 30852,
+      "sha256": "8bf13bf176b82aa09b3d1feca87082b2c65338693119caf15bab88132df55642",
+      "role": "unused_binary_and_alternative",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/existence_gate_v001.npz",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+      "bytes": 99028986,
+      "sha256": "160e1a9b2d0236b501dc4a4d38bbfb39315eeef6de5d8c11770452623ff102df",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/table_keypoints_b2.pt",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/weights/z_auto/uplifting_ours.pt",
+      "bytes": 8328966,
+      "sha256": "fde58a8d07da9945220253ffc33acf26de3e83cb185ebe0dce44ea7835db1c77",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/weights/z_auto/uplifting_ours.pt",
+      "local_sha_matches_frozen_manifest": true
+    },
+    {
+      "path": "pingpang/participant/z_auto_v001/runtime_dependencies.zip",
+      "bytes": 2262399,
+      "sha256": "bc8c44f5159c9d4077bb7730a35f68470735a3320516227c7a219847b49506d2",
+      "role": "active_selected_entry_asset",
+      "local_path": "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/z_auto_v001/runtime_dependencies.zip",
+      "local_sha_matches_frozen_manifest": true
+    }
+  ],
+  "active_behavior": {
+    "threeclass_gate": "Delete only when z_known<=0 and P(racket_hit)>P(landing); background-high alone does not determine retention",
+    "tcn_selection": {
+      "conditional_class_threshold": 0.9,
+      "context_radius": 7,
+      "parent_minimum_gap": 10,
+      "eligible_source_stages": [
+        "e03",
+        "b0"
+      ]
+    },
+    "no_new_training_or_thresholds": true
+  },
+  "runtime": {
+    "original_verified_environment": {
+      "torch": "2.1.2+cu118",
+      "numpy": "1.26.4",
+      "TensorRT": "8.6.1",
+      "onnxruntime_gpu": "1.18.1",
+      "GPU": "two RTX4090 in historical completed runs"
+    },
+    "framework": "Unmodified frozen official run.py/core preserved in the 156-file snapshot",
+    "command_template": "python -B run.py --input <fixed_confirmation33_input> --output <new_isolated_output> --solution participant.static_revisit_v001.solution:Solution --decoder gpu",
+    "env": {
+      "SOLUTION": "Unset; pass explicit --solution",
+      "PYTHONPATH": "<isolated runtime>/pingpang",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "algorithm_specific_environment_switches": "None found in the selected participant non-vendor modules; fixed module JSON configs apply"
+    },
+    "devices": {
+      "ball_and_e06": "cuda:0",
+      "table_keypoints_and_lifting": "cuda:1 when two CUDA devices visible, otherwise cuda:0",
+      "contact_heads": "CPU"
+    },
+    "threads": {
+      "cv2": 1,
+      "torch_z_auto": 4,
+      "motion_workers": "min(16, max(1, cpu_count//2))",
+      "lifting_batch_size": 16
+    },
+    "tensorRT": "Official load_or_build from original ball.onnx; compatible cache may be reused. Freeze/record decoder, visible GPUs, engine and backend for all arms; past numeric drift remains documented.",
+    "current_server_readiness": "Not checked; no SSH in this identity audit"
+  },
+  "output_contract": {
+    "frame_id": "Zero-based physical decoded-frame identity; detector middle-channel lag has already been corrected by the old chain. Never subtract one again in evaluation.",
+    "xy": "Original-image pixel ball coordinates at the selected physical frame; no lifting-world XY emitted.",
+    "delivery": "process_frame is buffered by E06; final Landing(frame_id,x,y) list is emitted through full inherited finish_video and written by official writer. Do not stop at per-frame returns.",
+    "native_pts_for_external_scoring": "Join saved final physical frame_id to the fixed input video native-PTS index outside the candidate. Do not feed native PTS into the old candidate or change its internal time handling while claiming unchanged old identity.",
+    "old_internal_clock_limit": "Official Runner sends pts=None. E03 uses frame_id/manifest fps (VideoMeta casts fps to int); z_auto probes container FPS and forms CFR frame/FPS times. This is not arbitrary-VFR-native processing. Preserve and disclose it.",
+    "time_and_xy_comparability": "Final frame/XY schema supports the same fixed external time matcher and, only where independent reliable XY labels exist, the same spatial criterion. Schema compatibility is not evidence that protected33 has complete/precise XY truth."
+  },
+  "training_exposure": {
+    "E06": {
+      "weight_sha256": "484f310ef1a6774680492cac24885d155696242a46271376904d94ee76cdc04f",
+      "training_videos": 120,
+      "training_frames": 472,
+      "checkpoint_selection_videos": 33,
+      "checkpoint_selection_frames": 132,
+      "selected_epoch": 4,
+      "old_validation_source_prefixes": [
+        "03",
+        "08",
+        "11",
+        "15",
+        "23"
+      ],
+      "current_confirmation_source_prefixes": [
+        "02",
+        "03",
+        "04",
+        "09",
+        "11"
+      ],
+      "overlap_interpretation": "Current confirmation source prefixes02/04/09 were on the old table-training side;03/11 were on its internal checkpoint-selection side. Exact per-video missing-table-label membership is not re-audited here. Therefore old E06 cannot be represented as untouched by this confirmation domain/data.",
+      "current33_clean_holdout": false
+    },
+    "TCN": {
+      "weight_sha256": "f1b123e6fb5ac2f5468a39591292d592415bc1f666fce84dea39a30c691268b8",
+      "declared_fit": "Original train88 only",
+      "checkpoint_selection": "Original development33 mean-segment conditional NLL; seed20261016, epoch79",
+      "confirmation_policy": "The preserved confirmation protocol froze checkpoint/config before opening confirmation and prohibited checkpoint/threshold/guard choice from it.",
+      "confirmation_direct_gradient_training": "No such use established by the inspected source protocols",
+      "later_confirmation_exposure": true
+    },
+    "threeclass_MLP": {
+      "weight_sha256": "2daa474f955be4fcf24b2655dd44fbeb68e5b7d520163fc0aa71ad85ab04be4e",
+      "declared_fit": "Existing provenance audit describes small-head training on original88; historical supervised/background evidence limitations retained.",
+      "retrained_during_threeclass_or_static_delivery": false,
+      "confirmation_direct_gradient_training": "Not established; this task did not re-audit the original DS training rows",
+      "selection_exposure": "Confirmation group was already opened in the threeclass delivery/adoption documentation; full final-system selection is not independent of that exposure."
+    },
+    "upstream_public_models": "Official ball and published table-keypoint/lifting checkpoints retained; their original pretraining data overlap is not independently established.",
+    "whole_system_conclusion": "Use as a fixed historical complete-system reference, not as a clean independent confirmation33 model. New comparisons must disclose prior exposure and cannot restore a never-seen-test claim."
+  },
+  "reusable_packages": [
+    {
+      "path": "experiments/20261021_threeclass_candidate/delivery/threeclass_candidate_20261021.zip",
+      "bytes": 128346526,
+      "sha256": "6480d77008b68bfc02138af430f7dcccaec045946e5f25e50e12679173f583ad",
+      "contents": "Parent153 runtime files including all nine external assets; full official framework included",
+      "local_hash_verified": true
+    },
+    {
+      "path": "experiments/20261021_static_revisit/static_revisit_v001_overlay.zip",
+      "bytes": 44623,
+      "sha256": "2b70608f5c7429553a826ec35f3c2ea9382c270a07a72a2c6f7e1f62648afcd0",
+      "contents": "Three static participant files plus helpers/manifests, no weights; apply only to a new isolated parent copy then verify full156 manifest",
+      "local_hash_verified": true
+    }
+  ],
+  "selected_module_sha256": {
+    "static_revisit_v001/solution.py": "047269f2c9580de48426cb6855ab8085eaaa7421b818097ae76f345b211c9592",
+    "static_revisit_v001/filter.py": "d9531a813d44ec9084593e04dda3b53f1d4eecacceb92d3d858b3672b1a01407",
+    "ds_unified_v001/solution.py": "1b0f372e53037a0bdd2d2f22fbef9b636dd8658b3c33c95a88527962158e89d2",
+    "ds_unified_v001/gate.py": "1b80d9e4d9385a8bcdc8520a29b890d4f56a74830b2e2953e48023312560348b",
+    "contact_position_v001/solution.py": "058a244e2580e1b4816c828a7955d42e95aa194b66b10cecfbb019b0cd43b906",
+    "contact_pair_v001/config.json": "2d836d84eb5ae5aae91547a2ec14469b8ebd00aa7dab78ebfe150985e75446a3",
+    "z_auto_v001/solution.py": "a8d898eaab07389c4e41ed70b6fdcfeeba9d872a7dbcaa3a4d4ceaa6bf551c26",
+    "z_auto_v001/config.json": "31b2fd3fdcbfe502159d540353311cccc23448dfdb060209024c2ee34873097e",
+    "e03_e06_v001/solution.py": "880a1b7553c4c3469f6ed2eb68c88692b5b5d08f4258136f10098ba3fb49b855",
+    "e06_v001/config.json": "8a69e5b265d04f154a57d8e1d3bf4514128a8776c7ac9bfdddfa6dbc27bc07de",
+    "solution.py": "f3d473fff0f10cf56c58f2646724ae5956e0ce408a66bcc9e94ca67bbb53e046"
+  },
+  "source_document_sha256": {
+    "experiments/20261021_static_revisit/README.md": "c4a0353b9e43a40a10c088332a49453a535060cae6d05be96cf2a2fbb411f1bb",
+    "experiments/20261021_static_revisit/runtime_manifest.json": "4941924442c8156c07504a053e8c5ebc3e00b17eec375720ba936689f3f5ec68",
+    "experiments/20261021_static_revisit/bootstrap_receipt.json": "6aed25899a14dd48e1ddb01974758552fade34b5caf3bae6b79853a8e48a7a0d",
+    "experiments/20261021_static_revisit/analysis/staged_runtime_identity.json": "9f830e280dab1af233e8a779a09b736c95358ff73ea60d72f038eca2530a50c0",
+    "experiments/20261021_static_revisit/code/server_comparison.py": "1ff6d4b83f3a6e67ddc43ff452cfd8d8bca817d5a09acd69ccb0ac1d2ccc23f9",
+    "experiments/20261102_research_foundation/实验记录.md": "56e1deae8fdf19559cc2b486c4a16c7faf73a4c446c2d942ff2d81c130260eed",
+    "experiments/20261104_full_chain_rebuild/实验记录.md": "8d1f1a9c6d1e6b7637e5541bcb7a209d7ed8409e460678cb58546cf391ed81bc",
+    "experiments/20261021_threeclass_candidate/analysis/github_release.json": "8fc5e01f7136428ec37d3518f701af323a5be78808e16dbc99662b865f4c0bd3",
+    "experiments/20261002_table_roi/model_provenance.json": "dd8296ca59a96322318ac5c4bb307138b5f90a6a166d5a27a44a48ce8d922c07",
+    "experiments/20261002_table_roi/training_config.json": "5581625d7358831ed7136527c70a1fb23288332840a8b83313fce91e1a27bf04",
+    "experiments/20261016_event_verifier/protocol.json": "d0ae09a2109298e72ce1db4dff1775dd4a51c537f2ecf2b7865d55e0d8076a20",
+    "experiments/20261016_event_verifier/analysis/pair_selection_protocol_v002.json": "a4dd7fb2a04fd38359ad3cc36c1c23864bbba9c0d2faf7b20fd925fc2e725624",
+    "experiments/20261016_event_verifier/analysis/confirmation_protocol_v001.json": "2cb7e83d02f13d50a6c39556d355406aa653411f12b50b6afacdbd79e57365b7",
+    "experiments/20261102_research_foundation/data/protected_videos.json": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117",
+    "experiments/20261021_threeclass_candidate/received/报告/review/154段评估可信度.md": "56c6bdd188aaa72089047e4f1f65694c03554e8fe05fdd5006afbc367189ab04"
+  },
+  "access_scope": {
+    "confirmation_scores_or_error_result_files_opened": false,
+    "confirmation_label_or_feature_payloads_opened": false,
+    "protected_ID_metadata_only": true,
+    "incidental_historical_aggregate_exposure": "A source README/provenance search returned inline historical confirmation summaries adjacent to training/adoption statements. No result archive or per-event error file was opened; those numbers were not used to select the already-fixed static identity and are not reproduced here."
+  },
+  "operations": {
+    "code_modified": false,
+    "training_runs": 0,
+    "model_forwards": 0,
+    "scoring_runs": 0,
+    "ssh": false,
+    "competition_submission": false
+  }
+}

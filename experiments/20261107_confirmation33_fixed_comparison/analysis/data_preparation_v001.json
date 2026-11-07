@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "videos": 33,
+  "frames": 3912,
+  "bytes": 196917155,
+  "pts_span_seconds": 139.77516041666667,
+  "container_duration_seconds": 140.829405,
+  "source_groups": {
+    "02": 7,
+    "03": 7,
+    "04": 7,
+    "09": 7,
+    "11": 5
+  },
+  "camera_families": {
+    "family_02_03_04": 21,
+    "family_09": 7,
+    "family_11": 5
+  },
+  "actual_average_fps_range": [
+    24.926466113556607,
+    30.0
+  ],
+  "completion_claim_counts": {
+    "explicit_complete_video_pass": 33
+  },
+  "accepted_by_kind": {
+    "racket_hit": 97,
+    "table_contact": 125
+  },
+  "unresolved_proposals": 93,
+  "whole_video_unknown": [],
+  "coverage": {
+    "native_frames": 3912,
+    "evaluable_frames": 3544,
+    "unknown_frames": 368,
+    "observed_duration_seconds": 139.77516041666667,
+    "evaluable_seconds": 122.19482708333334,
+    "unknown_seconds": 17.580333333333332,
+    "acquisition_gap_seconds": 1.3867333333333334,
+    "evaluable_duration_fraction": 0.8742241949075448
+  },
+  "actual_pts_vs_legacy_max_abs_error": 0.0,
+  "diagnostic_pts_gaps": 13,
+  "source_bytes_preserved": true,
+  "all_original_frames_preserved": true,
+  "input_directory": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/input/native33",
+  "data_manifest_path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/data_manifest.json",
+  "timeline_path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/evaluation/timeline.json",
+  "groundtruth_path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/evaluation/groundtruth_temporal.json",
+  "timeline_sha256": "daaacad9dde9ef56175794e901e1df06515df4bcfc83f8bdf0a3d01d51c30c6e",
+  "scorer_sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+  "annotation_helper_sha256": "20b0bcd7e3a58d8f266b2e74a22cc662acffa43591e7e3f359308d53e4f8d053",
+  "scorer_path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+  "data_manifest_sha256": "1ee92468266d0171ef0424035cbd46ac4052aa030b7d74db578e30b2256bd22a",
+  "manifest_sha256": "11e3bd94ec7aa43fb5b169c70144f73fea33d0e457e42ca789037e2d3c4b3a26",
+  "prepare_code_sha256": "323262aed9320132a0d9c1fd39980a8dec8fbac1c0202e8bcec1930c7fad1cf6",
+  "protocol_sha256": "6dced15f9932102ed8e96b6fa4ff446c64ef0cdba30525184713890b711096b0",
+  "candidate_freeze_sha256": "1aef0f824610fb5136da4ffdd7a600c1dce6cddf8e19df273722860f987cae14",
+  "use_policy_sha256": "e011b3e9540836f2bc25950ed41c7deb6226f1c0f62075dd163e1e28e8ddb1b3",
+  "metric_tolerances_seconds": {
+    "strict": 0.0,
+    "diagnostic40ms": 0.04
+  },
+  "exact_xy_evaluation": false,
+  "evaluation_calls": 0,
+  "historical_prediction_files_read": 0,
+  "training_runs": 0,
+  "model_inference_runs": 0,
+  "ssh_connections": 0,
+  "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+  "pyav_version": "17.1.0",
+  "limits": [
+    "Fixed-version evaluation and selection only; no training, normalization fitting or tuning on these 33 videos.",
+    "Coverage relies on original full-video completion declarations, not independent expert certification of no missed events.",
+    "Strict means the original closed time interval without additional tolerance; 40ms is a fixed diagnostic only.",
+    "Original uncertainty and entire overlapping contact intervals are excluded by the unchanged annotation reuse closure rules.",
+    "Prior exposure and selection among seven candidates prevent a new blind-test claim.",
+    "Temporal labels do not provide independently verified exact touch-table XY; no coordinate or official-score claim."
+  ]
+}

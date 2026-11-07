@@ -1,0 +1,15 @@
+Task: extract pose once for the 263 fixed uncovered outputs; no fitting or scoring on server.
+Local preparation is complete; connect only after user starts the server.
+Read /mnt/storage/AGENTS.md and STATUS.md, inspect existing jobs/GPU and preserve shared files.
+BASE=/mnt/storage/experiments/20261107_pose_event_evidence/server_batches/missing_pose_v001
+NATIVE=/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/input/native121
+Use code/missing_pose_transport.py: preflight, deploy, launch, poll, collect, quit.
+The original transport checks archive identity, uploads an isolated current-rules snapshot,
+and runs code/launch_probe_server_v002.sh persistently with logs/PID/exit code.
+Fixed torch2.1.2/torchvision0.16.2; official integrity/environment checks precede the probe.
+The package carries the existing COCO_V1 weight; original video data is referenced in place.
+Exactly 10 smoke+253 remaining calls, no extra warmup. Native PTS/RGB validation stays unchanged.
+Collect all logs/status/raw pose outputs and verify SHA; remind user to stop the instance.
+Budget: 10-15 minutes estimated including upload and prechecks; this is not full-inference FPS.
+After collection, apply the twenty already-frozen source-held-out classifiers locally.
+Do not add these 263 selected frames to this round's training or normalization data.

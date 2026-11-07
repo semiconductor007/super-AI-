@@ -1,0 +1,35 @@
+{
+  "schema": "pose_event_model_checks.v1",
+  "generated_utc": "2026-11-07T06:52:26.753098+00:00",
+  "passed": true,
+  "checks": {
+    "feature_dimensions_and_all_valid_people": true,
+    "low_score_person_retained": true,
+    "uniform_scale_and_translation_invariance": true,
+    "translation_keeps_image_dimensions": true,
+    "keypoint_third_coordinate_ignored_separate_raw_score_used": true,
+    "both_arms_identical_parameters_given_same_seed": true,
+    "person_order_does_not_change_logits": true,
+    "low_detection_score_scales_mean_and_max": true,
+    "empty_invalid_people_have_zero_visual_and_cannot_reject": true,
+    "gate_strictly_above_half_hit_probability_background_preserved": true
+  },
+  "feature_dimensions": 57,
+  "model_parameters": 2123,
+  "maximum_transformation_difference": 0.0,
+  "maximum_person_permutation_logit_difference": 0.0,
+  "source_sha256": {
+    "code/check_pose_model.py": "e290bb13dfcfc55ddf0323a87d21a226b0b0d78d1b1931dc7be2178572c82775",
+    "versions/v001/participant/pingpang/participant/pose_event_v001/features.py": "bff55cded7f7de026cbf60a9d37ed315a7abbe8e6f4ae64d8e0f575b1289fa05",
+    "versions/v001/participant/pingpang/participant/pose_event_v001/model.py": "a7c9562b7189fa4a62452b15deb73f7c06a3ef2817946a4a95253c2bc670978d"
+  },
+  "scope": "Synthetic geometry and model contract only; has_pose is computed from surviving valid persons.",
+  "operations": {
+    "synthetic_model_forwards": 6,
+    "training_runs": 0,
+    "scoring_runs": 0,
+    "dataset_reads": 0,
+    "protected33_used": false,
+    "ssh": false
+  }
+}
