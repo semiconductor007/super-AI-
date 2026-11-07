@@ -1,0 +1,79 @@
+{
+  "completed": true,
+  "archive": "D:\\mCloudDownload\\experiments\\20261107_masked_gap_decision\\runs\\packet_v001\\masked_gap_public15_v001.zip",
+  "archive_bytes": 58357411,
+  "archive_sha256": "b03356313075fa8f3c275622eee41ab78ff9e86b413f793b18c388ec75187d24",
+  "files": 196,
+  "reused_assets": [
+    {
+      "path": "version/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/basketball/participant/weights/player.onnx"
+    },
+    {
+      "path": "version/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543",
+      "server_source": "/mnt/storage/experiments/20261103_heads_runtime_and_3d/server_batches/public_v001/bundle/version/participant/pingpang/participant/weights/ball.onnx"
+    }
+  ],
+  "payload_manifest_sha256": "9ab58a13aa053cba9cf68d16519397a00af45c2f161dd775483369c7575eb1b3",
+  "plan_sha256": "e36ebe09c734d8fd8dfb8a35fc4f6d538a30db3ed7a07231361425444ab82e4a",
+  "server_base": "/mnt/storage/experiments/20261107_masked_gap_decision/server_batches/public15_v001",
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_gap_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/public15_v001",
+    "--execute"
+  ],
+  "launcher_timeout_seconds": 1800,
+  "source_sha256": {
+    "experiments/20261107_masked_gap_decision/code/prepare_runtime_packet.py": "5cb3a5a5bddc7740b2e107e9617933d95e81d20a6c67849f267c5f7d5338123c",
+    "experiments/20261107_masked_gap_decision/code/server_gap_batch.py": "70a628aeca071fd6f9973f5e84937084d4d5863bf06b400744157f604060e998",
+    "experiments/20261107_masked_gap_decision/code/gap_runtime_transport.py": "75d36c6b0afcb2c74987d9d632b3489e6b92832b69bf9157e0a8468349403197"
+  },
+  "runtime_replay_receipt_sha256": "a5b54f92a769bc443720be4cb06fc0df5d2605cf14e59f2f1bde530d47382061",
+  "server_connections": 0,
+  "model_calls": 0,
+  "scoring_runs": 0,
+  "local_plan_only_exit_code": 0,
+  "preparation_attempts": 2,
+  "successful_packet_builds": 1,
+  "local_plan_only_runs": 1,
+  "transport_offline_check_runs": 1,
+  "transport_offline_check_exit_code": 0,
+  "transport_offline_check": {
+    "syntax_valid": true,
+    "inventory_valid": true,
+    "archive_sha256": "b03356313075fa8f3c275622eee41ab78ff9e86b413f793b18c388ec75187d24",
+    "members": 196,
+    "command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/server_gap_batch.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/public15_v001",
+      "--execute"
+    ],
+    "network_calls": 0,
+    "model_runs": 0
+  },
+  "transport_check_sha256": "e088a69104b4381e130303cfa49a2dbbcd991118368b179d4ca67cede5e9225d",
+  "initial_preflight_failure": {
+    "reason": "Unnecessary pre-existing runtime-local model copy required; canonical sealed deployment weight exists and is copied directly into packet asset path.",
+    "packet_directory_created": false,
+    "plan_only_runs": 0,
+    "model_runs": 0,
+    "network_calls": 0,
+    "resolution": "Require canonical deployment model SHA; check optional local copy only when present. Runtime source and training unchanged."
+  }
+}

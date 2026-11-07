@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "natural_116_finite_33_dimensions",
+      "passed": true,
+      "details": {
+        "candidates": 116,
+        "dimensions": 33,
+        "videos": 73
+      }
+    },
+    {
+      "name": "uniform_image_scale_invariance",
+      "passed": true,
+      "details": {
+        "samples": 8,
+        "factors": [
+          0.5,
+          2.0
+        ],
+        "max_absolute_error": 0.0,
+        "scope": "Uniform image resizing; fixed native frames, support and contact fit time"
+      }
+    },
+    {
+      "name": "native_time_origin_invariance",
+      "passed": true,
+      "details": {
+        "samples": 8,
+        "offsets_seconds": [
+          -17.3,
+          1000.125
+        ],
+        "max_absolute_error": 2.518873998269555e-12,
+        "absolute_tolerance": 1e-08,
+        "scope": "Native-clock origin translation, not frame-rate robustness"
+      }
+    },
+    {
+      "name": "labels_and_source_ids_isolated",
+      "passed": true,
+      "details": {
+        "samples": 8,
+        "exact_equal": true,
+        "scope": "Injected labels/source IDs never enter the measurement features"
+      }
+    },
+    {
+      "name": "same_contact_time_physical_velocity_units",
+      "passed": true,
+      "details": {
+        "samples": 8,
+        "max_physical_fit_error": 8.693046282814976e-14,
+        "max_saved_proposal_jump_error": 4.884981308350689e-15,
+        "velocity_unit": "image heights / second",
+        "acceleration_unit": "image heights / second squared",
+        "scope": "Both one-sided velocities evaluated at the same continuous fitted contact time"
+      }
+    },
+    {
+      "name": "numpy_export_linear_formula",
+      "passed": true,
+      "details": {
+        "samples": 8,
+        "classes": 3,
+        "max_logit_error": 1.3322676295501878e-15,
+        "max_probability_error": 6.938893903907228e-17,
+        "json_round_trip": true,
+        "weights": "Fixed synthetic numerical fixture; no model training",
+        "scope": "Export schema/NumPy arithmetic only; not trained estimator export parity"
+      }
+    }
+  ],
+  "inputs": {
+    "proposals": {
+      "path": "experiments\\20261107_gap_contact_prototype\\runs\\gap_prototype_v001\\proposals.jsonl",
+      "sha256": "dbada6a0a125b00563512d8e36ca3342e5ca36b5e5026a8aa5c8f8bb01fd2f97"
+    },
+    "videos": {
+      "path": "experiments\\20261103_dual_path_rebuild\\runs\\reservoir_v001\\runtime\\videos.json",
+      "sha256": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99"
+    },
+    "observations": {
+      "path": "experiments\\20261103_dual_path_rebuild\\runs\\reservoir_v001\\runtime\\observations.jsonl",
+      "sha256": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb"
+    },
+    "development_allowlist": {
+      "path": "experiments\\20261102_research_foundation\\data\\development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "features_source": {
+      "path": "experiments\\20261107_masked_gap_decision\\versions\\v001\\participant\\pingpang\\participant\\masked_gap_v001\\features.py",
+      "sha256": "6c3d82948b0486ed902a27456c1508440f0d79b13fe5414f6cf34ce60eae9385"
+    },
+    "model_source": {
+      "path": "experiments\\20261107_masked_gap_decision\\versions\\v001\\participant\\pingpang\\participant\\masked_gap_v001\\model.py",
+      "sha256": "9bdeea29a8b2930bfa44f51fa041d3eb8fc9e2b242141b36cd1ffa6b50fb6e71"
+    },
+    "proposal_source": {
+      "path": "experiments\\20261107_masked_gap_decision\\versions\\v001\\participant\\pingpang\\participant\\gap_contact_v001\\proposal.py",
+      "sha256": "ae12c1def1017307b33b35d68753098c6d1ecdfd1e4f46e2b829935923bdda52"
+    },
+    "check_source": {
+      "path": "experiments\\20261107_masked_gap_decision\\code\\check_features.py",
+      "sha256": "a2e27a25593896f42fe7127584382805161a435c014395844620034f93dd6fd2"
+    }
+  },
+  "selected_candidate_ids": [
+    "00_001:gap:168:172",
+    "01_007:gap:56:58",
+    "10_003:gap:90:92",
+    "14_005:gap:100:102",
+    "18_003:gap:73:82",
+    "21_003:gap:18:20",
+    "23_001:gap:48:50",
+    "24_006:gap:58:60"
+  ],
+  "elapsed_seconds": 0.76721260001068,
+  "boundary": "No labels, scoring, training, protected33, mixed66 or SSH. Frozen proposals reused."
+}

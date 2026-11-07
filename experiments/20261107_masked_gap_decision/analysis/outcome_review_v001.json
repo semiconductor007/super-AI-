@@ -1,0 +1,304 @@
+{
+  "schema": "masked_gap_outcome_review.v1",
+  "read_only_review": true,
+  "input_sha256": {
+    "experiments/20261105_coverage_aware_events/runs/combined_runtime_v001/predictions.jsonl": "e7cce6f2cc96b1e665c3a4dd31ded817aac83b06ce640014dc4f2734adedef8d",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/strict.json": "76c7b855307e8ddd4331eec9f6a0a7c43afb461a1d2f18b2bd7b19801865dcc4",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/report.json": "ce70251bf22bba47caa85e62af52b15fa6a51929a705471c2b0b050e8cb67151",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/predictions_by_video.json": "24233cd142ce091c6f8c05c1e6765dcc9428e5dfa5888429be55f3666a129d8c",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/natural_oof.json": "4e27c3f2070cd64cfbf70e7e2f662aff4a4a28a2ff3805e92b11e81f17c5442e",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/admission.json": "9dab297cc65d37cfe2e7e01b7eb28d2bb030d8d55243e76199f37b49e21d6fcb",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/strict.json": "07adb329951f1821792683cd8175cf4cf1f87ec9a113419628cae665a2f40087",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/report.json": "4fc936dfa9097fcd2eceb2e8040d6ef9c3ad70f971bbabe9b24a69789394cec2"
+  },
+  "original_2d": {
+    "events": 763,
+    "all_events_preserved_field_for_field": true,
+    "changed_assessments": [
+      {
+        "candidate_id": "01_001:54",
+        "before": "tp",
+        "after": "fp_in_evaluable_range"
+      }
+    ]
+  },
+  "added": {
+    "events": 36,
+    "assessments": {
+      "fp_in_evaluable_range": 14,
+      "tp": 14,
+      "unknown_excluded": 8
+    },
+    "net_delta_tp": 13,
+    "net_delta_fp": 15,
+    "reassigned_matches": [
+      {
+        "event_id": "REUSE_01_001_E0001_B01",
+        "original_candidate_id": "01_001:54",
+        "current_candidate_id": "01_001:gap:48:53",
+        "original_assessment_after": "fp_in_evaluable_range"
+      }
+    ]
+  },
+  "recoveries": {
+    "current": 13,
+    "direct_previous": 19,
+    "all_current_are_previous_recoveries": true,
+    "retained": [
+      "REUSE_00_005_E0002_B02",
+      "REUSE_01_007_E0001_B01",
+      "REUSE_07_006_E0004_B03",
+      "REUSE_08_002_E0004_B03",
+      "REUSE_08_004_E0002_B02",
+      "REUSE_10_003_E0002_B02",
+      "REUSE_10_003_E0006_B04",
+      "REUSE_10_007_E0006_B04",
+      "REUSE_10_007_E0010_B06",
+      "REUSE_18_001_E0001_B01",
+      "REUSE_18_006_E0006_B04",
+      "REUSE_23_005_E0001_B01",
+      "REUSE_23_007_E0002_B02"
+    ],
+    "rejected_previous": [
+      {
+        "event_id": "REUSE_00_004_E0002_B02",
+        "candidate_id": "00_004:gap:31:34",
+        "video_id": "00_004",
+        "frame_id": 32,
+        "predicted_class": "racket_hit",
+        "probabilities": [
+          0.33385771186031954,
+          0.5922168338588026,
+          0.07392545428087785
+        ],
+        "logit_margin": -0.573157951419027,
+        "admission": {
+          "candidate_id": "00_004:gap:31:34",
+          "reason": "classified_non_table",
+          "predicted_class": 1,
+          "video_id": "00_004"
+        }
+      },
+      {
+        "event_id": "REUSE_01_004_E0004_B03",
+        "candidate_id": "01_004:gap:50:52",
+        "video_id": "01_004",
+        "frame_id": 51,
+        "predicted_class": "racket_hit",
+        "probabilities": [
+          0.4421758673765452,
+          0.552916548396241,
+          0.004907584227213815
+        ],
+        "logit_margin": -0.2234993901428301,
+        "admission": {
+          "candidate_id": "01_004:gap:50:52",
+          "reason": "classified_non_table",
+          "predicted_class": 1,
+          "video_id": "01_004"
+        }
+      },
+      {
+        "event_id": "REUSE_01_007_E0016_B09",
+        "candidate_id": "01_007:gap:143:145",
+        "video_id": "01_007",
+        "frame_id": 144,
+        "predicted_class": "racket_hit",
+        "probabilities": [
+          0.25476315799257876,
+          0.6729024178763253,
+          0.07233442413109596
+        ],
+        "logit_margin": -0.9712660020279811,
+        "admission": {
+          "candidate_id": "01_007:gap:143:145",
+          "reason": "classified_non_table",
+          "predicted_class": 1,
+          "video_id": "01_007"
+        }
+      },
+      {
+        "event_id": "REUSE_07_001_E0004_B03",
+        "candidate_id": "07_001:gap:196:202",
+        "video_id": "07_001",
+        "frame_id": 199,
+        "predicted_class": "racket_hit",
+        "probabilities": [
+          0.1370133813091306,
+          0.5230667346714449,
+          0.3399198840194244
+        ],
+        "logit_margin": -1.339630460831338,
+        "admission": {
+          "candidate_id": "07_001:gap:196:202",
+          "reason": "classified_non_table",
+          "predicted_class": 1,
+          "video_id": "07_001"
+        }
+      },
+      {
+        "event_id": "REUSE_07_007_E0000_B01",
+        "candidate_id": "07_007:gap:9:14",
+        "video_id": "07_007",
+        "frame_id": 10,
+        "predicted_class": "background",
+        "probabilities": [
+          0.2764163275005038,
+          0.26295814249578636,
+          0.46062553000370976
+        ],
+        "logit_margin": -0.5106772514138149,
+        "admission": {
+          "candidate_id": "07_007:gap:9:14",
+          "reason": "classified_non_table",
+          "predicted_class": 2,
+          "video_id": "07_007"
+        }
+      },
+      {
+        "event_id": "REUSE_21_003_E0002_B02",
+        "candidate_id": "21_003:gap:55:57",
+        "video_id": "21_003",
+        "frame_id": 56,
+        "predicted_class": "racket_hit",
+        "probabilities": [
+          0.07574271689241807,
+          0.8372586824157778,
+          0.08699860069180408
+        ],
+        "logit_margin": -2.40279078864738,
+        "admission": {
+          "candidate_id": "21_003:gap:55:57",
+          "reason": "classified_non_table",
+          "predicted_class": 1,
+          "video_id": "21_003"
+        }
+      }
+    ],
+    "original_2d_gt_lost": []
+  },
+  "source_changes": [
+    {
+      "family": "family_00_14_18_23_24",
+      "delta_tp": 5,
+      "delta_fp": 6,
+      "delta_fn": -5,
+      "baseline_f1": 0.8031496062992126,
+      "current_f1": 0.8061224489795918,
+      "f1_delta_percentage_points": 0.29728426803792285
+    },
+    {
+      "family": "family_01_15_16",
+      "delta_tp": 1,
+      "delta_fp": 3,
+      "delta_fn": -1,
+      "baseline_f1": 0.7619047619047619,
+      "current_f1": 0.7564766839378239,
+      "f1_delta_percentage_points": -0.5428077966938005
+    },
+    {
+      "family": "family_05",
+      "delta_tp": 0,
+      "delta_fp": 0,
+      "delta_fn": 0,
+      "baseline_f1": 0.9156626506024096,
+      "current_f1": 0.9156626506024096,
+      "f1_delta_percentage_points": 0.0
+    },
+    {
+      "family": "family_06_07_08_12",
+      "delta_tp": 3,
+      "delta_fp": 1,
+      "delta_fn": -3,
+      "baseline_f1": 0.792156862745098,
+      "current_f1": 0.803088803088803,
+      "f1_delta_percentage_points": 1.0931940343705038
+    },
+    {
+      "family": "family_10",
+      "delta_tp": 4,
+      "delta_fp": 0,
+      "delta_fn": -4,
+      "baseline_f1": 0.6666666666666666,
+      "current_f1": 0.746268656716418,
+      "f1_delta_percentage_points": 7.9601990049751326
+    },
+    {
+      "family": "family_13",
+      "delta_tp": 0,
+      "delta_fp": 2,
+      "delta_fn": 0,
+      "baseline_f1": 0.8615384615384616,
+      "current_f1": 0.835820895522388,
+      "f1_delta_percentage_points": -2.5717566016073556
+    },
+    {
+      "family": "family_17_20",
+      "delta_tp": 0,
+      "delta_fp": 1,
+      "delta_fn": 0,
+      "baseline_f1": 0.9485714285714286,
+      "current_f1": 0.9431818181818182,
+      "f1_delta_percentage_points": -0.5389610389610389
+    },
+    {
+      "family": "family_19",
+      "delta_tp": 0,
+      "delta_fp": 1,
+      "delta_fn": 0,
+      "baseline_f1": 0.8292682926829268,
+      "current_f1": 0.8095238095238095,
+      "f1_delta_percentage_points": -1.9744483159117254
+    },
+    {
+      "family": "family_21",
+      "delta_tp": 0,
+      "delta_fp": 1,
+      "delta_fn": 0,
+      "baseline_f1": 0.8936170212765957,
+      "current_f1": 0.875,
+      "f1_delta_percentage_points": -1.8617021276595702
+    },
+    {
+      "family": "family_22",
+      "delta_tp": 0,
+      "delta_fp": 0,
+      "delta_fn": 0,
+      "baseline_f1": 0.9484536082474226,
+      "current_f1": 0.9484536082474226,
+      "f1_delta_percentage_points": 0.0
+    }
+  ],
+  "source_direction_counts": {
+    "improved": 3,
+    "degraded": 5,
+    "unchanged": 2
+  },
+  "f1_delta_percentage_points": 0.19196098000707762,
+  "macro_f1_delta_percentage_points": 0.18610014265502173,
+  "direct_gap_delta": {
+    "tp": -6,
+    "fp": -52
+  },
+  "recommendation": {
+    "continue_to_bounded_deployment_validation": true,
+    "adoption_proven": false,
+    "reason": "Whole-chain temporal F1 improves slightly, original 2D outputs and GT hits are preserved, 13 complementary events survive, and 52 FP versus direct admission are removed. This supports a bounded runtime/coordinate regression, not final selection.",
+    "limits": [
+      "Development121 is repeatedly consulted and the gain is small",
+      "Three source groups improve, five degrade and two stay unchanged; largest improvement is source10, so the small macro gain is not broad-based",
+      "Six former recoveries are rejected by classification; do not reinterpret this as complete recovery",
+      "No independent coordinate or full-runtime speed evidence; inferred XY requires regression",
+      "One joint experiment does not isolate augmentation benefit"
+    ]
+  },
+  "operations": {
+    "scoring_runs": 0,
+    "proposal_runs": 0,
+    "training_runs": 0,
+    "model_forwards": 0,
+    "ssh": false,
+    "protected33_used": false
+  }
+}
