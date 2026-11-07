@@ -1,0 +1,85 @@
+{
+  "completed": true,
+  "server_base": "/mnt/storage/experiments/20261108_final_pair_confirmation33/server_batches/final_pair_v001",
+  "archive_local_path": "experiments/20261108_final_pair_confirmation33/runs/packet_v001/final_pair33_v001.zip",
+  "archive_bytes": 256228598,
+  "archive_sha256": "9abe59ae7d8dd74f18326274aaa309402a319fb60c43df556bf23c86c65eede8",
+  "verify_command": [
+    "python",
+    "-B",
+    "code/run_final_pair.py",
+    "--bundle-root",
+    ".",
+    "--output",
+    "../deploy_plan_only"
+  ],
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/run_final_pair.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/final_pair_v001",
+    "--execute"
+  ],
+  "status_paths": [
+    "runs/final_pair_v001/batch_receipt.json"
+  ],
+  "timeout_seconds": 1800,
+  "archive": "D:\\mCloudDownload\\experiments\\20261108_final_pair_confirmation33\\runs\\packet_v001\\final_pair33_v001.zip",
+  "files": 440,
+  "candidates_sha256": "4fc91f3c3218aececea8c66045c4fed19978916484cdaff2e04f35c65852657c",
+  "protocol_sha256": "acf1330785d120e8cbbc445a1536ae85a40d431ac7cd4f010ea7bffc73bf6cc5",
+  "data_manifest_sha256": "1ee92468266d0171ef0424035cbd46ac4052aa030b7d74db578e30b2256bd22a",
+  "payload_manifest_sha256": "2bf12d263d0604644244c931e76b4ae297dee0bdae15f167f10fe9c2177a7160",
+  "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+  "entrypoints": {
+    "MASKED_TABLE": "participant.table_guard_v001.masked_solution:Solution",
+    "CHANNEL_TABLE": "participant.table_guard_v001.channel_solution:Solution"
+  },
+  "videos": 33,
+  "frames": 3912,
+  "runtime_arms": 2,
+  "decoder": "cpu",
+  "plan_check_exit_code": 0,
+  "zip_crc_and_member_hashes_valid": true,
+  "labels_included": false,
+  "runtime_sources_changed": false,
+  "local_same_sha_asset_copies": [
+    {
+      "arm": "MASKED_TABLE",
+      "path": "basketball/participant/weights/player.onnx",
+      "source": "D:\\mCloudDownload\\experiments\\20261107_confirmation33_fixed_comparison\\runs\\packet_v001\\bundle\\versions\\MASKED_GAP\\participant\\basketball\\participant\\weights\\player.onnx",
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4"
+    },
+    {
+      "arm": "MASKED_TABLE",
+      "path": "pingpang/participant/weights/ball.onnx",
+      "source": "D:\\mCloudDownload\\experiments\\20261107_confirmation33_fixed_comparison\\runs\\packet_v001\\bundle\\versions\\MASKED_GAP\\participant\\pingpang\\participant\\weights\\ball.onnx",
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+    },
+    {
+      "arm": "CHANNEL_TABLE",
+      "path": "basketball/participant/weights/player.onnx",
+      "source": "D:\\mCloudDownload\\experiments\\20261107_confirmation33_fixed_comparison\\runs\\packet_v001\\bundle\\versions\\MASKED_GAP\\participant\\basketball\\participant\\weights\\player.onnx",
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4"
+    },
+    {
+      "arm": "CHANNEL_TABLE",
+      "path": "pingpang/participant/weights/ball.onnx",
+      "source": "D:\\mCloudDownload\\experiments\\20261107_confirmation33_fixed_comparison\\runs\\packet_v001\\bundle\\versions\\MASKED_GAP\\participant\\pingpang\\participant\\weights\\ball.onnx",
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+    }
+  ],
+  "source_sha256": {
+    "experiments/20261108_final_pair_confirmation33/code/prepare_packet.py": "5641e059f882224e0c651b51915011eadc7e9ba154409de4fa0ddbd9823a910e",
+    "experiments/20261108_final_pair_confirmation33/code/run_final_pair.py": "981cb538b7f6d5cf464d7adaf2ea5f4f0ac0d367899c71f70febb663f623be34",
+    "experiments/20261108_final_pair_confirmation33/code/final_pair_transport.py": "77445557bf54d6755b7a12089b189c814055d985204f5813978210bf44c3b13d"
+  },
+  "model_calls": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "network_calls": 0
+}

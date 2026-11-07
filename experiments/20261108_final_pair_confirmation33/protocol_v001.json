@@ -1,0 +1,64 @@
+{
+  "schema": "final_pair_confirmation33.v1",
+  "authorized_date": "2026-11-08",
+  "authorization": "User requests fixed current candidates on retained33 as additional generalization/selection reference; no training or parameter changes.",
+  "arms": {
+    "MASKED_TABLE": "participant.table_guard_v001.masked_solution:Solution",
+    "CHANNEL_TABLE": "participant.table_guard_v001.channel_solution:Solution"
+  },
+  "arm_order": [
+    "MASKED_TABLE",
+    "CHANNEL_TABLE"
+  ],
+  "runs_per_arm": 1,
+  "expected_video_count": 33,
+  "expected_frame_count": 3912,
+  "source_candidate_commit": "0f43b5fb7c310d4f3c79461e590857cd43fd4dd0",
+  "fixed_files": {
+    "candidate_identity": {
+      "path": "experiments/20261108_branch_consolidation/analysis/candidate_identity_v001.json",
+      "sha256": "055af3acc68b831d5c85b0a2af58635e926b62d0756882d81e4b5c735440cbfc"
+    },
+    "runtime_packet": {
+      "path": "experiments/20261108_branch_consolidation/analysis/runtime_packet_v001.json",
+      "sha256": "e30020d8ca7a1f96b648619213f43b32c48a02d8807a9327b1a71c6c6aced425"
+    },
+    "data_manifest": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/data_manifest.json",
+      "sha256": "1ee92468266d0171ef0424035cbd46ac4052aa030b7d74db578e30b2256bd22a"
+    },
+    "timeline": {
+      "path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/evaluation/timeline.json",
+      "sha256": "daaacad9dde9ef56175794e901e1df06515df4bcfc83f8bdf0a3d01d51c30c6e"
+    },
+    "scorer": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "prior_masked_table_result": {
+      "path": "experiments/20261108_table_confirmation33/analysis/result_v001.json",
+      "sha256": "0fc393a08437318c38b277fc0bbef03e6d9897618d4db5ab6c7aae2607e6103d"
+    }
+  },
+  "weights": {
+    "channel_adaptation_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+    "channel_adaptation_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "channel_adaptation_v001/window/model.pt": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637",
+    "channel_adaptation_v001/window/normalization.json": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+  },
+  "table_weights_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+  "runtime": "unchanged sealed inference code and parameters, CPU native decode + GPU TensorRT as prior fixed33, no resampling or 25FPS assumption",
+  "evaluation": {
+    "primary": "strict native-time interval F1, pooled + camera-family/source grouped",
+    "secondary_tolerance_seconds": 0.04,
+    "comparison": "matched GT recovered/lost plus FP change and table availability",
+    "score_after": "both fixed outputs complete and sealed",
+    "exact_xy_or_competition_score": false,
+    "full_runtime_fps": "diagnostic only; one repetition and CPU decode condition"
+  },
+  "training_runs": 0,
+  "threshold_search": false,
+  "candidate_additions_from_results": false,
+  "selection": "Compare both fixed complete chains; if mixed, report source tradeoffs and keep fallback. No edits from 33 errors.",
+  "historical_exposure": "33 has been evaluated previously; current frozen comparison is a limited holdout reference, not pristine blind or hidden-test proof."
+}
