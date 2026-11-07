@@ -1,0 +1,113 @@
+{
+  "protocol": {
+    "schema": "event_set_research.v1",
+    "question": "Can training the final interval-constrained event set improve the full 2D chain instead of appending proposals or fitting another fusion head?",
+    "data": {
+      "dataset": "experiments/20261105_coverage_aware_events/runs/dataset_v001",
+      "videos": 121,
+      "candidates": 17028,
+      "source_folds": 10,
+      "table_bags": 612,
+      "racket_bags": 540,
+      "known_background_rows": 13571,
+      "unknown_rows": 504,
+      "public15_used": false,
+      "protected33_used": false,
+      "normalization": "Reuse existing fold legal rows only; no held-out or excluded-row fit"
+    },
+    "model": {
+      "architecture": "DenseContextModel, unchanged 31651 parameters and native-time features",
+      "initialization": "From scratch for each source fold, no checkpoint reuse",
+      "unary": "table_logit - logsumexp(racket_logit, background_logit)",
+      "added_visual_network": false
+    },
+    "objective": {
+      "all_sets": "All subsets including empty, with adjacent events >=80ms by actual PTS",
+      "compatible_sets": "Exactly one event per complete table bag; zero on known racket/background rows; excluded rows freely marginalized",
+      "loss": "mean_video((logZ_all - logZ_compatible)/(1+complete_table_bags_in_video))",
+      "minimum_separation_seconds": 0.08,
+      "comparison_epsilon_seconds": 1e-09,
+      "infeasible_labels": "Stop before fitting; do not silently remove annotated events",
+      "pointwise_class_gate": false,
+      "forced_union_with_previous_outputs": false
+    },
+    "training": {
+      "fits": 10,
+      "epochs": 80,
+      "seed": 20261103,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "video_batch_size": 8,
+      "threads": 2,
+      "interop_threads": 1,
+      "checkpoint": "Fixed last epoch",
+      "variants": 1
+    },
+    "evaluation": {
+      "new_arm": "Single event-set model; MAP on same 80ms set structure",
+      "controls": [
+        "Existing dense single model",
+        "Existing dense plus window main research candidate"
+      ],
+      "metrics": [
+        "Frozen strict time F1",
+        "Existing 40ms diagnostic",
+        "Per-source changes",
+        "Recovered and lost annotated events"
+      ],
+      "control_scores_recomputed": false,
+      "development_coordinate_truth": "No precise independent XY truth; no new coordinate accuracy claim",
+      "independent_generalization": false,
+      "speed": "Cache CPU training and decoding cost only; no full-video FPS claim"
+    },
+    "decision": {
+      "continue": "Assess full-chain net benefit, source coverage, retained/recovered events and cost together; no tiny-macro veto",
+      "stop": "If no net benefit and no concrete implementation or constraint defect, retain the result and stop this loss-direction without threshold/width/epoch sweeps",
+      "stable_reference": "Unchanged official/P1; current dense+window version retained independently",
+      "deployment": "Only prepare all121 deployment fit and runtime after reviewing this one OOF result"
+    }
+  },
+  "candidates": 17028,
+  "videos": 121,
+  "positive_bags": 612,
+  "racket_bags": 540,
+  "known_negative_rows": 14870,
+  "unknown_rows": 504,
+  "feasible_videos": 121,
+  "empty_candidate_videos": [
+    "21_004"
+  ],
+  "source_sha256": {
+    "experiments/20261107_event_decision_reset/code/train_event_set.py": "0eaa578e9d33024bc0ba0b235b933e8eae2cdfe042f3900352242e3ed74bd548",
+    "experiments/20261107_event_decision_reset/versions/v001/participant/pingpang/participant/event_set_v001/structured.py": "a7bb900ff414a09fa1e4bd95e724b1ec124184d017360e4b625128dc25ffca80",
+    "experiments/20261107_event_decision_reset/protocol_v001.json": "ad8db1628fb7610d3800baba819c7b038f2e558a4058589a4bb4a4a562b5bb2a",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/manifest.json": "e025f1319ae01e2a654fe26df9e7c6d256924411ad8e3733798a236ba98a8ec6",
+    "experiments/20261105_coverage_aware_events/code/train_dense_context.py": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261107_event_decision_reset/analysis/structured_checks_v001.json": "c2649b8dfb75964164e2e3643e213422e1d775fc2d2af2d25a036294ce126273",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/__init__.py": "b29d3ae70f7666dfdff585cf70a14dfaa5f000bd5a0e36cf9ad47f3cb781b797",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/candidates.py": "72340e4658a067d945a7151ded61122e1922abaf4212c2ea0492a21affe00d32",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/model.py": "6ecab75e8b5e7146421221565e7d9f07fb821115ad96352f79d0902e1d9c21f4",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/runtime.py": "c4105ab3f07cc8dc3004e1b9c094ed9c285830594f9216b9307aabe4642c0866",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/solution.py": "6e92c0b904229a819cf50ac43e0801f63e9564774e4a9a07847168815e4c185e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/union_runtime.py": "234f9fded21d609cf44a5b7be712b123a342edaa1d65743c809a08899a8e8dbe",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/dense_context_v001/union_solution.py": "62e8af7d5ed699a90ce881cf9df6038cedefd5f8b223805a01d40e9c5ca703d3",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/__init__.py": "68577498f97fa87ed57d42328f0f4ef3439e8ab02c8c3f3a7e374dd58e769e55",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/candidates.py": "606d2d761f24314aed0219c064711f5de074f0d6c6c7dfef7181bf72e05ff2f8",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/e03_events.py": "3e3cb14f51546db71239006a650b5de66d95537ec0817a3675f7957715727a6c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/model.py": "49d2eaac5cb75f61cbcfd70d6404c56f6f0d6150beb14b81278a3107c9fc395e",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/native_features.py": "8868301ca0f88f84699007bab2120eeb0dad10e7af74f07d797365ce3eab3159",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/normalization.py": "5a94aab218bd94aa8b4852bd89ffd0af755e739122ccda280a8a5770ef39ae2c",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/runtime.py": "89226bd599cb243f970c32540c3f9868ba3b08b48e26ff8d6cfe9f866acd2701",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/trajectory_features.py": "aef154c62bf70e1a003fdbb512aa18e31a2cbad379f96857b50f1f46c5f5a2a0",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/windows.json": "d999943992482f0b995f40cc1abfaa7c81c5106e08b0589b3517712b442dbded",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/supervision.json": "f1b847f7f5ac2f6f400b173980f30208fcf5e8f05761e79b173f33014402621f",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/folds.json": "1d7204bce58cdb5f44cb2b60ba83de66bdf14146df476462169566968fe33fc5",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/features.npz": "b8a2b08770ab9529b37333f401aa820b9970f70e57e58179ee7a8373cdb85ace"
+  }
+}

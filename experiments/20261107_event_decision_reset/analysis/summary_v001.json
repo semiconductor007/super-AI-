@@ -1,0 +1,888 @@
+{
+  "schema": "event_decision_reset.shared_summary.v1",
+  "error_inventory": {
+    "scope": {
+      "development_videos": 121,
+      "eligible_table_events": 680,
+      "baseline": "dense_context_window_union",
+      "baseline_metrics": {
+        "tp": 580,
+        "fp": 136,
+        "fn": 100,
+        "precision": 0.8100558659217877,
+        "recall": 0.8529411764705882,
+        "f1": 0.830945558739255
+      },
+      "baseline_outputs": 763,
+      "evaluation_reused": true,
+      "independent_generalization": false
+    },
+    "summary": {
+      "fp_categories": {
+        "other_evaluable_background": 74,
+        "inside_labeled_racket_interval": 42,
+        "outside_table_interval_within_existing_40ms_tolerance": 19,
+        "duplicate_in_eligible_table_interval": 1
+      },
+      "fp_selected_model": {
+        "original_window": 81,
+        "dense_context": 55
+      },
+      "strict_FP_become_TP_in_existing_40ms_result": 17,
+      "fn_stages": {
+        "no_table_nomination_from_either_branch": 79,
+        "branch_80ms_conflict_before_union": 11,
+        "candidate_coverage_absent": 10
+      },
+      "fn_dense_stages": {
+        "no_table_winner_inside_GT_interval": 80,
+        "dense_final_80ms_selection": 10,
+        "no_candidate": 10
+      },
+      "fn_window_stages": {
+        "presence_rejection": 63,
+        "location_selected_outside_GT": 14,
+        "no_window_with_GT_candidate": 19,
+        "window_final_80ms_selection": 4
+      },
+      "fn_no_table_nomination_dense_best_classes": {
+        "background": 68,
+        "racket": 11
+      },
+      "existing_current_FP_blocking_table_nominations_unique_GT": 10,
+      "masked_conflict_rejects": 8,
+      "masked_conflict_rejects_covering_missed_GT": 1,
+      "original_cohorts": {
+        "no_candidate28": {
+          "size": 28,
+          "current_hits": 9,
+          "current_missed": 19
+        },
+        "no_positive_window133": {
+          "size": 133,
+          "current_hits": 66,
+          "current_missed": 67
+        }
+      },
+      "fp_expert_support": {
+        "original_window": {
+          "count": 41,
+          "categories": {
+            "other_evaluable_background": 23,
+            "inside_labeled_racket_interval": 14,
+            "outside_table_interval_within_existing_40ms_tolerance": 4
+          },
+          "median_selected_table_probability": 0.9965897798538208,
+          "median_selected_logit_margin": 5.92818733307349
+        },
+        "dense_context": {
+          "count": 42,
+          "categories": {
+            "inside_labeled_racket_interval": 9,
+            "other_evaluable_background": 28,
+            "duplicate_in_eligible_table_interval": 1,
+            "outside_table_interval_within_existing_40ms_tolerance": 4
+          },
+          "median_selected_table_probability": 0.9486358165740967,
+          "median_selected_logit_margin": 2.9975206824449607
+        },
+        "both_same_frame": {
+          "count": 53,
+          "categories": {
+            "outside_table_interval_within_existing_40ms_tolerance": 11,
+            "other_evaluable_background": 23,
+            "inside_labeled_racket_interval": 19
+          },
+          "median_selected_table_probability": 0.9999485015869141,
+          "median_selected_logit_margin": 10.110447930282911
+        }
+      },
+      "support_by_existing_assessment": {
+        "tp": {
+          "both_same_frame": 409,
+          "original_window": 122,
+          "dense_context": 49
+        },
+        "fp_in_evaluable_range": {
+          "original_window": 41,
+          "dense_context": 42,
+          "both_same_frame": 53
+        }
+      }
+    }
+  },
+  "outcome": {
+    "baseline_metrics": {
+      "tp": 580,
+      "fp": 136,
+      "fn": 100,
+      "precision": 0.8100558659217877,
+      "recall": 0.8529411764705882,
+      "f1": 0.830945558739255
+    },
+    "current_metrics": {
+      "tp": 524,
+      "fp": 101,
+      "fn": 156,
+      "precision": 0.8384,
+      "recall": 0.7705882352941177,
+      "f1": 0.8030651340996169
+    },
+    "aggregate_delta": {
+      "tp": -56,
+      "fp": -35,
+      "fn": 56,
+      "f1": -0.027880424639638135
+    },
+    "source_changes": [
+      {
+        "camera_family": "family_00_14_18_23_24",
+        "before": {
+          "camera_family": "family_00_14_18_23_24",
+          "clips": [
+            "00_001",
+            "00_002",
+            "00_003",
+            "00_004",
+            "00_005",
+            "00_006",
+            "00_007",
+            "14_001",
+            "14_002",
+            "14_003",
+            "14_004",
+            "14_005",
+            "14_006",
+            "14_007",
+            "18_001",
+            "18_002",
+            "18_003",
+            "18_004",
+            "18_005",
+            "18_006",
+            "18_007",
+            "23_001",
+            "23_002",
+            "23_003",
+            "23_004",
+            "23_005",
+            "23_006",
+            "23_007",
+            "24_001",
+            "24_002",
+            "24_003",
+            "24_004",
+            "24_005",
+            "24_006",
+            "24_007"
+          ],
+          "tp": 153,
+          "fp": 53,
+          "fn": 22,
+          "precision": 0.7427184466019418,
+          "recall": 0.8742857142857143,
+          "f1": 0.8031496062992126
+        },
+        "after": {
+          "camera_family": "family_00_14_18_23_24",
+          "clips": [
+            "00_001",
+            "00_002",
+            "00_003",
+            "00_004",
+            "00_005",
+            "00_006",
+            "00_007",
+            "14_001",
+            "14_002",
+            "14_003",
+            "14_004",
+            "14_005",
+            "14_006",
+            "14_007",
+            "18_001",
+            "18_002",
+            "18_003",
+            "18_004",
+            "18_005",
+            "18_006",
+            "18_007",
+            "23_001",
+            "23_002",
+            "23_003",
+            "23_004",
+            "23_005",
+            "23_006",
+            "23_007",
+            "24_001",
+            "24_002",
+            "24_003",
+            "24_004",
+            "24_005",
+            "24_006",
+            "24_007"
+          ],
+          "tp": 144,
+          "fp": 37,
+          "fn": 31,
+          "precision": 0.7955801104972375,
+          "recall": 0.8228571428571428,
+          "f1": 0.8089887640449438
+        },
+        "delta": {
+          "tp": -9,
+          "fp": -16,
+          "fn": 9,
+          "f1": 0.005839157745731183
+        }
+      },
+      {
+        "camera_family": "family_01_15_16",
+        "before": {
+          "camera_family": "family_01_15_16",
+          "clips": [
+            "01_001",
+            "01_002",
+            "01_003",
+            "01_004",
+            "01_005",
+            "01_006",
+            "01_007",
+            "15_001",
+            "15_002",
+            "15_003",
+            "15_004",
+            "15_005",
+            "15_006",
+            "15_007",
+            "16_001",
+            "16_002",
+            "16_003",
+            "16_004"
+          ],
+          "tp": 72,
+          "fp": 23,
+          "fn": 22,
+          "precision": 0.7578947368421053,
+          "recall": 0.7659574468085106,
+          "f1": 0.7619047619047619
+        },
+        "after": {
+          "camera_family": "family_01_15_16",
+          "clips": [
+            "01_001",
+            "01_002",
+            "01_003",
+            "01_004",
+            "01_005",
+            "01_006",
+            "01_007",
+            "15_001",
+            "15_002",
+            "15_003",
+            "15_004",
+            "15_005",
+            "15_006",
+            "15_007",
+            "16_001",
+            "16_002",
+            "16_003",
+            "16_004"
+          ],
+          "tp": 69,
+          "fp": 19,
+          "fn": 25,
+          "precision": 0.7840909090909091,
+          "recall": 0.7340425531914894,
+          "f1": 0.7582417582417582
+        },
+        "delta": {
+          "tp": -3,
+          "fp": -4,
+          "fn": 3,
+          "f1": -0.00366300366300365
+        }
+      },
+      {
+        "camera_family": "family_05",
+        "before": {
+          "camera_family": "family_05",
+          "clips": [
+            "05_001"
+          ],
+          "tp": 38,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.9743589743589743,
+          "recall": 0.8636363636363636,
+          "f1": 0.9156626506024096
+        },
+        "after": {
+          "camera_family": "family_05",
+          "clips": [
+            "05_001"
+          ],
+          "tp": 22,
+          "fp": 1,
+          "fn": 22,
+          "precision": 0.9565217391304348,
+          "recall": 0.5,
+          "f1": 0.6567164179104478
+        },
+        "delta": {
+          "tp": -16,
+          "fp": 0,
+          "fn": 16,
+          "f1": -0.2589462326919618
+        }
+      },
+      {
+        "camera_family": "family_06_07_08_12",
+        "before": {
+          "camera_family": "family_06_07_08_12",
+          "clips": [
+            "06_001",
+            "06_002",
+            "06_003",
+            "06_004",
+            "06_005",
+            "06_006",
+            "06_007",
+            "07_001",
+            "07_002",
+            "07_003",
+            "07_004",
+            "07_005",
+            "07_006",
+            "07_007",
+            "08_001",
+            "08_002",
+            "08_003",
+            "08_004",
+            "08_005",
+            "08_006",
+            "08_007",
+            "12_001",
+            "12_002",
+            "12_003",
+            "12_004",
+            "12_005",
+            "12_006",
+            "12_007",
+            "12_008"
+          ],
+          "tp": 101,
+          "fp": 32,
+          "fn": 21,
+          "precision": 0.7593984962406015,
+          "recall": 0.8278688524590164,
+          "f1": 0.792156862745098
+        },
+        "after": {
+          "camera_family": "family_06_07_08_12",
+          "clips": [
+            "06_001",
+            "06_002",
+            "06_003",
+            "06_004",
+            "06_005",
+            "06_006",
+            "06_007",
+            "07_001",
+            "07_002",
+            "07_003",
+            "07_004",
+            "07_005",
+            "07_006",
+            "07_007",
+            "08_001",
+            "08_002",
+            "08_003",
+            "08_004",
+            "08_005",
+            "08_006",
+            "08_007",
+            "12_001",
+            "12_002",
+            "12_003",
+            "12_004",
+            "12_005",
+            "12_006",
+            "12_007",
+            "12_008"
+          ],
+          "tp": 99,
+          "fp": 15,
+          "fn": 23,
+          "precision": 0.868421052631579,
+          "recall": 0.8114754098360656,
+          "f1": 0.8389830508474576
+        },
+        "delta": {
+          "tp": -2,
+          "fp": -17,
+          "fn": 2,
+          "f1": 0.04682618810235961
+        }
+      },
+      {
+        "camera_family": "family_10",
+        "before": {
+          "camera_family": "family_10",
+          "clips": [
+            "10_001",
+            "10_002",
+            "10_003",
+            "10_004",
+            "10_005",
+            "10_006",
+            "10_007"
+          ],
+          "tp": 21,
+          "fp": 7,
+          "fn": 14,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        "after": {
+          "camera_family": "family_10",
+          "clips": [
+            "10_001",
+            "10_002",
+            "10_003",
+            "10_004",
+            "10_005",
+            "10_006",
+            "10_007"
+          ],
+          "tp": 9,
+          "fp": 3,
+          "fn": 26,
+          "precision": 0.75,
+          "recall": 0.2571428571428571,
+          "f1": 0.3829787234042553
+        },
+        "delta": {
+          "tp": -12,
+          "fp": -4,
+          "fn": 12,
+          "f1": -0.2836879432624113
+        }
+      },
+      {
+        "camera_family": "family_13",
+        "before": {
+          "camera_family": "family_13",
+          "clips": [
+            "13_001",
+            "13_002",
+            "13_003",
+            "13_004",
+            "13_005",
+            "13_006",
+            "13_007"
+          ],
+          "tp": 28,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.7777777777777778,
+          "recall": 0.9655172413793104,
+          "f1": 0.8615384615384616
+        },
+        "after": {
+          "camera_family": "family_13",
+          "clips": [
+            "13_001",
+            "13_002",
+            "13_003",
+            "13_004",
+            "13_005",
+            "13_006",
+            "13_007"
+          ],
+          "tp": 26,
+          "fp": 9,
+          "fn": 3,
+          "precision": 0.7428571428571429,
+          "recall": 0.896551724137931,
+          "f1": 0.8125
+        },
+        "delta": {
+          "tp": -2,
+          "fp": 1,
+          "fn": 2,
+          "f1": -0.049038461538461586
+        }
+      },
+      {
+        "camera_family": "family_17_20",
+        "before": {
+          "camera_family": "family_17_20",
+          "clips": [
+            "17_001",
+            "17_002",
+            "20_001",
+            "20_002",
+            "20_003",
+            "20_004"
+          ],
+          "tp": 83,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.9431818181818182,
+          "recall": 0.9540229885057471,
+          "f1": 0.9485714285714286
+        },
+        "after": {
+          "camera_family": "family_17_20",
+          "clips": [
+            "17_001",
+            "17_002",
+            "20_001",
+            "20_002",
+            "20_003",
+            "20_004"
+          ],
+          "tp": 78,
+          "fp": 13,
+          "fn": 9,
+          "precision": 0.8571428571428571,
+          "recall": 0.896551724137931,
+          "f1": 0.8764044943820225
+        },
+        "delta": {
+          "tp": -5,
+          "fp": 8,
+          "fn": 5,
+          "f1": -0.07216693418940612
+        }
+      },
+      {
+        "camera_family": "family_19",
+        "before": {
+          "camera_family": "family_19",
+          "clips": [
+            "19_001",
+            "19_002",
+            "19_003",
+            "19_004",
+            "19_005",
+            "19_006",
+            "19_007"
+          ],
+          "tp": 17,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.8947368421052632,
+          "recall": 0.7727272727272727,
+          "f1": 0.8292682926829268
+        },
+        "after": {
+          "camera_family": "family_19",
+          "clips": [
+            "19_001",
+            "19_002",
+            "19_003",
+            "19_004",
+            "19_005",
+            "19_006",
+            "19_007"
+          ],
+          "tp": 14,
+          "fp": 2,
+          "fn": 8,
+          "precision": 0.875,
+          "recall": 0.6363636363636364,
+          "f1": 0.7368421052631579
+        },
+        "delta": {
+          "tp": -3,
+          "fp": 0,
+          "fn": 3,
+          "f1": -0.09242618741976893
+        }
+      },
+      {
+        "camera_family": "family_21",
+        "before": {
+          "camera_family": "family_21",
+          "clips": [
+            "21_001",
+            "21_002",
+            "21_003",
+            "21_004",
+            "21_005",
+            "21_006",
+            "21_007"
+          ],
+          "tp": 21,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9545454545454546,
+          "recall": 0.84,
+          "f1": 0.8936170212765957
+        },
+        "after": {
+          "camera_family": "family_21",
+          "clips": [
+            "21_001",
+            "21_002",
+            "21_003",
+            "21_004",
+            "21_005",
+            "21_006",
+            "21_007"
+          ],
+          "tp": 19,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.9047619047619048,
+          "recall": 0.76,
+          "f1": 0.8260869565217391
+        },
+        "delta": {
+          "tp": -2,
+          "fp": 1,
+          "fn": 2,
+          "f1": -0.06753006475485657
+        }
+      },
+      {
+        "camera_family": "family_22",
+        "before": {
+          "camera_family": "family_22",
+          "clips": [
+            "22_001",
+            "22_002",
+            "22_003",
+            "22_004"
+          ],
+          "tp": 46,
+          "fp": 4,
+          "fn": 1,
+          "precision": 0.92,
+          "recall": 0.9787234042553191,
+          "f1": 0.9484536082474226
+        },
+        "after": {
+          "camera_family": "family_22",
+          "clips": [
+            "22_001",
+            "22_002",
+            "22_003",
+            "22_004"
+          ],
+          "tp": 44,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.9361702127659575,
+          "f1": 0.967032967032967
+        },
+        "delta": {
+          "tp": -2,
+          "fp": -4,
+          "fn": 2,
+          "f1": 0.018579358785544398
+        }
+      }
+    ],
+    "source_macro_f1_delta": -0.07562141228862349,
+    "interpretation": [
+      "Matching assignments are reused unchanged; no model, threshold, candidate or scoring rerun.",
+      "Absence at an old frame does not establish removal of the same physical false event; label-interval persistence is separately listed for racket overlaps.",
+      "FP categories describe label-time relations, not verified visual causes. Near uses the existing 40ms diagnostic convention.",
+      "These repeatedly consulted source-held-out development results are not independent test evidence; no coordinate or full-video-speed conclusion."
+    ],
+    "recovered_events": 15,
+    "lost_events": 71
+  },
+  "pose": {
+    "scope": {
+      "development_videos": 121,
+      "pose_rows": 921,
+      "current_outputs": 763,
+      "evaluation_reused": true,
+      "protected_payload_records_read": 0,
+      "public15_used": false
+    },
+    "coverage": {
+      "TP": {
+        "outputs": 580,
+        "exact_frame": 406,
+        "within_one_frame_inclusive": 472,
+        "neighbor_only": 66,
+        "exact_source_groups": 10,
+        "within_one_source_groups": 10
+      },
+      "FP": {
+        "outputs": 136,
+        "exact_frame": 66,
+        "within_one_frame_inclusive": 84,
+        "neighbor_only": 18,
+        "exact_source_groups": 6,
+        "within_one_source_groups": 6
+      },
+      "excluded": {
+        "outputs": 47,
+        "exact_frame": 28,
+        "within_one_frame_inclusive": 33,
+        "neighbor_only": 5,
+        "exact_source_groups": 7,
+        "within_one_source_groups": 8
+      },
+      "all": {
+        "outputs": 763,
+        "exact_frame": 500,
+        "within_one_frame_inclusive": 589,
+        "neighbor_only": 89,
+        "exact_source_groups": 10,
+        "within_one_source_groups": 10
+      }
+    },
+    "fp_category_coverage": {
+      "duplicate_in_eligible_table_interval": {
+        "outputs": 1,
+        "exact_frame": 0,
+        "within_one_frame_inclusive": 0,
+        "neighbor_only": 0,
+        "exact_source_groups": 0,
+        "within_one_source_groups": 0
+      },
+      "inside_labeled_racket_interval": {
+        "outputs": 42,
+        "exact_frame": 32,
+        "within_one_frame_inclusive": 37,
+        "neighbor_only": 5,
+        "exact_source_groups": 4,
+        "within_one_source_groups": 4
+      },
+      "other_evaluable_background": {
+        "outputs": 74,
+        "exact_frame": 29,
+        "within_one_frame_inclusive": 39,
+        "neighbor_only": 10,
+        "exact_source_groups": 6,
+        "within_one_source_groups": 6
+      },
+      "outside_table_interval_within_existing_40ms_tolerance": {
+        "outputs": 19,
+        "exact_frame": 5,
+        "within_one_frame_inclusive": 8,
+        "neighbor_only": 3,
+        "exact_source_groups": 3,
+        "within_one_source_groups": 5
+      }
+    },
+    "racket_interval_FP_coverage": {
+      "outputs": 42,
+      "exact_frame": 32,
+      "within_one_frame_inclusive": 37,
+      "neighbor_only": 5,
+      "exact_source_groups": 4,
+      "within_one_source_groups": 4
+    },
+    "safe_supervision": {
+      "table_contact": {
+        "unique_event_bags": 467,
+        "rows": 467,
+        "sources": 10,
+        "by_source": {
+          "family_00_14_18_23_24": 118,
+          "family_01_15_16": 46,
+          "family_05": 29,
+          "family_06_07_08_12": 59,
+          "family_10": 29,
+          "family_13": 25,
+          "family_17_20": 83,
+          "family_19": 10,
+          "family_21": 22,
+          "family_22": 46
+        }
+      },
+      "racket_hit": {
+        "unique_event_bags": 176,
+        "rows": 176,
+        "sources": 10,
+        "by_source": {
+          "family_00_14_18_23_24": 65,
+          "family_01_15_16": 18,
+          "family_05": 4,
+          "family_06_07_08_12": 24,
+          "family_10": 8,
+          "family_13": 3,
+          "family_17_20": 29,
+          "family_19": 5,
+          "family_21": 5,
+          "family_22": 15
+        }
+      },
+      "background": {
+        "rows": 153,
+        "sources": 10,
+        "by_source": {
+          "family_00_14_18_23_24": 48,
+          "family_01_15_16": 24,
+          "family_05": 1,
+          "family_06_07_08_12": 45,
+          "family_10": 7,
+          "family_13": 12,
+          "family_17_20": 6,
+          "family_19": 5,
+          "family_21": 4,
+          "family_22": 1
+        }
+      },
+      "excluded": {
+        "rows": 125,
+        "reasons": {
+          "contact_without_eligible_complete_bag": 57,
+          "unknown_frame": 68
+        },
+        "original_excluded_events": 120
+      }
+    },
+    "cost": {
+      "measured_pose_candidates": 921,
+      "measured_model_seconds": 24.73890621517785,
+      "arithmetic_mean_model_ms": 26.86091880041026,
+      "model_scope": "Batch1 cuda-synchronized model([tensor]) including torchvision internal transforms and detection postprocessing; host RGB tensor conversion/device upload happen before this timer, output CPU conversion/JSON after it.",
+      "measured_probe_wall_seconds": 153.5618958339328,
+      "prepare_seconds": 127.14191688178107,
+      "decode_seconds_subset_of_prepare": 114.98005348315928,
+      "prepare_without_recorded_decode_seconds": 12.16186339862179,
+      "output_seconds": 0.8057611013064161,
+      "wall_unallocated_residual_seconds": 0.8753116356674582,
+      "decoded_frames": 42523,
+      "native_source_frames": 19778,
+      "serial_arithmetic_763_model_calls_seconds": 20.49488104471303,
+      "integrated_extra_inference_seconds": null,
+      "integrated_FPS": null
+    },
+    "conclusions": [
+      "Raw pose tensors and exact frame/PTS/ball identity can support local feature/association research and small source-separated contact classification studies; they are not player/wrist ground truth.",
+      "Current TP/FP coverage is an evaluation join only. Training eligibility must use the separately reported unchanged legal event bags and exclusions, not TP identity.",
+      "921 keyframes and 16000 person detections do not represent 16000 independent examples; same-event rows and same-source videos remain grouped.",
+      "This is an old P1-center sample; uncovered current output frames cannot inherit neighboring pose as exact current-frame evidence. +/-1 frame is availability only, with actual PTS offsets retained.",
+      "Person association, duplicate/false human boxes, spectators and wrist reliability remain unresolved from the previous fixed visual review.",
+      "The 24.74s is only synchronized model calls. Probe preparation includes repeated decoding, startup/model load, frame hashing and tensor transfer; those components are not separable into a measured deployed inference increment.",
+      "Sharing original RGB decode could reduce duplicate decode but current dense/window final selection happens at finish_video; selective pose on final events needs retained RGB or another decode, neither implementation nor memory/FPS has been measured.",
+      "Same-hardware 763*mean-call time is only a serial arithmetic scenario, not a forecast or lower bound; different frame mix, resolution, batch scheduling and GPU contention can change it."
+    ]
+  },
+  "detailed_local_evidence": {
+    "experiments/20261107_event_decision_reset/analysis/error_inventory_v001.json": {
+      "sha256": "84bc7c53ddefc300f955bc8982314ca1264d1ebb5428715f585415f8ed92b2a7",
+      "bytes": 238531
+    },
+    "experiments/20261107_event_decision_reset/analysis/outcome_review_v001.json": {
+      "sha256": "5399615a6f46100c8bbc875ea0d109376cd979ed60b55b0a96690737a744f615",
+      "bytes": 259396
+    },
+    "experiments/20261107_event_decision_reset/analysis/pose_cache_coverage_v001.json": {
+      "sha256": "99f02eabb1d381e9ff10af3f4758a5fba1fec6869b9571745ada075227a8f0ac",
+      "bytes": 106465
+    }
+  }
+}

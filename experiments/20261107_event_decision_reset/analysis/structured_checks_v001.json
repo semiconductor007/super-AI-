@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "short_sets_match_brute_force",
+      "passed": true,
+      "details": {
+        "unconstrained_cases": 32,
+        "constrained_cases": 1,
+        "maximum_error": 1.7763568394002505e-15
+      }
+    },
+    {
+      "name": "exactly_one_unknown_and_forbidden_semantics",
+      "passed": true,
+      "details": {
+        "maximum_error": 0.0,
+        "unknown_marginalized": true,
+        "forbidden_marginal": 0.0,
+        "one_bag_expected_count": 1.0
+      }
+    },
+    {
+      "name": "neighbor_feasibility_and_empty_inputs",
+      "passed": true,
+      "details": {
+        "legal_neighbors_passed": true,
+        "infeasible_cases_raised": 2,
+        "empty_set_valid": true
+      }
+    },
+    {
+      "name": "torch_gradient_matches_independent_enumeration",
+      "passed": true,
+      "details": {
+        "maximum_finite_difference_error": 2.429914602863903e-11,
+        "float32_dtype_preserved": true,
+        "upstream_gradient_multiplier_checked": true
+      }
+    },
+    {
+      "name": "large_logits_and_global_map",
+      "passed": true,
+      "details": {
+        "maximum_error": 1.1879386363489175e-14,
+        "extreme_scores_finite": true,
+        "zero_score_tie": "skip",
+        "global_two_vs_one_checked": true
+      }
+    },
+    {
+      "name": "irregular_native_pts_and_origin_shift",
+      "passed": true,
+      "details": {
+        "pts_seconds": [
+          0.0,
+          0.031,
+          0.081,
+          0.106,
+          0.19,
+          0.231
+        ],
+        "next_indices": [
+          2,
+          4,
+          4,
+          4,
+          6,
+          6
+        ],
+        "selected_indices": [
+          0,
+          2,
+          4
+        ],
+        "maximum_error": 2.7755575615628914e-16,
+        "no_nominal_fps": true
+      }
+    }
+  ],
+  "source_sha256": "a7bb900ff414a09fa1e4bd95e724b1ec124184d017360e4b625128dc25ffca80",
+  "check_sha256": "e1f6e52c227cca2343ec5c38955aff9f86e61b55351098e5f199fcf5de44102a",
+  "elapsed_seconds": 0.07377690001158044,
+  "boundary": "Synthetic short sequences only; no project labels, model fitting, scoring or SSH"
+}

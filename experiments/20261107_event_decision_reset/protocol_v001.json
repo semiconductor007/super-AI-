@@ -1,0 +1,61 @@
+{
+  "schema": "event_set_research.v1",
+  "question": "Can training the final interval-constrained event set improve the full 2D chain instead of appending proposals or fitting another fusion head?",
+  "data": {
+    "dataset": "experiments/20261105_coverage_aware_events/runs/dataset_v001",
+    "videos": 121,
+    "candidates": 17028,
+    "source_folds": 10,
+    "table_bags": 612,
+    "racket_bags": 540,
+    "known_background_rows": 13571,
+    "unknown_rows": 504,
+    "public15_used": false,
+    "protected33_used": false,
+    "normalization": "Reuse existing fold legal rows only; no held-out or excluded-row fit"
+  },
+  "model": {
+    "architecture": "DenseContextModel, unchanged 31651 parameters and native-time features",
+    "initialization": "From scratch for each source fold, no checkpoint reuse",
+    "unary": "table_logit - logsumexp(racket_logit, background_logit)",
+    "added_visual_network": false
+  },
+  "objective": {
+    "all_sets": "All subsets including empty, with adjacent events >=80ms by actual PTS",
+    "compatible_sets": "Exactly one event per complete table bag; zero on known racket/background rows; excluded rows freely marginalized",
+    "loss": "mean_video((logZ_all - logZ_compatible)/(1+complete_table_bags_in_video))",
+    "minimum_separation_seconds": 0.08,
+    "comparison_epsilon_seconds": 1e-9,
+    "infeasible_labels": "Stop before fitting; do not silently remove annotated events",
+    "pointwise_class_gate": false,
+    "forced_union_with_previous_outputs": false
+  },
+  "training": {
+    "fits": 10,
+    "epochs": 80,
+    "seed": 20261103,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "video_batch_size": 8,
+    "threads": 2,
+    "interop_threads": 1,
+    "checkpoint": "Fixed last epoch",
+    "variants": 1
+  },
+  "evaluation": {
+    "new_arm": "Single event-set model; MAP on same 80ms set structure",
+    "controls": ["Existing dense single model", "Existing dense plus window main research candidate"],
+    "metrics": ["Frozen strict time F1", "Existing 40ms diagnostic", "Per-source changes", "Recovered and lost annotated events"],
+    "control_scores_recomputed": false,
+    "development_coordinate_truth": "No precise independent XY truth; no new coordinate accuracy claim",
+    "independent_generalization": false,
+    "speed": "Cache CPU training and decoding cost only; no full-video FPS claim"
+  },
+  "decision": {
+    "continue": "Assess full-chain net benefit, source coverage, retained/recovered events and cost together; no tiny-macro veto",
+    "stop": "If no net benefit and no concrete implementation or constraint defect, retain the result and stop this loss-direction without threshold/width/epoch sweeps",
+    "stable_reference": "Unchanged official/P1; current dense+window version retained independently",
+    "deployment": "Only prepare all121 deployment fit and runtime after reviewing this one OOF result"
+  }
+}
