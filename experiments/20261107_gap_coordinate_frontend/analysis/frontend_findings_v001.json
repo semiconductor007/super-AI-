@@ -1,0 +1,58 @@
+{
+  "schema": "frontend_findings_v001",
+  "date": "2026-11-07",
+  "official_decoder": {
+    "input": "3 RGB frames normalized to 1x9x288x512",
+    "used_output_channel": 1,
+    "threshold": 0.7,
+    "center": "weighted centroid of all above-threshold pixels",
+    "confidence": "maximum heat value, not a calibrated probability of correct center",
+    "code": "experiments/20261107_masked_gap_decision/runs/packet_v001/bundle/version/participant/pingpang/participant/ball_detector.py"
+  },
+  "current_121_observations": {
+    "padding": 121,
+    "real_center_frames": 19657,
+    "none": 2349,
+    "reliable": 17028,
+    "returned_below_reliable_075": 280
+  },
+  "observation_count_note": "None includes out-of-view, occlusion and visually difficult frames; not a measured true-ball miss rate. No full heatmaps are saved in this121 cache.",
+  "current_fn_boundary": "Before masked-gap:100 FN comprise10 no reliable candidates,79 not nominated correctly,11 within-branch conflicts. Those79 cannot all be attributed to detector errors.",
+  "prior_endpoint_failure": {
+    "record": "experiments/20261014_combo_tip_trial/实验记录.md",
+    "public15_total_parent": 75.453,
+    "candidate": 75.313,
+    "final_xy_only_accuracy_delta": -1.563,
+    "conclusion": "Fixed previous-motion blur endpoint rule failed; not retried here"
+  },
+  "historical_heatmap_scope": {
+    "raw_maps": 702,
+    "real_centers": 698,
+    "multi_component_frames": 18,
+    "capture_receipt": "experiments/20261014_combo_conflict_heatmap/runs/capture_v001/capture/capture_receipt.json",
+    "historical_engine_sha256": "309e487eac030de0ff78ad8196f9c89414a8481c4345667d140f908c1b52cf66"
+  },
+  "primary_sources": [
+    {
+      "url": "https://github.com/nttcom/WASB-SBDT/blob/main/src/detectors/postprocessor.py",
+      "transferable": "Separate connected blobs and retain weighted centers plus mass.",
+      "limit": "Model-specific score/threshold and tracker behavior cannot be copied as validated choices."
+    },
+    {
+      "url": "https://github.com/qaz812345/TrackNetV3/blob/master/predict.py",
+      "transferable": "Combine overlapping-window predictions and handle incomplete boundary windows.",
+      "limit": "Author model uses different sequence context; current cache only contains ch1."
+    },
+    {
+      "url": "https://people.cs.nycu.edu.tw/~yushuen/data/TrackNetV3.pdf",
+      "transferable": "Distinguish missing due to occlusion from leaving camera view before trajectory repair.",
+      "limit": "Badminton-specific height rule and trained rectifier are not directly transferable."
+    }
+  ],
+  "current_result": {
+    "all_pixel": 30,
+    "largest_mass": 30,
+    "any_component_oracle": 30
+  },
+  "next_decision_basis": "Use this fixed probe as a mechanism check. Any development121 heatmap collection and current full-chain comparison require a separately prepared batch; no claim of benefit from more blobs alone."
+}

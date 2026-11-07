@@ -1,0 +1,1376 @@
+{
+  "schema": "frozen_pose_gap_combination.v1",
+  "summary": {
+    "metrics": {
+      "tp": 582,
+      "fp": 121,
+      "fn": 98,
+      "precision": 0.8278805120910384,
+      "recall": 0.8558823529411764,
+      "f1": 0.841648590021692
+    },
+    "total_predictions": 756,
+    "eligible_positive_events": 680,
+    "unknown_excluded_predictions": 53,
+    "partial_positive_excluded_predictions": 0,
+    "source_macro_f1": 0.8450706178890277,
+    "per_camera_family": [
+      {
+        "camera_family": "family_00_14_18_23_24",
+        "clips": [
+          "00_001",
+          "00_002",
+          "00_003",
+          "00_004",
+          "00_005",
+          "00_006",
+          "00_007",
+          "14_001",
+          "14_002",
+          "14_003",
+          "14_004",
+          "14_005",
+          "14_006",
+          "14_007",
+          "18_001",
+          "18_002",
+          "18_003",
+          "18_004",
+          "18_005",
+          "18_006",
+          "18_007",
+          "23_001",
+          "23_002",
+          "23_003",
+          "23_004",
+          "23_005",
+          "23_006",
+          "23_007",
+          "24_001",
+          "24_002",
+          "24_003",
+          "24_004",
+          "24_005",
+          "24_006",
+          "24_007"
+        ],
+        "tp": 156,
+        "fp": 46,
+        "fn": 19,
+        "precision": 0.7722772277227723,
+        "recall": 0.8914285714285715,
+        "f1": 0.8275862068965517
+      },
+      {
+        "camera_family": "family_01_15_16",
+        "clips": [
+          "01_001",
+          "01_002",
+          "01_003",
+          "01_004",
+          "01_005",
+          "01_006",
+          "01_007",
+          "15_001",
+          "15_002",
+          "15_003",
+          "15_004",
+          "15_005",
+          "15_006",
+          "15_007",
+          "16_001",
+          "16_002",
+          "16_003",
+          "16_004"
+        ],
+        "tp": 72,
+        "fp": 25,
+        "fn": 22,
+        "precision": 0.7422680412371134,
+        "recall": 0.7659574468085106,
+        "f1": 0.7539267015706806
+      },
+      {
+        "camera_family": "family_05",
+        "clips": [
+          "05_001"
+        ],
+        "tp": 34,
+        "fp": 0,
+        "fn": 10,
+        "precision": 1.0,
+        "recall": 0.7727272727272727,
+        "f1": 0.8717948717948718
+      },
+      {
+        "camera_family": "family_06_07_08_12",
+        "clips": [
+          "06_001",
+          "06_002",
+          "06_003",
+          "06_004",
+          "06_005",
+          "06_006",
+          "06_007",
+          "07_001",
+          "07_002",
+          "07_003",
+          "07_004",
+          "07_005",
+          "07_006",
+          "07_007",
+          "08_001",
+          "08_002",
+          "08_003",
+          "08_004",
+          "08_005",
+          "08_006",
+          "08_007",
+          "12_001",
+          "12_002",
+          "12_003",
+          "12_004",
+          "12_005",
+          "12_006",
+          "12_007",
+          "12_008"
+        ],
+        "tp": 102,
+        "fp": 22,
+        "fn": 20,
+        "precision": 0.8225806451612904,
+        "recall": 0.8360655737704918,
+        "f1": 0.8292682926829268
+      },
+      {
+        "camera_family": "family_10",
+        "clips": [
+          "10_001",
+          "10_002",
+          "10_003",
+          "10_004",
+          "10_005",
+          "10_006",
+          "10_007"
+        ],
+        "tp": 25,
+        "fp": 6,
+        "fn": 10,
+        "precision": 0.8064516129032258,
+        "recall": 0.7142857142857143,
+        "f1": 0.7575757575757576
+      },
+      {
+        "camera_family": "family_13",
+        "clips": [
+          "13_001",
+          "13_002",
+          "13_003",
+          "13_004",
+          "13_005",
+          "13_006",
+          "13_007"
+        ],
+        "tp": 28,
+        "fp": 10,
+        "fn": 1,
+        "precision": 0.7368421052631579,
+        "recall": 0.9655172413793104,
+        "f1": 0.835820895522388
+      },
+      {
+        "camera_family": "family_17_20",
+        "clips": [
+          "17_001",
+          "17_002",
+          "20_001",
+          "20_002",
+          "20_003",
+          "20_004"
+        ],
+        "tp": 83,
+        "fp": 6,
+        "fn": 4,
+        "precision": 0.9325842696629213,
+        "recall": 0.9540229885057471,
+        "f1": 0.9431818181818182
+      },
+      {
+        "camera_family": "family_19",
+        "clips": [
+          "19_001",
+          "19_002",
+          "19_003",
+          "19_004",
+          "19_005",
+          "19_006",
+          "19_007"
+        ],
+        "tp": 16,
+        "fp": 3,
+        "fn": 6,
+        "precision": 0.8421052631578947,
+        "recall": 0.7272727272727273,
+        "f1": 0.7804878048780488
+      },
+      {
+        "camera_family": "family_21",
+        "clips": [
+          "21_001",
+          "21_002",
+          "21_003",
+          "21_004",
+          "21_005",
+          "21_006",
+          "21_007"
+        ],
+        "tp": 21,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.9545454545454546,
+        "recall": 0.84,
+        "f1": 0.8936170212765957
+      },
+      {
+        "camera_family": "family_22",
+        "clips": [
+          "22_001",
+          "22_002",
+          "22_003",
+          "22_004"
+        ],
+        "tp": 45,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.9574468085106383,
+        "recall": 0.9574468085106383,
+        "f1": 0.9574468085106383
+      }
+    ]
+  },
+  "reused_parent_scores": {
+    "DENSE_UNION": {
+      "metrics": {
+        "tp": 580,
+        "fp": 136,
+        "fn": 100,
+        "precision": 0.8100558659217877,
+        "recall": 0.8529411764705882,
+        "f1": 0.830945558739255
+      },
+      "total_predictions": 763,
+      "eligible_positive_events": 680,
+      "unknown_excluded_predictions": 47,
+      "partial_positive_excluded_predictions": 0,
+      "source_macro_f1": 0.8420989360534982,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "clips": [
+            "00_001",
+            "00_002",
+            "00_003",
+            "00_004",
+            "00_005",
+            "00_006",
+            "00_007",
+            "14_001",
+            "14_002",
+            "14_003",
+            "14_004",
+            "14_005",
+            "14_006",
+            "14_007",
+            "18_001",
+            "18_002",
+            "18_003",
+            "18_004",
+            "18_005",
+            "18_006",
+            "18_007",
+            "23_001",
+            "23_002",
+            "23_003",
+            "23_004",
+            "23_005",
+            "23_006",
+            "23_007",
+            "24_001",
+            "24_002",
+            "24_003",
+            "24_004",
+            "24_005",
+            "24_006",
+            "24_007"
+          ],
+          "tp": 153,
+          "fp": 53,
+          "fn": 22,
+          "precision": 0.7427184466019418,
+          "recall": 0.8742857142857143,
+          "f1": 0.8031496062992126
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "clips": [
+            "01_001",
+            "01_002",
+            "01_003",
+            "01_004",
+            "01_005",
+            "01_006",
+            "01_007",
+            "15_001",
+            "15_002",
+            "15_003",
+            "15_004",
+            "15_005",
+            "15_006",
+            "15_007",
+            "16_001",
+            "16_002",
+            "16_003",
+            "16_004"
+          ],
+          "tp": 72,
+          "fp": 23,
+          "fn": 22,
+          "precision": 0.7578947368421053,
+          "recall": 0.7659574468085106,
+          "f1": 0.7619047619047619
+        },
+        {
+          "camera_family": "family_05",
+          "clips": [
+            "05_001"
+          ],
+          "tp": 38,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.9743589743589743,
+          "recall": 0.8636363636363636,
+          "f1": 0.9156626506024096
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "clips": [
+            "06_001",
+            "06_002",
+            "06_003",
+            "06_004",
+            "06_005",
+            "06_006",
+            "06_007",
+            "07_001",
+            "07_002",
+            "07_003",
+            "07_004",
+            "07_005",
+            "07_006",
+            "07_007",
+            "08_001",
+            "08_002",
+            "08_003",
+            "08_004",
+            "08_005",
+            "08_006",
+            "08_007",
+            "12_001",
+            "12_002",
+            "12_003",
+            "12_004",
+            "12_005",
+            "12_006",
+            "12_007",
+            "12_008"
+          ],
+          "tp": 101,
+          "fp": 32,
+          "fn": 21,
+          "precision": 0.7593984962406015,
+          "recall": 0.8278688524590164,
+          "f1": 0.792156862745098
+        },
+        {
+          "camera_family": "family_10",
+          "clips": [
+            "10_001",
+            "10_002",
+            "10_003",
+            "10_004",
+            "10_005",
+            "10_006",
+            "10_007"
+          ],
+          "tp": 21,
+          "fp": 7,
+          "fn": 14,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666
+        },
+        {
+          "camera_family": "family_13",
+          "clips": [
+            "13_001",
+            "13_002",
+            "13_003",
+            "13_004",
+            "13_005",
+            "13_006",
+            "13_007"
+          ],
+          "tp": 28,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.7777777777777778,
+          "recall": 0.9655172413793104,
+          "f1": 0.8615384615384616
+        },
+        {
+          "camera_family": "family_17_20",
+          "clips": [
+            "17_001",
+            "17_002",
+            "20_001",
+            "20_002",
+            "20_003",
+            "20_004"
+          ],
+          "tp": 83,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.9431818181818182,
+          "recall": 0.9540229885057471,
+          "f1": 0.9485714285714286
+        },
+        {
+          "camera_family": "family_19",
+          "clips": [
+            "19_001",
+            "19_002",
+            "19_003",
+            "19_004",
+            "19_005",
+            "19_006",
+            "19_007"
+          ],
+          "tp": 17,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.8947368421052632,
+          "recall": 0.7727272727272727,
+          "f1": 0.8292682926829268
+        },
+        {
+          "camera_family": "family_21",
+          "clips": [
+            "21_001",
+            "21_002",
+            "21_003",
+            "21_004",
+            "21_005",
+            "21_006",
+            "21_007"
+          ],
+          "tp": 21,
+          "fp": 1,
+          "fn": 4,
+          "precision": 0.9545454545454546,
+          "recall": 0.84,
+          "f1": 0.8936170212765957
+        },
+        {
+          "camera_family": "family_22",
+          "clips": [
+            "22_001",
+            "22_002",
+            "22_003",
+            "22_004"
+          ],
+          "tp": 46,
+          "fp": 4,
+          "fn": 1,
+          "precision": 0.92,
+          "recall": 0.9787234042553191,
+          "f1": 0.9484536082474226
+        }
+      ]
+    },
+    "MASKED_GAP": {
+      "metrics": {
+        "tp": 593,
+        "fp": 151,
+        "fn": 87,
+        "precision": 0.7970430107526881,
+        "recall": 0.8720588235294118,
+        "f1": 0.8328651685393258
+      },
+      "total_predictions": 799,
+      "eligible_positive_events": 680,
+      "unknown_excluded_predictions": 55,
+      "partial_positive_excluded_predictions": 0,
+      "source_macro_f1": 0.8439599374800484,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "clips": [
+            "00_001",
+            "00_002",
+            "00_003",
+            "00_004",
+            "00_005",
+            "00_006",
+            "00_007",
+            "14_001",
+            "14_002",
+            "14_003",
+            "14_004",
+            "14_005",
+            "14_006",
+            "14_007",
+            "18_001",
+            "18_002",
+            "18_003",
+            "18_004",
+            "18_005",
+            "18_006",
+            "18_007",
+            "23_001",
+            "23_002",
+            "23_003",
+            "23_004",
+            "23_005",
+            "23_006",
+            "23_007",
+            "24_001",
+            "24_002",
+            "24_003",
+            "24_004",
+            "24_005",
+            "24_006",
+            "24_007"
+          ],
+          "tp": 158,
+          "fp": 59,
+          "fn": 17,
+          "precision": 0.728110599078341,
+          "recall": 0.9028571428571428,
+          "f1": 0.8061224489795918
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "clips": [
+            "01_001",
+            "01_002",
+            "01_003",
+            "01_004",
+            "01_005",
+            "01_006",
+            "01_007",
+            "15_001",
+            "15_002",
+            "15_003",
+            "15_004",
+            "15_005",
+            "15_006",
+            "15_007",
+            "16_001",
+            "16_002",
+            "16_003",
+            "16_004"
+          ],
+          "tp": 73,
+          "fp": 26,
+          "fn": 21,
+          "precision": 0.7373737373737373,
+          "recall": 0.776595744680851,
+          "f1": 0.7564766839378239
+        },
+        {
+          "camera_family": "family_05",
+          "clips": [
+            "05_001"
+          ],
+          "tp": 38,
+          "fp": 1,
+          "fn": 6,
+          "precision": 0.9743589743589743,
+          "recall": 0.8636363636363636,
+          "f1": 0.9156626506024096
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "clips": [
+            "06_001",
+            "06_002",
+            "06_003",
+            "06_004",
+            "06_005",
+            "06_006",
+            "06_007",
+            "07_001",
+            "07_002",
+            "07_003",
+            "07_004",
+            "07_005",
+            "07_006",
+            "07_007",
+            "08_001",
+            "08_002",
+            "08_003",
+            "08_004",
+            "08_005",
+            "08_006",
+            "08_007",
+            "12_001",
+            "12_002",
+            "12_003",
+            "12_004",
+            "12_005",
+            "12_006",
+            "12_007",
+            "12_008"
+          ],
+          "tp": 104,
+          "fp": 33,
+          "fn": 18,
+          "precision": 0.7591240875912408,
+          "recall": 0.8524590163934426,
+          "f1": 0.803088803088803
+        },
+        {
+          "camera_family": "family_10",
+          "clips": [
+            "10_001",
+            "10_002",
+            "10_003",
+            "10_004",
+            "10_005",
+            "10_006",
+            "10_007"
+          ],
+          "tp": 25,
+          "fp": 7,
+          "fn": 10,
+          "precision": 0.78125,
+          "recall": 0.7142857142857143,
+          "f1": 0.746268656716418
+        },
+        {
+          "camera_family": "family_13",
+          "clips": [
+            "13_001",
+            "13_002",
+            "13_003",
+            "13_004",
+            "13_005",
+            "13_006",
+            "13_007"
+          ],
+          "tp": 28,
+          "fp": 10,
+          "fn": 1,
+          "precision": 0.7368421052631579,
+          "recall": 0.9655172413793104,
+          "f1": 0.835820895522388
+        },
+        {
+          "camera_family": "family_17_20",
+          "clips": [
+            "17_001",
+            "17_002",
+            "20_001",
+            "20_002",
+            "20_003",
+            "20_004"
+          ],
+          "tp": 83,
+          "fp": 6,
+          "fn": 4,
+          "precision": 0.9325842696629213,
+          "recall": 0.9540229885057471,
+          "f1": 0.9431818181818182
+        },
+        {
+          "camera_family": "family_19",
+          "clips": [
+            "19_001",
+            "19_002",
+            "19_003",
+            "19_004",
+            "19_005",
+            "19_006",
+            "19_007"
+          ],
+          "tp": 17,
+          "fp": 3,
+          "fn": 5,
+          "precision": 0.85,
+          "recall": 0.7727272727272727,
+          "f1": 0.8095238095238095
+        },
+        {
+          "camera_family": "family_21",
+          "clips": [
+            "21_001",
+            "21_002",
+            "21_003",
+            "21_004",
+            "21_005",
+            "21_006",
+            "21_007"
+          ],
+          "tp": 21,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.9130434782608695,
+          "recall": 0.84,
+          "f1": 0.875
+        },
+        {
+          "camera_family": "family_22",
+          "clips": [
+            "22_001",
+            "22_002",
+            "22_003",
+            "22_004"
+          ],
+          "tp": 46,
+          "fp": 4,
+          "fn": 1,
+          "precision": 0.92,
+          "recall": 0.9787234042553191,
+          "f1": 0.9484536082474226
+        }
+      ]
+    },
+    "POSE_FULL763": {
+      "metrics": {
+        "tp": 569,
+        "fp": 106,
+        "fn": 111,
+        "precision": 0.8429629629629629,
+        "recall": 0.836764705882353,
+        "f1": 0.8398523985239852
+      },
+      "total_predictions": 720,
+      "eligible_positive_events": 680,
+      "unknown_excluded_predictions": 45,
+      "partial_positive_excluded_predictions": 0,
+      "source_macro_f1": 0.8432491122488708,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "clips": [
+            "00_001",
+            "00_002",
+            "00_003",
+            "00_004",
+            "00_005",
+            "00_006",
+            "00_007",
+            "14_001",
+            "14_002",
+            "14_003",
+            "14_004",
+            "14_005",
+            "14_006",
+            "14_007",
+            "18_001",
+            "18_002",
+            "18_003",
+            "18_004",
+            "18_005",
+            "18_006",
+            "18_007",
+            "23_001",
+            "23_002",
+            "23_003",
+            "23_004",
+            "23_005",
+            "23_006",
+            "23_007",
+            "24_001",
+            "24_002",
+            "24_003",
+            "24_004",
+            "24_005",
+            "24_006",
+            "24_007"
+          ],
+          "tp": 151,
+          "fp": 40,
+          "fn": 24,
+          "precision": 0.7905759162303665,
+          "recall": 0.8628571428571429,
+          "f1": 0.825136612021858
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "clips": [
+            "01_001",
+            "01_002",
+            "01_003",
+            "01_004",
+            "01_005",
+            "01_006",
+            "01_007",
+            "15_001",
+            "15_002",
+            "15_003",
+            "15_004",
+            "15_005",
+            "15_006",
+            "15_007",
+            "16_001",
+            "16_002",
+            "16_003",
+            "16_004"
+          ],
+          "tp": 71,
+          "fp": 22,
+          "fn": 23,
+          "precision": 0.7634408602150538,
+          "recall": 0.7553191489361702,
+          "f1": 0.7593582887700535
+        },
+        {
+          "camera_family": "family_05",
+          "clips": [
+            "05_001"
+          ],
+          "tp": 34,
+          "fp": 0,
+          "fn": 10,
+          "precision": 1.0,
+          "recall": 0.7727272727272727,
+          "f1": 0.8717948717948718
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "clips": [
+            "06_001",
+            "06_002",
+            "06_003",
+            "06_004",
+            "06_005",
+            "06_006",
+            "06_007",
+            "07_001",
+            "07_002",
+            "07_003",
+            "07_004",
+            "07_005",
+            "07_006",
+            "07_007",
+            "08_001",
+            "08_002",
+            "08_003",
+            "08_004",
+            "08_005",
+            "08_006",
+            "08_007",
+            "12_001",
+            "12_002",
+            "12_003",
+            "12_004",
+            "12_005",
+            "12_006",
+            "12_007",
+            "12_008"
+          ],
+          "tp": 99,
+          "fp": 21,
+          "fn": 23,
+          "precision": 0.825,
+          "recall": 0.8114754098360656,
+          "f1": 0.8181818181818182
+        },
+        {
+          "camera_family": "family_10",
+          "clips": [
+            "10_001",
+            "10_002",
+            "10_003",
+            "10_004",
+            "10_005",
+            "10_006",
+            "10_007"
+          ],
+          "tp": 21,
+          "fp": 6,
+          "fn": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.6,
+          "f1": 0.6774193548387096
+        },
+        {
+          "camera_family": "family_13",
+          "clips": [
+            "13_001",
+            "13_002",
+            "13_003",
+            "13_004",
+            "13_005",
+            "13_006",
+            "13_007"
+          ],
+          "tp": 28,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.7777777777777778,
+          "recall": 0.9655172413793104,
+          "f1": 0.8615384615384616
+        },
+        {
+          "camera_family": "family_17_20",
+          "clips": [
+            "17_001",
+            "17_002",
+            "20_001",
+            "20_002",
+            "20_003",
+            "20_004"
+          ],
+          "tp": 83,
+          "fp": 5,
+          "fn": 4,
+          "precision": 0.9431818181818182,
+          "recall": 0.9540229885057471,
+          "f1": 0.9485714285714286
+        },
+        {
+          "camera_family": "family_19",
+          "clips": [
+            "19_001",
+            "19_002",
+            "19_003",
+            "19_004",
+            "19_005",
+            "19_006",
+            "19_007"
+          ],
+          "tp": 16,
+          "fp": 2,
+          "fn": 6,
+          "precision": 0.8888888888888888,
+          "recall": 0.7272727272727273,
+          "f1": 0.8
+        },
+        {
+          "camera_family": "family_21",
+          "clips": [
+            "21_001",
+            "21_002",
+            "21_003",
+            "21_004",
+            "21_005",
+            "21_006",
+            "21_007"
+          ],
+          "tp": 21,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.84,
+          "f1": 0.9130434782608695
+        },
+        {
+          "camera_family": "family_22",
+          "clips": [
+            "22_001",
+            "22_002",
+            "22_003",
+            "22_004"
+          ],
+          "tp": 45,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.9574468085106383,
+          "recall": 0.9574468085106383,
+          "f1": 0.9574468085106383
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "DENSE_UNION": {
+      "delta": {
+        "tp": 2,
+        "fp": -15,
+        "fn": -2,
+        "f1": 0.010703031282436992
+      },
+      "recovered_events": 13,
+      "lost_events": 11,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 3,
+            "fp": -7,
+            "fn": -3,
+            "f1": 0.024436600597339098
+          }
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.007978060334081216
+          }
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": -4,
+            "fp": -1,
+            "fn": 4,
+            "f1": -0.04386777880753778
+          }
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": 1,
+            "fp": -10,
+            "fn": -1,
+            "f1": 0.03711142993782879
+          }
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 4,
+            "fp": -1,
+            "fn": -4,
+            "f1": 0.09090909090909094
+          }
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.025717566016073556
+          }
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.005389610389610389
+          }
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": -1,
+            "fp": 1,
+            "fn": 1,
+            "f1": -0.04878048780487798
+          }
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.008993200263215706
+          }
+        }
+      ]
+    },
+    "MASKED_GAP": {
+      "delta": {
+        "tp": -11,
+        "fp": -30,
+        "fn": 11,
+        "f1": 0.008783421482366216
+      },
+      "recovered_events": 0,
+      "lost_events": 11,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": -2,
+            "fp": -13,
+            "fn": 2,
+            "f1": 0.02146375791695987
+          }
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": -1,
+            "fp": -1,
+            "fn": 1,
+            "f1": -0.002549982367143211
+          }
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": -4,
+            "fp": -1,
+            "fn": 4,
+            "f1": -0.04386777880753778
+          }
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": -2,
+            "fp": -11,
+            "fn": 2,
+            "f1": 0.02617948959412375
+          }
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.011307100859339614
+          }
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": -1,
+            "fp": 0,
+            "fn": 1,
+            "f1": -0.029036004645760727
+          }
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.018617021276595702
+          }
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": -1,
+            "fp": -2,
+            "fn": 1,
+            "f1": 0.008993200263215706
+          }
+        }
+      ]
+    },
+    "POSE_FULL763": {
+      "delta": {
+        "tp": 13,
+        "fp": 15,
+        "fn": -13,
+        "f1": 0.0017961914977068227
+      },
+      "recovered_events": 13,
+      "lost_events": 0,
+      "per_camera_family": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 5,
+            "fp": 6,
+            "fn": -5,
+            "f1": 0.0024495948746937612
+          }
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 1,
+            "fp": 3,
+            "fn": -1,
+            "f1": -0.005431587199372867
+          }
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": 3,
+            "fp": 1,
+            "fn": -3,
+            "f1": 0.011086474501108556
+          }
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 4,
+            "fp": 0,
+            "fn": -4,
+            "f1": 0.08015640273704794
+          }
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.025717566016073556
+          }
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.005389610389610389
+          }
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.019512195121951237
+          }
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.01942645698427381
+          }
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "deleted_parent_output_assessments": {
+    "fp_in_evaluable_range": 29,
+    "tp": 12,
+    "unknown_excluded": 2
+  },
+  "gap_retention": {
+    "original_gap_recovered_gt": 13,
+    "recovered_gt_still_matched": 13,
+    "recovered_gt_lost": 0,
+    "all36_original_gap_records_preserved": true,
+    "original_gap_new_tp_outputs": 14,
+    "original_new_tp_outputs_still_tp": 14,
+    "original_new_tp_matched_gt_still_matched": 14,
+    "original_new_tp_pairing_changes": 0,
+    "new_output_assessments_before": {
+      "unknown_excluded": 8,
+      "fp_in_evaluable_range": 14,
+      "tp": 14
+    },
+    "new_output_assessments_after": {
+      "unknown_excluded": 8,
+      "fp_in_evaluable_range": 14,
+      "tp": 14
+    },
+    "original_new_tp_shared_with_dense_gt": 1,
+    "matching_note": "14 original gap TP outputs include13 new GT recoveries and1 already-hit GT reassignment; output identity counts need not equal net event changes."
+  },
+  "source_sha256": {
+    "experiments/20261107_gap_coordinate_frontend/code/evaluate_frozen_pose_gap.py": "c702bd1327ab1ba77671e9c9e6b58703e5c90b5db1b35f33b1bbab38983e0ab4",
+    "experiments/20261107_pose_event_evidence/code/evaluate_missing_pose.py": "bba52053983540608e48f1901639b972b11802855d374aac095ef84b65add493",
+    "experiments/20261107_pose_event_evidence/versions/v001/participant/pingpang/participant/pose_event_v001/model.py": "a7c9562b7189fa4a62452b15deb73f7c06a3ef2817946a4a95253c2bc670978d",
+    "experiments/20261107_pose_event_evidence/protocol_v001.json": "4807c634c847d679b8a48f4fa2b188ebe04ed69af5122f1452c23e8316bb65ed",
+    "experiments/20261107_pose_event_evidence/runs/lofo_v001/source_seal.json": "7b619625cde521ec76607bb63839ccda228c924fd7d2d6448b7f6d41289a2b17",
+    "experiments/20261107_pose_event_evidence/runs/dataset_v001/folds.json": "724b8893c9c7ea5bf25c8b77a295b82d78637048d23d4728a8d69cd476136c5b",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/input_seal.json": "dc89adb64249418a43942dd5903fcae64740c04fc8658414f5c39e51d5aef541",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/report.json": "706887bdfb655e2dd6fbbd32e28f03d52d659378b62c3a570311fd91de1e5c55",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/run_status.json": "f87eeb089db3380f3d79f60cf98f84c6326682b999487fb7f788bd51350c7370",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/extended_pose_index.json": "0627de11505b2fa7ade0adcce84f41ee769f7179dafe5dfe57f8d900578082f1",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/trajectory_pose_combined_probabilities.npy": "32bc803deca1d067d81f53c9e0d73a998165ffad4482874e084b6b2ea169a443",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/has_valid_pose.npy": "1b195291cb4af4b7c671bda1a56792a716e43e81d037db1ef50e4e72f264eefe",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/trajectory_pose/deleted_outputs.json": "4a152c268529e4751440616f415411369211d6515699d3189c6487ec5af7e6e1",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/trajectory_pose/predictions.json": "1a0021fc2a19e6588460c5e63f99a354ac11903e1754b49ffc6a6c5b0069541f",
+    "experiments/20261107_pose_event_evidence/runs/missing_pose_evaluation_v001/trajectory_pose/strict.json": "ef1c1fccce50f211e46fa617ddd661f5e2e69b7ff472a1ab13645f9125778f0d",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/predictions.json": "1991ce10cb2b1fc327a56a64c8216437cc97c36e9c533ba2d5a03572b6fb468f",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/report.json": "ce70251bf22bba47caa85e62af52b15fa6a51929a705471c2b0b050e8cb67151",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/strict.json": "76c7b855307e8ddd4331eec9f6a0a7c43afb461a1d2f18b2bd7b19801865dcc4",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/predictions.json": "feeddce059334a691aadac428722b3f01d0cde311004067f4ecebf6ee3b70ffe",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+  },
+  "predictions_sha256": "c901b6284d1a782eb612a5e5f453a5971b19c1aee903c2922977aad401ee425a",
+  "strict_sha256": "0fc7f985d4984e86efc367f5570da1628900f20522859ab25d357324e984daf5",
+  "training_runs": 0,
+  "model_forward_calls": 0,
+  "scoring_runs": 1,
+  "parent_score_calls": 0,
+  "protected33_used": false,
+  "public15_used": false,
+  "network_calls": 0,
+  "candidates_added": 0,
+  "threshold_changes": 0,
+  "exact_XY_score": null,
+  "full_video_fps": null,
+  "limitations": [
+    "Fixed development121 OOF cache combination, not a deployed end-to-end visual pipeline or independent test.",
+    "Pose filters only the original763 outputs; all36 previously admitted gap outputs remain unchanged and unverified by same-frame pose.",
+    "Earlier rejected gap candidates are not readmitted after pose deletion; no conflict reselection is performed.",
+    "Time-only evaluation under existing source completeness declarations and unknown-region rules; gap XY and full runtime cost remain unverified."
+  ]
+}

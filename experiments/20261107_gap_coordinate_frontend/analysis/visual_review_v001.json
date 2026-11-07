@@ -1,0 +1,26 @@
+{
+  "schema": "limited_gap_visual_review.v1",
+  "date": "2026-11-07",
+  "reviewer": "Codex root, visual inspection of native-frame sequences",
+  "source": "runs/coordinate_check_v001/review_images/manifest.json",
+  "cases": [
+    {
+      "candidate_id": "07_006:gap:116:121",
+      "viewed_frames": [114, 115, 116, 117, 118, 119, 120, 121, 122],
+      "observed": "The incoming streak is visible before the gap; the near-side ball path overlaps the player's body during the gap; the ball is visible again afterwards. The fitted marker projects onto the occluding player's body, not a clearly visible ball.",
+      "conclusion": "Occlusion prevents an independent precise contact XY or unique event-timing label from this inspection. The original rough point also cannot be treated as truth.",
+      "precise_xy_verified": false
+    },
+    {
+      "candidate_id": "23_005:gap:15:18",
+      "viewed_frames": [13, 14, 15, 16, 17, 18, 19, 20, 21],
+      "observed": "The fitted marker is near the racket player's arm at the table edge; the subsequent visible ball streak moves across the table projection. The emitted-frame crop does not reveal a precise visible ball at the fitted marker.",
+      "conclusion": "This is a meaningful localization/event-identity ambiguity. The visual sequence does not establish whether the approximate annotation or continuous fit is the correct contact location. No new truth point or event relabeling is produced.",
+      "precise_xy_verified": false
+    }
+  ],
+  "gt_changes": 0,
+  "new_training_labels": 0,
+  "rule_changes": 0,
+  "limitations": "Two cases were selected for disagreement with existing approximate coordinates. This is targeted diagnostic review, not independent expert acceptance or a representative accuracy estimate."
+}

@@ -1,0 +1,4746 @@
+{
+  "schema": "gap_added_coordinate_consistency.v1",
+  "input_sha256": {
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "04_训练集事件标注_154段.json": "dd831b355926b1eee8521e8efafda60a02d4072288ce9b561898ac21f0646b76",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/evaluation/window_dense_union/strict.json": "48c2408f0665a594b2bd702bf1a0120ea165c224298ea436338a2e276fb7c467",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/strict.json": "76c7b855307e8ddd4331eec9f6a0a7c43afb461a1d2f18b2bd7b19801865dcc4",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/predictions.json": "1991ce10cb2b1fc327a56a64c8216437cc97c36e9c533ba2d5a03572b6fb468f",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/report.json": "ce70251bf22bba47caa85e62af52b15fa6a51929a705471c2b0b050e8cb67151",
+    "experiments/20261107_masked_gap_decision/analysis/outcome_review_v001.json": "69f937c330b217d06e5a2968185ca66eee710d6a0a4875ab8a9f3b4c889518d7",
+    "experiments/20261107_masked_gap_decision/runs/dataset_v001/index.jsonl": "1cc25adeb894d659fd02f48eac351dbe31a7277bbd1114ff264024d6a185a6c6",
+    "experiments/20261107_masked_gap_decision/versions/v001/participant/pingpang/participant/gap_contact_v001/proposal.py": "ae12c1def1017307b33b35d68753098c6d1ecdfd1e4f46e2b829935923bdda52",
+    "experiments/20261107_geometry_decision_rethink/analysis/coverage_coordinate_v001.json": "b192d4c75a65e319096e62dd5d63eeb6f6ba37e1708f418e955814344c0ced9b"
+  },
+  "script_sha256": "e151206f8dbbc0b24ac795880680e196443d0c81b4c79167202f2bc37e955216",
+  "scope": "Frozen MASKED_GAP source-held-out development121 output; all 36 additions; no new matching or F1.",
+  "policy": {
+    "approximate_point_radius_px": 50.0,
+    "region_expansion": "Euclidean distance to original rectangle <=50px",
+    "region_rule": "Original annotation rectangle, unchanged; not a calibrated confidence region.",
+    "focus_rule": "Existing time match lacks coordinate reference, lies outside original visual rectangle, or differs from approximate point by >50px. These are review flags, not failure labels.",
+    "unmatched_rule": "No nearest-GT assignment to the14 temporal FP or8 unknown outputs."
+  },
+  "native_mapping_checks": [
+    {
+      "video_id": "00_001",
+      "media_sha256": "6d0633f8dabf93fa50df7e9d3280fde27cebee858f8af1c10085d5af6fb0e972",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 193,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_002",
+      "media_sha256": "02cd506bfb988f651b80291d11b70e513d11d53146516e6368067a3349900ce6",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 107,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_003",
+      "media_sha256": "3503729776d7d7214cd8284665eb31c4423863ea7c1b17249ea261bffd39cdf1",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 70,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_004",
+      "media_sha256": "7f43cdfc57bcf0c1db7aa5ac6f001c8e797be9480f64838ac3a0a86e202c24d6",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 77,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_005",
+      "media_sha256": "4d9dfa684207f45b81e7d8ad4c16162b5490a25113607af392100bd629fe126a",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 74,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_006",
+      "media_sha256": "291ff0cbd7820b560ce16b1d0681c5a9ea9f09bf0fa65dc83e99303096dd5c5d",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 79,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "00_007",
+      "media_sha256": "b7ba6663d7ca6afec2c7e34137e4a209f85b50ba3f12834c0aca38b0e66549c5",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 81,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_001",
+      "media_sha256": "40ef7a934d64d94c9916d2b0f6961bc9182346306d7643389f0439aaa55ff165",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 109,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_002",
+      "media_sha256": "3f87e7ee181ddd2cee3599c07a5859a58eb9eeccd810d9234b759c97e4630fb6",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 139,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_003",
+      "media_sha256": "24246ae0a56b440854e93bbc35251fe7e18ec143dfe17b38a458e953fc51352f",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 94,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_004",
+      "media_sha256": "121adea1768c87761d2f6684dd4f4a9b2d64383618da17eed1c23df8256e337a",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 76,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_005",
+      "media_sha256": "e66552fd04db9b4c2748004b285fe84d75b2efb54320f5c46aa30a7cb03e08d9",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 91,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_006",
+      "media_sha256": "1d820f856925a6d024139fbed978ae2f27aab598a35f7d2d27bebb46dc0153f0",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 70,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "01_007",
+      "media_sha256": "0ac44513680e4f98a812918512112cc00a6e26608a37bf85cda5add664dcdf1b",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 172,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "05_001",
+      "media_sha256": "ca778fd94c4f0c19cbff395bdcc30c4e895e8eecf1202940c96fff2a1dd86a9c",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 839,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_001",
+      "media_sha256": "7dbcef0145dd06df346f01b52944864ca31ca62b54432b7ec27d5745a081429b",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 74,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_002",
+      "media_sha256": "907ca7649eb59ea5a150959f7ffbb10970fef1d5e2afa29eb13499485233ff3f",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 77,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_003",
+      "media_sha256": "25bbbb514e9c0fef5b1ce771e58a35a92966bb7467664137b7e1c63ef024e8f2",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 64,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_004",
+      "media_sha256": "cb7a2c7d10532558eba6da4648d828f469b62967f7a5441ad8fb4106ae146b2d",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 121,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_005",
+      "media_sha256": "1c916e49560962efded99d244ac731431ec78f35e52df928c5bc9f69c1de5760",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 46,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_006",
+      "media_sha256": "365b7ab5ba1a22f867fa897869e336b1cd4682b82a64011584be1db01dc1f33d",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 105,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "06_007",
+      "media_sha256": "27fbf9128d1601424a975dd3e08801ddbf1380cccb8fe9b0f205167119945c61",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 62,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_001",
+      "media_sha256": "a75f54f97a4a7587b7dca4c0b59be9e239adfafd475312ee79775f3be7934281",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 249,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_002",
+      "media_sha256": "c92fd4fc1d52b7c3eb6505c39285aa99faa21bb08d505121e8c4e3fd4bc8f2e3",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 127,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_003",
+      "media_sha256": "2e76bdb35d10c8b714a4f3db1e2eda55ea770c7ebd9c0cb88750f53806942e7d",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 87,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_004",
+      "media_sha256": "f905340536c114c426db7e7da6840d77817ffbbb025a7438cff2d62fb6b8d352",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 233,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_005",
+      "media_sha256": "642f9d3c34a8ae87e1b65193a1e3289dc423c6dacfac18dd25dc6d4e24bf49b2",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 173,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_006",
+      "media_sha256": "5e72e891da54c4db8a7e908a04105a60cf7a704d7cca26a37669c75cc97b1704",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 147,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "07_007",
+      "media_sha256": "16ad1517504575d816180f18fe5418137a58ed6fa670cb6f21dbb7fceb4f79c1",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 164,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_001",
+      "media_sha256": "9bcd59128142d72bbb07ed6ea5410183cc42a5b49092f225cb989d7df642f674",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 175,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_002",
+      "media_sha256": "b6666125c44fc22858e16751b6fd20693aeb8af5bb3549e3ffe074c1cba191ab",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 143,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_003",
+      "media_sha256": "9f10a78612d121d89585b6924ab33e787d46d39b872c0c62c9e4b3e7ac95f05c",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 67,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_004",
+      "media_sha256": "65ac9c36a085ce713b1dd0e03ead9c957ba27f614ec83a8bd3f6574b7ac86c91",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 130,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_005",
+      "media_sha256": "b448f464de583cfa0e29acae7011229ee539ec84afabe609b569914f054eb078",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 56,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_006",
+      "media_sha256": "8de7a45702b94d09a609d092b7a848af93bf6c5e0ff717bda35bf39adedfceca",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 94,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "08_007",
+      "media_sha256": "3f5d250bf6de076d3b9066740077fb77059fd49ab31f88712e92074bf7a86a21",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 85,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_001",
+      "media_sha256": "6a50be9205f65260314594bf970ea02ffefeeef85b39250ade26e45d41af2400",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 95,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_002",
+      "media_sha256": "e097c6ba608d91e6666dae38b65d592f9570ac51bdc902a055e9d133176a7906",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 62,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_003",
+      "media_sha256": "394d933f1f51e062a072b24f47f98dded9b0fba0dcce532a3516bc7e66dd73b6",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 165,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_004",
+      "media_sha256": "49a43b5ccf6bc9fecd7972623ff02c8a25c3993fb01ac546a2dcf8fd501b0ab5",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 98,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_005",
+      "media_sha256": "01a4f528c1e35605c84d319281a1c3a0cbd9481327bb3938511a05d54d7c5f12",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 106,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_006",
+      "media_sha256": "b9a9c342f00066fa22ac64401a28585c9192b71a14a1982b36278f8d0b1e8906",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 107,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "10_007",
+      "media_sha256": "7cc014aa186920d2e0ab674c5baf6a4ee60fcab922256de2d2aed88f0a86d310",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 224,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_001",
+      "media_sha256": "16a667cdf4628ec79186be25438412677cf2402c0fb8337721988130d8ec4d76",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 86,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_002",
+      "media_sha256": "9fd7d2304f4e21e4a42d95ba7e4e7f05a58f9fa469e603793444bc8a5a7e27bd",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 46,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_003",
+      "media_sha256": "0ff3e55e0c7753b027a995f11d9d0925644653e8c42feb4f3a590a799a355637",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 122,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_004",
+      "media_sha256": "178c3c95014a135c732ff41955b9da9e6370b1954342eab9d7ebfe63b0ac64a7",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 92,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_005",
+      "media_sha256": "8e556c0bb9f5a11c4f595e120f70160bd702821079ff6cb321aaf4e528bffa7b",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 66,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_006",
+      "media_sha256": "e201d4439bc02140664230e4bf040a372fa19bb27853fc6119717d72b27083b0",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 88,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_007",
+      "media_sha256": "46c880c17c2c9ac9b062f788541b6e5273d3b34c3be9638c8620cc0e18860329",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 67,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "12_008",
+      "media_sha256": "d803d5a9850c4dedb9d6815d11ab011b7fe28a34e69ac666a48d2ca94daaaa21",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 61,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_001",
+      "media_sha256": "c2cee9e897afbb30696db40c13390f1c141fd3603de6b36585f3e1a57628c424",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 136,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_002",
+      "media_sha256": "f28b8aacf3ce6eef4cde139aef4787e2f1115a6b2e37dec1ddee070b69aff165",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 105,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_003",
+      "media_sha256": "23141261a3e7cbc987054bf82707b897b87f1e7231eebb403793729eeb310368",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 78,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_004",
+      "media_sha256": "541dfd6118b8ae1e9a7dbdcd11f695eb8a0012bbc66b5605e6b0d23279e5c754",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 126,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_005",
+      "media_sha256": "c0cec365f367982b46ae840e13e8c9f912af5606d0f8138c53509ef1458ee20a",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 125,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_006",
+      "media_sha256": "99679b100441dd9dff8d0b12e666001440704c6c13c533a618ce2a2d8a1707ae",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 77,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "13_007",
+      "media_sha256": "4d38aef56630d0a06cb241f84763e81a7285703ff7d0a795bbb9250b23371e43",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 173,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_001",
+      "media_sha256": "f655ec5653cc410c4b4f40fb60a47889d4f64a36734a5141b331e8a9bcafe074",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 133,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_002",
+      "media_sha256": "f3e1cdbea4cec01975bd660961b7237caf8b02b808c6515215b298895e403e01",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 119,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_003",
+      "media_sha256": "e21c56680c948bea3d881a0a0aab41333293b39918cc2b172cf5cdc9d390e043",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 80,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_004",
+      "media_sha256": "6fd375ee65a08ab9c1d2d6348fe6b86b39d2223d0daaa90ddfc215d007dfb897",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 83,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_005",
+      "media_sha256": "fe836fc91f8493ae8b4369907fa158b6f6f244b1950e6f42364a1995e83597e0",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 109,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_006",
+      "media_sha256": "f4a3980ca6193a23806b9a1e62ef98f2efa0d546c6fd6875808dab5ec2a239f5",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 158,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "14_007",
+      "media_sha256": "e2c9dae48c28a99c915421c77e9de93385cbd81b16a2692d77651bfaeb7b2703",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 110,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_001",
+      "media_sha256": "54436a49ff15a42d5ea06566d462ea70c2e4a8b8b58f106a9ffaa9ff899dcd33",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 240,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_002",
+      "media_sha256": "2e4ccdea6c379ac469a402d22b8287d8616a32d1e84a03395045841a090d5e9a",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 77,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_003",
+      "media_sha256": "8f69d50b04e70057e8b4f91b8fdab26b6c73208c3671f9223d6a11d2b74230a0",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 81,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_004",
+      "media_sha256": "2062dd1d9e9282c9536466eb73e927b60b92ed0106c17ee385f1df4c7d9032ed",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 64,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_005",
+      "media_sha256": "5e01e227aaf07e2aa35b8da86d06c25125d61722f77abc9efa73eda610402583",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 81,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_006",
+      "media_sha256": "473ac16a75ca5d3c2e9167c8b06ea18746df89c79945c9ab08d86b855198aefd",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 56,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "15_007",
+      "media_sha256": "ff6af09d9eff70609a14b2e3ea774b15f7c8dc7945f53aeca9cfd7bb7a504a69",
+      "width": 1266,
+      "height": 720,
+      "frame_count": 46,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "16_001",
+      "media_sha256": "571dba2a23b38e0a99a81afd47605ee71bbe0d12786fa8edbb543035337d2280",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 279,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "16_002",
+      "media_sha256": "91e9154ebdf43557010705e12c2e07e709016a7ef90f64ef699eaa05ff6b53ef",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 187,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "16_003",
+      "media_sha256": "e14c9cf49ddc0510080589a83c69c0c5b778f4ba2ea0341be5571668778f0186",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 154,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "16_004",
+      "media_sha256": "81694ba5259e39e98322a440b3e5b4ebda49e96e280b9839e0234bf9799566c0",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 76,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "17_001",
+      "media_sha256": "ea82d48ebe59282b1b464d8eca7088eca6e646e4c5d29da2103c2cf26d84d4ff",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 693,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "17_002",
+      "media_sha256": "0f82bc84db6c904846d8312eef8b50213b0bbdc8e8640661a41b9ea4c38f78f6",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 405,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_001",
+      "media_sha256": "bbf9a2c6e842e57b89b21a767ed870d99d7d08ad47b51d1010ae40f5611609c0",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 177,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_002",
+      "media_sha256": "0c933b3e3ed6dc1f5d6590894e7311af93b67c39c311ed03c348a88a35bc378b",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 312,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_003",
+      "media_sha256": "7169606aaee350e5654b4ba41e87bfeddb1798d73bb0bcafa79d884914aa8b46",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 226,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_004",
+      "media_sha256": "5f505923b908ba9d6f9242d4b795557e62d23859be33aa4ed5862945d229d6a0",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 171,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_005",
+      "media_sha256": "2b4d2bb6c621891c1d7e7274d2c5b3136d5abc23636da640b0f3895e7eed1c0a",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 156,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_006",
+      "media_sha256": "42b36d0c89997e70bf6fc8783ec25946ede8447694010ed20c06cb8efc81b3c5",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 248,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "18_007",
+      "media_sha256": "17bb99380298dd73ddd5ea47bd552b225c8d9f12c8565c9fd86b4bcd1ad56b43",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 469,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_001",
+      "media_sha256": "7ce02ca327544070090f032840143be1395cd896c58d7b9ea6f6b1518d5b1033",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 96,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_002",
+      "media_sha256": "1f638da120acdcdd573e693367130cfa4b1ee658dbc7d7a2bbd426aea9b246f1",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 127,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_003",
+      "media_sha256": "13bababd81ec4e7197296c2d1db9c36531fa96ae1c1d485ea5c22f173b079715",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 86,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_004",
+      "media_sha256": "3326b9e00992e6b9514cb76a9e59209604d111ab0a221f246ab5b524d8b93ee7",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 72,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_005",
+      "media_sha256": "94a9110cdb4428385b4e45664e5d6964cd37ac7144712bf7e0f3c9f6bf9f9a97",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 91,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_006",
+      "media_sha256": "b2dca24072e23c622e49077895bc4175d49b332a428ba1388ef7a81043c5f688",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 142,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "19_007",
+      "media_sha256": "22c88fbece2898b72abcca1771c9d4848a09d2fbafba549b6cfee9daec575053",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 121,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "20_001",
+      "media_sha256": "58f4f2bcace8180e5d3f62e1807c2920ef687df30f9d5d142e319bb74fa83e1e",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 749,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "20_002",
+      "media_sha256": "8821b8d5303d63d4a5876c09212c02e10dfab412d84aa9a37d196ae166c4c0c5",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 328,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "20_003",
+      "media_sha256": "8fa8c53fa429a4c7b34124c8542423916c304fd62b48bf3cc3a73e73aa5f26b4",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 286,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "20_004",
+      "media_sha256": "1cd1c07e91a118c165e9645dd08e27a23991a129bd9daecd1643a8180c1b0b30",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 152,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_001",
+      "media_sha256": "0425e51f526c1847df19e9471c1df9102fafee6efdfc7020759a554521340ebd",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 143,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_002",
+      "media_sha256": "3d697c26f3ed70fb1fc1a41b6ddaf8f22b94711908fb9c7c69ee9ecc78b809cb",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 147,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_003",
+      "media_sha256": "dd2f0d7de616a9a3edd109c0d3c0cc0bef4f7a1947f995e505d38e1f5278f815",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 283,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_004",
+      "media_sha256": "5cb85e65f2ee03a1742d76700a26bf93d1b4389db4ba408e7b51d91ffa6d8c44",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 182,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_005",
+      "media_sha256": "d752759ca799045f8e3e00cba1f842fa46216975e740320a2347ccb343b4b811",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 197,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_006",
+      "media_sha256": "3a1123d9dcdcb7b83561e1902a0e07b9747dea5501d1603aff4a7ed1dcdd7bab",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 193,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "21_007",
+      "media_sha256": "823c5f341be74f3ae55ddd701eff4bb089c6a17f9703c6854b47652bc59d35a9",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 319,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "22_001",
+      "media_sha256": "0a4056993a433b8f6690bbd06afaa0d07b347b437f6fc134bf4ecf84f1ec03e8",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 702,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "22_002",
+      "media_sha256": "4b5a40474861ed14ade7ff8f317cdf8412aae54248a55cf08bbd724a970bbe89",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 443,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "22_003",
+      "media_sha256": "3597a95c664683d4b512c934b095bf51b45eda9112ebf377c960742e2146e011",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 272,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "22_004",
+      "media_sha256": "ac735fefa10e6e5cf103ee6dbee3af7566a6e0525786fb8e7e5ef623924af335",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 309,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_001",
+      "media_sha256": "ae0e95daa0b22dbdcd41a6b86f13065fc3917c7d644cd457a3d602f14969f43f",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 69,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_002",
+      "media_sha256": "ba34746eb2dd5ee4b0cb6162848fe84a96f247cf9a085a5b867d9294d6d135b4",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 234,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_003",
+      "media_sha256": "0f3526edde6aa4ae31bbb3dfe43ff226f0ed35973668666922df8c393ef3e3fa",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 160,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_004",
+      "media_sha256": "9fabe79eb9b2e33523b57f62b31c1c6b851cbd7cbee3a3b5d52122689c00a8da",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 99,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_005",
+      "media_sha256": "0f1e158ce057df98f871c7418466267aef8642607b68853020689f8dfb519a95",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 469,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_006",
+      "media_sha256": "7a62a784a77a7f323533b5c7c2144494abd8dbd94dbf6e1952505b57f4493268",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 108,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "23_007",
+      "media_sha256": "c73dab1e8e460bae973c5a56e782c065492ad3adc521243bcc8fe98235c316c5",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 150,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_001",
+      "media_sha256": "0ec2f8c02a1819b343bfe87daf38442961b26bc01dce433c26aad413c8155f54",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 179,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_002",
+      "media_sha256": "aad6fca3a8f41cb47b1255c93e0bb41c0af2b10f08e9813e13efc2373bdbc69e",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 140,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_003",
+      "media_sha256": "0eead40383874c0f544e38fe174e0beb38028e51b3751a81fceb34f7aa032c10",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 235,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_004",
+      "media_sha256": "a5a4c4e74ebed7ffbe9e43987ab0b44d1cebb0410f8d409a27877f6ebac4cd27",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 75,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_005",
+      "media_sha256": "cde8a5607772a64075d4674b481a60f33e6c7dfbf86bf1dd9c96d357418f99bc",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 140,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_006",
+      "media_sha256": "be640f61593c0e9027072985b50b750d5a6e4199774398802e9ec36f55aac3b4",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 119,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    },
+    {
+      "video_id": "24_007",
+      "media_sha256": "22c6775a5658da141602fd5263605a8a1adf66c8f78060a96b4b1e89e6692717",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 116,
+      "source_label_dimensions_framecount_media_sha_match": true,
+      "timeline_pts_exact": true
+    }
+  ],
+  "all36": {
+    "outputs": 36,
+    "assessments": {
+      "fp_in_evaluable_range": 14,
+      "tp": 14,
+      "unknown_excluded": 8
+    },
+    "frozen_time_matched_outputs": 14,
+    "with_estimate": 14,
+    "with_visual_region": 14,
+    "inside_visual_region": 7,
+    "within_50px_of_visual_region": 12,
+    "within_50px_of_estimated_point": 12,
+    "distance_to_estimated_point_px": {
+      "count": 14,
+      "minimum": 3.383941488712922,
+      "maximum": 93.40876773939448,
+      "mean": 25.08240794920016
+    },
+    "distance_to_visual_region_px": {
+      "count": 14,
+      "minimum": 0.0,
+      "maximum": 50.45474776780506,
+      "mean": 9.605967466332439
+    },
+    "visual_region_width_px": {
+      "count": 14,
+      "minimum": 28,
+      "maximum": 94.29999999999995,
+      "mean": 62.38571428571428
+    },
+    "visual_region_height_px": {
+      "count": 14,
+      "minimum": 28,
+      "maximum": 110.40000000000003,
+      "mean": 59.99285714285715
+    },
+    "absolute_tau_to_output_pts_ms": {
+      "count": 36,
+      "minimum": 0.14892858840398482,
+      "maximum": 19.674895138852122,
+      "mean": 8.351349453948782
+    },
+    "proposed_focused_review_ids": [
+      "01_001:gap:48:53",
+      "07_006:gap:116:121",
+      "08_002:gap:48:52",
+      "08_004:gap:61:64",
+      "18_006:gap:236:240",
+      "23_005:gap:15:18",
+      "23_007:gap:26:29"
+    ],
+    "focused_review_reasons": {
+      "outside_original_approximate_visual_region": 7,
+      "over_50px_from_approximate_point": 2
+    }
+  },
+  "matched14": {
+    "outputs": 14,
+    "assessments": {
+      "tp": 14
+    },
+    "frozen_time_matched_outputs": 14,
+    "with_estimate": 14,
+    "with_visual_region": 14,
+    "inside_visual_region": 7,
+    "within_50px_of_visual_region": 12,
+    "within_50px_of_estimated_point": 12,
+    "distance_to_estimated_point_px": {
+      "count": 14,
+      "minimum": 3.383941488712922,
+      "maximum": 93.40876773939448,
+      "mean": 25.08240794920016
+    },
+    "distance_to_visual_region_px": {
+      "count": 14,
+      "minimum": 0.0,
+      "maximum": 50.45474776780506,
+      "mean": 9.605967466332439
+    },
+    "visual_region_width_px": {
+      "count": 14,
+      "minimum": 28,
+      "maximum": 94.29999999999995,
+      "mean": 62.38571428571428
+    },
+    "visual_region_height_px": {
+      "count": 14,
+      "minimum": 28,
+      "maximum": 110.40000000000003,
+      "mean": 59.99285714285715
+    },
+    "absolute_tau_to_output_pts_ms": {
+      "count": 14,
+      "minimum": 0.3172022779995842,
+      "maximum": 19.674895138852122,
+      "mean": 9.963927469363174
+    },
+    "proposed_focused_review_ids": [
+      "01_001:gap:48:53",
+      "07_006:gap:116:121",
+      "08_002:gap:48:52",
+      "08_004:gap:61:64",
+      "18_006:gap:236:240",
+      "23_005:gap:15:18",
+      "23_007:gap:26:29"
+    ],
+    "focused_review_reasons": {
+      "outside_original_approximate_visual_region": 7,
+      "over_50px_from_approximate_point": 2
+    }
+  },
+  "recovered13": {
+    "outputs": 13,
+    "assessments": {
+      "tp": 13
+    },
+    "frozen_time_matched_outputs": 13,
+    "with_estimate": 13,
+    "with_visual_region": 13,
+    "inside_visual_region": 7,
+    "within_50px_of_visual_region": 11,
+    "within_50px_of_estimated_point": 11,
+    "distance_to_estimated_point_px": {
+      "count": 13,
+      "minimum": 3.383941488712922,
+      "maximum": 93.40876773939448,
+      "mean": 25.384700769423663
+    },
+    "distance_to_visual_region_px": {
+      "count": 13,
+      "minimum": 0.0,
+      "maximum": 50.45474776780506,
+      "mean": 9.910979720949578
+    },
+    "visual_region_width_px": {
+      "count": 13,
+      "minimum": 28,
+      "maximum": 94.29999999999995,
+      "mean": 60.661538461538456
+    },
+    "visual_region_height_px": {
+      "count": 13,
+      "minimum": 28,
+      "maximum": 110.40000000000003,
+      "mean": 58.9923076923077
+    },
+    "absolute_tau_to_output_pts_ms": {
+      "count": 13,
+      "minimum": 0.3172022779995842,
+      "maximum": 19.674895138852122,
+      "mean": 9.282145019325894
+    },
+    "proposed_focused_review_ids": [
+      "07_006:gap:116:121",
+      "08_002:gap:48:52",
+      "08_004:gap:61:64",
+      "18_006:gap:236:240",
+      "23_005:gap:15:18",
+      "23_007:gap:26:29"
+    ],
+    "focused_review_reasons": {
+      "outside_original_approximate_visual_region": 6,
+      "over_50px_from_approximate_point": 2
+    }
+  },
+  "reassigned1": {
+    "outputs": 1,
+    "assessments": {
+      "tp": 1
+    },
+    "frozen_time_matched_outputs": 1,
+    "with_estimate": 1,
+    "with_visual_region": 1,
+    "inside_visual_region": 0,
+    "within_50px_of_visual_region": 1,
+    "within_50px_of_estimated_point": 1,
+    "distance_to_estimated_point_px": {
+      "count": 1,
+      "minimum": 21.15260128629461,
+      "maximum": 21.15260128629461,
+      "mean": 21.15260128629461
+    },
+    "distance_to_visual_region_px": {
+      "count": 1,
+      "minimum": 5.6408081563096175,
+      "maximum": 5.6408081563096175,
+      "mean": 5.6408081563096175
+    },
+    "visual_region_width_px": {
+      "count": 1,
+      "minimum": 84.79999999999995,
+      "maximum": 84.79999999999995,
+      "mean": 84.79999999999995
+    },
+    "visual_region_height_px": {
+      "count": 1,
+      "minimum": 73.0,
+      "maximum": 73.0,
+      "mean": 73.0
+    },
+    "absolute_tau_to_output_pts_ms": {
+      "count": 1,
+      "minimum": 18.82709931984783,
+      "maximum": 18.82709931984783,
+      "mean": 18.82709931984783
+    },
+    "proposed_focused_review_ids": [
+      "01_001:gap:48:53"
+    ],
+    "focused_review_reasons": {
+      "outside_original_approximate_visual_region": 1
+    }
+  },
+  "details": [
+    {
+      "candidate_id": "00_002:gap:42:45",
+      "video_id": "00_002",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000011",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 44,
+      "pts_seconds": 1.768828125,
+      "tau_seconds": 1.7707875836602482,
+      "tau_to_output_pts_ms": 1.95945866024827,
+      "output_xy": [
+        472.0660254553294,
+        401.0918951986798
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 42,
+        "right_frame": 45,
+        "gap_seconds": 0.1200000000000001,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42
+        ],
+        "right_support_frames": [
+          45,
+          46,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "tau_seconds": 1.7707875836602482,
+        "frame_id": 44,
+        "predicted_xy": [
+          472.0660254553294,
+          401.0918951986798
+        ],
+        "h0_sse": 0.007769137635777317,
+        "h1_sse": 0.002399448213441572,
+        "h0_bic": -213.55220890154396,
+        "h1_bic": -240.7524530964849,
+        "bic_improvement": 27.20024419494095,
+        "rmse_image_heights": 0.008659258436497268,
+        "design_condition": 38.88707498360016,
+        "velocity_jump_image_heights_per_second": [
+          0.38124997318404585,
+          -1.4661746370359832
+        ],
+        "profile_delta_bic2_seconds": [
+          1.760078125,
+          1.782578125
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 6.234666074278033,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "00_005:gap:29:32",
+      "video_id": "00_005",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000019",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_00_005_E0002_B02",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 30,
+      "pts_seconds": 1.2,
+      "tau_seconds": 1.203105881731302,
+      "tau_to_output_pts_ms": 3.105881731302107,
+      "output_xy": [
+        518.5505550672393,
+        415.5486849997436
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 29,
+        "right_frame": 32,
+        "gap_seconds": 0.1200000000000001,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "right_support_frames": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "tau_seconds": 1.203105881731302,
+        "frame_id": 30,
+        "predicted_xy": [
+          518.5505550672393,
+          415.5486849997436
+        ],
+        "h0_sse": 0.008395446999781975,
+        "h1_sse": 0.0008738786954033309,
+        "h0_bic": -211.0712372781167,
+        "h1_bic": -273.0741332647458,
+        "bic_improvement": 62.002895986629085,
+        "rmse_image_heights": 0.005225773553394185,
+        "design_condition": 47.39294646857765,
+        "velocity_jump_image_heights_per_second": [
+          0.8916039930818863,
+          -2.061933445641783
+        ],
+        "profile_delta_bic2_seconds": [
+          1.20125,
+          1.2049999999999998
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 3.762556958443813,
+      "original_annotation": {
+        "source_event_id": "B02",
+        "source_list": "events",
+        "source_list_index": 2,
+        "frame_interval": [
+          29,
+          31
+        ],
+        "pts_interval_seconds": [
+          1.16,
+          1.24
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 30,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 511.5,
+          "y_estimate": 412.7,
+          "uncertainty_xyxy": [
+            480.9,
+            326.7,
+            573.8,
+            437.1
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "estimated_ball_center_at_contact",
+          "point_frame_id": null,
+          "uncertainty_kind": "visual_interval_plus_local_trajectory_estimate_not_statistical",
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "estimation_method": "agent视觉选定接触区间后以邻域入射/出射球框轨迹插值估计，区间与遮挡误差保留；并非直接复制邻帧球心"
+        },
+        "evidence": {
+          "reason": "台面附近球的下降轨迹转为离台上升，结合台面位置和前后帧确认触台"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 7.6042970078724785,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 92.89999999999998,
+        "visual_region_height_px": 110.40000000000003
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "00_007:gap:28:34",
+      "video_id": "00_007",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000024",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 31,
+      "pts_seconds": 1.24,
+      "tau_seconds": 1.2516299029634401,
+      "tau_to_output_pts_ms": 11.62990296344013,
+      "output_xy": [
+        506.9933621442869,
+        421.57377265684676
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 28,
+        "right_frame": 34,
+        "gap_seconds": 0.24,
+        "missing_native_frames": 5,
+        "accepted": true,
+        "left_support_frames": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ],
+        "right_support_frames": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "tau_seconds": 1.2516299029634401,
+        "frame_id": 31,
+        "predicted_xy": [
+          506.9933621442869,
+          421.57377265684676
+        ],
+        "h0_sse": 0.006519599102485511,
+        "h1_sse": 0.0028094870723866907,
+        "h0_bic": -219.16329002584405,
+        "h1_bic": -235.70403292648948,
+        "bic_improvement": 16.540742900645427,
+        "rmse_image_heights": 0.009369977108407687,
+        "design_condition": 69.6491939541009,
+        "velocity_jump_image_heights_per_second": [
+          0.6444537470267316,
+          -2.0047518345219753
+        ],
+        "profile_delta_bic2_seconds": [
+          1.2400000000000002,
+          1.27
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 6.746383518053535,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "01_001:gap:48:53",
+      "video_id": "01_001",
+      "family": "family_01_15_16",
+      "prediction_id": "p000026",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_01_001_E0001_B01",
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": true,
+      "native_frame": 52,
+      "pts_seconds": 2.08,
+      "tau_seconds": 2.0611729006801522,
+      "tau_to_output_pts_ms": -18.82709931984783,
+      "output_xy": [
+        688.0216999792964,
+        259.3408081563096
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 48,
+        "right_frame": 53,
+        "gap_seconds": 0.20000000000000018,
+        "missing_native_frames": 4,
+        "accepted": true,
+        "left_support_frames": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          48
+        ],
+        "right_support_frames": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "tau_seconds": 2.0611729006801522,
+        "frame_id": 52,
+        "predicted_xy": [
+          688.0216999792964,
+          259.3408081563096
+        ],
+        "h0_sse": 0.0046995254910073255,
+        "h1_sse": 0.0004743243587801932,
+        "h0_bic": -212.43754920158193,
+        "h1_bic": -271.03372008707987,
+        "bic_improvement": 58.59617088549794,
+        "rmse_image_heights": 0.003976281172067661,
+        "design_condition": 44.08345310689217,
+        "velocity_jump_image_heights_per_second": [
+          -0.23888372332472319,
+          -1.553015804818643
+        ],
+        "profile_delta_bic2_seconds": [
+          2.0575,
+          2.06375
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.862922443888716,
+      "original_annotation": {
+        "source_event_id": "B01",
+        "source_list": "events",
+        "source_list_index": 1,
+        "frame_interval": [
+          52,
+          54
+        ],
+        "pts_interval_seconds": [
+          2.08,
+          2.16
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 53,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 676.2,
+          "y_estimate": 241.8,
+          "uncertainty_xyxy": [
+            631.6,
+            180.7,
+            716.4,
+            253.7
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "estimated_ball_center_at_contact",
+          "point_frame_id": null,
+          "uncertainty_kind": "visual_interval_plus_local_trajectory_estimate_not_statistical",
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "estimation_method": "agent视觉选定接触区间后以邻域入射/出射球框轨迹插值估计，区间与遮挡误差保留；并非直接复制邻帧球心"
+        },
+        "evidence": {
+          "reason": "台面附近球的下降轨迹转为离台上升，结合台面位置和前后帧确认触台"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 21.15260128629461,
+        "distance_to_visual_region_px": 5.6408081563096175,
+        "inside_visual_region": false,
+        "visual_region_width_px": 84.79999999999995,
+        "visual_region_height_px": 73.0
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "01_006:gap:53:57",
+      "video_id": "01_006",
+      "family": "family_01_15_16",
+      "prediction_id": "p000043",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 55,
+      "pts_seconds": 2.20703125,
+      "tau_seconds": 2.2174289599826054,
+      "tau_to_output_pts_ms": 10.397709982605363,
+      "output_xy": [
+        583.3918306199665,
+        193.19008977156514
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 53,
+        "right_frame": 57,
+        "gap_seconds": 0.16000000000000014,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          46,
+          49,
+          50,
+          51,
+          52,
+          53
+        ],
+        "right_support_frames": [
+          57,
+          58,
+          59,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "tau_seconds": 2.2174289599826054,
+        "frame_id": 55,
+        "predicted_xy": [
+          583.3918306199665,
+          193.19008977156514
+        ],
+        "h0_sse": 0.003309008330146095,
+        "h1_sse": 0.0011140382760811824,
+        "h0_bic": -205.21948773734974,
+        "h1_bic": -225.70527150331296,
+        "bic_improvement": 20.48578376596322,
+        "rmse_image_heights": 0.006307700158426497,
+        "design_condition": 51.7142673132301,
+        "velocity_jump_image_heights_per_second": [
+          -0.7695341822776014,
+          -1.0314859353600565
+        ],
+        "profile_delta_bic2_seconds": [
+          2.21203125,
+          2.22703125
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.541544114067078,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "01_007:gap:26:30",
+      "video_id": "01_007",
+      "family": "family_01_15_16",
+      "prediction_id": "p000044",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_01_007_E0001_B01",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 27,
+      "pts_seconds": 1.08,
+      "tau_seconds": 1.0952080305934824,
+      "tau_to_output_pts_ms": 15.208030593482302,
+      "output_xy": [
+        539.5473417215462,
+        138.47530957941962
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 26,
+        "right_frame": 30,
+        "gap_seconds": 0.15999999999999992,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          26
+        ],
+        "right_support_frames": [
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "tau_seconds": 1.0952080305934824,
+        "frame_id": 27,
+        "predicted_xy": [
+          539.5473417215462,
+          138.47530957941962
+        ],
+        "h0_sse": 0.0013732265493728677,
+        "h1_sse": 0.00018749065874141402,
+        "h0_bic": -269.0080826767267,
+        "h1_bic": -322.3289348472948,
+        "bic_improvement": 53.320852170568116,
+        "rmse_image_heights": 0.0024205542930637166,
+        "design_condition": 48.49480087289359,
+        "velocity_jump_image_heights_per_second": [
+          -0.0967369985450027,
+          -0.7860731359118168
+        ],
+        "profile_delta_bic2_seconds": [
+          1.09,
+          1.1
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 1.742799091005876,
+      "original_annotation": {
+        "source_event_id": "B01",
+        "source_list": "events",
+        "source_list_index": 1,
+        "frame_interval": [
+          27,
+          29
+        ],
+        "pts_interval_seconds": [
+          1.08,
+          1.16
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 28,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 537.5,
+          "y_estimate": 133.6,
+          "uncertainty_xyxy": [
+            520.6,
+            82.0,
+            554.4,
+            156.2
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "estimated_ball_center_at_contact",
+          "point_frame_id": null,
+          "uncertainty_kind": "visual_interval_plus_local_trajectory_estimate_not_statistical",
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "estimation_method": "agent视觉选定接触区间后以邻域入射/出射球框轨迹插值估计，区间与遮挡误差保留；并非直接复制邻帧球心"
+        },
+        "evidence": {
+          "reason": "台面附近球的下降轨迹转为离台上升，结合台面位置和前后帧确认触台"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 5.287745419360179,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 33.799999999999955,
+        "visual_region_height_px": 74.19999999999999
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "07_006:gap:116:121",
+      "video_id": "07_006",
+      "family": "family_06_07_08_12",
+      "prediction_id": "p000156",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_07_006_E0004_B03",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 118,
+      "pts_seconds": 4.773984375,
+      "tau_seconds": 4.754309479861148,
+      "tau_to_output_pts_ms": -19.674895138852122,
+      "output_xy": [
+        746.8501391157762,
+        423.58173946507867
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 116,
+        "right_frame": 121,
+        "gap_seconds": 0.1999999999999993,
+        "missing_native_frames": 4,
+        "accepted": true,
+        "left_support_frames": [
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "right_support_frames": [
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128
+        ],
+        "tau_seconds": 4.754309479861148,
+        "frame_id": 118,
+        "predicted_xy": [
+          746.8501391157762,
+          423.58173946507867
+        ],
+        "h0_sse": 0.02241600571416999,
+        "h1_sse": 0.001865303315638217,
+        "h0_bic": -179.6444945759201,
+        "h1_bic": -248.81053707252707,
+        "bic_improvement": 69.16604249660696,
+        "rmse_image_heights": 0.007634836515191028,
+        "design_condition": 49.70983749042196,
+        "velocity_jump_image_heights_per_second": [
+          -1.363540109657962,
+          -3.1878616597932576
+        ],
+        "profile_delta_bic2_seconds": [
+          4.750234375,
+          4.756484375
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 5.49708229093754,
+      "original_annotation": {
+        "source_event_id": "B03",
+        "source_list": "events",
+        "source_list_index": 4,
+        "frame_interval": [
+          116,
+          118
+        ],
+        "pts_interval_seconds": [
+          4.693984375,
+          4.773984375
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 117,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 707.0,
+          "y_estimate": 339.1,
+          "uncertainty_xyxy": [
+            677.5,
+            304.1,
+            736.5,
+            374.2
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": null,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "reason": "球到达近半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 93.40876773939448,
+        "distance_to_visual_region_px": 50.45474776780506,
+        "inside_visual_region": false,
+        "visual_region_width_px": 59.0,
+        "visual_region_height_px": 70.09999999999997
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region",
+        "over_50px_from_approximate_point"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "08_002:gap:48:52",
+      "video_id": "08_002",
+      "family": "family_06_07_08_12",
+      "prediction_id": "p000176",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_08_002_E0004_B03",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 49,
+      "pts_seconds": 2.01703125,
+      "tau_seconds": 2.028040323998798,
+      "tau_to_output_pts_ms": 11.009073998797803,
+      "output_xy": [
+        548.3617519437656,
+        408.7324849669681
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 48,
+        "right_frame": 52,
+        "gap_seconds": 0.16000000000000014,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "right_support_frames": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "tau_seconds": 2.028040323998798,
+        "frame_id": 49,
+        "predicted_xy": [
+          548.3617519437656,
+          408.7324849669681
+        ],
+        "h0_sse": 0.00838613522973056,
+        "h1_sse": 0.0028319347765562086,
+        "h0_bic": -211.10674962351436,
+        "h1_bic": -235.44937006176727,
+        "bic_improvement": 24.342620438252908,
+        "rmse_image_heights": 0.009407335529648207,
+        "design_condition": 48.77094528127972,
+        "velocity_jump_image_heights_per_second": [
+          0.7857574729214455,
+          -1.7073177621170104
+        ],
+        "profile_delta_bic2_seconds": [
+          2.01703125,
+          2.03703125
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 6.773281581346708,
+      "original_annotation": {
+        "source_event_id": "B03",
+        "source_list": "events",
+        "source_list_index": 4,
+        "frame_interval": [
+          48,
+          50
+        ],
+        "pts_interval_seconds": [
+          1.97703125,
+          2.05703125
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 49,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 546.7,
+          "y_estimate": 374.2,
+          "uncertainty_xyxy": [
+            525.5,
+            341.1,
+            567.9,
+            407.3
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": null,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "reason": "球到达近半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 34.572444772050595,
+        "distance_to_visual_region_px": 1.4324849669681043,
+        "inside_visual_region": false,
+        "visual_region_width_px": 42.39999999999998,
+        "visual_region_height_px": 66.19999999999999
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "08_004:gap:61:64",
+      "video_id": "08_004",
+      "family": "family_06_07_08_12",
+      "prediction_id": "p000190",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_08_004_E0002_B02",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 62,
+      "pts_seconds": 2.521015625,
+      "tau_seconds": 2.531172465743955,
+      "tau_to_output_pts_ms": 10.156840743955176,
+      "output_xy": [
+        715.7609619275427,
+        390.4810722889492
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 61,
+        "right_frame": 64,
+        "gap_seconds": 0.1200000000000001,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          53,
+          54,
+          58,
+          59,
+          60,
+          61
+        ],
+        "right_support_frames": [
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        "tau_seconds": 2.531172465743955,
+        "frame_id": 62,
+        "predicted_xy": [
+          715.7609619275427,
+          390.4810722889492
+        ],
+        "h0_sse": 0.004205379040867401,
+        "h1_sse": 0.0003028694843160557,
+        "h0_bic": -198.5074429987722,
+        "h1_bic": -262.17372621566994,
+        "bic_improvement": 63.66628321689774,
+        "rmse_image_heights": 0.003288885418648997,
+        "design_condition": 50.65070595684625,
+        "velocity_jump_image_heights_per_second": [
+          -0.7555910330412258,
+          -1.634368240241562
+        ],
+        "profile_delta_bic2_seconds": [
+          2.529765625,
+          2.533515625
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.367997501427278,
+      "original_annotation": {
+        "source_event_id": "B02",
+        "source_list": "events",
+        "source_list_index": 2,
+        "frame_interval": [
+          61,
+          63
+        ],
+        "pts_interval_seconds": [
+          2.481015625,
+          2.561015625
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 62,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 697.0,
+          "y_estimate": 354.6,
+          "uncertainty_xyxy": [
+            670.1,
+            327.2,
+            723.5,
+            384.1
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": null,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "reason": "球到达近半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 40.489814040712766,
+        "distance_to_visual_region_px": 6.381072288949156,
+        "inside_visual_region": false,
+        "visual_region_width_px": 53.39999999999998,
+        "visual_region_height_px": 56.900000000000034
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "10_003:gap:56:58",
+      "video_id": "10_003",
+      "family": "family_10",
+      "prediction_id": "p000213",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_10_003_E0002_B02",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 57,
+      "pts_seconds": 1.9921786215656128,
+      "tau_seconds": 1.9848763350719145,
+      "tau_to_output_pts_ms": -7.30228649369824,
+      "output_xy": [
+        794.2035252467081,
+        515.4714843606486
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 56,
+        "right_frame": 58,
+        "gap_seconds": 0.06684938832809673,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "right_support_frames": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65
+        ],
+        "tau_seconds": 1.9848763350719145,
+        "frame_id": 57,
+        "predicted_xy": [
+          794.2035252467081,
+          515.4714843606486
+        ],
+        "h0_sse": 0.0004918103661546476,
+        "h1_sse": 0.00014154513086304783,
+        "h0_bic": -301.8664886861054,
+        "h1_bic": -331.3244680269488,
+        "bic_improvement": 29.457979340843394,
+        "rmse_image_heights": 0.0021031607973405753,
+        "design_condition": 50.32660144038974,
+        "velocity_jump_image_heights_per_second": [
+          0.021205907741850293,
+          -0.5519644365138746
+        ],
+        "profile_delta_bic2_seconds": [
+          1.9796443612540944,
+          1.9900895781803596
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 1.5142757740852142,
+      "original_annotation": {
+        "source_event_id": "B02",
+        "source_list": "events",
+        "source_list_index": 2,
+        "frame_interval": [
+          56,
+          58
+        ],
+        "pts_interval_seconds": [
+          1.9587539274015642,
+          2.025603315729661
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 57,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 796.7,
+          "y_estimate": 508.0,
+          "uncertainty_xyxy": [
+            757.1,
+            482.5,
+            833.6,
+            532.7
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": null,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "reason": "球到达远半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 7.877529101516558,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 76.5,
+        "visual_region_height_px": 50.200000000000045
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "10_003:gap:90:92",
+      "video_id": "10_003",
+      "family": "family_10",
+      "prediction_id": "p000215",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_10_003_E0006_B04",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 91,
+      "pts_seconds": 3.1286182231432584,
+      "tau_seconds": 3.1431076638724216,
+      "tau_to_output_pts_ms": 14.489440729163139,
+      "output_xy": [
+        894.29411828812,
+        514.5497117268754
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 90,
+        "right_frame": 92,
+        "gap_seconds": 0.06684938832809673,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "right_support_frames": [
+          92,
+          93,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "tau_seconds": 3.1431076638724216,
+        "frame_id": 91,
+        "predicted_xy": [
+          894.29411828812,
+          514.5497117268754
+        ],
+        "h0_sse": 0.000797511050293609,
+        "h1_sse": 4.5909116961682876e-05,
+        "h0_bic": -286.3976092242724,
+        "h1_bic": -355.066015933402,
+        "bic_improvement": 68.66840670912961,
+        "rmse_image_heights": 0.0011977728937710144,
+        "design_condition": 43.844203341092296,
+        "velocity_jump_image_heights_per_second": [
+          -0.1324433177329273,
+          -0.6992536800107285
+        ],
+        "profile_delta_bic2_seconds": [
+          3.139063440069523,
+          3.1474196136105355
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.8623964835151303,
+      "original_annotation": {
+        "source_event_id": "B04",
+        "source_list": "events",
+        "source_list_index": 6,
+        "frame_interval": [
+          91,
+          93
+        ],
+        "pts_interval_seconds": [
+          3.1286182231432584,
+          3.195467611471355
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 92,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 902.4,
+          "y_estimate": 510.0,
+          "uncertainty_xyxy": [
+            852.0,
+            474.1,
+            946.3,
+            531.0
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": 92,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ],
+          "reason": "球到达远半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 9.295439479909403,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 94.29999999999995,
+        "visual_region_height_px": 56.89999999999998
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "10_007:gap:95:97",
+      "video_id": "10_007",
+      "family": "family_10",
+      "prediction_id": "p000235",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_10_007_E0006_B04",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 96,
+      "pts_seconds": 3.2897920984022995,
+      "tau_seconds": 3.3000036700796884,
+      "tau_to_output_pts_ms": 10.211571677388953,
+      "output_xy": [
+        802.0292881780188,
+        516.1592875570537
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 95,
+        "right_frame": 97,
+        "gap_seconds": 0.06684938832809673,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95
+        ],
+        "right_support_frames": [
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "tau_seconds": 3.3000036700796884,
+        "frame_id": 96,
+        "predicted_xy": [
+          802.0292881780188,
+          516.1592875570537
+        ],
+        "h0_sse": 0.0007686403178821357,
+        "h1_sse": 2.1830574427757184e-05,
+        "h0_bic": -287.5775310711417,
+        "h1_bic": -361.08565156688337,
+        "bic_improvement": 73.50812049574165,
+        "rmse_image_heights": 0.000825957293609913,
+        "design_condition": 48.28720520972026,
+        "velocity_jump_image_heights_per_second": [
+          -0.052379162643676876,
+          -0.7904800622824755
+        ],
+        "profile_delta_bic2_seconds": [
+          3.2960592285580588,
+          3.3023263587138176
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.5946892513991373,
+      "original_annotation": {
+        "source_event_id": "B04",
+        "source_list": "events",
+        "source_list_index": 6,
+        "frame_interval": [
+          96,
+          98
+        ],
+        "pts_interval_seconds": [
+          3.2897920984022995,
+          3.356641486730396
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 97,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 807.3,
+          "y_estimate": 511.0,
+          "uncertainty_xyxy": [
+            773.5,
+            475.1,
+            837.8,
+            531.1
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": 97,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100
+          ],
+          "reason": "球到达远半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 7.375544129536608,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 64.29999999999995,
+        "visual_region_height_px": 56.0
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "10_007:gap:140:142",
+      "video_id": "10_007",
+      "family": "family_10",
+      "prediction_id": "p000237",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_10_007_E0010_B06",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 141,
+      "pts_seconds": 4.793903335784478,
+      "tau_seconds": 4.80570477863229,
+      "tau_to_output_pts_ms": 11.801442847811927,
+      "output_xy": [
+        817.8590797344501,
+        514.8526182290217
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 140,
+        "right_frame": 142,
+        "gap_seconds": 0.06684938832809717,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "right_support_frames": [
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149
+        ],
+        "tau_seconds": 4.80570477863229,
+        "frame_id": 141,
+        "predicted_xy": [
+          817.8590797344501,
+          514.8526182290217
+        ],
+        "h0_sse": 0.0013207278072661708,
+        "h1_sse": 0.00030331409631422705,
+        "h0_bic": -270.25544787890277,
+        "h1_bic": -306.93565913645284,
+        "bic_improvement": 36.68021125755007,
+        "rmse_image_heights": 0.003078727904479315,
+        "design_condition": 47.61762108314059,
+        "velocity_jump_image_heights_per_second": [
+          0.11310943408410568,
+          -0.9066413156474021
+        ],
+        "profile_delta_bic2_seconds": [
+          4.800170465940236,
+          4.810615682866501
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.216684091225107,
+      "original_annotation": {
+        "source_event_id": "B06",
+        "source_list": "events",
+        "source_list_index": 10,
+        "frame_interval": [
+          140,
+          142
+        ],
+        "pts_interval_seconds": [
+          4.760478641620429,
+          4.827328029948526
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 141,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 816.5,
+          "y_estimate": 503.8,
+          "uncertainty_xyxy": [
+            778.8,
+            475.2,
+            852.6,
+            529.1
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "approximate_ball_center_near_contact",
+          "point_frame_id": null,
+          "estimation_method": "结合图像判定事件，以接触邻帧官方球框球心作粗定位；非精确物理接触点",
+          "localization_confidence": "low",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval"
+        },
+        "evidence": {
+          "frame_ids": [
+            138,
+            139,
+            140,
+            141,
+            142,
+            143,
+            144
+          ],
+          "reason": "球到达远半台后离台上升，结合球台边界及往返轨迹判定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 11.135864018615495,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 73.80000000000007,
+        "visual_region_height_px": 53.900000000000034
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "12_002:gap:25:27",
+      "video_id": "12_002",
+      "family": "family_06_07_08_12",
+      "prediction_id": "p000246",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 26,
+      "pts_seconds": 1.04,
+      "tau_seconds": 1.047851161178799,
+      "tau_to_output_pts_ms": 7.8511611787990265,
+      "output_xy": [
+        782.6535932275938,
+        412.5433921327017
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 25,
+        "right_frame": 27,
+        "gap_seconds": 0.08000000000000007,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "right_support_frames": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "tau_seconds": 1.047851161178799,
+        "frame_id": 26,
+        "predicted_xy": [
+          782.6535932275938,
+          412.5433921327017
+        ],
+        "h0_sse": 0.013629370109428494,
+        "h1_sse": 0.002912042284558638,
+        "h0_bic": -195.5660374050533,
+        "h1_bic": -234.55674585901411,
+        "bic_improvement": 38.99070845396082,
+        "rmse_image_heights": 0.009539461273701855,
+        "design_condition": 42.546450952679855,
+        "velocity_jump_image_heights_per_second": [
+          -0.4942929901304076,
+          -2.5145393772925293
+        ],
+        "profile_delta_bic2_seconds": [
+          1.0425,
+          1.0525
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 6.868412117065336,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "13_002:gap:9:11",
+      "video_id": "13_002",
+      "family": "family_13",
+      "prediction_id": "p000283",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 10,
+      "pts_seconds": 0.33366666666666667,
+      "tau_seconds": 0.3225459800460003,
+      "tau_to_output_pts_ms": -11.120686620666342,
+      "output_xy": [
+        840.2439459608177,
+        295.90786617629226
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 9,
+        "right_frame": 11,
+        "gap_seconds": 0.06673333333333331,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "right_support_frames": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "tau_seconds": 0.3225459800460003,
+        "frame_id": 10,
+        "predicted_xy": [
+          840.2439459608177,
+          295.90786617629226
+        ],
+        "h0_sse": 0.0012083578709274935,
+        "h1_sse": 0.00030779301606511576,
+        "h0_bic": -273.10090859520295,
+        "h1_bic": -306.4665826176366,
+        "bic_improvement": 33.365674022433666,
+        "rmse_image_heights": 0.0031013757837506355,
+        "design_condition": 49.445120151279475,
+        "velocity_jump_image_heights_per_second": [
+          0.02372306083588604,
+          -0.8652214254607901
+        ],
+        "profile_delta_bic2_seconds": [
+          0.31698333333333334,
+          0.32741041666666665
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.2329905643004575,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "13_004:gap:13:16",
+      "video_id": "13_004",
+      "family": "family_13",
+      "prediction_id": "p000292",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 15,
+      "pts_seconds": 0.5005,
+      "tau_seconds": 0.5080067983784154,
+      "tau_to_output_pts_ms": 7.506798378415502,
+      "output_xy": [
+        788.5720539892823,
+        318.5014062345632
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 13,
+        "right_frame": 16,
+        "gap_seconds": 0.10010000000000002,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13
+        ],
+        "right_support_frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "tau_seconds": 0.5080067983784154,
+        "frame_id": 15,
+        "predicted_xy": [
+          788.5720539892823,
+          318.5014062345632
+        ],
+        "h0_sse": 0.00048597003048635656,
+        "h1_sse": 0.00019148581892402248,
+        "h0_bic": -302.2487687249887,
+        "h1_bic": -321.65422351484733,
+        "bic_improvement": 19.405454789858652,
+        "rmse_image_heights": 0.0024462076447790983,
+        "design_condition": 39.67206172190791,
+        "velocity_jump_image_heights_per_second": [
+          0.10990751702798847,
+          -0.39286403180913865
+        ],
+        "profile_delta_bic2_seconds": [
+          0.4963291666666667,
+          0.5276104166666667
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 1.7612695042409507,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "14_005:gap:50:53",
+      "video_id": "14_005",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000338",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 52,
+      "pts_seconds": 2.08,
+      "tau_seconds": 2.069493119452649,
+      "tau_to_output_pts_ms": -10.506880547350939,
+      "output_xy": [
+        543.7838849861309,
+        412.6570691492198
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 50,
+        "right_frame": 53,
+        "gap_seconds": 0.1200000000000001,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "right_support_frames": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "tau_seconds": 2.069493119452649,
+        "frame_id": 52,
+        "predicted_xy": [
+          543.7838849861309,
+          412.6570691492198
+        ],
+        "h0_sse": 0.007464695941648867,
+        "h1_sse": 0.00038216445846944063,
+        "h0_bic": -214.83139203320582,
+        "h1_bic": -299.54103048283025,
+        "bic_improvement": 84.70963844962444,
+        "rmse_image_heights": 0.0034558123975658777,
+        "design_condition": 47.94215425408712,
+        "velocity_jump_image_heights_per_second": [
+          0.3309039724149523,
+          -2.2622920064647403
+        ],
+        "profile_delta_bic2_seconds": [
+          2.0675,
+          2.07125
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.488184926247432,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "14_006:gap:61:63",
+      "video_id": "14_006",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000342",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 62,
+      "pts_seconds": 2.48,
+      "tau_seconds": 2.486596389690232,
+      "tau_to_output_pts_ms": 6.5963896902321295,
+      "output_xy": [
+        563.282585611552,
+        422.06223176241264
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 61,
+        "right_frame": 63,
+        "gap_seconds": 0.08000000000000007,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          55,
+          57,
+          58,
+          59,
+          60,
+          61
+        ],
+        "right_support_frames": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
+        ],
+        "tau_seconds": 2.486596389690232,
+        "frame_id": 62,
+        "predicted_xy": [
+          563.282585611552,
+          422.06223176241264
+        ],
+        "h0_sse": 0.010982703560806929,
+        "h1_sse": 0.0002391969711537114,
+        "h0_bic": -171.62864134743364,
+        "h1_bic": -268.7821352476564,
+        "bic_improvement": 97.15349390022277,
+        "rmse_image_heights": 0.0029227981404427177,
+        "design_condition": 45.00652741121095,
+        "velocity_jump_image_heights_per_second": [
+          0.7466191680703969,
+          -2.7531080219670807
+        ],
+        "profile_delta_bic2_seconds": [
+          2.485,
+          2.4875
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.104414661118757,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "14_006:gap:104:108",
+      "video_id": "14_006",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000346",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 107,
+      "pts_seconds": 4.28,
+      "tau_seconds": 4.271686865787855,
+      "tau_to_output_pts_ms": -8.313134212145634,
+      "output_xy": [
+        683.950540494874,
+        450.4473068117619
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 104,
+        "right_frame": 108,
+        "gap_seconds": 0.16000000000000014,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104
+        ],
+        "right_support_frames": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115
+        ],
+        "tau_seconds": 4.271686865787855,
+        "frame_id": 107,
+        "predicted_xy": [
+          683.950540494874,
+          450.4473068117619
+        ],
+        "h0_sse": 0.020315883530449386,
+        "h1_sse": 0.0027609825297259176,
+        "h0_bic": -182.79240575942706,
+        "h1_bic": -236.26132331866606,
+        "bic_improvement": 53.468917559239,
+        "rmse_image_heights": 0.009288740714108394,
+        "design_condition": 43.64185770053177,
+        "velocity_jump_image_heights_per_second": [
+          -0.9152145596502959,
+          -3.1112144606978447
+        ],
+        "profile_delta_bic2_seconds": [
+          4.2700000000000005,
+          4.275
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 6.6878933141580434,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "15_002:gap:31:37",
+      "video_id": "15_002",
+      "family": "family_01_15_16",
+      "prediction_id": "p000374",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 34,
+      "pts_seconds": 1.36,
+      "tau_seconds": 1.3512938385527637,
+      "tau_to_output_pts_ms": -8.706161447236349,
+      "output_xy": [
+        574.5244004350095,
+        432.5407008351589
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 31,
+        "right_frame": 37,
+        "gap_seconds": 0.24,
+        "missing_native_frames": 5,
+        "accepted": true,
+        "left_support_frames": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "right_support_frames": [
+          37,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "tau_seconds": 1.3512938385527637,
+        "frame_id": 34,
+        "predicted_xy": [
+          574.5244004350095,
+          432.5407008351589
+        ],
+        "h0_sse": 0.006314420888797667,
+        "h1_sse": 0.001030428433208743,
+        "h0_bic": -220.18654887934656,
+        "h1_bic": -267.8009052413255,
+        "bic_improvement": 47.614356361978935,
+        "rmse_image_heights": 0.005674582675208215,
+        "design_condition": 66.90948809900884,
+        "velocity_jump_image_heights_per_second": [
+          0.8592269010237151,
+          -1.9834951740285975
+        ],
+        "profile_delta_bic2_seconds": [
+          1.345,
+          1.3525
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.085699526149915,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "15_006:gap:5:10",
+      "video_id": "15_006",
+      "family": "family_01_15_16",
+      "prediction_id": "p000391",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 8,
+      "pts_seconds": 0.36,
+      "tau_seconds": 0.34977126912069556,
+      "tau_to_output_pts_ms": -10.228730879304425,
+      "output_xy": [
+        783.4096981019909,
+        454.43378436635453
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 5,
+        "right_frame": 10,
+        "gap_seconds": 0.2,
+        "missing_native_frames": 4,
+        "accepted": true,
+        "left_support_frames": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "right_support_frames": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "tau_seconds": 0.34977126912069556,
+        "frame_id": 8,
+        "predicted_xy": [
+          783.4096981019909,
+          454.43378436635453
+        ],
+        "h0_sse": 0.0066182125986488085,
+        "h1_sse": 0.001094514713150908,
+        "h0_bic": -169.6281093484722,
+        "h1_bic": -206.6411903017998,
+        "bic_improvement": 37.0130809533276,
+        "rmse_image_heights": 0.006488198497007731,
+        "design_condition": 70.64542174673933,
+        "velocity_jump_image_heights_per_second": [
+          -1.0452369277703213,
+          -2.7298513325589626
+        ],
+        "profile_delta_bic2_seconds": [
+          0.34625,
+          0.3525
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.671502917845566,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "18_001:gap:60:62",
+      "video_id": "18_001",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000476",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_18_001_E0001_B01",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 61,
+      "pts_seconds": 1.0166666666666666,
+      "tau_seconds": 1.0185256368483107,
+      "tau_to_output_pts_ms": 1.8589701816440485,
+      "output_xy": [
+        749.1697014477205,
+        333.84623737740833
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 60,
+        "right_frame": 62,
+        "gap_seconds": 0.03333333333333344,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "right_support_frames": [
+          62,
+          63,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76
+        ],
+        "tau_seconds": 1.0185256368483107,
+        "frame_id": 61,
+        "predicted_xy": [
+          749.1697014477205,
+          333.84623737740833
+        ],
+        "h0_sse": 0.0009862057866437052,
+        "h1_sse": 4.986635248974826e-05,
+        "h0_bic": -279.6017900031815,
+        "h1_bic": -354.0767070513856,
+        "bic_improvement": 74.47491704820408,
+        "rmse_image_heights": 0.0012483282882738151,
+        "design_condition": 59.068033507428105,
+        "velocity_jump_image_heights_per_second": [
+          -0.1320596267065876,
+          -0.9986447836614432
+        ],
+        "profile_delta_bic2_seconds": [
+          1.015625,
+          1.0208333333333335
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.8987963675571469,
+      "original_annotation": {
+        "source_event_id": "B01",
+        "source_list": "events",
+        "source_list_index": 1,
+        "frame_interval": [
+          60,
+          61
+        ],
+        "pts_interval_seconds": [
+          1.0,
+          1.0166666666666666
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 60,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 751,
+          "y_estimate": 331,
+          "uncertainty_xyxy": [
+            737,
+            317,
+            765,
+            345
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "estimated_ball_center_at_contact",
+          "point_frame_id": null,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval",
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "estimation_method": "由接触邻帧及图像视觉估计，具体依据见evidence。"
+        },
+        "evidence": {
+          "frame_ids": [
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "reason": "球在近半台附近接近台面后改变竖直速度并离台。位置为图像及邻帧球轨迹辅助估计，区间内具体接触时刻未唯一确定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 3.383941488712922,
+        "distance_to_visual_region_px": 0.0,
+        "inside_visual_region": true,
+        "visual_region_width_px": 28,
+        "visual_region_height_px": 28
+      },
+      "focused_review_reasons": [],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "18_002:gap:186:190",
+      "video_id": "18_002",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000480",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 188,
+      "pts_seconds": 3.1333333333333333,
+      "tau_seconds": 3.1402033602971025,
+      "tau_to_output_pts_ms": 6.870026963769149,
+      "output_xy": [
+        738.9211616806057,
+        329.84229552657956
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 186,
+        "right_frame": 190,
+        "gap_seconds": 0.06666666666666643,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186
+        ],
+        "right_support_frames": [
+          190,
+          191,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202
+        ],
+        "tau_seconds": 3.1402033602971025,
+        "frame_id": 188,
+        "predicted_xy": [
+          738.9211616806057,
+          329.84229552657956
+        ],
+        "h0_sse": 0.0005311874567463348,
+        "h1_sse": 9.917503945754677e-06,
+        "h0_bic": -299.40179181307053,
+        "h1_bic": -364.06391918738404,
+        "bic_improvement": 64.66212737431351,
+        "rmse_image_heights": 0.0005567063842860379,
+        "design_condition": 75.7011210183871,
+        "velocity_jump_image_heights_per_second": [
+          -0.12767052278881383,
+          -0.9801447101496102
+        ],
+        "profile_delta_bic2_seconds": [
+          3.1375,
+          3.14375
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.4008285966859473,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "18_004:gap:84:90",
+      "video_id": "18_004",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000490",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 86,
+      "pts_seconds": 1.4333333333333333,
+      "tau_seconds": 1.4366171921962294,
+      "tau_to_output_pts_ms": 3.2838588628960608,
+      "output_xy": [
+        694.9077381531478,
+        335.77176424549305
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 84,
+        "right_frame": 90,
+        "gap_seconds": 0.10000000000000009,
+        "missing_native_frames": 5,
+        "accepted": true,
+        "left_support_frames": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84
+        ],
+        "right_support_frames": [
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97
+        ],
+        "tau_seconds": 1.4366171921962294,
+        "frame_id": 86,
+        "predicted_xy": [
+          694.9077381531478,
+          335.77176424549305
+        ],
+        "h0_sse": 0.000679627724230858,
+        "h1_sse": 0.00027911502025796124,
+        "h0_bic": -291.5160254431558,
+        "h1_bic": -309.59629703188773,
+        "bic_improvement": 18.080271588731932,
+        "rmse_image_heights": 0.0029533615395107467,
+        "design_condition": 121.99785955800846,
+        "velocity_jump_image_heights_per_second": [
+          0.21406907210685158,
+          -1.3510155084100324
+        ],
+        "profile_delta_bic2_seconds": [
+          1.421875,
+          1.4437499999999999
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.1264203084477376,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "18_006:gap:236:240",
+      "video_id": "18_006",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000499",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_18_006_E0006_B04",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 238,
+      "pts_seconds": 3.982682291666667,
+      "tau_seconds": 3.9829994939446665,
+      "tau_to_output_pts_ms": 0.3172022779995842,
+      "output_xy": [
+        710.9882853444828,
+        260.88111239807466
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 236,
+        "right_frame": 240,
+        "gap_seconds": 0.06666666666666643,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          228,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236
+        ],
+        "right_support_frames": [
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ],
+        "tau_seconds": 3.9829994939446665,
+        "frame_id": 238,
+        "predicted_xy": [
+          710.9882853444828,
+          260.88111239807466
+        ],
+        "h0_sse": 0.0007065248706044335,
+        "h1_sse": 1.5476567823301967e-05,
+        "h0_bic": -269.283301777049,
+        "h1_bic": -338.3965675145466,
+        "bic_improvement": 69.11326573749756,
+        "rmse_image_heights": 0.0007182517623438633,
+        "design_condition": 116.25536509187053,
+        "velocity_jump_image_heights_per_second": [
+          -0.06401027353708567,
+          -1.7377011979966648
+        ],
+        "profile_delta_bic2_seconds": [
+          3.9826822916666664,
+          3.9847656249999996
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.5171412688875816,
+      "original_annotation": {
+        "source_event_id": "B04",
+        "source_list": "events",
+        "source_list_index": 6,
+        "frame_interval": [
+          237,
+          239
+        ],
+        "pts_interval_seconds": [
+          3.966015625,
+          3.9993489583333335
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 238,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 711,
+          "y_estimate": 242,
+          "uncertainty_xyxy": [
+            697,
+            228,
+            725,
+            256
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "estimated_ball_center_at_contact",
+          "point_frame_id": null,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval",
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "estimation_method": "由接触邻帧及图像视觉估计，具体依据见evidence。"
+        },
+        "evidence": {
+          "frame_ids": [
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "reason": "球在远半台附近接近台面后改变竖直速度并离台。位置为图像及邻帧球轨迹辅助估计，区间内具体接触时刻未唯一确定。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 18.881116032212784,
+        "distance_to_visual_region_px": 4.881112398074663,
+        "inside_visual_region": false,
+        "visual_region_width_px": 28,
+        "visual_region_height_px": 28
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "18_007:gap:85:91",
+      "video_id": "18_007",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000501",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 87,
+      "pts_seconds": 1.45,
+      "tau_seconds": 1.452891645236865,
+      "tau_to_output_pts_ms": 2.891645236865026,
+      "output_xy": [
+        634.1176345504418,
+        344.2589018295153
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 85,
+        "right_frame": 91,
+        "gap_seconds": 0.09999999999999987,
+        "missing_native_frames": 5,
+        "accepted": true,
+        "left_support_frames": [
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85
+        ],
+        "right_support_frames": [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98
+        ],
+        "tau_seconds": 1.452891645236865,
+        "frame_id": 87,
+        "predicted_xy": [
+          634.1176345504418,
+          344.2589018295153
+        ],
+        "h0_sse": 0.0006139775007806395,
+        "h1_sse": 7.933626631075398e-05,
+        "h0_bic": -294.76680624617745,
+        "h1_bic": -346.70922859613427,
+        "bic_improvement": 51.942422349956814,
+        "rmse_image_heights": 0.0015745660742601632,
+        "design_condition": 120.7585518179288,
+        "velocity_jump_image_heights_per_second": [
+          -0.1310187793929364,
+          -1.5578007830099467
+        ],
+        "profile_delta_bic2_seconds": [
+          1.4510416666666668,
+          1.4541666666666666
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 1.1336875734673175,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "19_005:gap:12:15",
+      "video_id": "19_005",
+      "family": "family_19",
+      "prediction_id": "p000525",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 14,
+      "pts_seconds": 0.46713333333333334,
+      "tau_seconds": 0.4613936475792083,
+      "tau_to_output_pts_ms": -5.739685754125034,
+      "output_xy": [
+        651.0327600186988,
+        327.76481449825746
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 12,
+        "right_frame": 15,
+        "gap_seconds": 0.10009999999999997,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "right_support_frames": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "tau_seconds": 0.4613936475792083,
+        "frame_id": 14,
+        "predicted_xy": [
+          651.0327600186988,
+          327.76481449825746
+        ],
+        "h0_sse": 0.0006930147445229933,
+        "h1_sse": 4.783946373040506e-05,
+        "h0_bic": -248.99335913757162,
+        "h1_bic": -306.0683469874647,
+        "bic_improvement": 57.07498784989306,
+        "rmse_image_heights": 0.001307116014776766,
+        "design_condition": 61.59306225645142,
+        "velocity_jump_image_heights_per_second": [
+          -0.1742907351353067,
+          -0.964087900809263
+        ],
+        "profile_delta_bic2_seconds": [
+          0.45983437499999996,
+          0.46296249999999994
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 0.9411235306392716,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "19_007:gap:23:25",
+      "video_id": "19_007",
+      "family": "family_19",
+      "prediction_id": "p000533",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 24,
+      "pts_seconds": 0.8008,
+      "tau_seconds": 0.7915541883823187,
+      "tau_to_output_pts_ms": -9.245811617681232,
+      "output_xy": [
+        430.7797673149471,
+        414.38637227552147
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 23,
+        "right_frame": 25,
+        "gap_seconds": 0.06673333333333331,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "right_support_frames": [
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "tau_seconds": 0.7915541883823187,
+        "frame_id": 24,
+        "predicted_xy": [
+          430.7797673149471,
+          414.38637227552147
+        ],
+        "h0_sse": 0.006298183895101778,
+        "h1_sse": 0.00035046748586519305,
+        "h0_bic": -220.26894012115696,
+        "h1_bic": -302.3116896299665,
+        "bic_improvement": 82.04274950880955,
+        "rmse_image_heights": 0.003309397064917911,
+        "design_condition": 49.970472892034415,
+        "velocity_jump_image_heights_per_second": [
+          0.6226246119862285,
+          -2.1663554138007193
+        ],
+        "profile_delta_bic2_seconds": [
+          0.7903729166666666,
+          0.7924583333333333
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.382765886740896,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "20_004:gap:92:95",
+      "video_id": "20_004",
+      "family": "family_17_20",
+      "prediction_id": "p000588",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 94,
+      "pts_seconds": 1.5682333333333334,
+      "tau_seconds": 1.5702001853346348,
+      "tau_to_output_pts_ms": 1.9668520013014223,
+      "output_xy": [
+        812.6019526628977,
+        227.03695428104086
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 92,
+        "right_frame": 95,
+        "gap_seconds": 0.05005000000000015,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          82,
+          85,
+          86,
+          87,
+          89,
+          90,
+          91,
+          92
+        ],
+        "right_support_frames": [
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102
+        ],
+        "tau_seconds": 1.5702001853346348,
+        "frame_id": 94,
+        "predicted_xy": [
+          812.6019526628977,
+          227.03695428104086
+        ],
+        "h0_sse": 0.004706382567842818,
+        "h1_sse": 0.00145624808321288,
+        "h0_bic": -229.59187581989232,
+        "h1_bic": -256.7324683851872,
+        "bic_improvement": 27.140592565294867,
+        "rmse_image_heights": 0.006745943418114512,
+        "design_condition": 68.37885796602833,
+        "velocity_jump_image_heights_per_second": [
+          2.1857628084603427,
+          0.4459631707105113
+        ],
+        "profile_delta_bic2_seconds": [
+          1.5661479166666668,
+          1.5755322916666668
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.857079261042449,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "21_002:gap:60:63",
+      "video_id": "21_002",
+      "family": "family_21",
+      "prediction_id": "p000595",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 61,
+      "pts_seconds": 1.0166666666666666,
+      "tau_seconds": 1.0165177380782626,
+      "tau_to_output_pts_ms": -0.14892858840398482,
+      "output_xy": [
+        845.7484409065612,
+        384.6806337215463
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 60,
+        "right_frame": 63,
+        "gap_seconds": 0.050000000000000044,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "right_support_frames": [
+          63,
+          64,
+          66,
+          67,
+          68,
+          69,
+          70,
+          72
+        ],
+        "tau_seconds": 1.0165177380782626,
+        "frame_id": 61,
+        "predicted_xy": [
+          845.7484409065612,
+          384.6806337215463
+        ],
+        "h0_sse": 0.0007452525696720299,
+        "h1_sse": 0.0003319290933041004,
+        "h0_bic": -288.56632954782987,
+        "h1_bic": -304.0507797241787,
+        "bic_improvement": 15.484450176348844,
+        "rmse_image_heights": 0.003220680699130719,
+        "design_condition": 83.05338808005406,
+        "velocity_jump_image_heights_per_second": [
+          -0.06839703063494491,
+          0.9187068953226024
+        ],
+        "profile_delta_bic2_seconds": [
+          1.009375,
+          1.021875
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 2.318890103374118,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "23_001:gap:48:50",
+      "video_id": "23_001",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000672",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 49,
+      "pts_seconds": 1.96,
+      "tau_seconds": 1.9465225227100211,
+      "tau_to_output_pts_ms": -13.477477289978834,
+      "output_xy": [
+        414.16864875834125,
+        211.11329024610285
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 48,
+        "right_frame": 50,
+        "gap_seconds": 0.08000000000000007,
+        "missing_native_frames": 1,
+        "accepted": true,
+        "left_support_frames": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "right_support_frames": [
+          50,
+          51,
+          52,
+          53,
+          56,
+          57,
+          58
+        ],
+        "tau_seconds": 1.9465225227100211,
+        "frame_id": 49,
+        "predicted_xy": [
+          414.16864875834125,
+          211.11329024610285
+        ],
+        "h0_sse": 0.01090996213164256,
+        "h1_sse": 0.0012473668058245067,
+        "h0_bic": -171.81470982721538,
+        "h1_bic": -222.54005983100362,
+        "bic_improvement": 50.725350003788236,
+        "rmse_image_heights": 0.006674489830221661,
+        "design_condition": 40.30304778022884,
+        "velocity_jump_image_heights_per_second": [
+          1.9231099668129321,
+          -1.3520256375098911
+        ],
+        "profile_delta_bic2_seconds": [
+          1.9425,
+          1.95
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.805632677759596,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "23_002:gap:6:10",
+      "video_id": "23_002",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000673",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 9,
+      "pts_seconds": 0.36,
+      "tau_seconds": 0.36545585596522717,
+      "tau_to_output_pts_ms": 5.455855965227185,
+      "output_xy": [
+        493.86939568847083,
+        366.9641598728619
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 6,
+        "right_frame": 10,
+        "gap_seconds": 0.16000000000000003,
+        "missing_native_frames": 3,
+        "accepted": true,
+        "left_support_frames": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "right_support_frames": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "tau_seconds": 0.36545585596522717,
+        "frame_id": 9,
+        "predicted_xy": [
+          493.86939568847083,
+          366.9641598728619
+        ],
+        "h0_sse": 0.005211110023470337,
+        "h1_sse": 0.0010070490309117843,
+        "h0_bic": -192.50344613214654,
+        "h1_bic": -228.53235303112385,
+        "bic_improvement": 36.02890689897731,
+        "rmse_image_heights": 0.005997169067008034,
+        "design_condition": 46.53826981185613,
+        "velocity_jump_image_heights_per_second": [
+          0.2580449048532296,
+          -1.7968862662136242
+        ],
+        "profile_delta_bic2_seconds": [
+          0.36000000000000004,
+          0.375
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 4.317961728245784,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "23_002:gap:191:196",
+      "video_id": "23_002",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000687",
+      "frozen_assessment": "unknown_excluded",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 193,
+      "pts_seconds": 7.72,
+      "tau_seconds": 7.729385530727701,
+      "tau_to_output_pts_ms": 9.385530727700875,
+      "output_xy": [
+        481.9412813001712,
+        387.0080362249656
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 191,
+        "right_frame": 196,
+        "gap_seconds": 0.20000000000000018,
+        "missing_native_frames": 4,
+        "accepted": true,
+        "left_support_frames": [
+          183,
+          184,
+          185,
+          186,
+          187,
+          189,
+          190,
+          191
+        ],
+        "right_support_frames": [
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203
+        ],
+        "tau_seconds": 7.729385530727701,
+        "frame_id": 193,
+        "predicted_xy": [
+          481.9412813001712,
+          387.0080362249656
+        ],
+        "h0_sse": 0.008181101345322139,
+        "h1_sse": 0.003043261521141491,
+        "h0_bic": -211.89884542920993,
+        "h1_bic": -233.1463408005499,
+        "bic_improvement": 21.247495371339966,
+        "rmse_image_heights": 0.009752021458942325,
+        "design_condition": 60.74326386928538,
+        "velocity_jump_image_heights_per_second": [
+          0.8632682471806933,
+          -1.9576039724430436
+        ],
+        "profile_delta_bic2_seconds": [
+          7.715,
+          7.74
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 7.021455450438474,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "23_005:gap:15:18",
+      "video_id": "23_005",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000707",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_23_005_E0001_B01",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 17,
+      "pts_seconds": 0.68,
+      "tau_seconds": 0.6648988056333477,
+      "tau_to_output_pts_ms": -15.10119436665236,
+      "output_xy": [
+        446.5114736064999,
+        387.195420302991
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 15,
+        "right_frame": 18,
+        "gap_seconds": 0.12,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "right_support_frames": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "tau_seconds": 0.6648988056333477,
+        "frame_id": 17,
+        "predicted_xy": [
+          446.5114736064999,
+          387.195420302991
+        ],
+        "h0_sse": 0.014592399737183464,
+        "h1_sse": 0.001587821352486481,
+        "h0_bic": -193.38127592897456,
+        "h1_bic": -253.96448323382802,
+        "bic_improvement": 60.58320730485346,
+        "rmse_image_heights": 0.007044105142969015,
+        "design_condition": 49.06872109910096,
+        "velocity_jump_image_heights_per_second": [
+          1.327755018002696,
+          -2.8586806149749693
+        ],
+        "profile_delta_bic2_seconds": [
+          0.66375,
+          0.6675
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 5.071755702937691,
+      "original_annotation": {
+        "source_event_id": "B01",
+        "source_list": "events",
+        "source_list_index": 1,
+        "frame_interval": [
+          17,
+          19
+        ],
+        "pts_interval_seconds": [
+          0.68,
+          0.76
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 18,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 498.0,
+          "y_estimate": 353.9,
+          "uncertainty_xyxy": [
+            490.0,
+            295.0,
+            570.7,
+            361.9
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "contact_neighborhood_estimate",
+          "point_frame_id": 18,
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval",
+          "estimation_method": "视觉确认接触邻域后，以邻近官方球框球心作位置参考并保留覆盖区间运动的宽区域；不是精确物理接触点。"
+        },
+        "evidence": {
+          "frame_ids": [
+            17,
+            18,
+            19
+          ],
+          "reason": "逐视频画面与连续球轨迹共同支持台面邻域反弹；投影内自然顶点已排除。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 61.31601229146414,
+        "distance_to_visual_region_px": 50.31014029182511,
+        "inside_visual_region": false,
+        "visual_region_width_px": 80.70000000000005,
+        "visual_region_height_px": 66.89999999999998
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region",
+        "over_50px_from_approximate_point"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    },
+    {
+      "candidate_id": "23_006:gap:66:72",
+      "video_id": "23_006",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000743",
+      "frozen_assessment": "fp_in_evaluable_range",
+      "frozen_matched_event_id": null,
+      "new_gt_recovery": false,
+      "reassigned_existing_gt": false,
+      "native_frame": 69,
+      "pts_seconds": 2.76,
+      "tau_seconds": 2.752129091797321,
+      "tau_to_output_pts_ms": -7.8709082026788835,
+      "output_xy": [
+        495.15803430554894,
+        238.06564872212445
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 66,
+        "right_frame": 72,
+        "gap_seconds": 0.23999999999999977,
+        "missing_native_frames": 5,
+        "accepted": true,
+        "left_support_frames": [
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "right_support_frames": [
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "tau_seconds": 2.752129091797321,
+        "frame_id": 69,
+        "predicted_xy": [
+          495.15803430554894,
+          238.06564872212445
+        ],
+        "h0_sse": 0.0020688113711808554,
+        "h1_sse": 0.0007683176163827037,
+        "h0_bic": -255.89412718323513,
+        "h1_bic": -277.1937608783744,
+        "bic_improvement": 21.299633695139278,
+        "rmse_image_heights": 0.004899992399173644,
+        "design_condition": 72.86647731989754,
+        "velocity_jump_image_heights_per_second": [
+          0.5782452744587471,
+          -1.1325298367317973
+        ],
+        "profile_delta_bic2_seconds": [
+          2.745,
+          2.7600000000000002
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 3.527994527405024,
+      "original_annotation": null,
+      "coordinate_comparison": null,
+      "focused_review_reasons": [],
+      "spatial_reference_status": "no_frozen_time_match_no_xy_reference_assigned"
+    },
+    {
+      "candidate_id": "23_007:gap:26:29",
+      "video_id": "23_007",
+      "family": "family_00_14_18_23_24",
+      "prediction_id": "p000746",
+      "frozen_assessment": "tp",
+      "frozen_matched_event_id": "REUSE_23_007_E0002_B02",
+      "new_gt_recovery": true,
+      "reassigned_existing_gt": false,
+      "native_frame": 27,
+      "pts_seconds": 1.08,
+      "tau_seconds": 1.0795689455295112,
+      "tau_to_output_pts_ms": -0.43105447048885637,
+      "output_xy": [
+        542.8242788509634,
+        357.38317865872244
+      ],
+      "coordinate_source": "continuous_shared_curvature_hinge_fit",
+      "image_bounds_valid": true,
+      "fit_gap": {
+        "left_frame": 26,
+        "right_frame": 29,
+        "gap_seconds": 0.11999999999999988,
+        "missing_native_frames": 2,
+        "accepted": true,
+        "left_support_frames": [
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "right_support_frames": [
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36
+        ],
+        "tau_seconds": 1.0795689455295112,
+        "frame_id": 27,
+        "predicted_xy": [
+          542.8242788509634,
+          357.38317865872244
+        ],
+        "h0_sse": 0.005509838626355616,
+        "h1_sse": 0.0006242422191723009,
+        "h0_bic": -224.54817166988,
+        "h1_bic": -283.8390327456266,
+        "bic_improvement": 59.29086107574659,
+        "rmse_image_heights": 0.00441673741002727,
+        "design_condition": 46.23767815849088,
+        "velocity_jump_image_heights_per_second": [
+          0.4508138551156927,
+          -1.6984778311254538
+        ],
+        "profile_delta_bic2_seconds": [
+          1.0775,
+          1.08125
+        ],
+        "profile_note": "Coarse likelihood profile, not calibrated timing confidence",
+        "reason": "contact_proposed"
+      },
+      "fit_rmse_px": 3.1800509352196347,
+      "original_annotation": {
+        "source_event_id": "B02",
+        "source_list": "events",
+        "source_list_index": 2,
+        "frame_interval": [
+          25,
+          27
+        ],
+        "pts_interval_seconds": [
+          1.0,
+          1.08
+        ],
+        "source_event_exact_frame_id": null,
+        "representative_frame_id": 26,
+        "needs_position_review": true,
+        "position": {
+          "x_estimate": 560.6,
+          "y_estimate": 334.0,
+          "uncertainty_xyxy": [
+            530.5,
+            292.8,
+            592.0,
+            342.0
+          ],
+          "coordinate_system": "original_image_pixels",
+          "point_kind": "contact_neighborhood_estimate",
+          "point_frame_id": 26,
+          "localization_confidence": "medium",
+          "is_exact": false,
+          "uncertainty_kind": "visual_approximate_region_not_statistical_interval",
+          "estimation_method": "视觉确认接触邻域后，以邻近官方球框球心作位置参考并保留覆盖区间运动的宽区域；不是精确物理接触点。"
+        },
+        "evidence": {
+          "frame_ids": [
+            25,
+            26,
+            27
+          ],
+          "reason": "逐视频画面与连续球轨迹共同支持台面邻域反弹；投影内自然顶点已排除。"
+        },
+        "neighbor_ball_reference": null
+      },
+      "coordinate_comparison": {
+        "estimate_available": true,
+        "visual_region_available": true,
+        "distance_to_estimated_point_px": 29.372594481149257,
+        "distance_to_visual_region_px": 15.383178658722443,
+        "inside_visual_region": false,
+        "visual_region_width_px": 61.5,
+        "visual_region_height_px": 49.19999999999999
+      },
+      "focused_review_reasons": [
+        "outside_original_approximate_visual_region"
+      ],
+      "spatial_reference_status": "original_approximate_annotation_only"
+    }
+  ],
+  "limitations": [
+    "No precise independent XY acceptance: original positions are estimates with mixed visual/official-ball-box/interpolation support, all retain uncertainty.",
+    "A time-only TP is not automatically an official time-plus-coordinate TP. Neither inside-region nor <=50px to an approximate point is official joint F1.",
+    "The13 GT recoveries remain distinct from14 matched added outputs; one new output takes an existing GT match from an unchanged old output.",
+    "Coordinates are evaluated at continuous fitted tau while emitted frame/PTS is the nearest real frame; their time offset is reported without changing outputs.",
+    "FP/unknown outputs have no accepted unique spatial reference in this check. Absence of an XY error number does not validate them.",
+    "This check reads no media and makes no new visual annotation or physical-error attribution. No synthetic masking is run."
+  ]
+}

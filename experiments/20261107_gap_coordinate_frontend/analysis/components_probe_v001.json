@@ -1,0 +1,110 @@
+{
+  "schema": "fixed_ball_components_probe_v001",
+  "completed_at": "2026-11-07T12:11:39.499297+00:00",
+  "scope": "4 previously exposed, error-selected public clips; historical ch1 heatmaps only",
+  "source_sha256": "7af2ba70e73cbdd7ec86b19904933dbcc2b224077f189ed9dbf53fba4bc2d099",
+  "analysis_source_sha256": "30698e3a2deebd065c0895dea7decfa4930f1b36f3563457deeb03a3ab310a17",
+  "frame_candidates_sha256": "785ff307d2ccd5694fbf50b4b556adf61f762fb3a25c10e451da6b37ca0d162e",
+  "mechanism_checks": {
+    "empty": true,
+    "single_component_exact": true,
+    "separated_peaks_not_averaged": true,
+    "original_size_scaling": true,
+    "synthetic_checks": 4
+  },
+  "raw_heatmaps": 702,
+  "raw_sha_verified": 702,
+  "original_decoder_exact_matches": 702,
+  "padding_excluded": 4,
+  "real_center_frames": 698,
+  "native_last_frames_absent": 4,
+  "multi_component_frames": 18,
+  "changed_non_gt_frames_count": 18,
+  "changed_count_scope": "All real frames without consulting GT, not a count restricted to unlabelled frames",
+  "largest_mass_displacement_px": {
+    "min": 1.877618331863682,
+    "median": 42.29510420500516,
+    "p90": 114.79923786271061,
+    "max": 192.92725918114078,
+    "over50": 8
+  },
+  "known_valid_contact_events": 30,
+  "ball_coordinate_coverage": {
+    "all_pixel": 30,
+    "largest_mass": 30,
+    "any_component_oracle": 30
+  },
+  "no_original_detection_in_pm1": 0,
+  "largest_mass_added": [],
+  "largest_mass_lost": [],
+  "oracle_added": [],
+  "by_video": {
+    "v000001": {
+      "real_frames": 124,
+      "component_histogram": {
+        "0": 26,
+        "1": 98
+      },
+      "valid_contact_events": 6,
+      "coordinate_covered": {
+        "all_pixel": 6,
+        "largest_mass": 6,
+        "any_component_oracle": 6
+      }
+    },
+    "v000085": {
+      "real_frames": 207,
+      "component_histogram": {
+        "0": 39,
+        "1": 151,
+        "2": 17
+      },
+      "valid_contact_events": 6,
+      "coordinate_covered": {
+        "all_pixel": 6,
+        "largest_mass": 6,
+        "any_component_oracle": 6
+      }
+    },
+    "v000106": {
+      "real_frames": 190,
+      "component_histogram": {
+        "0": 47,
+        "1": 142,
+        "2": 1
+      },
+      "valid_contact_events": 11,
+      "coordinate_covered": {
+        "all_pixel": 11,
+        "largest_mass": 11,
+        "any_component_oracle": 11
+      }
+    },
+    "v000117": {
+      "real_frames": 177,
+      "component_histogram": {
+        "0": 16,
+        "1": 161
+      },
+      "valid_contact_events": 7,
+      "coordinate_covered": {
+        "all_pixel": 7,
+        "largest_mass": 7,
+        "any_component_oracle": 7
+      }
+    }
+  },
+  "cached_generation_seconds": 2.4499949000019114,
+  "total_seconds": 2.6683688999910373,
+  "formal_fps": null,
+  "training_runs": 0,
+  "new_neural_forward_calls": 0,
+  "ssh_calls": 0,
+  "limitations": [
+    "Coordinate coverage near known contacts is not event precision, recall or F1.",
+    "Four exposed clips were historically selected for errors; not development121 generalization.",
+    "Only ch1 was saved; overlapping temporal-channel fusion cannot be evaluated here.",
+    "Connected components can be fragments of one blurred ball, not distinct objects.",
+    "No new current-chain events, official score, runtime speed or adoption conclusion."
+  ]
+}
