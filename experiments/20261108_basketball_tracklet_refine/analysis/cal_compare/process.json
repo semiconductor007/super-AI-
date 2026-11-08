@@ -1,0 +1,28 @@
+{
+  "command": [
+    "D:\\Projects\\AI+plan\\basketball_baseline_20261015\\.venv\\Scripts\\python.exe",
+    "experiments/20261108_basketball_tracklet_refine/code/evaluate.py",
+    "--task",
+    "D:\\Projects\\AI+plan\\basketball_worktree_20261015/participant/basketball",
+    "--input",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/calibration_tracking/input",
+    "--original",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/calibration_tracking/D1_A/predictions.jsonl",
+    "--reference",
+    "D:/Projects/AI+plan/basketball_optimization_20261016/tracklet_link/D1_L2_cal/predictions.jsonl",
+    "--timeline",
+    "D:/Projects/AI+plan/basketball_optimization_20261108/cal_timeline",
+    "--trackeval",
+    "D:/Projects/AI+plan/basketball_baseline_20261015/vendor/TrackEval",
+    "--split",
+    "cal",
+    "--output",
+    "D:/Projects/AI+plan/basketball_optimization_20261108/cal_compare"
+  ],
+  "pid": 6496,
+  "started_at": "2026-11-08T15:05:59.336647+08:00",
+  "status": "failed",
+  "exit_code": 1,
+  "error": "AssertionError({'n_lines': 72052, 'n_errors': 1, 'n_warnings': 0, 'errors': ['line 15645: bbox 越界（画面 1920x1080）: [1851.7255540908754, 290.07866081051685, 1920.0000000000002, 488.3884957648294]'], 'cap_exceeded_frames': 0, 'cap_examples': [], 'videos_with_predictions': 12})",
+  "finished_at": "2026-11-08T15:06:02.765410+08:00"
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261108_basketball_tracklet_refine\code\evaluate.py", line 178, in <module>
+    recorded_run(a.output, lambda: main(a))
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261108_basketball_tracklet_refine\code\common.py", line 54, in recorded_run
+    work()
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261108_basketball_tracklet_refine\code\evaluate.py", line 178, in <lambda>
+    recorded_run(a.output, lambda: main(a))
+  File "D:\Projects\AI+plan\basketball_worktree_20261015\experiments\20261108_basketball_tracklet_refine\code\evaluate.py", line 146, in main
+    assert fmt['n_errors'] == fmt['n_warnings'] == 0, fmt
+AssertionError: {'n_lines': 72052, 'n_errors': 1, 'n_warnings': 0, 'errors': ['line 15645: bbox 越界（画面 1920x1080）: [1851.7255540908754, 290.07866081051685, 1920.0000000000002, 488.3884957648294]'], 'cap_exceeded_frames': 0, 'cap_examples': [], 'videos_with_predictions': 12}

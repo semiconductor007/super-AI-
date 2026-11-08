@@ -1,0 +1,8 @@
+{
+  "min_chain_cosine": [0.88, 0.92, 0.95],
+  "min_chain_margin": [0.015, 0.04],
+  "min_cross_member_cosine": 0.78,
+  "rules": {"min_IDF1_gain_pp": 0.75, "min_games_improved": 4, "max_game_IDF1_loss_pp": 2, "max_IDSW_increase_pct": 4, "max_MOTA_loss_pp": 0.1},
+  "baseline": "frozen D1+L2+GAP3, training-side calibration only",
+  "selection": "best weighted TrackEval improvement among those meeting fixed safety gates"
+}

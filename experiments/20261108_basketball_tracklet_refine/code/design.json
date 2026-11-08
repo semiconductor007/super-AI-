@@ -1,0 +1,7 @@
+{
+  "split_grid": {"min_split_coherence": [0.84, 0.90], "max_split_cross_cosine": [0.68, 0.76, 0.84, 0.88]},
+  "fixed_split": {"min_split_observations": 24, "max_splits_per_track": 4},
+  "gap": {"max_missing_frames": 3, "max_log_size_change": 0.40, "max_motion_heights": 0.55, "max_overlap_smaller_area": 0.40, "min_observed_players": 4},
+  "calibration_admission": {"split_min_IDF1_gain_pp": 0.75, "split_max_IDSW_increase_pct": 4, "split_min_games_improving": 4, "max_single_game_IDF1_drop_pp": 2, "fill_min_MOTA_gain_pp": 0.15, "max_single_game_MOTA_drop_pp": 0.5},
+  "scope": "6 existing training-side calibration games only; no development or prior holdout threshold selection"
+}
