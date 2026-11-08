@@ -1,0 +1,182 @@
+{
+ "status": "ok",
+ "started_at": "2026-11-08T15:57:14",
+ "videos": [
+  {
+   "video_id": "奇才vs热火_seg1_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5862,
+   "sec": 76.62,
+   "fps": 9.8,
+   "decode_sec": 5.05,
+   "solution_sec": 71.55,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "奇才vs热火_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6432,
+   "sec": 74.88,
+   "fps": 10.0,
+   "decode_sec": 4.04,
+   "solution_sec": 70.79,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "森林狼vs独行侠_seg1_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5459,
+   "sec": 78.31,
+   "fps": 9.6,
+   "decode_sec": 4.87,
+   "solution_sec": 73.41,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "森林狼vs独行侠_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6090,
+   "sec": 79.77,
+   "fps": 9.4,
+   "decode_sec": 5.06,
+   "solution_sec": 74.66,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "活塞vs猛龙_seg2_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6056,
+   "sec": 79.78,
+   "fps": 9.4,
+   "decode_sec": 5.11,
+   "solution_sec": 74.63,
+   "write_sec": 0.05
+  },
+  {
+   "video_id": "活塞vs猛龙_seg3_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5317,
+   "sec": 76.62,
+   "fps": 9.8,
+   "decode_sec": 4.99,
+   "solution_sec": 71.6,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "独行侠vs篮网_seg1_main",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 6228,
+   "sec": 76.33,
+   "fps": 9.8,
+   "decode_sec": 4.57,
+   "solution_sec": 71.73,
+   "write_sec": 0.03
+  },
+  {
+   "video_id": "独行侠vs篮网_seg2_switch",
+   "status": "ok",
+   "frames": 750,
+   "predictions": 5697,
+   "sec": 76.11,
+   "fps": 9.9,
+   "decode_sec": 4.38,
+   "solution_sec": 71.69,
+   "write_sec": 0.03
+  }
+ ],
+ "totals": {
+  "videos": 8,
+  "ok": 8,
+  "failed": 0,
+  "skipped": 0,
+  "cpu_fallback": 0,
+  "frames": 6000,
+  "predictions": 47141
+ },
+ "finished_at": "2026-11-08T16:07:33",
+ "solution_info": {
+  "backend": "onnxruntime_cpu",
+  "tracker": "D1_L2_GAP3_chain_consolidation_v1",
+  "detector_weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "tracker_config": {
+   "track_thresh": 0.6,
+   "match_thresh": 0.8,
+   "lost_buffer_frames": 30,
+   "mot20": false,
+   "recovery_max_gap": 3,
+   "recovery_min_iou": 0.5,
+   "variants": {
+    "reference": {
+     "output_box": "kalman"
+    },
+    "recovery": {
+     "output_box": "kalman"
+    }
+   },
+   "protocol": "Only unmatched low detections may reactivate previously Lost tracks within 3 frames, predicted inclusive IoU >= .5, mutually unique valid edge. No low-score births, unchanged .7 birth and confirmation. Fixed before scoring."
+  },
+  "detector_completed_epochs": 20,
+  "linking_config": {
+   "minimum_cosine": 0.88,
+   "minimum_margin": 0.06,
+   "min_tracklet_length": 10,
+   "max_gap_frames": 250,
+   "pooling": "unit mean; first/last and three minimum-SplitMix64-priority interior crops",
+   "sampling_version": "endpoint_priority_v1",
+   "selection_inputs": "image embeddings, time intervals, tracklet length; no GT",
+   "flush": "video end, within the official interface latency limit"
+  },
+  "embedding_weight_sha256": "dbc135bbac20ceb0053e2522cd5645bd2f23434da5a465a4b736b3c4c5b1ce02",
+  "embedding_providers": [
+   "CPUExecutionProvider"
+  ],
+  "output_latency": "flush at video end",
+  "gap_config": {
+   "max_missing_frames": 3,
+   "max_log_size_change": 0.4,
+   "max_motion_heights": 0.55,
+   "max_overlap_smaller_area": 0.4,
+   "min_observed_players": 4
+  },
+  "gap_source": "same original A track and same linked ID",
+  "new_model_forwards": 0,
+  "chain_config": {
+   "min_chain_cosine": 0.88,
+   "min_chain_margin": 0.015,
+   "min_cross_member_cosine": 0.78
+  },
+  "chain_tracklet_limit": 256,
+  "extra_appearance_forwards": 0
+ },
+ "timing": {
+  "prepare_sec": 0.5,
+  "engine_build_sec": 0.0,
+  "infer_sec": 618.5,
+  "total_sec": 619.0
+ },
+ "performance": {
+  "total_frames": 6000,
+  "infer_sec": 618.5,
+  "infer_fps": 9.7,
+  "avg_video_fps": 9.7,
+  "p50_video_fps": 9.8,
+  "p90_video_fps": 10.0
+ },
+ "validation": {
+  "n_lines": 47141,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "cap_exceeded_frames": 0,
+  "cap_examples": [],
+  "videos_with_predictions": 8
+ },
+ "output_size_gb": 0.007
+}
