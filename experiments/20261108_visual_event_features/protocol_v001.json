@@ -1,0 +1,85 @@
+{
+  "schema": "local_visual_dense_pair.v1",
+  "date": "2026-11-08",
+  "status": "fixed_design_before_new_visual_evidence_and_training",
+  "control_identity": "MASKED_TABLE_V001; participant.table_guard_v001.masked_solution:Solution",
+  "data": {
+    "development_videos": 121,
+    "source_groups": 10,
+    "dense_dataset": "experiments/20261105_coverage_aware_events/runs/dataset_v001",
+    "candidates": 17028,
+    "supervision_table_contact_bags": 612,
+    "supervision_racket_hit_bags": 540,
+    "background_rows": 13571,
+    "excluded_rows": 504,
+    "evaluation_positive_events": 680,
+    "protected33_used": false,
+    "public15_used_for_training_or_selection": false,
+    "pilot12_labels_used": false,
+    "new_gt_candidate_injection": false
+  },
+  "visual": {
+    "encoder": "torchvision MobileNetV3-small IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth",
+    "weights_sha256_location": "analysis/encoder_asset_v001.json",
+    "encoder_parameters_and_batchnorm": "frozen; eval mode; no project data adaptation",
+    "feature": "features backbone followed by global average pooling; 576 dimensions",
+    "input": "RGB ROI resized directly to 224x224 with bilinear interpolation; [0,1] then ImageNet mean/std",
+    "official_transform_difference": "Keep full ROI rather than resize256 then center-crop224; explicit task preprocessing",
+    "crop": "max(224,0.4*image_height) square, clamped to image; center from existing exact candidate-frame detector observation, never GT",
+    "feature_inventory": "one feature per unique native candidate frame; 17028 rows, same identity/order as dense index",
+    "temporal_offsets_seconds": [-0.28,-0.24,-0.20,-0.16,-0.12,-0.08,-0.04,0.0,0.04,0.08,0.12,0.16,0.20,0.24,0.28],
+    "nearest_frame_max_error_seconds": 0.06,
+    "tie_rule": "earlier native frame",
+    "missing": "out of actual video range, or no candidate frame within tolerance, or target strictly inside an observation gap above0.12s; no interpolation",
+    "cross_gap_context": "a real observed frame after a gap remains usable; do not erase all context outside the center's segment",
+    "time_channel": "actual selectedPTS minus centerPTS in seconds, divided by fixed0.04 for the model; missing slots zero with mask",
+    "rgb_decode": "research extraction uses one native CPU decode; future runtime can reuse shared RGB with exact one-frame detector delay",
+    "limitation": "Only existing candidate-observation frames receive visual features. No independent ball finding or new missing-frame candidates are demonstrated."
+  },
+  "model": {
+    "arms": ["T", "TV"],
+    "T": "original DenseContextModel trajectory/context architecture",
+    "TV": "same dense model; per-slot visual Linear576to16 plus SiLU, validity mask, actual time offset appended to23 trajectory channels; input41; original context/selector retained",
+    "initialization": "copy original trajectory parameters; added input-convolution columns zero so initial outputs equal; visual projection random with restored RNG",
+    "upstream_learned_scores_as_inputs": false,
+    "normalization": "training-side legal centers only; visual statistics use unique real frames referenced by legal training-center slots, no held-source data; normalize then mask missing slots"
+  },
+  "training": {
+    "fits": 20,
+    "folds_per_arm": 10,
+    "epochs": 80,
+    "seed": 20261103,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "event_batch_size": 64,
+    "device": "cuda; both arms same backend",
+    "cpu_threads": 2,
+    "checkpoint": "fixed last epoch",
+    "loss": "unchanged interval latent-target loss plus competing-contact constraint, balanced with background loss; 0.5*event+0.5*background",
+    "full121_deployment_fit": false,
+    "hyperparameter_search": false,
+    "historical_control": "GPU T is the paired control; compare its final events with historical CPU T, do not assume exact reproduction"
+  },
+  "complete_chain": {
+    "replace": "dense candidate classifier only",
+    "preserve": ["fixed matching-source window predictions", "fixed matching-source masked-gap probabilities and original admission/conflict logic", "original source-held-out three-image table evidence and post gate"],
+    "minimum_interval_seconds": 0.08,
+    "table_temporal_candidate": "not used",
+    "scores": "two new strict-time full121 scores after predictions are sealed; current reference score reused; event/source differences reported",
+    "coordinate_evaluation": "no new preciseXY score on121; public complete runtime and coordinates only if candidate advances"
+  },
+  "decision": {
+    "primary": "TV versus paired T and versus current complete MASKED_TABLE; net F1, restored/lost contacts, added/deleted FP and source distribution considered together",
+    "continue": "meaningful full-chain net benefit with gains beyond one source and plausible complete runtime cost; no need for every internal component or tiny macro fluctuation to improve",
+    "insufficient": "training-only improvement, source-specific effect, no benefit over paired T, or clearly impractical added cost stops this frozen-encoder configuration; no threshold/epoch sweep",
+    "interpretation": "Failure does not refute all RGB approaches; a frozen ImageNet descriptor may miss small-ball or contact-specific cues. No current baseline replacement based on cache alone."
+  },
+  "server_scope": "one frozen visual evidence extraction plus20 paired fits; save inputs, weights, fold memberships, logs, resource and timing receipts; no public full run or deployment in this batch",
+  "references": [
+    "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136950033.pdf",
+    "https://arxiv.org/html/2004.09927v1",
+    "https://docs.pytorch.org/vision/0.15/models/generated/torchvision.models.mobilenet_v3_small.html"
+  ]
+}

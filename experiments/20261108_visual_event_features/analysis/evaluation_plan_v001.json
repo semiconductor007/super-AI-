@@ -1,0 +1,52 @@
+{
+  "schema": "local_visual_full_chain_evaluation.v1",
+  "prepared": true,
+  "created_utc": "2026-11-08T06:12:33.740305+00:00",
+  "source_sha256": {
+    "experiments/20261021_static_revisit/versions/v001/participant/pingpang/participant/e06_v001/prior.py": "bd0b0baabf0ce52a20834d151a72fc49968a9356f3d24fa1264283fe2234a7f9",
+    "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c",
+    "experiments/20261104_event_presence_location/runs/lofo_v001/evaluation/window_events/predictions.json": "4da34ff5633982d977b6e92e74886efe3a74cf92b26e442c404aae88d3d57cef",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/folds.json": "1d7204bce58cdb5f44cb2b60ba83de66bdf14146df476462169566968fe33fc5",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/index.jsonl": "2261882af264344eba8d7630ccd19e1ed0015a45ac73d4b1a5442b17b3187eda",
+    "experiments/20261105_coverage_aware_events/runs/dataset_v001/manifest.json": "e025f1319ae01e2a654fe26df9e7c6d256924411ad8e3733798a236ba98a8ec6",
+    "experiments/20261105_coverage_aware_events/runs/lofo_v001/oof_probabilities.npy": "e9154a9eb4f8769ca103d2a4441e9fafe3bd5df243091bdcfb6b37795a971556",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_decision_v001/selection.py": "4c2b5fd792e4371f034a76f6fb0cd9a749a1774fe05569ecf5f2c26f91211b74",
+    "experiments/20261105_coverage_aware_events/versions/v001/participant/pingpang/participant/event_union_v001/runtime.py": "a4ba71bf66ba2fcb671f39d39f7e529a5cdbe1ead203dab5e78205802cab4b1c",
+    "experiments/20261107_gap_contact_prototype/runs/gap_prototype_v001/proposals.jsonl": "dbada6a0a125b00563512d8e36ca3342e5ca36b5e5026a8aa5c8f8bb01fd2f97",
+    "experiments/20261107_masked_gap_decision/code/train_evaluate.py": "f93e9335b8254c094985d41497ef3d4b7f331c28702d23e8db9582b89f882313",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/natural_oof.json": "4e27c3f2070cd64cfbf70e7e2f662aff4a4a28a2ff3805e92b11e81f17c5442e",
+    "experiments/20261107_masked_gap_decision/runs/lofo_v001/predictions_by_video.json": "24233cd142ce091c6f8c05c1e6765dcc9428e5dfa5888429be55f3666a129d8c",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/predictions_by_video.json": "12164510477197c21cfcab46f42196e9ae3833a055ec7713cf381d3d3fbed037",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/prior_receipts.json": "99a3a2bc7506a465f6059228fe44a9c3cf7d0067d58702a2513a696b49b1abd1",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/strict.json": "42a1fb733eba24c81fe7a144dcab184a17646843b21f2e4943a16cb9a89036d3",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/prediction_seal.json": "a60c55f1e1cc26f182235a4741acef713fca8001c072095d69727de0c53ef818",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/report.json": "d15fc961934269dfab9862c857c6bed6c0a2353e0408379e03feca579a735631",
+    "experiments/20261108_visual_event_features/code/evaluate_visual_pair.py": "935215195e440b9873065aff6554ed12738f0d02d69a7d4b36e70ea2134de43a",
+    "experiments/20261108_visual_event_features/protocol_v001.json": "9872b3301861d0b0899a68ca609f357f09cda239d36a06f4b0da01f5f2b21388"
+  },
+  "candidates": 17028,
+  "source_folds": 10,
+  "videos": 121,
+  "minimum_interval_seconds": 0.08,
+  "arms": [
+    "T",
+    "TV"
+  ],
+  "scoring_tolerances_seconds": [
+    0.0,
+    0.04
+  ],
+  "scoring_runs_planned": 4,
+  "fixed_window": "Original sparse-window OOF selected events",
+  "fixed_gap": "All 116 natural proposals plus frozen source-held-out classifications; reapply admission per arm",
+  "fixed_table": "Original three-anchor LOFO prior, final post-gate; no temporal-table candidate",
+  "historical_control": "Rebuild original CPU dense+window+gap+table identities before scoring new arms",
+  "no_old_oof_scores_in_model_input": true,
+  "image_model_forwards": 0,
+  "training_fits": 0,
+  "scoring_runs": 0,
+  "protected33_used": false,
+  "public15_used": false
+}

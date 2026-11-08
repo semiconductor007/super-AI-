@@ -1,0 +1,30 @@
+{
+  "schema": "local_visual_numpy_state.v1",
+  "checkpoint_metadata": {
+    "architecture": "synthetic_only",
+    "classes": [
+      "table_contact",
+      "racket_hit",
+      "background"
+    ],
+    "epoch": 80
+  },
+  "archive": {
+    "path": "model_state.npz",
+    "sha256": "9ca26ec44ac58162530e0f3a23b04038eb9de9dd441958e910f6d2cdf0e4f288"
+  },
+  "tensors": {
+    "project.weight": {
+      "shape": [
+        3,
+        4
+      ],
+      "dtype": "float32"
+    },
+    "counter": {
+      "shape": [],
+      "dtype": "int64"
+    }
+  },
+  "reconstruction": "Load npz with allow_pickle=False; torch.from_numpy each named array; model.load_state_dict(state, strict=True)"
+}

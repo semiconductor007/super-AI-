@@ -1,0 +1,71 @@
+{
+  "completed": true,
+  "finished_utc": "2026-11-08T06:06:24.820015+00:00",
+  "elapsed_seconds": 1.2756054000055883,
+  "plan_sha256": "8695bdbea3cb4bcf0c1eb803408d3462f5befe1a6e30ebcb9e299323f9149c9b",
+  "script_sha256": "1c1c8e14f6c1c254c296d6367d4bb8f3e12b38f3b405a4000de35d2d94357972",
+  "checks": [
+    "earlier tie",
+    "out of video",
+    "large gap missing",
+    "real post-gap frame valid",
+    "missing nearest support",
+    "empty frame inventory",
+    "ROI clamps",
+    "all center slots exact",
+    "no cross-video context",
+    "slot error bounded",
+    "real ROI shape",
+    "frozen parameter and BN state"
+  ],
+  "candidate_count": 17028,
+  "valid_slots": 239846,
+  "videos_without_candidates": [
+    "21_004"
+  ],
+  "local_smoke": {
+    "video_id": "00_001",
+    "frames": [
+      {
+        "frame_id": 1,
+        "roi": [
+          475,
+          261,
+          763,
+          549
+        ],
+        "crop_sha256": "f8928abb2ca8ee23f30ade9a76c2c1d7f6ac8abd1244c723ff833da467ea0604"
+      },
+      {
+        "frame_id": 2,
+        "roi": [
+          476,
+          261,
+          764,
+          549
+        ],
+        "crop_sha256": "2ae3e98bc4e9f78734c6d321664efb8bb0572c4c878f25c64f746b3779ba4928"
+      }
+    ],
+    "model_calls": 2,
+    "processed_images": 4,
+    "unique_images": 2,
+    "features_shape": [
+      2,
+      576
+    ],
+    "repeat_exact": true,
+    "rgb_decoder": "OpenCV local check; full server extraction uses exact native PyAV PTS",
+    "complete_extraction_validated": false
+  },
+  "model": {
+    "weights_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "weights_bytes": 10306551,
+    "frozen_feature_parameters": 927008,
+    "trainable_parameters": 0
+  },
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh": false,
+  "protected33_used": false
+}

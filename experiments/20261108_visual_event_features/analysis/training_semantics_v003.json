@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "device": "cpu",
+  "parameters": {
+    "T": 31651,
+    "TV": 41459
+  },
+  "checks": {
+    "initial_output_exact": true,
+    "paired_rng_exact": true,
+    "original_parameters_exact": true,
+    "frozen_loss_value_and_gradient_equal_cpu": true,
+    "added_channel_gradients_finite_nonzero": true,
+    "missing_features_and_deltas_inert": true,
+    "training_frame_deduplication": true,
+    "held_frames_do_not_affect_statistics": true,
+    "held_frame_leak_rejected": true,
+    "missing_slots_never_gather_arbitrary_held_frames": true
+  },
+  "real_training_fits": 0,
+  "real_scoring_runs": 0,
+  "image_encoder_forwards": 0,
+  "source_sha256": {
+    "experiments/20261108_visual_event_features/code/train_visual_pair.py": "e3d2a74e46705a44761454d48d08b58de764a81fd5fd3c8abb129ead755a62aa",
+    "experiments/20261108_visual_event_features/versions/v001/participant/pingpang/participant/local_visual_v001/model.py": "dfd7d1eb8212cf325054d21786b93b69b34dea6a24f086ae4616635514d689f5"
+  }
+}
