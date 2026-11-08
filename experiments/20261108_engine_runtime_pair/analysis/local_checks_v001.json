@@ -1,0 +1,41 @@
+{
+  "schema": "engine_pair_local_checks.v1",
+  "source_sha256": {
+    "code/check_engine_input_probe_v001.py": "ac60cf94e5d3f861e0641845b758577c9528f3f945b9d57cad15ee5942405027",
+    "code/pair_transport.py": "4e301eb78c5c5507d1c34012a10a7c79b4800e9701eb9cd65e14bc8b31ecd7d9",
+    "code/pair_worker.py": "1f8c745f37c46abaa5bac65890703331f9e9cb9de77a2fae64f4bb0b6eb5eb68",
+    "code/prepare_pair.py": "ddee81186170323304689433dd00bd7bdea9097510b8e4bfdfe70808442a995f",
+    "code/server_pair.py": "86c4e456986b75f9804e2d914c744e2bc287f715cf74ad39a9ea7a1f5cdd2ac5",
+    "versions/v001/participant/pingpang/participant/engine_input_probe_v001.py": "4693d25a4332678a1259d9e850940f9a12853eecdf902a0022cd7a98e38022c1"
+  },
+  "syntax_files": 6,
+  "syntax_passed": true,
+  "fake_check_command": [
+    "C:/Users/user/AppData/Local/Temp/codex-github-ssh-20261002/e06-segmentation-env310/python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "experiments/20261108_engine_runtime_pair/code/check_engine_input_probe_v001.py"
+  ],
+  "fake_check_exit_code": 0,
+  "fake_check_result": {
+    "status": "passed",
+    "scope": "CPU fake parent and fake detector only",
+    "video_lifecycles": 5,
+    "selected_triplets": 4,
+    "saved_arrays": 8,
+    "input_output_identity": true,
+    "values_and_metadata_unchanged": true,
+    "warmup_and_call_counts_unchanged": true,
+    "lifecycle_and_exception_preserved": true
+  },
+  "real_model_forwards": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "ssh_connections": 0,
+  "limitations": [
+    "No real engine loading or GPU inference locally",
+    "External engine hashes are deferred to server plan verification",
+    "CPU fake check does not prove GPU runtime identity"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "fixed_engine_runtime_pair.v1",
+  "base_bundle": "/mnt/storage/experiments/20261108_main_release_readiness/server_batches/release_v001/bundle",
+  "base_manifest_sha256": "51bcd3bd16a08258eba80be525bf98ffce3aaca208e313688f6c79ca4fa5680d",
+  "engines": {
+    "OLD": {
+      "path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a",
+      "bytes": 5118852
+    },
+    "NEW": {
+      "path": "/mnt/storage/experiments/20261108_main_release_readiness/server_batches/release_v001/runs/acceptance_v001/runs/pingpang_cold/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "sha256": "dfd9c512c85d8f7ef43fff5040187a01e098ee27c330f887b83d8768a6f4786e",
+      "bytes": 5390788
+    }
+  },
+  "cache_relative_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+  "arm_order": [
+    "OLD",
+    "NEW"
+  ],
+  "solution": "participant.engine_input_probe_v001:Solution",
+  "probe_centers": {
+    "v000001": 1,
+    "v000019": 53,
+    "v000047": 27,
+    "v000085": 184
+  },
+  "reference_sha256": {
+    "old_reference": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+    "new_reference": "d30390622cf00f1db2acf7fd500971f29ce4d5f2b08e1b1880a68aff1f92ec1e"
+  },
+  "model_runs": 2,
+  "probe_forwards": 16,
+  "scoring_runs": 0,
+  "training_runs": 0,
+  "protected33_used": false,
+  "new_engine_builds": 0,
+  "repeat_policy": "One bounded batch, no automatic rerun, decoding sweep, score tuning or third complete run.",
+  "timing_scope": "Instrumented single OLD/NEW runs; no stable speedup claim or exact subtraction of probe overhead.",
+  "estimated_open_minutes": [
+    5,
+    8
+  ],
+  "estimate_only": true
+}

@@ -29,6 +29,8 @@
 
 ## 重现当前候选
 
+2026-11-08[旧／新引擎单批对照](experiments/20261108_engine_runtime_pair/实验记录.md)已完成本地准备，尚未服务器运行：复用上轮独立主版与两份固定engine，公开15各跑一次并取4个真实模型输入窗口，另16次同张量前向。只作运行归因，不训练/评分或替换候选；约32KB增量包及外部资产SHA见该实验data/plan_v001.json。此项最多一批，不循环追历史分数。
+
 2026-11-08当前优先交付候选为MASKED_TABLE_V001，CHANNEL_TABLE保留备选。[独立运行包准备与验收](experiments/20261108_main_release_readiness/实验记录.md)、[运行说明](experiments/20261108_main_release_readiness/交付说明.md)固定了官方原包、冻结代码/权重来源和SHA。统一显式入口`participant.release_main_v001:Solution`在乒乓球引用主版、篮球引用原官方实现；默认未换，尚未提交比赛。三次空缓存/暖缓存/篮球完整运行通过，冷暖102输出相同；旧参考101输出未等价复现，当前53.9/53.5FPS，算法未变，物理GPU与新引擎变化仍待受控归因。状态为inconclusive，不能宣称正式交付全部通过；正式平台入口选择仍待实际证据。视频、权重、运行包不入Git，克隆后须恢复记录所列外置资产，结果见analysis/round_summary_v001.json。
 
 2026-11-08[姿态读帧重叠候选](experiments/20261108_pose_overlap_channels/实验记录.md)已完成公开15 ABBA：串行53.9/54.7、预取54.0/54.4FPS，四次输出和105目标RGB/PTS相同。入口`participant.pose_overlap_v001.solution:Solution`有姿态阶段约2秒局部节省，但完整推理无收益，未采用，已测姿态版仍为pose_decode。准备入口`code/prepare_overlap_packet.py`复用上一轮封包及外置权重，资产SHA见`analysis/packet_preparation_v001.json`；实测、资源与归因边界见`analysis/overlap_runtime_result_v001.json`。三通道损失诊断见`analysis/channel_losses_summary_v001.json`，尚未重训新算法。证据已取回并关闭SSH，完整缓存、媒体、逐帧结果和ZIP不入Git。
