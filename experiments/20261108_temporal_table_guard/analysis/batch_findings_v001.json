@@ -1,0 +1,154 @@
+{
+  "schema": "temporal_table_batch_findings.v1",
+  "code_commit": "eaa3743db42584fcf73b41ec2d0ed96bb437459a",
+  "batch": {
+    "completed": true,
+    "training_runs": 0,
+    "scoring_runs": 0,
+    "GT_read": false,
+    "protected33_used": false,
+    "model_runs_started": 6,
+    "started_at_utc": "2026-11-08T05:29:32.738862+00:00",
+    "public_repeats_equal": {
+      "PUBLIC_BASE": true,
+      "PUBLIC_TEMPORAL": true
+    },
+    "parent_identity": {
+      "A": true,
+      "B": true,
+      "long6": true
+    },
+    "exit_code": 0,
+    "finished_at_utc": "2026-11-08T05:35:03.440079+00:00",
+    "batch_wall_seconds": 330.70123327709734
+  },
+  "collection_receipt": "experiments\\20261108_temporal_table_guard\\runs\\server_temporal_table_runtime_v001\\collection_20261108T053522255763Z\\collection_20261108T053522255763Z.json",
+  "removed_evaluable_fp": [
+    {
+      "video_id": "16_001",
+      "frame": 115,
+      "time_seconds": 4.796458333333334,
+      "long_video": true
+    },
+    {
+      "video_id": "23_002",
+      "frame": 139,
+      "time_seconds": 5.56,
+      "long_video": false
+    },
+    {
+      "video_id": "23_005",
+      "frame": 67,
+      "time_seconds": 2.68,
+      "long_video": true
+    },
+    {
+      "video_id": "23_005",
+      "frame": 236,
+      "time_seconds": 9.44,
+      "long_video": true
+    },
+    {
+      "video_id": "23_005",
+      "frame": 275,
+      "time_seconds": 11.0,
+      "long_video": true
+    },
+    {
+      "video_id": "23_005",
+      "frame": 387,
+      "time_seconds": 15.48,
+      "long_video": true
+    },
+    {
+      "video_id": "23_005",
+      "frame": 456,
+      "time_seconds": 18.24,
+      "long_video": true
+    }
+  ],
+  "restored_evaluable_fp": [
+    {
+      "video_id": "06_005",
+      "frame": 36,
+      "time_seconds": 1.4584375,
+      "long_video": false
+    },
+    {
+      "video_id": "23_001",
+      "frame": 49,
+      "time_seconds": 1.96,
+      "long_video": false
+    },
+    {
+      "video_id": "23_007",
+      "frame": 96,
+      "time_seconds": 3.84,
+      "long_video": false
+    }
+  ],
+  "long_runtime": [
+    {
+      "video_id": "05_001",
+      "frames": 839,
+      "baseline_events": 49,
+      "selected_events": 49,
+      "usable_events": 49,
+      "anchors": 71,
+      "segments": 1
+    },
+    {
+      "video_id": "16_001",
+      "frames": 279,
+      "baseline_events": 16,
+      "selected_events": 16,
+      "usable_events": 16,
+      "anchors": 26,
+      "segments": 1
+    },
+    {
+      "video_id": "17_001",
+      "frames": 693,
+      "baseline_events": 23,
+      "selected_events": 23,
+      "usable_events": 23,
+      "anchors": 26,
+      "segments": 1
+    },
+    {
+      "video_id": "20_001",
+      "frames": 749,
+      "baseline_events": 27,
+      "selected_events": 27,
+      "usable_events": 27,
+      "anchors": 27,
+      "segments": 1
+    },
+    {
+      "video_id": "22_001",
+      "frames": 702,
+      "baseline_events": 20,
+      "selected_events": 20,
+      "usable_events": 20,
+      "anchors": 26,
+      "segments": 1
+    },
+    {
+      "video_id": "23_005",
+      "frames": 469,
+      "baseline_events": 25,
+      "selected_events": 25,
+      "usable_events": 25,
+      "anchors": 40,
+      "segments": 1
+    }
+  ],
+  "scoring_counts": {
+    "development_strict": 1,
+    "public_unique_predictions": 1
+  },
+  "scope": "No training or protected33 use. Long runtime uses deployment weights, not held-out accuracy. Existing labels unchanged.",
+  "decision": "Keep current MASKED_TABLE. Temporal candidate offers long-video coverage and modest development benefit but public speed is below50. Allow one bounded equivalent HSV implementation cost investigation; do not sweep table thresholds or retrain.",
+  "post_microprofile_decision": "Close this candidate round; changing only content_score does not justify another GPU batch. Preserve current MASKED_TABLE, whose >10s table bypass remains. Temporal candidate is a historical asset, not an active run. Move next algorithm effort to local visual evidence; no claim that all table optimizations are exhausted.",
+  "microprofile": "analysis/hsv_profile_v001.json"
+}
