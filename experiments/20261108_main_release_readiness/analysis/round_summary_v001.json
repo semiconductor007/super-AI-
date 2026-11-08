@@ -1,0 +1,248 @@
+{
+  "schema": "main_release_round_summary.v1",
+  "status": "inconclusive",
+  "completed": true,
+  "plan_validated": true,
+  "model_runs_started": 3,
+  "started_at": "2026-11-08T07:34:04.030628+00:00",
+  "finished_at": "2026-11-08T07:44:34.017455+00:00",
+  "launcher_exit_code": 0,
+  "launcher_timing": {
+    "process_wall_seconds": 630.034430361,
+    "exit_code": 0,
+    "scope": "outer whole process including imports, preflight, decoding, inference and cleanup"
+  },
+  "runs": {
+    "pingpang_cold": {
+      "status": "ok",
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 2109,
+        "predictions": 102
+      },
+      "complete_public_frames": true,
+      "validation": {
+        "n_lines": 102,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "near_dup_examples": [],
+        "videos_with_predictions": 15
+      },
+      "backend": "tensorrt_built",
+      "infer_fps": 53.9,
+      "timing": {
+        "prepare_sec": 180.5,
+        "engine_build_sec": 176.6,
+        "infer_sec": 39.1,
+        "total_sec": 219.6
+      },
+      "process_wall_seconds": 221.28472851403058,
+      "exit_code": 0,
+      "timed_out": false
+    },
+    "pingpang_warm": {
+      "status": "ok",
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 2109,
+        "predictions": 102
+      },
+      "complete_public_frames": true,
+      "validation": {
+        "n_lines": 102,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "near_dup_examples": [],
+        "videos_with_predictions": 15
+      },
+      "backend": "tensorrt_cached",
+      "infer_fps": 53.5,
+      "timing": {
+        "prepare_sec": 2.3,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.4,
+        "total_sec": 41.7
+      },
+      "process_wall_seconds": 42.62318580201827,
+      "exit_code": 0,
+      "timed_out": false
+    },
+    "basketball_cold": {
+      "status": "ok",
+      "totals": {
+        "videos": 2,
+        "ok": 2,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 1500,
+        "predictions": 13295
+      },
+      "complete_public_frames": true,
+      "validation": {
+        "n_lines": 13295,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "cap_exceeded_frames": 0,
+        "cap_examples": [],
+        "videos_with_predictions": 2
+      },
+      "backend": "tensorrt_built",
+      "infer_fps": 71.3,
+      "timing": {
+        "prepare_sec": 336.1,
+        "engine_build_sec": 334.5,
+        "infer_sec": 21.0,
+        "total_sec": 357.2
+      },
+      "process_wall_seconds": 358.3982550438959,
+      "exit_code": 0,
+      "timed_out": false
+    }
+  },
+  "paired_task_output_bytes": {
+    "cold_pingpang_plus_basketball": 15604931,
+    "warm_pingpang_plus_basketball": 15604917
+  },
+  "extra_environment": {
+    "torch": "2.1.2+cu118",
+    "torchvision": "0.16.2+cu118",
+    "pyav": "17.1.0",
+    "av_libraries": {
+      "libavutil": [
+        60,
+        26,
+        101
+      ],
+      "libavcodec": [
+        62,
+        28,
+        101
+      ],
+      "libavformat": [
+        62,
+        12,
+        101
+      ],
+      "libavdevice": [
+        62,
+        3,
+        101
+      ],
+      "libavfilter": [
+        11,
+        14,
+        101
+      ],
+      "libswscale": [
+        9,
+        5,
+        101
+      ],
+      "libswresample": [
+        6,
+        3,
+        101
+      ]
+    },
+    "cuda_devices": 1,
+    "detection_ops": {
+      "cpu": {
+        "nms": "ok"
+      },
+      "cuda:0": {
+        "nms": "ok"
+      }
+    }
+  },
+  "unresolved_items": [
+    "cold_vs_reference: fixed prediction equivalence not established",
+    "warm_vs_reference: fixed prediction equivalence not established"
+  ],
+  "not_verified": [
+    "Platform anchor selection",
+    "Exported platform image content",
+    "Hidden evaluation"
+  ],
+  "evidence_root": "experiments\\20261108_main_release_readiness\\runs\\server_release_acceptance_v001\\collection_20261108T074536118442Z\\extracted",
+  "verified_evidence_files": 130,
+  "gpu_after": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "cold_warm_predictions_identical": true,
+  "new_old_output_difference": {
+    "same_frame_events": 100,
+    "removed": [
+      {
+        "video_id": "v000019",
+        "frame_id": 53,
+        "x": 875.6579595146391,
+        "y": 476.30473342793425
+      }
+    ],
+    "added": [
+      {
+        "video_id": "v000047",
+        "frame_id": 27,
+        "x": 1137.6868124496914,
+        "y": 516.5261700333473
+      },
+      {
+        "video_id": "v000085",
+        "frame_id": 184,
+        "x": 875.621381705905,
+        "y": 578.5605622024957
+      }
+    ],
+    "same_frame_xy": {
+      "median": 0.00976073710237602,
+      "mean": 0.26807449768119096,
+      "p95": 1.2060171320919848,
+      "max": 5.997073981463307
+    }
+  },
+  "engine_assets": [
+    {
+      "path": "runs/acceptance_v001/runs/basketball_cold/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/player-62741481c326.engine",
+      "bytes": 8430604,
+      "sha256": "00a823f83039030eda992dea2e8167507c3e4db6a98be4cf2b6305986426fe7c",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/acceptance_v001/runs/pingpang_cold/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5390788,
+      "sha256": "dfd9c512c85d8f7ef43fff5040187a01e098ee27c330f887b83d8768a6f4786e",
+      "reason": "large or runtime binary asset retained remotely"
+    },
+    {
+      "path": "runs/acceptance_v001/runs/pingpang_warm/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+      "bytes": 5390788,
+      "sha256": "dfd9c512c85d8f7ef43fff5040187a01e098ee27c330f887b83d8768a6f4786e",
+      "reason": "large or runtime binary asset retained remotely"
+    }
+  ],
+  "official_default_changed": false,
+  "submission": false,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "protected33_used": false,
+  "source_commit": "19a41136897588aafecfb41b97628ccfde692436",
+  "transport_amendment": "analysis/transport_amendment_v001.json",
+  "source_evidence_sha256": {
+    "analysis/runtime_result_v001.json": "14ec1c2a1cf77f0b8b39d07235ac86f206803c1224097d315f936329f8915c4d",
+    "analysis/output_difference_v001.json": "591f7de0d9ceb3b63be639aab2b09235786518c6077540e5f42046cd3c61dbf1"
+  }
+}

@@ -2,6 +2,7 @@
 import hashlib
 import importlib.util
 from pathlib import Path
+import sys
 
 EXP = Path(__file__).resolve().parents[1]
 ROOT = EXP.parents[1]
@@ -15,6 +16,9 @@ FIXED = dict(
 
 
 def main():
+    resume_upload = '--resume-upload' in sys.argv
+    if resume_upload:
+        sys.argv.remove('--resume-upload')
     path = ROOT/'experiments/20261105_coverage_aware_events/code/dense_runtime_transport.py'
     if hashlib.sha256(path.read_bytes()).hexdigest() != 'a5e934a41b48f2f79d9d133a5d5342be357962db6e6c20c85d9a08ae9ab6e059':
         raise ValueError('Existing transport changed')
@@ -28,8 +32,12 @@ def main():
         transport = old_helper()
         for name in ('preflight', 'deploy', 'launch', 'poll', 'collect'):
             action = getattr(transport, name)
-            setattr(transport, name, lambda client, unused, cfg, action=action:
-                    action(client, 'release_acceptance', cfg))
+            if name == 'deploy' and resume_upload:
+                transport.deploy = lambda client, unused, cfg, action=action: action(
+                    client, 'release_acceptance', cfg, resume=True)
+            else:
+                setattr(transport, name, lambda client, unused, cfg, action=action:
+                        action(client, 'release_acceptance', cfg))
         return transport
 
     previous.helper = helper

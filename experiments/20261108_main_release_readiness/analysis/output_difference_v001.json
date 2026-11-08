@@ -1,0 +1,173 @@
+{
+  "schema": "release_output_difference.v1",
+  "scope": "Prediction comparison only; no GT read or score",
+  "reference": {
+    "path": "experiments\\20261108_main_release_readiness\\runs\\packet_v001\\bundle\\reference\\pingpang_predictions.jsonl",
+    "sha256": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+    "events": 101
+  },
+  "new": {
+    "path": "experiments\\20261108_main_release_readiness\\runs\\server_release_acceptance_v001\\collection_20261108T074536118442Z\\extracted\\runs\\acceptance_v001\\runs\\pingpang_warm\\predictions.jsonl",
+    "sha256": "d30390622cf00f1db2acf7fd500971f29ce4d5f2b08e1b1880a68aff1f92ec1e",
+    "events": 102
+  },
+  "same_frame_events": 100,
+  "removed": [
+    {
+      "video_id": "v000019",
+      "frame_id": 53,
+      "x": 875.6579595146391,
+      "y": 476.30473342793425
+    }
+  ],
+  "added": [
+    {
+      "video_id": "v000047",
+      "frame_id": 27,
+      "x": 1137.6868124496914,
+      "y": 516.5261700333473
+    },
+    {
+      "video_id": "v000085",
+      "frame_id": 184,
+      "x": 875.621381705905,
+      "y": 578.5605622024957
+    }
+  ],
+  "same_frame_xy": {
+    "median": 0.00976073710237602,
+    "mean": 0.26807449768119096,
+    "p95": 1.2060171320919848,
+    "max": 5.997073981463307
+  },
+  "largest_xy": [
+    {
+      "video_id": "v000085",
+      "frame_id": 154,
+      "dx": 5.510742122993747,
+      "dy": -2.3657171413773312,
+      "distance": 5.997073981463307
+    },
+    {
+      "video_id": "v000085",
+      "frame_id": 192,
+      "dx": -2.2025992523062996,
+      "dy": 2.4830246088786225,
+      "distance": 3.319164755560818
+    },
+    {
+      "video_id": "v000095",
+      "frame_id": 188,
+      "dx": -1.9774620908109455,
+      "dy": 1.028269447889329,
+      "distance": 2.228832514581798
+    },
+    {
+      "video_id": "v000038",
+      "frame_id": 142,
+      "dx": 1.937267238627328,
+      "dy": -0.23963382374529374,
+      "distance": 1.9520319473158074
+    },
+    {
+      "video_id": "v000085",
+      "frame_id": 162,
+      "dx": 0.9209956125358758,
+      "dy": 1.386429013699285,
+      "distance": 1.6644573675337873
+    }
+  ],
+  "per_video": [
+    {
+      "video_id": "v000001",
+      "old": 6,
+      "new": 6,
+      "same_frame": 6
+    },
+    {
+      "video_id": "v000010",
+      "old": 3,
+      "new": 3,
+      "same_frame": 3
+    },
+    {
+      "video_id": "v000019",
+      "old": 7,
+      "new": 6,
+      "same_frame": 6
+    },
+    {
+      "video_id": "v000028",
+      "old": 3,
+      "new": 3,
+      "same_frame": 3
+    },
+    {
+      "video_id": "v000037",
+      "old": 4,
+      "new": 4,
+      "same_frame": 4
+    },
+    {
+      "video_id": "v000038",
+      "old": 8,
+      "new": 8,
+      "same_frame": 8
+    },
+    {
+      "video_id": "v000047",
+      "old": 1,
+      "new": 2,
+      "same_frame": 1
+    },
+    {
+      "video_id": "v000057",
+      "old": 8,
+      "new": 8,
+      "same_frame": 8
+    },
+    {
+      "video_id": "v000066",
+      "old": 8,
+      "new": 8,
+      "same_frame": 8
+    },
+    {
+      "video_id": "v000075",
+      "old": 5,
+      "new": 5,
+      "same_frame": 5
+    },
+    {
+      "video_id": "v000085",
+      "old": 14,
+      "new": 15,
+      "same_frame": 14
+    },
+    {
+      "video_id": "v000094",
+      "old": 4,
+      "new": 4,
+      "same_frame": 4
+    },
+    {
+      "video_id": "v000095",
+      "old": 13,
+      "new": 13,
+      "same_frame": 13
+    },
+    {
+      "video_id": "v000106",
+      "old": 9,
+      "new": 9,
+      "same_frame": 9
+    },
+    {
+      "video_id": "v000117",
+      "old": 8,
+      "new": 8,
+      "same_frame": 8
+    }
+  ],
+  "interpretation": "Added/removed frame outputs do not by themselves establish changed TP/FP. Rebuilt engine differs; causal speed attribution not proven."
+}
