@@ -1,0 +1,180 @@
+{
+  "scope": "Fixed public15 prediction diagnostic; no training, inference or protected33.",
+  "method": "Maximum valid-GT matching with +/-1 frame, then the same with 50px. No time-only FP/F1 is claimed.",
+  "arms": {
+    "MASKED_TABLE_A": {
+      "time_only_tp": 79,
+      "joint_tp": 79,
+      "xy_removed_valid_matches": 0
+    },
+    "CHANNEL_TABLE_A": {
+      "time_only_tp": 84,
+      "joint_tp": 84,
+      "xy_removed_valid_matches": 0
+    }
+  },
+  "input_sha256": {
+    "experiments\\20261103_public15_baseline\\code\\frozen_scorer.py": "2a21479a8cbc07bc11195fb8141e9ee0482b5aa8631e5244cd0c75cbdd41fec5",
+    "experiments\\20261108_branch_consolidation\\runs\\packet_v001\\bundle\\input\\manifest.json": "2e1eb4fb76efbb71fe80d0307ee4bbe6d7b412d8d464d07c25721ddb56f5c5e4",
+    "participant\\pingpang\\public_data\\gt_public.jsonl": "f015dffd8d2f4fc2c56c18d39174592105e298cb12c647fcd43a9c94c15adb98",
+    "experiments\\20261108_branch_consolidation\\runs\\server_branch_public_runtime_v001\\collection_20261107T201423325520Z\\extracted\\runs\\public15_v001\\MASKED_TABLE_A\\predictions.jsonl": "4991f6cd1018058c47f06c9e163bbca9992a7fe5efe64c96ee9a6bc57c8c9a37",
+    "experiments\\20261108_branch_consolidation\\runs\\server_branch_public_runtime_v001\\collection_20261107T201423325520Z\\extracted\\runs\\public15_v001\\MASKED_TABLE_A\\run_status.json": "c3f25d5079d48b8d708993f45fd5b9106c47313c797b42ecba4508e883140d0b",
+    "experiments\\20261108_branch_consolidation\\runs\\public_summary_v001\\MASKED_TABLE_A_public_score.json": "7a8b9d350eca4439a719644ea0aef65d5aedb9cc566febfb1a1b10554ba36c07",
+    "experiments\\20261108_branch_consolidation\\runs\\server_branch_public_runtime_v001\\collection_20261107T201423325520Z\\extracted\\runs\\public15_v001\\CHANNEL_TABLE_A\\predictions.jsonl": "93e70eaf565e59e4cd801e17bc7e4eda345ad6349a7d7984abac4ba5e0333e8f",
+    "experiments\\20261108_branch_consolidation\\runs\\server_branch_public_runtime_v001\\collection_20261107T201423325520Z\\extracted\\runs\\public15_v001\\CHANNEL_TABLE_A\\run_status.json": "602598013b4d0c6915b998733b7fc145c8d6fa2dfce8a5b76380181cec07f6fa",
+    "experiments\\20261108_branch_consolidation\\runs\\public_summary_v001\\CHANNEL_TABLE_A_public_score.json": "9b335976801d386d94cce76d4d7365de35d3f3176f4a75730f01984625ff380d"
+  },
+  "report_path": "experiments/20261108_coordinate_and_duration_audit/runs/inspection_v001/report.json",
+  "report_sha256": "eaa1cf2bd448b38ea524f4dbfd89f8423a2dc5976dbb6e66b741f2baf88be76f",
+  "script_sha256": "0b0083657615c61c0985605c2da1f59b42acb7359dbbf9a30cb73f2bf34cef5c",
+  "inspected_images": [
+    {
+      "video_id": "v000001",
+      "gt_frame": 23,
+      "roi": [
+        976,
+        277,
+        1216,
+        457
+      ],
+      "gt": {
+        "video_id": "v000001",
+        "frame_id": 23,
+        "x": 1096.7,
+        "y": 367.69,
+        "valid": true,
+        "_line": 1
+      },
+      "prediction": {
+        "video_id": "v000001",
+        "frame_id": 23,
+        "x": 1096.506441445253,
+        "y": 362.31701641563717,
+        "_line": 1
+      },
+      "source_sha256": "ed5278e0de96c9f113f013693ae4a442ebcd8d2e624047fee287b29a74252bc8",
+      "sheet": "experiments\\20261108_coordinate_and_duration_audit\\runs\\inspection_v001\\v000001_23_sheet.png",
+      "sheet_sha256": "e91758007becd084f45b8285ca1e61916fd04d460fe9a22c52d24f96c427c67d",
+      "decoding": "Sequential CPU decode from frame0; native frame index; display crops 2x nearest only."
+    },
+    {
+      "video_id": "v000075",
+      "gt_frame": 49,
+      "roi": [
+        914,
+        464,
+        1154,
+        644
+      ],
+      "gt": {
+        "video_id": "v000075",
+        "frame_id": 49,
+        "x": 1034.49,
+        "y": 554.21,
+        "valid": true,
+        "_line": 56
+      },
+      "prediction": {
+        "video_id": "v000075",
+        "frame_id": 50,
+        "x": 996.7193091000804,
+        "y": 556.3868243509513,
+        "_line": 53
+      },
+      "source_sha256": "2cd479f353c50f0f0861073db5fd71dfb77d2486e5b251a10717928694ebf11e",
+      "sheet": "experiments\\20261108_coordinate_and_duration_audit\\runs\\inspection_v001\\v000075_49_sheet.png",
+      "sheet_sha256": "c51cea7349bf1d0b41ac74db2ea9ebe66299b06479360019010bfa74ef12b39d",
+      "decoding": "Sequential CPU decode from frame0; native frame index; display crops 2x nearest only."
+    },
+    {
+      "video_id": "v000085",
+      "gt_frame": 65,
+      "roi": [
+        791,
+        421,
+        1031,
+        601
+      ],
+      "gt": {
+        "video_id": "v000085",
+        "frame_id": 65,
+        "x": 911.98,
+        "y": 511.09,
+        "valid": true,
+        "_line": 60
+      },
+      "prediction": {
+        "video_id": "v000085",
+        "frame_id": 65,
+        "x": 882.6994617323405,
+        "y": 496.6253047575118,
+        "_line": 57
+      },
+      "source_sha256": "220eaa8b0a87e9b7c7471d8a627b01b41dd4f7e9613104eb2b42e10ca3eb358a",
+      "sheet": "experiments\\20261108_coordinate_and_duration_audit\\runs\\inspection_v001\\v000085_65_sheet.png",
+      "sheet_sha256": "b6a36886f54d5dd9a6444f9b4946594869a6479cf2f19b1890ec4762424454eb",
+      "decoding": "Sequential CPU decode from frame0; native frame index; display crops 2x nearest only."
+    },
+    {
+      "video_id": "v000094",
+      "gt_frame": 79,
+      "roi": [
+        667,
+        352,
+        907,
+        532
+      ],
+      "gt": {
+        "video_id": "v000094",
+        "frame_id": 79,
+        "x": 787.5,
+        "y": 442.49,
+        "valid": true,
+        "_line": 66
+      },
+      "prediction": {
+        "video_id": "v000094",
+        "frame_id": 78,
+        "x": 832.6899061680696,
+        "y": 428.236480299058,
+        "_line": 70
+      },
+      "source_sha256": "ac0a2618e9bc4145c9ddc9733480420f680a7e04f48b6fc2994df09ced4c9547",
+      "sheet": "experiments\\20261108_coordinate_and_duration_audit\\runs\\inspection_v001\\v000094_79_sheet.png",
+      "sheet_sha256": "51cd75ae128a65a29dce53b4b4d576466baa903af94c95e6ab8977622ec28c15",
+      "decoding": "Sequential CPU decode from frame0; native frame index; display crops 2x nearest only."
+    },
+    {
+      "video_id": "v000095",
+      "gt_frame": 95,
+      "roi": [
+        683,
+        598,
+        923,
+        778
+      ],
+      "gt": {
+        "video_id": "v000095",
+        "frame_id": 95,
+        "x": 803.12,
+        "y": 688.75,
+        "valid": true,
+        "_line": 75
+      },
+      "prediction": {
+        "video_id": "v000095",
+        "frame_id": 96,
+        "x": 753.2679273811538,
+        "y": 687.2978609795297,
+        "_line": 76
+      },
+      "source_sha256": "0836ce6276ef74184d40195bcb9d74938fed7b5a8838ce852b7c6ae04f2f56e8",
+      "sheet": "experiments\\20261108_coordinate_and_duration_audit\\runs\\inspection_v001\\v000095_95_sheet.png",
+      "sheet_sha256": "ef11f45722e5d39821b822840b054219f15ca2faf9ae14230edb1bba60e570b8",
+      "decoding": "Sequential CPU decode from frame0; native frame index; display crops 2x nearest only."
+    }
+  ],
+  "model_runs": 0,
+  "training_runs": 0,
+  "protected33_used": false
+}
