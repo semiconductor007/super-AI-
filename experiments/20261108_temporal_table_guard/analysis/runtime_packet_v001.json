@@ -1,0 +1,40 @@
+{
+  "completed": true,
+  "server_base": "/mnt/storage/experiments/20261108_temporal_table_guard/server_batches/temporal_v001",
+  "archive_local_path": "experiments/20261108_temporal_table_guard/runs/packet_v001/temporal_table_v001.zip",
+  "archive_bytes": 506538690,
+  "archive_sha256": "3ffbb49d96ef049dab85cf2a36e8877c6aa18118adcdf4a88937b731afdb33c9",
+  "verify_command": [
+    "python",
+    "-B",
+    "code/server_temporal_batch.py",
+    "--bundle-root",
+    ".",
+    "--output",
+    "../deploy_plan_only"
+  ],
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_temporal_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/temporal_v001",
+    "--execute"
+  ],
+  "status_paths": [
+    "runs/temporal_v001/batch_receipt.json"
+  ],
+  "timeout_seconds": 2400,
+  "files": 1673,
+  "plan_sha256": "3d15d2f2991c3b1c69d872999065d76b063f1c6f905c86666dba860d5a6cc703",
+  "payload_manifest_sha256": "cd3597d585a34af3bc868ee8e545371ab86ed05cd69fd9b223810d4a398f0962",
+  "local_plan_only_exit_code": 0,
+  "zip_crc_and_member_hashes_valid": true,
+  "server_connections": 0,
+  "training_runs": 0,
+  "model_calls": 0,
+  "scoring_runs": 0
+}

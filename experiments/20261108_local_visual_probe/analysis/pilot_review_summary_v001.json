@@ -1,0 +1,172 @@
+{
+  "schema": "local_visual_pilot_review.v1",
+  "date": "2026-11-08",
+  "scope": "12 selected development cases; independent reviewer without task history; trajectory locked before RGB; unblinded comparison afterward",
+  "cases": 12,
+  "source_groups": 10,
+  "class_changes": 3,
+  "confidence_increases": 9,
+  "time_changes": 3,
+  "changed_cases_agreeing_existing_contact_or_hit_labels": [
+    "R3362ED03",
+    "REF83AD0C"
+  ],
+  "changed_case_still_disagreeing_existing_unmatched_fp_status": [
+    "R17E6C44E"
+  ],
+  "other_disagreements": [
+    "R52F8EC03",
+    "R4A7BA086"
+  ],
+  "review_sha256": {
+    "stage1_trajectory.json": "395f73a8650f081f21f9f4782cb630cf03daff4405c09c9aac78d5bec5d1dafd",
+    "stage2_with_rgb.json": "2dcdfb9ab797a53ed48ab302cb625a186b4eece028024b154bae11f8b6a33fd8"
+  },
+  "rows": [
+    {
+      "id": "RD16148B6",
+      "existing_sample_group": "fn_observed",
+      "source_video": "05_001",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": -0.04,
+      "rgb_time": -0.04,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "medium",
+      "label_changed": false
+    },
+    {
+      "id": "R52F8EC03",
+      "existing_sample_group": "other_fp",
+      "source_video": "20_002",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": 0.0,
+      "rgb_time": 0.0,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "medium",
+      "label_changed": false
+    },
+    {
+      "id": "R9B1E04A2",
+      "existing_sample_group": "hit_fp",
+      "source_video": "07_005",
+      "trajectory_label": "racket_hit",
+      "rgb_label": "racket_hit",
+      "trajectory_time": 0.0,
+      "rgb_time": 0.02,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "high",
+      "label_changed": false
+    },
+    {
+      "id": "R4A7BA086",
+      "existing_sample_group": "fn_observed",
+      "source_video": "22_001",
+      "trajectory_label": "other",
+      "rgb_label": "other",
+      "trajectory_time": null,
+      "rgb_time": null,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "high",
+      "label_changed": false
+    },
+    {
+      "id": "R49482483",
+      "existing_sample_group": "tp",
+      "source_video": "16_004",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": 0.0,
+      "rgb_time": 0.0,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "high",
+      "label_changed": false
+    },
+    {
+      "id": "R3562B0AD",
+      "existing_sample_group": "tp",
+      "source_video": "06_001",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": -0.04,
+      "rgb_time": -0.04,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "high",
+      "label_changed": false
+    },
+    {
+      "id": "R3362ED03",
+      "existing_sample_group": "fn_observed",
+      "source_video": "14_005",
+      "trajectory_label": "indeterminate",
+      "rgb_label": "table_contact",
+      "trajectory_time": null,
+      "rgb_time": -0.02,
+      "trajectory_confidence": "low",
+      "rgb_confidence": "medium",
+      "label_changed": true
+    },
+    {
+      "id": "REF83AD0C",
+      "existing_sample_group": "hit_fp",
+      "source_video": "13_007",
+      "trajectory_label": "indeterminate",
+      "rgb_label": "racket_hit",
+      "trajectory_time": 0.0,
+      "rgb_time": 0.0,
+      "trajectory_confidence": "low",
+      "rgb_confidence": "medium",
+      "label_changed": true
+    },
+    {
+      "id": "R17E6C44E",
+      "existing_sample_group": "other_fp",
+      "source_video": "21_002",
+      "trajectory_label": "indeterminate",
+      "rgb_label": "table_contact",
+      "trajectory_time": null,
+      "rgb_time": -0.02,
+      "trajectory_confidence": "low",
+      "rgb_confidence": "medium",
+      "label_changed": true
+    },
+    {
+      "id": "R87987FCD",
+      "existing_sample_group": "tp",
+      "source_video": "19_006",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": -0.02,
+      "rgb_time": -0.02,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "high",
+      "label_changed": false
+    },
+    {
+      "id": "RD8B80AB3",
+      "existing_sample_group": "tp",
+      "source_video": "10_007",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": 0.0,
+      "rgb_time": 0.0,
+      "trajectory_confidence": "medium",
+      "rgb_confidence": "medium",
+      "label_changed": false
+    },
+    {
+      "id": "R871C32CC",
+      "existing_sample_group": "fn_observed",
+      "source_video": "15_001",
+      "trajectory_label": "table_contact",
+      "rgb_label": "table_contact",
+      "trajectory_time": -0.02,
+      "rgb_time": -0.02,
+      "trajectory_confidence": "low",
+      "rgb_confidence": "high",
+      "label_changed": false
+    }
+  ],
+  "decision": "Additional visual cues are observable in some selected cases; permit one bounded feasibility experiment, not deployment or full model training on this evidence alone. Preserve existing labels. No benchmark accuracy/F1/generalization claim."
+}

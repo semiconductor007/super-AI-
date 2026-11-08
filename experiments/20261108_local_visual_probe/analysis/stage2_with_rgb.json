@@ -1,0 +1,122 @@
+[
+  {
+    "id": "RD16148B6",
+    "label": "table_contact",
+    "relative_time_seconds": -0.04,
+    "confidence": "medium",
+    "evidence": "球在中心前向右侧选手一侧的台面下降，中心附近的纵向反弹先于右侧选手约+0.08秒的挥拍接球；因此保留约-0.04秒触台判断。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认而未改判：可见台面、网、右侧选手的球拍与后续击球动作，能把中心附近的低点和较晚的横向回球分开。类别和信心均保持。",
+    "visual_limitations": "中心低点靠近网柱、手臂与球拍，白球有明显拖影，接触瞬间未清楚分离；时间精度受40毫秒抽帧间隔限制。"
+  },
+  {
+    "id": "R52F8EC03",
+    "label": "table_contact",
+    "relative_time_seconds": 0.0,
+    "confidence": "medium",
+    "evidence": "近侧黄衣选手已在约-0.15秒击球，中心处球向远侧台面下降再上升，远侧选手球拍尚与球分离，与中心触台的轨迹解释一致。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认而未改判：画面把此前的击球动作与中心附近的台面低点分开，中心附近未见球拍迎上白球。类别和信心均保持。",
+    "visual_limitations": "球较小且模糊，中心处球与桌面、网附近的亮部接近，无法从单幅图直接看到球体与台面的接触边界。"
+  },
+  {
+    "id": "R9B1E04A2",
+    "label": "racket_hit",
+    "relative_time_seconds": 0.02,
+    "confidence": "high",
+    "evidence": "t=0时球仍在近侧选手前方，+0.04秒红色球拍快速扫过该区域，随后球以拖影形式向远侧离开；中心转向与挥拍相吻合。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认击球类别，并将信心由medium升至high；球拍的接近、挥动和出球方向为新增证据。时刻由0修正为约+0.02秒，即0至+0.04秒之间。",
+    "visual_limitations": "击球瞬间存在球拍及球的运动模糊，约+0.02秒是相邻画面之间的估计，不是直接观测到的精确接触时刻。"
+  },
+  {
+    "id": "R4A7BA086",
+    "label": "other",
+    "relative_time_seconds": null,
+    "confidence": "high",
+    "evidence": "中心前后球持续从右向左飞行，在t=0及+0.033秒仍明显高于台面，附近没有球拍迎击；所见中心状态是空中飞行。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认other并将信心由medium升至high：局部画面提供球相对桌面和球网的高度关系，说明中心并非触台。+0.117秒球已更接近台面，但不把该较晚状态计作中心事件。",
+    "visual_limitations": "球有拖影，后续画面稀疏；可判断中心仍在飞行，无法据这些图精确确定之后何时接触台面。"
+  },
+  {
+    "id": "R49482483",
+    "label": "table_contact",
+    "relative_time_seconds": 0.0,
+    "confidence": "high",
+    "evidence": "中心附近球在右半台达到低点后向接球选手方向离开，接球球拍直到约+0.20秒才接近球；中心的反弹与之后的击球在画面中分离。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认触台，并将信心由medium升至high：新增了台面参照、球连续接近和离开台面的过程，以及球拍在中心仍远离球的证据。",
+    "visual_limitations": "远景缩放和白球拖影限制接触帧精度；高信心针对事件类别，不能据此给出比约42毫秒取样间隔更精确的时刻。"
+  },
+  {
+    "id": "R3562B0AD",
+    "label": "table_contact",
+    "relative_time_seconds": -0.04,
+    "confidence": "high",
+    "evidence": "中心前球落向远半台左侧区域，约-0.04秒之后抬升并离开台面；远侧黑衣选手在较晚约+0.24秒才挥拍接近球。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认触台并将信心由medium升至high：台面和挥拍时序支持中心为反弹，稍后的球拍动作与中心低点清楚分开。",
+    "visual_limitations": "球有拖影，中心附近桌边、网和人物重叠；接触的精确瞬间仍依赖前后帧与轨迹共同判断。"
+  },
+  {
+    "id": "R3362ED03",
+    "label": "table_contact",
+    "relative_time_seconds": -0.02,
+    "confidence": "medium",
+    "evidence": "画面显示发球过程：球先下落到近侧红衣选手的球拍附近，随后在约-0.04至0秒处于近半台低点，再向球网方向抬升。中心较符合发球后的本方台面反弹。",
+    "changed_from_stage1": true,
+    "new_visual_evidence": "由indeterminate改为table_contact，信心由low升至medium。RGB补出了轨迹缺口附近球与球拍、近半台的相对关系，并显示中心之后球离开低点向网前进。",
+    "visual_limitations": "发球击球与本方触台相隔很近，部分时刻球拍、手臂及桌边重叠；不能把约-0.02秒当作精确接触帧，也不能完全依靠单张图排除相邻事件混淆。"
+  },
+  {
+    "id": "REF83AD0C",
+    "label": "racket_hit",
+    "relative_time_seconds": 0.0,
+    "confidence": "medium",
+    "evidence": "中心附近远侧选手伸臂到白球旁，球拍与球在低空相遇，随后球离开球拍方向；横纵同时转向更符合这次伸拍击球。",
+    "changed_from_stage1": true,
+    "new_visual_evidence": "由indeterminate改为racket_hit，信心由low升至medium。新增关键证据是远侧球拍在中心接近球、选手同步伸臂击球，以及出球随后与球拍分离。",
+    "visual_limitations": "侧视角中球、球拍、手和网附近亮部重叠，触球边界未完全分辨；保留中等信心，不能只凭画面上球处于桌面投影范围内判断触台。"
+  },
+  {
+    "id": "R17E6C44E",
+    "label": "table_contact",
+    "relative_time_seconds": -0.02,
+    "confidence": "medium",
+    "evidence": "画面补出近侧选手发球及身体遮挡过程；球在中心附近从手臂旁、近半台的低处重新出现，随后连续抬升越过网，较符合本方台面反弹。",
+    "changed_from_stage1": true,
+    "new_visual_evidence": "由indeterminate改为table_contact，信心由low升至medium。RGB显示长缺测期间的身体遮挡，并提供中心之后球相对近半台与球网的升高过程。",
+    "visual_limitations": "前臂遮住了部分击球及低点过程，无法直接看清接触瞬间；约-0.02秒为-0.033至0秒附近的估计，仍存在相邻发球动作混淆风险。"
+  },
+  {
+    "id": "R87987FCD",
+    "label": "table_contact",
+    "relative_time_seconds": -0.02,
+    "confidence": "high",
+    "evidence": "球从高处落向左半台，约-0.033至0秒发生下降后抬升，并继续向左侧选手飞行；球拍在中心尚远离球，击球发生得更晚。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认触台并将信心由medium升至high：画面显示下降、台面附近转折和离开过程，且排除了中心处的球拍接触。",
+    "visual_limitations": "俯视投影不直接测量离台高度，球也存在拖影；类别由连续运动与台面、球拍关系共同支持，时间仍只定位在相邻帧之间。"
+  },
+  {
+    "id": "RD8B80AB3",
+    "label": "table_contact",
+    "relative_time_seconds": 0.0,
+    "confidence": "medium",
+    "evidence": "中心前球跨网后下降到远半台附近，中心后球重新升起并向远侧选手前进；此时球拍仍在更右侧，与中心低点分离，保留触台判断。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认而未改判：画面增加台面、网与球拍的空间关系，中心缺测处恰在球与亮色网或桌边难分的位置。类别和信心保持。",
+    "visual_limitations": "t=0附近白球与浅色网、桌边重叠，实际接触帧不可清楚辨认；不能确认检测缺失的唯一原因，也不能精确定位接触瞬间。"
+  },
+  {
+    "id": "R871C32CC",
+    "label": "table_contact",
+    "relative_time_seconds": -0.02,
+    "confidence": "high",
+    "evidence": "球在中心前向近半台下降，约-0.04秒可见拖影及下方暗影，t=0附近转为离台后较平的运动；接球选手的球拍尚在侧后方，中心没有挥拍触球。",
+    "changed_from_stage1": false,
+    "new_visual_evidence": "确认触台并将信心由low升至high：近半台参照、球与暗影关系及接球球拍尚未接近球，支持轨迹中较浅的纵向折返属于反弹。",
+    "visual_limitations": "暗影、运动拖影和透视会影响球的表观位置；接触瞬间落在约-0.04至0秒之间，不能从单帧亮点或桌面投影内外硬判。"
+  }
+]

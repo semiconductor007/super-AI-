@@ -1,0 +1,60 @@
+{
+  "schema": "temporal_table_guard_protocol.v1",
+  "date": "2026-11-08 Asia/Shanghai",
+  "starting_commit": "01f04741410096756d2febb14e0c4e54c86e203b",
+  "question": "Can the existing lightweight table model provide fresh local negative evidence throughout long videos without sacrificing the complete event chain or runtime headroom?",
+  "candidate_entrypoint": "participant.table_guard_temporal_v001.solution:Solution",
+  "parent": "Complete MASKED_GAP event chain, unchanged observations, event weights, candidates and final XY; do not inherit the old whole-clip table gate",
+  "control": "Frozen MASKED_TABLE_V001; no default entrypoint changes",
+  "sampling": {
+    "clock": "Existing native PTS; first actual frame at or after each segment-local target",
+    "period_seconds": 0.48,
+    "include_segment_first_and_last": true,
+    "unique_actual_frames": true,
+    "batch_size_max": 3,
+    "tail_batch": "Reuse existing batch3 detector by padding only the neural batch; discard duplicate outputs and never count duplicate images as independent evidence",
+    "cache": "At most three 320RGB anchors plus one rolling last-frame thumbnail; compact timestamped observations may grow linearly",
+    "extra_video_decode": false
+  },
+  "scene_changes": {
+    "method": "Per-frame 256-pixel-wide RGB-to-HSV; mean absolute corresponding-pixel difference in H,S,V, equally weighted",
+    "threshold": 27.0,
+    "minimum_scene_suppression": false,
+    "native_pts_gap_seconds": 0.72,
+    "action": "Close old segment and begin a new segment with a fresh anchor; never combine anchors across segments",
+    "interpretation": "A fixed ContentDetector-inspired change cue, not proof of complete shot detection; illumination and motion may trigger neutral fallback",
+    "source": "https://www.scenedetect.com/docs/api/detectors.html"
+  },
+  "event_scope": {
+    "anchors": "Three nearest distinct anchors in the event's segment, time ordered",
+    "bracket_event": true,
+    "maximum_span_seconds": 1.20,
+    "maximum_adjacent_gap_seconds": 0.72,
+    "failure": "Only the affected event receives neutral table evidence; new reliable evidence can resume filtering",
+    "spatial_rule": "Unchanged confidence0.5, pairwiseIoU0.5, median box, height-scaled20px padding, max(height-scaled40px,2*dispersion) scale, penalty0.8, keep>=0.5",
+    "removed_limit": "No whole-video duration cutoff; no fake FPS passed to the old prior API"
+  },
+  "weights": {
+    "training_runs": 0,
+    "development": "Reuse the original ten source-held-out epoch12 table weights and original fold membership; each video predicted only by its excluded-source table model",
+    "deployment_sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01",
+    "event_models": "Frozen existing MASKED LOFO outputs for development, full121 event weights only for deployed runtime"
+  },
+  "evaluation": {
+    "development": "121 fixed parent predictions -> new table decisions; freeze predictions before one new strict temporal evaluation; compare current table and no-table cached results, all680eligible events, source changes and per-event removals",
+    "public": "15 exposed clips, original/new/new/original ABBA, unique-output coordinate score and actual official inference FPS",
+    "long_runtime": "Six existing development clips longer than10s, original/new once each; full121 deployment weights mean these are runtime/applicability checks, not held-out accuracy",
+    "checks": "Native25/30/60/VFR and offsets, late/return cuts, >10s coverage, weak/absent table observations, tail anchors, lifecycle/reset and bounded RGB memory",
+    "decision": "Assess preserved short-clip ability, new long-clip applicability, complete-chain121/source changes, actual FPS/memory and failures together; no threshold sweep, no score-based scene exceptions. Small single-metric fluctuations do not mechanically kill a useful candidate.",
+    "cost_gate": "Measure full inference early; aim to retain margin above50FPS. Do not presume future parallelization will recover a deficit.",
+    "failure_action": "Keep the old frozen delivery candidate; fix a demonstrated implementation bug or stop this design after a bounded review, rather than iterate thresholds without new evidence"
+  },
+  "operations": {
+    "protected33_used": false,
+    "official_files_changed": false,
+    "default_entry_changed": false,
+    "competition_submission": false,
+    "server_start": "Only after local preparation, packet checks and user startup confirmation"
+  },
+  "parallel_research": "Prepare a fixed60-event local visual probe and inspect only12 blind pilot cases initially; no new preciseXY labeling prerequisite, model training or additional fusion network this round"
+}
