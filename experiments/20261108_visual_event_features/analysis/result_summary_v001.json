@@ -1,0 +1,754 @@
+{
+  "schema": "visual_final_summary.v1",
+  "decision": "Stop current frozen-visual configuration; keep MASKED_TABLE main and CHANNEL backup",
+  "evaluation_scope": "Repeated-development source-held-out temporal evaluation, not independent blind or official XY score",
+  "metrics": {
+    "current": {
+      "tp": 593,
+      "fp": 116,
+      "fn": 87,
+      "precision": 0.8363892806770099,
+      "recall": 0.8720588235294118,
+      "f1": 0.8538516918646508
+    },
+    "T": {
+      "strict": {
+        "tp": 591,
+        "fp": 115,
+        "fn": 89,
+        "precision": 0.8371104815864022,
+        "recall": 0.8691176470588236,
+        "f1": 0.8528138528138528
+      },
+      "tolerance40ms": {
+        "tp": 611,
+        "fp": 88,
+        "fn": 69,
+        "precision": 0.8741058655221745,
+        "recall": 0.8985294117647059,
+        "f1": 0.8861493836113126
+      }
+    },
+    "TV": {
+      "strict": {
+        "tp": 595,
+        "fp": 161,
+        "fn": 85,
+        "precision": 0.7870370370370371,
+        "recall": 0.875,
+        "f1": 0.8286908077994429
+      },
+      "tolerance40ms": {
+        "tp": 619,
+        "fp": 127,
+        "fn": 61,
+        "precision": 0.8297587131367292,
+        "recall": 0.9102941176470588,
+        "f1": 0.8681626928471248
+      }
+    }
+  },
+  "comparisons": {
+    "TV_versus_T": {
+      "recovered": 22,
+      "lost": 18,
+      "before_fp_count": 115,
+      "after_fp_count": 161,
+      "retained_fp_count": 82,
+      "added_fp_count": 79,
+      "removed_fp_count": 33,
+      "delta": {
+        "tp": 4,
+        "fp": 46,
+        "fn": -4,
+        "f1": -0.024123045014409872
+      },
+      "fp_difference_scope": "Exact predicted-frame changes; nearby shifted predictions may describe the same physical event",
+      "per_source": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 2,
+            "fp": 18,
+            "fn": -2,
+            "f1": -0.032540084388185675
+          },
+          "recovered": 6,
+          "lost": 4,
+          "before_fp_count": 42,
+          "after_fp_count": 60,
+          "added_fp_count": 28,
+          "removed_fp_count": 10
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 5,
+            "fp": 13,
+            "fn": -5,
+            "f1": -0.020716282785248397
+          },
+          "recovered": 5,
+          "lost": 0,
+          "before_fp_count": 18,
+          "after_fp_count": 31,
+          "added_fp_count": 17,
+          "removed_fp_count": 4
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.021545003543586017
+          },
+          "recovered": 1,
+          "lost": 1,
+          "before_fp_count": 1,
+          "after_fp_count": 3,
+          "added_fp_count": 3,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": -3,
+            "fp": 4,
+            "fn": 3,
+            "f1": -0.027309236947791082
+          },
+          "recovered": 2,
+          "lost": 5,
+          "before_fp_count": 24,
+          "after_fp_count": 28,
+          "added_fp_count": 9,
+          "removed_fp_count": 5
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": -2,
+            "fp": 2,
+            "fn": 2,
+            "f1": -0.05970149253731338
+          },
+          "recovered": 3,
+          "lost": 5,
+          "before_fp_count": 5,
+          "after_fp_count": 7,
+          "added_fp_count": 5,
+          "removed_fp_count": 3
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.012291483757682187
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 10,
+          "after_fp_count": 11,
+          "added_fp_count": 6,
+          "removed_fp_count": 5
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": -1,
+            "fp": 2,
+            "fn": 1,
+            "f1": -0.016814449917898155
+          },
+          "recovered": 1,
+          "lost": 2,
+          "before_fp_count": 5,
+          "after_fp_count": 7,
+          "added_fp_count": 4,
+          "removed_fp_count": 2
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 3,
+            "fp": 2,
+            "fn": -3,
+            "f1": 0.050000000000000044
+          },
+          "recovered": 4,
+          "lost": 1,
+          "before_fp_count": 3,
+          "after_fp_count": 5,
+          "added_fp_count": 4,
+          "removed_fp_count": 2
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 3,
+          "after_fp_count": 3,
+          "added_fp_count": 1,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.01916067895449336
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 4,
+          "after_fp_count": 6,
+          "added_fp_count": 2,
+          "removed_fp_count": 0
+        }
+      ]
+    },
+    "T_versus_historical": {
+      "recovered": 2,
+      "lost": 4,
+      "before_fp_count": 116,
+      "after_fp_count": 115,
+      "retained_fp_count": 111,
+      "added_fp_count": 4,
+      "removed_fp_count": 5,
+      "delta": {
+        "tp": -2,
+        "fp": -1,
+        "fn": 2,
+        "f1": -0.0010378390507980173
+      },
+      "fp_difference_scope": "Exact predicted-frame changes; nearby shifted predictions may describe the same physical event",
+      "per_source": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 42,
+          "after_fp_count": 42,
+          "added_fp_count": 0,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 0,
+            "fp": -1,
+            "fn": 0,
+            "f1": 0.004242952630049479
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 19,
+          "after_fp_count": 18,
+          "added_fp_count": 2,
+          "removed_fp_count": 3
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 1,
+          "after_fp_count": 1,
+          "added_fp_count": 0,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": -1,
+            "fp": -1,
+            "fn": 1,
+            "f1": -0.0013760220163523407
+          },
+          "recovered": 0,
+          "lost": 1,
+          "before_fp_count": 25,
+          "after_fp_count": 24,
+          "added_fp_count": 0,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 2,
+            "fp": -1,
+            "fn": -2,
+            "f1": 0.04839439167797377
+          },
+          "recovered": 2,
+          "lost": 0,
+          "before_fp_count": 6,
+          "after_fp_count": 5,
+          "added_fp_count": 0,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 10,
+          "after_fp_count": 10,
+          "added_fp_count": 0,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": -1,
+            "fp": 1,
+            "fn": 1,
+            "f1": -0.011494252873563204
+          },
+          "recovered": 0,
+          "lost": 1,
+          "before_fp_count": 4,
+          "after_fp_count": 5,
+          "added_fp_count": 1,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": -2,
+            "fp": 0,
+            "fn": 2,
+            "f1": -0.059523809523809534
+          },
+          "recovered": 0,
+          "lost": 2,
+          "before_fp_count": 3,
+          "after_fp_count": 3,
+          "added_fp_count": 0,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.017857142857142905
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 2,
+          "after_fp_count": 3,
+          "added_fp_count": 1,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 4,
+          "after_fp_count": 4,
+          "added_fp_count": 0,
+          "removed_fp_count": 0
+        }
+      ]
+    },
+    "TV_versus_historical": {
+      "recovered": 20,
+      "lost": 18,
+      "before_fp_count": 116,
+      "after_fp_count": 161,
+      "retained_fp_count": 84,
+      "added_fp_count": 77,
+      "removed_fp_count": 32,
+      "delta": {
+        "tp": 2,
+        "fp": 45,
+        "fn": -2,
+        "f1": -0.02516088406520789
+      },
+      "fp_difference_scope": "Exact predicted-frame changes; nearby shifted predictions may describe the same physical event",
+      "per_source": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 2,
+            "fp": 18,
+            "fn": -2,
+            "f1": -0.032540084388185675
+          },
+          "recovered": 6,
+          "lost": 4,
+          "before_fp_count": 42,
+          "after_fp_count": 60,
+          "added_fp_count": 28,
+          "removed_fp_count": 10
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 5,
+            "fp": 12,
+            "fn": -5,
+            "f1": -0.016473330155198918
+          },
+          "recovered": 5,
+          "lost": 0,
+          "before_fp_count": 19,
+          "after_fp_count": 31,
+          "added_fp_count": 15,
+          "removed_fp_count": 3
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.021545003543586017
+          },
+          "recovered": 1,
+          "lost": 1,
+          "before_fp_count": 1,
+          "after_fp_count": 3,
+          "added_fp_count": 3,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": -4,
+            "fp": 3,
+            "fn": 4,
+            "f1": -0.028685258964143423
+          },
+          "recovered": 2,
+          "lost": 6,
+          "before_fp_count": 25,
+          "after_fp_count": 28,
+          "added_fp_count": 9,
+          "removed_fp_count": 6
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.011307100859339614
+          },
+          "recovered": 3,
+          "lost": 3,
+          "before_fp_count": 6,
+          "after_fp_count": 7,
+          "added_fp_count": 5,
+          "removed_fp_count": 4
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.012291483757682187
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 10,
+          "after_fp_count": 11,
+          "added_fp_count": 6,
+          "removed_fp_count": 5
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": -2,
+            "fp": 3,
+            "fn": 2,
+            "f1": -0.02830870279146136
+          },
+          "recovered": 0,
+          "lost": 2,
+          "before_fp_count": 4,
+          "after_fp_count": 7,
+          "added_fp_count": 4,
+          "removed_fp_count": 1
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 1,
+            "fp": 2,
+            "fn": -1,
+            "f1": -0.00952380952380949
+          },
+          "recovered": 3,
+          "lost": 2,
+          "before_fp_count": 3,
+          "after_fp_count": 5,
+          "added_fp_count": 4,
+          "removed_fp_count": 2
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "f1": -0.017857142857142905
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 2,
+          "after_fp_count": 3,
+          "added_fp_count": 1,
+          "removed_fp_count": 0
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.01916067895449336
+          },
+          "recovered": 0,
+          "lost": 0,
+          "before_fp_count": 4,
+          "after_fp_count": 6,
+          "added_fp_count": 2,
+          "removed_fp_count": 0
+        }
+      ]
+    }
+  },
+  "source_scores": {
+    "T": [
+      {
+        "camera_family": "family_00_14_18_23_24",
+        "tp": 158,
+        "fp": 42,
+        "fn": 17,
+        "precision": 0.79,
+        "recall": 0.9028571428571428,
+        "f1": 0.8426666666666667
+      },
+      {
+        "camera_family": "family_01_15_16",
+        "tp": 73,
+        "fp": 18,
+        "fn": 21,
+        "precision": 0.8021978021978022,
+        "recall": 0.776595744680851,
+        "f1": 0.7891891891891892
+      },
+      {
+        "camera_family": "family_05",
+        "tp": 38,
+        "fp": 1,
+        "fn": 6,
+        "precision": 0.9743589743589743,
+        "recall": 0.8636363636363636,
+        "f1": 0.9156626506024096
+      },
+      {
+        "camera_family": "family_06_07_08_12",
+        "tp": 103,
+        "fp": 24,
+        "fn": 19,
+        "precision": 0.8110236220472441,
+        "recall": 0.8442622950819673,
+        "f1": 0.8273092369477911
+      },
+      {
+        "camera_family": "family_10",
+        "tp": 27,
+        "fp": 5,
+        "fn": 8,
+        "precision": 0.84375,
+        "recall": 0.7714285714285715,
+        "f1": 0.8059701492537313
+      },
+      {
+        "camera_family": "family_13",
+        "tp": 28,
+        "fp": 10,
+        "fn": 1,
+        "precision": 0.7368421052631579,
+        "recall": 0.9655172413793104,
+        "f1": 0.835820895522388
+      },
+      {
+        "camera_family": "family_17_20",
+        "tp": 82,
+        "fp": 5,
+        "fn": 5,
+        "precision": 0.9425287356321839,
+        "recall": 0.9425287356321839,
+        "f1": 0.9425287356321839
+      },
+      {
+        "camera_family": "family_19",
+        "tp": 15,
+        "fp": 3,
+        "fn": 7,
+        "precision": 0.8333333333333334,
+        "recall": 0.6818181818181818,
+        "f1": 0.75
+      },
+      {
+        "camera_family": "family_21",
+        "tp": 21,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.875,
+        "recall": 0.84,
+        "f1": 0.8571428571428571
+      },
+      {
+        "camera_family": "family_22",
+        "tp": 46,
+        "fp": 4,
+        "fn": 1,
+        "precision": 0.92,
+        "recall": 0.9787234042553191,
+        "f1": 0.9484536082474226
+      }
+    ],
+    "TV": [
+      {
+        "camera_family": "family_00_14_18_23_24",
+        "tp": 160,
+        "fp": 60,
+        "fn": 15,
+        "precision": 0.7272727272727273,
+        "recall": 0.9142857142857143,
+        "f1": 0.810126582278481
+      },
+      {
+        "camera_family": "family_01_15_16",
+        "tp": 78,
+        "fp": 31,
+        "fn": 16,
+        "precision": 0.7155963302752294,
+        "recall": 0.8297872340425532,
+        "f1": 0.7684729064039408
+      },
+      {
+        "camera_family": "family_05",
+        "tp": 38,
+        "fp": 3,
+        "fn": 6,
+        "precision": 0.926829268292683,
+        "recall": 0.8636363636363636,
+        "f1": 0.8941176470588236
+      },
+      {
+        "camera_family": "family_06_07_08_12",
+        "tp": 100,
+        "fp": 28,
+        "fn": 22,
+        "precision": 0.78125,
+        "recall": 0.819672131147541,
+        "f1": 0.8
+      },
+      {
+        "camera_family": "family_10",
+        "tp": 25,
+        "fp": 7,
+        "fn": 10,
+        "precision": 0.78125,
+        "recall": 0.7142857142857143,
+        "f1": 0.746268656716418
+      },
+      {
+        "camera_family": "family_13",
+        "tp": 28,
+        "fp": 11,
+        "fn": 1,
+        "precision": 0.717948717948718,
+        "recall": 0.9655172413793104,
+        "f1": 0.8235294117647058
+      },
+      {
+        "camera_family": "family_17_20",
+        "tp": 81,
+        "fp": 7,
+        "fn": 6,
+        "precision": 0.9204545454545454,
+        "recall": 0.9310344827586207,
+        "f1": 0.9257142857142857
+      },
+      {
+        "camera_family": "family_19",
+        "tp": 18,
+        "fp": 5,
+        "fn": 4,
+        "precision": 0.782608695652174,
+        "recall": 0.8181818181818182,
+        "f1": 0.8
+      },
+      {
+        "camera_family": "family_21",
+        "tp": 21,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.875,
+        "recall": 0.84,
+        "f1": 0.8571428571428571
+      },
+      {
+        "camera_family": "family_22",
+        "tp": 46,
+        "fp": 6,
+        "fn": 1,
+        "precision": 0.8846153846153846,
+        "recall": 0.9787234042553191,
+        "f1": 0.9292929292929293
+      }
+    ]
+  },
+  "scoring_runs": 4,
+  "protected33_used": false,
+  "public15_used": false,
+  "full_inference_fps": null,
+  "evidence": {
+    "experiments\\20261108_visual_event_features\\runs\\evaluation_v001\\corrected_report_v001.json": "1588d8ba3f1530d0cbc73033e4d4991940038cef83b79b684ba72725dcfd45f2",
+    "experiments\\20261108_visual_event_features\\runs\\evaluation_v001\\corrected_event_differences_v001.json": "9582259ee86c13590d7ef801a1eb8d5b14fd711f5b34827bb70fe66b04ca4330",
+    "experiments\\20261108_visual_event_features\\runs\\evaluation_v001\\corrected_statistics_receipt_v001.json": "a93206d0dbf81f61ef6a67520deca27ff5388776139faeb45883ff6101e942ca",
+    "experiments\\20261108_visual_event_features\\analysis\\training_completion_v001.json": "96010d97188c8294b2854211c96fa8736023709ad1e570b43f9dda4cfe34d878",
+    "experiments\\20261108_visual_event_features\\analysis\\training_cost_and_loss_v001.json": "0b34bcbf22194507c2c9d5552e2103758491209c0d3eb5b7d8629e2cb7008ad4"
+  }
+}

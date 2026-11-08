@@ -195,21 +195,62 @@ def compact(result):
 
 
 def event_difference(before, after):
-    before_ids = {r["event_id"] for r in before["matching"]["pairs"]}
-    after_ids = {r["event_id"] for r in after["matching"]["pairs"]}
     old_metrics, new_metrics = before["metrics_on_evaluable_regions"], after["metrics_on_evaluable_regions"]
     old_sources = {r["camera_family"]: r for r in before["per_camera_family"]}
-    sources = [dict(camera_family=r["camera_family"],
-                   delta={k: r[k]-old_sources[r["camera_family"]][k] for k in ("tp", "fp", "fn", "f1")})
-               for r in after["per_camera_family"]]
+    source_by_clip = {clip: r["camera_family"] for r in before["per_camera_family"] for clip in r["clips"]}
+    after_source_by_clip = {clip: r["camera_family"] for r in after["per_camera_family"] for clip in r["clips"]}
+    assert source_by_clip == after_source_by_clip, "Compared source membership differs"
+
+    def hit_sources(result):
+        outcomes = {r["prediction_id"]: r for r in result["event_outcomes"]}
+        assert len(outcomes) == len(result["event_outcomes"]), "Duplicate prediction IDs"
+        matched = {}
+        for pair in result["matching"]["pairs"]:
+            prediction = outcomes[pair["prediction_id"]]
+            assert prediction["assessment"] == "tp", "Matched prediction is not a TP"
+            assert pair["event_id"] not in matched, "GT event matched more than once"
+            matched[pair["event_id"]] = source_by_clip[prediction["clip_id"]]
+        assert len(matched) == result["metrics_on_evaluable_regions"]["tp"], "TP inventory differs from score"
+        return matched
+
+    old_hits, new_hits = hit_sources(before), hit_sources(after)
+    before_ids, after_ids = set(old_hits), set(new_hits)
+    assert all(old_hits[event] == new_hits[event] for event in before_ids & after_ids)
+    recovered_ids, lost_ids = after_ids-before_ids, before_ids-after_ids
+
     def fps(result):
-        return {(r["clip_id"], r["candidate_id"], r["native_frame_id"]): r
-                for r in result["event_outcomes"] if r["assessment"] == "fp"}
+        rows = [r for r in result["event_outcomes"] if r["assessment"] == "fp_in_evaluable_range"]
+        inventory = {(r["clip_id"], r["candidate_id"], r["native_frame_id"]): r for r in rows}
+        assert len(inventory) == len(rows), "Duplicate FP identities"
+        assert len(rows) == result["metrics_on_evaluable_regions"]["fp"], "FP inventory differs from frozen score"
+        by_source = Counter(source_by_clip[r["clip_id"]] for r in rows)
+        assert all(by_source[r["camera_family"]] == r["fp"] for r in result["per_camera_family"]), \
+            "Per-source FP inventory differs from frozen score"
+        return inventory
+
     old_fp, new_fp = fps(before), fps(after)
-    return dict(recovered_event_ids=sorted(after_ids-before_ids), lost_event_ids=sorted(before_ids-after_ids),
-        recovered=len(after_ids-before_ids), lost=len(before_ids-after_ids),
-        added_fp=[new_fp[k] for k in sorted(new_fp.keys()-old_fp.keys())],
-        removed_fp=[old_fp[k] for k in sorted(old_fp.keys()-new_fp.keys())],
+    added_keys, removed_keys = new_fp.keys()-old_fp.keys(), old_fp.keys()-new_fp.keys()
+    assert len(new_fp)-len(old_fp) == len(added_keys)-len(removed_keys)
+    assert new_metrics["tp"]-old_metrics["tp"] == len(recovered_ids)-len(lost_ids)
+    sources = []
+    for row in after["per_camera_family"]:
+        family = row["camera_family"]
+        recovered = sorted(event for event in recovered_ids if new_hits[event] == family)
+        lost = sorted(event for event in lost_ids if old_hits[event] == family)
+        added_count = sum(source_by_clip[key[0]] == family for key in added_keys)
+        removed_count = sum(source_by_clip[key[0]] == family for key in removed_keys)
+        delta = {k: row[k]-old_sources[family][k] for k in ("tp", "fp", "fn", "f1")}
+        assert delta["tp"] == len(recovered)-len(lost), "Source TP delta does not reconcile"
+        assert delta["fp"] == added_count-removed_count, "Source FP delta does not reconcile"
+        sources.append(dict(camera_family=family, delta=delta, recovered=len(recovered), lost=len(lost),
+            recovered_event_ids=recovered, lost_event_ids=lost,
+            before_fp_count=old_sources[family]["fp"], after_fp_count=row["fp"],
+            added_fp_count=added_count, removed_fp_count=removed_count))
+    return dict(recovered_event_ids=sorted(recovered_ids), lost_event_ids=sorted(lost_ids),
+        recovered=len(recovered_ids), lost=len(lost_ids),
+        added_fp=[new_fp[k] for k in sorted(added_keys)], removed_fp=[old_fp[k] for k in sorted(removed_keys)],
+        before_fp_count=len(old_fp), after_fp_count=len(new_fp), retained_fp_count=len(old_fp.keys() & new_fp.keys()),
+        added_fp_count=len(added_keys), removed_fp_count=len(removed_keys),
         delta={k: new_metrics[k]-old_metrics[k] for k in ("tp", "fp", "fn", "f1")}, per_source=sources,
         fp_difference_scope="Exact predicted-frame changes; nearby shifted predictions may describe the same physical event")
 

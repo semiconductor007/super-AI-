@@ -1,0 +1,37 @@
+{
+  "schema": "local_visual_report_correction.v1",
+  "corrected_utc": "2026-11-08T06:47:45.569881+00:00",
+  "reason": "Initial derived FP selector used assessment == 'fp'; frozen scorer uses 'fp_in_evaluable_range'.",
+  "initial_evaluator_sha256": "935215195e440b9873065aff6554ed12738f0d02d69a7d4b36e70ea2134de43a",
+  "corrected_evaluator_sha256": "d30429a881651624af2f22290f813c82aad3dc0d1bd85483f9f0bd091d059cc7",
+  "correction_script_sha256": "84ab50121aa3c753fb405d8ef6fcaf3f04210ddef1d3f66d9d77c69baa294d6e",
+  "frozen_plan_sha256": "91b348ee12daa8198aa5fff730fdad003012cdf85ade364b91c5f1d023d214a2",
+  "input_sha256": {
+    "experiments/20261108_visual_event_features/runs/evaluation_v001/T/strict.json": "48d0e181bf766bebf154bdca3f15c897e26a70d0c9b9bb9adadea613f9267b32",
+    "experiments/20261108_visual_event_features/runs/evaluation_v001/TV/strict.json": "55d5b15811c511418ef3d6baaa6101cad0f4f8b2a31f182de2552b078ae7fae0",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/strict.json": "42a1fb733eba24c81fe7a144dcab184a17646843b21f2e4943a16cb9a89036d3",
+    "experiments/20261108_visual_event_features/runs/evaluation_v001/report.json": "a6feab5dae2cd190f6165ddf73633b03e6d05a337ea8d23fb10cef8a1cbc9868",
+    "experiments/20261108_visual_event_features/runs/evaluation_v001/event_differences.json": "09d6753940e63aa1dc7b1eec83330dc0469039bf96cee757e5dbe907e8d69825",
+    "experiments/20261108_visual_event_features/runs/evaluation_v001/prediction_seal.json": "4ee0a2923f5eb09ab8a7d4257bfd7b2ba9ba2f20bea91bd602ffd5327cfdcc67",
+    "experiments/20261108_visual_event_features/analysis/evaluation_plan_v001.json": "91b348ee12daa8198aa5fff730fdad003012cdf85ade364b91c5f1d023d214a2"
+  },
+  "original_predictions_scores_and_matching_unchanged": true,
+  "frozen_plan_modified": false,
+  "new_training_fits": 0,
+  "new_model_forwards": 0,
+  "new_scoring_runs": 0,
+  "effect": "Correct FP difference inventories and add per-source recovered/lost event counts; aggregate scores unchanged",
+  "passed": true,
+  "checks": {
+    "fp_inventory_equals_each_score": true,
+    "fp_inventory_equals_each_source_score": true,
+    "fp_added_minus_removed_equals_delta": true,
+    "recovered_minus_lost_equals_tp_delta": true,
+    "per_source_differences_reconcile": true,
+    "initial_scores_and_plan_unchanged": true
+  },
+  "output_sha256": {
+    "corrected_event_differences_v001.json": "9582259ee86c13590d7ef801a1eb8d5b14fd711f5b34827bb70fe66b04ca4330",
+    "corrected_report_v001.json": "1588d8ba3f1530d0cbc73033e4d4991940038cef83b79b684ba72725dcfd45f2"
+  }
+}
