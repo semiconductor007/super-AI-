@@ -1,0 +1,39 @@
+{
+  "prepared_utc": "2026-11-08T06:33:14.525111+00:00",
+  "payload_files": 82,
+  "payload_bytes": 76176158,
+  "server_base": "/mnt/storage/experiments/20261108_visual_event_features/server_batches/visual_v002",
+  "verify_command": [
+    "python",
+    "-B",
+    "code/server_visual_batch.py",
+    "--bundle-root",
+    ".",
+    "--output",
+    "../deploy_plan_only"
+  ],
+  "execute_command": [
+    "python",
+    "-u",
+    "-B",
+    "bundle/code/server_visual_batch.py",
+    "--bundle-root",
+    "bundle",
+    "--output",
+    "runs/research_v001",
+    "--execute"
+  ],
+  "status_paths": [
+    "runs/research_v001/batch_receipt.json",
+    "runs/research_v001/training/run_status.json"
+  ],
+  "timeout_seconds": 5400,
+  "archive_local_path": "experiments/20261108_visual_event_features/runs/packet_v002/visual_features_v001.zip",
+  "archive_sha256": "f1ff95f6d4a3dd5b9c1ef2700d0eb41dcf0fff381b251308c4c42c18f4821977",
+  "archive_bytes": 24101883,
+  "plan_only_passed": true,
+  "real_training_fits": 0,
+  "new_scores": 0,
+  "ssh": false,
+  "protected33_used": false
+}

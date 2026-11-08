@@ -2,10 +2,13 @@
 import hashlib
 import importlib.util
 from pathlib import Path
+import sys
 
 EXP=Path(__file__).resolve().parents[1];ROOT=EXP.parents[1]
 
 def main():
+    resume='--resume-training' in sys.argv
+    if resume: sys.argv.remove('--resume-training')
     path=ROOT/'experiments/20261105_coverage_aware_events/code/dense_runtime_transport.py'
     if hashlib.sha256(path.read_bytes()).hexdigest()!='a5e934a41b48f2f79d9d133a5d5342be357962db6e6c20c85d9a08ae9ab6e059':
         raise ValueError('Existing transport changed')
@@ -16,6 +19,8 @@ def main():
         verify_command=['python','-B','code/server_visual_batch.py','--bundle-root','.','--output','../deploy_plan_only'],
         execute_command=['python','-u','-B','bundle/code/server_visual_batch.py','--bundle-root','bundle','--output','runs/research_v001','--execute'],
         status_paths=['runs/research_v001/batch_receipt.json','runs/research_v001/training/run_status.json'],timeout_seconds=5400)
+    if resume:
+        previous.FIXED['server_base']='/mnt/storage/experiments/20261108_visual_event_features/server_batches/visual_v002'
     original_helper=previous.helper
     def helper():
         transport=original_helper()

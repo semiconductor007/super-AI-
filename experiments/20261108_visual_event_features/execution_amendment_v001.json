@@ -1,0 +1,28 @@
+{
+  "schema": "visual_execution_amendment.v1",
+  "date": "2026-11-08",
+  "reason": "Original forced-deterministic CUDA control took 62-63 seconds per epoch, exceeding the bounded budget; stop incomplete fit before any validation score.",
+  "change": "Both T and TV restart from the original seed on CUDA with torch.use_deterministic_algorithms(False).",
+  "deterministic": false,
+  "device": "cuda",
+  "unchanged": ["121 development videos", "source folds", "candidate pool", "80 epochs", "seed 20261103", "AdamW and learning rate", "batch size", "model and loss", "normalization scope", "fixed final checkpoint", "full-chain evaluation"],
+  "reused": "Completed frozen visual cache from visual_v001, rechecked by SHA; no repeated image extraction.",
+  "not_reused": "Interrupted deterministic control fit weights or optimizer state.",
+  "probe": {
+    "optimizer_steps": 0,
+    "backward_batches": 8,
+    "scores": 0,
+    "cpu_T_seconds": [0.23389827995561063, 0.06798342894762754],
+    "cpu_TV_seconds": [0.09335005609318614, 0.09093421488068998],
+    "cuda_nondeterministic_T_seconds": [0.21339293313212693, 0.009388269856572151],
+    "cuda_nondeterministic_TV_seconds": [0.020699966000393033, 0.011373213957995176]
+  },
+  "interpretation": "Measured execution-mode cost, not event accuracy or complete inference FPS; individual slow operator not isolated.",
+  "reproducibility": "Seeds and all settings recorded; no promise of bitwise identical retraining. Both arms share backend. Historical CPU comparison remains separate.",
+  "references": [
+    "https://docs.pytorch.org/docs/stable/generated/torch.use_deterministic_algorithms.html",
+    "https://github.com/pytorch/pytorch/blob/v2.1.2/aten/src/ATen/native/TensorAdvancedIndexing.cpp"
+  ],
+  "protected33_used": false,
+  "scores_inspected_before_amendment": false
+}

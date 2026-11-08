@@ -54,7 +54,7 @@ def main():
         plan,project,exp,feature_plan=verify(bundle)
         encoder=exp/'code/visual_encoder.py'; trainer=exp/'code/train_visual_pair.py'
         weights=exp/'runs/pretrained_v001/mobilenet_v3_small-047dcff4.pth'
-        cache=output/'features'; dataset=project/DENSE
+        reuse=plan.get('reuse_visual_cache');cache=Path(reuse) if reuse else output/'features'; dataset=project/DENSE
         steps=[('cuda_semantics',[sys.executable,'-B',str(trainer),'--check-semantics','--device','cuda',
                     '--output',str(output/'cuda_semantics.json')],120),
                ('visual_cache',[sys.executable,'-u','-B',str(encoder),'--plan',str(feature_plan),
@@ -65,6 +65,10 @@ def main():
                ('paired_training',[sys.executable,'-u','-B',str(trainer),'--execute','--dataset',str(dataset),
                     '--visual-cache',str(cache),'--device','cuda','--prepared-plan',str(output/'training_plan.json'),
                     '--output',str(output/'training')],4500)]
+        if reuse:
+            if plan.get('fast_cuda') is not True: raise ValueError('Execution amendment is required')
+            if args.execute: exact(cache/'feature_manifest.json',plan['reused_cache_manifest_sha256'])
+            steps=[(name,cmd+['--fast-cuda'],timeout) for name,cmd,timeout in steps if name!='visual_cache']
         save(output/'commands.json',{name:cmd for name,cmd,_ in steps})
         if not args.execute:
             report.update(plan_validated=True,exit_code=0);return 0
@@ -96,8 +100,9 @@ def main():
         if fit['training_fits']!=20 or not read(output/'training/run_status.json')['completed']:
             raise ValueError('Incomplete paired training')
         report.update(completed=True,exit_code=0,training_fits_completed=20,
-            actual_image_forward_calls=cache_receipt['counts']['model_forward_calls'],
-            actual_encoded_images=cache_receipt['counts']['valid_feature_rows'],
+            actual_image_forward_calls=0 if reuse else cache_receipt['counts']['model_forward_calls'],
+            actual_encoded_images=0 if reuse else cache_receipt['counts']['valid_feature_rows'],
+            reused_visual_cache=bool(reuse),
             local_full_chain_evaluation_pending=True)
         verify(bundle)
         return 0

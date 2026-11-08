@@ -22,6 +22,8 @@ def save(path, value):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output',type=Path,default=EXP/'runs/packet_v001')
+    parser.add_argument('--resume-training',action='store_true')
+    parser.add_argument('--cache-manifest',type=Path)
     args=parser.parse_args();output=args.output.resolve()
     if output.exists(): raise FileExistsError('Choose a new packet directory')
     spec=importlib.util.spec_from_file_location('visual_packet_training',EXP/'code/train_visual_pair.py')
@@ -56,6 +58,13 @@ def main():
     batch=dict(schema='visual_feature_batch.v1',fits=20,full121_fit=False,public15_inference=False,
         protected33_used=False,feature_plan_sha256=sha(plan_path),server_video_root=plan['server_media']['root'],
         description='One frozen image extraction and paired T/TV ten-source fits; complete-chain scoring locally afterwards')
+    if args.resume_training:
+        if args.cache_manifest is None: raise ValueError('Verified cache receipt required')
+        cached=read(args.cache_manifest)
+        if not cached['complete'] or cached['counts']['valid_feature_rows']!=17028:
+            raise ValueError('Incomplete previous visual cache')
+        batch.update(reuse_visual_cache='/mnt/storage/experiments/20261108_visual_event_features/server_batches/visual_v001/runs/research_v001/features',
+            reused_cache_manifest_sha256=sha(args.cache_manifest),fast_cuda=True)
     save(bundle/'data/batch_plan.json',batch)
     inventory=[dict(path=p.relative_to(bundle).as_posix(),sha256=sha(p),bytes=p.stat().st_size)
                for p in sorted(bundle.rglob('*')) if p.is_file()]
@@ -70,7 +79,8 @@ def main():
             if path.is_file(): zipped.write(path,path.relative_to(bundle).as_posix())
     with zipfile.ZipFile(archive) as zipped:
         if zipped.testzip() is not None: raise ValueError('Archive CRC failed')
-    job=dict(server_base='/mnt/storage/experiments/20261108_visual_event_features/server_batches/visual_v001',
+    suffix='visual_v002' if args.resume_training else 'visual_v001'
+    job=dict(server_base='/mnt/storage/experiments/20261108_visual_event_features/server_batches/'+suffix,
         verify_command=['python','-B','code/server_visual_batch.py','--bundle-root','.','--output','../deploy_plan_only'],
         execute_command=['python','-u','-B','bundle/code/server_visual_batch.py','--bundle-root','bundle','--output','runs/research_v001','--execute'],
         status_paths=['runs/research_v001/batch_receipt.json','runs/research_v001/training/run_status.json'],
@@ -80,7 +90,7 @@ def main():
     receipt=dict(prepared_utc=datetime.now(timezone.utc).isoformat(),payload_files=len(inventory),
         payload_bytes=sum(r['bytes'] for r in inventory),**job,
         plan_only_passed=True,real_training_fits=0,new_scores=0,ssh=False,protected33_used=False)
-    save(EXP/'analysis/server_packet_v001.json',receipt)
+    save(EXP/('analysis/server_packet_v002.json' if args.resume_training else 'analysis/server_packet_v001.json'),receipt)
     print(json.dumps(receipt,ensure_ascii=False))
 
 if __name__=='__main__': main()

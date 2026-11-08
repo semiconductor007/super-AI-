@@ -261,6 +261,9 @@ def static_source_paths(dataset=DATASET):
     paths = [Path(__file__), EXP / "protocol_v001.json", OLD / "code/train_dense_context.py",
              OLD / "protocol_v001.json", dataset / "manifest.json",
              ROOT / "experiments/20261102_research_foundation/data/development_videos.json"]
+    amendment = EXP / "execution_amendment_v001.json"
+    if amendment.is_file():
+        paths.append(amendment)
     paths.extend(LOCAL.glob("local_visual_v001/*.py"))
     for package in ("dense_context_v001", "event_decision_v001", "event_window_v001", "event_union_v001"):
         paths.extend((RUNTIME / "participant" / package).glob("*.py"))
@@ -274,7 +277,7 @@ def source_paths(dataset, cache):
     return sorted(set(static_source_paths(dataset) + [cache["manifest_path"]] + list(cache["paths"].values())))
 
 
-def prepare_plan(dataset, cache_path, device):
+def prepare_plan(dataset, cache_path, device, deterministic=True):
     old, t_class, tv_class, _, _ = runtime_modules()
     manifest, index, windows, supervision, folds, allowed = old.load_dataset(dataset)
     cache = load_visual_cache(cache_path, index)
@@ -291,6 +294,7 @@ def prepare_plan(dataset, cache_path, device):
             optimizer_steps=80*math.ceil(len(bags)/64)))
     return dict(schema="local_visual_paired_training.v1", prepared=True,
         created_utc=datetime.now(timezone.utc).isoformat(), configuration=CONFIG, device=device,
+        deterministic=deterministic,
         parameters={"T": sum(p.numel() for p in t_class().parameters()),
                     "TV": sum(p.numel() for p in tv_class().parameters())},
         dataset=relative(dataset), visual_cache=relative(Path(cache_path)), folds=plans,
@@ -303,7 +307,7 @@ def prepare_plan(dataset, cache_path, device):
         training_fits=0, scoring_runs=0, public15_used=False, protected33_used=False)
 
 
-def configure_torch(device):
+def configure_torch(device, deterministic=True):
     import torch
     torch.set_num_threads(2)
     torch.set_num_interop_threads(1)
@@ -313,7 +317,7 @@ def configure_torch(device):
         torch.backends.cuda.matmul.allow_tf32 = False
         torch.backends.cudnn.allow_tf32 = False
         torch.backends.cudnn.benchmark = False
-    torch.use_deterministic_algorithms(True)
+    torch.use_deterministic_algorithms(deterministic)
 
 
 def sync(device):
@@ -510,8 +514,12 @@ def synthetic_checks(device="cpu"):
 def execute(args):
     import torch
     plan = read(args.prepared_plan)
-    if plan["configuration"] != CONFIG or plan["device"] != args.device:
-        raise ValueError("Prepared configuration/device differs")
+    deterministic = not args.fast_cuda
+    if (plan["configuration"] != CONFIG or plan["device"] != args.device or
+            plan["deterministic"] != deterministic):
+        raise ValueError("Prepared configuration/device/determinism differs")
+    if torch.are_deterministic_algorithms_enabled() != deterministic:
+        raise ValueError("Actual PyTorch determinism differs from the frozen execution plan")
     for name, expected in plan["source_sha256"].items():
         if sha(ROOT / name) != expected:
             raise ValueError("Prepared asset changed: " + name)
@@ -527,11 +535,13 @@ def execute(args):
     with np.load(args.dataset / "features.npz", allow_pickle=False) as archive:
         sequence, summary = archive["sequence"], archive["summary"]
     save(args.output / "training_plan.json", plan)
-    save(args.output / "effective_configuration.json", dict(**CONFIG, device=args.device))
+    save(args.output / "effective_configuration.json", dict(**CONFIG, device=args.device,
+        deterministic=deterministic))
     save(args.output / "environment.json", dict(torch=torch.__version__, python=sys.version,
         numpy=np.__version__, device=args.device,
         gpu=torch.cuda.get_device_name() if args.device == "cuda" else None,
-        cublas_workspace_config=os.environ.get("CUBLAS_WORKSPACE_CONFIG"), deterministic=True))
+        cublas_workspace_config=os.environ.get("CUBLAS_WORKSPACE_CONFIG"),
+        deterministic=torch.are_deterministic_algorithms_enabled()))
     scores = {arm: np.full((len(index), 3), np.nan, dtype=np.float32) for arm in CONFIG["arms"]}
     logits = {arm: np.full_like(value, np.nan) for arm, value in scores.items()}
     seen = {arm: np.zeros(len(index), np.int32) for arm in CONFIG["arms"]}
@@ -555,7 +565,7 @@ def execute(args):
         np.save(args.output / arm / "oof_logits.npy", logits[arm])
     save(args.output / "report.json", dict(schema="local_visual_paired_fit.v1", fits=fits,
         prepared_plan_sha256=sha(args.prepared_plan), training_fits=20, completed_epochs=1600,
-        device=args.device, scoring_runs=0, image_encoder_forwards=0, public15_used=False,
+        device=args.device, deterministic=deterministic, scoring_runs=0, image_encoder_forwards=0, public15_used=False,
         protected33_used=False, full_chain_evaluation_pending=True,
         output_sha256={arm: sha(args.output / arm / "oof_probabilities.npy") for arm in CONFIG["arms"]}))
 
@@ -571,12 +581,16 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--prepared-plan", type=Path)
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
+    parser.add_argument("--fast-cuda", action="store_true",
+                        help="Use nondeterministic CUDA algorithms for both paired arms; requires --device cuda")
     args = parser.parse_args()
+    if args.fast_cuda and args.device != "cuda":
+        parser.error("--fast-cuda requires --device cuda")
     if args.output.exists():
         raise FileExistsError("Preserve existing output; choose a fresh path")
     if args.device == "cuda":
         os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
-    configure_torch(args.device)
+    configure_torch(args.device, deterministic=not args.fast_cuda)
     if args.check_semantics:
         result = synthetic_checks(args.device)
         save(args.output, result)
@@ -585,9 +599,11 @@ def main():
     if args.visual_cache is None:
         parser.error("--visual-cache is required")
     if args.prepare_plan:
-        result = prepare_plan(args.dataset.resolve(), args.visual_cache.resolve(), args.device)
+        result = prepare_plan(args.dataset.resolve(), args.visual_cache.resolve(), args.device,
+                              deterministic=not args.fast_cuda)
         save(args.output, result)
         print(json.dumps(dict(prepared=True, fits_planned=20, device=args.device,
+                              deterministic=not args.fast_cuda,
                               parameters=result["parameters"])), flush=True)
         return 0
     if args.prepared_plan is None:
@@ -595,6 +611,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=False)
     status = dict(started_utc=datetime.now(timezone.utc).isoformat(), pid=os.getpid(), command=sys.argv,
         completed=False, exit_code=None, fits_completed=0, device=args.device,
+        deterministic=not args.fast_cuda,
         scoring_runs=0, image_encoder_forwards=0, protected33_used=False, public15_used=False)
     save(args.output / "run_status.json", status)
     (args.output / "pid.txt").write_text(str(os.getpid())+"\n", encoding="ascii")
