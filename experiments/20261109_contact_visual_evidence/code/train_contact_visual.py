@@ -1,4 +1,4 @@
-"""Train one visual contact model per frozen development source fold."""
+"""Train source-held-out visual contact models or fit one for deployment."""
 
 import argparse
 from collections import Counter
@@ -18,6 +18,7 @@ import torch
 
 EXP = Path(__file__).resolve().parents[1]
 ROOT = EXP.parents[1]
+DEPLOYMENT_RUNS = ROOT / "experiments/20261109_contact_visual_shortlist/runs"
 DATASET = ROOT / "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense"
 ALLOW = ROOT / "experiments/20261102_research_foundation/data/development_videos.json"
 LOSS_SOURCE = ROOT / "experiments/20261105_coverage_aware_events/code/train_dense_context.py"
@@ -242,6 +243,8 @@ def main():
     parser.add_argument("--inputs", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--deployment", action="store_true",
+                        help="Fit the fixed recipe on the full development121 pool without evaluation")
     args = parser.parse_args()
     model_api = module("contact_visual_model", MODEL_SOURCE)
     if args.check:
@@ -252,19 +255,32 @@ def main():
     if args.inputs is None or args.output is None:
         parser.error("--inputs and a new --output are required")
     output = args.output.resolve()
-    if not output.is_relative_to(EXP / "runs"):
-        parser.error("--output must be inside this experiment's runs directory")
+    runs = DEPLOYMENT_RUNS if args.deployment else EXP / "runs"
+    if not output.is_relative_to(runs):
+        parser.error(f"--output must be inside {runs}")
     output.mkdir(parents=True, exist_ok=False)
     status = dict(exit_code=1, completed=False, started_utc=datetime.now(timezone.utc).isoformat(),
                   command=sys.argv, python=sys.executable, torch=torch.__version__,
                   training=TRAINING, protected33_used=False, public15_used=False, external130_used=False,
-                  training_runs=0)
+                  training_runs=0, deployment_fit=args.deployment)
     save(output / "run_status.json", status)
     try:
         input_dir = args.inputs.resolve()
-        _, _, rows, events, backgrounds, folds, hashes = load_inputs(input_dir, model_api.CLASSES, model_api.RGB_SHAPE)
+        rgb, temporal, rows, events, backgrounds, folds, hashes = load_inputs(
+            input_dir, model_api.CLASSES, model_api.RGB_SHAPE)
         status["input_sha256"] = hashes
         status["code_sha256"] = {p.name:sha(p) for p in (Path(__file__), MODEL_SOURCE, LOSS_SOURCE)}
+        if args.deployment:
+            configure_torch()
+            training_videos = sorted(read(ALLOW)["video_ids"])
+            fold = dict(fold_id="deployment", held_out_family=None, train_video_ids=training_videos,
+                        held_out_video_ids=[])
+            loss_terms = module("frozen_dense_loss", LOSS_SOURCE).event_loss_terms
+            _, receipt = fit_fold(output / "deployment", fold,
+                                  (rgb, temporal, rows, events, backgrounds), model_api, loss_terms)
+            status.update(exit_code=0, completed=True, training_runs=1, train_video_ids=training_videos,
+                          candidates=len(rows), checkpoint="deployment/model.pt", fit=receipt)
+            return
         probabilities, receipts = {}, []
         with ProcessPoolExecutor(max_workers=TRAINING["fold_workers"], initializer=prepare_worker,
                                  initargs=(input_dir, rows, events, backgrounds)) as pool:

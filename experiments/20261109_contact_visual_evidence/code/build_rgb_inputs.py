@@ -83,9 +83,9 @@ def crop_rgb(rgb, x, y, geometry):
     return ((sums + area // 2) // area).astype(np.uint8).transpose(2, 0, 1)
 
 
-def extract_clip(av, clip, requests, rgb_store):
-    media = (NATIVE / clip['path']).resolve()
-    if not media.is_relative_to(NATIVE.resolve()) or digest(media) != clip['media_sha256']:
+def extract_clip(av, clip, requests, rgb_store, native_root=NATIVE):
+    media = (native_root / clip['path']).resolve()
+    if not media.is_relative_to(native_root.resolve()) or digest(media) != clip['media_sha256']:
         raise ValueError(f"Frozen media changed for {clip['clip_id']}")
     width, height = clip['width'], clip['height']
     expected = clip['pts_seconds']

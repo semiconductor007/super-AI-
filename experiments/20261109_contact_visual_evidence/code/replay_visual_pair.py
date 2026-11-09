@@ -53,6 +53,11 @@ def run(args):
     from participant.event_union_v001.runtime import combine_events
     from participant.masked_gap_v001.runtime import Runtime as GapRuntime
 
+    if args.shortlist:
+        shortlist_path = EXP / 'versions/v001/participant/pingpang/participant/contact_visual_v001/shortlist.py'
+        fixed.tracked(shortlist_path, digests)
+        shortlist_ids = fixed.h.load_module('contact_visual_shortlist', shortlist_path).shortlist_ids
+
     floor = fixed.read(EXP / 'protocol_v001.json')['fusion']['minimum_probability']
     ref = fixed.TABLE_RUN / 'LOFO/CHANNEL'
     table_seal = fixed.read(fixed.TABLE_RUN / 'prediction_seal.json')
@@ -105,7 +110,13 @@ def run(args):
             dense_events = {'A': original['dense_events']}
             union = {'A': original['events']}
             if 'B' in arms:
-                probabilities, count = dense_with_visual(pool, original['probabilities'], visual.get(vid, {}), floor)
+                scores = visual[vid]
+                if args.shortlist:
+                    keys = shortlist_ids(pool, original['probabilities'], original['dense_events'],
+                                         original['window_events'], separation,
+                                         include_boundary=args.shortlist == 'inclusive')
+                    scores = {key: scores[key] for key in keys}
+                probabilities, count = dense_with_visual(pool, original['probabilities'], scores, floor)
                 dense_events['B'] = select_events(pool, probabilities, minimum_separation_seconds=separation)
                 union['B'] = combine_events(dense_events['B'], original['window_events'],
                                             minimum_separation_seconds=separation)
@@ -137,7 +148,8 @@ def run(args):
     if adapt.compact(strict['A']) != adapt.compact(fixed.read(ref / 'strict.json')):
         raise ValueError('Frozen CHANNEL_TABLE strict score did not reproduce')
     summary = dict(arms={name: adapt.compact(result) for name, result in strict.items()},
-                   control_frame_pts_xy_exact=True, visual_scores_rotated=args.rotate_visual, input_sha256=digests)
+                   control_frame_pts_xy_exact=True, visual_scores_rotated=args.rotate_visual,
+                   shortlist=args.shortlist, input_sha256=digests)
     if 'B' in arms:
         summary.update(difference=h.outcome_difference(strict['A'], strict['B']),
                        visual_scores_sha256=fixed.sha(args.visual_probabilities), support=support)
@@ -149,10 +161,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--visual-probabilities', type=Path)
     parser.add_argument('--rotate-visual', action='store_true', help='Diagnose time alignment using within-clip rotated scores')
+    parser.add_argument('--shortlist', nargs='?', const='inclusive', choices=('inclusive', 'conflict'),
+                        help='Limit visual scores to trajectory-selected candidates')
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
-    if args.rotate_visual and not args.visual_probabilities:
-        parser.error('--rotate-visual requires --visual-probabilities')
+    if (args.rotate_visual or args.shortlist) and not args.visual_probabilities:
+        parser.error('--rotate-visual and --shortlist require --visual-probabilities')
     if args.visual_probabilities:
         args.visual_probabilities = args.visual_probabilities.resolve()
     args.output.mkdir(parents=True, exist_ok=False)

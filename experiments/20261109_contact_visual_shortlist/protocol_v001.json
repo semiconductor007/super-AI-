@@ -1,0 +1,11 @@
+{
+  "question": "Can a small shortlist retain the gain of candidate-aligned RGB in CHANNEL_TABLE_V001?",
+  "shortlist": "Use existing dense scores and selected dense/window events only. Inspect every dense candidate whose touch score wins and any candidate within one native-time separation interval of a selected dense or window event. Other candidates keep their original scores.",
+  "arm_A": "Frozen CHANNEL_TABLE_V001",
+  "arm_B": "Same chain with the prior visual head and equal log probability fusion on the shortlist only",
+  "previous_reference": "Full-candidate image fusion was 601/97/79, strict time F1 0.8722786647 on the 121 source-held-out replay. Compare to fixed control 601/112/79.",
+  "development_budget_gate": "Check 121 source-held-out replay first. Seek <=25% of all candidates, >=0.0047 improvement in strict time F1 (half the prior gain), and no more than 3 fewer net true positives than the control. Treat this as a research gate rather than a deployment or hidden-score claim.",
+  "development_followup": "Inclusive bounds used 4477 of 17559 candidates (25.50%) and yielded 598/90/82. Before scoring the followup, fix one implementation correction: two events exactly one minimum interval apart can coexist in the original selector, so the shortlist conflict neighborhood uses open endpoints with the same 1e-12 tolerance. Keep the original budget/gain targets. Compare on 121 first; do not use 33 to choose a rule.",
+  "confirmation33": "One fixed comparison after code, weights and parameters are sealed, per 2026-11-09 user request. Strict time and 40 ms with the previous confirmation timeline and common inference substrate. No 33-derived adjustments.",
+  "data_roles": "Fit the new visual head on 121 only. If reporting 154, give separate 121 and 33 results with an explicitly in-sample/mixed aggregate only when scoring matches. External data remains a separate reference, subject to prior exposure, completeness, label quality and source overlap checks."
+}
