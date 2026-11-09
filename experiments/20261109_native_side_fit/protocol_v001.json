@@ -1,0 +1,9 @@
+{
+  "question": "Can a native-PTS side fit rescue contacts without losing existing hits or creating comparable false positives?",
+  "population": "Existing 121-video development cache, ten frozen source-held-out folds; no public, external or reserved videos.",
+  "control": "Archived exact MASKED_TABLE replay; recheck original event identities on clips with an intervention.",
+  "treatment": "For each candidate side whose original fit is missing, use up to three nearest confident native detections on that side, within 120 ms excluding the center. Keep the original fit formula, 0.75 confidence and 80 ms continuity rules. Apply only if the fit is valid. Leave the existing side and first 27 summary fields alone and recompute dependent both-side fields.",
+  "fixed": "Candidate identities, observations, sequence, dimensions, clocks, context, fold weights and normalization, two-head combination, gap and table logic. Rerun both heads and downstream on clips with a changed summary.",
+  "evaluation": "Strict development time matching, TP/FP/FN and matched or lost reference events by source. Check changes to old hits and review earlier focal cases. No fit to labels, timing change, or cutoff sweep.",
+  "decision": "Continue only if there is a clear favorable tradeoff and the gain is not isolated to one source. A local increase alone does not justify adoption. No end-to-end FPS or coordinate conclusion from this cache."
+}
