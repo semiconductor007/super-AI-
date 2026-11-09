@@ -1,0 +1,7 @@
+{
+  "question": "Can image evidence reduce unsupported dense proposals while protecting the window branch and existing frame choice?",
+  "scope": "Frozen development121 source-held-out replay, using the same previously fitted dense, window, RGB, gap and table weights. No protected33 or external per-event data is accessed.",
+  "candidate": "Use the original trajectory union. Pass through each provisional event if its winning branch is window, or the window branch supports a timestamp inside the original 80ms conflict interval. For each remaining dense-only event, run the original equal-log image fusion on that single nominated frame and retain it only if table-contact remains the winning class. Apply the unchanged gap and table stages afterward. No new threshold or model fit.",
+  "continue_if": "Strict time F1 improves on the fixed CHANNEL_TABLE baseline, while retaining more original true events than the previous broad visual shortlist and using fewer image candidates. Also inspect per-source change and absolute FP/TP tradeoff. Do not promote or request another GPU run solely from this replay.",
+  "one_followup": "First replay found 597/92/83, losing four original true contacts. The four fall to background after broad fusion. To test whether semantic evidence can improve precision without treating missing/ambiguous imagery as negative evidence, veto only if racket-hit is the strict winning class of both the standalone RGB model and the fused score. Keep all other settings fixed. No score or threshold sweep."
+}

@@ -72,24 +72,43 @@ def check_plan(bundle, workspace=None):
     return plan, expected
 
 
-def validate_run(folder, expected, visual):
+def validate_run(folder, expected, visual_sha=None):
     path = folder / 'run_status.json'
     status = api.read(path)
     videos = status['videos']
     require(status['status'] == 'ok' and status['validation']['n_errors'] == 0
             and [(row['video_id'], row['frames']) for row in videos] == expected
             and all(row['status'] == 'ok' and not row.get('cpu_fallback') for row in videos)
-            and status['performance']['total_frames'] == 2109,
+            and status['performance']['total_frames'] == sum(frames for _, frames in expected),
             'Incomplete videos or invalid prediction output')
     require(status['solution_info']['backend'] == 'tensorrt_cached'
             and status['timing']['engine_build_sec'] == 0, 'The fixed GPU engine was not used')
-    if visual:
+    if visual_sha is not None:
         model = status['solution_info']['channel_visual_shortlist']['model_sha256']
-        require(model == VISUAL_SHA, 'Actual loaded visual model does not match the sealed model')
+        require(model == visual_sha, 'Actual loaded visual model does not match the sealed model')
     return {name: api.sha(folder / name) for name in ('predictions.jsonl', 'run_status.json')}
 
 
-def execute(bundle, output, plan, expected, receipt):
+def run_arm(helper, runtime, folder, arm, engine, media, manifest_sha, timeout):
+    folder.mkdir()
+    target = api.contained(folder / 'trt_cache', engine['relative_cache_path'])
+    target.parent.mkdir(parents=True)
+    shutil.copyfile(engine['server_path'], target)
+    api.exact(target, engine['sha256'], engine['bytes'])
+    entry = arm['entrypoint']
+    command = [sys.executable, '-B', str(runtime / 'pingpang/run.py'), '--input', str(media),
+               '--output', str(folder), '--solution', entry, '--decoder', 'gpu',
+               '--timeout-sec', str(timeout)]
+    api.save(folder / 'execution.json', dict(command=command, entrypoint=entry,
+             engine_sha256=engine['sha256'], input_manifest_sha256=manifest_sha))
+    result = helper.command(command, folder / 'console.log', timeout + 30, api.environment_for(arm),
+                            monitor_fallback=True, resource_path=folder / 'resource_samples.jsonl', cwd=runtime)
+    (folder / 'exit_code.txt').write_text(str(result['exit_code']) + '\n', encoding='ascii')
+    api.exact(target, engine['sha256'], engine['bytes'])
+    return dict(arm=arm['name'], entrypoint=entry, **result)
+
+
+def execute(bundle, output, plan, expected, receipt, *, media=PUBLIC, manifest_sha=PUBLIC_SHA, timeout=TIMEOUT):
     helper = api.helper_module()
     base = plan['arms'][0]
     source, env = Path(base['server_runtime']), api.environment_for(base)
@@ -105,44 +124,35 @@ def execute(bundle, output, plan, expected, receipt):
     busy = checked(['nvidia-smi', '--id=0', '--query-compute-apps=pid,process_name',
                     '--format=csv,noheader'], 'gpu_busy', source, env)
     require(not busy or busy == 'No running processes found', 'GPU0 already has a running task')
-    arms = [*plan['arms'], dict(plan['arms'][1], name=ARMS[2], entrypoint=VISUAL_ENTRY)]
+    visual_name = 'VISUAL_SHORTLIST'
+    channel = next(arm for arm in plan['arms'] if arm['name'] == 'CHANNEL_TABLE')
+    runtimes_by_name = {arm['name']: arm for arm in plan['arms']}
+    runtimes_by_name[visual_name] = dict(channel, name=visual_name, entrypoint=VISUAL_ENTRY)
+    arm_names = plan['order']
+    arms = [runtimes_by_name[name] for name in arm_names]
     runtimes = api.copy_runtimes({'arms': arms}, bundle.parent / 'runtime_versions')
     for row in plan['visual_overlay']:
-        target = api.contained(runtimes[ARMS[2]], row['path'])
+        target = api.contained(runtimes[visual_name], row['path'])
         require(row['path'] == FAST_INPUTS or not target.exists(), 'Unexpected overlay conflict: ' + row['path'])
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(bundle / 'visual_overlay' / row['path'], target)
         api.exact(target, row['sha256'], row['bytes'])
     for task in ('pingpang', 'basketball'):
-        checked([sys.executable, '-B', str(runtimes[ARMS[0]] / task / 'scripts/check_env.py')],
-                task + '_environment', runtimes[ARMS[0]], env)
-        for name in ARMS:
+        checked([sys.executable, '-B', str(runtimes[arm_names[0]] / task / 'scripts/check_env.py')],
+                task + '_environment', runtimes[arm_names[0]], env)
+        for name in arm_names:
             checked([sys.executable, '-B', str(runtimes[name] / task / 'integrity.py'), '--verify'],
                     name + '_' + task + '_integrity', runtimes[name], env)
 
     engine = plan['engine']
     for arm in arms:
-        name, entry = arm['name'], arm['entrypoint']
+        name = arm['name']
         folder, runtime = output / name, runtimes[name]
-        folder.mkdir()
-        target = api.contained(folder / 'trt_cache', engine['relative_cache_path'])
-        target.parent.mkdir(parents=True)
-        shutil.copyfile(engine['server_path'], target)
-        api.exact(target, engine['sha256'], engine['bytes'])
-        command = [sys.executable, '-B', str(runtime / 'pingpang/run.py'), '--input', str(PUBLIC),
-                   '--output', str(folder), '--solution', entry, '--decoder', 'gpu',
-                   '--timeout-sec', str(TIMEOUT)]
-        api.save(folder / 'execution.json', dict(command=command, entrypoint=entry,
-                 engine_sha256=engine['sha256'], input_manifest_sha256=PUBLIC_SHA))
-        result = helper.command(command, folder / 'console.log', TIMEOUT + 30, api.environment_for(arm),
-                                monitor_fallback=True, resource_path=folder / 'resource_samples.jsonl', cwd=runtime)
-        (folder / 'exit_code.txt').write_text(str(result['exit_code']) + '\n', encoding='ascii')
-        record = dict(arm=name, entrypoint=entry, **result)
+        record = run_arm(helper, runtime, folder, arm, engine, media, manifest_sha, timeout)
         receipt['arms'].append(record)
         api.save(output / 'batch_receipt.json', receipt)
-        require(not result['exit_code'] and not result['stop_reason'], name + ' failed')
-        record['files'] = validate_run(folder, expected, name == ARMS[2])
-        api.exact(target, engine['sha256'], engine['bytes'])
+        require(not record['exit_code'] and not record['stop_reason'], name + ' failed')
+        record['files'] = validate_run(folder, expected, VISUAL_SHA if name == visual_name else None)
         api.save(output / 'batch_receipt.json', receipt)
         print(name + ' complete', flush=True)
 

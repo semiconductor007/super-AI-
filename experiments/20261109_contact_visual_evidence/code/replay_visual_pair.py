@@ -40,6 +40,33 @@ def rotate_within_video(scores):
     return {key: value for (key, _), value in zip(items, values)}
 
 
+def verify_dense_only(original, scores, separation, floor, *, hit_only=False):
+    window_times = np.asarray([e['pts_seconds'] for e in original['window_events']])
+    rows = {row['candidate_id']: i for i, row in enumerate(original['candidates'])}
+    checked = {}
+    for event in original['events']:
+        if (event['selected_model'] == 'old'
+                and not (np.abs(window_times - event['pts_seconds']) < separation - 1e-12).any()):
+            key = event['candidate_id']
+            checked[key] = scores[key]
+    probabilities, count = dense_with_visual(original['candidates'], original['probabilities'], checked, floor)
+    retained = []
+    for event in original['events']:
+        key = event['candidate_id']
+        if key not in checked:
+            retained.append(event)
+            continue
+        p = probabilities[rows[key]]
+        if hit_only:
+            rgb = checked[key]
+            veto = p[1] > max(p[0], p[2]) and rgb[1] > max(rgb[0], rgb[2])
+        else:
+            veto = p[0] <= max(p[1:])
+        if not veto:
+            retained.append(event)
+    return retained, count
+
+
 def run(args):
     import torch
 
@@ -57,6 +84,8 @@ def run(args):
         shortlist_path = EXP / 'versions/v001/participant/pingpang/participant/contact_visual_v001/shortlist.py'
         fixed.tracked(shortlist_path, digests)
         shortlist_ids = fixed.h.load_module('contact_visual_shortlist', shortlist_path).shortlist_ids
+    if args.verify_dense_only:
+        fixed.tracked(EXPERIMENTS / '20261109_visual_disagreement/protocol_v001.json', digests)
 
     floor = fixed.read(EXP / 'protocol_v001.json')['fusion']['minimum_probability']
     ref = fixed.TABLE_RUN / 'LOFO/CHANNEL'
@@ -111,15 +140,20 @@ def run(args):
             union = {'A': original['events']}
             if 'B' in arms:
                 scores = visual[vid]
-                if args.shortlist:
-                    keys = shortlist_ids(pool, original['probabilities'], original['dense_events'],
-                                         original['window_events'], separation,
-                                         include_boundary=args.shortlist == 'inclusive')
-                    scores = {key: scores[key] for key in keys}
-                probabilities, count = dense_with_visual(pool, original['probabilities'], scores, floor)
-                dense_events['B'] = select_events(pool, probabilities, minimum_separation_seconds=separation)
-                union['B'] = combine_events(dense_events['B'], original['window_events'],
-                                            minimum_separation_seconds=separation)
+                if args.verify_dense_only:
+                    dense_events['B'] = dense_events['A']
+                    union['B'], count = verify_dense_only(original, scores, separation, floor,
+                                                          hit_only=args.verify_dense_only == 'hit')
+                else:
+                    if args.shortlist:
+                        keys = shortlist_ids(pool, original['probabilities'], original['dense_events'],
+                                             original['window_events'], separation,
+                                             include_boundary=args.shortlist == 'inclusive')
+                        scores = {key: scores[key] for key in keys}
+                    probabilities, count = dense_with_visual(pool, original['probabilities'], scores, floor)
+                    dense_events['B'] = select_events(pool, probabilities, minimum_separation_seconds=separation)
+                    union['B'] = combine_events(dense_events['B'], original['window_events'],
+                                                minimum_separation_seconds=separation)
             gap_events = {}
             for arm in arms:
                 added = gap.apply(videos[vid], observations[vid], union[arm])
@@ -149,7 +183,7 @@ def run(args):
         raise ValueError('Frozen CHANNEL_TABLE strict score did not reproduce')
     summary = dict(arms={name: adapt.compact(result) for name, result in strict.items()},
                    control_frame_pts_xy_exact=True, visual_scores_rotated=args.rotate_visual,
-                   shortlist=args.shortlist, input_sha256=digests)
+                   shortlist=args.shortlist, verify_dense_only=args.verify_dense_only, input_sha256=digests)
     if 'B' in arms:
         summary.update(difference=h.outcome_difference(strict['A'], strict['B']),
                        visual_scores_sha256=fixed.sha(args.visual_probabilities), support=support)
@@ -163,10 +197,14 @@ def main():
     parser.add_argument('--rotate-visual', action='store_true', help='Diagnose time alignment using within-clip rotated scores')
     parser.add_argument('--shortlist', nargs='?', const='inclusive', choices=('inclusive', 'conflict'),
                         help='Limit visual scores to trajectory-selected candidates')
+    parser.add_argument('--verify-dense-only', nargs='?', const='all', choices=('all', 'hit'),
+                        help='Use RGB as a verifier for uncorroborated dense events')
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
-    if (args.rotate_visual or args.shortlist) and not args.visual_probabilities:
-        parser.error('--rotate-visual and --shortlist require --visual-probabilities')
+    if (args.rotate_visual or args.shortlist or args.verify_dense_only) and not args.visual_probabilities:
+        parser.error('Visual evaluation flags require --visual-probabilities')
+    if args.verify_dense_only and (args.shortlist or args.rotate_visual):
+        parser.error('Dense-only verification uses the unmodified, aligned visual scores')
     if args.visual_probabilities:
         args.visual_probabilities = args.visual_probabilities.resolve()
     args.output.mkdir(parents=True, exist_ok=False)

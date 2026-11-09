@@ -1,0 +1,66 @@
+{
+  "schema": "contact_localization_121.v1",
+  "scope": "development121 only",
+  "rule": "Keep accepted events and XY; move one native frame only when the whole local near-best kink profile maps to that reliable neighbor.",
+  "exclusions": "No move for gap-synthetic events, missing adjacent reliable observations, source time gaps, sparse/irregular support, ambiguous kink profile, or newly conflicting time.",
+  "conflict_order": "earliest original event first; check the current positions of all other events, including prior relocations",
+  "fit": {
+    "reliable_confidence": 0.75,
+    "maximum_gap_seconds": 0.24,
+    "side_context_seconds": 0.32,
+    "minimum_points_per_side": 5,
+    "maximum_points_per_side": 8,
+    "bic_improvement_minimum": 10.0,
+    "noise_floor_image_heights": 0.002,
+    "maximum_rmse_image_heights": 0.01,
+    "maximum_design_condition": 100000000.0,
+    "grid_points": 33,
+    "refinement_steps": 24,
+    "h0_parameters": 6,
+    "h1_parameters": 9,
+    "final_spacing_seconds": 0.08
+  },
+  "maximum_support_spacing_seconds": 0.08,
+  "tolerance_seconds": [
+    0.0,
+    0.04
+  ],
+  "assets": {
+    "scope": {
+      "path": "experiments/20261102_research_foundation/data/development_videos.json",
+      "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+    },
+    "native": {
+      "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+      "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+    },
+    "predictions": {
+      "path": "experiments/20261109_contact_visual_shortlist/runs/lofo_v002/A/predictions_by_video.json",
+      "sha256": "7632f818ef368e76ba3c5e0f4ebcec9f5e6d60bcee74b40360373f31400e1d74"
+    },
+    "baseline_strict": {
+      "path": "experiments/20261109_contact_visual_shortlist/runs/lofo_v002/A/strict.json",
+      "sha256": "335db84070e5d00f23a302d9bd77b60d7d0694a4694e5a476b194fcbbbb0a7d6"
+    },
+    "candidates": {
+      "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/index.jsonl",
+      "sha256": "942722a6090f4b259deee49a5c4ab8ca77cf18194cf123eddc6fd5c63fc50745"
+    },
+    "timeline": {
+      "path": "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/training/timeline.json",
+      "sha256": "6e20df307fa184e29ca933b66608e04075229d3e859ac206040d0ff7ef8fa32c"
+    },
+    "scorer": {
+      "path": "experiments/20261102_p1_time_selection/runs/coverage_mapping_v001/sealed_source/evaluation/evaluate_timeline.py",
+      "sha256": "051d42a6f1e6a0b4c9a69310b63b443f7aac123c744f83ea1f0f42bf9e9846d3"
+    },
+    "trajectory": {
+      "path": "experiments/20261107_masked_gap_decision/versions/v001/participant/pingpang/participant/gap_contact_v001/proposal.py",
+      "sha256": "ae12c1def1017307b33b35d68753098c6d1ecdfd1e4f46e2b829935923bdda52"
+    },
+    "implementation": {
+      "path": "experiments/20261109_contact_localization/code/replay_localization.py",
+      "sha256": "1b9c75e25bad7c69df2ae2f7ed449dd4fc6446628125fec6da0ddae2ca91718f"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "baseline": "Previously sealed CHANNEL_TABLE on the full external130, same NEW TensorRT engine and original media",
+  "candidate": "Exactly the VISUAL_SHORTLIST code and weights from the same-engine public15 comparison, with no weight or rule change",
+  "evaluation": "Frozen v006 SAFE scorer, all 130 clips. Representative time uses +/-1 frame and representative spatiotemporal also requires XY within 50px. Report both F1 values, event counts, and observed full-run FPS.",
+  "decision": "Adopt the visual shortlist over CHANNEL_TABLE only if external130 SAFE time F1 and SAFE spatiotemporal F1 both strictly improve. Fixed 33 and public15 paired comparisons already improved. Otherwise proceed with the original CHANNEL_TABLE as the primary 121-fitted chain.",
+  "training_boundary": "No training for this gate. No new protected33 evaluation. Prepare the final154 inputs separately. No hidden inference or platform submission."
+}

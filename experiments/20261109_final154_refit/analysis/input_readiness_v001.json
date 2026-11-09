@@ -1,0 +1,293 @@
+{
+  "schema": "final154_input_readiness.v1",
+  "scope": "preparation only",
+  "training_ready": false,
+  "training_started": false,
+  "held_annotation_payloads_opened": false,
+  "cohort": {
+    "dev": 121,
+    "held": 33,
+    "distinct": 154,
+    "membership": [
+      {
+        "path": "experiments/20261102_research_foundation/data/development_videos.json",
+        "bytes": 7850,
+        "sha256": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f"
+      },
+      {
+        "path": "experiments/20261102_research_foundation/data/protected_videos.json",
+        "bytes": 2026,
+        "sha256": "891cfe5d8ae10316e0709be46a343b7c0fe4fac7e16984c7dacb06271388c117"
+      }
+    ],
+    "native": [
+      {
+        "path": "experiments/20261102_research_foundation/cache/native121/native_index.json",
+        "bytes": 475062,
+        "sha256": "68fdfaf741f397bea7d181a1ffaba49d015ddfefeadea9dcd0fdaa9fca67cd81"
+      },
+      {
+        "path": "experiments/20261107_confirmation33_fixed_comparison/runs/data_v001/input/native33/native_index.json",
+        "bytes": 105362,
+        "sha256": "69150a424a88613a47b2fe242443c2887dfefb62df1a595b7741cc9e56542a8f"
+      }
+    ],
+    "policy": {
+      "path": "experiments/20261102_research_foundation/data/data_policy.json",
+      "bytes": 1237,
+      "sha256": "08cf66913b41f601031aecd8c2b7f708792d32e87df4ba9cab4a582a9866206b"
+    }
+  },
+  "official_archive": {
+    "path": "官方乒乓球数据_20261011/01_官方原版训练集_154段.zip",
+    "bytes": 670439053,
+    "sha256": "c2cb0443bf1c84d41d455dc569c6be8cc419a1127580db11291d21b45f3ffe17",
+    "exact_annotation_members": 154,
+    "matching_held_video_sizes": 33,
+    "annotation_payloads_opened": 0
+  },
+  "held_capture": {
+    "directory": "experiments/20261109_contact_visual_shortlist/runs/capture33_v001_merged",
+    "count": 33,
+    "frame_count": 3912,
+    "seal": {
+      "path": "experiments/20261109_contact_visual_shortlist/runs/confirmation33_v001/prediction_seal.json",
+      "bytes": 3264,
+      "sha256": "482bc7de9409fa13d48c0f4c3db74c314ca256b75198a301e1f9c3b6a65d9bd5"
+    },
+    "receipts": [
+      {
+        "path": "experiments/20261109_contact_visual_shortlist/runs/capture33_v001_part0/receipt.json",
+        "bytes": 3645,
+        "sha256": "8a0de6282a170d1da3dffd6971769a083a62986dda516a8a4def1cd926fab95f"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_shortlist/runs/capture33_v001_part1/receipt.json",
+        "bytes": 3643,
+        "sha256": "edb011d4ad0629a9ba7c8fb6efcd1f316ae3c0d664b26db2236674a68b1e9fc0"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_shortlist/runs/capture33_v001_part2/receipt.json",
+        "bytes": 3650,
+        "sha256": "a631ce1861cbd50b066326e931cd4e80a607ea316abb9543fff1f04261ed2b1b"
+      }
+    ],
+    "backend": "Existing CPU ONNX Runtime capture with original ball weights"
+  },
+  "baseline_assets": {
+    "dense": {
+      "model": {
+        "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/channel_adaptation_v001/dense/model.pt",
+        "bytes": 131016,
+        "sha256": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7"
+      },
+      "normalization": {
+        "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/channel_adaptation_v001/dense/normalization.json",
+        "bytes": 5319,
+        "sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8"
+      }
+    },
+    "window": {
+      "model": {
+        "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/channel_adaptation_v001/window/model.pt",
+        "bytes": 107710,
+        "sha256": "62f09605a2ef2164948fea062a00dac1d94b80623627d426c425b744378f4637"
+      },
+      "normalization": {
+        "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/channel_adaptation_v001/window/normalization.json",
+        "bytes": 5289,
+        "sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+      }
+    },
+    "gap": {
+      "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/masked_gap_v001/model.json",
+      "bytes": 9841,
+      "sha256": "c9f616abe7aa1a5a592a607e0e1be3ba8873887c62ee3695c03499961ea742b3"
+    },
+    "table": {
+      "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/table_guard_v001/model_final.pth",
+      "bytes": 14040570,
+      "sha256": "c117043ca77172536b144d87697687d609a0bbc871ba1d8621140f5ec8cc9a01"
+    },
+    "visual": {
+      "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/channel_visual_shortlist_v001/model.pt",
+      "bytes": 58716,
+      "sha256": "5cb7d622872a6ec1e26c48d15f9e573fafb59fa483dd3da4c6a1a7608c69fa5b"
+    },
+    "table_coco_initializer": {
+      "path": "experiments/20261108_table_prior_potential/runs/pretrained_v001/ssdlite320_mobilenet_v3_large_coco-a79551df.pth",
+      "bytes": 14069355,
+      "sha256": "a79551df90c79834bcd3bb3845ef9d966b5449a3a9b2833ae8404778ca5d65d2"
+    },
+    "ball_unchanged": {
+      "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/pingpang/participant/weights/ball.onnx",
+      "bytes": 5318190,
+      "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+    },
+    "basketball_unchanged": {
+      "path": "experiments/20261109_deadline_visual_release/runs/visual_stage_v001/participant/basketball/participant/weights/player.onnx",
+      "bytes": 10151850,
+      "sha256": "e64d60e76524a629adb0d222d03d132bf66c05440bd4251a02869d56dc05b3b4"
+    },
+    "receipts": [
+      {
+        "path": "experiments/20261108_channel_event_adaptation/analysis/deployment_v001.json",
+        "bytes": 3811,
+        "sha256": "9d205d92973cac846b887b923b8eee9c27b38cfccc5041068926ddcfec546a89"
+      },
+      {
+        "path": "experiments/20261107_masked_gap_decision/analysis/deployment_v001.json",
+        "bytes": 2601,
+        "sha256": "56f4a39b869f19331552f22cb80ede665d80dfc2abfebc4f3144af4480ddb84b"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_shortlist/runs/deploy_fit_v001/run_status.json",
+        "bytes": 4304,
+        "sha256": "1f7bc341b3bbeb5dd4f6097831ac7105e27e5e0d3894c9bd33c8509d74405f6e"
+      },
+      {
+        "path": "experiments/20261108_table_prior_potential/analysis/training_result_v001.json",
+        "bytes": 12947,
+        "sha256": "a54c95df7f90743b5d5088454124eee93dfcb4cf3d05b3c8c44e5cedd7c3916b"
+      }
+    ]
+  },
+  "development_caches": {
+    "dense": [
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/manifest.json",
+        "bytes": 10965,
+        "sha256": "05af2745d5ceceddffa0701c01af2f32c663362f55e42c8a63fcb466bba29021"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/features.npz",
+        "bytes": 16548934,
+        "sha256": "d57dc076c46bc81958f416bf8086de3a9a12bee59b10624a3213d502cfd63bfc"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/index.jsonl",
+        "bytes": 27329615,
+        "sha256": "942722a6090f4b259deee49a5c4ab8ca77cf18194cf123eddc6fd5c63fc50745"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/supervision.json",
+        "bytes": 1764753,
+        "sha256": "290fe33e68ca07aac3f6f0bc1d85e26a15adb3813d8b4217d1f191a4dcba5252"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/windows.json",
+        "bytes": 14827765,
+        "sha256": "501b89720bf747eba35259e2ace6afa28b3cd0a099b568f9cb4366d389610af3"
+      }
+    ],
+    "window": [
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/window/manifest.json",
+        "bytes": 11002,
+        "sha256": "237c9806f8456eb965e692837eaff7e9f8544952764b1e1e754346c74574a84b"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/window/features.npz",
+        "bytes": 9417806,
+        "sha256": "7ec629d46b773e97af18156998407af55feb2b59bb89b5562625df749e1c990e"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/window/index.jsonl",
+        "bytes": 14951194,
+        "sha256": "afa5f91c2746f21102bd87008b491baf65b34b587e2e7fc24e1ca459a9cd9d7f"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/window/supervision.json",
+        "bytes": 3906242,
+        "sha256": "c01ba681d413a9c29b8e0f1b20a14fa9deca7daab4f2c967505a3d5e4e926491"
+      },
+      {
+        "path": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/window/windows.json",
+        "bytes": 7070600,
+        "sha256": "43ad26309bfe88bc0fd403d889e66d8935e303c451ef2df89fffd96a7986db86"
+      }
+    ],
+    "gap": [
+      {
+        "path": "experiments/20261107_masked_gap_decision/runs/dataset_v001/inventory.json",
+        "bytes": 34338,
+        "sha256": "d6740ea0880ea1043e20f17c712f79ec5b25a3ef32162256c31e5c0dbfa8b954"
+      },
+      {
+        "path": "experiments/20261107_masked_gap_decision/runs/dataset_v001/features.npy",
+        "bytes": 305576,
+        "sha256": "15df7f10baf1a528ac69436cf52163a5fe35f1267fb6d23b81cbcf00f43e2812"
+      },
+      {
+        "path": "experiments/20261107_masked_gap_decision/runs/dataset_v001/index.jsonl",
+        "bytes": 1934700,
+        "sha256": "1cc25adeb894d659fd02f48eac351dbe31a7277bbd1114ff264024d6a185a6c6"
+      },
+      {
+        "path": "experiments/20261107_masked_gap_decision/runs/dataset_v001/supervision.json",
+        "bytes": 655446,
+        "sha256": "06cfb09026a48f4ebb31c6ad4a4e57beb5a73a3ebf82cf3f9cec2749e3d81d84"
+      }
+    ],
+    "rgb": [
+      {
+        "path": "experiments/20261109_contact_visual_evidence/runs/rgb_inputs_v001/receipt.json",
+        "bytes": 1389,
+        "sha256": "579e9f1280597574bc13e5e2a12f6269629d93cf2b347bd8b138663dd2cb31f5"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_evidence/runs/rgb_inputs_v001/rgb.npy",
+        "bytes": 323647616,
+        "sha256": "b833a58070f3735f786233103bd4064b0ed38d22343aa366ed3b85cc24019fa7"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_evidence/runs/rgb_inputs_v001/time_features.npy",
+        "bytes": 421544,
+        "sha256": "e91a9ffc33eb5d924b67dfd4619abec7c60a35e6e93b7c2cc3ba7fd386ac45bc"
+      },
+      {
+        "path": "experiments/20261109_contact_visual_evidence/runs/rgb_inputs_v001/rows.jsonl",
+        "bytes": 3655501,
+        "sha256": "f0f55f52d9253d1d461e4b16945bb9447b06025f72dfba5ad0c4849b078a0a0d"
+      }
+    ],
+    "table": [
+      {
+        "path": "experiments/20261108_table_prior_potential/analysis/table_images_v001.json",
+        "bytes": 2538,
+        "sha256": "ace634471acccf98d741ca6843ecf13df19481e2eb44d6d667e98bc0e9325f2e"
+      },
+      {
+        "path": "experiments/20261108_table_prior_potential/runs/table_images_v001/samples.json",
+        "bytes": 667030,
+        "sha256": "2e55da20db140cfd48b0b777603bc85aa4ea503c243fadb12d5c30edf776b2c4"
+      },
+      {
+        "path": "experiments/20261108_table_prior_potential/runs/table_images_v001/input_manifest.json",
+        "bytes": 112722,
+        "sha256": "b7918a314b7fa9eb01a03ff4dbe10d79963c6064a9a541cbfb5876c97d43e9a0"
+      }
+    ]
+  },
+  "candidate_graphs": {
+    "CHANNEL_TABLE": [
+      "dense",
+      "window",
+      "gap",
+      "table"
+    ],
+    "VISUAL_SHORTLIST": [
+      "dense",
+      "window",
+      "gap",
+      "table",
+      "visual"
+    ]
+  },
+  "pending": [
+    "final fit scope and winning graph frozen",
+    "154 supervision and table-box coverage checks",
+    "154 trainer inputs and full-membership plans",
+    "one fit per learned component"
+  ]
+}

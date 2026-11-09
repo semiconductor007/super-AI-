@@ -1,0 +1,151 @@
+{
+  "baseline": "CHANNEL_TABLE",
+  "candidate": "VISUAL_SHORTLIST",
+  "external_gate_pass": false,
+  "safe_all130": {
+    "representative_time": {
+      "candidate": {
+        "TP": 644,
+        "FP": 170,
+        "FN": 169,
+        "precision": 0.7911547911547911,
+        "recall": 0.7921279212792128,
+        "F1": 0.791641057160418,
+        "predictions": 864,
+        "scored_events": 813,
+        "ignored_predictions": 50,
+        "excluded_special_events": 25,
+        "excluded_without_coordinate_events": 0,
+        "unknown_ranges": 80,
+        "excluded_unresolved_type_events": 21,
+        "ignored_unresolved_type_predictions": 15
+      },
+      "baseline": {
+        "TP": 673,
+        "FP": 196,
+        "FN": 140,
+        "precision": 0.7744533947065593,
+        "recall": 0.8277982779827798,
+        "F1": 0.8002378121284186,
+        "predictions": 930,
+        "scored_events": 813,
+        "ignored_predictions": 61,
+        "excluded_special_events": 25,
+        "excluded_without_coordinate_events": 0,
+        "unknown_ranges": 80,
+        "excluded_unresolved_type_events": 21,
+        "ignored_unresolved_type_predictions": 15
+      },
+      "delta": {
+        "TP": -29,
+        "FP": -26,
+        "FN": 29,
+        "F1": -0.008596754968000608
+      },
+      "macro_F1_delta": -0.010253861122463404
+    },
+    "representative_spatiotemporal": {
+      "candidate": {
+        "TP": 602,
+        "FP": 200,
+        "FN": 186,
+        "precision": 0.7506234413965087,
+        "recall": 0.7639593908629442,
+        "F1": 0.7572327044025158,
+        "predictions": 864,
+        "scored_events": 788,
+        "ignored_predictions": 62,
+        "excluded_special_events": 25,
+        "excluded_without_coordinate_events": 25,
+        "unknown_ranges": 80,
+        "excluded_unresolved_type_events": 21,
+        "ignored_unresolved_type_predictions": 13
+      },
+      "baseline": {
+        "TP": 630,
+        "FP": 227,
+        "FN": 158,
+        "precision": 0.73512252042007,
+        "recall": 0.799492385786802,
+        "F1": 0.7659574468085106,
+        "predictions": 930,
+        "scored_events": 788,
+        "ignored_predictions": 73,
+        "excluded_special_events": 25,
+        "excluded_without_coordinate_events": 25,
+        "unknown_ranges": 80,
+        "excluded_unresolved_type_events": 21,
+        "ignored_unresolved_type_predictions": 13
+      },
+      "delta": {
+        "TP": -28,
+        "FP": -27,
+        "FN": 28,
+        "F1": -0.008724742405994856
+      },
+      "macro_F1_delta": -0.010325780591810219
+    }
+  },
+  "baseline_complete": {
+    "complete": true,
+    "exit_code": 0,
+    "videos": 130,
+    "ok": 130,
+    "failed": 0,
+    "skipped": 0,
+    "frames": 16126,
+    "predictions": 930,
+    "zero_prediction_videos": [],
+    "timing": {
+      "prepare_sec": 0.9,
+      "engine_build_sec": 0.0,
+      "infer_sec": 292.3,
+      "total_sec": 293.3
+    },
+    "performance": {
+      "total_frames": 16126,
+      "infer_sec": 292.3,
+      "infer_fps": 55.2,
+      "avg_video_fps": 55.2,
+      "p50_video_fps": 55.3,
+      "p90_video_fps": 57.6
+    },
+    "validation_warnings": 0,
+    "note": "Zero events are valid only when a complete per-video record independently confirms zero output."
+  },
+  "candidate_complete": {
+    "complete": true,
+    "exit_code": 0,
+    "videos": 130,
+    "ok": 130,
+    "failed": 0,
+    "skipped": 0,
+    "frames": 16126,
+    "predictions": 864,
+    "zero_prediction_videos": [],
+    "timing": {
+      "prepare_sec": 0.9,
+      "engine_build_sec": 0.0,
+      "infer_sec": 299.2,
+      "total_sec": 300.1
+    },
+    "performance": {
+      "total_frames": 16126,
+      "infer_sec": 299.2,
+      "infer_fps": 53.9,
+      "avg_video_fps": 54.0,
+      "p50_video_fps": 54.4,
+      "p90_video_fps": 56.4
+    },
+    "validation_warnings": 0,
+    "note": "Zero events are valid only when a complete per-video record independently confirms zero output."
+  },
+  "visual": {
+    "fallback_videos": 0,
+    "shortlisted": 2793,
+    "candidates": 13438,
+    "rgb_seconds": 5.7036424721591175,
+    "head_seconds": 0.2515494138933718
+  },
+  "evidence_sha256": "bd818ff81c2e7a9f2ae29a16b2257013748511dd049a11b129ae82b2b83c804a"
+}
