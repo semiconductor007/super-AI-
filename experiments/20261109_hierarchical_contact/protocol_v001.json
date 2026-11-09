@@ -1,0 +1,9 @@
+{
+  "scope": "Only the frozen development121 dense paired dataset and its ten source-held-out folds",
+  "question": "Can an explicit contact-existence objective recover real touches that the joint three-class dense head assigns to background?",
+  "controls": ["A: original CHANNEL_TABLE", "B: flat residual head, original dense interval loss", "C: two-stage residual head with existence and type interval losses"],
+  "same_for_B_and_C": "Original corresponding source-fold dense backbone through the 64-channel feature layer, exact fold normalizations, same original predictions at initialization, physical-event weighting across two views, background membership, batches, AdamW, seed, learning rate, and fixed epoch 80",
+  "hierarchical": "Compute P(contact) then P(table|contact). Existence is max-pooled per legal interval; type is marginalized over that same interval with detached P(contact) weights. Preserve competing-contact suppression and certified background loss. Compose normalized [P(table),P(hit),P(background)] for the unmodified selector.",
+  "fixed_pipeline": "Keep window branch, native-time spacing, fusion, gap, table, and downstream thresholds fixed. Evaluate strict and 40ms time, paired events and source groups. Cached replay cannot measure video FPS or coordinate accuracy.",
+  "decision": "Consider deployment only when C improves strict time F1 over both A and B without a meaningful 40ms loss, with recovered background-rejected positives and acceptable false-positive and source tradeoffs. This is a one-shot frozen-feature experiment; no epoch or threshold search. Held33, public15, and external130 are excluded."
+}
