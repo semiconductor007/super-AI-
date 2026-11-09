@@ -1,0 +1,203 @@
+{
+  "schema": "engine_pair_summary.v1",
+  "status": "completed_attribution_partial",
+  "evidence": "runs/server_release_acceptance_v001/collection_20261109T085342334364Z/extracted/runs/pair_v001",
+  "started_at": "2026-11-09T08:51:15.213419+00:00",
+  "finished_at": "2026-11-09T08:52:55.452787+00:00",
+  "runs": [
+    {
+      "task": "pingpang",
+      "output": "/mnt/storage/experiments/20261108_engine_runtime_pair/server_batches/pair_v001/runs/pair_v001/runs/OLD",
+      "valid": true,
+      "errors": [],
+      "backend": "tensorrt_cached",
+      "timing": {
+        "prepare_sec": 1.0,
+        "engine_build_sec": 0.0,
+        "infer_sec": 41.2,
+        "total_sec": 42.2
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 41.2,
+        "infer_fps": 51.2,
+        "avg_video_fps": 50.7,
+        "p50_video_fps": 51.0,
+        "p90_video_fps": 54.5
+      },
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 2109,
+        "predictions": 102
+      },
+      "validation": {
+        "n_lines": 102,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "near_dup_examples": [],
+        "videos_with_predictions": 15
+      },
+      "output_bytes": 33668378,
+      "predictions_sha256": "f7d649fe8f16c366d8545f5145f35d5360feb5065cc3b75b2ed4792762000e59",
+      "arm": "OLD"
+    },
+    {
+      "task": "pingpang",
+      "output": "/mnt/storage/experiments/20261108_engine_runtime_pair/server_batches/pair_v001/runs/pair_v001/runs/NEW",
+      "valid": true,
+      "errors": [],
+      "backend": "tensorrt_cached",
+      "timing": {
+        "prepare_sec": 0.9,
+        "engine_build_sec": 0.0,
+        "infer_sec": 39.9,
+        "total_sec": 40.8
+      },
+      "performance": {
+        "total_frames": 2109,
+        "infer_sec": 39.9,
+        "infer_fps": 52.8,
+        "avg_video_fps": 52.2,
+        "p50_video_fps": 52.1,
+        "p90_video_fps": 56.5
+      },
+      "totals": {
+        "videos": 15,
+        "ok": 15,
+        "failed": 0,
+        "skipped": 0,
+        "cpu_fallback": 0,
+        "frames": 2109,
+        "predictions": 102
+      },
+      "validation": {
+        "n_lines": 102,
+        "n_errors": 0,
+        "n_warnings": 0,
+        "errors": [],
+        "near_dup_examples": [],
+        "videos_with_predictions": 15
+      },
+      "output_bytes": 33939603,
+      "predictions_sha256": "d30390622cf00f1db2acf7fd500971f29ce4d5f2b08e1b1880a68aff1f92ec1e",
+      "arm": "NEW"
+    }
+  ],
+  "comparisons": {
+    "OLD_vs_old_reference": {
+      "equal": false,
+      "differences": 103
+    },
+    "OLD_vs_new_reference": {
+      "equal": false,
+      "differences": 102
+    },
+    "NEW_vs_old_reference": {
+      "equal": false,
+      "differences": 103
+    },
+    "NEW_vs_new_reference": {
+      "equal": true,
+      "differences": 0
+    },
+    "OLD_vs_NEW": {
+      "equal": false,
+      "differences": 102
+    }
+  },
+  "event_identity": {
+    "common": 102,
+    "old_only": [],
+    "new_only": []
+  },
+  "xy_distance_pixels": {
+    "median": 0.0005322156070955405,
+    "maximum": 0.457445451656866,
+    "count": 102
+  },
+  "probes": [
+    {
+      "video_id": "v000001",
+      "rgb_equal": true,
+      "input_equal": true,
+      "runtime_threads_equal": true,
+      "old_repeat_equal": true,
+      "new_repeat_equal": true,
+      "old_replay_matches_capture": true,
+      "new_replay_matches_capture": true,
+      "old_new_difference": {
+        "byte_equal": false,
+        "different_values": 202378,
+        "max_abs": 0.0009765625,
+        "mean_abs": 1.2896684724923776e-06
+      }
+    },
+    {
+      "video_id": "v000019",
+      "rgb_equal": true,
+      "input_equal": true,
+      "runtime_threads_equal": true,
+      "old_repeat_equal": true,
+      "new_repeat_equal": true,
+      "old_replay_matches_capture": true,
+      "new_replay_matches_capture": true,
+      "old_new_difference": {
+        "byte_equal": false,
+        "different_values": 205523,
+        "max_abs": 0.0010986328125,
+        "mean_abs": 1.415954439262687e-06
+      }
+    },
+    {
+      "video_id": "v000047",
+      "rgb_equal": true,
+      "input_equal": true,
+      "runtime_threads_equal": true,
+      "old_repeat_equal": true,
+      "new_repeat_equal": true,
+      "old_replay_matches_capture": true,
+      "new_replay_matches_capture": true,
+      "old_new_difference": {
+        "byte_equal": false,
+        "different_values": 215458,
+        "max_abs": 0.0009765625,
+        "mean_abs": 2.16431349313266e-06
+      }
+    },
+    {
+      "video_id": "v000085",
+      "rgb_equal": true,
+      "input_equal": true,
+      "runtime_threads_equal": true,
+      "old_repeat_equal": true,
+      "new_repeat_equal": true,
+      "old_replay_matches_capture": true,
+      "new_replay_matches_capture": true,
+      "old_new_difference": {
+        "byte_equal": false,
+        "different_values": 220445,
+        "max_abs": 0.00439453125,
+        "mean_abs": 2.363107880767159e-06
+      }
+    }
+  ],
+  "measured_probe_overhead_seconds": {
+    "OLD": 0.16152233816683292,
+    "NEW": 0.1359863644465804
+  },
+  "same_environment": true,
+  "same_ffmpeg_identity": true,
+  "ffmpeg_comparison_note": "Compare file hashes, key library hashes, version and buildconf; ldd process load addresses are not file identity.",
+  "same_module_identity": true,
+  "same_cpu_affinity": true,
+  "selected_future_engine": "NEW: current reference reproduced; no external labels used",
+  "additional_runs_planned": 0,
+  "training_runs": 0,
+  "scoring_runs": 0,
+  "interpretation": "Both engines repeat on four identical captured tensors; engine numerical differences exist, but OLD did not recover the historical event set or speed. Stop retrospective search."
+}
