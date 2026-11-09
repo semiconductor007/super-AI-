@@ -91,7 +91,7 @@ def batch_loss(head, features, anchor, events, negatives, owner_count, kind):
     return .5 * (event + background), event.detach(), background.detach()
 
 
-def fit_fold(output, fold, data, runtime, weight_hashes, probabilities):
+def fit_fold(output, fold, data, runtime, weight_hashes, probabilities, extra=None):
     _, _, index, windows, supervision, _, sequence, summary = data
     fid = fold['fold_id']
     base = CHANNEL / f'runs/lofo_parallel_v001/dense/folds/{fid:02d}'
@@ -99,9 +99,16 @@ def fit_fold(output, fold, data, runtime, weight_hashes, probabilities):
     for path in (weight, norm):
         if original.sha(path) != weight_hashes[original.relative(path)]:
             raise ValueError('Frozen source-fold asset changed: ' + str(path))
-    groups, background, _ = original.membership('dense', index, windows, supervision, fold)
+    groups, background, legal = original.membership('dense', index, windows, supervision, fold)
     started = time.perf_counter()
     features, anchors = frozen_features(runtime, weight, norm, sequence, summary, windows)
+    extra_norm = None
+    if extra is not None:
+        center = extra[legal].mean(axis=0, dtype=np.float64).astype(np.float32)
+        scale = extra[legal].std(axis=0, dtype=np.float64).astype(np.float32)
+        scale[scale < 1e-6] = 1
+        extra_norm = dict(center=center.tolist(), scale=scale.tolist())
+        features = torch.cat((features, torch.from_numpy((extra - center) / scale)), dim=1)
     feature_seconds = time.perf_counter() - started
     heads = {kind: nn.Linear(features.shape[1], anchors[kind].shape[1]) for kind in KINDS}
     for head in heads.values():
@@ -141,7 +148,10 @@ def fit_fold(output, fold, data, runtime, weight_hashes, probabilities):
         folder = output / kind / 'folds' / f'{fid:02d}'
         folder.mkdir(parents=True)
         checkpoint = folder / 'model.pt'
-        torch.save(dict(residual=head.state_dict(), kind=kind, base_weight_sha256=receipt['base_weight_sha256']), checkpoint)
+        state = dict(residual=head.state_dict(), kind=kind, base_weight_sha256=receipt['base_weight_sha256'])
+        if extra_norm is not None:
+            state['extra_normalization'] = extra_norm
+        torch.save(state, checkpoint)
         with torch.no_grad():
             values = log_probabilities(anchors[kind][held] + head(features[held]), kind).exp().tolist()
         for row_id, value in zip(held, values):
@@ -158,17 +168,26 @@ def fit_fold(output, fold, data, runtime, weight_hashes, probabilities):
     return receipt
 
 
-def run(output):
+def run(output, protocol, extra_path=None):
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
     torch.manual_seed(TRAINING['seed'])
     data = original.load_dataset(CHANNEL / 'runs/dataset_v002', 'dense')
+    extra, extra_sha = None, None
+    if extra_path is not None:
+        extra = np.load(extra_path, allow_pickle=False)
+        seal = original.read(extra_path.parent / 'receipt.json')
+        extra_sha = original.sha(extra_path)
+        index_path = CHANNEL / 'runs/dataset_v002/dense/index.jsonl'
+        if (extra_sha != seal['features_sha256'] or original.sha(index_path) != seal['index_sha256']
+                or extra.shape != (len(data[2]), len(seal['feature_names'])) or not np.isfinite(extra).all()):
+            raise ValueError('Extra features do not match the frozen dense inventory')
     folds = data[5]
     allowed = sorted(original.read(original.ALLOW)['video_ids'])
     weights = original.read(CHANNEL / 'runs/evaluation_v001/prediction_seal.json')['weights_sha256']
     probability = {kind: {vid: {} for vid in allowed} for kind in KINDS}
     runtime = original.runtime_modules()
-    receipts = [fit_fold(output, f, data, runtime, weights, probability) for f in folds]
+    receipts = [fit_fold(output, f, data, runtime, weights, probability, extra) for f in folds]
     rows = data[1]['counts']['candidates_by_view']['augmented']
     for kind in KINDS:
         if sum(map(len, probability[kind].values())) != rows:
@@ -177,7 +196,8 @@ def run(output):
         original.save(path, probability[kind])
         original.save(path.parent / 'run_status.json', dict(completed=True, training_runs=len(folds),
              predictions_sha256=original.sha(path), candidates=rows, configuration=TRAINING,
-             protocol_sha256=original.sha(EXP / 'protocol_v001.json'), fit_source_sha256=original.sha(Path(__file__)),
+             protocol_sha256=original.sha(protocol), fit_source_sha256=original.sha(Path(__file__)),
+             extra_features_sha256=extra_sha,
              protected33_used=False, public15_used=False, external130_used=False, folds=receipts))
     return receipts
 
@@ -185,12 +205,14 @@ def run(output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path)
+    parser.add_argument('--protocol', type=Path, default=EXP / 'protocol_v001.json')
+    parser.add_argument('--extra-features', type=Path)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
     status = dict(completed=False, command=sys.argv, started_utc=datetime.now(timezone.utc).isoformat())
     try:
-        status['folds'] = run(args.output)
+        status['folds'] = run(args.output, args.protocol, args.extra_features)
         status.update(completed=True, exit_code=0)
     except BaseException:
         status.update(exit_code=1, error=traceback.format_exc())

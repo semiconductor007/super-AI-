@@ -1,0 +1,6 @@
+{
+  "question": "Are the long-path features useful for recovering the 55 strict misses without the original strong background logits?",
+  "procedure": "Use only the same 20 native-time features. Fit one fixed 20-32-3 nonlinear head per existing fold with the same grouped flat interval loss, same train-only feature scaling, epochs and background membership, and no original logits or encoder. No targeted sampling of the 55 misses in training.",
+  "diagnostic": "Count target intervals with at least one held-out touch argmax and eligible certified-background rows with touch argmax. Also show capacity at three descriptive background-admission budgets of 1%, 5% and 10%, using one common cutoff each; these are analytical points, not tuned deployment thresholds or a full-chain false-positive metric.",
+  "decision": "Only consider a second detection branch if target events remain available across sources in the low-background-admission tail. Otherwise end feature/loss development with this observation stream."
+}
