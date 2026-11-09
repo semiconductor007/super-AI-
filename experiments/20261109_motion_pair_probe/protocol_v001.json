@@ -1,0 +1,9 @@
+{
+  "schema": "motion_pair_probe.v1",
+  "scope": "Frozen MASKED_TABLE dev121 source-held-out observations, features and scores",
+  "anchors": "All three previously agreed visible-ball and double-rejected contact misses from event_gate_attribution.",
+  "controls": "For each of their two sources, retain the earlier blinded clear contact TP. Use a previous blinded racket-hit FP if available. Otherwise use the highest dense touch score at an unexcluded racket-hit candidate in the focal clips. For provisional background use the highest dense touch score among evaluable FPs with an original dense candidate and at least 120 ms from every recorded event and unknown gap. If no eligible control, record the gap.",
+  "frames": "Anchors keep the previous densest candidate by touch probability; original TP/FP keep the emitted frame. Controls requiring new review use anonymous +/-320 ms original frames. A provisional background is a visual control only if a blind review supports it; disagreement is retained without reselecting.",
+  "measurements": "Compare exact 15x23 and 44 channel inputs on original candidates; report native reliable +/-120 ms support, slot support, center turn availability, independent side fit velocities, residual availability, and original two-head class evidence. Missing features are not zero motion. Use same-source comparison and verify reconstructed features against the archived arrays.",
+  "interpretation": "A diagnostic panel of two approximate camera-source groups. No new scorer, label edit, training, feature modification, cutoff choice, or protected33 access. Mark label uncertainty and insufficient controls."
+}
