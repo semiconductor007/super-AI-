@@ -136,8 +136,9 @@ def prepare(split_path, capture, output):
     assert groups_by_role["train"] and groups_by_role["heldout"]
     assert not groups_by_role["train"] & groups_by_role["heldout"]
     captures = {p.stem: p for p in (capture / "captures").glob("*.json")}
-    if set(captures) != set(members):
-        raise ValueError("Capture video IDs do not match the frozen external split")
+    required = {vid for vid, row in members.items() if row["role"] == "train" and row["events"]}
+    if set(captures) - members.keys() or required - captures.keys():
+        raise ValueError("Missing training captures or unexpected external video IDs")
 
     sys.path.insert(0, str(PACKED))
     from participant.channel_adaptation_v001.inputs import build_dual_inputs
@@ -196,7 +197,8 @@ def prepare(split_path, capture, output):
     trainer.save(output / "external_membership.json", dict(events=external, windows=windows, uncovered=uncovered))
     result = dict(base=frozen, source_sha256=trainer.sha(Path(__file__)), split_sha256=trainer.sha(split_path),
                   feature_sources_sha256={trainer.relative(p): trainer.sha(p) for p in feature_sources},
-                  capture_sha256=hashes, requested_external_events=requested,
+                  capture_sha256=hashes, missing_nontraining_captures=sorted(members.keys() - captures.keys()),
+                  requested_external_events=requested,
                   represented_external_events=len(external), unavailable_external_events=len(uncovered),
                   sources={k: n for k, n in sorted(Counter(e["source"] for e in external).items())},
                   external_feature_rows=len(windows), mix_seed=MIX_SEED, touch_slots_per_replacement=TOUCH_SLOTS_PER_REPLACEMENT,

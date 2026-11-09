@@ -6,7 +6,7 @@ from pathlib import Path
 import shutil
 import zipfile
 
-from prepare_capture_packet import CODE, WORKSPACE, save, sha
+from prepare_capture_packet import CODE, PREVIOUS, WORKSPACE, save, sha
 from run_frozen_pair import BASE_MODEL_SHA
 
 
@@ -33,7 +33,7 @@ def fixed(model_sha, scope_sha):
                 status_paths=['runs/evaluation_v001/evaluation_seal.json'])
 
 
-def prepare(fit, output):
+def prepare(fit, capture_run, output):
     receipt, status = read(fit / 'training_receipt.json'), read(fit / 'run_status.json')
     model = fit / 'fit/model.pt'
     model_sha = sha(model)
@@ -51,8 +51,24 @@ def prepare(fit, output):
     shutil.copyfile(EXP / 'protocol_v001.json', bundle / 'protocol_v001.json')
     fields = ('video_id', 'group', 'role', 'media_sha256', 'frame_count', 'width', 'height')
     scope = bundle / 'scope.json'
+    members = [{k: r[k] for k in fields} for r in read(split)['videos'] if r['role'] == 'heldout']
+    missing = {r['video_id'] for r in read(capture_run/'run_status.json')['videos']
+               if r['status'] == 'failed' and r['failure_stage'] == 'decode'}
+    media = PREVIOUS / 'runs/packet_v001/bundle/input/external130'
+    media_paths = {r['video_id']: r['path'] for r in read(media/'manifest.json')['videos']}
+    bundled = []
+    for member in members:
+        if member['video_id'] not in missing:
+            continue
+        rel = media_paths[member['video_id']]
+        source, target = media / rel, bundle / 'media_fallback' / rel
+        if sha(source) != member['media_sha256']:
+            raise ValueError('Fallback media differs from frozen split: ' + rel)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
+        bundled.append(member['video_id'])
     save(scope, dict(split_sha256=SPLIT_SHA, training_receipt_sha256=sha(fit/'training_receipt.json'),
-                     videos=[{k:r[k] for k in fields} for r in read(split)['videos'] if r['role']=='heldout']))
+                     videos=members, bundled_media_ids=bundled))
     files = sorted(p for p in bundle.rglob('*') if p.is_file())
     manifest = bundle / 'PAYLOAD_MANIFEST.json'
     save(manifest, dict(labels_included=False, files=[dict(path=p.relative_to(bundle).as_posix(),
@@ -70,16 +86,17 @@ def prepare(fit, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepare', type=Path, help='Completed local dense fit directory')
+    parser.add_argument('--capture-run', type=Path, help='Collected external capture run for missing-media evidence')
     parser.add_argument('--output', type=Path, help='New packet directory for --prepare')
     parser.add_argument('--packet', type=Path, help='Prepared packet for transport')
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     if args.prepare:
-        if args.output is None or args.packet is not None or args.check:
-            parser.error('--prepare requires --output')
-        prepare(args.prepare.resolve(), args.output.resolve())
+        if args.output is None or args.capture_run is None or args.packet is not None or args.check:
+            parser.error('--prepare requires --output and --capture-run')
+        prepare(args.prepare.resolve(), args.capture_run.resolve(), args.output.resolve())
         return
-    if args.packet is None or args.output is not None:
+    if args.packet is None or args.output is not None or args.capture_run is not None:
         parser.error('Provide --packet for transport')
     path = WORKSPACE / 'experiments/20261105_coverage_aware_events/code/dense_runtime_transport.py'
     if sha(path) != TRANSPORT_SHA:

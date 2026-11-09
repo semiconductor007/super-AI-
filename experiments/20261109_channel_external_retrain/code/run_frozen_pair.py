@@ -23,7 +23,7 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def external_subset(old, output, split, expected_sha, api):
+def external_subset(old, output, split, fallback, expected_sha, api):
     source = old / 'input/external130'
     manifest = source / 'manifest.json'
     api.exact(manifest, expected_sha)
@@ -35,11 +35,13 @@ def external_subset(old, output, split, expected_sha, api):
         item = held[clip['video_id']]
         require((clip['n_frames'], clip['width'], clip['height']) ==
                 (item['frame_count'], item['width'], item['height']), 'External video metadata differs')
-        path = api.contained(source, clip['path'])
+        source_dir = fallback if clip['video_id'] in split['bundled_media_ids'] else source
+        path = api.contained(source_dir, clip['path'])
         api.exact(path, item['media_sha256'])
         dest = api.contained(output, clip['path'])
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.symlink_to(path)
+        shutil.copyfile(path, dest)
+        api.exact(dest, item['media_sha256'])
     api.save(output / 'manifest.json', {'videos': clips})
     return output
 
@@ -122,6 +124,7 @@ def main():
             check([sys.executable, '-B', str(versions['A'] / task / 'scripts/check_env.py')],
                   task + '_environment', versions['A'])
         external = external_subset(REFERENCE, workspace / 'input_external_holdout', split,
+                                   args.scope.resolve().parent / 'media_fallback',
                                    old_plan['data']['manifest_sha256'], api)
         native33 = PAIR33 / 'input/native33'
         api.exact(native33 / 'manifest.json', MANIFEST33_SHA)
