@@ -1,0 +1,8 @@
+{
+  "schema": "event_gate_attribution.v1",
+  "scope": "Frozen MASKED_TABLE 121 development source-held-out cache",
+  "population": "Reuse all 87 strict FN and the original frozen candidate and head scores. Verify ordinary dense, window and union selector outputs match the archived stages before interpreting them.",
+  "diagnosis": "Dense candidate admission uses its actual three-class decision. Window admission uses the window's three-class presence decision, then argmax of member location. A positive candidate/nomination missing after selection is a time-conflict observation only when verified by the original selector or pre-DP trace. The three stages can overlap; report dense and window separately.",
+  "clip_check": "Reuse the 11 already locked FN visual reviews whose observed event interval overlaps the reference interval. Set aside the two previously restored by observed trajectory edits and the one without an event candidate. Inspect the remaining eight clips at the strongest dense candidate and immediate native neighbors. Separate the cases with an emitted one-frame-outside event that overlaps the earlier locked visual interval. Record ball point support and visibility independently of class scores and reference timing.",
+  "bounds": "Diagnostic access to original candidate scores and the previous blind observations only. Do not change labels, add events, tune thresholds, fit weights or open protected33. Any nearby output needs its own review before interpreting it as the same touch."
+}

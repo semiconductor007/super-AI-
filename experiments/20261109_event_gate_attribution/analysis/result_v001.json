@@ -1,0 +1,330 @@
+{
+  "schema": "event_gate_attribution_result.v1",
+  "development_videos": 121,
+  "selector_replay_exact": true,
+  "full_miss_attribution": {
+    "cases": 87,
+    "counts": {
+      "dense": {
+        "class_gate": 69,
+        "branch_80ms": 10,
+        "no_candidate": 8
+      },
+      "window": {
+        "class_gate": 52,
+        "location_argmax_outside": 14,
+        "no_parent_window_member": 17,
+        "branch_80ms": 4
+      }
+    },
+    "class_gate_best_table_log_margin_winner": {
+      "dense": {
+        "background": 61,
+        "racket_hit": 8
+      },
+      "window": {
+        "background": 47,
+        "racket_hit": 5
+      }
+    },
+    "cross": [
+      {
+        "dense": "branch_80ms",
+        "window": "branch_80ms",
+        "count": 3,
+        "sources": [
+          "family_01_15_16",
+          "family_17_20"
+        ]
+      },
+      {
+        "dense": "branch_80ms",
+        "window": "class_gate",
+        "count": 1,
+        "sources": [
+          "family_10"
+        ]
+      },
+      {
+        "dense": "branch_80ms",
+        "window": "location_argmax_outside",
+        "count": 6,
+        "sources": [
+          "family_00_14_18_23_24",
+          "family_01_15_16",
+          "family_06_07_08_12",
+          "family_17_20"
+        ]
+      },
+      {
+        "dense": "class_gate",
+        "window": "branch_80ms",
+        "count": 1,
+        "sources": [
+          "family_00_14_18_23_24"
+        ]
+      },
+      {
+        "dense": "class_gate",
+        "window": "class_gate",
+        "count": 51,
+        "sources": [
+          "family_00_14_18_23_24",
+          "family_01_15_16",
+          "family_05",
+          "family_06_07_08_12",
+          "family_10",
+          "family_17_20",
+          "family_19",
+          "family_21"
+        ]
+      },
+      {
+        "dense": "class_gate",
+        "window": "location_argmax_outside",
+        "count": 8,
+        "sources": [
+          "family_00_14_18_23_24",
+          "family_01_15_16",
+          "family_06_07_08_12",
+          "family_10"
+        ]
+      },
+      {
+        "dense": "class_gate",
+        "window": "no_parent_window_member",
+        "count": 9,
+        "sources": [
+          "family_00_14_18_23_24",
+          "family_01_15_16",
+          "family_13",
+          "family_19",
+          "family_22"
+        ]
+      },
+      {
+        "dense": "no_candidate",
+        "window": "no_parent_window_member",
+        "count": 8,
+        "sources": [
+          "family_00_14_18_23_24",
+          "family_06_07_08_12",
+          "family_21"
+        ]
+      }
+    ],
+    "selected_one_native_frame_outside": {
+      "dense_events": 15,
+      "window_events": 14,
+      "union_events": 17,
+      "gap_events": 22,
+      "events": 22
+    },
+    "adjacency_definition": "One native frame before the start or after the end. This is a temporal neighbor, with no inference that it belongs to the same event."
+  },
+  "elapsed_selector_seconds": 5.275270599988289,
+  "prior_blind_overlapping_touch_cases": {
+    "unexplained_no_visual_match": 5,
+    "adjacent_and_in_visual_interval": 3,
+    "previously_restored": 2,
+    "no_candidate": 1
+  },
+  "secondary_visual_checks": [
+    {
+      "review_id": "QCBC502A0",
+      "source": "family_10",
+      "category": "unexplained_no_visual_match",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        35,
+        37
+      ],
+      "visual_interval": [
+        35,
+        36
+      ],
+      "adjacent_final_frames": [],
+      "dense": "class_gate",
+      "window": "class_gate"
+    },
+    {
+      "review_id": "Q2DA660C1",
+      "source": "family_01_15_16",
+      "category": "adjacent_and_in_visual_interval",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        170,
+        171
+      ],
+      "visual_interval": [
+        170,
+        172
+      ],
+      "adjacent_final_frames": [
+        172
+      ],
+      "dense": "branch_80ms",
+      "window": "location_argmax_outside"
+    },
+    {
+      "review_id": "QB32DDA5E",
+      "source": "family_06_07_08_12",
+      "category": "adjacent_and_in_visual_interval",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        34,
+        36
+      ],
+      "visual_interval": [
+        35,
+        37
+      ],
+      "adjacent_final_frames": [
+        37
+      ],
+      "dense": "class_gate",
+      "window": "location_argmax_outside"
+    },
+    {
+      "review_id": "Q71BBE429",
+      "source": "family_19",
+      "category": "unexplained_no_visual_match",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        63,
+        64
+      ],
+      "visual_interval": [
+        63,
+        64
+      ],
+      "adjacent_final_frames": [],
+      "dense": "class_gate",
+      "window": "class_gate"
+    },
+    {
+      "review_id": "QCAA1F481",
+      "source": "family_01_15_16",
+      "category": "unexplained_no_visual_match",
+      "visual_support": "disagreement",
+      "reviewers": [
+        "uncertain",
+        "supported"
+      ],
+      "reference_interval": [
+        52,
+        54
+      ],
+      "visual_interval": [
+        52,
+        53
+      ],
+      "adjacent_final_frames": [],
+      "dense": "class_gate",
+      "window": "class_gate"
+    },
+    {
+      "review_id": "QB30D91FD",
+      "source": "family_17_20",
+      "category": "adjacent_and_in_visual_interval",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        28,
+        29
+      ],
+      "visual_interval": [
+        27,
+        28
+      ],
+      "adjacent_final_frames": [
+        27
+      ],
+      "dense": "branch_80ms",
+      "window": "location_argmax_outside"
+    },
+    {
+      "review_id": "Q8078987F",
+      "source": "family_05",
+      "category": "unexplained_no_visual_match",
+      "visual_support": "uncertain",
+      "reviewers": [
+        "uncertain",
+        "uncertain"
+      ],
+      "reference_interval": [
+        662,
+        664
+      ],
+      "visual_interval": [
+        662,
+        664
+      ],
+      "adjacent_final_frames": [],
+      "dense": "class_gate",
+      "window": "class_gate"
+    },
+    {
+      "review_id": "Q165A0627",
+      "source": "family_10",
+      "category": "unexplained_no_visual_match",
+      "visual_support": "supported",
+      "reviewers": [
+        "supported",
+        "supported"
+      ],
+      "reference_interval": [
+        192,
+        194
+      ],
+      "visual_interval": [
+        193,
+        194
+      ],
+      "adjacent_final_frames": [],
+      "dense": "class_gate",
+      "window": "class_gate"
+    }
+  ],
+  "no_nearby_visual_match_counts": {
+    "supported": 3,
+    "disagreement": 1,
+    "uncertain": 1
+  },
+  "adjacent_visual_match_counts": {
+    "supported": 3
+  },
+  "reviewed_ball_support_is_ai_only": true,
+  "artifact_sha256": {
+    "runs/gates_v001/receipt.json": "23ebfcffe054c476e0c057fc8b6b8c8aa863a1d03e609a187ccb2e4cea5f6320",
+    "runs/gates_v001/cases.json": "e475eb53479f30cd92deb9b8e742da31d204a2338ba6a564d4acd24b7df25952",
+    "runs/visible_v001/case_index.json": "a7656b8344cbf53545156c9ac1d5f4152fbfd4537019724c52e775830f88ead5",
+    "runs/visible_v001/root_ball_check.json": "b580bb253a8135842de92be3b468a0847aff12736f9bbe44dfc060844ba70b7f",
+    "runs/visible_v001/blind_ball_check.json": "60834bafaf83da89047828a36143e32dc6b83b58fd659e450d9260c30127f409",
+    "protocol_v001.json": "5dd191c6d11a22c867b53b69baf14e8db7f861173cc1ca25887feaf5578adb58"
+  },
+  "new_training": 0,
+  "new_forwards": 0,
+  "new_scoring": 0,
+  "server_used": false,
+  "protected33_used": false
+}
