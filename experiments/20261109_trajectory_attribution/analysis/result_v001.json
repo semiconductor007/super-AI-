@@ -1,0 +1,106 @@
+{
+  "schema": "trajectory_attribution_result.v1",
+  "baseline_metrics": {
+    "tp": 593,
+    "fp": 116,
+    "fn": 87,
+    "precision": 0.8363892806770099,
+    "recall": 0.8720588235294118,
+    "f1": 0.8538516918646508
+  },
+  "all87_miss_stages": {
+    "expert_did_not_emit_in_interval": 79,
+    "no_event_candidate_in_interval": 8
+  },
+  "all87_dense_best_classes": {
+    "background": 61,
+    "racket_hit": 8,
+    "table_contact": 10
+  },
+  "expert_misses_with_final_nearby_3_frames": 26,
+  "sample": {
+    "schema": "trajectory_attribution_sample.v1",
+    "pool": {
+      "fn_observed": 79,
+      "fn_unobserved": 8,
+      "other_fp": 79,
+      "hit_fp": 37,
+      "tp": 593
+    },
+    "sample": {
+      "fn_unobserved": 6,
+      "fn_observed": 18,
+      "hit_fp": 6,
+      "other_fp": 6,
+      "tp": 12
+    },
+    "sources": 10,
+    "videos": 44,
+    "frame_count": 1104,
+    "sample_sha256": "fe2513147771ca553346e509cf98deea848b034596d5fd38f6f6d10479adb328",
+    "plan_sha256": "7647f96dcebf0e82748be6f9e9bc763e4d1ba4e507e0f08645af17c52171ecca",
+    "elapsed_seconds": 0.5596281000034651
+  },
+  "blind_events": {
+    "table_contact": 27,
+    "indeterminate": 11,
+    "racket_hit": 7,
+    "other": 3
+  },
+  "blind_visibility": {
+    "partial": 18,
+    "unclear": 6,
+    "clear": 24
+  },
+  "blind_fn": {
+    "indeterminate": 10,
+    "reference_interval_overlap": 11,
+    "racket_hit": 2,
+    "other": 1
+  },
+  "selected_component_options": 42,
+  "visually_measured_raw_edit_count": 0,
+  "variants_by_stratum": {
+    "fn": 7,
+    "hit_fp": 1,
+    "tp": 2,
+    "other_fp": 1
+  },
+  "edited_native_observations": 19,
+  "strict_fn_target_recovered": 3,
+  "qualified_fn_gate": {
+    "recovered": 2,
+    "denominator": 24,
+    "sources": [
+      "family_17_20",
+      "family_21"
+    ],
+    "provisional_threshold_met": false
+  },
+  "all_variant_original_matches_lost": 0,
+  "variants_with_more_fp": 1,
+  "variants_with_fewer_fp": 2,
+  "replay_seconds": 31.605585700002848,
+  "review_sha256": {
+    "group1_components.json": "1244e423f7c633ed0eae6fb30ede9349fd591387cb097c18d378fbd948c0fa22",
+    "group1_visual.json": "444f3e0d6563f5612d7806ca4be720a38772058ebcaf55c34db05fdb33cdb73e",
+    "group2_components.json": "c8d182bce041fe2dfc06b5714137f383f03796cc28c9c8c253eff107914fae77",
+    "group2_visual.json": "889f31bbb695b8fd1251e9cc8eabc31a1226b14161e0bc29cedfebfb451ed660",
+    "group3_components.json": "ad54d7c59e9c63193c01df32a352e89abc5083dd64003263b215f72e2811a777",
+    "group3_visual.json": "637f5ed5d87d65f756be188bb347d2fe1b853716173eae81d1d84018d071f706"
+  },
+  "artifacts": {
+    "runs/replay_control_v002/strict.json": "fbae3848cfa058a484d132f34e11f10b0127ea4d66d1dcd671b0d777b9798c40",
+    "runs/replay_control_v002/population_fn_trace_v002.json": "aa32b517c5848312b7cdeca41f79ae36a12c13e6d7ac93304cd3c6f54a4a2fbc",
+    "runs/replay_visual_v001/paired_attribution.json": "95f9e5ec4a3c1b4cb37cf605d819430b939f4dfcc459690bb4a9bc05fd0748d2",
+    "runs/replay_visual_v001/prediction_seal.json": "cbbe3093ed8a9e7e2d13d982c5df0a0bb71946ada45bfedf9b4a4eb857189a5a",
+    "runs/replay_visual_v001/run_status.json": "d9ec6381246c6d55f549c0485d143b096fd52f54c15fea963113feb839224f95",
+    "runs/sample_v001/secret/visual_variant_input.json": "7641a01a4b82a61658e7b358746fb43004cc6c4eae28e26a73552f717b1e2b68"
+  },
+  "scope": "Per-case provisional AI-visual component choices, frozen time-only LOFO replay. Cases are not independent F1 arms.",
+  "decision": "No association development under the predeclared gate. Preserve diagnosis and available evidence.",
+  "training_runs": 0,
+  "upstream_ball_model_forwards": 0,
+  "protected33_used": false,
+  "server_used": false
+}

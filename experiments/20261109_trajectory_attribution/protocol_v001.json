@@ -1,0 +1,18 @@
+{
+  "schema": "trajectory_attribution.v1",
+  "scope": "121 development clips; MASKED_TABLE source-held-out",
+  "seed": "20261109-trajectory-attribution-v001",
+  "quotas": {"fn": 24, "hit_fp": 6, "other_fp": 6, "tp": 12},
+  "fn_stratification": "First take up to six FN without a reliable observation in the labelled interval, then take FN with a reliable observation. If fewer than 18 observed FN exist, fill the remainder from the unobserved stratum. Balance sources, then prefer a new clip, then use the fixed SHA rank.",
+  "selection": "Use existing strict matching. Within a clip keep centers more than 0.8 seconds apart. FN center is the native frame nearest the interval midpoint. FP/TP center is the prediction frame. Never select on RGB quality.",
+  "review_window_seconds": 0.32,
+  "review": "Anonymous full scene and trajectory-near RGB without labels, predictions, ball dots, scores or case strata. Reviewers give observable event type and frame or interval, and mark ambiguous ball identity/occlusion explicitly. Only lock the initial RGB judgments before showing numbered observation/component choices. Positions without clear visual support stay unknown. AI visual opinions are provisional and not human annotations.",
+  "control": "Reproduce the original 121 source-held-out predictions and strict score before interpreting interventions. Replace only visually supported ball observations, regenerate downstream inputs and keep the source-fold weights, thresholds, clock and fixed LOFO table predictions. Never pass a GT frame or event type as an input. Keep exact stage of the first divergence.",
+  "comparisons": [
+    "Original control",
+    "Visually supported corrections drawn from saved per-channel components",
+    "Separate visually supported raw-frame correction when the right ball point is absent from cache and a usable XY can be measured"
+  ],
+  "gate": "Consider developing association only if at least six of the fixed 24 FN across at least three sources have visually supported correct observations in the existing component cache and recover in the frozen replay. Keep unclear cases in the fixed denominator, report the observable subset separately. Report losses in normal TP and new errors on modified clips. This is a budget gate, not a projected population gain.",
+  "boundaries": "Separate an observation-selection intervention from joint contact time/XY estimation. Use existing 121 labels only. No protected33, new upstream inference, training, rule tuning or server."
+}

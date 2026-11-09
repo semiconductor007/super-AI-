@@ -1,0 +1,129 @@
+{
+  "schema": "trajectory_replay_control_receipt.v1",
+  "scope": "Original channel-1 cached native observations on 121 development clips, 10 source-held-out folds, fixed dense, window, gap and LOFO table prior; temporal evaluation at zero extra tolerance.",
+  "status": {
+    "started_utc": "2026-11-09T11:04:57.568259+00:00",
+    "command": [
+      "experiments/20261109_trajectory_attribution/code/replay_masked_table.py",
+      "--output",
+      "experiments/20261109_trajectory_attribution/runs/replay_control_v002"
+    ],
+    "python": "C:\\Users\\user\\AppData\\Local\\Temp\\codex-github-ssh-20261002\\e06-segmentation-env310\\python.exe",
+    "completed": true,
+    "exit_code": 0,
+    "training_runs": 0,
+    "media_decodes": 0,
+    "image_model_forwards": 0,
+    "ssh_connections": 0,
+    "protected33_used": false,
+    "control_videos": 121,
+    "variants": 0,
+    "control_metrics": {
+      "tp": 593,
+      "fp": 116,
+      "fn": 87,
+      "precision": 0.8363892806770099,
+      "recall": 0.8720588235294118,
+      "f1": 0.8538516918646508
+    },
+    "cached_cpu_only": true,
+    "finished_utc": "2026-11-09T11:05:50.602211+00:00",
+    "wall_seconds": 53.03362360000028
+  },
+  "artifacts": {
+    "experiments/20261109_trajectory_attribution/runs/replay_control_v002/predictions_by_video.json": "066a88a363759da28bcc14d9de0be038dafb1832b9769511df2dd200c3396878",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/predictions_by_video.json": "12164510477197c21cfcab46f42196e9ae3833a055ec7713cf381d3d3fbed037",
+    "experiments/20261109_trajectory_attribution/runs/replay_control_v002/prediction_seal.json": "c8de0a75f7c85d1f25e0046c0ae52863ed89779d8900853c17f2f1661061fa02",
+    "experiments/20261109_trajectory_attribution/runs/replay_control_v002/replay_identity.json": "c756550df1e43b2f81142ada2756828dbc39911835ca779b8275b8ca6c113ab0",
+    "experiments/20261109_trajectory_attribution/runs/replay_control_v002/strict.json": "fbae3848cfa058a484d132f34e11f10b0127ea4d66d1dcd671b0d777b9798c40",
+    "experiments/20261108_table_prior_potential/runs/table_prediction_evaluation_v001/LOFO/MASKED/strict.json": "42a1fb733eba24c81fe7a144dcab184a17646843b21f2e4943a16cb9a89036d3",
+    "experiments/20261109_trajectory_attribution/runs/replay_smoke_v001/run_status.json": "ed12ce8dfb2cbc826aed13a396b0bfffcfed216a4e6995c7756acfbf8517c945"
+  },
+  "identities": {
+    "p1_candidate_records_exact": true,
+    "union_gap_table_candidate_id_frame_pts_xy_exact": true,
+    "full_development121": true
+  },
+  "scores": {
+    "metrics_on_evaluable_regions": {
+      "tp": 593,
+      "fp": 116,
+      "fn": 87,
+      "precision": 0.8363892806770099,
+      "recall": 0.8720588235294118,
+      "f1": 0.8538516918646508
+    },
+    "total_predictions": 761,
+    "unknown_excluded_predictions": 52,
+    "eligible_positive_events": 680
+  },
+  "score_fields_exact": [
+    "metrics_on_evaluable_regions",
+    "per_clip",
+    "per_camera_family",
+    "matching",
+    "missed_event_ids",
+    "total_predictions",
+    "unknown_excluded_predictions",
+    "eligible_positive_events"
+  ],
+  "optional_diagnostic_float_differences": {
+    "counts": {
+      "probabilities": 70,
+      "reward": 32,
+      "margin": 23
+    },
+    "max_absolute_delta": {
+      "probabilities": 1.4901161193847656e-06,
+      "reward": 7.653429086929009e-06,
+      "margin": 1.7763568394002505e-15
+    }
+  },
+  "prior_anchors": 363,
+  "first_attempt": {
+    "path": "experiments/20261109_trajectory_attribution/runs/replay_control_v001",
+    "replayed_videos": 121,
+    "event_identities_passed": true,
+    "cause": "Initial local assertion incorrectly expected 764 total predictions; frozen reference and independent scoring both have 761.",
+    "output_reused_for_final": false
+  },
+  "variant_smoke": {
+    "path": "experiments/20261109_trajectory_attribution/runs/replay_smoke_v001",
+    "no_edit": {
+      "changed_stages": {
+        "p1_candidates": false,
+        "candidate_pool": false,
+        "event_head_scores": false,
+        "expert_selections": false,
+        "union_selection": false,
+        "gap_proposals": false,
+        "gap_classification": false,
+        "gap_admission": false,
+        "table_selection": false
+      },
+      "first_downstream_change": null,
+      "final_removed": [],
+      "final_added": [],
+      "whole_clip_summary": true
+    },
+    "synthetic_edit": {
+      "changed_stages": {
+        "p1_candidates": false,
+        "candidate_pool": true,
+        "event_head_scores": true,
+        "expert_selections": false,
+        "union_selection": false,
+        "gap_proposals": false,
+        "gap_classification": false,
+        "gap_admission": false,
+        "table_selection": false
+      },
+      "first_downstream_change": "candidate_pool",
+      "final_removed": [],
+      "final_added": [],
+      "whole_clip_summary": true
+    },
+    "research_evidence": false
+  },
+  "limitations": "No new upstream inference, no 33/15, no GPU, no training. Output identity is candidate ID/frame/native PTS/XY, while classifier probability/reward/margin metadata are not bitwise identical. This is cached CPU decision replay, not an end-to-end or FPS claim."
+}
