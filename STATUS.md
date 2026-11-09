@@ -1,6 +1,6 @@
 # 当前状态与实验入口
 
-- **用户指定唯一交付候选为原三通道 `CHANNEL_TABLE`（2026-11-09）**。[交付包与部署说明](experiments/20261109_visual_external_gate/channel_platform.md)。入口 `participant.table_guard_v001.channel_solution:Solution`，使用原121段部署权重，包SHA256已复核。视觉短名单、分层判断及其它后续试验仅归档；`MASKED_TABLE`为历史对照，退出当前候选名单。平台联合自测与正式提交待执行。
+- **队长号已部署唯一交付候选原三通道 `CHANNEL_TABLE`，公开联合自测通过（2026-11-10）**。[验收记录](experiments/20261110_captain_channel_selftest/实验记录.md) · [交付包与部署说明](experiments/20261109_visual_external_gate/channel_platform.md)。乒乓球15段2,109帧，62.9 FPS，公开本地复算88.31分；篮球官方原版2段1,500帧；两任务零格式错误，联合退出0。镜像上传及作品测评由用户操作。视觉短名单、分层判断及其余后续试验仅归档，`MASKED_TABLE`为历史对照。
 
 - **接触分层和长轨迹补漏收束（2026-11-09）** [实验记录](experiments/20261109_contact_evidence_extension/实验记录.md)。121来源留出，普通／分层加20维轨迹均未恢复原漏检，普通严格F1 86.71%（同配方86.58%，多去2FP）。独立轨迹补点最保守档新增4TP、85FP，严格F1降至81.65%。桌框只做诊断。原三通道继续交付，154拟合暂停，无实机任务。
 
