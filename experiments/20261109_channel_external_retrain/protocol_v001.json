@@ -1,0 +1,31 @@
+{
+  "schema": "channel_external_dense_retrain.v1",
+  "question": "Does additional external event supervision improve the existing CHANNEL_TABLE pipeline across source groups?",
+  "base_entrypoint": "participant.table_guard_v001.channel_solution:Solution",
+  "arms": {
+    "A": "Existing full121 CHANNEL_TABLE dense deployment checkpoint with verified original fit receipt",
+    "B": "Same architecture and fit budget with 25% of table-contact training slots reserved for eligible external source groups"
+  },
+  "fixed": {
+    "dense_initializer_seed": 20261103,
+    "epochs": 80,
+    "optimizer_steps": 1520,
+    "normalization": "original full121 bytes",
+    "model_selection": "last epoch, fixed before evaluation",
+    "runtime": "same frozen three-channel ball detector, P1 capture, window head, gap model, table guard and rules"
+  },
+  "external_data": {
+    "annotation_version": "external_mixed_ai_human_reference_130_v006",
+    "scope": "Use camera-screened clips from training match groups as time-only positive supervision; hold out 12 whole source groups before inspecting any new outputs",
+    "events": "Ordinary safe table contact with at least one legal original candidate in the original closed frame interval. Exclude unknown and unsupported rows and remove known duplicated physical events.",
+    "background_and_racket_hit": "Existing 121 supervision only",
+    "coordinates": "External estimated XY is outside this training objective",
+    "formally_submittable": "External-data contest eligibility still to be confirmed before use in a submission"
+  },
+  "evaluation": {
+    "external_holdout": "Same frozen A/B on held-out matches, compare time and estimated spatial reference by source. Prior exposure reported.",
+    "confirmation33": "One fixed A/B evaluation after sealing both weights and runtime, strict and 40ms temporal scoring. User authorized with the current plan.",
+    "public15": "Frozen same-engine paired GPU run, official-compatible three-view spatial/time score, output completeness, inference FPS and preparation time",
+    "decision": "Assess TP/FP/FN, event changes, source breadth and genuine full-run costs jointly. No iteration or model selection based on 33, no claims of hidden score."
+  }
+}
