@@ -1,0 +1,77 @@
+{
+  "source": "exec_command/write_stdin tool result e3cf81",
+  "exit_code": 0,
+  "capture_scope": "Aggregates, profiles, logged timings and the five longest videos emitted to tool console. The full per-video JSON was redirected to the command sandbox temp and was not retained in the workspace.",
+  "totals": {
+    "frames": 19778,
+    "candidates": 17559,
+    "original_seconds": 60.77725769998506,
+    "local_seconds": 17.483602200067253,
+    "videos": 121,
+    "improvement_ms_per_frame": 2.1889804580805845
+  },
+  "profiles_on_longest_three": {
+    "original": {
+      "total_profiled_seconds": 63.84426880000003,
+      "_nearest_slot": {
+        "calls": 1646219,
+        "self_seconds": 11.989367900000001,
+        "cumulative_seconds": 15.5140212
+      },
+      "extract_candidate": {
+        "calls": 2217,
+        "self_seconds": 18.4011268,
+        "cumulative_seconds": 59.946952
+      }
+    },
+    "local": {
+      "total_profiled_seconds": 8.914389600000002,
+      "_nearest_slot": {
+        "calls": 64673,
+        "self_seconds": 0.5618786,
+        "cumulative_seconds": 0.7328300000000001
+      },
+      "extract_candidate": {
+        "calls": 2217,
+        "self_seconds": 1.7251829,
+        "cumulative_seconds": 4.6683465
+      }
+    }
+  },
+  "logged": {
+    "public15/A1": {
+      "videos": 15,
+      "frames": 2109,
+      "inference_seconds": 40.21999999999999,
+      "decode_seconds": 13.389999999999999,
+      "solution_seconds": 25.43,
+      "total_event_decision_seconds": 1.6375921082217246,
+      "decision_ms_per_frame": 0.7764780029500828
+    },
+    "public15/A2": {
+      "videos": 15,
+      "frames": 2109,
+      "inference_seconds": 40.6,
+      "decode_seconds": 13.190000000000001,
+      "solution_seconds": 25.880000000000003,
+      "total_event_decision_seconds": 1.6427693655714393,
+      "decision_ms_per_frame": 0.7789328428503742
+    },
+    "external_holdout/A": {
+      "videos": 32,
+      "frames": 3960,
+      "inference_seconds": 75.64,
+      "decode_seconds": 25.919999999999998,
+      "solution_seconds": 46.73,
+      "total_event_decision_seconds": 2.8117106140125543,
+      "decision_ms_per_frame": 0.7100279328314532
+    }
+  },
+  "longest_five": [
+    {"video_id": "05_001", "frames": 839, "candidates": 786, "original_seconds": 6.0133774999994785, "local_seconds": 0.6663236000022152},
+    {"video_id": "20_001", "frames": 749, "candidates": 733, "original_seconds": 5.081898199990974, "local_seconds": 0.794916099999682},
+    {"video_id": "22_001", "frames": 702, "candidates": 698, "original_seconds": 4.642260799999349, "local_seconds": 0.7177005999983521},
+    {"video_id": "17_001", "frames": 693, "candidates": 646, "original_seconds": 4.065267500001937, "local_seconds": 0.633818499991321},
+    {"video_id": "18_007", "frames": 469, "candidates": 437, "original_seconds": 2.0277599999972153, "local_seconds": 0.4024158999964129}
+  ]
+}

@@ -1,0 +1,61 @@
+diff --git a/participant/pingpang/participant/channel_adaptation_v001/inputs.py b/participant/pingpang/participant/channel_adaptation_v001/inputs.py
+--- a/participant/pingpang/participant/channel_adaptation_v001/inputs.py
++++ b/participant/pingpang/participant/channel_adaptation_v001/inputs.py
+@@ -4,12 +4,18 @@
+ missingness controls proposal support; enriched observations supply trajectory
+ features. They are two views of the same video, not independent examples.
+ """
++from bisect import bisect_left, bisect_right
+ from copy import deepcopy
+ import numpy as np
+ 
+ from participant.dense_context_v001.candidates import build_pool, DENSE_SOURCE
+ from participant.event_decision_v001.candidates import _observation_index
+-from participant.event_decision_v001.native_features import extract_candidate
++from participant.event_decision_v001.native_features import (
++    MAX_SLOT_DISTANCE_SECONDS,
++    TARGET_OFFSETS_SECONDS,
++    TIME_EPSILON_SECONDS,
++    extract_candidate,
++)
+ from participant.event_decision_v001.trajectory_features import augment
+ from participant.event_window_v001.windows import build_windows
+ 
+@@ -17,15 +23,28 @@
+ def _features(video, observations, pool):
+     if not pool:
+         return np.empty((0, 15, 23)), np.empty((0, 44))
+-    observed = [dict(frame_id=o['native_frame'], pts=o['native_pts_seconds'], **o['detection'])
+-                for o in observations if not o['center_is_padding'] and o['detection'] is not None]
+-    features = [extract_candidate(observed, c['native_frame'], video['pts_seconds'],
+-                                  video['width'], video['height']) for c in pool]
+-    if any(f['status_2d'] != 'available' for f in features):
+-        raise ValueError('Candidate must have an exact observation in its own view')
+-    sequence = np.asarray([f['sequence_2d'] for f in features], dtype=np.float64)
+-    summary = np.asarray([f['summary_2d'] for f in features], dtype=np.float64)
+-    return sequence, augment(sequence, summary)
++
++    # Both complete streams were validated by _observation_index above this call.
++    times = [float(t) for t in video['pts_seconds']]
++    points = [row['detection'] for row in observations[1:]]
++    radius = max(map(abs, TARGET_OFFSETS_SECONDS)) + MAX_SLOT_DISTANCE_SECONDS + TIME_EPSILON_SECONDS
++    sequence, summary = [], []
++    for candidate in pool:
++        center = candidate['native_frame']
++        timestamp = times[center]
++        # One extra clock entry on each side keeps rounded bounds conservative.
++        first = max(0, bisect_left(times, timestamp - radius) - 1)
++        stop = min(len(times), bisect_right(times, timestamp + radius) + 1)
++        observed = [dict(frame_id=local_frame, pts=times[first + local_frame], **point)
++                    for local_frame, point in enumerate(points[first:stop]) if point is not None]
++        result = extract_candidate(observed, center - first, times[first:stop],
++                                   video['width'], video['height'])
++        if result['status_2d'] != 'available':
++            raise ValueError('Candidate must have an exact observation in its own view')
++        sequence.append(result['sequence_2d'])
++        summary.append(result['summary_2d'])
++    sequence = np.asarray(sequence, dtype=np.float64)
++    return sequence, augment(sequence, np.asarray(summary, dtype=np.float64))
+ 
+ 
+ def build_view_inputs(video, original_observations, augmented_observations, anchors, *, view):

@@ -1,0 +1,14 @@
+{
+  "schema": "contact_visual_evidence.v1",
+  "question": "Can directly supervised local video evidence improve the existing three-channel dense decisions across source groups?",
+  "base": "Frozen CHANNEL_TABLE development121 source-held-out outputs, dense and window weights, original candidate pool, gap and table selection",
+  "new_evidence": "Original RGB near and context crops, each with a single shared center across real times near -80, 0 and +80 ms. Feed actual timestamp offsets and frame availability to a new compact supervised visual head.",
+  "training_scope": "Only the frozen development121 augmented view, using existing legal touch/hit interval bags and known background. Source-held-out by existing 10 source folds. No existing checkpoint is refitted.",
+  "arms": {
+    "A": "Original CHANNEL_TABLE score and final event replay",
+    "B": "Equal-weight mean of the dense and image head log probabilities, normalized on each candidate with available visual evidence, before the original dense selector. All other branches and post-processing are shared."
+  },
+  "fusion": {"minimum_probability": 1e-8, "visual_weight": 0.5, "trajectory_weight": 0.5},
+  "evaluation": "Full pipeline time-only development replay. Require control equivalence in candidate ID/frame/PTS/XY and strict score. Report TP/FP/FN, event gains/losses, and all ten groups. No weight/threshold search, protected33, external130, public15 tuning, coordinate claims or full-run FPS claims from cache.",
+  "decision": "Use a single source-held-out result to decide whether there is meaningful cross-source benefit worth a deployment and cost test. Interpret regressions at original WINDOW/GAP/TABLE stages separately."
+}
