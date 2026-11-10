@@ -1,0 +1,633 @@
+{
+  "completed_utc": "2026-11-10T07:22:57.604423+00:00",
+  "decision": "Do not adopt or fit154 this fixed adapted visual recipe",
+  "main_retained": "CHANNEL_TABLE_FINAL154_V001",
+  "batch": {
+    "started_utc": "2026-11-10T07:12:45.837309+00:00",
+    "ended_utc": "2026-11-10T07:15:37.540565+00:00",
+    "wall_seconds": 171.7035069258418,
+    "processes": {
+      "extraction": {
+        "exit_code": 0,
+        "pid": 92882,
+        "process_wall_seconds": 108.74704281287268,
+        "stop_reason": null,
+        "resource_observed_peaks": {
+          "sample_interval_seconds": 1,
+          "samples": 107,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1450.65625,
+          "device_memory_used_mb_peak": 732.0,
+          "device_gpu_utilization_percent_peak": 1.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        }
+      },
+      "training": {
+        "exit_code": 0,
+        "pid": 377143,
+        "process_wall_seconds": 59.10339445108548,
+        "stop_reason": null,
+        "resource_observed_peaks": {
+          "sample_interval_seconds": 1,
+          "samples": 58,
+          "physical_gpu_device": 0,
+          "process_tree_rss_mb_peak": 1703.578125,
+          "device_memory_used_mb_peak": 1656.0,
+          "device_gpu_utilization_percent_peak": 85.0,
+          "scope": "Observed samples on physical GPU 0; device-wide GPU, not exact process allocation peak"
+        }
+      }
+    },
+    "training_runs": 10,
+    "epochs_per_run": 16,
+    "optimizer_steps": 3600,
+    "fits_seconds": 54.07621895102784
+  },
+  "comparisons": {
+    "strict": {
+      "before": {
+        "metrics": {
+          "tp": 601,
+          "fp": 112,
+          "fn": 79,
+          "precision": 0.8429172510518934,
+          "recall": 0.8838235294117647,
+          "f1": 0.8628858578607322
+        },
+        "source_macro_f1": 0.8697690423215146,
+        "sources": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 159,
+            "fp": 44,
+            "fn": 16,
+            "f1": 0.8412698412698413
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 78,
+            "fp": 19,
+            "fn": 16,
+            "f1": 0.8167539267015707
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 38,
+            "fp": 0,
+            "fn": 6,
+            "f1": 0.926829268292683
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 102,
+            "fp": 25,
+            "fn": 20,
+            "f1": 0.8192771084337349
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 27,
+            "fp": 6,
+            "fn": 8,
+            "f1": 0.7941176470588235
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 8,
+            "fn": 1,
+            "f1": 0.8615384615384616
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 84,
+            "fp": 4,
+            "fn": 3,
+            "f1": 0.96
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 17,
+            "fp": 4,
+            "fn": 5,
+            "f1": 0.7906976744186046
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 22,
+            "fp": 2,
+            "fn": 3,
+            "f1": 0.8979591836734694
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.989247311827957
+          }
+        ],
+        "total_predictions": 774
+      },
+      "after": {
+        "metrics": {
+          "tp": 587,
+          "fp": 83,
+          "fn": 93,
+          "precision": 0.8761194029850746,
+          "recall": 0.8632352941176471,
+          "f1": 0.8696296296296296
+        },
+        "source_macro_f1": 0.8677802357166353,
+        "sources": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 160,
+            "fp": 37,
+            "fn": 15,
+            "f1": 0.8602150537634409
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 72,
+            "fp": 12,
+            "fn": 22,
+            "f1": 0.8089887640449438
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 36,
+            "fp": 0,
+            "fn": 8,
+            "f1": 0.9
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 101,
+            "fp": 19,
+            "fn": 21,
+            "f1": 0.8347107438016529
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 23,
+            "fp": 2,
+            "fn": 12,
+            "f1": 0.7666666666666667
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 5,
+            "fn": 1,
+            "f1": 0.9032258064516129
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 84,
+            "fp": 3,
+            "fn": 3,
+            "f1": 0.9655172413793104
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 15,
+            "fp": 2,
+            "fn": 7,
+            "f1": 0.7692307692307693
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 22,
+            "fp": 3,
+            "fn": 3,
+            "f1": 0.88
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.989247311827957
+          }
+        ],
+        "total_predictions": 721
+      },
+      "difference": {
+        "recovered_event_ids": [
+          "REUSE_07_007_E0016_B09",
+          "REUSE_14_006_E0016_B09"
+        ],
+        "lost_event_ids": [
+          "REUSE_01_001_E0002_B02",
+          "REUSE_01_002_E0002_B02",
+          "REUSE_01_002_E0006_B04",
+          "REUSE_01_003_E0002_B02",
+          "REUSE_05_001_E0070_B36",
+          "REUSE_05_001_E0076_B39",
+          "REUSE_07_007_E0008_B05",
+          "REUSE_08_005_E0002_B02",
+          "REUSE_10_002_E0002_B02",
+          "REUSE_10_005_E0001_B01",
+          "REUSE_10_006_E0001_B01",
+          "REUSE_10_007_E0016_B09",
+          "REUSE_15_007_E0002_B02",
+          "REUSE_15_007_E0004_B03",
+          "REUSE_19_005_E0005_B04",
+          "REUSE_19_007_E0005_B04"
+        ],
+        "delta": {
+          "tp": -14,
+          "fp": -29,
+          "fn": 14,
+          "f1": 0.0067437717688974
+        },
+        "recovered": 2,
+        "lost": 16
+      }
+    },
+    "40ms": {
+      "before": {
+        "metrics": {
+          "tp": 622,
+          "fp": 81,
+          "fn": 58,
+          "precision": 0.8847795163584637,
+          "recall": 0.9147058823529411,
+          "f1": 0.8994938539407086
+        },
+        "source_macro_f1": 0.9008516382889681,
+        "sources": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 166,
+            "fp": 34,
+            "fn": 9,
+            "f1": 0.8853333333333333
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 81,
+            "fp": 16,
+            "fn": 13,
+            "f1": 0.8481675392670157
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 38,
+            "fp": 0,
+            "fn": 6,
+            "f1": 0.926829268292683
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 107,
+            "fp": 16,
+            "fn": 15,
+            "f1": 0.8734693877551021
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 29,
+            "fp": 4,
+            "fn": 6,
+            "f1": 0.8529411764705882
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 29,
+            "fp": 7,
+            "fn": 0,
+            "f1": 0.8923076923076924
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 87,
+            "fp": 1,
+            "fn": 0,
+            "f1": 0.9942857142857143
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 17,
+            "fp": 2,
+            "fn": 5,
+            "f1": 0.8292682926829268
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 22,
+            "fp": 1,
+            "fn": 3,
+            "f1": 0.9166666666666666
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.989247311827957
+          }
+        ],
+        "total_predictions": 774
+      },
+      "after": {
+        "metrics": {
+          "tp": 603,
+          "fp": 61,
+          "fn": 77,
+          "precision": 0.9081325301204819,
+          "recall": 0.8867647058823529,
+          "f1": 0.8973214285714286
+        },
+        "source_macro_f1": 0.8883371022399877,
+        "sources": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "tp": 166,
+            "fp": 30,
+            "fn": 9,
+            "f1": 0.894878706199461
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "tp": 74,
+            "fp": 10,
+            "fn": 20,
+            "f1": 0.8314606741573034
+          },
+          {
+            "camera_family": "family_05",
+            "tp": 36,
+            "fp": 0,
+            "fn": 8,
+            "f1": 0.9
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "tp": 105,
+            "fp": 12,
+            "fn": 17,
+            "f1": 0.8786610878661087
+          },
+          {
+            "camera_family": "family_10",
+            "tp": 24,
+            "fp": 1,
+            "fn": 11,
+            "f1": 0.8
+          },
+          {
+            "camera_family": "family_13",
+            "tp": 28,
+            "fp": 5,
+            "fn": 1,
+            "f1": 0.9032258064516129
+          },
+          {
+            "camera_family": "family_17_20",
+            "tp": 87,
+            "fp": 0,
+            "fn": 0,
+            "f1": 1.0
+          },
+          {
+            "camera_family": "family_19",
+            "tp": 15,
+            "fp": 2,
+            "fn": 7,
+            "f1": 0.7692307692307693
+          },
+          {
+            "camera_family": "family_21",
+            "tp": 22,
+            "fp": 1,
+            "fn": 3,
+            "f1": 0.9166666666666666
+          },
+          {
+            "camera_family": "family_22",
+            "tp": 46,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.989247311827957
+          }
+        ],
+        "total_predictions": 721
+      },
+      "difference": {
+        "recovered_event_ids": [],
+        "lost_event_ids": [
+          "REUSE_01_001_E0002_B02",
+          "REUSE_01_002_E0002_B02",
+          "REUSE_01_002_E0006_B04",
+          "REUSE_01_003_E0002_B02",
+          "REUSE_05_001_E0070_B36",
+          "REUSE_05_001_E0076_B39",
+          "REUSE_07_007_E0008_B05",
+          "REUSE_08_005_E0002_B02",
+          "REUSE_10_002_E0002_B02",
+          "REUSE_10_005_E0001_B01",
+          "REUSE_10_006_E0001_B01",
+          "REUSE_10_006_E0006_B04",
+          "REUSE_10_007_E0016_B09",
+          "REUSE_13_004_E0004_B03",
+          "REUSE_15_005_E0001_B01",
+          "REUSE_15_007_E0002_B02",
+          "REUSE_15_007_E0004_B03",
+          "REUSE_19_005_E0005_B04",
+          "REUSE_19_007_E0005_B04"
+        ],
+        "delta": {
+          "tp": -19,
+          "fp": -20,
+          "fn": 19,
+          "f1": -0.0021724253692799733
+        },
+        "recovered": 0,
+        "lost": 19
+      }
+    }
+  },
+  "source_directions": {
+    "strict": {
+      "improved": 4,
+      "worse": 5,
+      "tied": 1
+    },
+    "40ms": {
+      "improved": 4,
+      "worse": 4,
+      "tied": 2
+    }
+  },
+  "historical_tiny_visual_strict": {
+    "metrics": {
+      "tp": 598,
+      "fp": 90,
+      "fn": 82,
+      "precision": 0.8691860465116279,
+      "recall": 0.8794117647058823,
+      "f1": 0.8742690058479532
+    },
+    "source_macro_f1": 0.877443248740273,
+    "sources": [
+      {
+        "camera_family": "family_00_14_18_23_24",
+        "tp": 160,
+        "fp": 37,
+        "fn": 15,
+        "f1": 0.8602150537634409
+      },
+      {
+        "camera_family": "family_01_15_16",
+        "tp": 78,
+        "fp": 14,
+        "fn": 16,
+        "f1": 0.8387096774193549
+      },
+      {
+        "camera_family": "family_05",
+        "tp": 38,
+        "fp": 0,
+        "fn": 6,
+        "f1": 0.926829268292683
+      },
+      {
+        "camera_family": "family_06_07_08_12",
+        "tp": 100,
+        "fp": 21,
+        "fn": 22,
+        "f1": 0.823045267489712
+      },
+      {
+        "camera_family": "family_10",
+        "tp": 27,
+        "fp": 5,
+        "fn": 8,
+        "f1": 0.8059701492537313
+      },
+      {
+        "camera_family": "family_13",
+        "tp": 28,
+        "fp": 5,
+        "fn": 1,
+        "f1": 0.9032258064516129
+      },
+      {
+        "camera_family": "family_17_20",
+        "tp": 84,
+        "fp": 4,
+        "fn": 3,
+        "f1": 0.96
+      },
+      {
+        "camera_family": "family_19",
+        "tp": 15,
+        "fp": 2,
+        "fn": 7,
+        "f1": 0.7692307692307693
+      },
+      {
+        "camera_family": "family_21",
+        "tp": 22,
+        "fp": 2,
+        "fn": 3,
+        "f1": 0.8979591836734694
+      },
+      {
+        "camera_family": "family_22",
+        "tp": 46,
+        "fp": 0,
+        "fn": 1,
+        "f1": 0.989247311827957
+      }
+    ],
+    "total_predictions": 742
+  },
+  "applied_candidates": 3757,
+  "reasons": [
+    "Strict F1 rises 0.67pp through fewer false positives but net14 true positives are lost",
+    "40ms has zero recovered events and19 lost events, F1 declines",
+    "Same shortlist with old32px visual head has11 more TP and7 more FP than the adapted head; old head strict F1 is higher",
+    "No numerical failure, missed folds or incomplete training explains the result; cause of generalization loss is not proven"
+  ],
+  "data": {
+    "development121_only": true,
+    "former33_used": false,
+    "external130_used": false,
+    "public15_used": false,
+    "former33_role": "training-in for main154, absent from this research"
+  },
+  "deployment_fit": false,
+  "full_runtime_fps_measured": false,
+  "server_gpu_empty_at_collection": true,
+  "ssh_closed": true,
+  "cache_returned": false,
+  "model_collection": {
+    "checkpoints": [
+      {
+        "path": "runs/research_v001/training/fold_00/model.pt",
+        "sha256": "b1de8150a14b62fc9a0471d1d57e2c0c1c47b15671f53bdfa6864c9f04e50d2a",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_01/model.pt",
+        "sha256": "5ca869ad4055c14c4887f33367f4b7001a91035fe5887e6c3dc7610f4734c781",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_02/model.pt",
+        "sha256": "780a68b238b60696f1df416e161a8a524cb44765099de6ed3099266c8dc39d26",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_03/model.pt",
+        "sha256": "e2849655014a8a67773d33e8eef47e3cb13d66fab8a7bd8cfe9ee2246a9b8336",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_04/model.pt",
+        "sha256": "cc4815f6df3c14fd0f636206159fef025ac09965258c41c50cec67032f9c0188",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_05/model.pt",
+        "sha256": "25027d2cd386e16bf8df237fb2876eb169293150de90cc9dfc77b28751a8674b",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_06/model.pt",
+        "sha256": "26cb183f6000b9feb94fa0fcad69ccf3b3d64705a9557b98e95db11bf76315c0",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_07/model.pt",
+        "sha256": "dc3ed04496968ac5fa5130f8f08dfb52f11cc3b7d66fe5d16a0c94b2018a0bbf",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_08/model.pt",
+        "sha256": "c7b87f2057446009cab8d69f58da0e429df4430b97e477942e3d9a44a1072d90",
+        "bytes": 3908554
+      },
+      {
+        "path": "runs/research_v001/training/fold_09/model.pt",
+        "sha256": "60a549fbbf83d845048bcb2175fbbc1f12afb00f4115d145abce537efea77c1a",
+        "bytes": 3908554
+      }
+    ],
+    "model_count": 10,
+    "cache_returned": false,
+    "batch_completed": true,
+    "launcher_exit_code": 0
+  },
+  "input_sha256": {
+    "experiments/20261110_adapted_visual_contact/runs/server_full_runtime_v001/collection_20261110T071819061827Z/extracted/runs/research_v001/batch_receipt.json": "62ed8af1f64f64cb765ce36876022128542d5f2988783ef2d6a8bf18badf6b16",
+    "experiments/20261110_adapted_visual_contact/runs/server_full_runtime_v001/collection_20261110T071819061827Z/extracted/runs/research_v001/training/run_status.json": "32f19ec7cccad6777f00276ba6d24159e84eb0351b44c12132be5153db0fd1cc",
+    "experiments/20261110_adapted_visual_contact/runs/server_full_runtime_v001/collection_20261110T071819061827Z/extracted/runs/research_v001/training/probabilities_by_video.json": "d9b5d7c2665810ce2ec95a9ff040ec496380ef557bf5cb81e755c75ecb3b82ca",
+    "experiments/20261110_adapted_visual_contact/runs/server_full_runtime_v001/collection_20261110T071819061827Z/extracted/runs/research_v001/extraction/receipt.json": "fe2669c4158da09df93b3f0725ba48fa678515ebc27f4d858b74f486fc585be2",
+    "experiments/20261110_adapted_visual_contact/runs/replay_v001/prediction_seal.json": "b5c98ccd138883e339eba4320f447b14bbd1e79abbe021f0ca4b7e1929b62790",
+    "experiments/20261110_adapted_visual_contact/runs/replay_v001/summary.json": "03dcd9293fb09fa4876b210bad0544b1b4be7b5f68a918ea6bbd5f2174e0de53"
+  }
+}
