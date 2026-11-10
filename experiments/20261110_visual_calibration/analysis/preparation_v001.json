@@ -1,0 +1,93 @@
+{
+  "prepared_utc": "2026-11-10T08:05:40.875417+00:00",
+  "real_visual_fits": 0,
+  "real_scalar_fits": 0,
+  "ssh": false,
+  "plan_sha256": "6574fa4165be981e1fea7b9b8ca0281808f85600973d95dcb12757c1f78ec012",
+  "protocol_sha256": "2c4643aedfa2d30803379e82fc2022d11bb5871c88984c367007f2c5f996e8d2",
+  "expected": {
+    "visual_training_runs": 30,
+    "calibration_fits": 10,
+    "outer_models_reused": 10,
+    "outer_heldout_videos": 121,
+    "candidates": 17559,
+    "epochs_per_visual_fit": 16
+  },
+  "optimizer_steps": 7264,
+  "historical_control_videos": 121,
+  "historical_applied_candidates": 3757,
+  "algebra_check": {
+    "completed": true,
+    "real_fits": 0,
+    "neural_forwards": 0,
+    "server_connections": 0,
+    "random_candidates": 256,
+    "checks": [
+      "a0_exact_dense_identity",
+      "a1_exact_historical_fusion",
+      "fixed_geometric_identity",
+      "scale_formula_equivalence",
+      "old_neutral_nonidentity_demonstrated",
+      "tiny_raw_probability_preserved_until_calibration"
+    ],
+    "source_sha256": "2338f0d12245518ea2fd623c3e139f806aa6b2f09d899b741cbd7c7787042626"
+  },
+  "training_algebra_check": {
+    "completed": true,
+    "scope": "random algebra/gradient and synthetic grouping only",
+    "visual_training_runs": 0,
+    "calibration_fits": 0,
+    "server_connections": 0,
+    "maximum_loss_difference": 2.220446049250313e-16,
+    "gradient_absolute_difference": 1.0057177313171906e-10,
+    "checks": [
+      "original_bag_loss_equivalent",
+      "analytic_vs_finite_difference_gradient",
+      "a0_uniform",
+      "a1_raw_up_to_fixed_floor",
+      "runtime_calibration_exact",
+      "stable_three_source_bins"
+    ],
+    "training_source_sha256": "e1145393b7667ada8aae1c5cee81d8202281679ef53489d0e12e5faaa26e0fd3",
+    "preparation_source_sha256": "6f6a0ffd97c486dd7c68a0fe6a9eabffd63c759d8b84a05bcdb14290674c74c0",
+    "runtime_helper_sha256": "2338f0d12245518ea2fd623c3e139f806aa6b2f09d899b741cbd7c7787042626"
+  },
+  "packet": {
+    "server_base": "/mnt/storage/experiments/20261110_visual_calibration/server_batches/research_v001",
+    "timeout_seconds": 0,
+    "verify_command": [
+      "python",
+      "-B",
+      "code/calibration_packet.py",
+      "--bundle-root",
+      "."
+    ],
+    "execute_command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/calibration_packet.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/research_v001"
+    ],
+    "status_paths": [
+      "runs/research_v001/batch_receipt.json",
+      "runs/research_v001/training/run_status.json"
+    ],
+    "archive_local_path": "experiments/20261110_visual_calibration/runs/packet_v001/visual_calibration_v001.zip",
+    "archive_bytes": 52122,
+    "archive_sha256": "df868b53d7ae2c8af85b41e9f1a3c7742d6dfd9c89cac32132a815fd3adde4cc"
+  },
+  "server_cache_current_existence_verified": false,
+  "review": "Independent review found no blocking issue; review solver success separately and verify stage behavior after collection",
+  "source_sha256": {
+    "experiments/20261110_visual_calibration/code/calibration_packet.py": "08a9d38058491d798789cbb8ec5ed1cd2239c5094b8e001b2d8e8bb067dcf966",
+    "experiments/20261110_visual_calibration/code/check_calibration.py": "e4998f8883eef7b38732af492cc2a84d1db636007780e55bf9888002cd970962",
+    "experiments/20261110_visual_calibration/code/prepare_nested_plan.py": "6f6a0ffd97c486dd7c68a0fe6a9eabffd63c759d8b84a05bcdb14290674c74c0",
+    "experiments/20261110_visual_calibration/code/replay_calibration.py": "e6597fb53033a60bd50b52072bbe04575741f5704a7389c5dd515a109589d956",
+    "experiments/20261110_visual_calibration/code/train_nested_visual.py": "e1145393b7667ada8aae1c5cee81d8202281679ef53489d0e12e5faaa26e0fd3",
+    "experiments/20261110_visual_calibration/versions/v001/participant/pingpang/participant/visual_calibration_v001/calibration.py": "2338f0d12245518ea2fd623c3e139f806aa6b2f09d899b741cbd7c7787042626"
+  }
+}
