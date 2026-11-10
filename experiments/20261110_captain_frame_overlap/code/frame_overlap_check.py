@@ -16,6 +16,7 @@ PYTHON = '/opt/conda/envs/conda_env/bin/python3'
 A = 'participant.visual_calibration_v001.solution:Solution'
 B = 'participant.visual_overlap_v001:Solution'
 MODULE = 'visual_overlap_v001.py'
+SUPPORT = ()
 MARKER = 'frame_overlap'
 ARMS = [('A1', A), ('B1', B), ('B2', B), ('A2', A)]
 
@@ -36,7 +37,10 @@ def benchmark():
 
     runtime = run / 'pingpang'
     shutil.copytree('/participant/pingpang', runtime, copy_function=os.link, symlinks=True)
-    shutil.copy2(run / MODULE, runtime / 'participant' / MODULE)
+    for name in (MODULE, *SUPPORT):
+        target = runtime / 'participant' / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(run / name, target)
     previous = stage / 'runs/selftest_warm_v002/output/pingpang'
     cache = previous / 'trt_cache'
     engines = {p.relative_to(cache): sha(p) for p in cache.rglob('*.engine')}
@@ -59,9 +63,12 @@ def benchmark():
                 and status['timing']['engine_build_sec'] == 0
                 and all(sha(output / 'trt_cache' / p) == h for p, h in engines.items()), f'{label} engine changed')
         require((MARKER in status['solution_info']) == (entry == B), f'{label} loaded wrong entry')
+        if SUPPORT:
+            require('native_window_features' in status['solution_info'], f'{label} missing native-window fast path')
         predictions = sha(output / 'predictions.jsonl')
         results.append(dict(label=label, performance=status['performance'], predictions=predictions))
         save(run / 'comparison.json', dict(results=results, baseline=baseline, candidate_sha256=sha(run / MODULE),
+            support_sha256={name: sha(run / name) for name in SUPPORT},
             engines={str(p): h for p, h in engines.items()}))
         print(label, status['performance']['infer_fps'], 'FPS', 'same predictions' if predictions == baseline else 'predictions differ', flush=True)
     verify_tree(doc, deployed=True)
@@ -74,7 +81,7 @@ def connect():
 
     exp = Path(__file__).resolve().parents[1]
     root = exp.parents[1]
-    module = root / 'participant/pingpang/participant' / MODULE
+    module_dir = root / 'participant/pingpang/participant'
     with paramiko.SSHClient() as client:
         client.load_system_host_keys(str(Path.home() / '.ssh/known_hosts'))
         client.set_missing_host_key_policy(paramiko.RejectPolicy())
@@ -91,11 +98,13 @@ def connect():
             return result
 
         ssh('mkdir ' + shlex.quote(str(RUN)))
+        for directory in sorted({str((RUN / name).parent) for name in SUPPORT} - {str(RUN)}):
+            ssh('mkdir -p ' + shlex.quote(directory))
         with client.open_sftp() as sftp:
-            sftp.put(str(module), str(RUN / MODULE))
+            for name in (MODULE, *SUPPORT):
+                sftp.put(str(module_dir / name), str(RUN / name))
             sftp.put(__file__, str(RUN / Path(__file__).name))
-        command = shlex.join([PYTHON, '-u', '-B', str(RUN / Path(__file__).name), '--remote',
-                              *(['--cv-threads'] if MARKER == 'opencv_thread_limit' else [])])
+        command = shlex.join([PYTHON, '-u', '-B', str(RUN / Path(__file__).name), '--remote', *sys.argv[1:]])
         launch = f'cd {shlex.quote(str(RUN))} || exit 1; nohup bash -c {shlex.quote(command + "; echo $? > exit_code.txt")} > batch.log 2>&1 < /dev/null & echo $! > pid.txt'
         ssh(launch)
         print(f'队长号验证已启动，共 {len(ARMS)} 次公开集运行。', flush=True)
@@ -124,16 +133,32 @@ def connect():
 
 
 def main():
-    global RUN, B, MODULE, MARKER, ARMS
+    global RUN, B, MODULE, SUPPORT, MARKER, ARMS
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--remote', action='store_true')
-    parser.add_argument('--cv-threads', action='store_true')
+    variants = parser.add_mutually_exclusive_group()
+    variants.add_argument('--cv-threads', action='store_true')
+    variants.add_argument('--fast-cpu', action='store_true')
+    variants.add_argument('--combined', action='store_true')
     args = parser.parse_args()
     if args.cv_threads:
         RUN = STAGE / 'runs/cv_threads_v001'
         B = 'participant.visual_cv_threads_v001:Solution'
         MODULE = 'visual_cv_threads_v001.py'
         MARKER = 'opencv_thread_limit'
+        ARMS = [('B1', B), ('B2', B)]
+    elif args.fast_cpu or args.combined:
+        if args.combined:
+            RUN = STAGE / 'runs/fast_combined_v002'
+            B = 'participant.visual_fast_v002:Solution'
+            MODULE = 'visual_fast_v002.py'
+            SUPPORT = ('visual_fast_cpu_v001.py', 'visual_native_window_v001/solution.py',
+                       'visual_native_window_v001/features.py')
+        else:
+            RUN = STAGE / 'runs/fast_cpu_v001'
+            B = 'participant.visual_fast_cpu_v001:Solution'
+            MODULE = 'visual_fast_cpu_v001.py'
+        MARKER = 'cpu_fast_path'
         ARMS = [('B1', B), ('B2', B)]
     if args.remote:
         benchmark()
