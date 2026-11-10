@@ -1,0 +1,117 @@
+{
+  "decision": "close_roi_without_deployment",
+  "main_retained": "VISUAL_CALIBRATED_SCALE_AWARE_FINAL154_V001",
+  "scope": "121 source-held-out CHANNEL mechanism screen, not final154 and not visual-calibration combination",
+  "new_training_runs": 0,
+  "server_wall_seconds": 132.720151041,
+  "model_calls_with_warmup": 1975,
+  "repair_counts": {
+    "FULL_COMPONENT_TRACK": {
+      "segments": 447,
+      "accepted_segments": 0,
+      "edited_frames": 0,
+      "reasons": {
+        "endpoint_not_uniquely_reconfirmed": 225,
+        "missing_consensus_frame": 222
+      }
+    },
+    "ROI_COMPONENT_TRACK": {
+      "segments": 447,
+      "accepted_segments": 21,
+      "edited_frames": 24,
+      "reasons": {
+        "endpoint_not_uniquely_reconfirmed": 343,
+        "missing_consensus_frame": 82,
+        "unique_endpoint_anchored_path": 21,
+        "no_complete_path": 1
+      }
+    }
+  },
+  "metrics": {
+    "strict": {
+      "before": {
+        "tp": 601,
+        "fp": 112,
+        "fn": 79,
+        "precision": 0.8429172510518934,
+        "recall": 0.8838235294117647,
+        "f1": 0.8628858578607322
+      },
+      "after": {
+        "tp": 602,
+        "fp": 112,
+        "fn": 78,
+        "precision": 0.8431372549019608,
+        "recall": 0.8852941176470588,
+        "f1": 0.8637015781922525
+      },
+      "source_macro_before": 0.8697690423215146,
+      "source_macro_after": 0.8690577810672757,
+      "difference": {
+        "recovered_event_ids": [
+          "REUSE_01_007_E0016_B09",
+          "REUSE_12_001_E0002_B02"
+        ],
+        "lost_event_ids": [
+          "REUSE_10_003_E0006_B04"
+        ],
+        "delta": {
+          "tp": 1,
+          "fp": 0,
+          "fn": -1,
+          "f1": 0.0008157203315202199
+        },
+        "recovered": 2,
+        "lost": 1
+      }
+    },
+    "40ms": {
+      "before": {
+        "tp": 622,
+        "fp": 81,
+        "fn": 58,
+        "precision": 0.8847795163584637,
+        "recall": 0.9147058823529411,
+        "f1": 0.8994938539407086
+      },
+      "after": {
+        "tp": 623,
+        "fp": 81,
+        "fn": 57,
+        "precision": 0.8849431818181818,
+        "recall": 0.9161764705882353,
+        "f1": 0.9002890173410405
+      },
+      "source_macro_before": 0.9008516382889681,
+      "source_macro_after": 0.9001974622073835,
+      "difference": {
+        "recovered_event_ids": [
+          "REUSE_01_007_E0016_B09",
+          "REUSE_12_001_E0002_B02"
+        ],
+        "lost_event_ids": [
+          "REUSE_10_003_E0006_B04"
+        ],
+        "delta": {
+          "tp": 1,
+          "fp": 0,
+          "fn": -1,
+          "f1": 0.0007951634003319219
+        },
+        "recovered": 2,
+        "lost": 1
+      }
+    }
+  },
+  "reason": "Only net1 additional contact among680 with one prior true contact lost; limited benefit does not justify remaining deployment and combined validation work under the user final-budget constraint. No threshold/scale sweep.",
+  "limitations": [
+    "Not tested with current calibrated154 main",
+    "No external130/public15 ROI evaluation or complete inference FPS",
+    "Not evidence that all ROI methods are ineffective"
+  ],
+  "evidence_sha256": {
+    "experiments/20261110_roi_track_rebuild/runs/replay_v001/summary.json": "48351e11f7452d40613ba24e4f4ebaa5e352933a30374c3865af74d0ed3a19c3",
+    "experiments/20261110_roi_track_rebuild/runs/replay_v001/prediction_seal.json": "066591f16c40ebd56a984b9dfb7b3d9857c1668ef042b72bfeba78e59c740aef",
+    "experiments/20261110_roi_track_rebuild/runs/plan_v002/plan.json": "e17d6fa7f9e837271d17cb839e45d14b61ad508b62fe26c2fc244bf6e44ca2cf"
+  }
+}
