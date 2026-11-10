@@ -1,0 +1,47 @@
+{
+  "schema": "sprint_decoding.confirmation33.fixed_result.v1",
+  "date": "2026-11-10",
+  "task": "/root/sprint_geometry",
+  "scope": "User-authorized fixed CHANNEL_TABLE vs BINARY_ONLY evaluation on retained33; no training or parameter adjustment",
+  "run": "runs/pair_v002",
+  "completed": true,
+  "exit_code": 0,
+  "started_utc": "2026-11-10T02:36:33.914837+00:00",
+  "finished_utc": "2026-11-10T02:36:40.101732+00:00",
+  "script_seconds": 6.188069700001506,
+  "videos": 33,
+  "frames": 3912,
+  "candidates": 3082,
+  "predictions_per_arm": 130,
+  "both_arms_identical_frame_pts_xy": true,
+  "original_cpu_reference_frame_pts_xy_and_scores_reproduced": true,
+  "metrics": {
+    "CHANNEL_TABLE": {
+      "strict": {"tp": 92, "fp": 26, "fn": 33, "f1": 0.757201646090535},
+      "40ms": {"tp": 96, "fp": 22, "fn": 29, "f1": 0.7901234567901234}
+    },
+    "BINARY_ONLY": {
+      "strict": {"tp": 92, "fp": 26, "fn": 33, "f1": 0.757201646090535},
+      "40ms": {"tp": 96, "fp": 22, "fn": 29, "f1": 0.7901234567901234}
+    }
+  },
+  "prediction_sha256": {
+    "CHANNEL_TABLE": "8829081837779cc3591e85d3864f4ad01c3c895e41ec580c31a7cdbdb49256af",
+    "BINARY_ONLY": "f062cbb7924845662e9bbeb63e1312dfc1640f41f71fd56dec3acf3c70d938ba"
+  },
+  "freeze_sha256": "006b4114320a31181d2af4659af71ed288fc749740587a8177f4a966580b18d9",
+  "prediction_hash_note": "Different internal probability and reward metadata; externally relevant frame/PTS/XY are identical.",
+  "failed_attempt": {
+    "run": "runs/pair_v001",
+    "stage": "Before any prediction sealing or scoring",
+    "reason": "Missing required keyword-only view argument to existing build_view_inputs",
+    "fix": "Pass view='augmented'; no model, selection or scoring change; retain failed artifacts"
+  },
+  "decision": "No strict-F1 improvement on retained33, so this candidate cannot meet the frozen all-three-pool improvement criterion; no additional server run warranted.",
+  "training_runs": 0,
+  "full_video_inference_runs": 0,
+  "public15_used": false,
+  "external130_used": false,
+  "retained33_used_for_development": false,
+  "backend": "Existing CPU ONNX capture plus paired CPU event-head/gap/table replay; not a full inference FPS measurement"
+}

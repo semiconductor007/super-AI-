@@ -1,0 +1,23 @@
+{
+  "schema": "sprint_decoding.v1",
+  "created_date": "2026-11-10",
+  "scope": "development121 existing source-held-out heads only",
+  "question": "Do one final competition and binary touch-vs-all-nontouch decisions improve the complete current CHANNEL_TABLE chain?",
+  "arms": {
+    "CHANNEL_TABLE": "Frozen original chain, exact frame/PTS/XY replay required",
+    "LATE_ONLY": "All dense touch-argmax candidates and all window touch-argmax located nominations compete only once at 80 ms",
+    "BINARY_ONLY": "Keep branch-then-union selection; replace [touch,racket,background] with [touch,racket+background,0] for selection only",
+    "LATE_BINARY": "Combine the two predefined changes"
+  },
+  "constants": {"minimum_separation_seconds": 0.08, "unpruned_selection_epsilon_seconds": 1e-12},
+  "unchanged": ["candidate observations and XY", "both neural heads", "window location logits", "gap head and its original observations", "table guard", "source folds"],
+  "fit_count": 0,
+  "threshold_search": false,
+  "limitations": ["Multiclass probabilities are not verified calibrated", "0.5 is a symmetric binary decision convention, not a theorem about F1 optimality", "Preserving extra nominations can add FP"],
+  "continuation": "Report all three arms, strict and 40ms temporal F1, source deltas and event gains/losses. A clear complete-chain gain may proceed to fixed all-three evaluation; no per-video exceptions or threshold sweep.",
+  "final_acceptance": {"external130": "existing SAFE time+XY F1", "retained33": "existing strict temporal F1; report 40ms alongside", "public15": "same-batch official-contract local total including speed", "rule": "Each primary metric must improve; complete runtime and combination must also pass"},
+  "references": ["https://scikit-learn.org/stable/modules/classification_threshold.html", "https://arxiv.org/abs/1705.02950"],
+  "protected33_used_for_development": false,
+  "external130_used_for_development": false,
+  "public15_used_for_development": false
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "sprint_temporal_protocol.v1",
+  "created_date": "2026-11-10 Asia/Shanghai",
+  "question": "Can a center-conditioned, separately pooled past and future context improve event classification beyond the current unordered mean/max context?",
+  "primary_arm": "temporal_attention",
+  "control_arm": "pool_control",
+  "data": "Only frozen original/augmented development121 dense dataset, existing ten source folds",
+  "backbone": "Each fold reuses only its own source-held-out trained CHANNEL dense encoder and frozen normalization. Encodings are 96-dimensional before old candidate context/head, not old final 64-dimensional features or logits.",
+  "architecture": {
+    "pool_control": "same center + unordered mean + unordered maximum, new 288 -> 64 ReLU -> 3 head",
+    "temporal_attention": "center-conditioned 16-dimensional query/key attention independently over strictly earlier and later reliable members; center fallback for missing side; classifier input center, past-minus-center, future-minus-center, two side-availability flags; 290 -> 64 ReLU -> 3"
+  },
+  "training": {"seed": 20261103, "epochs": 80, "checkpoint": "fixed_final_epoch", "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001, "physical_event_batch": 64, "threads": 1, "loss": "Unchanged paired-view physical-event MIL and known-background objective"},
+  "unchanged": ["ball frontend", "candidate membership", "window branch", "event selection", "union", "gap", "table gate", "XY"],
+  "limits": ["Frozen encoder can still omit useful cues; this experiment changes candidate aggregation rather than learning new observations.", "No claim of independent generalization from reused development121.", "Attention does not assume constant frame rate; context membership is the original native-time window and before/after order is checked against PTS."],
+  "next_gate": "First compare frozen whole-chain development121 strict and 40ms, source changes, recovered/lost events, and CPU decision cost. No threshold/seed/epoch sweep. Only a useful candidate proceeds to full121 deployment and predeclared three-pool evaluation.",
+  "source": "https://openaccess.thecvf.com/content/CVPR2021W/CVSports/html/Giancola_Temporally-Aware_Feature_Pooling_for_Action_Spotting_in_Soccer_Broadcasts_CVPRW_2021_paper.html",
+  "source_transfer": "Separate past and future aggregation; not a reproduction of NetVLAD++ or soccer accuracy claims.",
+  "protected33_used": false,
+  "public15_used": false,
+  "external130_used": false
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "source_balanced_channel_sprint.v1",
+  "created_date": "2026-11-10",
+  "executor": "/root/sprint_training",
+  "hypothesis": "Equal risk per camera-family may reduce dominance of event-rich sources without changing the deployed model or event-selection contract.",
+  "candidate": "SOURCE_BALANCED_CHANNEL_TABLE",
+  "data": "development121 only; original and augmented observations are paired views of one physical event",
+  "fitting": {
+    "models": ["dense", "window"],
+    "outer_folds": 10,
+    "source": "existing frozen camera-family LOFO",
+    "epochs": 80,
+    "seed": 20261103,
+    "physical_events_per_batch": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "checkpoint": "fixed_final_epoch",
+    "normalization": "unchanged original training-side per-fold normalization",
+    "event_weight": "N_events / (K_present_sources * events_in_source), calculated on this fold's training physical events only",
+    "background_weight": "N_background_view / (K_present_sources_view * background_rows_in_source_view), calculated separately per view and fold training side",
+    "objective": "0.5 mean_event(weight * mean_available_views(event_loss)) + 0.5 mean_view(mean_background(weight * background_CE))",
+    "sampling": "unchanged original shuffled once-per-epoch event and background visits; no oversampling or extra updates",
+    "threads_per_worker": 1,
+    "worker_count": 2
+  },
+  "control": "Frozen original CHANNEL_TABLE, exact per-video frame/PTS/XY replay required; weighted losses must reduce to original losses for unit weights",
+  "evaluation": "same full chain, strict and 40ms temporal metrics, per-source changes and event differences on 121; three external/reference pools only after parent freezes candidate",
+  "diagnostic": "Predeclared dense-only weight replacement replay, compared with the primary dense-plus-window replacement; no extra training or parameter search",
+  "advance": "Strict development full-chain F1 improves without a large unexplained source collapse; research promotion is distinct from final adoption requiring all three user-specified test pools to improve",
+  "no_hyperparameter_sweep": true,
+  "public15_used": false,
+  "protected33_used": false,
+  "external130_used": false,
+  "official_or_default_modified": false,
+  "literature": [
+    "https://arxiv.org/abs/1911.08731",
+    "https://github.com/kohpangwei/group_DRO"
+  ],
+  "literature_scope": "Group robustness motivates training-source risk balancing. This is fixed source-balanced ERM, not the paper's adaptive worst-group DRO. Small-group overfitting remains a risk; no guaranteed improvement is inferred."
+}

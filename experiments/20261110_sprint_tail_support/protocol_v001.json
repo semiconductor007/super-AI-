@@ -1,0 +1,21 @@
+{
+  "schema": "sprint_tail_support.v1",
+  "date": "2026-11-10",
+  "task": "/root/sprint_geometry",
+  "question": "Does using the already computed final-frame ch2 observation improve the frozen complete CHANNEL_TABLE chain?",
+  "scope": "Development121 only, original ten source-held-out weights; no new fitting or visual model forward",
+  "inventory_before_scoring": {"videos": 121, "last_frame_ch2_records": 121, "real_input_frame_and_pts_aligned": true, "last_frame_ch2_at_least_0_75": 70},
+  "rule": "Append the actual final native-frame ch2 observation only when its existing peak is at least 0.75; preserve its actual frame, PTS and centroid. Add a dense-only singleton candidate at that frame.",
+  "feature_effect": "Recompute augmented trajectory features including the extra real observation, so earlier near-tail candidates may also change; this is not only one additional candidate.",
+  "unchanged": ["all original P1 proposals", "all original ch1 observations", "all pre-existing dense/window context membership and bounds", "window candidate centers", "all original gap inputs and classifier", "table model and rule", "80ms selection", "all weights and normalizers"],
+  "mapping": "Use a separate EOF-native helper, because the old original-observation validator encodes ch1's one-frame delay. Never pretend the new ch2 record was an additional decoded frame or an extra model inference.",
+  "absence": "If final ch2 is absent or below 0.75, exactly preserve current outputs and features",
+  "arms": ["CHANNEL_TABLE", "CHANNEL_TABLE_TAIL_CH2"],
+  "evaluation": "Exact baseline frame/PTS/XY reproduction, then strict and 40ms temporal F1, source changes and event differences; predictions sealed before labels",
+  "protected33_used": false,
+  "external130_used": false,
+  "public15_used": false,
+  "threshold_search": false,
+  "continuation": "Only an actual net whole-chain gain merits considering fixed three-pool evaluation; no video-specific exceptions and no server acquisition for this local screen",
+  "limitations": ["Existing temporal-channel peaks are not calibrated correctness probabilities", "Final-frame-only candidates have no future context", "Models were not refitted on new tail support", "Repeated development source-held-out result is not independent generalization", "No new precise coordinate ground truth or complete inference FPS"]
+}
