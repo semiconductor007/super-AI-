@@ -253,10 +253,10 @@ def connect():
             errors = err.read().decode('utf-8','replace')
             require(out.channel.recv_exit_status() == 0, errors or text)
             return text
-        ssh('mkdir -p '+shlex.quote(str(CONTROL)))
+        ssh('mkdir -p '+shlex.quote(CONTROL.as_posix()))
         with client.open_sftp() as sftp:
             for source,name in [(Path(__file__),'captain_deploy.py'),(PACKAGE/'manifest.json','manifest.json')]:
-                sftp.put(str(source),str(CONTROL/name))
+                sftp.put(str(source),(CONTROL/name).as_posix())
         print('CONNECTED captain 58299. Commands: preflight deploy launch poll collect close. Poll every 300 seconds.',flush=True)
         for line in sys.stdin:
             action = line.strip()
@@ -266,9 +266,9 @@ def connect():
                 require(action in {'preflight','deploy','launch','poll','collect'}, 'Unknown action')
                 if action == 'deploy':
                     with client.open_sftp() as sftp:
-                        sftp.put(str(PACKAGE/ZIP_NAME),str(STAGE/(ZIP_NAME+'.partial')))
-                        sftp.rename(str(STAGE/(ZIP_NAME+'.partial')),str(STAGE/ZIP_NAME))
-                value = json.loads(ssh(shlex.join([PYTHON,'-B',str(CONTROL/'captain_deploy.py'),'--remote',action])))
+                        sftp.put(str(PACKAGE/ZIP_NAME),(STAGE/(ZIP_NAME+'.partial')).as_posix())
+                        sftp.rename((STAGE/(ZIP_NAME+'.partial')).as_posix(),(STAGE/ZIP_NAME).as_posix())
+                value = json.loads(ssh(shlex.join([PYTHON,'-B',(CONTROL/'captain_deploy.py').as_posix(),'--remote',action])))
                 print(json.dumps(value,ensure_ascii=False),flush=True)
                 if action == 'collect':
                     destination = EXP/'runs'/('captain_collection_'+time.strftime('%Y%m%d_%H%M%S'))
