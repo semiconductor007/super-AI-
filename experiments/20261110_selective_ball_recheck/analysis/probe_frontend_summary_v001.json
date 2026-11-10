@@ -1,0 +1,1057 @@
+{
+  "schema": "selective_roi_probe_frontend_summary.v1",
+  "created_utc": "2026-11-10T06:57:28.826371+00:00",
+  "scope": {
+    "cases": 90,
+    "videos": 65,
+    "source_families": 10,
+    "data": "development121 fixed diagnostic sample",
+    "new_labels_read": false,
+    "event_scores_read": false,
+    "new_training": false,
+    "strategy_changed": false,
+    "visual_review_cases": 5,
+    "visual_review_frames": 15
+  },
+  "evidence_sha256": {
+    "experiments/20261110_selective_ball_recheck/runs/server_full_runtime_v001/collection_20261110T064933550689Z/extracted/runs/probe_v001/diagnostic/probe_results.jsonl": "0ef178a2f72aab7b621aa357ac98837bb6788eb900644c0fe0276b4c6ea2624c",
+    "experiments/20261110_selective_ball_recheck/runs/server_full_runtime_v001/collection_20261110T064933550689Z/extracted/runs/probe_v001/diagnostic/summary.json": "d64fe29060fb494701d68b756f1246cedd5e8eb0bd9c7201df4819e0e4cd4a7a",
+    "experiments/20261110_selective_ball_recheck/runs/server_full_runtime_v001/collection_20261110T064933550689Z/extracted/runs/probe_v001/diagnostic/run_status.json": "1d930d9883234473e0a5265f4de65d8d844561579bc6055323f4e0c1e2dfec45",
+    "experiments/20261110_selective_ball_recheck/runs/plan_v001/plan.json": "2f0a2e35ed38b9b6bcfa31e351b15702eb2f9e8224e4f33f08a44e487abf6d77",
+    "experiments/20261110_selective_ball_recheck/protocol_v001.json": "63c082709ea670beaace67e29af0e2fe8659784881467ad0e0de9b0e73c69ad8",
+    "experiments/20261110_selective_ball_recheck/runs/weak_added_visual_v001/manifest.json": "172e1415cee5c1bd64d4a8b525bb5a5cb7d8af6691b3c3c067c95ccfef7f61c2",
+    "experiments/20261110_selective_ball_recheck/runs/weak_added_visual_v001/visual_index.json": "a4491d0d21243fac0f1666945b480a3a16ab1bce5cbb69e96a3e36a17117d495"
+  },
+  "by_category": {
+    "weak": {
+      "cases": 30,
+      "counts": {
+        "cached_enriched_reliable": 0,
+        "full_reliable": 0,
+        "roi_reliable": 5,
+        "roi_gained_vs_enriched": 5,
+        "roi_lost_reliability_vs_enriched": 0,
+        "roi_gained_vs_full": 5,
+        "roi_lost_reliability_vs_full": 0,
+        "roi_none": 24,
+        "full_and_roi_both_reliable": 0,
+        "both_reliable_distance_gt_004H": 0
+      },
+      "roi_full_distance_px_all_present": {
+        "n": 1,
+        "min": 2.187705842159351,
+        "median": 2.187705842159351,
+        "p90": 2.187705842159351,
+        "p95": 2.187705842159351,
+        "max": 2.187705842159351,
+        "mean": 2.187705842159351
+      },
+      "roi_full_distance_over_height_all_present": {
+        "n": 1,
+        "min": 0.003038480336332432,
+        "median": 0.003038480336332432,
+        "p90": 0.003038480336332432,
+        "p95": 0.003038480336332432,
+        "max": 0.003038480336332432,
+        "mean": 0.003038480336332432
+      },
+      "roi_full_distance_px_both_reliable": {
+        "n": 0
+      }
+    },
+    "suspect": {
+      "cases": 30,
+      "counts": {
+        "cached_enriched_reliable": 30,
+        "full_reliable": 26,
+        "roi_reliable": 15,
+        "roi_gained_vs_enriched": 0,
+        "roi_lost_reliability_vs_enriched": 15,
+        "roi_gained_vs_full": 0,
+        "roi_lost_reliability_vs_full": 11,
+        "roi_none": 15,
+        "full_and_roi_both_reliable": 15,
+        "both_reliable_distance_gt_004H": 2
+      },
+      "roi_full_distance_px_all_present": {
+        "n": 15,
+        "min": 0.44861651841330796,
+        "median": 1.8096527475654904,
+        "p90": 42.34065843313844,
+        "p95": 118.31903337576449,
+        "max": 257.25772876806633,
+        "mean": 24.543616879219282
+      },
+      "roi_full_distance_over_height_all_present": {
+        "n": 15,
+        "min": 0.000623078497796261,
+        "median": 0.0025134065938409588,
+        "p90": 0.05880647004602561,
+        "p95": 0.16433199079967292,
+        "max": 0.3573024010667588,
+        "mean": 0.03408835677669345
+      },
+      "roi_full_distance_px_both_reliable": {
+        "n": 15,
+        "min": 0.44861651841330796,
+        "median": 1.8096527475654904,
+        "p90": 42.34065843313844,
+        "p95": 118.31903337576449,
+        "max": 257.25772876806633,
+        "mean": 24.543616879219282
+      }
+    },
+    "control": {
+      "cases": 30,
+      "counts": {
+        "cached_enriched_reliable": 30,
+        "full_reliable": 28,
+        "roi_reliable": 21,
+        "roi_gained_vs_enriched": 0,
+        "roi_lost_reliability_vs_enriched": 9,
+        "roi_gained_vs_full": 1,
+        "roi_lost_reliability_vs_full": 8,
+        "roi_none": 6,
+        "full_and_roi_both_reliable": 20,
+        "both_reliable_distance_gt_004H": 3
+      },
+      "roi_full_distance_px_all_present": {
+        "n": 23,
+        "min": 0.29482043912535705,
+        "median": 1.0859212838974313,
+        "p90": 99.85617250288604,
+        "p95": 118.1139360367522,
+        "max": 230.3403078833703,
+        "mean": 24.19410462316567
+      },
+      "roi_full_distance_over_height_all_present": {
+        "n": 23,
+        "min": 0.00040947283211855144,
+        "median": 0.001508224005413099,
+        "p90": 0.1386891284762306,
+        "p95": 0.16404713338437804,
+        "max": 0.31991709428245874,
+        "mean": 0.033602923087730094
+      },
+      "roi_full_distance_px_both_reliable": {
+        "n": 20,
+        "min": 0.29482043912535705,
+        "median": 1.0325521628373315,
+        "p90": 109.46950210847811,
+        "p95": 124.75178115806574,
+        "max": 230.3403078833703,
+        "mean": 24.321096449021617
+      }
+    }
+  },
+  "new_roi_reliable_cases": [
+    {
+      "case_id": "06_001_000028_weak",
+      "video_id": "06_001",
+      "source": "family_06_07_08_12",
+      "category": "weak",
+      "cached_enriched": null,
+      "full": null,
+      "roi": {
+        "x": 604.790151314043,
+        "y": 256.5336806477303,
+        "conf": 0.81982421875,
+        "mass": 14.71484375,
+        "area": 19
+      },
+      "distance_to_crop_reference_px": 74.2560602929187,
+      "roi_components": [
+        {
+          "component_id": 1,
+          "x": 604.790151314043,
+          "y": 256.5336806477303,
+          "conf": 0.81982421875,
+          "mass": 14.71484375,
+          "area": 19
+        }
+      ]
+    },
+    {
+      "case_id": "10_001_000011_weak",
+      "video_id": "10_001",
+      "source": "family_10",
+      "category": "weak",
+      "cached_enriched": null,
+      "full": null,
+      "roi": {
+        "x": 960.4851951771916,
+        "y": 442.98704369837463,
+        "conf": 0.76318359375,
+        "mass": 7.330078125,
+        "area": 10
+      },
+      "distance_to_crop_reference_px": 1.0495354810867048,
+      "roi_components": [
+        {
+          "component_id": 1,
+          "x": 960.4851951771916,
+          "y": 442.98704369837463,
+          "conf": 0.76318359375,
+          "mass": 7.330078125,
+          "area": 10
+        }
+      ]
+    },
+    {
+      "case_id": "13_006_000027_weak",
+      "video_id": "13_006",
+      "source": "family_13",
+      "category": "weak",
+      "cached_enriched": null,
+      "full": null,
+      "roi": {
+        "x": 839.8453911172332,
+        "y": 377.6589410450985,
+        "conf": 0.91748046875,
+        "mass": 59.90576171875,
+        "area": 74
+      },
+      "distance_to_crop_reference_px": 107.4602557197863,
+      "roi_components": [
+        {
+          "component_id": 1,
+          "x": 835.8984068828055,
+          "y": 375.3348964401606,
+          "conf": 0.91748046875,
+          "mass": 50.70947265625,
+          "area": 62
+        },
+        {
+          "component_id": 3,
+          "x": 862.6129284844267,
+          "y": 390.97978655530426,
+          "conf": 0.8818359375,
+          "mass": 8.41845703125,
+          "area": 11
+        },
+        {
+          "component_id": 2,
+          "x": 850.75,
+          "y": 385.0,
+          "conf": 0.77783203125,
+          "mass": 0.77783203125,
+          "area": 1
+        }
+      ]
+    },
+    {
+      "case_id": "21_003_000024_weak",
+      "video_id": "21_003",
+      "source": "family_21",
+      "category": "weak",
+      "cached_enriched": {
+        "x": 407.5,
+        "y": 373.7482782369146,
+        "conf": 0.7099609375
+      },
+      "full": {
+        "x": 407.5,
+        "y": 373.7482782369146,
+        "conf": 0.7099609375,
+        "mass": 1.41796875,
+        "area": 2
+      },
+      "roi": {
+        "x": 406.6095276872964,
+        "y": 371.75,
+        "conf": 0.76806640625,
+        "mass": 1.4990234375,
+        "area": 2
+      },
+      "distance_to_crop_reference_px": 6.0287186688305825,
+      "roi_components": [
+        {
+          "component_id": 1,
+          "x": 406.6095276872964,
+          "y": 371.75,
+          "conf": 0.76806640625,
+          "mass": 1.4990234375,
+          "area": 2
+        }
+      ]
+    },
+    {
+      "case_id": "21_006_000021_weak",
+      "video_id": "21_006",
+      "source": "family_21",
+      "category": "weak",
+      "cached_enriched": null,
+      "full": null,
+      "roi": {
+        "x": 581.1821656777727,
+        "y": 530.486821086262,
+        "conf": 0.8046875,
+        "mass": 10.6982421875,
+        "area": 14
+      },
+      "distance_to_crop_reference_px": 97.35685267417044,
+      "roi_components": [
+        {
+          "component_id": 1,
+          "x": 581.1821656777727,
+          "y": 530.486821086262,
+          "conf": 0.8046875,
+          "mass": 10.6982421875,
+          "area": 14
+        }
+      ]
+    }
+  ],
+  "large_roi_full_displacements_both_reliable": [
+    {
+      "case_id": "10_006_000016_suspect",
+      "category": "suspect",
+      "source": "family_10",
+      "distance_px": 58.77387820763544,
+      "distance_over_height": 0.08163038639949367,
+      "full": {
+        "x": 918.2269402826103,
+        "y": 436.6424649104121,
+        "conf": 0.84814453125,
+        "mass": 20.62939453125,
+        "area": 27
+      },
+      "roi": {
+        "x": 974.9987615587847,
+        "y": 421.43295904887714,
+        "conf": 0.787109375,
+        "mass": 2.95703125,
+        "area": 4
+      }
+    },
+    {
+      "case_id": "22_001_000537_suspect",
+      "category": "suspect",
+      "source": "family_22",
+      "distance_px": 257.25772876806633,
+      "distance_over_height": 0.3573024010667588,
+      "full": {
+        "x": 1264.9102599685448,
+        "y": 297.51156443704326,
+        "conf": 0.8212890625,
+        "mass": 5.27783203125,
+        "area": 7
+      },
+      "roi": {
+        "x": 1014.2627419413852,
+        "y": 355.4543009769127,
+        "conf": 0.86181640625,
+        "mass": 13.34521484375,
+        "area": 17
+      }
+    },
+    {
+      "case_id": "05_001_000223_control",
+      "category": "control",
+      "source": "family_05",
+      "distance_px": 119.19449027778647,
+      "distance_over_height": 0.16554790316359233,
+      "full": {
+        "x": 435.59651996288295,
+        "y": 348.6134966650682,
+        "conf": 0.9482421875,
+        "mass": 78.40478515625,
+        "area": 94
+      },
+      "roi": {
+        "x": 316.5567386625772,
+        "y": 342.54250164310474,
+        "conf": 0.8505859375,
+        "mass": 37.88916015625,
+        "area": 49
+      }
+    },
+    {
+      "case_id": "19_007_000019_control",
+      "category": "control",
+      "source": "family_19",
+      "distance_px": 230.3403078833703,
+      "distance_over_height": 0.31991709428245874,
+      "full": {
+        "x": 484.43597068887595,
+        "y": 363.7437052101492,
+        "conf": 0.8876953125,
+        "mass": 15.1259765625,
+        "area": 18
+      },
+      "roi": {
+        "x": 705.7261134912294,
+        "y": 299.81147441597284,
+        "conf": 0.78515625,
+        "mass": 6.04052734375,
+        "area": 8
+      }
+    },
+    {
+      "case_id": "23_002_000146_control",
+      "category": "control",
+      "source": "family_00_14_18_23_24",
+      "distance_px": 108.38894786744383,
+      "distance_over_height": 0.15054020537144977,
+      "full": {
+        "x": 530.0117698490096,
+        "y": 183.69186535292732,
+        "conf": 0.87646484375,
+        "mass": 14.52001953125,
+        "area": 18
+      },
+      "roi": {
+        "x": 596.8459451157075,
+        "y": 98.36099733770224,
+        "conf": 0.79052734375,
+        "mass": 11.92138671875,
+        "area": 16
+      }
+    }
+  ],
+  "full_vs_cached_ch1": {
+    "counts": {
+      "reliability_changed": 0,
+      "both_present": 59,
+      "exact_xy_conf": 59,
+      "both_none": 31
+    },
+    "distance_px": {
+      "n": 59,
+      "min": 0.0,
+      "median": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+    },
+    "absolute_confidence_difference": {
+      "n": 59,
+      "min": 0.0,
+      "median": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "max": 0.0,
+      "mean": 0.0
+    },
+    "conclusion": "All 90 cases preserve cached ch1 exactly, including 31 jointly missing. Fewer full reliable points than augmented points reflect channel fallback, not decoder or engine drift."
+  },
+  "measured_cost": {
+    "seconds": {
+      "decode": 33.05418421397917,
+      "rgb_conversion": 0.26319591398350894,
+      "full_prepare": 0.9824593777302653,
+      "full_infer": 0.2265832293778658,
+      "full_diagnostic_decode": 0.5997366819065064,
+      "roi_prepare": 0.8798710808623582,
+      "roi_infer": 0.21158786863088608,
+      "roi_diagnostic_decode": 0.5766148248221725
+    },
+    "model_load_seconds": 0.287937002023682,
+    "warmup_seconds": 0.04732536105439067,
+    "probe_wall_seconds": 40.00703610200435,
+    "native_frames_decoded": 12627,
+    "rgb_frames_converted": 270,
+    "selected_model_calls": 180,
+    "warmup_model_calls": 1,
+    "roi_per_case_ms": {
+      "prepare": {
+        "n": 90,
+        "min": 7.954408880323172,
+        "median": 9.187312447465956,
+        "p90": 11.694468022324148,
+        "p95": 12.280219711828977,
+        "max": 16.57368801534176,
+        "mean": 9.776345342915091
+      },
+      "infer": {
+        "n": 90,
+        "min": 2.2265249863266945,
+        "median": 2.313919481821358,
+        "p90": 2.4185860296711326,
+        "p95": 2.5056554470211267,
+        "max": 3.5555858630687,
+        "mean": 2.3509763181209564
+      },
+      "diagnostic_decode": {
+        "n": 90,
+        "min": 3.454259131103754,
+        "median": 6.333900964818895,
+        "p90": 8.142332662828267,
+        "p95": 8.325415197759867,
+        "max": 9.432988939806819,
+        "mean": 6.406831386913028
+      }
+    }
+  },
+  "cost_extrapolation": {
+    "method": "For each camera-family/category stratum, multiply the mean of its three selected ROI cases by its eligible population; sum across strata.",
+    "native_frame_denominator": 19778,
+    "projection": {
+      "weak_only": {
+        "eligible_trigger_centers": 1006,
+        "projected_roi_seconds": {
+          "prepare": 10.096832378689822,
+          "infer": 2.329828813516845,
+          "diagnostic_decode": 5.646239230254045
+        },
+        "prepare_plus_infer_seconds": 12.426661192206666,
+        "with_current_diagnostic_decode_seconds": 18.072900422460712,
+        "prepare_plus_infer_ms_per_native_frame": 0.628307270310783,
+        "with_current_diagnostic_decode_ms_per_native_frame": 0.913788068685444,
+        "per_source_category": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 298,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010392379326124987,
+              "infer": 0.0023008616796384254,
+              "diagnostic_decode": 0.00547752467294534
+            },
+            "projected_roi_seconds": {
+              "prepare": 3.096929039185246,
+              "infer": 0.6856567805322508,
+              "diagnostic_decode": 1.6323023525377114
+            }
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 157,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.011002070968970656,
+              "infer": 0.0023173505906015635,
+              "diagnostic_decode": 0.005205556362246473
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.727325142128393,
+              "infer": 0.36382404272444546,
+              "diagnostic_decode": 0.8172723488726963
+            }
+          },
+          {
+            "camera_family": "family_05",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 25,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010545493181174,
+              "infer": 0.0023149356711655855,
+              "diagnostic_decode": 0.004381920055796702
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.26363732952935004,
+              "infer": 0.05787339177913964,
+              "diagnostic_decode": 0.10954800139491756
+            }
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 168,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009139115766932568,
+              "infer": 0.0023057079718758664,
+              "diagnostic_decode": 0.005136182066053152
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.5353714488446712,
+              "infer": 0.38735893927514553,
+              "diagnostic_decode": 0.8628785870969296
+            }
+          },
+          {
+            "camera_family": "family_10",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 74,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010118374601006508,
+              "infer": 0.002322316945840915,
+              "diagnostic_decode": 0.005789960967376828
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.7487597204744816,
+              "infer": 0.17185145399222773,
+              "diagnostic_decode": 0.4284571115858853
+            }
+          },
+          {
+            "camera_family": "family_13",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 29,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.011478823066378633,
+              "infer": 0.0022955151119579873,
+              "diagnostic_decode": 0.006790758343413472
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.33288586892498034,
+              "infer": 0.06656993824678163,
+              "diagnostic_decode": 0.1969319919589907
+            }
+          },
+          {
+            "camera_family": "family_17_20",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 109,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009764897947510084,
+              "infer": 0.002374030572051803,
+              "diagnostic_decode": 0.006639600886652867
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.0643738762785993,
+              "infer": 0.2587693323536465,
+              "diagnostic_decode": 0.7237164966451626
+            }
+          },
+          {
+            "camera_family": "family_19",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 20,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009101967016855875,
+              "infer": 0.0022804190715154013,
+              "diagnostic_decode": 0.0055959879731138544
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.1820393403371175,
+              "infer": 0.04560838143030803,
+              "diagnostic_decode": 0.11191975946227709
+            }
+          },
+          {
+            "camera_family": "family_21",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 102,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009199910331517458,
+              "infer": 0.002295875766625007,
+              "diagnostic_decode": 0.006045951585595806
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.9383908538147807,
+              "infer": 0.23417932819575074,
+              "diagnostic_decode": 0.6166870617307723
+            }
+          },
+          {
+            "camera_family": "family_22",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 24,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.008629989965508381,
+              "infer": 0.0024223843744645515,
+              "diagnostic_decode": 0.0061052299570292234
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.20711975917220116,
+              "infer": 0.05813722498714924,
+              "diagnostic_decode": 0.14652551896870136
+            }
+          }
+        ]
+      },
+      "all_triggered": {
+        "eligible_trigger_centers": 1271,
+        "projected_roi_seconds": {
+          "prepare": 12.826688550723098,
+          "infer": 2.9451499839778985,
+          "diagnostic_decode": 7.512636203939716
+        },
+        "prepare_plus_infer_seconds": 15.771838534700997,
+        "with_current_diagnostic_decode_seconds": 23.284474738640714,
+        "prepare_plus_infer_ms_per_native_frame": 0.7974435501416218,
+        "with_current_diagnostic_decode_ms_per_native_frame": 1.1772916745191988,
+        "per_source_category": [
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 90,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.00987773334297041,
+              "infer": 0.002296299673616886,
+              "diagnostic_decode": 0.00769636407494545
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.888996000867337,
+              "infer": 0.20666697062551975,
+              "diagnostic_decode": 0.6926727667450905
+            }
+          },
+          {
+            "camera_family": "family_00_14_18_23_24",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 298,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010392379326124987,
+              "infer": 0.0023008616796384254,
+              "diagnostic_decode": 0.00547752467294534
+            },
+            "projected_roi_seconds": {
+              "prepare": 3.096929039185246,
+              "infer": 0.6856567805322508,
+              "diagnostic_decode": 1.6323023525377114
+            }
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 54,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.012402543642868599,
+              "infer": 0.0023137604196866355,
+              "diagnostic_decode": 0.006814050332953532
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.6697373567149043,
+              "infer": 0.12494306266307832,
+              "diagnostic_decode": 0.36795871797949076
+            }
+          },
+          {
+            "camera_family": "family_01_15_16",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 157,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.011002070968970656,
+              "infer": 0.0023173505906015635,
+              "diagnostic_decode": 0.005205556362246473
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.727325142128393,
+              "infer": 0.36382404272444546,
+              "diagnostic_decode": 0.8172723488726963
+            }
+          },
+          {
+            "camera_family": "family_05",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 33,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010405227697143951,
+              "infer": 0.0023067500442266464,
+              "diagnostic_decode": 0.00713299261406064
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.3433725140057504,
+              "infer": 0.07612275145947933,
+              "diagnostic_decode": 0.23538875626400113
+            }
+          },
+          {
+            "camera_family": "family_05",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 25,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010545493181174,
+              "infer": 0.0023149356711655855,
+              "diagnostic_decode": 0.004381920055796702
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.26363732952935004,
+              "infer": 0.05787339177913964,
+              "diagnostic_decode": 0.10954800139491756
+            }
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 15,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.008871389009679357,
+              "infer": 0.0023331339471042156,
+              "diagnostic_decode": 0.006148828659206629
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.13307083514519036,
+              "infer": 0.034997009206563234,
+              "diagnostic_decode": 0.09223242988809943
+            }
+          },
+          {
+            "camera_family": "family_06_07_08_12",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 168,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009139115766932568,
+              "infer": 0.0023057079718758664,
+              "diagnostic_decode": 0.005136182066053152
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.5353714488446712,
+              "infer": 0.38735893927514553,
+              "diagnostic_decode": 0.8628785870969296
+            }
+          },
+          {
+            "camera_family": "family_10",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 14,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009233191686992845,
+              "infer": 0.0024764093880852065,
+              "diagnostic_decode": 0.005567044951021671
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.12926468361789983,
+              "infer": 0.034669731433192894,
+              "diagnostic_decode": 0.0779386293143034
+            }
+          },
+          {
+            "camera_family": "family_10",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 74,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010118374601006508,
+              "infer": 0.002322316945840915,
+              "diagnostic_decode": 0.005789960967376828
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.7487597204744816,
+              "infer": 0.17185145399222773,
+              "diagnostic_decode": 0.4284571115858853
+            }
+          },
+          {
+            "camera_family": "family_13",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 8,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010647638700902462,
+              "infer": 0.0023838329749802747,
+              "diagnostic_decode": 0.00608840468339622
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.0851811096072197,
+              "infer": 0.019070663799842198,
+              "diagnostic_decode": 0.04870723746716976
+            }
+          },
+          {
+            "camera_family": "family_13",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 29,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.011478823066378633,
+              "infer": 0.0022955151119579873,
+              "diagnostic_decode": 0.006790758343413472
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.33288586892498034,
+              "infer": 0.06656993824678163,
+              "diagnostic_decode": 0.1969319919589907
+            }
+          },
+          {
+            "camera_family": "family_17_20",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 37,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009501950116828084,
+              "infer": 0.002329781341056029,
+              "diagnostic_decode": 0.006909549003466964
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.3515721543226391,
+              "infer": 0.08620190961907306,
+              "diagnostic_decode": 0.25565331312827766
+            }
+          },
+          {
+            "camera_family": "family_17_20",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 109,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009764897947510084,
+              "infer": 0.002374030572051803,
+              "diagnostic_decode": 0.006639600886652867
+            },
+            "projected_roi_seconds": {
+              "prepare": 1.0643738762785993,
+              "infer": 0.2587693323536465,
+              "diagnostic_decode": 0.7237164966451626
+            }
+          },
+          {
+            "camera_family": "family_19",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 6,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.008574746005857984,
+              "infer": 0.0023069032467901707,
+              "diagnostic_decode": 0.008118429609263936
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.051448476035147905,
+              "infer": 0.013841419480741024,
+              "diagnostic_decode": 0.04871057765558362
+            }
+          },
+          {
+            "camera_family": "family_19",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 20,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009101967016855875,
+              "infer": 0.0022804190715154013,
+              "diagnostic_decode": 0.0055959879731138544
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.1820393403371175,
+              "infer": 0.04560838143030803,
+              "diagnostic_decode": 0.11191975946227709
+            }
+          },
+          {
+            "camera_family": "family_21",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 3,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.008826532401144505,
+              "infer": 0.002394186332821846,
+              "diagnostic_decode": 0.005789590611432989
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.026479597203433514,
+              "infer": 0.007182558998465538,
+              "diagnostic_decode": 0.01736877183429897
+            }
+          },
+          {
+            "camera_family": "family_21",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 102,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.009199910331517458,
+              "infer": 0.002295875766625007,
+              "diagnostic_decode": 0.006045951585595806
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.9383908538147807,
+              "infer": 0.23417932819575074,
+              "diagnostic_decode": 0.6166870617307723
+            }
+          },
+          {
+            "camera_family": "family_22",
+            "category": "suspect",
+            "sample_cases": 3,
+            "eligible_population": 5,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.010146688902750611,
+              "infer": 0.00232501863501966,
+              "diagnostic_decode": 0.005953154681871335
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.050733444513753057,
+              "infer": 0.0116250931750983,
+              "diagnostic_decode": 0.029765773409356676
+            }
+          },
+          {
+            "camera_family": "family_22",
+            "category": "weak",
+            "sample_cases": 3,
+            "eligible_population": 24,
+            "sample_mean_roi_seconds": {
+              "prepare": 0.008629989965508381,
+              "infer": 0.0024223843744645515,
+              "diagnostic_decode": 0.0061052299570292234
+            },
+            "projected_roi_seconds": {
+              "prepare": 0.20711975917220116,
+              "infer": 0.05813722498714924,
+              "diagnostic_decode": 0.14652551896870136
+            }
+          }
+        ]
+      }
+    },
+    "limitations": [
+      "Three timed cases per source/category provide a planning extrapolation, not a measured full-trigger run or confidence interval.",
+      "Excludes frame retention/retrieval, new RGB conversion, lifecycle overhead and downstream event recomputation.",
+      "Current diagnostic decode includes all three channels and components; it is not a measured minimal deployment center decoder.",
+      "The extra standalone sequential decode measured here is not the incremental decode cost of an integrated streaming design.",
+      "No full inference FPS or compliance with 55 FPS / 2 ms budget is claimed."
+    ]
+  },
+  "visual_artifacts": {
+    "index": "experiments/20261110_selective_ball_recheck/runs/weak_added_visual_v001/visual_index.json",
+    "overview": {
+      "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\weak_added_overview_v001.png",
+      "sha256": "658d5113bbd984f57f4bfbc0a11ebd7ca693e9f8eff3d0064f17fccb6c89edba"
+    },
+    "triplets": [
+      {
+        "case_id": "06_001_000028_weak",
+        "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\06_001_000028_weak_triplet.png",
+        "sha256": "51a9dca401c1e54838579b0ef35eb5bfdfccd868f4a173e59162cc395edf4341"
+      },
+      {
+        "case_id": "10_001_000011_weak",
+        "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\10_001_000011_weak_triplet.png",
+        "sha256": "0293a39d67706351adaba61509d90d41f179b16a3642916caa1d5ed1eef45f5f"
+      },
+      {
+        "case_id": "13_006_000027_weak",
+        "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\13_006_000027_weak_triplet.png",
+        "sha256": "99b5594e7fa9523c10e50e88ecb1d95d7bfdc7c4aefdd7a487b9b32241312afc"
+      },
+      {
+        "case_id": "21_003_000024_weak",
+        "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\21_003_000024_weak_triplet.png",
+        "sha256": "fdd2a61aa6f2e8ee2efdb268e78591d1c5748fa7d52b1a89385139b2c965de95"
+      },
+      {
+        "case_id": "21_006_000021_weak",
+        "path": "D:\\mCloudDownload\\experiments\\20261110_selective_ball_recheck\\runs\\weak_added_visual_v001\\21_006_000021_weak_triplet.png",
+        "sha256": "4e748e9e01b4ddd2e85d688c2b9c7a917aa3e0abd8a89a0c0101cab650e902e5"
+      }
+    ],
+    "all_15_server_rgb_sha256_exact": true,
+    "review_note": "Overview and five original center frames visually inspected. Marks indicate network detections only; no point was relabeled, corrected or used to change thresholds."
+  },
+  "interpretation": {
+    "confirmed": [
+      "Five previously weak centers now have ROI peak >= .75 across four source families.",
+      "Normal controls expose large ROI localization changes and reliability losses; they never alter policy outputs.",
+      "No full-frame versus cached-ch1 numeric drift is present."
+    ],
+    "risk": [
+      "Three of the five newly reliable weak points are 74-107 pixels from the bilateral crop-placement reference. Distance from that line is not a correctness test.",
+      "Some new marks lie near player clothing or hands; high network peaks alone do not establish ball identity.",
+      "13_006_000027_weak center aggregates three heatmap components, so the weighted center need not be a single visible object."
+    ],
+    "boundary": "Reliability loss in the raw ROI arm is not actual deletion: ROI peak below .75 leaves original observations unchanged, and normal controls are never changed. This summary does not score events or assert that added points are correct balls."
+  }
+}

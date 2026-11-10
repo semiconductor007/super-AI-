@@ -1,0 +1,240 @@
+{
+  "prepared_utc": "2026-11-10T07:06:22.572109+00:00",
+  "real_training_runs": 0,
+  "server_connected": false,
+  "control_videos": 121,
+  "control_frame_pts_xy_exact": true,
+  "historical_visual_frame_pts_xy_exact": true,
+  "historical_applied_candidates": 3757,
+  "historical_strict_summary": {
+    "before": {
+      "metrics": {
+        "tp": 601,
+        "fp": 112,
+        "fn": 79,
+        "precision": 0.8429172510518934,
+        "recall": 0.8838235294117647,
+        "f1": 0.8628858578607322
+      },
+      "source_macro_f1": 0.8697690423215146,
+      "sources": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "tp": 159,
+          "fp": 44,
+          "fn": 16,
+          "f1": 0.8412698412698413
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "tp": 78,
+          "fp": 19,
+          "fn": 16,
+          "f1": 0.8167539267015707
+        },
+        {
+          "camera_family": "family_05",
+          "tp": 38,
+          "fp": 0,
+          "fn": 6,
+          "f1": 0.926829268292683
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "tp": 102,
+          "fp": 25,
+          "fn": 20,
+          "f1": 0.8192771084337349
+        },
+        {
+          "camera_family": "family_10",
+          "tp": 27,
+          "fp": 6,
+          "fn": 8,
+          "f1": 0.7941176470588235
+        },
+        {
+          "camera_family": "family_13",
+          "tp": 28,
+          "fp": 8,
+          "fn": 1,
+          "f1": 0.8615384615384616
+        },
+        {
+          "camera_family": "family_17_20",
+          "tp": 84,
+          "fp": 4,
+          "fn": 3,
+          "f1": 0.96
+        },
+        {
+          "camera_family": "family_19",
+          "tp": 17,
+          "fp": 4,
+          "fn": 5,
+          "f1": 0.7906976744186046
+        },
+        {
+          "camera_family": "family_21",
+          "tp": 22,
+          "fp": 2,
+          "fn": 3,
+          "f1": 0.8979591836734694
+        },
+        {
+          "camera_family": "family_22",
+          "tp": 46,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.989247311827957
+        }
+      ],
+      "total_predictions": 774
+    },
+    "after": {
+      "metrics": {
+        "tp": 598,
+        "fp": 90,
+        "fn": 82,
+        "precision": 0.8691860465116279,
+        "recall": 0.8794117647058823,
+        "f1": 0.8742690058479532
+      },
+      "source_macro_f1": 0.877443248740273,
+      "sources": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "tp": 160,
+          "fp": 37,
+          "fn": 15,
+          "f1": 0.8602150537634409
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "tp": 78,
+          "fp": 14,
+          "fn": 16,
+          "f1": 0.8387096774193549
+        },
+        {
+          "camera_family": "family_05",
+          "tp": 38,
+          "fp": 0,
+          "fn": 6,
+          "f1": 0.926829268292683
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "tp": 100,
+          "fp": 21,
+          "fn": 22,
+          "f1": 0.823045267489712
+        },
+        {
+          "camera_family": "family_10",
+          "tp": 27,
+          "fp": 5,
+          "fn": 8,
+          "f1": 0.8059701492537313
+        },
+        {
+          "camera_family": "family_13",
+          "tp": 28,
+          "fp": 5,
+          "fn": 1,
+          "f1": 0.9032258064516129
+        },
+        {
+          "camera_family": "family_17_20",
+          "tp": 84,
+          "fp": 4,
+          "fn": 3,
+          "f1": 0.96
+        },
+        {
+          "camera_family": "family_19",
+          "tp": 15,
+          "fp": 2,
+          "fn": 7,
+          "f1": 0.7692307692307693
+        },
+        {
+          "camera_family": "family_21",
+          "tp": 22,
+          "fp": 2,
+          "fn": 3,
+          "f1": 0.8979591836734694
+        },
+        {
+          "camera_family": "family_22",
+          "tp": 46,
+          "fp": 0,
+          "fn": 1,
+          "f1": 0.989247311827957
+        }
+      ],
+      "total_predictions": 742
+    },
+    "difference": {
+      "recovered_event_ids": [
+        "REUSE_14_006_E0016_B09"
+      ],
+      "lost_event_ids": [
+        "REUSE_07_007_E0008_B05",
+        "REUSE_08_005_E0002_B02",
+        "REUSE_19_004_E0001_B01",
+        "REUSE_19_007_E0005_B04"
+      ],
+      "delta": {
+        "tp": -3,
+        "fp": -22,
+        "fn": 3,
+        "f1": 0.011383147987220954
+      },
+      "recovered": 1,
+      "lost": 4
+    }
+  },
+  "historical_replay_is_new_candidate_result": false,
+  "model_check_source_revision": "Only epoch timing/status callback subsequently added; algorithm unchanged",
+  "input_sha256": {
+    "experiments/20261110_adapted_visual_contact/protocol_v001.json": "0d34ce9d928367066e97b972d986230c35e964f92adf631405a01b172e1b29c7",
+    "experiments/20261110_adapted_visual_contact/code/extract_stem_features.py": "6482721ee7438497f1d183d440fd0a98aaac007d880d982d202b919f20988403",
+    "experiments/20261110_adapted_visual_contact/code/prepare_visual_assets.py": "6546f8eb51e5e75c2d749f988a698014a4e0d631b382bdb1e5efe19728a0456e",
+    "experiments/20261110_adapted_visual_contact/code/replay_adapted_visual.py": "5ad95cb678394d00263159f7ad276fe1397025da66029107f51d1d8af7361d6f",
+    "experiments/20261110_adapted_visual_contact/code/train_adapted_visual.py": "6a8dc9104fa8594f10f4f1b68a84b044df6d57bb074bf37b3ca62e14e57853c0",
+    "experiments/20261110_adapted_visual_contact/code/visual_packet.py": "2a6e5be8a7d234df45628b097dddc4fdab745eeac038010665382ad0f2b84705",
+    "experiments/20261110_adapted_visual_contact/versions/v001/participant/pingpang/participant/adapted_visual_v001/model.py": "45d7bb77eff31c92d9d9dd0e8671d81c9b295dc108c71527ee2b56615a02e7ee",
+    "experiments/20261110_adapted_visual_contact/runs/assets_v001/plan.json": "d02848851355e9d77a0c2b2d9041f2ce2b33a62dd54093cae3b79770ef515e0a",
+    "experiments/20261110_adapted_visual_contact/analysis/model_check_v001.json": "0d2a670d8943335b7c6e4168f3ec8eda1fa7bc2e54fc534ff23a50346d091273",
+    "experiments/20261110_adapted_visual_contact/analysis/stem_interface_v001.json": "c5c1d5e3e291a6eb10125d856da02cb0186ed65dea108e4367e91e9848145605"
+  },
+  "packet": {
+    "server_base": "/mnt/storage/experiments/20261110_adapted_visual_contact/server_batches/research_v001",
+    "timeout_seconds": 0,
+    "verify_command": [
+      "python",
+      "-B",
+      "code/visual_packet.py",
+      "--bundle-root",
+      "."
+    ],
+    "execute_command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/visual_packet.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/research_v001"
+    ],
+    "status_paths": [
+      "runs/research_v001/batch_receipt.json",
+      "runs/research_v001/training/run_status.json"
+    ],
+    "archive_local_path": "experiments/20261110_adapted_visual_contact/runs/packet_v002/adapted_visual_research_v001.zip",
+    "archive_bytes": 16830476,
+    "archive_sha256": "491374db0d953d91ed1e82881138afd76d5280aa0874d8e9c81b5f9e8d8d2ac3"
+  }
+}

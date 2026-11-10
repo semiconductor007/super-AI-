@@ -1,0 +1,80 @@
+{
+  "schema": "adapted_visual_contact_protocol.v1",
+  "date_shanghai": "2026-11-10",
+  "question": "Does sharper local visual evidence with limited task adaptation improve the complete frozen CHANNEL event chain?",
+  "main_candidate_retained": "CHANNEL_TABLE_FINAL154_V001",
+  "development": {
+    "videos": 121,
+    "source_folds": 10,
+    "candidate_index": "experiments/20261108_channel_event_adaptation/runs/dataset_v002/dense/index.jsonl",
+    "input_view": "augmented only",
+    "labels": "Unchanged physical-event interval bags and legal background rows from the original visual trial",
+    "new_independent_examples_from_augmentation": false,
+    "former33_used": false,
+    "external130_used": false,
+    "public15_used": false
+  },
+  "input": {
+    "time_offsets_seconds": [-0.08, 0, 0.08],
+    "max_native_time_error_seconds": 0.04,
+    "physical_crop_sizes_at_720": [80, 192],
+    "physical_minimum_side": 32,
+    "anchor": "Original candidate center, same as prior visual trial, with original zero padding",
+    "resampled_rgb_size": 96,
+    "resampling": "PIL BILINEAR; physical field of view unchanged, only resampled image representation differs",
+    "time_and_row_mapping": "Byte-identical prior rows.jsonl and time_features.npy, original real PTS and missing-frame masks",
+    "normalization": "Existing ImageNet mean/std, no fitting on video data",
+    "raw_rgb_cache_saved": false
+  },
+  "model": {
+    "backbone": "Existing MobileNetV3-small ImageNet pretrained weights",
+    "pretrained_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "stem": "features[0:10], frozen parameters and evaluation-mode BatchNorm",
+    "stem_output_shape": [96, 3, 3],
+    "cache_dtype": "float32",
+    "cache_sharing": "Frozen pretrained stem only, no video-derived fit or statistics; shared across source folds",
+    "trainable": "features[10:] plus new 576-to-24 projection and original ordered-three-frame/difference classification-head pattern",
+    "all_pretrained_batchnorm": "Statistics and affine parameters frozen even during tail training",
+    "classes": ["table_contact", "racket_hit", "background"]
+  },
+  "training": {
+    "fits": 10,
+    "epochs": 16,
+    "seed": 20261109,
+    "event_batch_size": 48,
+    "background_rows_per_event": 2,
+    "optimizer": "AdamW",
+    "tail_learning_rate": 0.0001,
+    "new_head_learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "loss": "Original contact-visual interval-bag competing-class loss, event/background weight 0.5 each",
+    "checkpoint": "Fixed final epoch, no held-out epoch selection",
+    "cuda": "Fixed seed and recorded fast CUDA configuration; no claim of cross-device bitwise deterministic reproduction",
+    "training_data_boundary": "Every source held out once, event bags and backgrounds from training sources only"
+  },
+  "evaluation": {
+    "baseline": "Frozen original CHANNEL_TABLE source-held-out predictions, exact frame/PTS/XY reproduction required",
+    "integration": "Existing visual-shortlist candidate rule and equal geometric probability combination before dense selection; unchanged window/gap/table/80ms conflict",
+    "shortlist": "Same strict-boundary shortlist as original deployed visual trial; no threshold sweep",
+    "historical_visual_comparison": "Old 32px tiny-CNN shortlist result retained as a mechanism reference, not an extra new training arm",
+    "primary": "121 strict temporal F1, paired recovered/lost events and source changes",
+    "secondary": "40ms temporal F1 and apply counts; no precise XY truth on121",
+    "predictions_sealed_before_scoring": true,
+    "no_new_fusion_model": true
+  },
+  "decision": {
+    "continue": "Complete-chain net benefit across sources sufficient to justify frozen deployment fit and real-runtime validation; do not reject solely for tiny macro changes",
+    "stop": "No net benefit or recall loss outweighs removed false positives; do not repeatedly sweep architecture, epochs or fusion weights",
+    "attribution": "This tests an upgraded visual representation as a whole, not an isolated causal claim for resolution or tail adaptation",
+    "deployment": "Only after source-held-out benefit, fit the fixed visual recipe for154 and compare fixed main/candidate on external130 and public15, both primary metrics improve and inference FPS >=55",
+    "former33": "Already training-in; never call it a fresh independent confirmation set"
+  },
+  "budget": {"target_inference_fps": 55, "design_added_average_ms_per_native_frame": 2, "server_poll_minutes": 5},
+  "references": [
+    "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136950033.pdf",
+    "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w53/Voeikov_TTNet_Real-Time_Temporal_and_Spatial_Video_Analysis_of_Table_Tennis_CVPRW_2020_paper.pdf",
+    "experiments/20261108_visual_event_features/实验记录.md",
+    "experiments/20261109_contact_visual_evidence/实验记录.md",
+    "experiments/20261109_visual_external_gate/实验记录.md"
+  ]
+}

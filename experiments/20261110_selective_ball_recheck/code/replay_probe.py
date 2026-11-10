@@ -156,6 +156,8 @@ def main():
     args = parser.parse_args()
     if bool(args.plan) != bool(args.probe_results):
         parser.error('--plan and --probe-results must be supplied together')
+    if args.plan:
+        args.plan, args.probe_results = args.plan.resolve(), args.probe_results.resolve()
     args.output.mkdir(parents=True, exist_ok=False)
     started = time.perf_counter()
     receipt = dict(completed=False, command=sys.argv, started_utc=datetime.now(timezone.utc).isoformat())

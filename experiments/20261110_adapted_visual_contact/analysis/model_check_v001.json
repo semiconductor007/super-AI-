@@ -1,0 +1,43 @@
+{
+  "completed": true,
+  "checked_utc": "2026-11-10T07:00:06.081705+00:00",
+  "device": "cpu",
+  "torch": "2.1.2+cpu",
+  "torchvision": "0.16.2+cpu",
+  "model_source_sha256": "45d7bb77eff31c92d9d9dd0e8671d81c9b295dc108c71527ee2b56615a02e7ee",
+  "training_source_sha256": "b897bd6893902c39e5783d2ffd3f5235b9a80c2219747d2f9d6193883002ef52",
+  "pretrained_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+  "frozen_loss_source_sha256": "f98a520bb7097e9f2486c302458051fcac94dff54e6ae03d00f6b74c24b59f99",
+  "stem_shape": [
+    2,
+    3,
+    2,
+    96,
+    3,
+    3
+  ],
+  "parameters": 948859,
+  "trainable_parameters": 660347,
+  "trainable_tail_parameters": 638496,
+  "synthetic_batch_rows": 223,
+  "synthetic_event_bags": 48,
+  "synthetic_background_rows": 96,
+  "synthetic_optimizer_steps": 3,
+  "synthetic_step_seconds": [
+    1.690101100015454,
+    1.7089055000105873,
+    1.6650079999817535
+  ],
+  "cache_float32_bytes": 364103424,
+  "checks": [
+    "direct_and_cached_logits_exact",
+    "missing_slot_invariant",
+    "finite_class_logits",
+    "old_loss_value_and_gradient_equivalent",
+    "stem_and_all_bn_unchanged",
+    "tail_and_head_updated"
+  ],
+  "real_training_runs": 0,
+  "scoring_runs": 0,
+  "ssh": false
+}
