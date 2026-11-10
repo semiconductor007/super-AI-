@@ -1,0 +1,37 @@
+{
+  "kind": "pool_control",
+  "training": {
+    "epochs": 80,
+    "seed": 20261103,
+    "event_batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "threads": 1,
+    "interop_threads": 1,
+    "checkpoint": "fixed_final_epoch",
+    "new_fusion_head": false
+  },
+  "data_manifest_sha256": "05af2745d5ceceddffa0701c01af2f32c663362f55e42c8a63fcb466bba29021",
+  "source_sha256": {
+    "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/model.pt": "6ca264a9638b7eb23d141dd2d789cf7df2bf842e79412baa00cb88ade4d749c7",
+    "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/normalization.json": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+    "experiments/20261108_channel_event_adaptation/runs/deployment_v001/dense/fit_result.json": "0e131ade101690f33c6a5c2a64fef582885d3b2eeb7bcdad7fcc1214a92b4d64",
+    "experiments/20261110_sprint_temporal/protocol_v001.json": "7c497133e549d0a8599abad618d680d3977f0ed9cd3ee5242e27f37f15d16687",
+    "experiments/20261110_sprint_temporal/code/fit_deployment.py": "f821fd86fc856360326ff7f856b00eb842f949337b752a463a1e5c7025b3da07",
+    "experiments/20261110_sprint_temporal/code/fit_temporal.py": "857a4aeebf054c82b755ccc83f851dfe4d42c653243a248692d441b6d7ab895c",
+    "experiments/20261110_sprint_temporal/code/temporal_head.py": "f488e70a47a2537ec66bca6f15a062500ea2af52d0534c633a4279a7527de8d2"
+  },
+  "videos": 121,
+  "physical_events": 1168,
+  "variants": 2320,
+  "training_legal_membership_sha256": "355a3d2ee50fd7e301144799630734ff762122d1ac83a81130189edad55a9b36",
+  "background_by_view": {
+    "original": 13571,
+    "augmented": 13924
+  },
+  "protected33_used": false,
+  "public15_used": false,
+  "external130_used": false,
+  "scope": "full121 deployment only, no independent evaluation"
+}
