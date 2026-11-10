@@ -124,7 +124,7 @@ def prepare(packet, table):
                    EXTERNAL / 'code/run_external130_batch.py', EXTERNAL / 'code/public_heads_batch.py'):
         copy(source, bundle / 'code' / source.name)
     copy(activation, bundle / 'activation.json')
-    copy(EXTERNAL / 'data/runtime_plan_v001.json', bundle / 'external_plan.json')
+    copy(EXTERNAL / 'runtime_plan_v001.json', bundle / 'external_plan.json')
     copy(OLD_PUBLIC / 'plan.json', bundle / 'public_plan.json')
     api.save(bundle / 'final_plan.json', dict(chain=chain, activation_sha256=digest, weight_sha256=hashes))
     files = [dict(path=p.relative_to(bundle).as_posix(), bytes=p.stat().st_size, sha256=api.sha(p))
