@@ -1,0 +1,321 @@
+{
+  "schema": "final154_scoring_selfcheck.v2",
+  "checked_utc": "2026-11-10T04:24:53.962246+00:00",
+  "source_sha256": "d27ae2f07c822202332a00eeba7bc12efe731a4efe30291402955c670e5112e1",
+  "check121": {
+    "CHANNEL_TABLE": 87.05413984021352,
+    "VISUAL_SHORTLIST": 88.19574084241901
+  },
+  "external32": {
+    "scope": "fixed external32 source holdout from the earlier external-data training experiment",
+    "role": "auxiliary comparison only; does not change final154 adoption gate",
+    "exposure": "Previously evaluated in the external A/B experiment; not a fresh blind test",
+    "videos": 32,
+    "source_groups": 12,
+    "baseline_chain": "CHANNEL_TABLE",
+    "split_sha256": "21c391aa4db5c11584793e48247012e3899649df34f0d2785a4a9aea81cdbcbf",
+    "baseline_summary_sha256": "de4c99c6bc1e113f49ae0b61b160c31b752d501dac7130d0830e13c09d466982",
+    "baseline_all130_details_sha256": "3ac372b6f7db39ef5e1262ec9399b1e3599bfef25b0a2460bd2325b323142c3c",
+    "labels_receipt_sha256": "7069b25786490e8ec6939f84c5d2e85b66fe8d42b2803a7ea4531d7151c99e40",
+    "baseline": {
+      "representative_time": {
+        "micro": {
+          "TP": 166,
+          "FP": 53,
+          "FN": 38,
+          "precision": 0.7579908675799086,
+          "recall": 0.8137254901960784,
+          "F1": 0.7848699763593381,
+          "predictions": 247,
+          "scored_events": 204,
+          "ignored_predictions": 28,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 0,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "source_group_macro": {
+          "source_groups": 12,
+          "definition": "Unweighted mean of defined per-source-group metrics",
+          "precision": 0.762861984385322,
+          "precision_defined_groups": 12,
+          "recall": 0.816802320224018,
+          "recall_defined_groups": 12,
+          "F1": 0.7839500693729876,
+          "F1_defined_groups": 12
+        },
+        "GT_provenance_recall_only": {
+          "original_AI_reference": {
+            "annotated_events": 194,
+            "scorable_events": 182,
+            "TP": 156,
+            "FN": 26,
+            "recall": 0.8571428571428571,
+            "excluded_status_counts": {
+              "excluded_special": 12
+            }
+          },
+          "local_human_addition": {
+            "annotated_events": 28,
+            "scorable_events": 22,
+            "TP": 10,
+            "FN": 12,
+            "recall": 0.45454545454545453,
+            "excluded_status_counts": {
+              "excluded_unresolved_type": 6
+            }
+          }
+        }
+      },
+      "representative_spatiotemporal": {
+        "micro": {
+          "TP": 151,
+          "FP": 63,
+          "FN": 47,
+          "precision": 0.705607476635514,
+          "recall": 0.7626262626262627,
+          "F1": 0.7330097087378641,
+          "predictions": 247,
+          "scored_events": 198,
+          "ignored_predictions": 33,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 6,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "source_group_macro": {
+          "source_groups": 12,
+          "definition": "Unweighted mean of defined per-source-group metrics",
+          "precision": 0.7187662396608476,
+          "precision_defined_groups": 12,
+          "recall": 0.7782676631360842,
+          "recall_defined_groups": 12,
+          "F1": 0.7422249776549917,
+          "F1_defined_groups": 12
+        },
+        "GT_provenance_recall_only": {
+          "original_AI_reference": {
+            "annotated_events": 194,
+            "scorable_events": 176,
+            "TP": 141,
+            "FN": 35,
+            "recall": 0.8011363636363636,
+            "excluded_status_counts": {
+              "excluded_without_coordinate": 6,
+              "excluded_special": 12
+            }
+          },
+          "local_human_addition": {
+            "annotated_events": 28,
+            "scorable_events": 22,
+            "TP": 10,
+            "FN": 12,
+            "recall": 0.45454545454545453,
+            "excluded_status_counts": {
+              "excluded_unresolved_type": 6
+            }
+          }
+        }
+      }
+    },
+    "final": {
+      "representative_time": {
+        "micro": {
+          "TP": 166,
+          "FP": 53,
+          "FN": 38,
+          "precision": 0.7579908675799086,
+          "recall": 0.8137254901960784,
+          "F1": 0.7848699763593381,
+          "predictions": 247,
+          "scored_events": 204,
+          "ignored_predictions": 28,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 0,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "source_group_macro": {
+          "source_groups": 12,
+          "definition": "Unweighted mean of defined per-source-group metrics",
+          "precision": 0.762861984385322,
+          "precision_defined_groups": 12,
+          "recall": 0.816802320224018,
+          "recall_defined_groups": 12,
+          "F1": 0.7839500693729876,
+          "F1_defined_groups": 12
+        },
+        "GT_provenance_recall_only": {
+          "original_AI_reference": {
+            "annotated_events": 194,
+            "scorable_events": 182,
+            "TP": 156,
+            "FN": 26,
+            "recall": 0.8571428571428571,
+            "excluded_status_counts": {
+              "excluded_special": 12
+            }
+          },
+          "local_human_addition": {
+            "annotated_events": 28,
+            "scorable_events": 22,
+            "TP": 10,
+            "FN": 12,
+            "recall": 0.45454545454545453,
+            "excluded_status_counts": {
+              "excluded_unresolved_type": 6
+            }
+          }
+        }
+      },
+      "representative_spatiotemporal": {
+        "micro": {
+          "TP": 151,
+          "FP": 63,
+          "FN": 47,
+          "precision": 0.705607476635514,
+          "recall": 0.7626262626262627,
+          "F1": 0.7330097087378641,
+          "predictions": 247,
+          "scored_events": 198,
+          "ignored_predictions": 33,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 6,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "source_group_macro": {
+          "source_groups": 12,
+          "definition": "Unweighted mean of defined per-source-group metrics",
+          "precision": 0.7187662396608476,
+          "precision_defined_groups": 12,
+          "recall": 0.7782676631360842,
+          "recall_defined_groups": 12,
+          "F1": 0.7422249776549917,
+          "F1_defined_groups": 12
+        },
+        "GT_provenance_recall_only": {
+          "original_AI_reference": {
+            "annotated_events": 194,
+            "scorable_events": 176,
+            "TP": 141,
+            "FN": 35,
+            "recall": 0.8011363636363636,
+            "excluded_status_counts": {
+              "excluded_without_coordinate": 6,
+              "excluded_special": 12
+            }
+          },
+          "local_human_addition": {
+            "annotated_events": 28,
+            "scorable_events": 22,
+            "TP": 10,
+            "FN": 12,
+            "recall": 0.45454545454545453,
+            "excluded_status_counts": {
+              "excluded_unresolved_type": 6
+            }
+          }
+        }
+      }
+    },
+    "comparison": {
+      "representative_time": {
+        "candidate": {
+          "TP": 166,
+          "FP": 53,
+          "FN": 38,
+          "precision": 0.7579908675799086,
+          "recall": 0.8137254901960784,
+          "F1": 0.7848699763593381,
+          "predictions": 247,
+          "scored_events": 204,
+          "ignored_predictions": 28,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 0,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "baseline": {
+          "TP": 166,
+          "FP": 53,
+          "FN": 38,
+          "precision": 0.7579908675799086,
+          "recall": 0.8137254901960784,
+          "F1": 0.7848699763593381,
+          "predictions": 247,
+          "scored_events": 204,
+          "ignored_predictions": 28,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 0,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "delta": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "F1": 0.0
+        },
+        "macro_F1_delta": 0.0
+      },
+      "representative_spatiotemporal": {
+        "candidate": {
+          "TP": 151,
+          "FP": 63,
+          "FN": 47,
+          "precision": 0.705607476635514,
+          "recall": 0.7626262626262627,
+          "F1": 0.7330097087378641,
+          "predictions": 247,
+          "scored_events": 198,
+          "ignored_predictions": 33,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 6,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "baseline": {
+          "TP": 151,
+          "FP": 63,
+          "FN": 47,
+          "precision": 0.705607476635514,
+          "recall": 0.7626262626262627,
+          "F1": 0.7330097087378641,
+          "predictions": 247,
+          "scored_events": 198,
+          "ignored_predictions": 33,
+          "excluded_special_events": 12,
+          "excluded_without_coordinate_events": 6,
+          "unknown_ranges": 26,
+          "excluded_unresolved_type_events": 6,
+          "ignored_unresolved_type_predictions": 4
+        },
+        "delta": {
+          "TP": 0,
+          "FP": 0,
+          "FN": 0,
+          "F1": 0.0
+        },
+        "macro_F1_delta": 0.0
+      }
+    }
+  },
+  "tests": {
+    "original_public_baselines_reproduced": true,
+    "fixed32_baseline_exact_counts_and_per_video": true,
+    "fixed32_macro_roundoff_tolerance": 1e-12,
+    "fixed32_baseline_to_baseline_zero_delta": true
+  },
+  "adoption_gate_unchanged": "public total delta > 0 and both external130 SAFE representative F1 deltas > 0",
+  "runtime_asset_check": "runtime_weights_before == weight_sha256 == runtime_weights_after",
+  "no_model_inference": true,
+  "no_training": true
+}

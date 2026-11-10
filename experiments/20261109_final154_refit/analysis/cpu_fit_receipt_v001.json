@@ -1,0 +1,108 @@
+{
+  "schema": "final154_cpu_fit_receipt.v1",
+  "checked_utc": "2026-11-10T04:30:28.373556+00:00",
+  "all_checks_passed": true,
+  "chain": "CHANNEL_TABLE",
+  "activation_sha256": "ff18f83d9608ccb30e2458eac6bd3e29ad8ff408ca6e335969f3fe46620f86d5",
+  "training_membership_sha256": "0dab1a545ab79b7927d8e5b18436dee0b2a25e40d34b4e9d5e701b571fb7b1db",
+  "training_videos": 154,
+  "dense_window_recipe": {
+    "epochs": 80,
+    "seed": 20261103,
+    "event_batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "threads": 2,
+    "interop_threads": 1,
+    "checkpoint": "fixed_final_epoch",
+    "new_fusion_head": false
+  },
+  "gap_recipe": {
+    "epochs": 200,
+    "seed": 20261107,
+    "learning_rate": 0.02,
+    "weight_decay": 0.01,
+    "cpu_threads": 2,
+    "checkpoint": "last",
+    "dtype": "float64",
+    "classes": [
+      "table_contact",
+      "racket_hit",
+      "background"
+    ],
+    "acceptance": "argmax == table_contact",
+    "minimum_interval_seconds": 0.08,
+    "normalization": "training weighted mean/std; scale below 1e-6 becomes 1",
+    "weighting": "equal class; equal available source within class; equal original group within source/class; split group mass across rows"
+  },
+  "models": {
+    "dense": {
+      "model_path": "experiments/20261109_final154_refit/runs/dense_v001/model.pt",
+      "model_sha256": "f1840957d1e6abf159d2fa3ab07024ea4b9c1b1ed27a9aefeb2483c9af1611ef",
+      "normalization_sha256": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+      "epochs": 80,
+      "optimizer_updates": 1760,
+      "physical_events": 1371,
+      "event_variants": 2722,
+      "legal_rows": 39277,
+      "background_by_view": {
+        "original": 15841,
+        "augmented": 16275
+      },
+      "training_videos": 154,
+      "normalization_fits": 0,
+      "model_evaluation_runs": 0,
+      "scoring_runs": 0,
+      "wall_seconds": 473.2466334000055,
+      "fit_result_sha256": "6cb76e00ba780bd6ad7467bd140d27ea4d37b42cbc9fa4a9e37405bb933d3b06",
+      "status_sha256": "2a405713ada66461f5d87c476db84c2188a8220aae08db77e7ba1647397cf326",
+      "checks": "model/normalization/source SHA, original recipe, finite model tensors, exact154 membership, complete80 epochs, sealed sample counts, no evaluation"
+    },
+    "window": {
+      "model_path": "experiments/20261109_final154_refit/runs/window_v001/model.pt",
+      "model_sha256": "b23fb206dfa3a2a45ea196d482528f3f287cf9c9845d5fdde79b18f428add188",
+      "normalization_sha256": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e",
+      "epochs": 80,
+      "optimizer_updates": 1360,
+      "physical_events": 1040,
+      "event_variants": 2080,
+      "legal_rows": 17062,
+      "background_by_view": {
+        "original": 2178,
+        "augmented": 2178
+      },
+      "training_videos": 154,
+      "normalization_fits": 0,
+      "model_evaluation_runs": 0,
+      "scoring_runs": 0,
+      "wall_seconds": 108.98546090000309,
+      "fit_result_sha256": "6f06bd578581f3f133b095abf071b74e23e77a9dded3bf08eeaa1518643d832f",
+      "status_sha256": "0c85b9596deb1498f44bb146a313017cc8d3677f37eb0cecd001307f83b7ee62",
+      "checks": "model/normalization/source SHA, original recipe, finite model tensors, exact154 membership, complete80 epochs, sealed sample counts, no evaluation"
+    },
+    "gap": {
+      "model_path": "experiments/20261109_final154_refit/runs/gap_fit_v001/weights/fold_00.json",
+      "model_sha256": "343091843644a3145b463aa3454e8cb2363390bef76a43d36fb817cbb6dc68c1",
+      "epochs": 200,
+      "optimizer_updates": 200,
+      "prepared_rows": 1270,
+      "effective_rows": 1229,
+      "independent_groups": 824,
+      "groups_by_class": {
+        "2": 348,
+        "1": 224,
+        "0": 252
+      },
+      "training_videos": 154,
+      "normalization_fits": 1,
+      "evaluation_runs": 0,
+      "wall_seconds": 1.1973430999787524,
+      "fit_report_sha256": "453bebc144a6f11bf8bbf440679c450724a443a9e675efe3c00524dc207738d5",
+      "checks": "model/source/input SHA, original config, finite coefficients and positive scale, exact154 membership, fixed200epoch full batch updates, no heldout evaluation"
+    }
+  },
+  "inspection_only": true,
+  "training_runs_started_by_this_check": 0,
+  "scoring_runs_started_by_this_check": 0
+}

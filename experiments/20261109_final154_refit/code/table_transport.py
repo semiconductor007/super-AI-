@@ -81,14 +81,21 @@ def main():
         def deploy(client, name, selected_cfg):
             if extra_cfg is not None:
                 code = """from pathlib import Path
-import hashlib,json
+import hashlib,json,subprocess,zipfile
 b=Path(BASE)
 if b.exists():
  p=b/'payload.zip'
  assert p.stat().st_size==SIZE and hashlib.sha256(p.read_bytes()).hexdigest()==SHA
- assert json.loads((b/'deploy_verify.json').read_text())['exit_code']==0
+ with zipfile.ZipFile(p) as z: manifest=z.read('PAYLOAD_MANIFEST.json')
+ assert (b/'bundle/PAYLOAD_MANIFEST.json').read_bytes()==manifest
+ for row in json.loads(manifest)['files']:
+  f=b/'bundle'/row['path'];assert f.stat().st_size==row['bytes'] and hashlib.sha256(f.read_bytes()).hexdigest()==row['sha256'],row['path']
+ verify=subprocess.run(VERIFY,cwd=b/'bundle',capture_output=True,text=True,timeout=180)
+ result=dict(exit_code=verify.returncode,stdout=verify.stdout,stderr=verify.stderr)
+ with (b/('dependency_reverify_'+str(__import__('time').time_ns())+'.json')).open('x') as f:json.dump(result,f)
+ assert verify.returncode==0,result
 print(json.dumps(dict(exists=b.exists())))
-""".replace("Path(BASE)", "Path(" + repr(extra_cfg["server_base"]) + ")").replace("SIZE", str(extra_cfg["archive_bytes"])).replace("SHA", repr(extra_cfg["archive_sha256"]))
+""".replace("Path(BASE)", "Path(" + repr(extra_cfg["server_base"]) + ")").replace("SIZE", str(extra_cfg["archive_bytes"])).replace("SHA", repr(extra_cfg["archive_sha256"])).replace("VERIFY", repr(extra_cfg["verify_command"]))
                 state = transport.remote(client, "table_extra", "dependency_check", code)
                 if not state["exists"]:
                     deploy_archive(client, "table_extra", extra_cfg)

@@ -124,7 +124,7 @@ def prepare(packet, table):
                    EXTERNAL / 'code/run_external130_batch.py', EXTERNAL / 'code/public_heads_batch.py'):
         copy(source, bundle / 'code' / source.name)
     copy(activation, bundle / 'activation.json')
-    copy(EXTERNAL / 'runtime_plan_v001.json', bundle / 'external_plan.json')
+    copy(EXTERNAL / 'data/runtime_plan_v001.json', bundle / 'external_plan.json')
     copy(OLD_PUBLIC / 'plan.json', bundle / 'public_plan.json')
     api.save(bundle / 'final_plan.json', dict(chain=chain, activation_sha256=digest, weight_sha256=hashes))
     files = [dict(path=p.relative_to(bundle).as_posix(), bytes=p.stat().st_size, sha256=api.sha(p))
@@ -154,7 +154,9 @@ def execute(bundle, output):
             target = api.contained(runtime, source.relative_to(bundle / 'overlay').as_posix())
             copy(source, target)
             api.exact(target, api.sha(source), source.stat().st_size)
-    receipt = dict(plan, completed=False, exit_code=1, pid=os.getpid(), scopes={},
+    runtime_weights = {name: api.sha(runtime / weight_path(name)) for name in plan['weight_sha256']}
+    require(runtime_weights == plan['weight_sha256'], 'Final runtime weight identity differs')
+    receipt = dict(plan, runtime_weights_before=runtime_weights, completed=False, exit_code=1, pid=os.getpid(), scopes={},
                    started_utc=datetime.now(timezone.utc).isoformat())
     api.save(output / 'batch_receipt.json', receipt)
     try:
@@ -172,7 +174,9 @@ def execute(bundle, output):
             receipt['scopes'][name] = dict(result, engine_sha256=engine['sha256'], input_manifest_sha256=manifest, files=files)
             api.save(output / 'batch_receipt.json', receipt)
             print(name + ' complete', flush=True)
-        receipt.update(completed=True, exit_code=0)
+        runtime_after = {name: api.sha(runtime / weight_path(name)) for name in plan['weight_sha256']}
+        require(runtime_after == runtime_weights, 'Final runtime weights changed during evaluation')
+        receipt.update(runtime_weights_after=runtime_after, completed=True, exit_code=0)
     except BaseException:
         receipt['error'] = traceback.format_exc()
         raise
