@@ -151,7 +151,8 @@ def deploy():
 
 
 def run_selftest():
-    result = dict(completed=False, exit_code=1, stage='running_original_run_all', pid=os.getpid(), started=time.time(), cold_cache_allowed=True)
+    warm = RUN.name == 'selftest_warm_v002'
+    result = dict(completed=False, exit_code=1, stage='running_original_run_all', pid=os.getpid(), started=time.time(), cold_cache_allowed=not warm)
     save(RUN/'receipt.json', result)
     try:
         doc = manifest(CONTROL/'manifest.json')
@@ -161,6 +162,8 @@ def run_selftest():
         inputs.mkdir()
         for task in ('pingpang','basketball'):
             (inputs/task).symlink_to('/participant/'+task+'/public_data', target_is_directory=True)
+            if warm:
+                shutil.copytree(STAGE/'runs/selftest_v001/output'/task/'trt_cache', RUN/'output'/task/'trt_cache')
         command(['/participant/run_all.sh',str(inputs),str(RUN/'output')], RUN/'console.log', '/participant')
         result['tasks'] = {}
         for task, count, frames in [('pingpang',15,2109),('basketball',2,1500)]:
@@ -174,6 +177,8 @@ def run_selftest():
                 and all(v['status'] == 'ok' and not v.get('cpu_fallback') for v in status['videos'])
                 and status['solution_info']['backend'] in ('tensorrt_built','tensorrt_cached'), 'Incomplete or changed-backend '+task)
             info = status['solution_info']
+            if warm:
+                require(info['backend'] == 'tensorrt_cached' and status['timing']['engine_build_sec'] == 0, 'Warm run rebuilt engine')
             if task == 'pingpang':
                 seal = doc['deployment_seal']
                 require(all(info['visual_calibration'][k] == seal[k] for k in ('model_sha256','calibration_sha256','recipe_id','a','training_videos','calibration_videos')), 'Loaded visual identity differs')
@@ -205,7 +210,7 @@ def remote(action):
         idle()
         RUN.mkdir(parents=True, exist_ok=False)
         with (RUN/'launcher.log').open('w') as log:
-            proc = subprocess.Popen([PYTHON,'-u','-B',str(__file__),'--remote','run'], stdout=log, stderr=subprocess.STDOUT, env=env(), start_new_session=True)
+            proc = subprocess.Popen([PYTHON,'-u','-B',str(__file__),'--remote','run', *(['--warm'] if RUN.name == 'selftest_warm_v002' else [])], stdout=log, stderr=subprocess.STDOUT, env=env(), start_new_session=True)
         (RUN/'launcher.pid').write_text(str(proc.pid)+'\n', encoding='ascii')
         return dict(launched=True, pid=proc.pid, poll_seconds=300)
     if action == 'run':
@@ -225,7 +230,7 @@ def remote(action):
                if p.is_file() and not p.is_symlink() and p.suffix in {'.json','.jsonl','.txt','.log','.pid','.md'} and p.stat().st_size < 50000000]
     sources += [STAGE/'preflight.json', STAGE/'deployment.json', CONTROL/'manifest.json']
     rows = [dict(path=p.relative_to(STAGE).as_posix(), bytes=p.stat().st_size, sha256=sha(p)) for p in sorted(set(sources))]
-    archive = STAGE/'captain_selftest_evidence.zip'
+    archive = STAGE/('captain_warm_selftest_evidence.zip' if RUN.name == 'selftest_warm_v002' else 'captain_selftest_evidence.zip')
     require(not archive.exists(), 'Evidence archive already exists; download the existing archive')
     with zipfile.ZipFile(archive,'x',zipfile.ZIP_DEFLATED) as z:
         for row in rows:
@@ -268,7 +273,7 @@ def connect():
                     with client.open_sftp() as sftp:
                         sftp.put(str(PACKAGE/ZIP_NAME),(STAGE/(ZIP_NAME+'.partial')).as_posix())
                         sftp.rename((STAGE/(ZIP_NAME+'.partial')).as_posix(),(STAGE/ZIP_NAME).as_posix())
-                value = json.loads(ssh(shlex.join([PYTHON,'-B',(CONTROL/'captain_deploy.py').as_posix(),'--remote',action])))
+                value = json.loads(ssh(shlex.join([PYTHON,'-B',(CONTROL/'captain_deploy.py').as_posix(),'--remote',action, *(['--warm'] if RUN.name == 'selftest_warm_v002' else [])])))
                 print(json.dumps(value,ensure_ascii=False),flush=True)
                 if action == 'collect':
                     destination = EXP/'runs'/('captain_collection_'+time.strftime('%Y%m%d_%H%M%S'))
@@ -294,11 +299,15 @@ def connect():
 
 
 def main():
+    global RUN
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check',action='store_true')
     parser.add_argument('--connect',action='store_true')
+    parser.add_argument('--warm',action='store_true')
     parser.add_argument('--remote',choices=['preflight','deploy','launch','poll','collect','run'])
     args = parser.parse_args()
+    if args.warm:
+        RUN = STAGE/'runs/selftest_warm_v002'
     if args.remote:
         print(json.dumps(remote(args.remote),ensure_ascii=False),flush=True)
         return
