@@ -1,0 +1,107 @@
+{
+  "schema": "selective_roi_preparation.v1",
+  "ready_for_server": true,
+  "network_connections": 0,
+  "training_runs": 0,
+  "new_neural_ball_forwards": 0,
+  "plan_sha256": "2f0a2e35ed38b9b6bcfa31e351b15702eb2f9e8224e4f33f08a44e487abf6d77",
+  "packet": {
+    "server_base": "/mnt/storage/experiments/20261110_selective_ball_recheck/server_batches/probe_v001",
+    "timeout_seconds": 900,
+    "verify_command": [
+      "python",
+      "-B",
+      "code/probe_packet.py",
+      "--bundle-root",
+      "."
+    ],
+    "execute_command": [
+      "python",
+      "-u",
+      "-B",
+      "bundle/code/probe_packet.py",
+      "--bundle-root",
+      "bundle",
+      "--output",
+      "runs/probe_v001"
+    ],
+    "status_paths": [
+      "runs/probe_v001/batch_receipt.json"
+    ],
+    "archive_local_path": "experiments/20261110_selective_ball_recheck/runs/packet_v001/selective_roi_probe_v001.zip",
+    "archive_bytes": 96563,
+    "archive_sha256": "41e58b679cfd956a4e2ed4260a48223b443db0ba5f2b92a3c5682f3c53730515"
+  },
+  "engine": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/run_native121/S1/trt_cache/8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "relative_cache_path": "8.6.1/NVIDIA GeForce RTX 4090/ball-85e496496855.engine",
+    "sha256": "ac4ab1c4aab9fcb348c678dd7e8451af1c1f7aee173166e3540cde277432b40a"
+  },
+  "onnx": {
+    "server_path": "/mnt/storage/experiments/20261102_research_foundation/server_batches/native121_v001/research_foundation/versions/v001/participant/pingpang/participant/weights/ball.onnx",
+    "sha256": "a5a467f134ae7e2fc5679e395dca9af12b6dfcc65cee51e633c465beb0c61543"
+  },
+  "control": {
+    "completed": true,
+    "videos": 121,
+    "source_groups": 10,
+    "feature_arrays_exact": true,
+    "frame_pts_xy_exact": true,
+    "wall_seconds": 46.64785960002337,
+    "run_status_sha256": "08509a54ac61ba19c26e09346ddff38d4b6ba1dc9240dde2f31392df6fd514a6",
+    "prediction_seal_sha256": "20c909efafbf5d6310c8d99f52cf595b854a2aa9ac0c00661ed765200c4ccbaa"
+  },
+  "image_contract_check": {
+    "passed": true,
+    "neural_model_calls": 0,
+    "fake_model_calls": 2,
+    "official_three_frame_input_equal": true,
+    "official_three_frame_roi_input_equal": true,
+    "official_ch1_centroid_equal": true,
+    "roi_original_coordinates_equal": true,
+    "native_nonuniform_pts_preserved": true,
+    "three_channel_frame_mapping_equal": true,
+    "both_arms_same_rgb_triplet": true,
+    "invalid_contracts_rejected": [
+      "synthetic_boundary_window",
+      "nonadjacent_frames",
+      "out_of_bounds_crop",
+      "wrong_crop_scale",
+      "nonmonotonic_pts"
+    ],
+    "gpu_access": false,
+    "network_calls": 0,
+    "engine_builds": 0
+  },
+  "input_adapter_check": {
+    "passed": true,
+    "video_id": "00_001",
+    "checks": [
+      "same_point_is_noop",
+      "reliable_point_replacement",
+      "existing_support_preserved",
+      "new_dense_singleton",
+      "parent_frame_identity_preserved",
+      "unreliable_rejected",
+      "originals_unchanged"
+    ],
+    "synthetic_coordinate_edits": true,
+    "accuracy_claim": false,
+    "new_model_forward_calls": 0
+  },
+  "independent_static_review": "No blocking issue found; no new inference or training",
+  "estimated_server_minutes": [
+    5,
+    8
+  ],
+  "estimate_only": true,
+  "source_sha256": {
+    "code/check_probe.py": "7ecc36166e037b4bab91acd9c387fc39c4b91f29051a799d19b09930b5ab245d",
+    "code/check_roi_inputs.py": "26abeee1c24610106bc15f8d890d7c9c90f71827f3eab4a8ca6287441aca5212",
+    "code/prepare_probe.py": "03ebcc71e8ede1cef03507bd93eccf8ebacc341e2e7858954035008519081539",
+    "code/probe_gpu.py": "ec86d21fca83af59538198ef7194c6d27be1117b4695a9d73f2b31cae03cb1c5",
+    "code/probe_packet.py": "1197965601bdfc52a09ddaff37723c94f93d0457f2cf09592705b7d86161e3ae",
+    "code/replay_probe.py": "612390381171e61863ae29a2e0d983fb62097e8bc167181c61e3d4469c266b4e",
+    "code/roi_inputs.py": "4345058842b6b88ee49fbdd308346ff594584af56f6a72fec7b19c2979280714"
+  }
+}

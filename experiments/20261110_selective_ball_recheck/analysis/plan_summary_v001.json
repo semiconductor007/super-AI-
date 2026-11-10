@@ -1,0 +1,410 @@
+{
+  "schema": "selective_roi_probe_plan_summary.v1",
+  "completed": true,
+  "exit_code": 0,
+  "plan_path": "experiments/20261110_selective_ball_recheck/runs/plan_v001/plan.json",
+  "plan_sha256": "2f0a2e35ed38b9b6bcfa31e351b15702eb2f9e8224e4f33f08a44e487abf6d77",
+  "protocol": {
+    "scope": {
+      "data": "development121 only; original ten source-held-out families",
+      "videos": 121,
+      "current_deployment": "CHANNEL154",
+      "original33_used": false,
+      "external130_used": false,
+      "public15_used": false,
+      "new_training_runs": 0,
+      "labels_read": false,
+      "scores_read": false,
+      "preparation": "local JSON/cache metadata only; selected media SHA verification, no decoding"
+    },
+    "confidence_threshold": 0.75,
+    "bilateral_max_seconds_each_side": 0.16,
+    "disagreement_threshold_over_height": 0.04,
+    "observations": "exact existing channel fallback selector; reliable ch1 preserved, otherwise qualified ch0/ch2 maximum peak",
+    "categories": {
+      "weak": "augmented center None or peak < .75; needs nearest reliable left and right each within 160 ms",
+      "suspect": "reliable augmented center differs from any other reliable same-native-frame channel by > .04H, or from nearest bilateral reliable PTS interpolation by > .04H; this is a suspicion, not an error label",
+      "control": "reliable augmented center without either suspicious trigger; diagnostic control only"
+    },
+    "center_support": "native centers 1 through N-3 inclusive; all triplet frames retain original ch1 row support",
+    "roi": {
+      "size": "floor(W/2) by floor(H/2); approximately 2x enlargement, no size sweep",
+      "same_triplet_crop": true,
+      "coordinates": "integer xyxy; right/bottom exclusive; nearest-integer top-left then translated inside image",
+      "center": "weak/suspicious: bilateral reliable PTS interpolation; control: augmented center",
+      "weak_suspicious_support": "both nearest reliable endpoints and their linearly estimated positions at all three input PTS must be inside ROI; suspect original center is not required inside",
+      "control_support": "all actually reliable observations in the three input frames must be inside ROI",
+      "exclusions": "missing/too-distant bilateral support for triggered cases, or support outside fixed ROI; never widen or scan",
+      "interpretation": "bilateral linear positions place the crop only; they are not GT, event labels or contact decisions"
+    },
+    "selection": {
+      "per_source_per_category_maximum": 3,
+      "overall_maximum": 90,
+      "hash": "SHA256(f'{video_id}:{center_frame}:{category}') ascending within preference tier",
+      "order": "sorted camera families; three rounds; each round weak, suspect, control",
+      "diversity": "prefer video not yet selected in that family; then video unused in this category; then any eligible video",
+      "spacing": "selected center +/-3 native-frame closed intervals cannot overlap within a video; center distance >=7",
+      "shortage": "leave unfilled; do not replace a missing category"
+    },
+    "forwards": {
+      "fixed_arms": [
+        "same original three frames, full frame",
+        "same original three frames, fixed ROI"
+      ],
+      "original_official_model": true,
+      "center_output": "channel 1 only; original coordinate mapping",
+      "candidate_minimum_peak": 0.75
+    },
+    "downstream_arms": {
+      "CHANNEL_CONTROL": "unchanged cached CHANNEL source-held-out chain",
+      "FULL_WEAK": "update selected weak centers only when same-batch full-frame center peak >= .75",
+      "ROI_WEAK": "update selected weak centers only when ROI center peak >= .75",
+      "FULL_TRIGGERED": "update selected weak and suspect centers only when same-batch full-frame center peak >= .75",
+      "ROI_TRIGGERED": "update selected weak and suspect centers only when ROI center peak >= .75",
+      "full_frame_role": "same-batch decoder/engine/preprocessing drift control, not another algorithm",
+      "controls": "never change control outputs or use controls to adjust strategy",
+      "boundary": "observations must be replayed through the same source-held-out event chain; no final accuracy/FPS claim from probe"
+    },
+    "no_threshold_sweep": true,
+    "no_source_specific_rules": true,
+    "limitations": [
+      "Network peaks are not calibrated probabilities of correct ball localization.",
+      "Selection is blind to labels, but development121 has prior development exposure.",
+      "Bilateral crop placement uses future observations; online arrival/latency is not established.",
+      "Changed reliable observations are an intentional analysis input intervention, not an existing reliable-preservation claim.",
+      "Selected centers are a capped diagnostic sample, not exhaustive trigger coverage."
+    ]
+  },
+  "population": {
+    "native_videos": 121,
+    "source_families": 10,
+    "native_frames": 19778,
+    "original_ch1_native_rows": 19657,
+    "center_domain": 19415,
+    "augmented_reliable_native_rows": 17559,
+    "augmented_weak_native_rows": 2098,
+    "raw_by_category": {
+      "weak": 2027,
+      "suspect": 283,
+      "control": 17105
+    },
+    "raw_by_source_category": {
+      "family_00_14_18_23_24": {
+        "weak": 486,
+        "suspect": 103,
+        "control": 4831
+      },
+      "family_01_15_16": {
+        "weak": 231,
+        "suspect": 56,
+        "control": 1751
+      },
+      "family_05": {
+        "weak": 50,
+        "suspect": 33,
+        "control": 753
+      },
+      "family_06_07_08_12": {
+        "weak": 463,
+        "suspect": 15,
+        "control": 2542
+      },
+      "family_10": {
+        "weak": 187,
+        "suspect": 15,
+        "control": 634
+      },
+      "family_13": {
+        "weak": 40,
+        "suspect": 8,
+        "control": 751
+      },
+      "family_17_20": {
+        "weak": 142,
+        "suspect": 39,
+        "control": 2414
+      },
+      "family_19": {
+        "weak": 96,
+        "suspect": 6,
+        "control": 612
+      },
+      "family_21": {
+        "weak": 306,
+        "suspect": 3,
+        "control": 1134
+      },
+      "family_22": {
+        "weak": 26,
+        "suspect": 5,
+        "control": 1683
+      }
+    },
+    "raw_suspicion_subtypes": {
+      "same_native_channel_disagreement": 43,
+      "bilateral_interpolation_deviation": 266
+    },
+    "eligible_by_category": {
+      "weak": 1006,
+      "suspect": 265,
+      "control": 17105
+    },
+    "eligible_by_source_category": {
+      "family_00_14_18_23_24": {
+        "weak": 298,
+        "suspect": 90,
+        "control": 4831
+      },
+      "family_01_15_16": {
+        "weak": 157,
+        "suspect": 54,
+        "control": 1751
+      },
+      "family_05": {
+        "weak": 25,
+        "suspect": 33,
+        "control": 753
+      },
+      "family_06_07_08_12": {
+        "weak": 168,
+        "suspect": 15,
+        "control": 2542
+      },
+      "family_10": {
+        "weak": 74,
+        "suspect": 14,
+        "control": 634
+      },
+      "family_13": {
+        "weak": 29,
+        "suspect": 8,
+        "control": 751
+      },
+      "family_17_20": {
+        "weak": 109,
+        "suspect": 37,
+        "control": 2414
+      },
+      "family_19": {
+        "weak": 20,
+        "suspect": 6,
+        "control": 612
+      },
+      "family_21": {
+        "weak": 102,
+        "suspect": 3,
+        "control": 1134
+      },
+      "family_22": {
+        "weak": 24,
+        "suspect": 5,
+        "control": 1683
+      }
+    },
+    "excluded_count": 1039,
+    "excluded_reasons": {
+      "no_bilateral_reliable_support_within_160ms": 1001,
+      "support_outside_fixed_half_frame_roi": 38
+    }
+  },
+  "selection": {
+    "cases": 90,
+    "videos": 65,
+    "source_families": 10,
+    "by_category": {
+      "weak": 30,
+      "suspect": 30,
+      "control": 30
+    },
+    "by_source_category": {
+      "family_00_14_18_23_24": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_01_15_16": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_05": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_06_07_08_12": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_10": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_13": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_17_20": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_19": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_21": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_22": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      }
+    },
+    "different_video_counts_by_source_category": {
+      "family_00_14_18_23_24": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_01_15_16": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_05": {
+        "weak": 1,
+        "suspect": 1,
+        "control": 1
+      },
+      "family_06_07_08_12": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_10": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_13": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_17_20": {
+        "weak": 3,
+        "suspect": 3,
+        "control": 3
+      },
+      "family_19": {
+        "weak": 3,
+        "suspect": 2,
+        "control": 3
+      },
+      "family_21": {
+        "weak": 3,
+        "suspect": 2,
+        "control": 3
+      },
+      "family_22": {
+        "weak": 3,
+        "suspect": 1,
+        "control": 3
+      }
+    },
+    "missing_slots": {
+      "family_00_14_18_23_24": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_01_15_16": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_05": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_06_07_08_12": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_10": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_13": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_17_20": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_19": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_21": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      },
+      "family_22": {
+        "weak": 0,
+        "suspect": 0,
+        "control": 0
+      }
+    },
+    "center_intervals_nonoverlap": true,
+    "all_selected_media_hashes_verified": true
+  },
+  "costcoverage": {
+    "probe_center_triplets": 90,
+    "model_forwards_expected": 180,
+    "additional_roi_forwards_for_sample": 90,
+    "triggered_updates_at_most": 60,
+    "roi_pixel_area_fraction": 0.25,
+    "actual_roi_area_fraction_range": [
+      0.25,
+      0.25
+    ],
+    "eligible_triggered_centers": 1271,
+    "sampled_triggered_fraction_of_eligible": 0.04720692368214005,
+    "eligible_trigger_rate_per_native_frame": 0.06426332288401254,
+    "selected_decode_frame_upper_bound": 12627,
+    "note": "Rates describe this fixed cache and policy, not GPU FPS. Full-frame and crop both use the original model input size."
+  },
+  "input_sha256": {
+    "experiments/20261110_selective_ball_recheck/code/prepare_probe.py": "03ebcc71e8ede1cef03507bd93eccf8ebacc341e2e7858954035008519081539",
+    "experiments/20261110_selective_ball_recheck/protocol_v001.json": "63c082709ea670beaace67e29af0e2fe8659784881467ad0e0de9b0e73c69ad8",
+    "experiments/20261107_pose_decode_channels/code/channel_fallback_replay.py": "c019ec05ab870d58743a990692d44884192ad99d3f814b561fc15c0a1e95a381",
+    "experiments/20261107_pose_decode_channels/versions/v001/participant/pingpang/participant/ball_channel_fallback_v001/selector.py": "631e92b64ab62e8c9373f77a85e775c16322ea2ec140461fe62726ed93be667e",
+    "experiments/20261102_research_foundation/data/development_videos.json": "9cfc47ae2259a09e45fe62d9891cbbeafdbad6d6fca5eb9d58d8c54b28b32a5f",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/videos.json": "d6ded19c22b942e4206a2340e46c015fce663e193107400667c755bcff822a99",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/runtime/observations.jsonl": "f1fab01e1c066f5c92a999a69daacf387361854bf2e39de3b94986bfe19b04eb",
+    "experiments/20261103_dual_path_rebuild/runs/reservoir_v001/splits/lofo_by_video.json": "72e9dc844903ab122960e2d98ed993f8d0503274e1bea96a618733fe0ca98143",
+    "experiments/20261107_pose_gap_runtime/runs/server_full_runtime_v001/collection_20261107T130024049993Z/extracted/runs/runtime_and_channels_v001/ball_channels/native_frame_channels.jsonl": "8d95fe484f0b82fd11e3629becc4c7e62c4244cee90f4ddc06c20feec85ee84d"
+  },
+  "wall_seconds": 1.3653484000242315,
+  "artifact_sha256": {
+    "experiments/20261110_selective_ball_recheck/runs/plan_v001/population_by_video.json": "3a17ed6d9b8436a246df7302c35958a4dacb40fbb695113977b4735ef0632791",
+    "experiments/20261110_selective_ball_recheck/runs/plan_v001/exclusions.jsonl": "b898e2865ef577787afb93dfa1a14dc4ff700df046636f841408cbc9c3469616"
+  }
+}

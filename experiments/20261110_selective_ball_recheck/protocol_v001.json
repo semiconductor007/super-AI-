@@ -1,0 +1,67 @@
+{
+  "schema": "selective_ball_recheck_protocol.v1",
+  "date_shanghai": "2026-11-10",
+  "question": "Can one extra fixed local visual forward provide useful ball evidence to the frozen CHANNEL event chain?",
+  "main_candidate_retained": "CHANNEL_TABLE_FINAL154_V001",
+  "development_scope": "121 videos, existing 10 source-held-out event models; no new training",
+  "not_used": ["former33", "external130", "public15"],
+  "former33_role": "Already included in final154 training; not a holdout",
+  "sampling": {
+    "labels_or_event_model_scores_used": false,
+    "categories": ["weak", "suspect", "control"],
+    "maximum_per_category_per_source": 3,
+    "maximum_centers": 90,
+    "order": "Stable SHA256 of video, native frame, category; prefer distinct videos and disjoint center+-3-frame intervals",
+    "empty_strata": "Do not fill from event labels or other categories",
+    "native_center_range": "1 through frame_count-3 inclusive",
+    "reliable_confidence": 0.75,
+    "maximum_each_side_support_seconds": 0.16,
+    "suspect_distance_fraction_of_height": 0.04,
+    "suspect_definition": "Reliable enriched point disagrees with another reliable same-native-frame channel, or with time-interpolated two-sided support; this is a trigger, not proof of error",
+    "control_definition": "Reliable enriched point with neither weak nor suspect trigger"
+  },
+  "visual_probe": {
+    "model": "Existing official ball ONNX and old native121 frozen TensorRT engine",
+    "input_frames": "Three actual RGB native frames [t-1,t,t+1], no padding or invented frames",
+    "roi": "One common rectangle for all three frames; half native width and height, translated inside image; approximately 2x magnification",
+    "roi_center": "Two-sided reliable support interpolated at native PTS for triggers; observed center for control",
+    "roi_support": "Do not infer contact from linear support; use it only to locate a broad crop",
+    "input_shape": [1, 9, 288, 512],
+    "arms": ["full_frame", "fixed_half_frame_roi"],
+    "decoding": "Unchanged >0.7 heatmap weighted center; map crop coordinates back to native image; record all channels and components diagnostically",
+    "downstream_observation": "Only the center-frame ch1 detection, peak >=0.75",
+    "threshold_or_scale_sweep": false
+  },
+  "event_replay": {
+    "arms": ["CHANNEL_CONTROL", "FULL_WEAK", "ROI_WEAK", "FULL_TRIGGERED", "ROI_TRIGGERED"],
+    "full_frame_role": "Same-batch paired control for decoder, engine and preprocessing drift; not a new algorithm",
+    "weak_policy": "Only weak cases may replace center observations",
+    "triggered_policy": "Weak and suspect cases may replace center observations",
+    "controls": "Normal-control observations are never edited in the policy arms; retain for ball-identity and numerical diagnostic comparison",
+    "scope": "Keep original P1 anchors and window support, unchanged dense/window/gap/table weights and selection; update enriched trajectory features and candidate center XY, append newly reliable dense-only singleton centers as in CHANNEL",
+    "gap_basis": "Original observations remain unchanged, matching the existing CHANNEL contract",
+    "candidate_support": "No changing existing window membership, deleting candidates or modifying official code",
+    "all_predictions_sealed_before_scoring": true,
+    "primary": "Frozen121 strict temporal F1 and paired TP/FP/FN, source and event differences",
+    "secondary": "40ms temporal F1, new versus existing observation evidence, control stability",
+    "not_official_coordinate_score": true
+  },
+  "decision": {
+    "continue": "New correct visual evidence must produce net useful complete-chain changes across sources relative to both cached and same-batch full-frame controls, with costs plausibly within budget",
+    "stop": "No new usable evidence, only prettier ball points without event benefit, or clear false-positive/true-positive-loss cost beyond recoveries; do not scan scales or thresholds on failed cases",
+    "inconclusive": "If trigger sampling covers too few evaluable events or full-frame control drifts, report the limitation rather than claiming the whole direction disproved",
+    "deployment_adoption": "Requires a later fixed full-runtime external130/public15 comparison, both main metrics improve and inference FPS >=55"
+  },
+  "compute_budget": {
+    "target_inference_fps": 55,
+    "design_added_average_ms_per_native_frame": 2.0,
+    "account_for": ["frame retention or retrieval", "cropping", "preprocessing", "extra forward", "downstream recomputation"],
+    "probe_is_full_video_fps": false,
+    "server_poll_minutes": 5
+  },
+  "references": [
+    "https://openaccess.thecvf.com/content_CVPRW_2020/papers/w53/Voeikov_TTNet_Real-Time_Temporal_and_Spatial_Video_Analysis_of_Table_Tennis_CVPRW_2020_paper.pdf",
+    "experiments/20261109_trajectory_attribution/实验记录.md",
+    "experiments/20261110_probability_ensemble/实验记录.md"
+  ]
+}
