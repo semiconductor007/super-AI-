@@ -1,0 +1,54 @@
+{
+  "source_commit": "bfcc79f242d31af899a4cd03f208a68eb4a6e039",
+  "manifest_sha256": "f346ba8fee0deb4661ca60d14257f571448aa7f3449b2b16e67277fc6bedd6b7",
+  "base_archive_sha256": "229464d66d20260aa8f0a4d7e8d924229e99fe8e6cc7695385f53efe47bdb2a4",
+  "archive": "channel154_basketball_c01_joint_v001.zip",
+  "bytes": 267848254,
+  "sha256": "3289bdd582fcb614a66cc58f6c2b460cf0c01317b64efbf93bd65a2de2b77ca8",
+  "members": 261,
+  "pingpang_members_unchanged": 184,
+  "local_package_passed": true,
+  "runtime_source_patch": {
+    "path": "participant/basketball/participant/bb_tracker_ablation_v1/solution.py",
+    "old_import": "from ..solution import Solution as OfficialSolution",
+    "new_import": "from ..official_reference import Solution as OfficialSolution",
+    "before_sha256": "28449fb939ace625ccaa2b32307437731295d869ef45089f6591163998bdf626",
+    "after_sha256": "de443845940646b79fa81ab617191a1469db404571baa114d5d63dd7de72649f"
+  },
+  "original_reference": {
+    "path": "participant/basketball/participant/official_reference.py",
+    "sha256": "c5094acc57de1ee2f0c8c965969115d9525ee135de87d3bd9690fcc117128727",
+    "original_path": "participant/basketball/participant/solution.py"
+  },
+  "checks": [
+    {
+      "name": "pingpang_integrity",
+      "exit_code": 0
+    },
+    {
+      "name": "basketball_integrity",
+      "exit_code": 0
+    },
+    {
+      "name": "pingpang_default",
+      "exit_code": 0
+    },
+    {
+      "name": "default_first",
+      "exit_code": 0
+    },
+    {
+      "name": "explicit_first",
+      "exit_code": 0
+    },
+    {
+      "name": "fallback_first",
+      "exit_code": 0
+    }
+  ],
+  "package_receipt_sha256": "8c6485a52881a0f96550b9e00552bb36f8bd18226097565e4c953597100a1a5e",
+  "video_inference_runs": 0,
+  "training_runs": 0,
+  "target_joint_selftest_done": false,
+  "submitted": false
+}

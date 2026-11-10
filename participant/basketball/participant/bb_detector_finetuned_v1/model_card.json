@@ -1,0 +1,21 @@
+{
+  "entrypoint": "participant.bb_detector_finetuned_v1.solution:Solution",
+  "weight": "weights/player_basketball_D1.onnx",
+  "weight_sha256": "680dce07a2477dde3bc741a0c2ef77e043aff0ad773f860f3e0f4a92fec95645",
+  "completed_epochs": 20,
+  "checkpoint_sha256": "6d7aab93962584bdf63fd72125077ebadde5741a39a4ec78d4aabd442ae96a5a",
+  "initial_checkpoint_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "data_frames_sha256": "4bfcb1d0581d4c5f4ed65166b00dd34fb2024b52c64d0685215f2f6b54a72f39",
+  "training_protocol_sha256": "fce646254bb96f0c68b571410fcb57c007673de81546c5b0b5698870a1b46b17",
+  "tracking_config_sha256": "3dd2775433ad4fd0b4ba923447e723d6a7094eb0eec033bf1387fbfb51bae7e9",
+  "selection": "best.pt by original6 train-side calibration detection fitness, NOT dev or MOT score",
+  "data": "original train 18 fit games/6 calibration games",
+  "head": "COCO80 preserved; classes=[0]",
+  "association": "A unchanged",
+  "dev_or_holdout_used_for_training": false,
+  "GPU_runtime_validated": true,
+  "GPU_validation_scope": "2026-10-16, RTX4090 physicalGPU1, official2 public clips, 1500 frames/run, 2 complete TensorRT/GPU-decode runs; not holdout",
+  "GPU_validation_record": "experiments/20261016_basketball_identity_audit/analysis/gpu_public_v1/verification.json",
+  "source": "Ultralytics YOLO26n, initial state numerically compared to official detector",
+  "license": "Ultralytics AGPL-3.0 model provenance; do not relabel as MIT"
+}
