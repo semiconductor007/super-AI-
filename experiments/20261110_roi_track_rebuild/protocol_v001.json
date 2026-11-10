@@ -1,0 +1,17 @@
+{
+  "schema": "roi_track_rebuild.v1",
+  "main_retained": "VISUAL_CALIBRATED_SCALE_AWARE_FINAL154_V001",
+  "scope": "Final ROI optimization round; no new training, no default or basketball changes",
+  "research_pool": "Original121 development, frozen source-held-out CHANNEL event models; visual calibration is not included in this initial mechanism screen",
+  "trigger": "Contiguous weak augmented observations (<0.75 or missing), reliable bilateral endpoints within240ms, extra reliable support within80ms on each side, all reliable support fits one original half-frame crop",
+  "association": "Single heatmap components only; radius0.01H, >=2 distinct input windows at peak>=0.75, reaffirm endpoints, real-time speed bound from supports/chord, unique complete path or whole-segment fallback; no direction or acceleration penalty",
+  "rebuild": "Write accepted weak points to copies of original ch1 and CHANNEL-enriched observations; recapture P1 and rebuild dense/sparse candidates/windows; gap reads repaired originals; frozen table and selection stay",
+  "arms": ["CHANNEL_CONTROL", "FULL_COMPONENT_TRACK", "ROI_COMPONENT_TRACK"],
+  "drift_check": "Reproduce previous fixed90 full-image channel/component results before comparing ROI; no re-selection by outcomes",
+  "evaluation": "Seal all predictions before strict/40ms scoring; source and recovered/lost differences; no accuracy claims from confident ball points alone",
+  "continue": "Complete-chain net improvement across sources, meaningful recovered contact events and acceptable FP/TP costs; otherwise stop without threshold or crop sweep",
+  "adoption": "If worthwhile, integrate unchanged rule into current calibrated154 main and require fixed external130 SAFE time+XY F1 and public15 local total improvement, with both complete inference FPS>=55",
+  "data_boundaries": "Former33 already training-in for main154; not used in this121 screen. External/public only after fixed deployment. No new fitting anywhere.",
+  "server": "Prepare locally, user confirms available, ~5 minute checks; selected-window time is not complete video FPS",
+  "reuse": "Prior ROI probe and 20261110_visual_calibration record contains frozen follow-up mechanism; same three-channel detector is reused, not independent models"
+}
