@@ -21,6 +21,7 @@ ORIGINAL = ROOT / "experiments/20261108_table_prior_potential"
 READY = EXP / "analysis/input_readiness_v001.json"
 ACTIVATION = EXP / "runs/activation_v001.json"
 SERVER_BASE = Path("/mnt/storage/experiments/20261108_table_prior_potential/server_batches/training_v001/bundle")
+RUNTIME_ROOT = Path("/mnt/storage/participant")
 FIT_ROOT = "runs/table_fit_v001"
 TABLE_JOB = dict(
     server_base="/mnt/storage/experiments/20261109_final154_refit/server_batches/table_v001",
@@ -143,7 +144,7 @@ def prepare(out):
                           extra_rows=len(rows), labelled_videos=len({r['video_id'] for r in rows}))), flush=True)
 
 
-def run_fit(bundle, base, output, execute):
+def run_fit(bundle, base, output, execute, runtime_root=RUNTIME_ROOT):
     plan = load(bundle / "table_plan.json")
     require(plan["schema"] == "table_full154.v1" and plan["base_plan_sha256"] == BASE_PLAN_SHA
             and plan["trainer_sha256"] == TRAINER_SHA, "Wrong table fit plan")
@@ -165,7 +166,7 @@ def run_fit(bundle, base, output, execute):
                   eligible_videos=len(dev_ids) + len(held_ids), labelled_videos=len(dev_ids) + len(counts),
                   activation_sha256=plan["activation_sha256"], base_plan_sha256=BASE_PLAN_SHA,
                   extra_samples_sha256=plan["samples_sha256"], initialization_sha256=COCO_SHA,
-                  frozen_recipe=FIXED)
+                  frozen_recipe=FIXED, official_runtime_root=str(runtime_root))
     if not execute:
         print(json.dumps(report), flush=True)
         return
@@ -175,7 +176,7 @@ def run_fit(bundle, base, output, execute):
                          capture_output=True, text=True, check=True, timeout=30)
     require(not gpu.stdout.strip(), "GPU is occupied")
     for task in ("pingpang", "basketball"):
-        runtime = Path("/mnt/storage/participant") / task
+        runtime = runtime_root / task
         subprocess.run([sys.executable, "-B", str(runtime / "integrity.py"), "--verify"], check=True, timeout=120)
         subprocess.run([sys.executable, "-B", str(runtime / "scripts/check_env.py")], check=True, timeout=120)
     import cv2
@@ -203,6 +204,8 @@ def main():
     actions.add_argument("--check-base", action="store_true", help="Validate only existing 121 images and COCO")
     actions.add_argument("--bundle-root", type=Path, help="Check or fit from a prepared extra-image package")
     parser.add_argument("--base-bundle", type=Path, default=SERVER_BASE)
+    parser.add_argument("--runtime-root", type=Path, default=RUNTIME_ROOT,
+                        help="Official participant root for integrity/environment checks; captain instance: /participant")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--execute", action="store_true")
     args = parser.parse_args()
@@ -213,7 +216,8 @@ def main():
         rows, videos, weight = base_inputs(args.base_bundle.resolve())
         print(json.dumps(dict(training_rows=len(rows), videos=len(videos), initializer_sha256=sha(weight))), flush=True)
     else:
-        run_fit(args.bundle_root.resolve(), args.base_bundle.resolve(), args.output, args.execute)
+        run_fit(args.bundle_root.resolve(), args.base_bundle.resolve(), args.output, args.execute,
+                runtime_root=args.runtime_root)
 
 
 if __name__ == "__main__":

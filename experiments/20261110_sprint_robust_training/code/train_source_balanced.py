@@ -109,7 +109,7 @@ def check_reductions(data,kind,runtime):
     return dict(kind=kind,unit_weights_exactly_equal_original=True,equal_source_risk_handcheck=True,loss=float(a[0]))
 
 
-def fit(data,kind,fold,out,runtime):
+def fit(data,kind,fold,out,runtime,resume_from=None):
     import torch
     _,_,index,windows,supervision,_,sequence,summary=data
     models,normmod,featuremod,old_loss=runtime
@@ -126,9 +126,17 @@ def fit(data,kind,fold,out,runtime):
     model=models[kind]().cpu().train()
     optimizer=torch.optim.AdamW(model.parameters(),lr=cfg['learning_rate'],weight_decay=cfg['weight_decay'])
     batch_size=cfg['event_batch_size']; batches=math.ceil(len(groups)/batch_size)
-    start=time.perf_counter(); encoded=0
+    start=time.perf_counter(); encoded=0; start_epoch=0; prior_seconds=0.
+    if resume_from is not None:
+        state=torch.load(resume_from,map_location='cpu',weights_only=False)
+        assert (state['kind'],state['fold_id'],state['configuration'])==(kind,fold['fold_id'],cfg)
+        assert state['normalization_sha256']==base.sha(norm_path)
+        model.load_state_dict(state['model']); optimizer.load_state_dict(state['optimizer'])
+        rng.bit_generator.state=state['numpy_rng']; torch.set_rng_state(state['torch_rng'])
+        start_epoch=state['epoch']; encoded=state['encoded_rows']; prior_seconds=state['fit_seconds']
+        assert 0<=start_epoch<=cfg['epochs']
     with (out/'epochs.jsonl').open('x',encoding='utf-8') as log:
-        for epoch in range(1,cfg['epochs']+1):
+        for epoch in range(start_epoch+1,cfg['epochs']+1):
             tick=time.perf_counter(); order=rng.permutation(len(groups))
             backgrounds={v:np.array_split(rng.permutation(bg[v]),batches) for v in base.VIEWS}
             event_sum,background_sum=0.,0.
@@ -143,8 +151,15 @@ def fit(data,kind,fold,out,runtime):
                 encoded+=count; event_sum+=float(event.detach())*len(selected); background_sum+=float(background.detach())
             import json
             log.write(json.dumps(dict(epoch=epoch,event_loss=event_sum/len(groups),background_batch_mean=background_sum/batches,optimizer_steps=epoch*batches,physical_event_visits=len(groups),event_variant_visits=sum(len(g['variants']) for g in groups),epoch_seconds=time.perf_counter()-tick))+'\n'); log.flush()
+            checkpoint_path=out/'latest_epoch.pt'
+            torch.save(dict(kind=kind,fold_id=fold['fold_id'],configuration=cfg,epoch=epoch,
+                model=model.state_dict(),optimizer=optimizer.state_dict(),numpy_rng=rng.bit_generator.state,
+                torch_rng=torch.get_rng_state(),encoded_rows=encoded,
+                normalization_sha256=base.sha(norm_path),fit_seconds=prior_seconds+time.perf_counter()-start),
+                out/'latest_epoch.tmp')
+            (out/'latest_epoch.tmp').replace(checkpoint_path)
             if epoch%20==0: print(f'{kind} fold {fold["fold_id"]} epoch {epoch}/80 elapsed {time.perf_counter()-start:.1f}s',flush=True)
-    fit_seconds=time.perf_counter()-start
+    fit_seconds=prior_seconds+time.perf_counter()-start
     checkpoint=dict(model_state_dict=model.state_dict(),classes=['table_contact','racket_hit','background'],architecture=type(model).__name__,seed=cfg['seed'],epoch=cfg['epochs'],held_out_family=fold['held_out_family'],training_views=list(base.VIEWS),objective='source_balanced')
     if kind=='window': checkpoint['location_classes']=['table_contact','racket_hit']
     torch.save(checkpoint,out/'model.pt')

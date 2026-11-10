@@ -70,7 +70,8 @@ def execute(kind,output):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();action=p.add_mutually_exclusive_group(required=True);action.add_argument('--prepare',action='store_true');action.add_argument('--execute',action='store_true');p.add_argument('--kind',choices=('dense','window'));p.add_argument('--output',type=Path);a=p.parse_args()
+    p=argparse.ArgumentParser();action=p.add_mutually_exclusive_group(required=True);action.add_argument('--prepare',action='store_true');action.add_argument('--execute',action='store_true');p.add_argument('--kind',choices=('dense','window'));p.add_argument('--output',type=Path);p.add_argument('--plan',type=Path);a=p.parse_args()
+    if a.plan:PLAN=a.plan
     if a.prepare:prepare()
     else:
         if not a.kind or not a.output:p.error('--execute requires --kind and --output')

@@ -10,7 +10,7 @@ import train_source_balanced as trainer
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--tasks',required=True);p.add_argument('--worker',required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--tasks',required=True);p.add_argument('--worker',required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--resume-root',type=Path);a=p.parse_args()
     import torch
     torch.set_num_threads(1);torch.set_num_interop_threads(1)
     base=trainer.base;wd=a.output/'workers'/a.worker;wd.mkdir(parents=True,exist_ok=False)
@@ -23,7 +23,9 @@ def main():
         for kind,fid in tasks:
             if kind not in data:data[kind]=base.load_dataset(base.EXP/'runs/dataset_v002',kind)
             fold=next(f for f in data[kind][5] if f['fold_id']==fid)
-            receipts.append(trainer.fit(data[kind],kind,fold,a.output/kind/'folds'/f'{fid:02d}',runtime))
+            checkpoint=a.resume_root/kind/'folds'/f'{fid:02d}'/'latest_epoch.pt' if a.resume_root else None
+            if checkpoint is not None and not checkpoint.is_file():raise FileNotFoundError(checkpoint)
+            receipts.append(trainer.fit(data[kind],kind,fold,a.output/kind/'folds'/f'{fid:02d}',runtime,resume_from=checkpoint))
             status['completed_fits']=len(receipts);base.save(wd/'run_status.json',status)
         base.save(wd/'fit_receipts.json',receipts);status.update(completed=True,exit_code=0)
     except Exception:status.update(exit_code=1,error=traceback.format_exc());raise
