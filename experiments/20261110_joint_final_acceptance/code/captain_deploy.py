@@ -222,8 +222,9 @@ def remote(action):
         value['console_tail'] = (RUN/'console.log').read_text(encoding='utf-8', errors='replace').splitlines()[-12:] if (RUN/'console.log').exists() else []
         return value
     require(action == 'collect' and (RUN/'exit_code.txt').is_file(), 'Wait for the selftest to finish before collecting')
-    if (STAGE/'collection.json').is_file():
-        existing = read(STAGE/'collection.json')
+    collection_path = STAGE/('collection_warm.json' if RUN.name == 'selftest_warm_v002' else 'collection.json')
+    if collection_path.is_file():
+        existing = read(collection_path)
         require(sha(Path(existing['archive'])) == existing['sha256'], 'Existing evidence archive differs')
         return existing
     sources = [p for directory in (STAGE/'preflight', STAGE/'checks', RUN) for p in directory.rglob('*')
@@ -237,7 +238,7 @@ def remote(action):
             z.write(STAGE/row['path'],row['path'])
     value = dict(files=rows, archive=str(archive), bytes=archive.stat().st_size, sha256=sha(archive),
         gpu_after=subprocess.check_output(['nvidia-smi','--query-compute-apps=pid,process_name','--format=csv,noheader'],text=True))
-    save(STAGE/'collection.json', value)
+    save(collection_path, value)
     return value
 
 
