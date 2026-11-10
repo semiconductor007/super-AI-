@@ -1,0 +1,32 @@
+{
+  "schema": "dense_probability_ensemble_execution.v1",
+  "checked_utc": "2026-11-10T05:36:59.5464090Z",
+  "successful_run": "runs/replay_v002",
+  "successful_exit_code": 0,
+  "successful_run_seconds": 19.5631242999807,
+  "training_runs": 0,
+  "scoring_calls": 6,
+  "server_connections": 0,
+  "former33_used": false,
+  "external130_used": false,
+  "public15_used": false,
+  "decision": "continue_to_one_fixed_source_balanced_dense154_fit_not_adopted",
+  "reason": "Strict F1 rises 0.511988 pp with 4 TP gained and 3 FP removed; 40ms rises 0.368534 pp; four source families improve, two lose one TP each; tiny macro decrease does not override overall benefit under the predeclared protocol.",
+  "failed_attempt": {
+    "run": "runs/replay_v001",
+    "exit_code": 1,
+    "stage": "input/reference bookkeeping before model inference or predictions",
+    "reason": "Original table evaluation has strict.json but no 40ms.json. Fixed reference score lookup to the already completed source-balanced replay, which contains both metrics; no model, averaging weight, rule or threshold changed."
+  },
+  "sha256": {
+    "protocol_v001.json": "aa90f891f7332917fad23f4ec79f8ff45b8d7ba8e5a593cf10560e15152dfd51",
+    "code/replay_ensemble.py": "2fc7eebe8d53765407ceef8a7ced2616bc4d54b6416a08ec594f6727d584aa82",
+    "analysis/result_v001.json": "b8c74d9cce66ec1ea3acec149a77636911335fa2a7da000642cdb35a5b9629b8",
+    "runs/replay_v002/executed_source.py": "2fc7eebe8d53765407ceef8a7ced2616bc4d54b6416a08ec594f6727d584aa82",
+    "runs/replay_v002/prediction_seal.json": "aca091288fe1e589d55986daadc4630e86168190bbceb4c88b39db1805e7ac58",
+    "runs/replay_v002/run_status.json": "d087bb5e2ffdc1e69001e8ccab4a44a534e213c48898b155a81968dfc92dd40a",
+    "runs/replay_v002/summary.json": "ed5ef1c128eb54688b64ed8ca64267025c5d9545734949e9b56119719fc69ebf",
+    "runs/replay_v001/run_status.json": "de0d88e386fbf17425f457e3343fc72fdc746b5a676fb19e660de923f1c96a5d",
+    "runs/replay_v001/executed_source.py": "785ecc3c9ddd2083779f44da1000efdc3bf3a25c4b7cbb88deb4a9a85a4df83f"
+  }
+}

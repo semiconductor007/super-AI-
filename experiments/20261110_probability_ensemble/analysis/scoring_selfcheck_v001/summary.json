@@ -1,0 +1,243 @@
+{
+  "schema": "same_batch154_scoring_baseline_selfcheck.v1",
+  "baseline_self_check": true,
+  "checked_utc": "2026-11-10T05:46:27.876559+00:00",
+  "candidate_outputs_read": false,
+  "original_receipt_sha256": "faf894f493ebf2c1eef2657ecd1a206fc407ad4253fca7dd86047494b56d8ca5",
+  "original_summary_sha256": "f0ffe39e25621c00a725ea05fdb962bef7c393be07c7a28f5ab2f0f2b338295d",
+  "equality_check": "Exact structure and integer counts; float arithmetic absolute tolerance 1e-12 only",
+  "public_total": 87.67676767676768,
+  "public_per_angle": [
+    {
+      "angle": "0度",
+      "n_videos": 5,
+      "tp": 18,
+      "fp": 5,
+      "fn": 3,
+      "predictions": 24,
+      "valid_gt": 21,
+      "ignored_gt": 5,
+      "ignored_predictions": 1,
+      "n_frames": 615,
+      "precision": 0.782608695652174,
+      "recall": 0.8571428571428571,
+      "f1": 0.8181818181818182,
+      "accuracy_points": 20.454545454545457
+    },
+    {
+      "angle": "45度",
+      "n_videos": 7,
+      "tp": 34,
+      "fp": 13,
+      "fn": 4,
+      "predictions": 47,
+      "valid_gt": 38,
+      "ignored_gt": 3,
+      "ignored_predictions": 0,
+      "n_frames": 904,
+      "precision": 0.723404255319149,
+      "recall": 0.8947368421052632,
+      "f1": 0.8,
+      "accuracy_points": 20.0
+    },
+    {
+      "angle": "90度",
+      "n_videos": 3,
+      "tp": 28,
+      "fp": 2,
+      "fn": 5,
+      "predictions": 33,
+      "valid_gt": 33,
+      "ignored_gt": 4,
+      "ignored_predictions": 3,
+      "n_frames": 590,
+      "precision": 0.9333333333333333,
+      "recall": 0.8484848484848485,
+      "f1": 0.8888888888888888,
+      "accuracy_points": 22.22222222222222
+    }
+  ],
+  "external_safe_time_f1": 0.8172043010752689,
+  "external_safe_spatiotemporal_f1": 0.7853211009174312,
+  "external32_final154": {
+    "representative_time": {
+      "micro": {
+        "TP": 169,
+        "FP": 38,
+        "FN": 35,
+        "precision": 0.8164251207729468,
+        "recall": 0.8284313725490197,
+        "F1": 0.8223844282238443,
+        "predictions": 229,
+        "scored_events": 204,
+        "ignored_predictions": 22,
+        "excluded_special_events": 12,
+        "excluded_without_coordinate_events": 0,
+        "unknown_ranges": 26,
+        "excluded_unresolved_type_events": 6,
+        "ignored_unresolved_type_predictions": 4
+      },
+      "source_group_macro": {
+        "source_groups": 12,
+        "definition": "Unweighted mean of defined per-source-group metrics",
+        "precision": 0.7994859994666497,
+        "precision_defined_groups": 12,
+        "recall": 0.8188094870338163,
+        "recall_defined_groups": 12,
+        "F1": 0.8057138388461583,
+        "F1_defined_groups": 12
+      },
+      "GT_provenance_recall_only": {
+        "original_AI_reference": {
+          "annotated_events": 194,
+          "scorable_events": 182,
+          "TP": 160,
+          "FN": 22,
+          "recall": 0.8791208791208791,
+          "excluded_status_counts": {
+            "excluded_special": 12
+          }
+        },
+        "local_human_addition": {
+          "annotated_events": 28,
+          "scorable_events": 22,
+          "TP": 9,
+          "FN": 13,
+          "recall": 0.4090909090909091,
+          "excluded_status_counts": {
+            "excluded_unresolved_type": 6
+          }
+        }
+      }
+    },
+    "representative_spatiotemporal": {
+      "micro": {
+        "TP": 156,
+        "FP": 46,
+        "FN": 42,
+        "precision": 0.7722772277227723,
+        "recall": 0.7878787878787878,
+        "F1": 0.78,
+        "predictions": 229,
+        "scored_events": 198,
+        "ignored_predictions": 27,
+        "excluded_special_events": 12,
+        "excluded_without_coordinate_events": 6,
+        "unknown_ranges": 26,
+        "excluded_unresolved_type_events": 6,
+        "ignored_unresolved_type_predictions": 4
+      },
+      "source_group_macro": {
+        "source_groups": 12,
+        "definition": "Unweighted mean of defined per-source-group metrics",
+        "precision": 0.763467151398653,
+        "precision_defined_groups": 12,
+        "recall": 0.7867854915552285,
+        "recall_defined_groups": 12,
+        "F1": 0.7719369350505253,
+        "F1_defined_groups": 12
+      },
+      "GT_provenance_recall_only": {
+        "original_AI_reference": {
+          "annotated_events": 194,
+          "scorable_events": 176,
+          "TP": 147,
+          "FN": 29,
+          "recall": 0.8352272727272727,
+          "excluded_status_counts": {
+            "excluded_without_coordinate": 6,
+            "excluded_special": 12
+          }
+        },
+        "local_human_addition": {
+          "annotated_events": 28,
+          "scorable_events": 22,
+          "TP": 9,
+          "FN": 13,
+          "recall": 0.4090909090909091,
+          "excluded_status_counts": {
+            "excluded_unresolved_type": 6
+          }
+        }
+      }
+    }
+  },
+  "complete": true,
+  "run_files_sha256": {
+    "external130": {
+      "predictions.jsonl": "2fc56daab3843b7281559875f09836007cb005b206cdf7fe7f7b10df8f77171f",
+      "run_status.json": "3de487e6604391d7c5da52809a723b3daf2c25ef0c011f25c79c94663c83cdbf",
+      "exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "execution.json": "375113fd7c535901d1f2dc14c9321ad07c518c7494ca5b394bb387de0d0501fd"
+    },
+    "public15": {
+      "predictions.jsonl": "f0e41750486a6c4a74ca9628ee898154fe6ed119a32af05cdf821ab26f98b678",
+      "run_status.json": "cc67bbcfb66826b3f758e8001bb492f9aa35d0534ca61dd11ff401486b76de3a",
+      "exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "execution.json": "0536bc8d3d60fd35acf4b6e3498eed4e36056cc48104b86ae1ad342f4d87e8a6"
+    }
+  },
+  "loaded_weight_evidence": {
+    "external130": {
+      "dense": {
+        "sha256": "f1840957d1e6abf159d2fa3ab07024ea4b9c1b1ed27a9aefeb2483c9af1611ef",
+        "evidence": "loaded solution_info head_assets"
+      },
+      "window": {
+        "sha256": "b23fb206dfa3a2a45ea196d482528f3f287cf9c9845d5fdde79b18f428add188",
+        "evidence": "loaded solution_info head_assets"
+      },
+      "table": {
+        "sha256": "dec2264c5f07e79cfcada5aff777a3837e294e8b537a9e92f8c053f7a07966ad",
+        "evidence": "loaded solution_info table_guard model and metadata"
+      },
+      "gap": {
+        "path": "pingpang/participant/weights/masked_gap_v001/model.json",
+        "source_path": "pingpang/participant/channel_adaptation_v001/solution.py",
+        "source_sha256": "e2e5fc73e2b35b00ab00b176246ea190e445be77f600e59c727db02e657d77b1",
+        "evidence": "Explicit frozen GapRuntime path plus matching runtime file SHA before/after each arm",
+        "independent_loaded_status_hash_available": false,
+        "sha256": "343091843644a3145b463aa3454e8cb2363390bef76a43d36fb817cbb6dc68c1"
+      },
+      "normalization": {
+        "dense": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+        "window": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+      },
+      "extra_dense": null,
+      "baseline_extra_dense_not_enabled": true
+    },
+    "public15": {
+      "dense": {
+        "sha256": "f1840957d1e6abf159d2fa3ab07024ea4b9c1b1ed27a9aefeb2483c9af1611ef",
+        "evidence": "loaded solution_info head_assets"
+      },
+      "window": {
+        "sha256": "b23fb206dfa3a2a45ea196d482528f3f287cf9c9845d5fdde79b18f428add188",
+        "evidence": "loaded solution_info head_assets"
+      },
+      "table": {
+        "sha256": "dec2264c5f07e79cfcada5aff777a3837e294e8b537a9e92f8c053f7a07966ad",
+        "evidence": "loaded solution_info table_guard model and metadata"
+      },
+      "gap": {
+        "path": "pingpang/participant/weights/masked_gap_v001/model.json",
+        "source_path": "pingpang/participant/channel_adaptation_v001/solution.py",
+        "source_sha256": "e2e5fc73e2b35b00ab00b176246ea190e445be77f600e59c727db02e657d77b1",
+        "evidence": "Explicit frozen GapRuntime path plus matching runtime file SHA before/after each arm",
+        "independent_loaded_status_hash_available": false,
+        "sha256": "343091843644a3145b463aa3454e8cb2363390bef76a43d36fb817cbb6dc68c1"
+      },
+      "normalization": {
+        "dense": "ee3e9ba002b8a36add4f4e8988f1fda2d00b2e36a88d6e5b878a5b31bc8c0fa8",
+        "window": "418059c84f9d534fa707656e033ce220be52d1242895e814009cb7903a1b2b6e"
+      },
+      "extra_dense": null,
+      "baseline_extra_dense_not_enabled": true
+    }
+  },
+  "adoption_evaluated": false,
+  "new_training_runs": 0,
+  "new_video_inference_runs": 0,
+  "protected33_used_for_scoring": false,
+  "score_pair_sha256": "16bc7f001dc89ad4afcf48f868622e5e2446e8f21f29450c1da2c0e732bba6bf"
+}

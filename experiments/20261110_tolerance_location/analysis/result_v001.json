@@ -1,0 +1,602 @@
+{
+  "videos": 121,
+  "baseline_frame_pts_xy_exact": true,
+  "original_window_selector_all_fields_exact": true,
+  "semantic_checks": {
+    "posterior_mass_center": true,
+    "native_pixel_cutoff": true,
+    "singleton": true,
+    "tie_original_logit_then_frame": true,
+    "inclusive_50px_and_native_frame": true
+  },
+  "location_supervision": {
+    "source": "experiments/20261108_channel_event_adaptation/code/train_adapted.py",
+    "lines": [
+      224,
+      237
+    ],
+    "objective": "logsumexp(all valid member logits) - logsumexp(positive member logits)",
+    "class_zero": "table_contact",
+    "calibrated_probability_claim": false
+  },
+  "window_changes": {
+    "total_windows": 8466,
+    "presence_passed": 3496,
+    "changed_winners": 1478,
+    "changed_videos": 114,
+    "frame_shift_counts": {
+      "-1": 774,
+      "1": 704
+    }
+  },
+  "output_changes": {
+    "window_output": {
+      "changed_videos": 102,
+      "removed_frames": 328,
+      "added_frames": 480,
+      "same_frame_xy_changes": 0
+    },
+    "union_output": {
+      "changed_videos": 97,
+      "removed_frames": 299,
+      "added_frames": 450,
+      "same_frame_xy_changes": 0
+    },
+    "final_output": {
+      "changed_videos": 96,
+      "removed_frames": 291,
+      "added_frames": 438,
+      "same_frame_xy_changes": 0
+    }
+  },
+  "comparisons": {
+    "strict": {
+      "arms": {
+        "CHANNEL_TABLE": {
+          "metrics": {
+            "tp": 601,
+            "fp": 112,
+            "fn": 79,
+            "precision": 0.8429172510518934,
+            "recall": 0.8838235294117647,
+            "f1": 0.8628858578607322
+          },
+          "source_macro_f1": 0.8697690423215146,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 159,
+              "fp": 44,
+              "fn": 16,
+              "f1": 0.8412698412698413
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 78,
+              "fp": 19,
+              "fn": 16,
+              "f1": 0.8167539267015707
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0.926829268292683
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 102,
+              "fp": 25,
+              "fn": 20,
+              "f1": 0.8192771084337349
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 27,
+              "fp": 6,
+              "fn": 8,
+              "f1": 0.7941176470588235
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 28,
+              "fp": 8,
+              "fn": 1,
+              "f1": 0.8615384615384616
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 84,
+              "fp": 4,
+              "fn": 3,
+              "f1": 0.96
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 4,
+              "fn": 5,
+              "f1": 0.7906976744186046
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 2,
+              "fn": 3,
+              "f1": 0.8979591836734694
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 774
+        },
+        "TOLERANCE_LOCATION": {
+          "metrics": {
+            "tp": 597,
+            "fp": 261,
+            "fn": 83,
+            "precision": 0.6958041958041958,
+            "recall": 0.8779411764705882,
+            "f1": 0.776332899869961
+          },
+          "source_macro_f1": 0.8061008281942745,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 159,
+              "fp": 98,
+              "fn": 16,
+              "f1": 0.7361111111111112
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 80,
+              "fp": 28,
+              "fn": 14,
+              "f1": 0.7920792079207921
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 37,
+              "fp": 9,
+              "fn": 7,
+              "f1": 0.8222222222222222
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 105,
+              "fp": 88,
+              "fn": 17,
+              "f1": 0.6666666666666666
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 26,
+              "fp": 7,
+              "fn": 9,
+              "f1": 0.7647058823529411
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 28,
+              "fp": 11,
+              "fn": 1,
+              "f1": 0.8235294117647058
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 79,
+              "fp": 9,
+              "fn": 8,
+              "f1": 0.9028571428571428
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 16,
+              "fp": 6,
+              "fn": 6,
+              "f1": 0.7272727272727273
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 21,
+              "fp": 3,
+              "fn": 4,
+              "f1": 0.8571428571428571
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 2,
+              "fn": 1,
+              "f1": 0.968421052631579
+            }
+          ],
+          "total_predictions": 921
+        }
+      },
+      "pairs": {
+        "recovered": 7,
+        "lost": 11,
+        "new_fp": 188,
+        "removed_fp": 39
+      },
+      "source_deltas": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 0,
+            "fp": 54,
+            "fn": 0,
+            "f1": -0.10515873015873012
+          }
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 2,
+            "fp": 9,
+            "fn": -2,
+            "f1": -0.024674718780778537
+          }
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": -1,
+            "fp": 9,
+            "fn": 1,
+            "f1": -0.10460704607046079
+          }
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": 3,
+            "fp": 63,
+            "fn": -3,
+            "f1": -0.15261044176706828
+          }
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": -1,
+            "fp": 1,
+            "fn": 1,
+            "f1": -0.02941176470588236
+          }
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "f1": -0.03800904977375574
+          }
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": -5,
+            "fp": 5,
+            "fn": 5,
+            "f1": -0.05714285714285716
+          }
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": -1,
+            "fp": 2,
+            "fn": 1,
+            "f1": -0.06342494714587732
+          }
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": -1,
+            "fp": 1,
+            "fn": 1,
+            "f1": -0.04081632653061229
+          }
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.02082625919637804
+          }
+        }
+      ]
+    },
+    "40ms": {
+      "arms": {
+        "CHANNEL_TABLE": {
+          "metrics": {
+            "tp": 622,
+            "fp": 81,
+            "fn": 58,
+            "precision": 0.8847795163584637,
+            "recall": 0.9147058823529411,
+            "f1": 0.8994938539407086
+          },
+          "source_macro_f1": 0.9008516382889681,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 166,
+              "fp": 34,
+              "fn": 9,
+              "f1": 0.8853333333333333
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 81,
+              "fp": 16,
+              "fn": 13,
+              "f1": 0.8481675392670157
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0.926829268292683
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 107,
+              "fp": 16,
+              "fn": 15,
+              "f1": 0.8734693877551021
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 29,
+              "fp": 4,
+              "fn": 6,
+              "f1": 0.8529411764705882
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 29,
+              "fp": 7,
+              "fn": 0,
+              "f1": 0.8923076923076924
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 87,
+              "fp": 1,
+              "fn": 0,
+              "f1": 0.9942857142857143
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 2,
+              "fn": 5,
+              "f1": 0.8292682926829268
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 1,
+              "fn": 3,
+              "f1": 0.9166666666666666
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 774
+        },
+        "TOLERANCE_LOCATION": {
+          "metrics": {
+            "tp": 623,
+            "fp": 219,
+            "fn": 57,
+            "precision": 0.7399049881235155,
+            "recall": 0.9161764705882353,
+            "f1": 0.8186596583442839
+          },
+          "source_macro_f1": 0.8550225877609169,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 166,
+              "fp": 86,
+              "fn": 9,
+              "f1": 0.7775175644028103
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 81,
+              "fp": 27,
+              "fn": 13,
+              "f1": 0.801980198019802
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 8,
+              "fn": 6,
+              "f1": 0.8444444444444444
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 108,
+              "fp": 79,
+              "fn": 14,
+              "f1": 0.6990291262135923
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 29,
+              "fp": 4,
+              "fn": 6,
+              "f1": 0.8529411764705882
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 29,
+              "fp": 9,
+              "fn": 0,
+              "f1": 0.8656716417910447
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 87,
+              "fp": 1,
+              "fn": 0,
+              "f1": 0.9942857142857143
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 2,
+              "fn": 5,
+              "f1": 0.8292682926829268
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 1,
+              "fn": 3,
+              "f1": 0.9166666666666666
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 2,
+              "fn": 1,
+              "f1": 0.968421052631579
+            }
+          ],
+          "total_predictions": 921
+        }
+      },
+      "pairs": {
+        "recovered": 1,
+        "lost": 0,
+        "new_fp": 169,
+        "removed_fp": 31
+      },
+      "source_deltas": [
+        {
+          "camera_family": "family_00_14_18_23_24",
+          "delta": {
+            "tp": 0,
+            "fp": 52,
+            "fn": 0,
+            "f1": -0.10781576893052303
+          }
+        },
+        {
+          "camera_family": "family_01_15_16",
+          "delta": {
+            "tp": 0,
+            "fp": 11,
+            "fn": 0,
+            "f1": -0.04618734124721369
+          }
+        },
+        {
+          "camera_family": "family_05",
+          "delta": {
+            "tp": 0,
+            "fp": 8,
+            "fn": 0,
+            "f1": -0.08238482384823853
+          }
+        },
+        {
+          "camera_family": "family_06_07_08_12",
+          "delta": {
+            "tp": 1,
+            "fp": 63,
+            "fn": -1,
+            "f1": -0.17444026154150982
+          }
+        },
+        {
+          "camera_family": "family_10",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_13",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.026636050516647636
+          }
+        },
+        {
+          "camera_family": "family_17_20",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_19",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_21",
+          "delta": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "f1": 0.0
+          }
+        },
+        {
+          "camera_family": "family_22",
+          "delta": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "f1": -0.02082625919637804
+          }
+        }
+      ]
+    }
+  },
+  "training_runs": 0,
+  "protected33_used": false,
+  "public15_used": false,
+  "external130_used": false,
+  "scope": "Repeated development121 source-held-out strict/40ms time-only evaluation; not official XY score or full FPS",
+  "prediction_seal_sha256": "7d0c0df115a989c7de135c78cc705211db9dea766b361df5c3eaf9d828782fee",
+  "summary_path": "experiments/20261110_tolerance_location/runs/replay_v001/summary.json",
+  "summary_sha256": "4c02b47e778de376736b2cb6514fe52ac560aef9794a8a85d6e88ccbe1a762d2"
+}

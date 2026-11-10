@@ -1,0 +1,10 @@
+{
+  "command": "python -X utf8 -B experiments/20261110_probability_ensemble/code/score_pair.py --check-baseline --output experiments/20261110_probability_ensemble/analysis/scoring_selfcheck_v001",
+  "exit_code": 1,
+  "error": "Frozen154 public score did not reproduce",
+  "stage": "Public15 frozen baseline exact dictionary comparison, before external scoring",
+  "diagnosis": "Only floating summation roundoff differed under the current Python: total 87.67676767676768 versus stored 87.67676767676767. Counts, event metrics and timing were equal.",
+  "correction": "Keep structure and integer counts exact; permit absolute 1e-12 float arithmetic roundoff in baseline self-check. Frozen evaluators and scoring formulas unchanged.",
+  "new_candidate_outputs_read": false,
+  "new_model_or_video_inference": false
+}

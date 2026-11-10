@@ -1,0 +1,21 @@
+{
+  "schema": "window_location_expected_utility.v1",
+  "date": "2026-11-10",
+  "deployment_base": "CHANNEL_TABLE_FINAL154_V001",
+  "question": "Does choosing an actually observed candidate by within-window probability mass under the official one-frame and 50px tolerance improve event localization?",
+  "development": "121, frozen ten-source-held-out channel weights and cached inputs only",
+  "arms": ["unchanged channel control", "fixed tolerance-mass window selector"],
+  "rule": {
+    "posterior": "softmax of location_logits[:,0] over each existing window's member rows, exactly the support of the trained location loss",
+    "utility": "For each output candidate i, sum posterior of member j if abs(frame_i-frame_j)<=1 AND Euclidean native-pixel distance(i,j)<=50. Select maximal mass, then higher original location logit, then smaller frame.",
+    "coordinate": "unchanged observed XY of selected real candidate",
+    "singleton": "same original winner",
+    "fixed": ["presence gate", "dense probabilities", "window support", "80ms selection", "union", "gap", "table", "weights", "evaluation tolerance"]
+  },
+  "training_runs": 0,
+  "parameter_sweep": false,
+  "public_external_former33_development": false,
+  "continue": "Net strict F1 or supported localization gain with no material strict regression across sources; inspect strict and 40ms together, never replace scoring rules. New candidate must later improve fixed external130 SAFE spatiotemporal F1 and public15 local total with acceptable full speed to be adopted.",
+  "stop": "No gain or broad regressions. No alternative radii or shifts searched.",
+  "limitations": "The posterior is only over current real window members, not a calibrated exact contact-position distribution. It cannot recover missing candidates, and the final154 deployment must be tested separately. Former33 is training-in after final154 fit."
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-10",
+  "user_direction": "Use spare inference time to improve accuracy; 55 FPS or more is a good target.",
+  "target_complete_inference_fps": 55,
+  "recent_baseline_fps": {"public15": 64.4, "external130": 63.0},
+  "approx_extra_milliseconds_per_frame": {"public15": 2.65, "external130": 2.31},
+  "validation": "Run unchanged154 and fixed ensemble on the same engine and media; include shared capture, all event heads, gap and table in official inference timer. Cached model timings are not FPS.",
+  "adoption_accuracy": "Both external130 SAFE spatiotemporal F1 and public15 local angle-weighted total improve. Do not spend the speed budget on modules without evidence of accuracy benefit."
+}

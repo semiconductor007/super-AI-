@@ -1,0 +1,1081 @@
+{
+  "schema": "dense_probability_mean_result.v1",
+  "development_videos": 121,
+  "source_folds": 10,
+  "new_training_runs": 0,
+  "reused_balanced_dense_fits": 10,
+  "both_single_models_frame_pts_xy_exact": true,
+  "probability_mean_weights": [
+    0.5,
+    0.5
+  ],
+  "comparisons": {
+    "strict": {
+      "arms": {
+        "CHANNEL_TABLE": {
+          "metrics": {
+            "tp": 601,
+            "fp": 112,
+            "fn": 79,
+            "precision": 0.8429172510518934,
+            "recall": 0.8838235294117647,
+            "f1": 0.8628858578607322
+          },
+          "source_macro_f1": 0.8697690423215146,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 159,
+              "fp": 44,
+              "fn": 16,
+              "f1": 0.8412698412698413
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 78,
+              "fp": 19,
+              "fn": 16,
+              "f1": 0.8167539267015707
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0.926829268292683
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 102,
+              "fp": 25,
+              "fn": 20,
+              "f1": 0.8192771084337349
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 27,
+              "fp": 6,
+              "fn": 8,
+              "f1": 0.7941176470588235
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 28,
+              "fp": 8,
+              "fn": 1,
+              "f1": 0.8615384615384616
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 84,
+              "fp": 4,
+              "fn": 3,
+              "f1": 0.96
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 4,
+              "fn": 5,
+              "f1": 0.7906976744186046
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 2,
+              "fn": 3,
+              "f1": 0.8979591836734694
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 774
+        },
+        "DENSE_SOURCE_BALANCED": {
+          "metrics": {
+            "tp": 603,
+            "fp": 115,
+            "fn": 77,
+            "precision": 0.8398328690807799,
+            "recall": 0.8867647058823529,
+            "f1": 0.8626609442060086
+          },
+          "source_macro_f1": 0.865919632914839,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 160,
+              "fp": 43,
+              "fn": 15,
+              "f1": 0.8465608465608465
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 79,
+              "fp": 20,
+              "fn": 15,
+              "f1": 0.8186528497409327
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 1,
+              "fn": 6,
+              "f1": 0.9156626506024096
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 103,
+              "fp": 26,
+              "fn": 19,
+              "f1": 0.8207171314741036
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 26,
+              "fp": 6,
+              "fn": 9,
+              "f1": 0.7761194029850746
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 28,
+              "fp": 8,
+              "fn": 1,
+              "f1": 0.8615384615384616
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 84,
+              "fp": 4,
+              "fn": 3,
+              "f1": 0.96
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 4,
+              "fn": 5,
+              "f1": 0.7906976744186046
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 3,
+              "fn": 3,
+              "f1": 0.88
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 783
+        },
+        "DENSE_PROBABILITY_MEAN": {
+          "metrics": {
+            "tp": 605,
+            "fp": 109,
+            "fn": 75,
+            "precision": 0.8473389355742297,
+            "recall": 0.8897058823529411,
+            "f1": 0.8680057388809183
+          },
+          "source_macro_f1": 0.8694690028717282,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 161,
+              "fp": 41,
+              "fn": 14,
+              "f1": 0.8541114058355438
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 80,
+              "fp": 18,
+              "fn": 14,
+              "f1": 0.8333333333333334
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 39,
+              "fp": 0,
+              "fn": 5,
+              "f1": 0.9397590361445783
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 103,
+              "fp": 26,
+              "fn": 19,
+              "f1": 0.8207171314741036
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 26,
+              "fp": 6,
+              "fn": 9,
+              "f1": 0.7761194029850746
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 28,
+              "fp": 8,
+              "fn": 1,
+              "f1": 0.8615384615384616
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 84,
+              "fp": 4,
+              "fn": 3,
+              "f1": 0.96
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 16,
+              "fp": 4,
+              "fn": 6,
+              "f1": 0.7619047619047619
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 2,
+              "fn": 3,
+              "f1": 0.8979591836734694
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 777
+        }
+      },
+      "pairs": {
+        "CHANNEL_TABLE__DENSE_SOURCE_BALANCED": {
+          "recovered": 8,
+          "lost": 6,
+          "new_fp": 19,
+          "removed_fp": 16,
+          "delta": {
+            "tp": 2,
+            "fp": 3,
+            "fn": -2,
+            "f1": -0.00022491365472365743
+          },
+          "delta_source_macro_f1": -0.0038494094066756634,
+          "source_up": 3,
+          "source_down": 3,
+          "source_same": 4,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 1,
+              "delta_fp": -1,
+              "delta_fn": -1,
+              "delta_f1": 0.005291005291005235
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 1,
+              "delta_fp": 1,
+              "delta_fn": -1,
+              "delta_f1": 0.0018989230393620105
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 0,
+              "delta_fp": 1,
+              "delta_fn": 0,
+              "delta_f1": -0.011166617690273384
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 1,
+              "delta_fp": 1,
+              "delta_fn": -1,
+              "delta_f1": 0.0014400230403687209
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.017998244073748837
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": 1,
+              "delta_fn": 0,
+              "delta_f1": -0.01795918367346938
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        },
+        "CHANNEL_TABLE__DENSE_PROBABILITY_MEAN": {
+          "recovered": 6,
+          "lost": 2,
+          "new_fp": 9,
+          "removed_fp": 12,
+          "delta": {
+            "tp": 4,
+            "fp": -3,
+            "fn": -4,
+            "f1": 0.005119881020186012
+          },
+          "delta_source_macro_f1": -0.0003000394497864045,
+          "source_up": 4,
+          "source_down": 2,
+          "source_same": 4,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 2,
+              "delta_fp": -3,
+              "delta_fn": -2,
+              "delta_f1": 0.012841564565702512
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 2,
+              "delta_fp": -1,
+              "delta_fn": -2,
+              "delta_f1": 0.016579406631762716
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 1,
+              "delta_fp": 0,
+              "delta_fn": -1,
+              "delta_f1": 0.012929767851895368
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 1,
+              "delta_fp": 1,
+              "delta_fn": -1,
+              "delta_f1": 0.0014400230403687209
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.017998244073748837
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.02879291251384275
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        },
+        "DENSE_SOURCE_BALANCED__DENSE_PROBABILITY_MEAN": {
+          "recovered": 4,
+          "lost": 2,
+          "new_fp": 4,
+          "removed_fp": 10,
+          "delta": {
+            "tp": 2,
+            "fp": -6,
+            "fn": -2,
+            "f1": 0.00534479467490967
+          },
+          "delta_source_macro_f1": 0.003549369956889259,
+          "source_up": 4,
+          "source_down": 1,
+          "source_same": 5,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 1,
+              "delta_fp": -2,
+              "delta_fn": -1,
+              "delta_f1": 0.007550559274697277
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 1,
+              "delta_fp": -2,
+              "delta_fn": -1,
+              "delta_f1": 0.014680483592400706
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 1,
+              "delta_fp": -1,
+              "delta_fn": -1,
+              "delta_f1": 0.024096385542168752
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.02879291251384275
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": -1,
+              "delta_fn": 0,
+              "delta_f1": 0.01795918367346938
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        }
+      }
+    },
+    "40ms": {
+      "arms": {
+        "CHANNEL_TABLE": {
+          "metrics": {
+            "tp": 622,
+            "fp": 81,
+            "fn": 58,
+            "precision": 0.8847795163584637,
+            "recall": 0.9147058823529411,
+            "f1": 0.8994938539407086
+          },
+          "source_macro_f1": 0.9008516382889681,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 166,
+              "fp": 34,
+              "fn": 9,
+              "f1": 0.8853333333333333
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 81,
+              "fp": 16,
+              "fn": 13,
+              "f1": 0.8481675392670157
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0.926829268292683
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 107,
+              "fp": 16,
+              "fn": 15,
+              "f1": 0.8734693877551021
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 29,
+              "fp": 4,
+              "fn": 6,
+              "f1": 0.8529411764705882
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 29,
+              "fp": 7,
+              "fn": 0,
+              "f1": 0.8923076923076924
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 87,
+              "fp": 1,
+              "fn": 0,
+              "f1": 0.9942857142857143
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 2,
+              "fn": 5,
+              "f1": 0.8292682926829268
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 1,
+              "fn": 3,
+              "f1": 0.9166666666666666
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 774
+        },
+        "DENSE_SOURCE_BALANCED": {
+          "metrics": {
+            "tp": 624,
+            "fp": 84,
+            "fn": 56,
+            "precision": 0.8813559322033898,
+            "recall": 0.9176470588235294,
+            "f1": 0.899135446685879
+          },
+          "source_macro_f1": 0.8970639326373275,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 167,
+              "fp": 34,
+              "fn": 8,
+              "f1": 0.8882978723404256
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 82,
+              "fp": 17,
+              "fn": 12,
+              "f1": 0.8497409326424871
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 38,
+              "fp": 1,
+              "fn": 6,
+              "f1": 0.9156626506024096
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 108,
+              "fp": 16,
+              "fn": 14,
+              "f1": 0.8780487804878049
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 28,
+              "fp": 4,
+              "fn": 7,
+              "f1": 0.835820895522388
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 29,
+              "fp": 7,
+              "fn": 0,
+              "f1": 0.8923076923076924
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 87,
+              "fp": 1,
+              "fn": 0,
+              "f1": 0.9942857142857143
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 17,
+              "fp": 2,
+              "fn": 5,
+              "f1": 0.8292682926829268
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 2,
+              "fn": 3,
+              "f1": 0.8979591836734694
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 783
+        },
+        "DENSE_PROBABILITY_MEAN": {
+          "metrics": {
+            "tp": 625,
+            "fp": 79,
+            "fn": 55,
+            "precision": 0.8877840909090909,
+            "recall": 0.9191176470588235,
+            "f1": 0.903179190751445
+          },
+          "source_macro_f1": 0.9001386097242801,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "tp": 167,
+              "fp": 33,
+              "fn": 8,
+              "f1": 0.8906666666666667
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "tp": 83,
+              "fp": 15,
+              "fn": 11,
+              "f1": 0.8645833333333334
+            },
+            {
+              "camera_family": "family_05",
+              "tp": 39,
+              "fp": 0,
+              "fn": 5,
+              "f1": 0.9397590361445783
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "tp": 108,
+              "fp": 16,
+              "fn": 14,
+              "f1": 0.8780487804878049
+            },
+            {
+              "camera_family": "family_10",
+              "tp": 28,
+              "fp": 4,
+              "fn": 7,
+              "f1": 0.835820895522388
+            },
+            {
+              "camera_family": "family_13",
+              "tp": 29,
+              "fp": 7,
+              "fn": 0,
+              "f1": 0.8923076923076924
+            },
+            {
+              "camera_family": "family_17_20",
+              "tp": 87,
+              "fp": 1,
+              "fn": 0,
+              "f1": 0.9942857142857143
+            },
+            {
+              "camera_family": "family_19",
+              "tp": 16,
+              "fp": 2,
+              "fn": 6,
+              "f1": 0.8
+            },
+            {
+              "camera_family": "family_21",
+              "tp": 22,
+              "fp": 1,
+              "fn": 3,
+              "f1": 0.9166666666666666
+            },
+            {
+              "camera_family": "family_22",
+              "tp": 46,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.989247311827957
+            }
+          ],
+          "total_predictions": 777
+        }
+      },
+      "pairs": {
+        "CHANNEL_TABLE__DENSE_SOURCE_BALANCED": {
+          "recovered": 7,
+          "lost": 5,
+          "new_fp": 14,
+          "removed_fp": 11,
+          "delta": {
+            "tp": 2,
+            "fp": 3,
+            "fn": -2,
+            "f1": -0.0003584072548296069
+          },
+          "delta_source_macro_f1": -0.0037877056516405494,
+          "source_up": 3,
+          "source_down": 3,
+          "source_same": 4,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 1,
+              "delta_fp": 0,
+              "delta_fn": -1,
+              "delta_f1": 0.0029645390070922595
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 1,
+              "delta_fp": 1,
+              "delta_fn": -1,
+              "delta_f1": 0.0015733933754713547
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 0,
+              "delta_fp": 1,
+              "delta_fn": 0,
+              "delta_f1": -0.011166617690273384
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 1,
+              "delta_fp": 0,
+              "delta_fn": -1,
+              "delta_f1": 0.004579392732702803
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.017120280948200173
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": 1,
+              "delta_fn": 0,
+              "delta_f1": -0.018707482993197244
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        },
+        "CHANNEL_TABLE__DENSE_PROBABILITY_MEAN": {
+          "recovered": 5,
+          "lost": 2,
+          "new_fp": 6,
+          "removed_fp": 8,
+          "delta": {
+            "tp": 3,
+            "fp": -2,
+            "fn": -3,
+            "f1": 0.0036853368107364615
+          },
+          "delta_source_macro_f1": -0.000713028564688023,
+          "source_up": 4,
+          "source_down": 2,
+          "source_same": 4,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 1,
+              "delta_fp": -1,
+              "delta_fn": -1,
+              "delta_f1": 0.005333333333333412
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 2,
+              "delta_fp": -1,
+              "delta_fn": -2,
+              "delta_f1": 0.016415794066317657
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 1,
+              "delta_fp": 0,
+              "delta_fn": -1,
+              "delta_f1": 0.012929767851895368
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 1,
+              "delta_fp": 0,
+              "delta_fn": -1,
+              "delta_f1": 0.004579392732702803
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.017120280948200173
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.029268292682926744
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        },
+        "DENSE_SOURCE_BALANCED__DENSE_PROBABILITY_MEAN": {
+          "recovered": 3,
+          "lost": 2,
+          "new_fp": 3,
+          "removed_fp": 8,
+          "delta": {
+            "tp": 1,
+            "fp": -5,
+            "fn": -1,
+            "f1": 0.004043744065566068
+          },
+          "delta_source_macro_f1": 0.0030746770869525264,
+          "source_up": 4,
+          "source_down": 1,
+          "source_same": 5,
+          "sources": [
+            {
+              "camera_family": "family_00_14_18_23_24",
+              "delta_tp": 0,
+              "delta_fp": -1,
+              "delta_fn": 0,
+              "delta_f1": 0.0023687943262411526
+            },
+            {
+              "camera_family": "family_01_15_16",
+              "delta_tp": 1,
+              "delta_fp": -2,
+              "delta_fn": -1,
+              "delta_f1": 0.014842400690846302
+            },
+            {
+              "camera_family": "family_05",
+              "delta_tp": 1,
+              "delta_fp": -1,
+              "delta_fn": -1,
+              "delta_f1": 0.024096385542168752
+            },
+            {
+              "camera_family": "family_06_07_08_12",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_10",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_13",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_17_20",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            },
+            {
+              "camera_family": "family_19",
+              "delta_tp": -1,
+              "delta_fp": 0,
+              "delta_fn": 1,
+              "delta_f1": -0.029268292682926744
+            },
+            {
+              "camera_family": "family_21",
+              "delta_tp": 0,
+              "delta_fp": -1,
+              "delta_fn": 0,
+              "delta_f1": 0.018707482993197244
+            },
+            {
+              "camera_family": "family_22",
+              "delta_tp": 0,
+              "delta_fp": 0,
+              "delta_fn": 0,
+              "delta_f1": 0.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "protected33_used": false,
+  "external130_used": false,
+  "public15_used": false,
+  "cost": {
+    "scope": "CPU cached features and event models only; not complete video inference FPS",
+    "cpu_threads": 1,
+    "videos": 121,
+    "candidates": 17559,
+    "raw_class_disagreements": 516,
+    "baseline_dense_window_seconds": 1.8130246998916846,
+    "extra_dense_seconds": 0.8080931998847518,
+    "averaging_seconds": 0.0018351000326219946,
+    "extra_dense_load_seconds": 0.051453800027957186
+  },
+  "strict_net_improvement": true,
+  "run": "experiments/20261110_probability_ensemble/runs/replay_v002",
+  "protocol_sha256": "aa90f891f7332917fad23f4ec79f8ff45b8d7ba8e5a593cf10560e15152dfd51",
+  "source_sha256": "2fc7eebe8d53765407ceef8a7ced2616bc4d54b6416a08ec594f6727d584aa82",
+  "prediction_sha256": {
+    "CHANNEL_TABLE": "7632f818ef368e76ba3c5e0f4ebcec9f5e6d60bcee74b40360373f31400e1d74",
+    "DENSE_SOURCE_BALANCED": "1a0f164772de9b6d3792241451e66648c78f0cb08a038942973dcafcb4ab5166",
+    "DENSE_PROBABILITY_MEAN": "ddeb02352e1ed7f19d761a351db2111584d35383c379cb9d1db45eaa2855160f"
+  }
+}
